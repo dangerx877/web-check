@@ -120,9 +120,9 @@ function draw(){
  const qs=q.toLowerCase(),hit=i=>!qs||(i.title+' '+i.finding+' '+(i.president||'')+' '+(i.state||'')).toLowerCase().includes(qs);
  let h='';
  [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
- LN.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc((R.levels||{})[l]||l)}</text>`});
+ LN.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials'}[l]||(R.levels||{})[l]||l)}</text>`});
  const vis=R.items.filter(i=>showP[pk(i.party)]);const buckets={};
- vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,LN.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,off=((n-1)%2?1:-1)*Math.ceil((n-1)/2)*step;let yy=top+k*lh+lh/2+off;const lim=lh/2-6;yy=Math.max(top+k*lh+6,Math.min(top+(k+1)*lh-6,yy));if(Math.abs(off)>lim)i._x=X(i.year)+((n%3)-1)*4;else i._x=X(i.year);i._y=yy});
+ vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,LN.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
  const lit=new Set();if(sel){lit.add(sel);(adj[sel]||[]).forEach(l=>{lit.add(l.from);lit.add(l.to)})}
  R.links.forEach(l=>{const a=byId[l.from],b=byId[l.to];if(!a||!b||a._y==null||b._y==null||!showP[pk(a.party)]||!showP[pk(b.party)])return;
   const span=Math.abs(a.year-b.year),act=sel&&(l.from===sel||l.to===sel);const mx=(a._x+b._x)/2,my=Math.min(a._y,b._y)-Math.min(120,Math.abs(a._x-b._x)*0.25);

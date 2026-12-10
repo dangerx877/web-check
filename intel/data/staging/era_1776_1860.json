@@ -941,7 +941,555 @@
      "url": "https://civilwarencyclopedia.org/history-of-the-us-vol-1-ch-3-pt-1"
     }
    ]
+  },
+  {
+   "id": "hfugitive",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Fugitive Slave Act of 1850",
+   "grade": "lw",
+   "date": "1850",
+   "year": 1850,
+   "president": "Millard Fillmore",
+   "party": "Both",
+   "finding": "Part of the Compromise of 1850 drafted by Clay and passed through Douglas's separate bills, the act made federal officials responsible for capturing and returning people who escaped slavery, denied accused people a jury trial, and imposed prison and fines on anyone who helped them. Free Black Northerners were exposed to seizure. Northern resistance was widespread, and Vermont passed a habeas law blocking enforcement.",
+   "response": "Supporters said it enforced the Constitution's fugitive clause.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/the-fugitive-slave-act-1850"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://battlefields.org/learn/primary-sources/fugitive-slave-act"
+    }
+   ]
+  },
+  {
+   "id": "hkansasneb",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Kansas-Nebraska Act repeals the Missouri Compromise line",
+   "grade": "lw",
+   "date": "1854",
+   "year": 1854,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "Sen. Stephen Douglas's bill, backed by Pierce, let settlers of Kansas and Nebraska decide on slavery by 'popular sovereignty,' repealing the 1820 ban north of 36°30'. The Senate passed it 37–14 and it became law May 30, 1854. Violence in 'Bleeding Kansas' followed, the Whig Party collapsed, and Northern Democrats split.",
+   "response": "Douglas argued local self-government should settle slavery.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Kansas_Nebraska_Act.htm"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://www.battlefields.org/learn/articles/kansas-nebraska-act"
+    }
+   ]
+  },
+  {
+   "id": "hgopparty",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Republican Party founded against slavery's spread",
+   "grade": "lw",
+   "date": "1854",
+   "year": 1854,
+   "president": "Franklin Pierce",
+   "party": "Republican",
+   "finding": "Opponents of the Kansas-Nebraska Act, Northern Whigs, anti-Nebraska Democrats, Free Soilers and abolitionists, met in Ripon, Wisconsin in early 1854 and formally organized at Jackson, Michigan on July 6, 1854. The party ran its first presidential candidate in 1856 and elected Lincoln in 1860.",
+   "response": "Ripon and Jackson both claim to be the birthplace.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Republican-Party"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/march-20/republican-party-founded"
+    }
+   ]
+  },
+  {
+   "id": "hsumner",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. Preston Brooks canes Sen. Charles Sumner; fined $300",
+   "grade": "g1",
+   "date": "1856",
+   "year": 1856,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "On May 22, 1856, South Carolina Rep. Preston Brooks beat Massachusetts Sen. Charles Sumner unconscious at his Senate desk after Sumner's speech attacking the Kansas-Nebraska Act and Brooks's cousin, Sen. Andrew Butler. Brooks was fined $300 for assault in court; a House expulsion vote failed, he resigned and was promptly re-elected. Sumner was absent from the Senate for about three years.",
+   "response": "Brooks said he was defending his family's and state's honor; Southern supporters sent him replacement canes.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/minute/The_Caning_of_Senator_Charles_Sumner.htm"
+    },
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/Historical-Highlights/1851-1900/South-Carolina-Representative-Preston-Brooks-s-attack-on-Senator-Charles-Sumner-of-Massachusetts/"
+    }
+   ]
+  },
+  {
+   "id": "hdredscott",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Dred Scott v. Sandford: Black Americans not citizens",
+   "grade": "lw",
+   "date": "1857",
+   "year": 1857,
+   "president": "James Buchanan",
+   "party": "Both",
+   "finding": "On March 6, 1857, the Court ruled 7–2 through Chief Justice Taney that Black Americans could not be U.S. citizens and that Congress could not bar slavery in the territories, voiding the Missouri Compromise. It was only the second time the Court struck down a federal law. The 14th Amendment (1868) overturned its citizenship holding by declaring everyone born on U.S. soil a citizen.",
+   "response": "Justices Curtis and McLean dissented.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/Dred-Scott-decision"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://www.battlefields.org/learn/articles/dred-scott-case-dred-scott-v-sanford"
+    }
+   ]
+  },
+  {
+   "id": "hbuchscott",
+   "area": "antebellum",
+   "level": "president",
+   "title": "President-elect Buchanan lobbies a justice in Dred Scott",
+   "grade": "g4",
+   "date": "1857",
+   "year": 1857,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "Before his inauguration, Buchanan corresponded with Justices Catron and Grier about the pending case and urged fellow Pennsylvanian Grier to join a broad majority, which Grier did. In his March 4 inaugural, Buchanan said the territorial slavery question would be 'speedily and finally settled' by the Court, while already knowing the outcome. The contacts were secret and were not adjudicated.",
+   "response": "Buchanan presented the ruling as a neutral judicial settlement.",
+   "sources": [
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/president-james-buchanan-directly-influenced-outcome-dred-scott-decision-180962329"
+    },
+    {
+     "name": "Bill of Rights Institute",
+     "url": "https://billofrightsinstitute.org/e-lessons/james-buchanan-and-the-dred-scott-decision/"
+    }
+   ]
+  },
+  {
+   "id": "hcovode",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Covode Committee documents Buchanan-era corruption",
+   "grade": "g2",
+   "date": "1860",
+   "year": 1860,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "On March 5, 1860, the House voted 115–45 to create a select committee led by Republican John Covode to investigate whether the administration used money, patronage and contracts to influence Congress and elections, including on the proslavery Lecompton constitution for Kansas. Its June 1860 report (House Report 648, 838 pages) documented widespread corrupt practices but did not find grounds to impeach Buchanan personally.",
+   "response": "Buchanan denounced the inquiry as partisan; most historians accept many of its findings.",
+   "sources": [
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/node/133083"
+    },
+    {
+     "name": "House Divided, Dickinson College: John Covode",
+     "url": "https://hd.housedivided.dickinson.edu/node/11743"
+    }
+   ]
+  },
+  {
+   "id": "hfloyd",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Indian trust bonds taken; War Secretary Floyd indicted",
+   "grade": "g3",
+   "date": "1860–1861",
+   "year": 1860,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "Interior Department clerk Godard Bailey, a relative of Secretary of War John B. Floyd, admitted removing about $870,000 in bonds held in trust for Indian tribes to prop up contractor William H. Russell, whose firm held Floyd-endorsed acceptances. Bailey and Russell were arrested in December 1860 and Floyd resigned. A grand jury indicted Floyd, Bailey and Russell, but the charges against Floyd were never tried.",
+   "response": "Floyd denied knowledge of the bond removal.",
+   "sources": [
+    {
+     "name": "House Divided, Dickinson College",
+     "url": "https://hd.housedivided.dickinson.edu/index.php/node/34761"
+    }
+   ]
+  },
+  {
+   "id": "hgardiner",
+   "area": "antebellum",
+   "level": "business",
+   "title": "George Gardiner's fake Mexican mine claim paid by Treasury",
+   "grade": "g1",
+   "date": "1849–1854",
+   "year": 1854,
+   "president": "Franklin Pierce",
+   "party": "None",
+   "finding": "Dentist George Gardiner won a $480,000 award from the U.S. commission paying American claims against Mexico assumed under the Treaty of Guadalupe Hidalgo, for a silver mine he claimed Mexico seized. Investigators found the mine did not exist in a non-mining district and that he had paid confederates for false testimony. He was tried and convicted in the United States in 1854.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Contingent Magazine",
+     "url": "https://contingentmagazine.org/2022/09/25/dentist-defrauded-governments-historian-i/"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "hfranklinbox",
+   "to": "hemolclause",
+   "type": "s",
+   "why": "The Franklin gift is the documented concern behind requiring congressional consent for foreign presents."
+  },
+  {
+   "from": "hemolclause",
+   "to": "emol",
+   "type": "s",
+   "why": "The 2025–26 emoluments suit over UAE payments rests on this clause."
+  },
+  {
+   "from": "hemolclause",
+   "to": "jet",
+   "type": "s",
+   "why": "Accepting Qatar's $400M jet without a congressional vote is tested against the clause's consent requirement."
+  },
+  {
+   "from": "hemolclause",
+   "to": "pemolsuits",
+   "type": "s",
+   "why": "First-term suits over Trump hotels invoked this clause and were dismissed as moot."
+  },
+  {
+   "from": "hemolclause",
+   "to": "ptrumpforeign",
+   "type": "s",
+   "why": "Foreign-government payments to Trump businesses are measured against this clause."
+  },
+  {
+   "from": "hdomemol",
+   "to": "emol",
+   "type": "s",
+   "why": "Challenges to presidential profits also cite the Domestic Emoluments Clause."
+  },
+  {
+   "from": "hdomemol",
+   "to": "pemolsuits",
+   "type": "s",
+   "why": "The D.C. and Maryland hotel suit alleged Domestic Emoluments Clause violations."
+  },
+  {
+   "from": "hwarclause",
+   "to": "iran",
+   "type": "s",
+   "why": "The Iran war without authorization is tested against Congress's declare-war power."
+  },
+  {
+   "from": "hwarclause",
+   "to": "plibya",
+   "type": "s",
+   "why": "The Libya campaign past the War Powers 60-day limit raised the same allocation question."
+  },
+  {
+   "from": "hwarclause",
+   "to": "venezuela",
+   "type": "s",
+   "why": "The Venezuela strike and capture of Maduro are tested against Congress's war power."
+  },
+  {
+   "from": "hwarclause",
+   "to": "boats",
+   "type": "s",
+   "why": "Lethal boat strikes without authorization are measured against the declare-war clause."
+  },
+  {
+   "from": "hbarreme",
+   "to": "iran",
+   "type": "s",
+   "why": "Little v. Barreme is cited for the rule that wartime executive action cannot exceed what Congress authorized."
+  },
+  {
+   "from": "hwar1812",
+   "to": "iran",
+   "type": "t",
+   "why": "1812 shows the formal declaration route the Constitution contemplates, unused for Iran."
+  },
+  {
+   "from": "himpclause",
+   "to": "hblount",
+   "type": "s",
+   "why": "Blount's case was the first use of the impeachment clause."
+  },
+  {
+   "from": "himpclause",
+   "to": "hchase",
+   "type": "s",
+   "why": "Chase's acquittal set the early standard that impeachment is not for political disagreement."
+  },
+  {
+   "from": "himpclause",
+   "to": "pimpeach1",
+   "type": "s",
+   "why": "The 2019 impeachment applied the same 'high crimes and misdemeanors' standard."
+  },
+  {
+   "from": "himpclause",
+   "to": "pimpeach2",
+   "type": "s",
+   "why": "The 2021 impeachment, tried after Trump left office, revived the Blount-era question of who may be tried."
+  },
+  {
+   "from": "hblount",
+   "to": "pimpeach2",
+   "type": "s",
+   "why": "The Blount dismissal on jurisdiction was cited in debates on trying a former officer in 2021."
+  },
+  {
+   "from": "htyler",
+   "to": "pimpeach1",
+   "type": "t",
+   "why": "Both were impeachment efforts led along party lines; Tyler's never reached a vote on articles."
+  },
+  {
+   "from": "hwhiskeypardon",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "Washington's first pardons began the clemency practice the 2025 record compares against."
+  },
+  {
+   "from": "hwhiskeypardon",
+   "to": "j6pardons",
+   "type": "s",
+   "why": "Washington's group amnesty for rebels is the earliest precedent for mass pardons tied to an uprising."
+  },
+  {
+   "from": "halienenemies",
+   "to": "aea",
+   "type": "s",
+   "why": "The 1798 statute is the law invoked in 2025 for CECOT removal flights."
+  },
+  {
+   "from": "hsedition",
+   "to": "halienenemies",
+   "type": "s",
+   "why": "Both were among the four 1798 laws; only the Alien Enemies Act survived."
+  },
+  {
+   "from": "hsedition",
+   "to": "hlyon",
+   "type": "s",
+   "why": "Lyon was the first person prosecuted under the Sedition Act."
+  },
+  {
+   "from": "hsedition",
+   "to": "aaup",
+   "type": "t",
+   "why": "Both involve government penalties tied to political speech; the Sedition Act is the founding-era benchmark."
+  },
+  {
+   "from": "hsedition",
+   "to": "kimmel",
+   "type": "t",
+   "why": "Government pressure over criticism of the President echoes the Sedition Act debate."
+  },
+  {
+   "from": "hsedition",
+   "to": "hfirstparties",
+   "type": "s",
+   "why": "Prosecutions of Republican editors helped the Democratic-Republicans win in 1800."
+  },
+  {
+   "from": "hinsurrection",
+   "to": "guard",
+   "type": "s",
+   "why": "Domestic troop deployments in 2025 are weighed against the Insurrection Act, which the administration cited but did not formally invoke for most deployments."
+  },
+  {
+   "from": "hinsurrection",
+   "to": "chicago",
+   "type": "s",
+   "why": "Chicago-area deployments raised whether Insurrection Act conditions existed."
+  },
+  {
+   "from": "hburr",
+   "to": "hinsurrection",
+   "type": "s",
+   "why": "Congress wrote the Insurrection Act in response to the Burr plot."
+  },
+  {
+   "from": "hburr",
+   "to": "bondi",
+   "type": "t",
+   "why": "Marshall's subpoena to Jefferson is the first test of top executive officials answering court and congressional process."
+  },
+  {
+   "from": "hyazoo",
+   "to": "hfletcher",
+   "type": "s",
+   "why": "The repeal of the bribed Yazoo sale produced Fletcher v. Peck."
+  },
+  {
+   "from": "hmarbury",
+   "to": "hfletcher",
+   "type": "s",
+   "why": "Fletcher applied Marbury-style review to a state law for the first time."
+  },
+  {
+   "from": "hmarbury",
+   "to": "tariffs",
+   "type": "s",
+   "why": "Judicial review from Marbury underlies the ruling striking down IEEPA tariffs."
+  },
+  {
+   "from": "hmarbury",
+   "to": "birthright",
+   "type": "s",
+   "why": "Courts blocking the birthright order rely on the review power Marbury established."
+  },
+  {
+   "from": "hmarbury",
+   "to": "hdredscott",
+   "type": "s",
+   "why": "Dred Scott was only the second time after Marbury the Court voided a federal law."
+  },
+  {
+   "from": "himpound1803",
+   "to": "impound",
+   "type": "s",
+   "why": "Defenders of 2025 impoundments cite Jefferson's gunboat deferral; critics call it a statutory deferral, not a refusal."
+  },
+  {
+   "from": "himpound1803",
+   "to": "pukrainehold",
+   "type": "s",
+   "why": "GAO's Impoundment Control Act finding addressed the same question of withholding appropriated funds."
+  },
+  {
+   "from": "hlouisiana",
+   "to": "greenland",
+   "type": "t",
+   "why": "The Louisiana Purchase is the precedent for acquiring territory by treaty and purchase, cited in Greenland talk."
+  },
+  {
+   "from": "hlouisiana",
+   "to": "hlewisclark",
+   "type": "s",
+   "why": "Lewis and Clark explored the newly purchased territory."
+  },
+  {
+   "from": "hmcculloch",
+   "to": "hbankwar",
+   "type": "s",
+   "why": "Jackson's veto rejected the Bank's constitutionality despite McCulloch."
+  },
+  {
+   "from": "hcorruptbargain",
+   "to": "hdemparty",
+   "type": "s",
+   "why": "Anger over the 'corrupt bargain' fueled the Jackson coalition that became the Democratic Party."
+  },
+  {
+   "from": "hspoils",
+   "to": "igs",
+   "type": "t",
+   "why": "Mass removal of officials for political loyalty is the long-running issue behind civil-service protections tested by the IG firings."
+  },
+  {
+   "from": "hspoils",
+   "to": "hswartwout",
+   "type": "s",
+   "why": "Swartwout was a patronage appointee whose losses became a case against the spoils system."
+  },
+  {
+   "from": "hbankwar",
+   "to": "hcensure",
+   "type": "s",
+   "why": "The deposit removal led directly to the Senate censure."
+  },
+  {
+   "from": "hbankwar",
+   "to": "cook",
+   "type": "t",
+   "why": "Jackson fired a Treasury secretary to control monetary policy; the Lisa Cook firing tests presidential control of the Fed."
+  },
+  {
+   "from": "hcensure",
+   "to": "hwhigparty",
+   "type": "s",
+   "why": "Clay's anti-Jackson coalition formed as the Whigs the same year as the censure."
+  },
+  {
+   "from": "htariff1828",
+   "to": "tariffs",
+   "type": "s",
+   "why": "Tariffs are an Article I congressional power; the IEEPA tariff ruling turned on the same allocation."
+  },
+  {
+   "from": "hindianremoval",
+   "to": "hworcester",
+   "type": "s",
+   "why": "Worcester ruled against Georgia during the removal campaign but was not enforced."
+  },
+  {
+   "from": "hworcester",
+   "to": "abrego",
+   "type": "t",
+   "why": "Both raise executive compliance with court rulings protecting people the government sought to remove."
+  },
+  {
+   "from": "hmexwar",
+   "to": "hspot",
+   "type": "s",
+   "why": "Lincoln's resolutions were part of the Whig challenge that produced the Ashmun vote."
+  },
+  {
+   "from": "hmexwar",
+   "to": "iran",
+   "type": "t",
+   "why": "Congress's dispute over whether a president started a war unconstitutionally recurs with Iran."
+  },
+  {
+   "from": "hkansasneb",
+   "to": "hgopparty",
+   "type": "s",
+   "why": "Opposition to the act founded the Republican Party."
+  },
+  {
+   "from": "hkansasneb",
+   "to": "hsumner",
+   "type": "s",
+   "why": "Sumner's speech attacking the act prompted Brooks's assault."
+  },
+  {
+   "from": "hdredscott",
+   "to": "birthright",
+   "type": "s",
+   "why": "The 14th Amendment's citizenship clause, adopted to overturn Dred Scott, is the basis for striking down the birthright order."
+  },
+  {
+   "from": "hbuchscott",
+   "to": "hdredscott",
+   "type": "s",
+   "why": "Buchanan's contacts with Grier shaped the breadth of the majority."
+  },
+  {
+   "from": "hfugitive",
+   "to": "citizens",
+   "type": "t",
+   "why": "Free Black citizens seized without jury trial under the 1850 act parallel later detentions of U.S. citizens."
+  },
+  {
+   "from": "hcovode",
+   "to": "pimpeach1",
+   "type": "t",
+   "why": "Both were House inquiries into whether a president used government power for political ends."
+  }
+ ]
 }

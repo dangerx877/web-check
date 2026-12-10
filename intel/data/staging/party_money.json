@@ -1109,5 +1109,336 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "fspoils",
+   "to": "ftweed",
+   "type": "t",
+   "why": "Jackson-era patronage made government jobs the currency that Tammany and later machines used to hold voters."
+  },
+  {
+   "from": "fspoils",
+   "to": "fpendleton",
+   "type": "s",
+   "why": "The Pendleton Act was written to replace the spoils system with competitive merit hiring."
+  },
+  {
+   "from": "ftweed",
+   "to": "fpendleton",
+   "type": "t",
+   "why": "Tweed-era plunder fed the civil-service reform movement that won passage in 1883."
+  },
+  {
+   "from": "fquay",
+   "to": "fpenrose",
+   "type": "s",
+   "why": "Penrose inherited leadership of the Pennsylvania Republican machine when Quay died in 1904."
+  },
+  {
+   "from": "fhanna",
+   "to": "fcorp72",
+   "type": "s",
+   "why": "The corporate fund-raising Hanna pioneered was banned by the 1907 Tillman Act, which Nixon's 1972 donors then violated."
+  },
+  {
+   "from": "fpendleton",
+   "to": "fdaley",
+   "type": "t",
+   "why": "Civil-service rules shrank federal patronage, but city machines like Daley's kept tens of thousands of local patronage jobs."
+  },
+  {
+   "from": "fdaley",
+   "to": "fshakman",
+   "type": "s",
+   "why": "The Shakman suit targeted the Daley machine's political hiring and firing."
+  },
+  {
+   "from": "fshakman",
+   "to": "fsorich",
+   "type": "s",
+   "why": "Sorich was convicted for faking hiring processes to evade the Shakman decree."
+  },
+  {
+   "from": "fshakman",
+   "to": "frutan",
+   "type": "t",
+   "why": "Both lines of cases moved patronage hiring from politics to the First Amendment, one in Chicago, one in Illinois state government."
+  },
+  {
+   "from": "frutan",
+   "to": "fmargiotta",
+   "type": "t",
+   "why": "Rutan struck Republican patronage in Illinois while a Republican county machine in New York was being prosecuted for kickbacks."
+  },
+  {
+   "from": "fpendergast",
+   "to": "fhague",
+   "type": "t",
+   "why": "Pendergast and Hague ran contemporaneous Democratic city machines in the New Deal era."
+  },
+  {
+   "from": "fcorp72",
+   "to": "fsteinbrenner",
+   "type": "s",
+   "why": "Steinbrenner's plea came out of the same Watergate inquiry into illegal corporate gifts to CREEP."
+  },
+  {
+   "from": "fcorp72",
+   "to": "fmilkfund",
+   "type": "s",
+   "why": "The milk-fund case was part of the Watergate prosecutors' campaign-contributions investigations."
+  },
+  {
+   "from": "fkalmbach",
+   "to": "fcorp72",
+   "type": "s",
+   "why": "Kalmbach was a chief Nixon fund-raiser who solicited the money investigators later traced."
+  },
+  {
+   "from": "fvesco",
+   "to": "fcorp72",
+   "type": "t",
+   "why": "The Vesco cash gift was among the secret contributions to the Nixon finance committee probed in 1973–74."
+  },
+  {
+   "from": "fsteinbrenner",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Reagan's pardon of a convicted Nixon donor is an earlier instance of clemency for donors convicted of money crimes."
+  },
+  {
+   "from": "fkalmbach",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Kalmbach pleaded guilty to trading an ambassadorship for $100,000; the ballroom record shows large gifts from parties with business before the government, legality not adjudicated."
+  },
+  {
+   "from": "fmilkfund",
+   "to": "contractors",
+   "type": "t",
+   "why": "Both pair large political money with favorable federal decisions for the donor's industry."
+  },
+  {
+   "from": "fsoftmoney",
+   "to": "fmcconnell",
+   "type": "s",
+   "why": "The soft-money surge led to the 2002 ban that McConnell v. FEC upheld."
+  },
+  {
+   "from": "fhuang",
+   "to": "pjohnnychung",
+   "type": "s",
+   "why": "Huang and Chung were prosecuted in the same 1996 DNC fund-raising investigation."
+  },
+  {
+   "from": "ftrie",
+   "to": "pjohnnychung",
+   "type": "s",
+   "why": "Trie's plea came from the same Justice Department campaign-finance task force."
+  },
+  {
+   "from": "fcoffees",
+   "to": "pjohnnychung",
+   "type": "t",
+   "why": "The donor coffees and the foreign-money cases were examined together by the 1997 Senate inquiry."
+  },
+  {
+   "from": "frncnpf",
+   "to": "pjohnnychung",
+   "type": "t",
+   "why": "The same Senate inquiry found foreign-linked money reached the RNC as well as the DNC."
+  },
+  {
+   "from": "fhuang",
+   "to": "fsoftmoney",
+   "type": "s",
+   "why": "The 1996 foreign soft-money scandals were a central argument for the McCain-Feingold ban."
+  },
+  {
+   "from": "frncnpf",
+   "to": "fsoftmoney",
+   "type": "s",
+   "why": "The Hong Kong-backed loan was routed into the RNC's non-federal (soft money) accounts."
+  },
+  {
+   "from": "ffireman",
+   "to": "fsoftmoney",
+   "type": "t",
+   "why": "Conduit cases on the Republican side ran alongside the 1996 Democratic cases that drove reform."
+  },
+  {
+   "from": "fcoffees",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Both involve donor access to the White House itself; the coffees raised $27 million for the DNC, the ballroom about $330 million in gifts."
+  },
+  {
+   "from": "fcoffees",
+   "to": "memecoin",
+   "type": "t",
+   "why": "Both offered top givers or holders personal access to the sitting president."
+  },
+  {
+   "from": "fmcconnell",
+   "to": "fsuperpac24",
+   "type": "s",
+   "why": "Citizens United overruled part of McConnell in 2010, opening the way to unlimited super PAC spending."
+  },
+  {
+   "from": "fsuperpac24",
+   "to": "fmagainc",
+   "type": "t",
+   "why": "MAGA Inc. topped the 2024 super PAC rankings."
+  },
+  {
+   "from": "fmagainc",
+   "to": "contractors",
+   "type": "m",
+   "why": "A GEO Group subsidiary gave $4.4 million to MAGA Inc., per the existing register."
+  },
+  {
+   "from": "fmagainc",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "The register records $3.5 million to a Trump super PAC from the daughter of a banker Trump later pardoned."
+  },
+  {
+   "from": "fdarkmoney24",
+   "to": "fmarble",
+   "type": "t",
+   "why": "The Marble Freedom Trust is one of the largest conservative nondisclosing funds behind the dark-money surge."
+  },
+  {
+   "from": "fdarkmoney24",
+   "to": "fsixteen30",
+   "type": "t",
+   "why": "The Sixteen Thirty Fund is one of the largest liberal nondisclosing funds behind the dark-money surge."
+  },
+  {
+   "from": "fdarkmoney24",
+   "to": "fmajforward",
+   "type": "t",
+   "why": "Majority Forward is the Senate Democrats' dark-money affiliate counted in the trend."
+  },
+  {
+   "from": "fcrossroads",
+   "to": "fdarkmoney24",
+   "type": "t",
+   "why": "After the ruling closed one disclosure gap, dark money flowed increasingly to super PACs through nonprofits and shells."
+  },
+  {
+   "from": "fmajforward",
+   "to": "fsuperpac24",
+   "type": "m",
+   "why": "Majority Forward transferred more than $51 million to Senate Majority PAC in 2020 and over $81 million in 2021–2023."
+  },
+  {
+   "from": "fafp",
+   "to": "fdarkmoney24",
+   "type": "t",
+   "why": "The Koch network's 501(c)(4) and super PAC are among the largest Republican-aligned outside spenders."
+  },
+  {
+   "from": "factblue",
+   "to": "fsuperpac24",
+   "type": "t",
+   "why": "Small-dollar conduit money is disclosed itemized, in contrast to the super PAC and dark-money channels."
+  },
+  {
+   "from": "flobby24",
+   "to": "apple",
+   "type": "t",
+   "why": "Apple is among the top tech lobbying spenders and later won tariff exemptions after direct lobbying of the president."
+  },
+  {
+   "from": "flobby24",
+   "to": "nvidia",
+   "type": "t",
+   "why": "Chip-export decisions in the register followed heavy industry lobbying in a record lobbying year."
+  },
+  {
+   "from": "frevolving",
+   "to": "flobby24",
+   "type": "t",
+   "why": "Former members and staff supply much of the lobbying workforce behind the record totals."
+  },
+  {
+   "from": "pabramoff",
+   "to": "frevolving",
+   "type": "t",
+   "why": "The Abramoff case exposed staff-to-lobbyist pipelines and prompted the 2007 lobbying reform law."
+  },
+  {
+   "from": "fpodesta",
+   "to": "pmanafort",
+   "type": "s",
+   "why": "Manafort directed the Podesta Group's and Mercury's unregistered Ukraine lobbying that his own conviction covered."
+  },
+  {
+   "from": "fbroidy",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Broidy, a major Republican fund-raiser, was pardoned before sentencing, an earlier case of donor clemency."
+  },
+  {
+   "from": "fbroidy",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Broidy's pardon came in the same end-of-term clemency wave that included Russia-probe defendants."
+  },
+  {
+   "from": "fmichel",
+   "to": "fbroidy",
+   "type": "s",
+   "why": "Michel and Broidy were part of the same 1MDB back-channel lobbying effort for Jho Low."
+  },
+  {
+   "from": "fmenendez",
+   "to": "pmanafort",
+   "type": "t",
+   "why": "Foreign-agent cases reached both parties: a Republican campaign chairman for Ukraine work and a Democratic senator for Egypt."
+  },
+  {
+   "from": "fmenendez",
+   "to": "tahnoon",
+   "type": "t",
+   "why": "Both show foreign governments seeking influence through officials with authority over arms or technology decisions; Menendez's case was adjudicated, the UAE record was not."
+  },
+  {
+   "from": "fsouthern",
+   "to": "fshelby",
+   "type": "t",
+   "why": "The covered Southern jurisdictions released from preclearance in 2013 are the same ones at the center of the realignment."
+  },
+  {
+   "from": "fshelby",
+   "to": "elections",
+   "type": "t",
+   "why": "Post-Shelby, federal oversight of state voting rules runs through litigation, as in the 2025–2026 elections-order cases."
+  },
+  {
+   "from": "frucho",
+   "to": "elections",
+   "type": "t",
+   "why": "With federal courts out of partisan-gerrymandering review, election-rule fights moved to state courts and executive orders."
+  },
+  {
+   "from": "fshelby",
+   "to": "frucho",
+   "type": "t",
+   "why": "The two Roberts Court rulings together narrowed federal judicial oversight of how districts and voting rules are drawn."
+  },
+  {
+   "from": "fhanna",
+   "to": "fmagainc",
+   "type": "t",
+   "why": "Both mark the largest money operation of their era behind a Republican presidential candidate."
+  },
+  {
+   "from": "fcorp72",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Corporate money given directly to a president's campaign was a crime in 1972; corporate gifts to a White House project are now recorded as legal but disputed."
+  }
+ ]
 }

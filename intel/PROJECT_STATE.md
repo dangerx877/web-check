@@ -39,3 +39,14 @@ Then take the next task from `RESEARCH_QUEUE.json`, add items and links to the r
 - **Status unknown as of 2026-12-06:** Supreme Court action on the $83.3M Carroll petition, the Fourth Circuit's Comey–James ruling, Trump's decision on Epstein Transparency Act II, New York appeals.
 - **The map page still holds its own copy of the data.** Generating the page from the register is the next engineering step, so the two cannot drift.
 - **Scope.** The register covers one subject (Donald Trump's record through 2026-12-06). The wider directive (all of history, both parties, global corporations and institutions) is far beyond what one session can research to this evidence standard; it is queued as separate workstreams, not claimed as done.
+
+## Status 2026-12-10 (round 2 merged)
+- Register: 483 items, 559 links. All nine staging files merged (p, c, n, w, h, g, f, b).
+- Coverage gaps (shared web-search limit cut agents short), queued for the next round:
+  - 1776–1860: pardon and spending clauses, Amistad. hmexwar and hgardiner rely on unchecked facts (Ashmun vote, 1854 conviction).
+  - 1861–1932: Smoot-Hawley, Trading with the Enemy Act, Budget Act/GAO, Chinese Exclusion, Plessy.
+  - 1933–1960: Hoover's FBI, HUAC, Pendergast/Leche, Andrew May, J. Parnell Thomas.
+  - 1961–1980: Privacy Act, FOIA 1974, Presidential Records Act, Lance, Billy Carter, Civil Rights and Voting Rights Acts, Medicare.
+  - Party money: Thurmond 1994, Hatch Act, Allen v. Milligan, 2025 Texas/California maps.
+  - Industries: tech, private prisons, farm subsidies, AT&T breakup.
+- Agent lesson: parallel agents must not share helper scripts in the scratchpad (one overwrote another's add.py).

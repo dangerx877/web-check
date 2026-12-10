@@ -10,7 +10,7 @@
    "year": 1861,
    "president": "Abraham Lincoln",
    "party": "Republican",
-   "finding": "Lincoln authorized the Army to suspend habeas corpus along the Philadelphia–Washington line in April 1861. Maryland secessionist John Merryman was arrested by soldiers and held at Fort McHenry. Chief Justice Roger Taney, sitting as a circuit judge, ruled on May 28, 1861 that only Congress can suspend the writ. The administration did not comply; Merryman was released in July and never tried.",
+   "finding": "Lincoln authorized the Army to suspend habeas corpus along the Philadelphia\u2013Washington line in April 1861. Maryland secessionist John Merryman was arrested by soldiers and held at Fort McHenry. Chief Justice Roger Taney, sitting as a circuit judge, ruled on May 28, 1861 that only Congress can suspend the writ. The administration did not comply; Merryman was released in July and never tried.",
    "response": "Lincoln told Congress on July 4, 1861: 'are all the laws, but one, to go unexecuted, and the government itself go to pieces, lest that one be violated?'",
    "sources": [
     {
@@ -102,7 +102,7 @@
    "level": "business",
    "title": "Civil War procurement fraud by Union contractors",
    "grade": "dt",
-   "date": "1861–1863",
+   "date": "1861\u20131863",
    "year": 1861,
    "president": "Abraham Lincoln",
    "party": "None",
@@ -129,7 +129,7 @@
    "year": 1868,
    "president": "Andrew Johnson",
    "party": "Democratic",
-   "finding": "After Johnson fired War Secretary Edwin Stanton in apparent violation of the Tenure of Office Act, the House impeached him on February 24, 1868 (126–47). On May 16, 1868 the Senate voted 35–19 to convict, one vote short of two-thirds; after two more failed votes the trial was adjourned on May 26. Johnson, a Democrat elected on Lincoln's Union ticket, finished his term.",
+   "finding": "After Johnson fired War Secretary Edwin Stanton in apparent violation of the Tenure of Office Act, the House impeached him on February 24, 1868 (126\u201347). On May 16, 1868 the Senate voted 35\u201319 to convict, one vote short of two-thirds; after two more failed votes the trial was adjourned on May 26. Johnson, a Democrat elected on Lincoln's Union ticket, finished his term.",
    "response": "Johnson argued the Tenure of Office Act was unconstitutional; the Supreme Court later endorsed broad removal power in Myers v. United States (1926).",
    "sources": [
     {
@@ -167,7 +167,7 @@
    "level": "congress",
    "title": "14th Amendment: birthright citizenship, due process, equal protection",
    "grade": "lw",
-   "date": "1866–1868",
+   "date": "1866\u20131868",
    "year": 1868,
    "president": "Andrew Johnson",
    "party": "Both",
@@ -186,7 +186,7 @@
    "level": "congress",
    "title": "15th Amendment bars racial discrimination in voting",
    "grade": "lw",
-   "date": "1869–1870",
+   "date": "1869\u20131870",
    "year": 1870,
    "president": "Ulysses S. Grant",
    "party": "Both",
@@ -213,7 +213,7 @@
    "year": 1898,
    "president": "William McKinley",
    "party": "Both",
-   "finding": "The government denied re-entry to Wong Kim Ark, born in San Francisco to Chinese parents, under the Chinese Exclusion laws. The Supreme Court ruled 6–2 (169 U.S. 649) that he was a citizen by birth under the 14th Amendment, with narrow exceptions such as children of diplomats and hostile occupiers. It is the controlling precedent on birthright citizenship.",
+   "finding": "The government denied re-entry to Wong Kim Ark, born in San Francisco to Chinese parents, under the Chinese Exclusion laws. The Supreme Court ruled 6\u20132 (169 U.S. 649) that he was a citizen by birth under the 14th Amendment, with narrow exceptions such as children of diplomats and hostile occupiers. It is the controlling precedent on birthright citizenship.",
    "response": "Chief Justice Fuller, joined by Justice Harlan, dissented.",
    "sources": [
     {
@@ -232,11 +232,11 @@
    "level": "congress",
    "title": "Disputed 1876 election, Electoral Commission and Compromise of 1877",
    "grade": "dt",
-   "date": "1876–1877",
+   "date": "1876\u20131877",
    "year": 1877,
    "president": "Rutherford B. Hayes",
    "party": "Both",
-   "finding": "Tilden (D) led the popular vote and had 184 uncontested electoral votes; Hayes (R) needed all 20 disputed votes from Florida, Louisiana, South Carolina and Oregon. A 15-member Electoral Commission awarded every disputed vote to Hayes 8–7 on party lines, and Congress finished the count March 2, 1877. Hayes then withdrew federal troops guarding the Louisiana and South Carolina statehouses, ending Reconstruction.",
+   "finding": "Tilden (D) led the popular vote and had 184 uncontested electoral votes; Hayes (R) needed all 20 disputed votes from Florida, Louisiana, South Carolina and Oregon. A 15-member Electoral Commission awarded every disputed vote to Hayes 8\u20137 on party lines, and Congress finished the count March 2, 1877. Hayes then withdrew federal troops guarding the Louisiana and South Carolina statehouses, ending Reconstruction.",
    "response": "Historians dispute whether an explicit 'bargain' was struck (Woodward vs. Peskin).",
    "sources": [
     {
@@ -299,13 +299,13 @@
    "id": "gcreditmob",
    "area": "civilwar",
    "level": "congress",
-   "title": "Crédit Mobilier: railroad stock for members of Congress",
+   "title": "Cr\u00e9dit Mobilier: railroad stock for members of Congress",
    "grade": "g2",
-   "date": "1867–1873",
+   "date": "1867\u20131873",
    "year": 1872,
    "president": "Ulysses S. Grant",
    "party": "Both",
-   "finding": "Insiders of the Union Pacific created Crédit Mobilier to take construction contracts at inflated prices funded by federal subsidies. Rep. Oakes Ames (R-MA) placed shares with members of Congress at below-market prices. Exposed in 1872, it led to three investigations; the House censured Ames and Rep. James Brooks (D-NY) in 1873, and a Senate committee recommended expelling Sen. James Patterson (R-NH), which the Senate did not act on.",
+   "finding": "Insiders of the Union Pacific created Cr\u00e9dit Mobilier to take construction contracts at inflated prices funded by federal subsidies. Rep. Oakes Ames (R-MA) placed shares with members of Congress at below-market prices. Exposed in 1872, it led to three investigations; the House censured Ames and Rep. James Brooks (D-NY) in 1873, and a Senate committee recommended expelling Sen. James Patterson (R-NH), which the Senate did not act on.",
    "response": "Several members, including future president James Garfield, denied or minimized their stakes.",
    "sources": [
     {
@@ -324,7 +324,7 @@
    "level": "executive",
    "title": "Whiskey Ring: Treasury officials and distillers steal excise taxes",
    "grade": "g1",
-   "date": "1875–1876",
+   "date": "1875\u20131876",
    "year": 1875,
    "president": "Ulysses S. Grant",
    "party": "Republican",
@@ -393,7 +393,7 @@
    "year": 1876,
    "president": "Ulysses S. Grant",
    "party": "Republican",
-   "finding": "Belknap took payments tied to the Fort Sill trading post. He resigned minutes before the House voted unanimously on March 2, 1876 to impeach him. The Senate voted 37–29 that it could try a former official, then on August 1 voted majorities to convict on all five articles, short of two-thirds, so he was acquitted. He was not prosecuted.",
+   "finding": "Belknap took payments tied to the Fort Sill trading post. He resigned minutes before the House voted unanimously on March 2, 1876 to impeach him. The Senate voted 37\u201329 that it could try a former official, then on August 1 voted majorities to convict on all five articles, short of two-thirds, so he was acquitted. He was not prosecuted.",
    "response": "Many senators voting to acquit said the Senate lacked jurisdiction over a resigned officer.",
    "sources": [
     {
@@ -436,11 +436,11 @@
    "state": "NY",
    "title": "Boss Tweed and the Tammany Ring loot New York City",
    "grade": "g1",
-   "date": "1865–1873",
+   "date": "1865\u20131873",
    "year": 1873,
    "president": "Ulysses S. Grant",
    "party": "Democratic",
-   "finding": "William M. Tweed's Tammany Hall ring stole tens of millions from New York City through padded contracts. After New York Times exposés and Thomas Nast cartoons, Tweed's first trial hung; in November 1873 he was convicted on more than 200 counts and sentenced to 12 years. He escaped to Spain, was returned, and died in jail in 1878.",
+   "finding": "William M. Tweed's Tammany Hall ring stole tens of millions from New York City through padded contracts. After New York Times expos\u00e9s and Thomas Nast cartoons, Tweed's first trial hung; in November 1873 he was convicted on more than 200 counts and sentenced to 12 years. He escaped to Spain, was returned, and died in jail in 1878.",
    "response": "None found.",
    "sources": [
     {
@@ -459,7 +459,7 @@
    "level": "president",
    "title": "Garfield assassinated by a disappointed office-seeker",
    "grade": "dt",
-   "date": "July 2 – September 19, 1881",
+   "date": "July 2 \u2013 September 19, 1881",
    "year": 1881,
    "president": "James A. Garfield",
    "party": "Republican",
@@ -505,7 +505,7 @@
    "level": "executive",
    "title": "Star Route mail-contract frauds; officials acquitted",
    "grade": "g3",
-   "date": "1878–1883",
+   "date": "1878\u20131883",
    "year": 1882,
    "president": "Chester A. Arthur",
    "party": "Republican",
@@ -555,7 +555,7 @@
    "year": 1890,
    "president": "Benjamin Harrison",
    "party": "Both",
-   "finding": "Passed 51–1 in the Senate and 242–0 in the House, it outlawed contracts and conspiracies in restraint of trade and monopolization. It was little enforced until Theodore Roosevelt's trust-busting, and remains the core of U.S. antitrust law.",
+   "finding": "Passed 51\u20131 in the Senate and 242\u20130 in the House, it outlawed contracts and conspiracies in restraint of trade and monopolization. It was little enforced until Theodore Roosevelt's trust-busting, and remains the core of U.S. antitrust law.",
    "response": "None found.",
    "sources": [
     {
@@ -597,7 +597,7 @@
    "level": "president",
    "title": "Cleveland sends troops into Pullman Strike over governor's objection; In re Debs",
    "grade": "wn",
-   "date": "1894–1895",
+   "date": "1894\u20131895",
    "year": 1894,
    "president": "Grover Cleveland",
    "party": "Democratic",
@@ -647,7 +647,7 @@
    "level": "congress",
    "title": "Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits",
    "grade": "lw",
-   "date": "1910–1911",
+   "date": "1910\u20131911",
    "year": 1910,
    "president": "William Howard Taft",
    "party": "Both",
@@ -670,11 +670,11 @@
    "level": "congress",
    "title": "16th Amendment authorizes federal income tax",
    "grade": "lw",
-   "date": "1909–1913",
+   "date": "1909\u20131913",
    "year": 1913,
    "president": "Woodrow Wilson",
    "party": "Both",
-   "finding": "Passed by Congress in July 1909 and ratified February 3, 1913, it let Congress tax incomes without apportionment among states. Before it, tariffs and excises supplied most federal revenue; the Revenue Act of 1913 paired a 1–6% income tax with tariff cuts. In 1913 fewer than 1% of people paid.",
+   "finding": "Passed by Congress in July 1909 and ratified February 3, 1913, it let Congress tax incomes without apportionment among states. Before it, tariffs and excises supplied most federal revenue; the Revenue Act of 1913 paired a 1\u20136% income tax with tariff cuts. In 1913 fewer than 1% of people paid.",
    "response": "None found.",
    "sources": [
     {
@@ -693,7 +693,7 @@
    "level": "congress",
    "title": "17th Amendment: direct election of senators after legislatures were bought",
    "grade": "lw",
-   "date": "1912–1913",
+   "date": "1912\u20131913",
    "year": 1913,
    "president": "Woodrow Wilson",
    "party": "Both",
@@ -717,7 +717,7 @@
    "state": "IL",
    "title": "Senate voids William Lorimer's seat over legislative bribery",
    "grade": "g2",
-   "date": "1909–1912",
+   "date": "1909\u20131912",
    "year": 1912,
    "president": "William Howard Taft",
    "party": "Republican",
@@ -744,7 +744,7 @@
    "year": 1913,
    "president": "Woodrow Wilson",
    "party": "Both",
-   "finding": "Prompted by the Panic of 1907, Wilson signed the act creating 12 regional Reserve Banks and a presidentially appointed Board in Washington. The House passed it 298–60 and the Senate 43–25. Governors serve fixed terms, a structure meant to insulate monetary policy from politics.",
+   "finding": "Prompted by the Panic of 1907, Wilson signed the act creating 12 regional Reserve Banks and a presidentially appointed Board in Washington. The House passed it 298\u201360 and the Senate 43\u201325. Governors serve fixed terms, a structure meant to insulate monetary policy from politics.",
    "response": "None found.",
    "sources": [
     {
@@ -763,7 +763,7 @@
    "level": "congress",
    "title": "19th Amendment: women's suffrage",
    "grade": "ac",
-   "date": "1919–1920",
+   "date": "1919\u20131920",
    "year": 1920,
    "president": "Woodrow Wilson",
    "party": "Both",
@@ -786,11 +786,11 @@
    "level": "president",
    "title": "Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech",
    "grade": "dt",
-   "date": "1917–1921",
+   "date": "1917\u20131921",
    "year": 1918,
    "president": "Woodrow Wilson",
    "party": "Democratic",
-   "finding": "The Sedition Act of 1918 amended the Espionage Act to criminalize disloyal or abusive language about the government, flag or war effort. Roughly 2,000 people were prosecuted and about half convicted. The 1918 amendments were repealed in 1920–21; the Espionage Act remains law and is used in classified-information cases.",
+   "finding": "The Sedition Act of 1918 amended the Espionage Act to criminalize disloyal or abusive language about the government, flag or war effort. Roughly 2,000 people were prosecuted and about half convicted. The 1918 amendments were repealed in 1920\u201321; the Espionage Act remains law and is used in classified-information cases.",
    "response": "Wilson's administration called the laws necessary to protect the war effort; courts upheld them at the time.",
    "sources": [
     {
@@ -809,7 +809,7 @@
    "level": "executive",
    "title": "Eugene Debs imprisoned for antiwar speech; Harding commutes",
    "grade": "wn",
-   "date": "1918–1921",
+   "date": "1918\u20131921",
    "year": 1919,
    "president": "Woodrow Wilson",
    "party": "Democratic",
@@ -832,11 +832,11 @@
    "level": "executive",
    "title": "Palmer Raids: mass arrests and deportations of suspected radicals",
    "grade": "g2",
-   "date": "1919–1920",
+   "date": "1919\u20131920",
    "year": 1920,
    "president": "Woodrow Wilson",
    "party": "Democratic",
-   "finding": "Attorney General A. Mitchell Palmer's Justice Department, with J. Edgar Hoover organizing intelligence, arrested 3,000–10,000 people in 30+ cities on January 2, 1920, often without warrants. About 556 noncitizens were deported; Labor Department officials blocked most cases. In June 1920 federal judge George Anderson ordered detainees freed and condemned the department's methods.",
+   "finding": "Attorney General A. Mitchell Palmer's Justice Department, with J. Edgar Hoover organizing intelligence, arrested 3,000\u201310,000 people in 30+ cities on January 2, 1920, often without warrants. About 556 noncitizens were deported; Labor Department officials blocked most cases. In June 1920 federal judge George Anderson ordered detainees freed and condemned the department's methods.",
    "response": "Palmer defended the raids as protection against revolution; his predicted May 1, 1920 uprising never came. The FBI calls the raids 'certainly not a bright spot.'",
    "sources": [
     {
@@ -855,7 +855,7 @@
    "level": "executive",
    "title": "Teapot Dome: Interior Secretary Albert Fall convicted of bribery",
    "grade": "g1",
-   "date": "1921–1929",
+   "date": "1921\u20131929",
    "year": 1929,
    "president": "Warren G. Harding",
    "party": "Republican",
@@ -882,7 +882,7 @@
    "level": "business",
    "title": "Oilmen Doheny and Sinclair acquitted of bribery; Sinclair jailed for contempt",
    "grade": "g3",
-   "date": "1926–1929",
+   "date": "1926\u20131929",
    "year": 1927,
    "president": "Calvin Coolidge",
    "party": "None",
@@ -905,7 +905,7 @@
    "level": "executive",
    "title": "Veterans Bureau director Charles Forbes convicted of defrauding the government",
    "grade": "g1",
-   "date": "1921–1926",
+   "date": "1921\u20131926",
    "year": 1925,
    "president": "Warren G. Harding",
    "party": "Republican",
@@ -928,7 +928,7 @@
    "level": "executive",
    "title": "Ohio Gang: AG Harry Daugherty tried twice, hung juries; Alien Property Custodian Thomas Miller convicted",
    "grade": "g3",
-   "date": "1921–1927",
+   "date": "1921\u20131927",
    "year": 1927,
    "president": "Warren G. Harding",
    "party": "Republican",
@@ -1005,7 +1005,7 @@
    "year": 1926,
    "president": "Calvin Coolidge",
    "party": "Both",
-   "finding": "Wilson removed Portland postmaster Frank Myers without the Senate consent an 1876 law required. In a 6–3 opinion by Chief Justice (and former president) Taft, the Court held the removal power belongs to the president alone. Humphrey's Executor (1935) limited it for independent agencies; Seila Law (2020) read Myers broadly again.",
+   "finding": "Wilson removed Portland postmaster Frank Myers without the Senate consent an 1876 law required. In a 6\u20133 opinion by Chief Justice (and former president) Taft, the Court held the removal power belongs to the president alone. Humphrey's Executor (1935) limited it for independent agencies; Seila Law (2020) read Myers broadly again.",
    "response": "Justices Holmes, McReynolds and Brandeis dissented.",
    "sources": [
     {
@@ -1028,7 +1028,7 @@
    "year": 1932,
    "president": "Herbert Hoover",
    "party": "Republican",
-   "finding": "About 15,000–20,000 World War I veterans camped in Washington seeking early payment of bonuses due in 1945. After a police clash, Hoover ordered the Army to clear federal property. Troops under Gen. Douglas MacArthur used cavalry, tanks and tear gas and burned the Anacostia camp, crossing the river despite Hoover's order to halt. Two veterans had been killed by police earlier that day.",
+   "finding": "About 15,000\u201320,000 World War I veterans camped in Washington seeking early payment of bonuses due in 1945. After a police clash, Hoover ordered the Army to clear federal property. Troops under Gen. Douglas MacArthur used cavalry, tanks and tear gas and burned the Anacostia camp, crossing the river despite Hoover's order to halt. Two veterans had been killed by police earlier that day.",
    "response": "Hoover said the marchers included criminals and communists; Eisenhower, MacArthur's aide, advised against MacArthur leading the action.",
    "sources": [
     {
@@ -1256,7 +1256,7 @@
    "from": "gcomp1877",
    "to": "geca1887",
    "type": "s",
-   "why": "The 1876–77 deadlock over competing electors led Congress to pass the Electoral Count Act."
+   "why": "The 1876\u201377 deadlock over competing electors led Congress to pass the Electoral Count Act."
   },
   {
    "from": "geca1887",
@@ -1487,12 +1487,6 @@
    "why": "Both involve deportation of noncitizens for political views."
   },
   {
-   "from": "gpalmer",
-   "to": "aea",
-   "type": "t",
-   "why": "Both used wartime-era immigration powers for mass removals with limited process."
-  },
-  {
    "from": "gsedition",
    "to": "comey8647",
    "type": "t",
@@ -1526,7 +1520,7 @@
    "from": "ghomestead",
    "to": "gyellowstone",
    "type": "t",
-   "why": "Both Civil War–era laws set federal policy for western public lands."
+   "why": "Both Civil War\u2013era laws set federal policy for western public lands."
   }
  ]
 }
