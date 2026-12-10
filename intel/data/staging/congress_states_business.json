@@ -1,0 +1,271 @@
+{
+ "items": [
+  {
+   "id": "cbribery201",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Federal bribery and gratuity statute (18 U.S.C. 201)",
+   "grade": "lw",
+   "date": "1962",
+   "year": 1962,
+   "party": "Both",
+   "finding": "Section 201 makes it a crime for a federal official to seek or accept anything of value in exchange for being influenced in an 'official act' (bribery), and separately bars gifts given 'for or because of' an official act (illegal gratuity). In United States v. Sun-Diamond Growers (1999) the Supreme Court held the gratuity offense requires a link to a specific official act, not just the giver's wish to curry favor with an official.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "U.S. Code (House)",
+     "url": "https://uscode.house.gov/us/usc/t18/s201/"
+    },
+    {
+     "name": "DOJ Criminal Resource Manual 2041",
+     "url": "https://www.justice.gov/archives/jm/criminal-resource-manual-2041-bribery-public-officials"
+    },
+    {
+     "name": "OGE",
+     "url": "https://oge.gov/Web/oge.nsf/Resources/18+U.S.C.+§+201:+Bribery+of+public+officials+and+witnesses"
+    }
+   ]
+  },
+  {
+   "id": "chobbsact",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Hobbs Act extortion 'under color of official right'",
+   "grade": "lw",
+   "date": "1946; Evans v. US 1992",
+   "year": 1946,
+   "party": "Both",
+   "finding": "The 1946 Hobbs Act criminalizes extortion affecting commerce, including obtaining property 'under color of official right'. Prosecutors use it against state and local officials who take payments. In McCormick (1991) and Evans v. United States (1992) the Supreme Court held the government need not prove the official induced the payment, but must prove it was given in return for official acts (a quid pro quo); for campaign contributions the exchange must be explicit.",
+   "response": "Justice Thomas, joined by Rehnquist and Scalia, dissented in Evans, arguing it federalized ordinary state bribery.",
+   "sources": [
+    {
+     "name": "DOJ Criminal Resource Manual 2404",
+     "url": "https://www.justice.gov/archives/jm/criminal-resource-manual-2404-hobbs-act-under-color-official-right"
+    },
+    {
+     "name": "Cornell LII: Evans v. US",
+     "url": "https://www.law.cornell.edu/supremecourt/text/504/255"
+    }
+   ]
+  },
+  {
+   "id": "cmcnally",
+   "area": "modern",
+   "level": "courts",
+   "title": "McNally v. United States and the honest-services statute (18 U.S.C. 1346)",
+   "grade": "lw",
+   "date": "1987–1988",
+   "year": 1987,
+   "party": "Both",
+   "finding": "In McNally (1987) the Supreme Court held the mail-fraud statute protects only money and property, ending prosecutors' 'intangible right to honest services' theory used against corrupt officials. Congress responded in 1988 with 18 U.S.C. 1346, defining fraud to include schemes to deprive another of 'the intangible right of honest services'.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "DOJ Criminal Resource Manual 945",
+     "url": "https://www.justice.gov/archives/jm/criminal-resource-manual-945-mcnally-and-intangible-rights"
+    },
+    {
+     "name": "U.S. Reports 483 U.S. 350",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-483/pdf/USREPORTS-483-350.pdf"
+    },
+    {
+     "name": "CRS R45479",
+     "url": "https://sgp.fas.org/crs/misc/R45479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cskilling",
+   "area": "recent",
+   "level": "courts",
+   "title": "Skilling v. United States limits honest-services fraud to bribes and kickbacks",
+   "grade": "lw",
+   "date": "June 24, 2010",
+   "year": 2010,
+   "party": "Both",
+   "finding": "Arising from the Enron prosecution of CEO Jeffrey Skilling, the Court unanimously declined to strike 18 U.S.C. 1346 as vague but confined it to bribery and kickback schemes, excluding undisclosed self-dealing and conflicts of interest. Convictions of other executives and an Alaska legislator were vacated the same day; Skilling's sentence was later cut by about 10 years.",
+   "response": "Justice Scalia (with Thomas and Kennedy) would have held the statute unconstitutionally vague.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/cases/case-files/skilling-v-united-states-2/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-narrows-scope-of-honest-services-law"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supct/cert/08-1394"
+    }
+   ]
+  },
+  {
+   "id": "cmcdonnellv",
+   "area": "recent",
+   "level": "courts",
+   "title": "McDonnell v. United States narrows 'official act'",
+   "grade": "lw",
+   "date": "June 27, 2016",
+   "year": 2016,
+   "party": "Both",
+   "finding": "The Court unanimously vacated former Virginia Gov. Bob McDonnell's (R) corruption convictions, holding that setting up meetings, making calls or hosting events, without more, is not an 'official act' under the bribery, Hobbs Act and honest-services statutes. An official act must involve a formal exercise of government power on a specific question, or pressure or advice to another official to take one. Defendants including Menendez and William Jefferson later invoked the ruling.",
+   "response": "Chief Justice Roberts wrote that the case was not about 'tawdry tales of Ferraris, Rolexes, and ball gowns' but the bounds of federal law.",
+   "sources": [
+    {
+     "name": "Justia (opinion)",
+     "url": "https://supreme.justia.com/cases/federal/us/579/15-474"
+    },
+    {
+     "name": "Arnold & Porter",
+     "url": "https://www.arnoldporter.com/en/perspectives/publications/2016/06/mcdonnell-scotus"
+    }
+   ]
+  },
+  {
+   "id": "ckellyv",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Kelly v. United States (Bridgegate) reverses fraud convictions",
+   "grade": "lw",
+   "date": "May 7, 2020",
+   "year": 2020,
+   "party": "Both",
+   "finding": "The Court unanimously reversed the wire-fraud and federal-program-fraud convictions of Bridget Kelly and Bill Baroni, aides to N.J. Gov. Chris Christie (R), who closed George Washington Bridge lanes in 2013 to punish a mayor. Justice Kagan wrote that the scheme was an abuse of power but its object was not money or property, and that 'not every corrupt act by state or local officials is a federal crime.'",
+   "response": "Kelly and Baroni called the ruling vindication; the Court called the conduct 'deception, corruption, abuse of power'.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/unanimous-supreme-court-throws-out-bridgegate-convictions"
+    },
+    {
+     "name": "Oyez",
+     "url": "https://api.oyez.org/cases/2019/18-1059"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/cases/case-files/kelly-v-united-states"
+    }
+   ]
+  },
+  {
+   "id": "cpercoco",
+   "area": "biden",
+   "level": "courts",
+   "title": "Percoco and Ciminelli v. United States (Buffalo Billion cases)",
+   "grade": "lw",
+   "date": "May 11, 2023",
+   "year": 2023,
+   "party": "Both",
+   "finding": "In two New York cases tied to Gov. Andrew Cuomo's (D) circle, the Court unanimously reversed convictions. Ciminelli rejected the 'right to control' theory of wire fraud used in the Buffalo Billion bid-rigging case; Percoco held jury instructions too vague on when a private citizen (a former top Cuomo aide between government jobs) owes honest services to the public.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Arnold & Porter",
+     "url": "https://www.arnoldporter.com/en/perspectives/blogs/enforcement-edge/2023/05/ciminelli-and-percoco-federal-public-corruption"
+    },
+    {
+     "name": "Norton Rose Fulbright",
+     "url": "https://www.nortonrosefulbright.com/en/insights/publications/2023/05/scotus-further-narrows-the-scope-of-federal-public-corruption-charges"
+    }
+   ]
+  },
+  {
+   "id": "csnyder",
+   "area": "biden",
+   "level": "courts",
+   "title": "Snyder v. United States: §666 does not cover gratuities",
+   "grade": "lw",
+   "date": "June 26, 2024",
+   "year": 2024,
+   "party": "Both",
+   "finding": "By 6–3 the Court reversed the conviction of former Portage, Indiana mayor James Snyder, who took $13,000 from a truck company after it won city contracts. The majority held 18 U.S.C. 666, the main statute for state and local corruption, reaches only bribes agreed before the official act, not after-the-fact 'gratuities', leaving such payments to state law and ethics rules.",
+   "response": "Justice Jackson's dissent called the reading 'absurd and atextual' and said it would let officials take payments as long as they were promised later.",
+   "sources": [
+    {
+     "name": "Supreme Court opinion",
+     "url": "https://www.supremecourt.gov/opinions/23pdf/603us1r48_g3ci.pdf"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2024/06/supreme-court-limits-scope-of-anti-bribery-law"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/supreme-court-leaves-it-to-states-to-prosecute-corrupt-gratuities"
+    }
+   ]
+  },
+  {
+   "id": "cqpqtrend",
+   "area": "biden",
+   "level": "courts",
+   "title": "How the rulings raised the bar for proving a quid pro quo",
+   "grade": "lw",
+   "date": "1987–2024",
+   "year": 2024,
+   "party": "Both",
+   "finding": "Taken together, McNally, Skilling, McDonnell, Kelly, Percoco, Ciminelli and Snyder require prosecutors to prove an explicit or implicit agreement trading something of value for a specific, formal exercise of government power, agreed before the act. Undisclosed conflicts, access-for-money, after-the-fact rewards, and abuses of power that do not take money or property are generally outside federal criminal law; Citizens United adds that independent spending and access are not corruption. Gifts, donations and payments to officials therefore increasingly fall to disclosure rules, state law, ethics bodies and voters.",
+   "response": "Defense lawyers and some justices say the rulings prevent federal overreach into ordinary politics; prosecutors and reform groups say they make modern corruption hard to charge.",
+   "sources": [
+    {
+     "name": "Covington (McDonnell analysis)",
+     "url": "https://www.cov.com/-/media/files/corporate/publications/2016/06/the_supreme_court_redraws_the_lines_for_corruption_prosecutions.pdf"
+    },
+    {
+     "name": "Norton Rose Fulbright",
+     "url": "https://nortonrosefulbright.com/en/knowledge/publications/dab97f9c/scotus-continues-to-curtail-prosecutors"
+    },
+    {
+     "name": "CRS R45479",
+     "url": "https://sgp.fas.org/crs/misc/R45479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ctillman",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Tillman Act bans corporate contributions",
+   "grade": "lw",
+   "date": "January 26, 1907",
+   "year": 1907,
+   "party": "Both",
+   "finding": "The first federal campaign-finance law, sponsored by Sen. Ben Tillman (D-SC) and signed by Theodore Roosevelt (R), barred corporations and national banks from contributing money to federal campaigns, after revelations that insurers and corporations funded the 1904 campaigns. The direct-contribution ban survives today, including after Citizens United.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/tillman-act-of-1907-1907/"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/History_of_campaign_finance_reform"
+    }
+   ]
+  },
+  {
+   "id": "cfcpa1925",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Corrupt Practices Act of 1925",
+   "grade": "lw",
+   "date": "February 28, 1925",
+   "year": 1925,
+   "party": "Both",
+   "finding": "Passed after the Teapot Dome scandal, the act required quarterly disclosure of contributions and spending by multi-state party committees and set spending caps for congressional races. It created no enforcement agency and had weak penalties; it remained the main federal campaign law until FECA replaced it in 1971.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starter",
+     "url": "https://www.ebsco.com/research-starters/history/corrupt-practices-act-1925"
+    },
+    {
+     "name": "Senate.gov: 100 years since Teapot Dome",
+     "url": "https://www.senate.gov/artandhistory/senate-stories/one-hundred-years-since-teapot-dome.htm"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
