@@ -479,7 +479,632 @@
      "url": "https://www.archives.gov/milestone-documents/marshall-plan"
     }
    ]
+  },
+  {
+   "id": "nnato",
+   "area": "newdeal",
+   "level": "president",
+   "title": "North Atlantic Treaty creates NATO",
+   "grade": "ac",
+   "date": "1949",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "Truman signed the North Atlantic Treaty in Washington on April 4, 1949 with 11 other nations, committing members to treat an armed attack on one as an attack on all (Article 5). The Senate gave advice and consent on July 21, 1949, about 82-13, with Republican Sen. Arthur Vandenberg's backing, and the treaty took effect August 24, 1949. It was the first U.S. peacetime military alliance outside the Western Hemisphere.",
+   "response": "A minority of senators, led by Robert Taft (R-OH), opposed it as an open-ended commitment.",
+   "sources": [
+    {
+     "name": "Office of the Historian",
+     "url": "https://history.state.gov/milestones/1945-1952/nato"
+    },
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/162/statement-president-upon-ratification-north-atlantic-treaty"
+    },
+    {
+     "name": "Office of the Historian (treaty text)",
+     "url": "https://history.state.gov/historicaldocuments/frus1949v04/d144"
+    }
+   ]
+  },
+  {
+   "id": "nhighways",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Federal-Aid Highway Act creates the Interstate System",
+   "grade": "ac",
+   "date": "1956",
+   "year": 1956,
+   "president": "Dwight D. Eisenhower",
+   "party": "Both",
+   "finding": "Eisenhower signed the Federal-Aid Highway Act (National Interstate and Defense Highways Act) on June 29, 1956, authorizing a 41,000-mile Interstate network and creating the Highway Trust Fund financed by fuel taxes rather than the bonds the administration first proposed. It was the largest public works project in U.S. history at the time. Routes through cities displaced many mostly Black and low-income neighborhoods.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+    },
+    {
+     "name": "Federal Highway Administration",
+     "url": "https://www.fhwa.dot.gov/interstate-70th/history_eisenhower_interstate_system.cfm"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Federal_Highway_Act.htm"
+    }
+   ]
+  },
+  {
+   "id": "narmymcc",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Army-McCarthy hearings",
+   "grade": "g4",
+   "date": "1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "From April to June 1954 the Senate Permanent Subcommittee on Investigations held televised hearings on Army charges that Sen. Joseph McCarthy (R-WI) and aide Roy Cohn sought special treatment for drafted staffer G. David Schine, and McCarthy's countercharges that the Army was hiding communists. On June 9, Army counsel Joseph Welch asked McCarthy, 'Have you no sense of decency, sir?' after McCarthy attacked a young lawyer at Welch's firm. The subcommittee's report faulted Cohn and McCarthy's staff, and the hearings led directly to the censure motion.",
+   "response": "McCarthy said the Army was trying to stop his investigation of communists at Fort Monmouth.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/joseph-mccarthy-meets-his-match"
+    }
+   ]
+  },
+  {
+   "id": "nadams",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Chief of Staff Sherman Adams resigns over Goldfine gifts",
+   "grade": "g4",
+   "date": "1958",
+   "year": 1958,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "A House investigating subcommittee disclosed in June 1958 that Sherman Adams, Eisenhower's chief of staff, had accepted a vicuña coat, an oriental rug and about $2,000 in hotel bills from Boston textile manufacturer Bernard Goldfine, and had made inquiries for Goldfine at the FTC and SEC. Adams was never charged. Under pressure from Republican candidates before the midterms, RNC Chairman Meade Alcorn delivered the request and Adams resigned September 22, 1958.",
+   "response": "Adams admitted 'mistakes in judgment' but denied intending to influence regulators; Eisenhower said 'I need him.'",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Archives/1986/10/28/The-vicuna-coat-scandal/8506530859600/"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6885843/the-administration-exit-adams"
+    }
+   ]
+  },
+  {
+   "id": "ngoldfine",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Industrialist Bernard Goldfine held in contempt and convicted of tax evasion",
+   "grade": "g1",
+   "date": "1958–1961",
+   "year": 1958,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Boston textile manufacturer Bernard Goldfine, whose gifts to Sherman Adams prompted his resignation, was cited for contempt of Congress in 1958 for refusing to answer the House subcommittee's questions. He was later convicted of federal tax evasion, fined $110,000 and jailed.",
+   "response": "Goldfine said the gifts were tokens of friendship.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bernard_Goldfine"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Archives/1986/10/28/The-vicuna-coat-scandal/8506530859600/"
+    }
+   ]
+  },
+  {
+   "id": "nmcgrath",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Attorney General McGrath fires corruption investigator, then is fired",
+   "grade": "g4",
+   "date": "1952",
+   "year": 1952,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Amid the tax-bureau and influence scandals, Truman named Republican lawyer Newbold Morris in early 1952 as a special assistant to investigate federal corruption. Attorney General J. Howard McGrath resisted Morris's demand that officials disclose finances and fired him on April 3, 1952; Truman then dismissed McGrath the same day. Historians cite it as an early case of an attorney general removing an investigator examining his own department.",
+   "response": "McGrath said Morris's questionnaire was an improper intrusion.",
+   "sources": [
+    {
+     "name": "History News Network",
+     "url": "https://www.historynewsnetwork.org/article/how-do-you-fire-a-special-prosecutor-ask-harry-tru"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/node/133088"
+    }
+   ]
+  },
+  {
+   "id": "nludecke",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Ludecke v. Watkins upholds postwar Alien Enemies Act detention",
+   "grade": "wn",
+   "date": "1948",
+   "year": 1948,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In 1948 the Supreme Court, 5-4, upheld the continued detention and deportation of German national Kurt Ludecke under the Alien Enemies Act after fighting had ended, holding that a 'declared war' continued until the political branches ended it and that courts could not review the president's judgments. It was the last Supreme Court test of the Act before the 2025 cases.",
+   "response": "Justice Black's dissent said the law could not be used to deport people without a fair hearing after hostilities ceased.",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/alien-enemies-act-explained?facet=app&mode=light"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11269/LSB11269.2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nincarceration",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Executive Order 9066 and incarceration of Japanese Americans",
+   "grade": "dt",
+   "date": "1942–1946",
+   "year": 1942,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Roosevelt signed Executive Order 9066 on February 19, 1942, letting the military exclude people from designated zones; about 120,000 people of Japanese ancestry on the West Coast, roughly two-thirds U.S. citizens, were removed to camps. The earlier Alien Enemies Act arrests of Japanese immigrant leaders laid the groundwork. Congress apologized and paid $20,000 to each survivor under the Civil Liberties Act of 1988.",
+   "response": "The government cited military necessity; a 1983 federal commission found the policy was driven by 'race prejudice, war hysteria and a failure of political leadership.'",
+   "sources": [
+    {
+     "name": "Densho",
+     "url": "https://densho.org/catalyst/the-alien-enemies-act-paved-the-way-for-japanese-american-incarceration-lets-keep-it-in-the-past/"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/on-this-day-the-supreme-court-issues-the-korematsu-decision"
+    }
+   ]
+  },
+  {
+   "id": "nfaubus",
+   "area": "newdeal",
+   "level": "state",
+   "title": "Gov. Orval Faubus defies federal desegregation orders",
+   "grade": "g2",
+   "date": "1957–1959",
+   "year": 1957,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Arkansas Gov. Orval Faubus (D) ordered the state National Guard in September 1957 to block nine Black students from Little Rock Central High, defying federal court orders implementing Brown v. Board of Education; a federal judge enjoined him. In 1958 he closed Little Rock's high schools for a year rather than integrate, and the Supreme Court rejected the state's resistance in Cooper v. Aaron (1958).",
+   "response": "Faubus said he acted to prevent violence and protect state sovereignty.",
+   "sources": [
+    {
+     "name": "National Archives (DocsTeach)",
+     "url": "https://docsteach.org/document/diary-eisenhower-faubus/"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/news/little-rock-nine-brown-v-board-eisenhower-101-airborne"
+    }
+   ],
+   "state": "AR"
+  },
+  {
+   "id": "nunitedfruit",
+   "area": "newdeal",
+   "level": "business",
+   "title": "United Fruit Company lobbying for the Guatemala coup",
+   "grade": "g4",
+   "date": "1950–1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "The United Fruit Company, Guatemala's largest landowner, lost unused land under Árbenz's 1952 land reform and ran a lobbying and public-relations campaign in Washington portraying his government as communist. The company had long ties to the Dulles brothers' former law firm and to other administration officials, and it supported the CIA operation. Historians disagree on how far company interests versus Cold War anticommunism drove the decision.",
+   "response": "The company said it was defending its property against unlawful expropriation.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/history/united-fruit-company-instigates-coup-guatemala"
+    },
+    {
+     "name": "JSTOR Daily",
+     "url": "https://daily.jstor.org/a-private-coup-guatemala-1954"
+    }
+   ]
+  },
+  {
+   "id": "npsi",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Senate makes the Truman Committee permanent as the Permanent Subcommittee on Investigations",
+   "grade": "lw",
+   "date": "1948",
+   "year": 1948,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "In 1948 the Senate turned the wartime Truman Committee's oversight model into a standing body, the Permanent Subcommittee on Investigations, then under the Committee on Expenditures in the Executive Departments (later Governmental Affairs). The subcommittee later hosted the Army-McCarthy hearings and remains the Senate's main investigative panel on fraud and waste.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Senate Historical Office",
+     "url": "https://www.senate.gov/about/resources/pdf/truman-committee-full-citations.pdf"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/truman.htm"
+    }
+   ]
+  },
+  {
+   "id": "nhelvering",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Supreme Court upholds Social Security after court-packing fight",
+   "grade": "wn",
+   "date": "1937",
+   "year": 1937,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In May 1937, months after Roosevelt's court-packing proposal and after earlier rulings had struck down the NIRA and the first Agricultural Adjustment Act, the Court upheld the Social Security Act's old-age benefits and unemployment tax in Helvering v. Davis and Steward Machine Co. v. Davis. The rulings, along with NLRB v. Jones & Laughlin Steel upholding the Wagner Act, marked the Court's acceptance of broad federal economic regulation under the taxing, spending and commerce powers.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Social Security Administration",
+     "url": "https://www.ssa.gov/history/35actinx.html"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/history/timeline/fdrs-court-packing-plan"
+    }
+   ]
+  },
+  {
+   "id": "nirsreorg",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Truman reorganizes the tax bureau under civil service",
+   "grade": "ac",
+   "date": "1952",
+   "year": 1952,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Responding to the Bureau of Internal Revenue scandals, Truman announced on January 2, 1952 that the 64 politically appointed collector offices would be abolished and sent Reorganization Plan No. 1 of 1952 to Congress on January 14. The plan took effect in March 1952 after the Senate declined to block it, placing all bureau positions except the commissioner under civil service; the bureau was renamed the Internal Revenue Service in 1953.",
+   "response": "Some senators objected to losing patronage over collector appointments.",
+   "sources": [
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/11/special-message-congress-transmitting-reorganization-plan-1-1952-bureau"
+    },
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/59/letter-president-senate-urging-action-reorganization-bureau-internal"
+    }
+   ]
+  },
+  {
+   "id": "nfaraww2",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Justice Department prosecutes Axis propaganda agents under FARA",
+   "grade": "dt",
+   "date": "1942–1945",
+   "year": 1942,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "A 1942 amendment moved FARA enforcement from the State Department to the Justice Department, which created a Foreign Agents Registration Section in its War Division. During World War II the department brought 23 criminal FARA cases, mainly against agents of Axis propaganda operations. Prosecutions then became rare for decades.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/reports/R46435.html"
+    },
+    {
+     "name": "FARA unit history",
+     "url": "https://www.fara.us/fara-unit-history"
+    }
+   ]
+  },
+  {
+   "id": "nhatch1940",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Hatch Act extended to state and local employees",
+   "grade": "lw",
+   "date": "1940",
+   "year": 1940,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "A 1940 amendment extended the Hatch Act's limits on coercion and partisan activity to state and local government employees whose salaries are paid mainly with federal funds. The Supreme Court upheld the act's restrictions in United Public Workers v. Mitchell (1947). Congress loosened rules for most federal employees in 1993 and changed D.C. coverage and penalties in the Hatch Act Modernization Act of 2012; the president and vice president are exempt.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/hatch-act-1939"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Hatch-Act-United-States-1939"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "nalienww2",
+   "to": "aea",
+   "type": "s",
+   "why": "The 2025 CECOT removals invoked the same 1798 law last used in the WWII enemy-alien program, the first use since 1951."
+  },
+  {
+   "from": "nludecke",
+   "to": "aea",
+   "type": "s",
+   "why": "Ludecke is the main Supreme Court precedent on presidential discretion under the Act, cited by both sides in the 2025 litigation."
+  },
+  {
+   "from": "nalienww2",
+   "to": "nludecke",
+   "type": "s",
+   "why": "Truman's continued postwar detentions under the program produced the Ludecke challenge."
+  },
+  {
+   "from": "nalienww2",
+   "to": "nincarceration",
+   "type": "s",
+   "why": "Alien Enemies Act arrests of Japanese immigrant leaders in December 1941 preceded and set the pattern for mass removal under EO 9066."
+  },
+  {
+   "from": "nincarceration",
+   "to": "nkorematsu",
+   "type": "s",
+   "why": "Korematsu was prosecuted for defying the exclusion orders issued under EO 9066."
+  },
+  {
+   "from": "nkorematsu",
+   "to": "ptravelban",
+   "type": "s",
+   "why": "In Trump v. Hawaii the Court repudiated Korematsu while upholding the travel ban."
+  },
+  {
+   "from": "nkorematsu",
+   "to": "perdomo",
+   "type": "t",
+   "why": "Critics compared the 2025 ruling allowing appearance-based stops to wartime deference on ancestry-based measures; no direct legal link."
+  },
+  {
+   "from": "nincarceration",
+   "to": "citizens",
+   "type": "t",
+   "why": "Both involve detention of U.S. citizens in immigration or enemy-alien enforcement; two-thirds of those incarcerated in 1942 were citizens."
+  },
+  {
+   "from": "nfara",
+   "to": "cfara",
+   "type": "s",
+   "why": "The 1938 act is the statute described in the register's FARA entry."
+  },
+  {
+   "from": "nfara",
+   "to": "nfaraww2",
+   "type": "s",
+   "why": "The 1942 amendment moved enforcement to DOJ, producing the wartime prosecutions."
+  },
+  {
+   "from": "nfara",
+   "to": "pmanafort",
+   "type": "s",
+   "why": "Manafort pleaded guilty to conspiracy including unregistered foreign-agent work under the 1938 law."
+  },
+  {
+   "from": "nfara",
+   "to": "wlf",
+   "type": "t",
+   "why": "Foreign-influence disclosure questions in the UAE stake in World Liberty Financial fall in the area FARA was written to cover; no FARA charge."
+  },
+  {
+   "from": "nfara",
+   "to": "tahnoon",
+   "type": "t",
+   "why": "Foreign-government influence through payments is the concern FARA addresses; no FARA finding against the parties."
+  },
+  {
+   "from": "nhatch",
+   "to": "nhatch1940",
+   "type": "s",
+   "why": "The 1940 amendment extended the 1939 act to federally funded state and local workers."
+  },
+  {
+   "from": "nhatch",
+   "to": "elections",
+   "type": "t",
+   "why": "The Hatch Act is a principal limit on using federal employees in campaigns, relevant to disputes over executive involvement in elections."
+  },
+  {
+   "from": "ntrumancomm",
+   "to": "npsi",
+   "type": "s",
+   "why": "The Senate made the Truman Committee permanent as the Permanent Subcommittee on Investigations in 1948."
+  },
+  {
+   "from": "ntrumancomm",
+   "to": "contractors",
+   "type": "t",
+   "why": "The committee is the standard model for oversight of profiteering by government contractors, as with private detention firms today."
+  },
+  {
+   "from": "npsi",
+   "to": "narmymcc",
+   "type": "s",
+   "why": "The Army-McCarthy hearings were held by the Permanent Subcommittee on Investigations."
+  },
+  {
+   "from": "narmymcc",
+   "to": "nmccensure",
+   "type": "s",
+   "why": "The hearings led directly to Sen. Flanders's censure resolution."
+  },
+  {
+   "from": "nfivepct",
+   "to": "nbirscandal",
+   "type": "t",
+   "why": "Both were part of the 1949-1952 Truman-era influence and corruption scandals."
+  },
+  {
+   "from": "nbirscandal",
+   "to": "nconnelly",
+   "type": "s",
+   "why": "The tax-fixing investigations led to the convictions of Connelly and Caudle."
+  },
+  {
+   "from": "nbirscandal",
+   "to": "nirsreorg",
+   "type": "s",
+   "why": "The scandal prompted Reorganization Plan No. 1 of 1952 placing the bureau under civil service."
+  },
+  {
+   "from": "nbirscandal",
+   "to": "nmcgrath",
+   "type": "s",
+   "why": "Newbold Morris was appointed to investigate the scandals; McGrath fired him and was then fired."
+  },
+  {
+   "from": "nconnelly",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "Connelly and Caudle were pardoned by later presidents (Kennedy and Johnson), part of the clemency record."
+  },
+  {
+   "from": "nyoungstown",
+   "to": "tariffs",
+   "type": "s",
+   "why": "Jackson's Youngstown framework is the test courts applied in weighing emergency presidential power such as IEEPA tariffs."
+  },
+  {
+   "from": "nyoungstown",
+   "to": "guard",
+   "type": "s",
+   "why": "Courts reviewing domestic Guard deployments rely on Youngstown's limits on presidential action without congressional authorization."
+  },
+  {
+   "from": "nyoungstown",
+   "to": "impound",
+   "type": "s",
+   "why": "Youngstown's lowest-ebb category applies when a president acts against Congress's express will, as in withholding appropriated funds."
+  },
+  {
+   "from": "nyoungstown",
+   "to": "stakes",
+   "type": "t",
+   "why": "Truman's seizure of private steel mills is the leading precedent on government taking control of private companies."
+  },
+  {
+   "from": "nlittlerock",
+   "to": "guard",
+   "type": "s",
+   "why": "EO 10730 is the leading precedent for federalizing a state Guard over a governor's objection, cited in 2025 deployment litigation."
+  },
+  {
+   "from": "nlittlerock",
+   "to": "minneapolis",
+   "type": "t",
+   "why": "Both involve federal force deployed into a state; Little Rock enforced court orders, a contrast cited in later debates."
+  },
+  {
+   "from": "nfaubus",
+   "to": "nlittlerock",
+   "type": "s",
+   "why": "Faubus's use of the Guard to block integration prompted Eisenhower's order."
+  },
+  {
+   "from": "nadams",
+   "to": "ngoldfine",
+   "type": "s",
+   "why": "Goldfine's gifts to Adams triggered the House probe that led to Goldfine's contempt citation."
+  },
+  {
+   "from": "nadams",
+   "to": "apple",
+   "type": "t",
+   "why": "Gifts to officials from businesses with matters before the government; no finding of a deal in either case."
+  },
+  {
+   "from": "nmic",
+   "to": "contractors",
+   "type": "t",
+   "why": "Eisenhower's warning about contractor influence is the reference point for debates over private contractors' political spending."
+  },
+  {
+   "from": "niran53",
+   "to": "iran",
+   "type": "s",
+   "why": "The 1953 coup is widely cited as a root of U.S.-Iranian hostility that preceded later conflicts."
+  },
+  {
+   "from": "nguat54",
+   "to": "nunitedfruit",
+   "type": "a",
+   "why": "United Fruit lobbied for Árbenz's removal; historians dispute how far it drove the decision."
+  },
+  {
+   "from": "niran53",
+   "to": "nguat54",
+   "type": "s",
+   "why": "Success in Iran in 1953 encouraged the CIA and the Dulles brothers to use the same covert model in Guatemala in 1954."
+  },
+  {
+   "from": "ncourtpack",
+   "to": "nhelvering",
+   "type": "t",
+   "why": "The Court upheld Social Security and the Wagner Act within months of the court-packing proposal."
+  },
+  {
+   "from": "nsocsec",
+   "to": "nhelvering",
+   "type": "s",
+   "why": "The Court's 1937 rulings upheld the 1935 act."
+  },
+  {
+   "from": "ncourtpack",
+   "to": "n22nd",
+   "type": "t",
+   "why": "Both reacted to Roosevelt's accumulated power; opponents of FDR in Congress drove the term limit."
+  },
+  {
+   "from": "nmarshall",
+   "to": "usaid",
+   "type": "s",
+   "why": "The Marshall Plan established foreign aid as a permanent tool that later passed to USAID, which was dismantled in 2025."
+  },
+  {
+   "from": "nmarshall",
+   "to": "nnato",
+   "type": "t",
+   "why": "Both were Truman-era, bipartisan pillars of postwar policy toward Western Europe."
+  },
+  {
+   "from": "nnato",
+   "to": "greenland",
+   "type": "t",
+   "why": "Pressure on Denmark, a founding NATO member, over Greenland tests the alliance founded in 1949."
+  },
+  {
+   "from": "nkefauver",
+   "to": "npsi",
+   "type": "t",
+   "why": "Both are examples of Senate investigative committees using televised hearings."
+  },
+  {
+   "from": "ngibill",
+   "to": "nsocsec",
+   "type": "t",
+   "why": "Both built the New Deal-era federal benefits system."
+  }
+ ]
 }

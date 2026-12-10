@@ -334,13 +334,13 @@
    "id": "witt",
    "area": "watergate",
    "level": "executive",
-   "title": "ITT antitrust settlement and convention pledge; Kleindienst pleads guilty to misleading Senate",
-   "grade": "g1",
+   "title": "ITT antitrust settlement and Republican convention pledge",
+   "grade": "g4",
    "date": "1971–1974",
    "year": 1974,
    "president": "Richard Nixon",
    "party": "Republican",
-   "finding": "In 1972 columnist Jack Anderson published an ITT lobbyist's memo (Dita Beard) linking the Justice Department's 1971 settlement of antitrust suits against ITT to a pledge of up to $400,000 for the Republican convention. Richard Kleindienst, confirmed as attorney general despite the controversy, pleaded guilty in May 1974 to a misdemeanor for failing to testify accurately to the Senate about White House involvement. He received a suspended 30-day sentence and $100 fine.",
+   "finding": "In 1972 columnist Jack Anderson published a memo by ITT lobbyist Dita Beard linking the Justice Department's July 1971 settlement of antitrust suits against ITT to a pledge of up to $400,000 toward the Republican convention in San Diego. Senate hearings on Richard Kleindienst's nomination as attorney general examined the claim. White House involvement in the settlement was later documented, but no one was charged with bribery over the pledge.",
    "response": "Kleindienst and Mitchell denied any link between the settlement and the pledge; Beard said the memo was a forgery.",
    "sources": [
     {
@@ -358,12 +358,12 @@
    "area": "watergate",
    "level": "business",
    "title": "Dairy co-op contributions and the 1971 milk price support increase",
-   "grade": "g3",
+   "grade": "g4",
    "date": "1971–1975",
    "year": 1974,
    "president": "Richard Nixon",
    "party": "Republican",
-   "finding": "In March 1971 Nixon reversed his Agriculture Department and raised federal milk price supports, worth hundreds of millions a year to farmers, after meetings with dairy cooperative leaders who had pledged up to $2 million to his reelection. Associated Milk Producers Inc. pleaded guilty to illegal corporate contributions. Former Treasury Secretary John Connally was charged with taking $10,000 to influence the decision and was acquitted in 1975.",
+   "finding": "In March 1971 Nixon overrode his Agriculture Secretary and raised federal milk price supports, worth hundreds of millions of dollars a year to dairy farmers, after meetings with cooperative leaders who had pledged up to $2 million to his reelection; the co-ops gave hundreds of thousands, much of it through dummy committees. The Senate Watergate Committee and House Judiciary Committee examined the link but no impeachment article was based on it.",
    "response": "Nixon said the increase was based on congressional pressure and economics, not contributions; Connally denied taking money.",
    "sources": [
     {
@@ -430,13 +430,13 @@
    "id": "wbuckley",
    "area": "watergate",
    "level": "courts",
-   "title": "FECA 1971/1974 creates the FEC; Buckley v. Valeo strikes spending limits",
+   "title": "Buckley v. Valeo upholds contribution limits, strikes spending limits",
    "grade": "lw",
    "date": "1971–1976",
    "year": 1976,
    "president": "Gerald Ford",
    "party": "Both",
-   "finding": "The Federal Election Campaign Act of 1971 required disclosure of contributions; after Watergate's illegal corporate cash, the 1974 amendments set contribution and spending limits, public presidential financing, and created the Federal Election Commission. On January 30, 1976, the Supreme Court in Buckley v. Valeo upheld contribution limits and disclosure but struck down spending limits as violating the First Amendment, and found the FEC's appointment method unconstitutional. Congress fixed the FEC in 1976.",
+   "finding": "On January 30, 1976, the Supreme Court upheld the 1974 FECA amendments' contribution limits, disclosure rules and public presidential financing but struck down limits on candidate and independent spending as violating the First Amendment, treating money spent on campaigns as protected speech. It also held the FEC's original structure, with members appointed by Congress, violated the Appointments Clause. Congress reconstituted the FEC in 1976. Buckley remains the base of U.S. campaign finance law.",
    "response": "Challengers including Sen. James Buckley argued the law restricted political speech; supporters said limits prevented corruption.",
    "sources": [
     {
@@ -492,6 +492,401 @@
     {
      "name": "History, Art & Archives, House: Budget Act highlight",
      "url": "https://history.house.gov/HistoricalHighlight/Detail/36867?ret=True"
+    }
+   ]
+  },
+  {
+   "id": "wbreakin",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Watergate burglars and Nixon campaign aides Liddy and Hunt convicted",
+   "grade": "g1",
+   "date": "1972–1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Five men were arrested inside the Democratic National Committee offices at the Watergate on June 17, 1972. They and former White House aides G. Gordon Liddy and E. Howard Hunt, who had worked for Nixon's reelection committee and the White House 'Plumbers' unit, were convicted or pleaded guilty in January 1973. Burglar James McCord's letter to Judge Sirica alleging perjury and political pressure opened the cover-up investigation.",
+   "response": "The White House press secretary called the break-in a 'third-rate burglary' and denied White House involvement.",
+   "sources": [
+    {
+     "name": "Wikipedia: Watergate Seven",
+     "url": "https://en.wikipedia.org/wiki/Watergate_Seven"
+    },
+    {
+     "name": "Papers Past (1975): Watergate has put dozens in gaol",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19750224.2.134"
+    }
+   ]
+  },
+  {
+   "id": "wsenethics",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate creates its ethics committee after the Bobby Baker case",
+   "grade": "ac",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Prompted by the Bobby Baker investigation, the Senate in July 1964 created the Select Committee on Standards and Conduct, the forerunner of today's Select Committee on Ethics, which adopted the Senate's first written code of conduct in 1968. The committee later handled the Abscam case of Sen. Harrison Williams.",
+   "response": "Some senators had argued that the Rules Committee was sufficient; Sen. John Sherman Cooper pressed for a bipartisan ethics panel during the Baker inquiry.",
+   "sources": [
+    {
+     "name": "Senate Ethics Committee history",
+     "url": "https://www.ethics.senate.gov/public/index.cfm/history"
+    }
+   ]
+  },
+  {
+   "id": "wssci",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate and House create permanent intelligence oversight committees",
+   "grade": "lw",
+   "date": "1976–1977",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "Following the Church and Pike investigations, the Senate adopted Resolution 400 in May 1976 to create the Select Committee on Intelligence, and the House created the Permanent Select Committee on Intelligence in July 1977 (H.Res. 658). The committees authorize intelligence budgets and receive notice of covert actions, a structure that remains in place.",
+   "response": "Intelligence agencies initially worried about leaks; later DCIs accepted the committees as the regular oversight channel.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "CIA Studies in Intelligence: The Pike Committee investigations",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-winter-1998-1999/the-pike-committee-investigations-and-the-cia"
+    }
+   ]
+  },
+  {
+   "id": "wassassplots",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee finds CIA plotted to kill foreign leaders",
+   "grade": "g2",
+   "date": "1960–1975",
+   "year": 1975,
+   "president": "John F. Kennedy",
+   "party": "Both",
+   "finding": "The Church Committee's 1975 interim report found the CIA had plotted against Fidel Castro (including attempts using Mafia figures in the Kennedy era) and Patrice Lumumba, and was involved in events surrounding the deaths of other leaders, though it found no foreign leader was killed directly by the CIA in those plots. The plots spanned the Eisenhower, Kennedy and Johnson administrations. Ford then banned political assassination by executive order in 1976.",
+   "response": "Former officials disputed whether presidents had authorized the plots; the committee could not establish clear presidential authorization.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Britannica: Church Committee",
+     "url": "https://britannica.com/topic/Church-Committee"
+    }
+   ]
+  },
+  {
+   "id": "weiga",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Ethics in Government Act of 1978: independent counsel and financial disclosure",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by Carter in October 1978 in response to Watergate and the 'Saturday Night Massacre' firing of Special Prosecutor Archibald Cox, the act created court-appointed independent counsels removable only for good cause, required public financial disclosure by senior officials in all three branches, created the Office of Government Ethics, and restricted post-employment lobbying. The Supreme Court upheld the counsel provisions in Morrison v. Olson (1988); Congress let them lapse in 1999, but disclosure rules remain.",
+   "response": "Critics including later Justice Scalia argued an unaccountable prosecutor violated the separation of powers.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Morrison v. Olson",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/morrison-v-olson"
+    },
+    {
+     "name": "National Constitution Center: Morrison v. Olson",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/morrison-v-olson"
+    }
+   ]
+  },
+  {
+   "id": "wigact",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Inspector General Act of 1978 creates independent agency watchdogs",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by Carter in October 1978, the act created statutory inspectors general in 12 departments and agencies to audit and investigate fraud, waste and abuse, reporting to both agency heads and Congress. IGs are presidentially appointed and confirmed, and the president must give Congress notice and reasons before removing one (30 days under 2008 amendments). Reagan removed all IGs on taking office in 1981, the first test of the law.",
+   "response": "The Justice Department under Carter raised constitutional concerns about IGs reporting directly to Congress.",
+   "sources": [
+    {
+     "name": "Democracy Journal: Firing the inspectors general",
+     "url": "https://democracyjournal.org/magazine/specialissue/firing-the-inspectors-general"
+    },
+    {
+     "name": "Brookings: Watchdogs at large",
+     "url": "https://www.brookings.edu/articles/watchdogs-at-large"
+    }
+   ]
+  },
+  {
+   "id": "wfisa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Foreign Intelligence Surveillance Act of 1978 requires warrants for domestic national-security wiretaps",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Drawing on Church Committee findings of warrantless surveillance of Americans by the FBI and NSA, Congress passed FISA and Carter signed it in October 1978. It created the Foreign Intelligence Surveillance Court to approve electronic surveillance of foreign powers and their agents inside the United States and made FISA the exclusive means for such wiretaps. The law was later bypassed by the post-9/11 NSA program and expanded in 2008 (Section 702).",
+   "response": "Some officials argued it intruded on the president's inherent foreign-intelligence powers; Carter supported it.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "EBSCO: Wiretapping and the war on terrorism",
+     "url": "https://ebsco.com/research-starters/political-science/wiretapping-war-terrorism"
+    }
+   ]
+  },
+  {
+   "id": "wlockheed",
+   "area": "watergate",
+   "level": "business",
+   "title": "Lockheed admits paying foreign officials to win aircraft sales",
+   "grade": "g4",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "None",
+   "finding": "Senate (Church subcommittee) and SEC inquiries in 1975–76 found that Lockheed, which had received a $250 million federal loan guarantee in 1971, paid bribes to officials in Japan, the Netherlands, Italy and elsewhere; the company acknowledged making payments abroad. Japan's former Prime Minister Kakuei Tanaka was later convicted and the Dutch Prince Bernhard resigned his posts. No U.S. law then barred bribing foreign officials.",
+   "response": "Lockheed executives said the payments were customary and necessary to compete abroad; chairman Daniel Haughton and president Carl Kotchian resigned in 1976.",
+   "sources": [
+    {
+     "name": "SEC Historical Society: Three illicit payments",
+     "url": "https://sechistorical.org/museum/galleries/wwr/wwr04a-three-illicit.php"
+    },
+    {
+     "name": "EBSCO: Lockheed implicated in bribing foreign officials",
+     "url": "https://www.ebsco.com/research-starters/law/lockheed-implicated-bribing-foreign-officials"
+    }
+   ]
+  },
+  {
+   "id": "wfcpa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Foreign Corrupt Practices Act of 1977",
+   "grade": "lw",
+   "date": "1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "After SEC and Senate inquiries found hundreds of U.S. companies had made questionable foreign payments, led by Lockheed, Congress passed the FCPA and Carter signed it in December 1977. It was the first law by any country to criminalize bribing foreign officials and added books-and-records and internal-controls rules for public companies. In February 2025 an executive order paused new DOJ FCPA enforcement pending new guidelines.",
+   "response": "Business groups argued it disadvantaged U.S. firms abroad; Congress narrowed some provisions in 1988.",
+   "sources": [
+    {
+     "name": "SEC Historical Society: Three landmark laws",
+     "url": "https://sechistorical.org/museum/galleries/wwr/wwr04c-three-landmark.php"
+    },
+    {
+     "name": "DOJ: 1977 House report on FCPA",
+     "url": "https://www.justice.gov/criminal/fraud/fcpa/history/1977/houseprt-95-640.pdf"
+    },
+    {
+     "name": "Harvard Law corporate governance forum: FCPA pause",
+     "url": "https://corpgov.law.harvard.edu/2025/02/24/takeaways-from-the-pause-on-foreign-corrupt-practices-act-enforcement/"
+    }
+   ]
+  },
+  {
+   "id": "wabscam",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Abscam sting: a senator and six House members convicted of bribery",
+   "grade": "g1",
+   "date": "1978–1982",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "In an FBI sting revealed in February 1980, agents posing as representatives of a fictional Arab sheikh offered cash for official favors. Sen. Harrison Williams (D-NJ) and six House members (five Democrats and Republican Richard Kelly of Florida) were convicted in 1980–81. Rep. Michael Myers was expelled from the House in 1980, the first expulsion since 1861; Williams resigned in 1982 as the Senate prepared to expel him.",
+   "response": "Defendants argued entrapment; appeals courts upheld the convictions while criticizing some FBI tactics.",
+   "sources": [
+    {
+     "name": "Senate.gov: Harrison Williams expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/140HarrisonWilliams_expulsion.htm"
+    },
+    {
+     "name": "UPI (1981): The seven congressmen convicted",
+     "url": "https://www.upi.com/Archives/1981/05/02/The-seven-congressmen-convicted-of-political-corruption-in-the/5589357624000/"
+    },
+    {
+     "name": "ABA Journal: Abscam revealed",
+     "url": "https://www.abajournal.com/magazine/article/feb-2-1980-abscam-bribery-investigation-revealed"
+    }
+   ]
+  },
+  {
+   "id": "wfeca",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Federal Election Campaign Act 1971 and 1974 amendments create the FEC",
+   "grade": "lw",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "FECA, signed by Nixon in February 1972, required disclosure of federal campaign contributions and spending. After Watergate exposed secret corporate cash given to Nixon's reelection committee, Congress amended it in October 1974 (signed by Ford) to cap contributions and spending, create public financing of presidential campaigns, and establish the Federal Election Commission, which began operating in 1975 and ran the first publicly funded presidential election in 1976.",
+   "response": "Ford signed the 1974 amendments while voicing doubts about their constitutionality.",
+   "sources": [
+    {
+     "name": "FEC: Mission and history",
+     "url": "https://www.fec.gov/info/mission.shtml"
+    },
+    {
+     "name": "FEC historical timeline",
+     "url": "https://www.fec.gov/about/fec-historical-timeline/"
+    }
+   ]
+  },
+  {
+   "id": "wkleindienst",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Attorney General Kleindienst pleads guilty to misleading Senate on ITT",
+   "grade": "g1",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "At his 1972 confirmation hearings Richard Kleindienst testified he had faced no White House pressure on the ITT antitrust cases; tapes and records later showed Nixon had ordered the department to drop an appeal. Investigated by the Watergate special prosecutor, he pleaded guilty in May 1974 to a misdemeanor of refusing to answer questions accurately before a Senate committee, the first attorney general convicted of a crime. He received a 30-day suspended sentence and a $100 fine.",
+   "response": "Kleindienst said he had not intended to mislead and that the settlement was decided on the merits.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: ITT Affair",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/itt-affair"
+    },
+    {
+     "name": "Time: The ITT controversy revisited",
+     "url": "https://content.time.com/time/magazine/article/0,9171,907661,00.html"
+    }
+   ]
+  },
+  {
+   "id": "wconnally",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Former Treasury Secretary John Connally acquitted in milk fund bribery case",
+   "grade": "g3",
+   "date": "1974–1975",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Watergate prosecutors indicted John Connally, Nixon's Treasury secretary in 1971, on charges of accepting $10,000 from the Associated Milk Producers' lawyer Jake Jacobsen for urging the 1971 price support increase, plus perjury and conspiracy counts. Jacobsen testified against him. A jury acquitted Connally in April 1975 and the remaining counts were dropped.",
+   "response": "Connally denied taking any money, saying he declined Jacobsen's offer of contributions.",
+   "sources": [
+    {
+     "name": "Time: Big John Connally acquitted",
+     "url": "https://content.time.com/time/magazine/article/0,9171,917370,00.html"
+    },
+    {
+     "name": "Time: Big John indicted",
+     "url": "https://time.com/archive/6842472/investigations-big-john-indicted"
+    }
+   ]
+  },
+  {
+   "id": "wharlow",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Harlow v. Fitzgerald: presidential aides get only qualified immunity",
+   "grade": "lw",
+   "date": "1982",
+   "year": 1982,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Decided with Nixon v. Fitzgerald on June 24, 1982, Harlow v. Fitzgerald held that senior White House aides Bryce Harlow and Alexander Butterfield did not share the president's absolute immunity from civil damages. Officials are shielded only if their conduct does not violate clearly established law that a reasonable person would have known. The 'qualified immunity' standard it set governs suits against federal and state officials today.",
+   "response": "Critics across the spectrum argue the standard makes it too hard to sue officials who violate rights.",
+   "sources": [
+    {
+     "name": "Wikipedia: Harlow v. Fitzgerald",
+     "url": "https://en.wikipedia.org/wiki/Harlow_v._Fitzgerald"
+    },
+    {
+     "name": "Encyclopedia.com: Nixon v. Fitzgerald and Harlow v. Fitzgerald",
+     "url": "https://www.encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/nixon-v-fitzgerald-457-us-731-1982-harlow-v"
+    }
+   ]
+  },
+  {
+   "id": "w25th",
+   "area": "watergate",
+   "level": "congress",
+   "title": "25th Amendment first used: Ford appointed vice president after Agnew resigns",
+   "grade": "lw",
+   "date": "1967–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "The 25th Amendment, ratified in 1967 after Kennedy's assassination, lets the president fill a vice-presidential vacancy with confirmation by both houses. After Agnew resigned, Nixon nominated House Minority Leader Gerald Ford, confirmed in December 1973; Ford became president when Nixon resigned and then appointed Nelson Rockefeller, so for a time neither top officeholder had been elected to their office.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "EBSCO: Spiro T. Agnew resigns",
+     "url": "https://www.ebsco.com/research-starters/history/spiro-t-agnew-resigns-vice-presidency-disgrace"
+    },
+    {
+     "name": "Britannica Kids: Spiro Agnew",
+     "url": "https://kids.britannica.com/students/article/Spiro-Agnew/4048"
+    }
+   ]
+  },
+  {
+   "id": "wtonkinrepeal",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate repeals the Gulf of Tonkin Resolution",
+   "grade": "ac",
+   "date": "1970–1971",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "After the 1970 invasion of Cambodia, the Senate voted on June 24, 1970 to repeal the Gulf of Tonkin Resolution, and the repeal became law in January 1971. Congress followed with the Cooper-Church restrictions on ground forces in Cambodia and, in 1973, the War Powers Resolution and a cutoff of funding for combat in Indochina.",
+   "response": "The Nixon administration did not oppose repeal, arguing it relied on the president's commander-in-chief power rather than the resolution.",
+   "sources": [
+    {
+     "name": "Miller Center: The Tonkin Gulf Resolution",
+     "url": "https://millercenter.org/the-presidency/educational-resources/tonkin-gulf"
+    },
+    {
+     "name": "Britannica: Gulf of Tonkin Resolution",
+     "url": "https://www.britannica.com/event/Gulf-of-Tonkin-Resolution"
+    }
+   ]
+  },
+  {
+   "id": "wcleanwater",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Clean Water Act of 1972 enacted over Nixon's veto",
+   "grade": "ac",
+   "date": "1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Congress passed the Federal Water Pollution Control Act Amendments of 1972, authorizing billions of dollars in grants for municipal sewage treatment and setting national discharge permits, and overrode Nixon's October 1972 veto, which he based on cost. The act, administered by the EPA Nixon had created in 1970, is credited with major reductions in water pollution; Nixon's attempt to withhold its funds was rejected in Train v. City of New York.",
+   "response": "Nixon called the spending 'budget-wrecking' while endorsing the law's goals.",
+   "sources": [
+    {
+     "name": "Taxpayers for Common Sense: Train v. City of New York",
+     "url": "https://www.taxpayer.net/budget-appropriations-tax/train-v-city-of-new-york-a-landmark-case-in-budgetary-authority/"
+    },
+    {
+     "name": "Environmental Law Reporter: Train v. New York",
+     "url": "https://elr.info/litigation/train-v-new-york-city"
     }
    ]
   }

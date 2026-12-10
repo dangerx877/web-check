@@ -225,6 +225,480 @@
      "url": "https://americanheritage.com/attempts-impeach-john-tyler"
     }
    ]
+  },
+  {
+   "id": "hwhiskeypardon",
+   "area": "founding",
+   "level": "president",
+   "title": "Washington issues first pardons and amnesty to Whiskey rebels",
+   "grade": "lw",
+   "date": "1795",
+   "year": 1795,
+   "president": "George Washington",
+   "party": "None",
+   "finding": "After the 1794 Whiskey Rebellion against the federal excise, Washington issued a July 10, 1795 proclamation of amnesty for western Pennsylvania insurgents who pledged loyalty, and pardoned two men, John Mitchell and Philip Weigel, who had been sentenced to hang for treason. These were the first uses of the Article II power to grant reprieves and pardons, including a group amnesty, a form later presidents relied on.",
+   "response": "Washington cited 'moderation and tenderness'; Hamilton had favored a firmer line.",
+   "sources": [
+    {
+     "name": "American Presidency Project: pardon proclamation",
+     "url": "https://www.presidency.ucsb.edu/documents/proclamation-granting-pardon-certain-persons-formerly-engaged-violence-and-obstruction"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/history/first-presidential-pardon-pitted-hamilton-against-george-washington-180964659/"
+    }
+   ]
+  },
+  {
+   "id": "hbillofrights",
+   "area": "founding",
+   "level": "congress",
+   "title": "Bill of Rights ratified",
+   "grade": "ac",
+   "date": "1789–1791",
+   "year": 1791,
+   "president": "George Washington",
+   "party": "Both",
+   "finding": "Rep. James Madison introduced amendments in June 1789; Congress sent 12 to the states on September 25, 1789, and ten were ratified on December 15, 1791 as the Bill of Rights. One of the remaining two, on congressional pay, was ratified in 1992 as the 27th Amendment.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/bill-of-rights"
+    },
+    {
+     "name": "National Archives Center for Legislative Archives",
+     "url": "https://www.archives.gov/legislative/features/bor"
+    }
+   ]
+  },
+  {
+   "id": "hmarbury",
+   "area": "founding",
+   "level": "courts",
+   "title": "Marbury v. Madison establishes judicial review",
+   "grade": "lw",
+   "date": "1801–1803",
+   "year": 1803,
+   "president": "Thomas Jefferson",
+   "party": "Both",
+   "finding": "Outgoing President Adams commissioned William Marbury as a justice of the peace, but Jefferson's Secretary of State James Madison withheld the commission. On February 24, 1803, Chief Justice Marshall held Marbury was entitled to it but that the statute letting him sue directly in the Supreme Court was unconstitutional, the first time the Court struck down an act of Congress. The decision is the foundation for courts reviewing both statutes and executive action.",
+   "response": "Jefferson rejected the idea that the Court was the final arbiter of the Constitution.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/marbury-v-madison"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://fjc.gov/history/cases/cases-that-shaped-the-federal-courts/marbury-v-madison"
+    }
+   ]
+  },
+  {
+   "id": "halienenemies",
+   "area": "founding",
+   "level": "congress",
+   "title": "Alien Enemies Act of 1798, still in force",
+   "grade": "lw",
+   "date": "1798",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "A Federalist Congress passed four laws in 1798 ahead of a feared war with France, together called the Alien and Sedition Acts. Three expired or were repealed, but the Alien Enemies Act, which lets the President detain and deport nationals of a hostile nation during a declared war or invasion, remains law at 50 U.S.C. 21–24. It was used in the War of 1812 and both world wars before its 2025 invocation.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://archives.gov/milestone-documents/alien-and-sedition-acts"
+    },
+    {
+     "name": "History.com",
+     "url": "https://history.com/news/alien-enemies-act-sedition-adams-jefferson"
+    }
+   ]
+  },
+  {
+   "id": "hsedition",
+   "area": "founding",
+   "level": "executive",
+   "title": "Sedition Act prosecutions of opposition editors",
+   "grade": "g4",
+   "date": "1798–1801",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "The Sedition Act of 1798 made it a crime to publish false, scandalous or malicious writing against the government, Congress or the President. The only journalists prosecuted were editors of Democratic-Republican papers, and the prosecutions helped Federalists lose the 1800 election. The law expired in 1801 and was never reviewed by the Supreme Court; Virginia and Kentucky resolutions by Madison and Jefferson called it unconstitutional.",
+   "response": "Federalists defended it as necessary in a time of threatened war.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://archives.gov/milestone-documents/alien-and-sedition-acts"
+    },
+    {
+     "name": "National Archives: Treasures of Congress",
+     "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page5_text.html"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/a-look-back-sedition-free-speech-and-the-president"
+    }
+   ]
+  },
+  {
+   "id": "hlyon",
+   "area": "founding",
+   "level": "congress",
+   "title": "Rep. Matthew Lyon convicted under the Sedition Act",
+   "grade": "g1",
+   "date": "1798–1799",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Democratic-Republican",
+   "finding": "Vermont Rep. Matthew Lyon was the first person prosecuted under the Sedition Act, for writings criticizing President Adams. In October 1798 he was fined $1,000 and sentenced to four months in prison. Vermont voters re-elected him while he was jailed.",
+   "response": "Lyon argued the law was unconstitutional and that he meant no harm to the government.",
+   "sources": [
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/matthew-lyon/"
+    },
+    {
+     "name": "VTDigger",
+     "url": "https://vtdigger.org/2018/04/01/vermonts-seditious-congressman/"
+    }
+   ]
+  },
+  {
+   "id": "hinsurrection",
+   "area": "founding",
+   "level": "congress",
+   "title": "Insurrection Act of 1807",
+   "grade": "lw",
+   "date": "1807",
+   "year": 1807,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "Signed March 3, 1807, during the Burr affair, the act let the President use the regular Army and Navy, not only militia, to suppress insurrection and enforce federal law. It replaced the 1792 Calling Forth Act; Jefferson first invoked it in 1808 against Embargo Act violations near Lake Champlain. Today's version (10 U.S.C. 251–255) combines statutes from 1792 to 1871, has been invoked about 30 times, and does not define 'insurrection'.",
+   "response": "The Brennan Center and others have proposed narrowing the criteria.",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/insurrection-act-explained"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/.amp/news/insurrection-act-thomas-jefferson-aaron-burr"
+    }
+   ]
+  },
+  {
+   "id": "hburr",
+   "area": "founding",
+   "level": "executive",
+   "title": "Former Vice President Aaron Burr tried for treason, acquitted",
+   "grade": "g3",
+   "date": "1806–1807",
+   "year": 1807,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "Burr was charged with treason over a plan to raise a force in the West, possibly against Spanish territory. Presiding at the Richmond circuit court, Chief Justice Marshall required proof of an overt act witnessed by two people, and the jury acquitted on September 1, 1807; he was then acquitted on a misdemeanor count. Marshall also issued a subpoena to President Jefferson for documents, an early test of presidential amenability to court process.",
+   "response": "Jefferson had publicly declared Burr guilty before trial and criticized Marshall's rulings.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/sites/default/files/trials/Burr%20Teacher%20Handout.pdf"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-great-trial-that-tested-the-constitutions-treason-clause"
+    }
+   ]
+  },
+  {
+   "id": "hyazoo",
+   "area": "founding",
+   "level": "state",
+   "state": "GA",
+   "title": "Yazoo land fraud: Georgia legislators bribed",
+   "grade": "g4",
+   "date": "1795–1814",
+   "year": 1795,
+   "president": "George Washington",
+   "party": "None",
+   "finding": "In 1795 land companies bribed Georgia legislators to sell some 35 million acres, most of present-day Mississippi and Alabama, for $500,000. Voters ousted the legislature, and the next one repealed the sale in 1796. No criminal convictions followed; in 1814 Congress approved about $5 million to compensate claimants.",
+   "response": "Buyers argued later purchasers acted in good faith.",
+   "sources": [
+    {
+     "name": "New Georgia Encyclopedia",
+     "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/yazoo-land-fraud/"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Yazoo-land-fraud"
+    }
+   ]
+  },
+  {
+   "id": "hfletcher",
+   "area": "founding",
+   "level": "courts",
+   "title": "Fletcher v. Peck voids Georgia's repeal of Yazoo sale",
+   "grade": "lw",
+   "date": "1810",
+   "year": 1810,
+   "president": "James Madison",
+   "party": "Both",
+   "finding": "The Supreme Court held that Georgia's 1796 Rescinding Act violated the Contract Clause, so titles from the bribed sale stood for good-faith purchasers. It was the first time the Court struck down a state law as unconstitutional, and it made the Contract Clause a major protection for property and business.",
+   "response": "Critics said the ruling rewarded a fraud.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/fletcher-v-peck"
+    },
+    {
+     "name": "New Georgia Encyclopedia",
+     "url": "https://www.georgiaencyclopedia.org/articles/government-politics/fletcher-v-peck-1810/"
+    }
+   ]
+  },
+  {
+   "id": "himpound1803",
+   "area": "founding",
+   "level": "president",
+   "title": "Jefferson defers gunboat money, cited as first impoundment",
+   "grade": "lw",
+   "date": "1803–1804",
+   "year": 1803,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "Congress appropriated up to $50,000 for no more than 15 gunboats; in his 1803 message Jefferson reported the money unspent because of 'the favorable & peaceable turn of affairs' on the Mississippi. A year later he reported it was being spent on improved gunboats. Later presidents cited it as an impoundment precedent, though the statute gave him discretion and he kept Congress informed.",
+   "response": "Scholars and Congress's own annotation treat it as a short deferral authorized by the statute, not a claim of power to refuse spending.",
+   "sources": [
+    {
+     "name": "Cornell LII Constitution Annotated: Impounding Appropriated Funds",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-3/impounding-appropriated-funds"
+    },
+    {
+     "name": "Justia: Impoundment of Appropriated Funds",
+     "url": "https://law.justia.com/constitution/us/article-2/35-impoundment-of-appropriated-funds.html"
+    }
+   ]
+  },
+  {
+   "id": "hlouisiana",
+   "area": "founding",
+   "level": "president",
+   "title": "Louisiana Purchase",
+   "grade": "ac",
+   "date": "1803",
+   "year": 1803,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "Envoys sent to buy New Orleans for up to $10 million accepted Napoleon's offer of the whole Louisiana Territory for $15 million, roughly doubling the country's size. Jefferson doubted the Constitution allowed acquiring territory and drafted an amendment, but accepted his cabinet's view that the treaty power sufficed; the Senate approved the treaty on October 20, 1803.",
+   "response": "Federalists objected to the cost and the constitutional basis.",
+   "sources": [
+    {
+     "name": "Office of the Historian, State Department",
+     "url": "https://history.state.gov/milestones/1801-1829/louisiana-purchase"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-louisiana-purchase-treaty.htm"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-louisiana-purchase-jeffersons-constitutional-gamble/"
+    }
+   ]
+  },
+  {
+   "id": "hlewisclark",
+   "area": "founding",
+   "level": "president",
+   "title": "Lewis and Clark expedition funded by Congress",
+   "grade": "ac",
+   "date": "1803–1806",
+   "year": 1803,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "In a confidential message of January 18, 1803, Jefferson asked Congress for $2,500 to explore to the Pacific, to be labeled as extending external commerce; Congress approved it. The Corps of Discovery reached the Pacific and returned in 1806, mapping the region; final costs ran to roughly $38,000 or more.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives: Jefferson's Secret Message",
+     "url": "https://www.archives.gov/milestone-documents/jeffersons-secret-message-to-congress"
+    },
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/lecl/learn/historyculture/little-known-facts-4.htm"
+    }
+   ]
+  },
+  {
+   "id": "herie",
+   "area": "founding",
+   "level": "state",
+   "state": "NY",
+   "title": "Erie Canal built with state borrowing",
+   "grade": "ac",
+   "date": "1817–1825",
+   "year": 1825,
+   "president": "James Monroe",
+   "party": "None",
+   "finding": "After federal funding failed, Gov. DeWitt Clinton persuaded the New York legislature in 1817 to authorize $7 million in loans to build a canal from Lake Erie to the Hudson. It opened October 26, 1825, at a cost of about $7.1 million, and tolls repaid the debt within about nine years while cutting freight costs to the interior.",
+   "response": "Critics derided it as 'Clinton's Ditch.'",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Erie-Canal"
+    },
+    {
+     "name": "NY State Canal Corporation",
+     "url": "https://www.canals.ny.gov/About/History"
+    }
+   ]
+  },
+  {
+   "id": "hmcculloch",
+   "area": "founding",
+   "level": "courts",
+   "title": "McCulloch v. Maryland upholds national bank, implied powers",
+   "grade": "lw",
+   "date": "1819",
+   "year": 1819,
+   "president": "James Monroe",
+   "party": "Both",
+   "finding": "Congress chartered the Second Bank of the United States in 1816, and Maryland taxed its Baltimore branch. On March 6, 1819, a unanimous Court under Marshall held the bank valid under the Necessary and Proper Clause and barred states from taxing federal instruments ('the power to tax is the power to destroy'). It remains the leading reading of implied congressional power.",
+   "response": "States' rights advocates argued 'necessary' meant absolutely necessary.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/mcculloch-v-maryland"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-1/necessary-and-proper-clause-early-doctrine-and-mcculloch-v-maryland"
+    }
+   ]
+  },
+  {
+   "id": "hcorruptbargain",
+   "area": "founding",
+   "level": "president",
+   "title": "'Corrupt bargain' charge over 1824 election",
+   "grade": "g5",
+   "date": "1824–1825",
+   "year": 1825,
+   "president": "John Quincy Adams",
+   "party": "Democratic-Republican",
+   "finding": "Andrew Jackson won the most popular and electoral votes in 1824 but no majority, and the House chose John Quincy Adams with Speaker Henry Clay's support. Adams then named Clay secretary of state, and Jackson's supporters charged a 'corrupt bargain.' No investigation substantiated a deal, but the charge drove Jackson's 1828 win.",
+   "response": "Adams and Clay denied any agreement for the rest of their lives.",
+   "sources": [
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/36835"
+    },
+    {
+     "name": "National Archives Prologue blog",
+     "url": "https://prologue.blogs.archives.gov/2020/10/22/the-1824-presidential-election-and-the-corrupt-bargain"
+    },
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/70406"
+    }
+   ]
+  },
+  {
+   "id": "hfirstparties",
+   "area": "founding",
+   "level": "congress",
+   "title": "First parties form: Federalists and Democratic-Republicans",
+   "grade": "lw",
+   "date": "1792–1801",
+   "year": 1792,
+   "president": "George Washington",
+   "party": "Both",
+   "finding": "Disputes over Treasury Secretary Hamilton's program, assumption of state debts, a tariff and a national bank, split Washington's government. Jefferson and Madison organized an opposition network that emerged in 1792–93 as the Democratic-Republican Party, while Hamilton's supporters became the Federalists. The 1800 election produced the first transfer of power between parties; the Federalists never again held national power.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "NEH EDSITEment",
+     "url": "https://edsitement.neh.gov/curricula/first-american-party-system-events-issues-and-positions"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://www.battlefields.org/learn/articles/rise-political-parties"
+    }
+   ]
+  },
+  {
+   "id": "hdemparty",
+   "area": "founding",
+   "level": "congress",
+   "title": "Democratic Party organized around Jackson",
+   "grade": "lw",
+   "date": "1828–1832",
+   "year": 1828,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "Sen. Martin Van Buren assembled state organizations descended from the Jeffersonian Republicans into a new party to elect Andrew Jackson, who defeated Adams in 1828. The party held its first national convention in 1832. Its usual founding date of 1828 makes it the oldest active U.S. party.",
+   "response": "Some reference works date the party to about 1830–1832.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Democratic-Party"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/topics/us-politics/democratic-party"
+    }
+   ]
+  },
+  {
+   "id": "hspoils",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Spoils system: Jackson's 'rotation in office'",
+   "grade": "g4",
+   "date": "1829–1837",
+   "year": 1829,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "Jackson replaced many federal officeholders with partisan supporters, including newspaper editors, calling it 'rotation in office' to fight entrenched corruption. Sen. William Marcy's 1832 defense, 'to the victor belong the spoils,' named the practice. Patronage predated Jackson, and abuses under all parties led to the 1883 Pendleton civil service law.",
+   "response": "Jackson argued no one has an intrinsic right to office and that rotation curbs arrogance and corruption.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/spoils-system"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/history/united-states-and-canada/us-history/spoils-system"
+    }
+   ]
+  },
+  {
+   "id": "hswartwout",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "New York customs collector Swartwout's $1.2 million shortfall",
+   "grade": "g4",
+   "date": "1829–1838",
+   "year": 1838,
+   "president": "Martin Van Buren",
+   "party": "Democratic",
+   "finding": "Samuel Swartwout, a Jackson appointee and Collector of the Port of New York from 1829 to 1838, left accounts about $1.22 million short, then the largest such loss of federal funds. He fled to Europe; the money was never recovered, and he returned after assurances he would not be prosecuted, forfeiting some property. His successor, Jesse Hoyt, was also removed amid embezzlement accusations.",
+   "response": "Later investigation attributed much of the shortfall to a subordinate.",
+   "sources": [
+    {
+     "name": "U.S. Customs and Border Protection",
+     "url": "https://cbp.gov/about/history/did-you-know/samuel-swartwout"
+    },
+    {
+     "name": "Papers of Abraham Lincoln",
+     "url": "https://papersofabrahamlincoln.org/persons/SW46554"
+    }
+   ]
   }
  ],
  "links": []

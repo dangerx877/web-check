@@ -237,6 +237,317 @@
      "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm"
     }
    ]
+  },
+  {
+   "id": "bhepburn",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Elkins and Hepburn Acts let regulators set railroad rates",
+   "grade": "lw",
+   "date": "1903–1910",
+   "year": 1906,
+   "president": "Theodore Roosevelt",
+   "party": "Both",
+   "finding": "The Elkins Act of 1903 outlawed the secret railroad rebates that had favored large shippers such as Standard Oil, and the Hepburn Act of 1906, pushed by Roosevelt, gave the ICC power to set maximum rates; the Mann-Elkins Act of 1910 strengthened it further. These laws turned the 1887 commission into a working rate regulator.",
+   "response": "Railroads opposed federal rate-setting power.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/interstate-commerce-act"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Interstate_Commerce_Act_of_1887"
+    }
+   ]
+  },
+  {
+   "id": "bstaggers",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Staggers Rail Act deregulates railroads; ICC abolished 1995",
+   "grade": "lw",
+   "date": "1980–1995",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "After years of railroad bankruptcies and losses, the Staggers Rail Act of 1980, signed by Carter, largely deregulated railroad rates, ending most of the regime begun in 1887. The ICC Termination Act of 1995 abolished the commission and moved its remaining powers to other agencies.",
+   "response": "Supporters credit deregulation with restoring railroad profitability; shipper groups say it left captive shippers facing high rates.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Interstate_Commerce_Act_of_1887"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-commerce/"
+    }
+   ]
+  },
+  {
+   "id": "bpecora",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Pecora investigation exposes Wall Street practices",
+   "grade": "ac",
+   "date": "1932–1934",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Begun by Senate Banking chairman Peter Norbeck (R-SD) in 1932 and driven in 1933 by counsel Ferdinand Pecora, the inquiry exposed bank securities affiliates selling bad bonds, insider loans and tax avoidance at National City Bank and J.P. Morgan & Co. Its findings produced the Banking Act of 1933, the Securities Act of 1933 and the Securities Exchange Act of 1934.",
+   "response": "Bankers called the hearings a publicity spectacle; J.P. Morgan Jr. maintained his firm had acted lawfully.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/pecora.htm"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/files/legislative/resources/education/pecora/handout.pdf"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/history/the-man-who-busted-the-banksters-932416/"
+    }
+   ]
+  },
+  {
+   "id": "bmitchell",
+   "area": "newdeal",
+   "level": "business",
+   "title": "National City Bank chief Charles Mitchell resigns; acquitted of tax evasion",
+   "grade": "g3",
+   "date": "1933",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "As the Pecora inquiry's first major witness in February 1933, National City Bank chairman Charles E. Mitchell admitted selling bank stock to a family member at a loss in 1929 to avoid income tax, and acknowledged large bonuses and bad loans. He resigned within days, was indicted for tax evasion, and was acquitted by a jury in 1933; the government later recovered taxes from him in civil proceedings.",
+   "response": "Mitchell maintained the transactions were legal.",
+   "sources": [
+    {
+     "name": "Senate.gov (Pecora subpoena)",
+     "url": "https://www.senate.gov/about/images/documents/SubpoenaPecoraMitchell1933.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.com/wiki/Charles_E._Mitchell"
+    }
+   ]
+  },
+  {
+   "id": "bglass",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Banking Act of 1933 (Glass-Steagall) separates commercial and investment banking",
+   "grade": "lw",
+   "date": "1933",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Sponsored by Sen. Carter Glass and Rep. Henry Steagall and signed by Roosevelt on June 16, 1933, the law separated commercial banking from investment banking. Its separation provisions were eroded by regulators in the 1980s and 1990s, and the affiliation bans were repealed by the Gramm-Leach-Bliley Act of 1999.",
+   "response": "Banks later argued the separation made U.S. banks less competitive; defenders say it limited conflicts of interest for decades.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/glass-steagall-act"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/wex/banking_act_of_1933_(glass-steagall)"
+    }
+   ]
+  },
+  {
+   "id": "bfdic",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Federal deposit insurance created (FDIC)",
+   "grade": "ac",
+   "date": "1933–1934",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "The 1933 Banking Act created the Federal Deposit Insurance Corporation, insuring deposits up to $2,500 per account from January 1934 after thousands of bank failures; Steagall made deposit insurance his condition for supporting Glass's bill. Coverage now stands at $250,000 after Dodd-Frank.",
+   "response": "Many large banks opposed deposit insurance as subsidizing weak banks.",
+   "sources": [
+    {
+     "name": "FDIC",
+     "url": "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html"
+    },
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/glass-steagall-act"
+    }
+   ]
+  },
+  {
+   "id": "bltcm",
+   "area": "modern",
+   "level": "business",
+   "title": "New York Fed brokers $3.6B private rescue of hedge fund LTCM",
+   "grade": "dt",
+   "date": "1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "In September 1998 the Federal Reserve Bank of New York convened about 14 banks and brokerages, which invested $3.6 billion in Long-Term Capital Management and took 90% ownership to avert a disorderly liquidation. No public money was lent, but the Fed's role set a precedent for intervening to save a non-bank deemed systemically important.",
+   "response": "Fed officials testified that LTCM's failure posed systemic risk; critics said it expanded moral hazard.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL30232/RL30232.3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "baig",
+   "area": "recent",
+   "level": "business",
+   "title": "Federal Reserve rescues AIG for 79.9% stake",
+   "grade": "dt",
+   "date": "2008–2012",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "On September 16, 2008, the Fed, with Treasury support, used its Section 13(3) emergency power to lend AIG up to $85 billion in exchange for a 79.9% equity interest and replaced its CEO; the deal was later restructured with Treasury capital. AIG repaid the New York Fed's credit facility in January 2011, and the Maiden Lane vehicles sold their last securities in 2012.",
+   "response": "Officials said AIG's failure would have spread losses across the financial system; critics faulted full-value payouts to its bank counterparties.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/press/other/20080916a.htm"
+    },
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/regreform/reform-aig.htm"
+    },
+    {
+     "name": "New York Fed",
+     "url": "https://www.newyorkfed.org/aboutthefed/aig"
+    }
+   ]
+  },
+  {
+   "id": "bdoddfrank",
+   "area": "recent",
+   "level": "congress",
+   "title": "Dodd-Frank Act after the 2008 crisis",
+   "grade": "lw",
+   "date": "2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Enacted July 21, 2010 largely on party lines, Dodd-Frank created the Consumer Financial Protection Bureau, the Volcker Rule restricting banks' proprietary trading (section 619), stress testing and enhanced rules for large banks. Parts were rolled back in 2018.",
+   "response": "Republicans and industry argued it burdened smaller banks; supporters said it would end taxpayer bailouts.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/backgrounders/what-dodd-frank-act?ref=blog.boomfi.xyz"
+    },
+    {
+     "name": "Georgetown Financial Policy",
+     "url": "https://finpolicy.georgetown.edu/articles/an-overview-of-the-dodd-frank-act-and-its-evolution/"
+    }
+   ]
+  },
+  {
+   "id": "bjpm13",
+   "area": "recent",
+   "level": "business",
+   "title": "JPMorgan pays record $13B over mortgage securities",
+   "grade": "g4",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "In November 2013 JPMorgan agreed to a $13 billion civil settlement with DOJ and state partners over mortgage-backed securities sold by JPMorgan, Bear Stearns and Washington Mutual before 2009, including a $2 billion FIRREA penalty and $4 billion in consumer relief. In a statement of facts it acknowledged telling investors loans met underwriting guidelines when employees knew many did not. DOJ said the deal did not bar criminal charges.",
+   "response": "CEO Jamie Dimon said the firm was 'pleased to have concluded this extensive agreement'; the bank did not admit violating the law.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/2013/November/13-ag-1237.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2013/11/22/246736471/jpmorgan-says-it-broke-no-law-so-why-pay-the-13-billion"
+    }
+   ]
+  },
+  {
+   "id": "bhsbc",
+   "area": "recent",
+   "level": "business",
+   "title": "HSBC deferred prosecution over cartel money laundering",
+   "grade": "g3",
+   "date": "2012–2017",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "HSBC admitted Bank Secrecy Act and sanctions violations, including letting at least $881 million in drug-cartel proceeds move through the U.S. financial system, and paid $1.9 billion ($1.256 billion forfeiture plus $665 million civil penalties) under a December 2012 deferred prosecution agreement. No individuals were charged, and prosecutors later moved to dismiss the charges after the agreement ended. Concern that a conviction could cost HSBC its U.S. charter fueled the 'too big to jail' critique.",
+   "response": "DOJ called it the largest Bank Secrecy Act penalty to date and said all corporate citizens, 'no matter how large,' must be held accountable.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/2012/December/12-crm-1478.html"
+    },
+    {
+     "name": "CNN Money",
+     "url": "https://money.cnn.com/2012/12/12/news/companies/hsbc-money-laundering"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/transcripts/167000597"
+    }
+   ]
+  },
+  {
+   "id": "bwells",
+   "area": "trump1",
+   "level": "business",
+   "title": "Wells Fargo pays $3B over millions of fake accounts",
+   "grade": "g4",
+   "date": "2002–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "From 2002 to 2016 Wells Fargo employees under sales pressure opened millions of unauthorized accounts, forged signatures and created PINs. In February 2020 the bank paid $3 billion to resolve criminal and civil investigations, admitting the facts under a three-year deferred prosecution agreement and a FIRREA civil claim, including $500 million to the SEC. The deal resolved no individual liability.",
+   "response": "Officials cited the bank's cooperation and 'significant changes' to management and its board.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/02/21/808205303/wells-fargo-paying-3-billion-to-settle-u-s-case-over-illegal-sales-practices"
+    }
+   ]
+  },
+  {
+   "id": "begrrcpa",
+   "area": "trump1",
+   "level": "congress",
+   "title": "2018 bank-rule rollback; Fed later ties it to Silicon Valley Bank failure",
+   "grade": "lw",
+   "date": "2018–2023",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "The bipartisan Economic Growth, Regulatory Relief, and Consumer Protection Act (S.2155), signed in May 2018, raised the threshold for enhanced prudential rules from $50 billion to $250 billion in assets and ended company-run stress tests for banks like SVB. After Silicon Valley Bank failed in March 2023, the Fed's own review primarily blamed bank management and supervisors but said the post-2018 'tailoring' and a shift in supervisory stance impeded effective supervision.",
+   "response": "Advocates of the 2018 law dispute that it caused SVB's failure; FactCheck.org called the question disputed.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/publications/2023-april-svb-federal-reserve-regulation.htm"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2023/03/what-to-know-about-trump-era-bank-deregulation-and-bank-failures/"
+    }
+   ]
   }
  ],
  "links": []

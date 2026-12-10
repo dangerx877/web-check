@@ -264,6 +264,513 @@
      "url": "https://www.wfae.org/2014-06-16/could-political-patronage-in-chicago-be-a-thing-of-the-past"
     }
    ]
+  },
+  {
+   "id": "fsorich",
+   "area": "recent",
+   "level": "state",
+   "state": "IL",
+   "title": "Daley patronage chief Robert Sorich convicted of rigging city hiring",
+   "grade": "g1",
+   "date": "2005–2008",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "In July 2006 a federal jury convicted Robert Sorich, Mayor Richard M. Daley's patronage chief, and three others of mail fraud for a scheme that gave city jobs and promotions to campaign workers over more qualified applicants in violation of the Shakman decree, faking interview scores and destroying documents. Sorich received 46 months; the 7th Circuit upheld the convictions in 2008 and the Supreme Court declined review. Mayor Daley was not charged.",
+   "response": "Sorich's lawyers argued that patronage hiring was a political practice, not a federal crime.",
+   "sources": [
+    {
+     "name": "NBC News: Four guilty in Chicago city-hall corruption case",
+     "url": "https://www.nbcnews.com/news/amp/wbna13743118"
+    },
+    {
+     "name": "UPI: Former mayoral aide guilty of corruption",
+     "url": "https://www.upi.com/Top_News/2006/07/06/Former-mayoral-aide-guilty-of-corruption/67821152226367/"
+    },
+    {
+     "name": "Courthouse News: Court upholds convictions of Mayor Daley's cronies",
+     "url": "https://www.courthousenews.com/court-upholds-convictions-of-mayor-daleys-cronies/"
+    }
+   ]
+  },
+  {
+   "id": "fmargiotta",
+   "area": "modern",
+   "level": "state",
+   "state": "NY",
+   "title": "Nassau County Republican boss Joseph Margiotta convicted in insurance kickbacks",
+   "grade": "g1",
+   "date": "1967–1983",
+   "year": 1981,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Joseph Margiotta chaired the Nassau County Republican Party from 1967 to 1983. A Long Island insurance firm split commissions on public insurance business with Republican politicians, about $678,000 over a decade; Margiotta was convicted of mail fraud and extortion conspiracy in 1981, resigned and served 14 months. The jury found he owed a fiduciary duty to the public through his party power even without holding office.",
+   "response": "Margiotta denied breaking any law: 'I've been convicted because I've been a successful political leader.'",
+   "sources": [
+    {
+     "name": "Wikipedia: Joseph M. Margiotta",
+     "url": "https://en.wikipedia.org/wiki/Joseph_M._Margiotta"
+    },
+    {
+     "name": "NPR Political Junkie (2008)",
+     "url": "https://www.npr.org/sections/politicaljunkie/2008/12/former_rep_ray_lederer_exgop_b.html"
+    }
+   ]
+  },
+  {
+   "id": "frutan",
+   "area": "modern",
+   "level": "courts",
+   "state": "IL",
+   "title": "Rutan v. Republican Party of Illinois bars patronage hiring and promotion",
+   "grade": "lw",
+   "date": "1990",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "Republican Gov. James Thompson's hiring freeze let state jobs and promotions go mainly to Republican supporters. In a 5–4 opinion by Justice Brennan, the Supreme Court held that the First Amendment bars basing hiring, promotion, transfer or recall of low-level public employees on party affiliation, extending Elrod v. Burns (1976) and Branti v. Finkel (1980), which barred patronage firings. Policymaking posts remain exempt.",
+   "response": "Justice Scalia's dissent defended patronage as a long-standing practice that strengthens parties.",
+   "sources": [
+    {
+     "name": "Cornell LII: Rutan v. Republican Party of Illinois, 497 U.S. 62",
+     "url": "https://www.law.cornell.edu/supct/html/88-1872.ZS.html"
+    },
+    {
+     "name": "First Amendment Encyclopedia: Rutan",
+     "url": "https://firstamendment.mtsu.edu/article/rutan-v-republican-party-of-illinois/"
+    }
+   ]
+  },
+  {
+   "id": "fcorp72",
+   "area": "watergate",
+   "level": "business",
+   "title": "Corporations convicted of illegal gifts to Nixon's 1972 campaign",
+   "grade": "g1",
+   "date": "1972–1975",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The Watergate Special Prosecution Force's campaign-contributions task force found that corporations had secretly given company money to the Committee for the Re-Election of the President despite the federal ban. Companies including Gulf Oil ($100,000) and American Airlines ($55,000) came forward after Archibald Cox signaled leniency for confessions; about 18 to 21 corporations were convicted and fined, with fines capped at $5,000 per count for corporations, plus executives. The SEC later sued Gulf Oil in 1975 over its secret political fund.",
+   "response": "Several companies said executives had been pressed by fund-raisers; American Airlines volunteered its disclosure.",
+   "sources": [
+    {
+     "name": "National Archives: Watergate campaign contributions task force",
+     "url": "https://www.archives.gov/research/investigations/watergate/campaign-contributions.html"
+    },
+    {
+     "name": "NCJRS: Corporate violation of the Corrupt Practices Act",
+     "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/corporate-violation-corrupt-practices-act-white-collar-crime-agenda"
+    },
+    {
+     "name": "NPR: Illegal during Watergate, unlimited contributions now fair game",
+     "url": "https://www.npr.org/sections/itsallpolitics/2011/11/16/142314581/illegal-during-watergate-unlimited-campaign-contributions-now-fair-game"
+    }
+   ]
+  },
+  {
+   "id": "fsteinbrenner",
+   "area": "watergate",
+   "level": "business",
+   "title": "George Steinbrenner pleads guilty over illegal Nixon contributions; Reagan pardons him",
+   "grade": "g1",
+   "date": "1972–1989",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Shipbuilder and Yankees owner George Steinbrenner was indicted in April 1974 on 14 counts tied to illegal contributions to Nixon's campaign, reimbursed through his company. He pleaded guilty to conspiracy to make illegal contributions and to obstruction, was fined (reported as $15,000–$20,000) and was suspended by baseball. Ronald Reagan granted him a full pardon in January 1989.",
+   "response": "FBI files show Steinbrenner blamed bad legal advice; the FBI noted his later assistance before the pardon.",
+   "sources": [
+    {
+     "name": "CBS New York: Steinbrenner blamed legal advice",
+     "url": "https://www.cbsnews.com/newyork/news/george-steinbrenner-blamed-legal-advice-for-illegal-campaign-contribution-to-nixon/"
+    },
+    {
+     "name": "NBC News: Steinbrenner helped FBI before winning pardon",
+     "url": "https://www.nbcnews.com/id/wbna42970057"
+    },
+    {
+     "name": "Brennan Center: What today's CEOs can learn from George Steinbrenner",
+     "url": "https://www.brennancenter.org/our-work/analysis-opinion/what-todays-ceos-can-learn-george-steinbrenner"
+    }
+   ]
+  },
+  {
+   "id": "fkalmbach",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Nixon fund-raiser Herbert Kalmbach pleads guilty, including an ambassadorship-for-$100,000 deal",
+   "grade": "g1",
+   "date": "1970–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Herbert Kalmbach, Nixon's personal lawyer and chief fund-raiser, pleaded guilty on February 25, 1974, to violating the Federal Corrupt Practices Act in 1970 fund-raising and to promising federal employment as a reward for political support: he solicited $100,000 from J. Fife Symington Jr., ambassador to Trinidad and Tobago, in exchange for a promised European post. Judge John Sirica sentenced him to 6–18 months.",
+   "response": "Kalmbach said he acted on the authority of White House aides; he cooperated with prosecutors.",
+   "sources": [
+    {
+     "name": "Wikipedia: Herbert W. Kalmbach",
+     "url": "https://en.wikipedia.org/wiki/Herbert_W._Kalmbach"
+    },
+    {
+     "name": "Columbian/AP obituary (2017)",
+     "url": "https://www.columbian.com/news/2017/sep/29/herbert-kalmbach-most-mysterious-figure-in-the-watergate-scandal-dies-at-95/"
+    },
+    {
+     "name": "Time: The Rise and Fall of Herb Kalmbach",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,943553,00.html"
+    }
+   ]
+  },
+  {
+   "id": "fmilkfund",
+   "area": "watergate",
+   "level": "business",
+   "title": "Milk cooperative AMPI pleads guilty after $2 million pledge and price-support increase",
+   "grade": "g1",
+   "date": "1970–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Associated Milk Producers Inc. pledged about $2 million toward Nixon's 1972 re-election in late 1970; in March 1971 the administration raised milk price supports to about 85 percent of parity. On August 1, 1974, AMPI pleaded guilty to six counts of conspiracy and illegal contributions totaling over $280,000 to candidates of both parties in 1968–1972 and paid the $35,000 maximum fine; its former general manager pleaded guilty to conspiring to bribe Treasury Secretary John Connally, who was acquitted.",
+   "response": "Nixon denied the contributions influenced the decision; many dairy-state Democrats in Congress also pressed for the increase.",
+   "sources": [
+    {
+     "name": "Time: Milkmen skimming off more cream",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,908529,00.html"
+    },
+    {
+     "name": "Reason: Milk, Money & Monopoly (1976)",
+     "url": "https://reason.com/1976/03/01/milk-money-and-monopoly/"
+    },
+    {
+     "name": "Time: Big John indicted",
+     "url": "https://time.com/archive/6842472/investigations-big-john-indicted"
+    }
+   ]
+  },
+  {
+   "id": "fvesco",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Mitchell and Stans acquitted over Vesco's secret $200,000 cash gift",
+   "grade": "g3",
+   "date": "1972–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Financier Robert Vesco, then under SEC investigation, gave a secret $200,000 cash contribution to the Nixon re-election finance committee, delivered to finance chairman Maurice Stans. Former Attorney General John Mitchell and Stans were charged with conspiracy and obstructing the SEC probe in exchange for the gift; a New York federal jury acquitted both in April 1974. Vesco fled the country.",
+   "response": "Stans and Mitchell denied intervening; the contribution was later returned.",
+   "sources": [
+    {
+     "name": "Wikipedia: Robert Vesco",
+     "url": "https://en.wikipedia.org/wiki/Robert_Vesco"
+    },
+    {
+     "name": "SEC Historical Society: Maurice Stans and G. Bradford Cook Jr.",
+     "url": "https://sechistorical.org/digital-archive/maurice-stans-and-g-bradford-cook-jr/"
+    }
+   ]
+  },
+  {
+   "id": "fsoftmoney",
+   "area": "modern",
+   "level": "congress",
+   "title": "Party soft money grows elevenfold to $495 million by 2000",
+   "grade": "dt",
+   "date": "1988–2002",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Unlimited 'soft money' from corporations, unions and wealthy donors to the national parties rose from about $45 million in 1988 to about $495 million in the 2000 cycle. FEC figures for 2000: national Republican committees about $249.9 million and Democratic committees about $245.2 million, up 81 and 98 percent from 1996. The money flowed largely into candidate-focused 'issue ads' and drove passage of the 2002 McCain-Feingold ban.",
+   "response": "Party leaders in both parties said soft money funded party-building and voter mobilization, not candidates.",
+   "sources": [
+    {
+     "name": "FEC: FEC reports increase in party fundraising for 2000",
+     "url": "https://www.fec.gov/updates/fec-reports-increase-in-party-fundraising-for-2000"
+    },
+    {
+     "name": "Brennan Center: Straight Talk on Campaign Finance No. 3",
+     "url": "https://www.brennancenter.org/our-work/research-reports/straight-talk-campaign-finance-separating-fact-fiction-paper-no-3"
+    },
+    {
+     "name": "Center for Public Integrity: Soft money primer",
+     "url": "https://publicintegrity.org/politics/soft-money-primer/"
+    }
+   ]
+  },
+  {
+   "id": "fmcconnell",
+   "area": "recent",
+   "level": "courts",
+   "title": "McConnell v. FEC upholds the McCain-Feingold soft-money ban",
+   "grade": "lw",
+   "date": "2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "On December 10, 2003, the Supreme Court upheld 5–4 the two main parts of the Bipartisan Campaign Reform Act of 2002: the ban on national parties raising soft money (with limits on state and local parties' soft money for federal elections) and regulation of electioneering communications. Lead plaintiff was Republican Senator Mitch McConnell. Citizens United (2010) later overruled the part upholding limits on corporate and union electioneering spending, but the party soft-money ban still stands.",
+   "response": "Dissenters, including Justices Scalia, Thomas and Kennedy, called the law an abridgment of political speech.",
+   "sources": [
+    {
+     "name": "Justia: McConnell v. FEC, 540 U.S. 93",
+     "url": "https://supreme.justia.com/us/540/93/case.html"
+    },
+    {
+     "name": "FEC: McConnell v. FEC",
+     "url": "https://www.fec.gov/legal-resources/court-cases/mcconnell-v-fec"
+    },
+    {
+     "name": "Oyez: McConnell v. FEC",
+     "url": "https://api.oyez.org/cases/2003/02-1674"
+    }
+   ]
+  },
+  {
+   "id": "fhuang",
+   "area": "modern",
+   "level": "executive",
+   "title": "DNC fund-raiser John Huang pleads guilty in 1996 foreign-money probe",
+   "grade": "g1",
+   "date": "1994–1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "John Huang, a former Lippo Group executive and Commerce Department official who became a Democratic National Committee fund-raiser in 1996, raised money later found to include illegal foreign and conduit contributions; the DNC returned contributions he had raised. On August 12, 1999, Huang pleaded guilty to a felony conspiracy count of violating campaign-finance law and agreed to cooperate.",
+   "response": "The DNC said it had not known the contributions were illegal and returned them.",
+   "sources": [
+    {
+     "name": "Wikipedia: John Huang",
+     "url": "https://en.wikipedia.org/wiki/John_Huang"
+    },
+    {
+     "name": "Wikipedia: 1996 United States campaign finance controversy",
+     "url": "https://en.wikipedia.org/wiki/1996_United_States_campaign_finance_controversy"
+    }
+   ]
+  },
+  {
+   "id": "ftrie",
+   "area": "modern",
+   "level": "business",
+   "title": "Clinton friend Charlie Trie pleads guilty to campaign-finance felonies",
+   "grade": "g1",
+   "date": "1994–1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Little Rock restaurateur Yah Lin 'Charlie' Trie and his family gave about $220,000 to the DNC, later returned, and he delivered about $640,000 to Clinton's legal defense fund, which was also returned. Trie left for China when investigations began, returned, and in May 1999 pleaded guilty to two counts (one felony, one misdemeanor) of causing false statements to the FEC; on November 1, 1999, he was sentenced to three years' probation, four months' home detention and 200 hours of community service.",
+   "response": "Trie cooperated with the Justice Department's campaign-finance task force as part of the plea.",
+   "sources": [
+    {
+     "name": "DOJ: Campaign Financing Task Force report (2001)",
+     "url": "https://www.justice.gov/archive/opa/pr/2001/April/182crm.htm"
+    },
+    {
+     "name": "CBS News: Clinton pal cops a plea",
+     "url": "https://www.cbsnews.com/news/clinton-pal-cops-a-plea/"
+    }
+   ]
+  },
+  {
+   "id": "fcoffees",
+   "area": "modern",
+   "level": "president",
+   "title": "White House coffees and Lincoln Bedroom stays for DNC donors",
+   "grade": "g4",
+   "date": "1995–1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "A Los Angeles Times analysis of records released in 1997 found the DNC collected $27 million from guests at White House coffees with Clinton over about two years, $8.7 million of it within a month of a coffee. The White House disclosed 938 overnight guests in the first term, 821 in the Lincoln Bedroom; overnight guests gave at least $5.4–6 million. Investigators found no prosecutable violation in the access itself.",
+   "response": "Clinton: 'The Lincoln Bedroom was never sold.' The White House said guests were mostly friends and supporters.",
+   "sources": [
+    {
+     "name": "Spokesman-Review: White House coffee guests gave millions",
+     "url": "https://spokesman.com/stories/1997/jan/28/white-house-coffee-guests-gave-millions-records"
+    },
+    {
+     "name": "Center for Public Integrity: White House overnight guests listed",
+     "url": "https://publicintegrity.org/politics/white-house-overnight-guests-listed/"
+    },
+    {
+     "name": "Clinton White House archive: McCurry briefing, Feb 25, 1997",
+     "url": "https://clintonwhitehouse6.archives.gov/1997/02/1997-02-25-mccurry-lewis-briefing.html"
+    }
+   ]
+  },
+  {
+   "id": "frncnpf",
+   "area": "modern",
+   "level": "congress",
+   "title": "RNC's National Policy Forum and the Hong Kong-collateralized loan",
+   "grade": "g4",
+   "date": "1993–1998",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Under RNC chairman Haley Barbour, the RNC-created National Policy Forum borrowed $2.1 million from Signet Bank, collateralized by Hong Kong businessman Ambrous Young's companies; about $1.6 million was transferred to the RNC's non-federal accounts before the 1994 elections, and the NPF defaulted, leaving Young about $800,000 in losses. The Senate Governmental Affairs Committee majority (Thompson) found the transaction legal; the Democratic minority concluded Barbour knew the money came from Hong Kong. No one was charged.",
+   "response": "Barbour testified the loan was 'perfectly legal' and that whether he knew its source was irrelevant.",
+   "sources": [
+    {
+     "name": "Senate Governmental Affairs Committee 1998 report (FAS mirror)",
+     "url": "https://irp.fas.org/congress/1998_rpt/sgo-sir/4-3.htm"
+    },
+    {
+     "name": "Congress.gov: S. Rept. 105-167 part 4",
+     "url": "https://www.congress.gov/105/crpt/srpt167/CRPT-105srpt167-pt4.pdf"
+    },
+    {
+     "name": "Spokesman-Review: Barbour's testimony contradicted",
+     "url": "https://www.spokesman.com/stories/1997/jul/26/barbours-testimony-contradicted-he-did-seek/"
+    }
+   ]
+  },
+  {
+   "id": "ffireman",
+   "area": "modern",
+   "level": "business",
+   "title": "Dole fund-raiser Simon Fireman pleads guilty to conduit contributions",
+   "grade": "g1",
+   "date": "1995–1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "In 1996 Massachusetts businessman Simon Fireman, a major fund-raiser for Bob Dole's presidential campaign, pleaded guilty to making contributions in others' names and excessive contributions to Dole's 1996 committees. He was fined $1 million and given one year of probation; the Dole committees disgorged $69,000 to the Treasury.",
+   "response": "The Dole campaign said it was unaware the contributions were reimbursed.",
+   "sources": [
+    {
+     "name": "FEC: Simon C. Fireman v. USA",
+     "url": "https://www.fec.gov/legal-resources/court-cases/simon-c-fireman-v-usa"
+    }
+   ]
+  },
+  {
+   "id": "fsuperpac24",
+   "area": "biden",
+   "level": "business",
+   "title": "Largest 2024 super PACs on each side",
+   "grade": "dt",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "FEC data for the 2024 cycle rank pro-Trump MAGA Inc. first among independent-expenditure-only committees with about $410.5 million in receipts, followed by Democratic Senate Majority PAC (about $390 million), WinSenate and the Republican Senate Leadership Fund (about $298.9 million). Future Forward USA was the highest-spending liberal super PAC, funded largely by its affiliated nondisclosing 501(c)(4). Unlimited super PAC fundraising rests on Citizens United (2010) and SpeechNow.org v. FEC (2010).",
+   "response": "Both parties' committees describe their super PACs as independent of candidates.",
+   "sources": [
+    {
+     "name": "FEC: 2024 PAC table 12a (independent-expenditure-only committees)",
+     "url": "https://www.fec.gov/resources/campaign-finance-statistics/2024/tables/pac/PAC12a_2024_24m.pdf"
+    },
+    {
+     "name": "Wikipedia: Future Forward PAC",
+     "url": "https://en.wikipedia.org/wiki/Future_Forward_PAC"
+    },
+    {
+     "name": "FactCheck.org: Senate Majority PAC",
+     "url": "https://www.factcheck.org/2024/09/senate-majority-pac-6"
+    }
+   ]
+  },
+  {
+   "id": "fdarkmoney24",
+   "area": "biden",
+   "level": "business",
+   "title": "Dark money hits a record $1.9 billion in 2024 federal races",
+   "grade": "dt",
+   "date": "2010–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "The Brennan Center found groups that do not disclose donors spent more than $1.9 billion on 2024 federal elections, nearly double the prior record of about $1 billion in 2020, including $1.3 billion routed to super PACs through nonprofits and shell companies. Only about $43 million was reported directly to the FEC. Since Citizens United, dark-money groups have spent at least $4.3 billion on federal elections; both parties' leadership super PACs have affiliated dark-money nonprofits.",
+   "response": "Groups on both sides argue donor privacy protects supporters from harassment.",
+   "sources": [
+    {
+     "name": "Brennan Center: Dark money hit record high of $1.9 billion in 2024",
+     "url": "https://www.brennancenter.org/our-work/research-reports/dark-money-hit-record-high-19-billion-2024-federal-races"
+    },
+    {
+     "name": "Wesleyan Media Project: Dark money on TV in 2024",
+     "url": "https://mediaproject.wesleyan.edu/dark-money-on-tv-in-the-2024-elections/"
+    }
+   ]
+  },
+  {
+   "id": "fcrossroads",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Courts void FEC rule that let Crossroads GPS hide donors",
+   "grade": "lw",
+   "date": "2012–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "CREW complained that Crossroads GPS, the Karl Rove-linked Republican 501(c)(4), spent about $6 million against Sen. Sherrod Brown in 2012 without naming donors; the FEC dismissed it. On August 3, 2018, Chief Judge Beryl Howell vacated the FEC rule that limited donor disclosure for independent expenditures and the dismissal; the Supreme Court declined to keep a stay, and the D.C. Circuit affirmed on August 21, 2020. The ruling covers only donors giving for independent expenditures, leaving other dark-money routes open.",
+   "response": "Crossroads GPS appealed, arguing the old rule was a reasonable reading of the statute that donors had relied on.",
+   "sources": [
+    {
+     "name": "FEC: CREW v. FEC (16-0259)",
+     "url": "https://www.fec.gov/legal-resources/court-cases/crew-v-fec-16-0259/"
+    },
+    {
+     "name": "FEC: Appeals court affirms invalidation of disclosure rule",
+     "url": "https://www.fec.gov/updates/appeals-court-affirms-invalidation-disclosure-rule-crossroads-gps-v-crew-18-5261/"
+    },
+    {
+     "name": "Justia: D.C. Circuit No. 18-5261 (2020)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/cadc/18-5261/18-5261-2020-08-21.html"
+    }
+   ]
+  },
+  {
+   "id": "fmajforward",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Majority Forward: Senate Democrats' dark-money arm funds their super PAC",
+   "grade": "dt",
+   "date": "2015–2024",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Majority Forward, a 501(c)(4) that shares leadership and offices with the Schumer-aligned Senate Majority PAC and does not disclose donors, gave the super PAC more than $51.3 million in the 2020 cycle and over $81 million in 2021–2023. Senate Majority PAC raised and spent more than $372 million in 2020 and spent about $391 million in 2024.",
+   "response": "Democratic leaders call for ending dark money while saying they will not unilaterally disarm.",
+   "sources": [
+    {
+     "name": "InfluenceWatch: Majority Forward",
+     "url": "https://www.influencewatch.org/non-profit/majority-forward/"
+    },
+    {
+     "name": "The Intercept: Dark money Democrats in 2020 Senate elections",
+     "url": "https://theintercept.com/2020/02/24/dark-money-democrats-senate-2020-elections/"
+    },
+    {
+     "name": "FactCheck.org: Senate Majority PAC",
+     "url": "https://www.factcheck.org/2024/09/senate-majority-pac-6"
+    }
+   ]
+  },
+  {
+   "id": "fsixteen30",
+   "area": "trump1",
+   "level": "business",
+   "title": "Sixteen Thirty Fund spends $410 million in 2020",
+   "grade": "dt",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "The Sixteen Thirty Fund, a 501(c)(4) administered by Arabella Advisors, spent about $410 million in the 2020 cycle backing Democratic efforts to defeat Trump and win the Senate, more than the DNC spent; it raised about $390 million, roughly half from four donors, whose names it was not required to disclose. It was also a top super PAC donor, giving about $61 million.",
+   "response": "The fund says it complies with all disclosure laws and supports reform of the campaign-finance system.",
+   "sources": [
+    {
+     "name": "Wikipedia: Sixteen Thirty Fund",
+     "url": "https://en.wikipedia.org/wiki/Sixteen_Thirty_Fund"
+    },
+    {
+     "name": "Politico via Yahoo: Liberal dark-money behemoth funneled more than $400M in 2020",
+     "url": "https://www.yahoo.com/now/liberal-dark-money-behemoth-funneled-140006601.html"
+    }
+   ]
   }
  ],
  "links": []

@@ -452,6 +452,475 @@
      "url": "https://history.nycourts.gov/figure/boss-tweed"
     }
    ]
+  },
+  {
+   "id": "ggarfield",
+   "area": "gilded",
+   "level": "president",
+   "title": "Garfield assassinated by a disappointed office-seeker",
+   "grade": "dt",
+   "date": "July 2 – September 19, 1881",
+   "year": 1881,
+   "president": "James A. Garfield",
+   "party": "Republican",
+   "finding": "Charles Guiteau, who believed he was owed a federal post under the spoils system, shot Garfield on July 2, 1881; Garfield died September 19. Guiteau was convicted and hanged in 1882. The killing turned public opinion toward civil service reform.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/000/the-federal-civil-service-and-the-death-of-president-james-a-garfield.htm?stream=business"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/garfield-assassination-spoils-system-reforms-federal-employees"
+    }
+   ]
+  },
+  {
+   "id": "gpendleton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Pendleton Civil Service Reform Act of 1883",
+   "grade": "lw",
+   "date": "January 16, 1883",
+   "year": 1883,
+   "president": "Chester A. Arthur",
+   "party": "Both",
+   "finding": "Sponsored by Sen. George Pendleton (D-OH) and signed by Arthur, the act required that covered federal jobs be filled by merit through competitive exams and barred firing or demoting covered employees for political reasons or for refusing political contributions. It first covered about 14,000 of 133,000 federal workers and grew into today's merit system.",
+   "response": "Arthur, a former patronage figure, became an advocate after Garfield's death.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/pendleton-act"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/management/2022/09/time-reformers-took-cronyism-nepotism-and-alcoholism-federal-workforce/376577"
+    }
+   ]
+  },
+  {
+   "id": "gstarroute",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Star Route mail-contract frauds; officials acquitted",
+   "grade": "g3",
+   "date": "1878–1883",
+   "year": 1882,
+   "president": "Chester A. Arthur",
+   "party": "Republican",
+   "finding": "Second Assistant Postmaster General Thomas Brady and contractors including former Sen. Stephen Dorsey (R-AR) were accused of padding payments on rural 'star route' mail contracts. The 1882 trial produced a partial verdict, and in the 1883 retrial Brady and Dorsey were acquitted. The case ended Dorsey's political career and added pressure for civil service reform.",
+   "response": "Defense counsel Robert Ingersoll argued the payments were lawful contract expansions.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://Www.wikipedia.org/wiki/Star_Route_Scandal"
+    },
+    {
+     "name": "UNT thesis on Dorsey",
+     "url": "https://digital.library.unt.edu/ark:/67531/metadc504075/m2/1/high_res_d/1002773241-Lowry.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gica",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Interstate Commerce Act of 1887 creates first federal regulatory agency",
+   "grade": "lw",
+   "date": "February 4, 1887",
+   "year": 1887,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "The act required railroad rates to be reasonable and public, banned rebates and discrimination, and created the Interstate Commerce Commission, the first independent federal regulatory commission. It made railroads the first federally regulated industry. The ICC was abolished in 1995.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/interstate-commerce-act"
+    },
+    {
+     "name": "U.S. Senate",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Interstate_Commerce_Act_Is_Passed.htm"
+    }
+   ]
+  },
+  {
+   "id": "gsherman",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sherman Antitrust Act of 1890",
+   "grade": "lw",
+   "date": "July 2, 1890",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "Both",
+   "finding": "Passed 51–1 in the Senate and 242–0 in the House, it outlawed contracts and conspiracies in restraint of trade and monopolization. It was little enforced until Theodore Roosevelt's trust-busting, and remains the core of U.S. antitrust law.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/sherman-anti-trust-act"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/blog/cheers-competition-120-years-sherman-act"
+    }
+   ]
+  },
+  {
+   "id": "gstdoil",
+   "area": "gilded",
+   "level": "business",
+   "title": "Supreme Court orders Standard Oil broken up",
+   "grade": "g2",
+   "date": "May 15, 1911",
+   "year": 1911,
+   "president": "William Howard Taft",
+   "party": "Both",
+   "finding": "In Standard Oil Co. of New Jersey v. United States (221 U.S. 1), the Court held Rockefeller's Standard Oil an illegal monopoly under the Sherman Act and ordered it split into 34 companies. The opinion adopted the 'rule of reason' for antitrust cases.",
+   "response": "Standard Oil argued its size came from efficiency; the companies were dissolved as ordered.",
+   "sources": [
+    {
+     "name": "Justia (221 U.S. 1)",
+     "url": "https://supreme.justia.com/us/221/1/"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/wex/standard_oil_co._of_new_jersey_v._united_states_%281911%29"
+    }
+   ]
+  },
+  {
+   "id": "gpullman",
+   "area": "gilded",
+   "level": "president",
+   "title": "Cleveland sends troops into Pullman Strike over governor's objection; In re Debs",
+   "grade": "wn",
+   "date": "1894–1895",
+   "year": 1894,
+   "president": "Grover Cleveland",
+   "party": "Democratic",
+   "finding": "After a federal injunction against the Pullman boycott, Cleveland sent Army troops to Chicago on July 3, 1894, over the objection of Illinois Gov. John Altgeld, who called it unconstitutional. Violence followed; troops withdrew July 20. In In re Debs (1895) the Supreme Court unanimously upheld the injunction and Eugene Debs's contempt jailing, citing federal power over interstate commerce and the mail.",
+   "response": "Cleveland said he would deliver a postcard in Chicago if it took the whole Army.",
+   "sources": [
+    {
+     "name": "National Park Service (Pullman)",
+     "url": "https://www.nps.gov/pull/learn/historyculture/the-strike-of-1894.htm"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/Pullman-Strike/The-injunction"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/on-this-day-the-pullman-strike-changes-labor-law"
+    }
+   ]
+  },
+  {
+   "id": "gtillman",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Tillman Act of 1907 bans corporate contributions",
+   "grade": "lw",
+   "date": "January 26, 1907",
+   "year": 1907,
+   "president": "Theodore Roosevelt",
+   "party": "Both",
+   "finding": "After revelations that corporations funded the 1904 campaigns, Roosevelt urged a ban and signed the Tillman Act, barring corporations and national banks from giving money to federal candidates. It was the first federal campaign finance law; the direct-contribution ban still stands after Citizens United.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/tillman-act-of-1907-1907/"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tillman_Act_of_1907"
+    }
+   ]
+  },
+  {
+   "id": "gpublicity",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits",
+   "grade": "lw",
+   "date": "1910–1911",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "Both",
+   "finding": "The 1910 act required party committees active in two or more states to report House-race receipts and spending after elections. The 1911 amendments extended it to Senate races, required pre-election reports and set the first federal spending limits. Newberry v. United States (1921) struck the limits as applied to primaries.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Cambridge University Press",
+     "url": "https://cambridge.org/core/books/basic-documents-in-federal-compaign-finance-law/publicity-act-36-stat-822-1910-the-1911-amendments-to-the-publicity-act-37-stat-25-1911/34B55E158863B3873D40CEC9AA1BCC30"
+    },
+    {
+     "name": "EBSCO",
+     "url": "https://www.ebsco.com/research-starters/law/corrupt-practices-act-limits-political-contributions"
+    }
+   ]
+  },
+  {
+   "id": "g16th",
+   "area": "gilded",
+   "level": "congress",
+   "title": "16th Amendment authorizes federal income tax",
+   "grade": "lw",
+   "date": "1909–1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Passed by Congress in July 1909 and ratified February 3, 1913, it let Congress tax incomes without apportionment among states. Before it, tariffs and excises supplied most federal revenue; the Revenue Act of 1913 paired a 1–6% income tax with tariff cuts. In 1913 fewer than 1% of people paid.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/16th-amendment"
+    },
+    {
+     "name": "National Archives press release",
+     "url": "https://www.archives.gov/press/press-releases/2013/nr13-80"
+    }
+   ]
+  },
+  {
+   "id": "g17th",
+   "area": "gilded",
+   "level": "congress",
+   "title": "17th Amendment: direct election of senators after legislatures were bought",
+   "grade": "lw",
+   "date": "1912–1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Senators had been chosen by state legislatures, producing deadlocks, long vacancies and bribery scandals. After the Senate investigated bribery in William Lorimer's election, it passed the amendment in 1912; it was ratified by April 8, 1913. It also lets governors make temporary appointments to vacancies if legislatures allow.",
+   "response": "Some senators and analysts have since advocated repeal.",
+   "sources": [
+    {
+     "name": "National Archives (Center for Legislative Archives)",
+     "url": "https://www.archives.gov/legislative/features/17th-amendment"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/17th-amendment"
+    }
+   ]
+  },
+  {
+   "id": "glorimer",
+   "area": "gilded",
+   "level": "state",
+   "state": "IL",
+   "title": "Senate voids William Lorimer's seat over legislative bribery",
+   "grade": "g2",
+   "date": "1909–1912",
+   "year": 1912,
+   "president": "William Howard Taft",
+   "party": "Republican",
+   "finding": "Lorimer (R-IL) was chosen senator by the Illinois legislature in 1909 amid evidence that legislators were paid for votes. After a second investigation, the Senate voted in July 1912 that his election was invalid. Earlier, Montana's William Clark (D) resigned in 1900 after a Senate committee found he had bought legislators' votes. Both cases fed the 17th Amendment.",
+   "response": "Lorimer denied knowledge of any bribery.",
+   "sources": [
+    {
+     "name": "National Archives (Center for Legislative Archives)",
+     "url": "https://www.archives.gov/legislative/features/17th-amendment"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-interactive-constitution-the-17th-amendment"
+    }
+   ]
+  },
+  {
+   "id": "gfedres",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Reserve Act of 1913",
+   "grade": "lw",
+   "date": "December 23, 1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Prompted by the Panic of 1907, Wilson signed the act creating 12 regional Reserve Banks and a presidentially appointed Board in Washington. The House passed it 298–60 and the Senate 43–25. Governors serve fixed terms, a structure meant to insulate monetary policy from politics.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    },
+    {
+     "name": "U.S. Senate",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm"
+    }
+   ]
+  },
+  {
+   "id": "g19th",
+   "area": "gilded",
+   "level": "congress",
+   "title": "19th Amendment: women's suffrage",
+   "grade": "ac",
+   "date": "1919–1920",
+   "year": 1920,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "After decades of organizing, petitioning and picketing, Congress passed the amendment June 4, 1919 and it was ratified August 18, 1920, barring denial of the vote on account of sex.",
+   "response": "Wilson came to support it in 1918 as a war measure after earlier opposition to a federal amendment.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/19th-amendment"
+    },
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/Education/Primary-Sources/Primary-Source-Sets/Womens-Suffrage/About-Womens-Suffrage/"
+    }
+   ]
+  },
+  {
+   "id": "gsedition",
+   "area": "gilded",
+   "level": "president",
+   "title": "Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech",
+   "grade": "dt",
+   "date": "1917–1921",
+   "year": 1918,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "The Sedition Act of 1918 amended the Espionage Act to criminalize disloyal or abusive language about the government, flag or war effort. Roughly 2,000 people were prosecuted and about half convicted. The 1918 amendments were repealed in 1920–21; the Espionage Act remains law and is used in classified-information cases.",
+   "response": "Wilson's administration called the laws necessary to protect the war effort; courts upheld them at the time.",
+   "sources": [
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/news/sedition-espionage-acts-woodrow-wilson-wwi"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.Wikipedia.com/wiki/Sedition_Act_of_1918"
+    }
+   ]
+  },
+  {
+   "id": "gdebs",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Eugene Debs imprisoned for antiwar speech; Harding commutes",
+   "grade": "wn",
+   "date": "1918–1921",
+   "year": 1919,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Socialist leader Debs was convicted under the Espionage Act for a June 1918 antiwar speech in Canton, Ohio, and sentenced to 10 years. The Supreme Court unanimously upheld the conviction in Debs v. United States (1919). He won nearly a million votes for president from prison in 1920; Harding commuted his sentence in December 1921.",
+   "response": "Wilson refused to pardon Debs.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://EN.wikipedia.com/wiki/Debs_v._United_States"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/news/sedition-espionage-acts-woodrow-wilson-wwi"
+    }
+   ]
+  },
+  {
+   "id": "gpalmer",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Palmer Raids: mass arrests and deportations of suspected radicals",
+   "grade": "g2",
+   "date": "1919–1920",
+   "year": 1920,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Attorney General A. Mitchell Palmer's Justice Department, with J. Edgar Hoover organizing intelligence, arrested 3,000–10,000 people in 30+ cities on January 2, 1920, often without warrants. About 556 noncitizens were deported; Labor Department officials blocked most cases. In June 1920 federal judge George Anderson ordered detainees freed and condemned the department's methods.",
+   "response": "Palmer defended the raids as protection against revolution; his predicted May 1, 1920 uprising never came. The FBI calls the raids 'certainly not a bright spot.'",
+   "sources": [
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/history/famous-cases/palmer-raids"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.Britannica.Com/topic/Palmer-Raids"
+    }
+   ]
+  },
+  {
+   "id": "gteapot",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Teapot Dome: Interior Secretary Albert Fall convicted of bribery",
+   "grade": "g1",
+   "date": "1921–1929",
+   "year": 1929,
+   "president": "Warren G. Harding",
+   "party": "Republican",
+   "finding": "Fall leased naval oil reserves at Teapot Dome (WY) and Elk Hills (CA) to Harry Sinclair and Edward Doheny without competitive bidding and received about $385,000 in loans and gifts. A Senate investigation led by Sen. Thomas Walsh exposed it. In October 1929 Fall was convicted of accepting a bribe, fined $100,000 and sentenced to one year: the first former cabinet officer imprisoned for crimes in office. Harding was not implicated personally.",
+   "response": "Fall maintained the money was a loan.",
+   "sources": [
+    {
+     "name": "U.S. Senate",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/senate-investigates-the-teapot-dome-scandal.htm"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/sites/default/files/trials/Teapot%20Dome_0.pdf"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/EBchecked/topic/200791/Albert-Bacon-Fall"
+    }
+   ]
+  },
+  {
+   "id": "gdoheny",
+   "area": "gilded",
+   "level": "business",
+   "title": "Oilmen Doheny and Sinclair acquitted of bribery; Sinclair jailed for contempt",
+   "grade": "g3",
+   "date": "1926–1929",
+   "year": 1927,
+   "president": "Calvin Coolidge",
+   "party": "None",
+   "finding": "A jury acquitted Edward Doheny of paying the bribe Fall was convicted of taking. Harry Sinclair was acquitted of conspiracy but served prison time for contempt of the Senate (refusing to answer) and contempt of court (having jurors shadowed). The leases were cancelled by the courts.",
+   "response": "Doheny said his $100,000 to Fall was a loan to an old friend.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Teapot_Dome_scandal"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/sites/default/files/trials/Teapot%20Dome_1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gforbes",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Veterans Bureau director Charles Forbes convicted of defrauding the government",
+   "grade": "g1",
+   "date": "1921–1926",
+   "year": 1925,
+   "president": "Warren G. Harding",
+   "party": "Republican",
+   "finding": "Forbes, a Harding friend, ran the new Veterans Bureau and steered hospital construction and supply deals to associates while selling off supplies cheaply. He resigned in 1923 after a Senate inquiry, was convicted of conspiracy to defraud the government, sentenced to two years, and entered Leavenworth in 1926. The bureau's general counsel, Charles Cramer, died by suicide in 1923.",
+   "response": "Harding reportedly confronted Forbes in the White House but let him leave the country before resigning.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/biography/Charles-R-Forbes"
+    },
+    {
+     "name": "EBSCO",
+     "url": "https://www.ebsco.com/research-starters/history/us-senate-investigates-veterans-bureau-chief-fraud"
+    }
+   ]
   }
  ],
  "links": []
