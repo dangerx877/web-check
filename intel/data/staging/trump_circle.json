@@ -1,0 +1,574 @@
+{
+ "items": [
+  {
+   "id": "tcbannon",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-Trump strategist Steve Bannon convicted of contempt of Congress, sentenced to four months",
+   "grade": "g1",
+   "date": "2022–2024",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "A federal jury in July 2022 convicted Steve Bannon, Trump's former White House chief strategist, on two misdemeanor counts of contempt of Congress for defying a subpoena from the House January 6 committee. Judge Carl Nichols sentenced him in October 2022 to four months and a $6,500 fine; after his appeal failed he served the sentence in 2024.",
+   "response": "Bannon called the prosecution political and said he relied on Trump's claim of executive privilege and his lawyer's advice.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office D.C.",
+     "url": "https://www.justice.gov/usao-dc/pr/stephen-k-bannon-sentenced-four-months-prison-two-counts-contempt-congress"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/10/21/1130327514/steve-bannon-sentencing-jan-6-committee"
+    }
+   ]
+  },
+  {
+   "id": "tcbannonwall",
+   "area": "trump2",
+   "level": "business",
+   "title": "Bannon pleads guilty in New York 'We Build the Wall' donor-fraud case after federal pardon",
+   "grade": "g1",
+   "date": "2020–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Federal prosecutors charged Bannon in August 2020 over the We Build the Wall fundraising campaign; Trump pardoned him in January 2021 before trial. The Manhattan DA then brought state charges, and on February 11, 2025, Bannon pleaded guilty to first-degree scheme to defraud, receiving a three-year conditional discharge with no jail time and a bar on running or fundraising for charities in New York.",
+   "response": "Bannon called the case 'political persecution'; his lawyer called it flimsy.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/steve-bannon-pleads-guilty-new-york-build-wall-case-rcna191672"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/steve-bannon-guilty-plea-we-build-the-wall-donor-fraud-new-york"
+    }
+   ]
+  },
+  {
+   "id": "tcnavarro",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-trade adviser Peter Navarro convicted of contempt of Congress, serves four months",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "A jury convicted Peter Navarro in September 2023 on two misdemeanor counts for refusing documents and testimony to the House January 6 committee. Judge Amit Mehta sentenced him in January 2024 to four months and a $9,500 fine; he became the first former White House official imprisoned for contempt of Congress, and in 2025 returned as Trump's senior trade counselor.",
+   "response": "Navarro said executive privilege barred his testimony and called the case a partisan prosecution.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/01/25/1226836737/peter-navarro-sentence-contempt-congress"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/trump-adviser-peter-navarro-sentenced-defying-jan-6-committee-subpoena-rcna135457"
+    }
+   ]
+  },
+  {
+   "id": "tcweisstax",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump Organization CFO Allen Weisselberg pleads guilty to 15 tax-fraud felonies",
+   "grade": "g1",
+   "date": "2021–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Allen Weisselberg, longtime Trump Organization chief financial officer, pleaded guilty in August 2022 to 15 felonies over about $1.7 million in untaxed perks such as an apartment, cars and school tuition. He testified against the company, which was convicted in December 2022, and served about 100 days at Rikers Island in 2023.",
+   "response": "The Trump Organization said Weisselberg pleaded to avoid a long sentence and that the case was political.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/ex-trump-cfo-allen-weisselberg-sentenced-perjury-trump-civil-fraud-tri-rcna147144"
+    }
+   ]
+  },
+  {
+   "id": "tcweissperj",
+   "area": "biden",
+   "level": "business",
+   "title": "Weisselberg pleads guilty to perjury from Trump civil-fraud testimony, jailed five months",
+   "grade": "g1",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In March 2024 Weisselberg pleaded guilty to two counts of perjury for lying under oath in the New York attorney general's civil fraud case, including about the size of Trump's Trump Tower triplex. He was sentenced in April 2024 to five months at Rikers Island, his second jail term.",
+   "response": "His lawyer said he wanted to put the matter behind him; he did not implicate Trump in the plea.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/allen-weisselberg-perjury-sentencing-trump-organization-cfo"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/ex-trump-cfo-allen-weisselberg-sentenced-perjury-trump-civil-fraud-tri-rcna147144"
+    }
+   ]
+  },
+  {
+   "id": "tcgiuli148",
+   "area": "biden",
+   "level": "courts",
+   "title": "Jury orders Rudy Giuliani to pay $148 million for defaming Georgia election workers",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After a federal judge found Trump lawyer Rudy Giuliani liable by default for falsely accusing election workers Ruby Freeman and Shaye Moss of fraud, a jury in December 2023 awarded them about $148 million. Giuliani filed for bankruptcy, was held in contempt for stalling asset turnover, and settled in January 2025, agreeing to stop defaming them.",
+   "response": "Giuliani said the verdict was 'absurd' and that he did not get a fair trial; he later agreed not to repeat the accusations.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-disbarred-new-york-spreading-donald-trumps-2020-election-rcna159972"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2024/07/02/rudy-giuliani-disbarred-new-york"
+    }
+   ]
+  },
+  {
+   "id": "tcgiulibar",
+   "area": "biden",
+   "level": "courts",
+   "title": "New York court disbars Giuliani for false statements about the 2020 election",
+   "grade": "g2",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "New York suspended Giuliani's law license in June 2021, and on July 2, 2024, the Appellate Division, First Department, disbarred him, finding he made false and sometimes perjurious statements to courts, state lawmakers and the grievance committee about the 2020 election. D.C. also disbarred him later in 2024.",
+   "response": "Giuliani's lawyer said they were weighing appeals; Giuliani called the decision politically motivated.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/giuliani-disbarred-in-new-york-as-court-finds-he-repeatedly-lied-about-trumps-2020-election-loss"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-disbarred-new-york-spreading-donald-trumps-2020-election-rcna159972"
+    }
+   ]
+  },
+  {
+   "id": "tceastman",
+   "area": "trump2",
+   "level": "courts",
+   "title": "California disbars Trump election lawyer John Eastman",
+   "grade": "g2",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A State Bar Court judge recommended in March 2024 that John Eastman, author of the plan for Vice President Pence to reject electoral votes, be disbarred; the review department affirmed in July 2025, and the California Supreme Court ordered him disbarred for egregious and deceitful conduct. He was also charged in Georgia and Arizona; the Georgia charges were dismissed in November 2025.",
+   "response": "Eastman's lawyers said he gave good-faith legal advice protected by the First Amendment and sought U.S. Supreme Court review.",
+   "sources": [
+    {
+     "name": "State Bar of California",
+     "url": "https://www.calbar.ca.gov/news/attorney-john-eastman-disbarred-california-supreme-court"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/attorney-john-eastman-gets-disbarred"
+    }
+   ]
+  },
+  {
+   "id": "tcclark",
+   "area": "trump2",
+   "level": "courts",
+   "title": "D.C. disciplinary board recommends disbarring ex-DOJ official Jeffrey Clark, now a Trump regulatory official",
+   "grade": "g2",
+   "date": "2022–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Jeffrey Clark, the acting civil division chief who in late 2020 pushed a DOJ letter urging Georgia to reconsider its results, was charged by the D.C. bar. On July 31, 2025, a majority of the Board on Professional Responsibility recommended disbarment for attempted dishonesty; two members favored a three-year suspension, and the D.C. Court of Appeals holds the final decision. Clark was serving as acting head of the White House regulatory office (OIRA) at the time.",
+   "response": "Clark called it 'disappointing news from a 100% politicized DC Bar process.'",
+   "sources": [
+    {
+     "name": "D.C. Bar",
+     "url": "https://dcbar.org/Attorney-Discipline/Disciplinary-Decisions/Disciplinary-Case?docketno=22-BD-039"
+    },
+    {
+     "name": "E&E News",
+     "url": "https://www.eenews.net/articles/trump-regulatory-czar-jeffrey-clark-should-be-disbarred-for-role-in-2020-election-plot-disciplinary-board-rules"
+    }
+   ]
+  },
+  {
+   "id": "tcpowell",
+   "area": "biden",
+   "level": "courts",
+   "title": "Trump campaign lawyer Sidney Powell pleads guilty in Georgia election case",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On October 19, 2023, Sidney Powell pleaded guilty to six misdemeanor counts of conspiracy to commit intentional interference with election duties, tied to the Coffee County voting-system breach. She received six years' probation and a $6,000 fine and agreed to testify; first-offender status allows the record to be cleared.",
+   "response": "Powell said little publicly; Trump's lawyer said the plea showed the racketeering case was weak.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/10/19/1207076719/sidney-powell-georgia-guilty-plea"
+    }
+   ]
+  },
+  {
+   "id": "tcellis",
+   "area": "biden",
+   "level": "courts",
+   "title": "Trump campaign lawyer Jenna Ellis pleads guilty to a Georgia felony",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On October 24, 2023, Jenna Ellis pleaded guilty to aiding and abetting false statements to Georgia legislators, receiving five years' probation, $5,000 restitution and community service. In court she tearfully said she should have verified the fraud claims she repeated. Colorado had already censured her in March 2023 for false election statements.",
+   "response": "Ellis apologized in court; she later said she remained a Trump supporter.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/10/24/1208198441/jenna-ellis-georgia-guilty-plea"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/jenna-ellis-pleads-guilty-over-efforts-in-georgia-to-overturn-2020-election"
+    }
+   ]
+  },
+  {
+   "id": "tcchesebro",
+   "area": "biden",
+   "level": "courts",
+   "title": "Fake-elector architect Kenneth Chesebro pleads guilty in Georgia",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Kenneth Chesebro, who wrote memos proposing alternate Trump electors in states Biden won, pleaded guilty on October 20, 2023, to one felony count of conspiracy to file false documents. He received five years' probation and $5,000 restitution. He faced related charges in Wisconsin and Arizona, and Wisconsin's bar later disciplined him.",
+   "response": "His lawyers said he took the deal to avoid a racketeering trial and maintained his legal theories were good-faith advocacy.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/lawyer-kenneth-chesebro-pleads-guilty-over-efforts-to-overturn-trumps-2020-loss-in-georgia"
+    }
+   ]
+  },
+  {
+   "id": "tcmeadows",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Ex-chief of staff Mark Meadows: Georgia racketeering charges dismissed after failed federal-removal bid",
+   "grade": "g3",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Mark Meadows was indicted in Georgia in August 2023, including over Trump's call asking Georgia's secretary of state to 'find' votes, and in Arizona in April 2024 over fake electors. Courts refused to move the Georgia case to federal court, and the Supreme Court declined review in November 2024. Georgia's substitute prosecutor Peter Skandalakis dropped the whole case in November 2025.",
+   "response": "Meadows pleaded not guilty and argued he acted as a federal official; Skandalakis said the conduct belonged in federal court and pursuing it would not serve Georgians.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-request-by-ex-trump-chief-of-staff-meadows-to-move-georgia-case"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed"
+    }
+   ]
+  },
+  {
+   "id": "tcnauta",
+   "area": "trump2",
+   "level": "business",
+   "title": "Trump aide Walt Nauta and Mar-a-Lago manager Carlos De Oliveira: documents charges dropped",
+   "grade": "g3",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Valet Walt Nauta (eight counts) and property manager Carlos De Oliveira (four counts) were charged alongside Trump with obstruction and false statements, including an alleged effort to delete Mar-a-Lago security footage. After Judge Cannon dismissed the case in July 2024, the special counsel appealed as to them; the Justice Department dropped the appeal in January 2025 and the case ended in February 2025.",
+   "response": "Both pleaded not guilty; the interim U.S. attorney gave no reason for dropping the case.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/11/nx-s1-5293113/trump-document-case-nauta-de-oliveira"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-documents-case-walt-nauta-carlos-de-oliveira-case-dismissed"
+    }
+   ]
+  },
+  {
+   "id": "tcbarrack",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump inaugural chair Tom Barrack acquitted of acting as UAE agent",
+   "grade": "g3",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Tom Barrack, chair of Trump's 2017 inaugural committee, was charged in 2021 with secretly advancing UAE interests with the campaign and administration and with lying to the FBI. A Brooklyn jury acquitted him of all nine counts in November 2022. Trump named him ambassador to Turkey in 2025.",
+   "response": "Barrack's lawyers said the UAE contacts were normal business and that the government mischaracterized investments in his firm Colony.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/jury-finds-trump-ally-tom-barrack-not-guilty-of-foreign-agent-charges"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2022/11/4/trump-ally-tom-barrack-acquitted-of-illicit-uae-lobbying"
+    }
+   ]
+  },
+  {
+   "id": "tctmtginsider",
+   "area": "biden",
+   "level": "business",
+   "title": "Three investors in Trump Media's SPAC imprisoned for insider trading",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Brothers Michael and Gerald Shvartsman of Florida pleaded guilty and Bruce Garelick, a director of Digital World Acquisition Corp., was convicted at trial for trading on secret news of the planned merger with Trump Media, making more than $22 million. They received 28, 22 and 28 months in 2024. No one at Trump Media was accused.",
+   "response": "Trump Media was not a party; the defendants admitted or were found guilty of the trades.",
+   "sources": [
+    {
+     "name": "U.S. Attorney SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/two-individuals-plead-guilty-participating-insider-trading-scheme-based-spac-merger"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/business-news/investor-convicted-trump-media-insider-trading-case-rcna151537"
+    }
+   ]
+  },
+  {
+   "id": "tchegsig",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Pentagon inspector general: Hegseth's Signal chat on Yemen strikes risked troops and broke rules",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After a journalist was accidentally added to a March 2025 Signal chat, the Defense Department inspector general found Secretary Pete Hegseth sent sensitive, nonpublic operational details of Houthi strikes from his personal phone, risking compromise that could harm U.S. personnel, and violated department device and records rules. The report did not decide whether he had declassified the material, which he had authority to do.",
+   "response": "Hegseth posted: 'No classified information. Total exoneration. Case closed.' FactCheck.org said the report was not an exoneration.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/03/nx-s1-5630519/signalgate-pete-hegseth-inspector-general-report"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/12/pentagon-inspector-general-report-not-total-exoneration-for-hegseth/"
+    }
+   ]
+  },
+  {
+   "id": "tcwitkoff",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Envoy Steve Witkoff kept World Liberty crypto stake while negotiating with Gulf states",
+   "grade": "g4",
+   "date": "2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Steve Witkoff, Trump's Middle East and later Russia envoy, co-founded World Liberty Financial with the Trump family; his son Zach announced an Abu Dhabi fund's $2 billion deal using the firm's stablecoin. Disclosures showed he earned about $107 million from the venture and still held an interest months after promising divestment, and he helped broker Qatar's offer of a 747. Senators and House Democrats sought investigations; no official finding has been made.",
+   "response": "A spokesman said Witkoff 'does not discuss WLF or any other personal business while conducting his official duties' and is divesting.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-09-17/steve-witkoff-is-still-holding-trump-linked-crypto-assets"
+    },
+    {
+     "name": "Sen. Warren",
+     "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-murphy-investigate-ethics-conflicts-related-to-trumps-envoy-to-the-middle-east"
+    },
+    {
+     "name": "Good Morning America",
+     "url": "https://www.goodmorningamerica.com/news/story/steve-witkoff-earned-107m-trump-affiliated-crypto-venture-136307300"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "tcbannon",
+   "to": "j6",
+   "type": "t",
+   "why": "Bannon's contempt case grew out of the House investigation of the same January 6 events later charged against Trump."
+  },
+  {
+   "from": "tcnavarro",
+   "to": "tcbannon",
+   "type": "t",
+   "why": "Same charge, same committee and same four-month sentence for two Trump advisers."
+  },
+  {
+   "from": "tcbannonwall",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Bannon's federal wall-fraud pardon came in the same first-term clemency wave; the state case proceeded anyway."
+  },
+  {
+   "from": "tcbannonwall",
+   "to": "kpardonclause",
+   "type": "s",
+   "why": "Presidential pardons reach only federal offenses, so New York could still prosecute Bannon."
+  },
+  {
+   "from": "tcweisstax",
+   "to": "taxfraud",
+   "type": "s",
+   "why": "Weisselberg's plea and testimony led to the Trump Organization's tax-fraud conviction."
+  },
+  {
+   "from": "tcweissperj",
+   "to": "civfraud",
+   "type": "s",
+   "why": "His perjury plea concerned false testimony in the New York civil fraud case."
+  },
+  {
+   "from": "tcweissperj",
+   "to": "tcweisstax",
+   "type": "t",
+   "why": "Second criminal case against the same Trump CFO."
+  },
+  {
+   "from": "tcgiulibar",
+   "to": "stolen",
+   "type": "s",
+   "why": "The disbarment rested on Giuliani's false 2020 'stolen election' statements."
+  },
+  {
+   "from": "tcgiuli148",
+   "to": "georgia",
+   "type": "t",
+   "why": "Giuliani's false claims about Freeman and Moss were also part of the Georgia racketeering indictment."
+  },
+  {
+   "from": "tcgiuli148",
+   "to": "foparnas",
+   "type": "t",
+   "why": "Parnas and Fruman were Giuliani's associates in the Ukraine campaign."
+  },
+  {
+   "from": "tceastman",
+   "to": "j6",
+   "type": "s",
+   "why": "Eastman's electoral-count plan is central to the federal January 6 case in which he was an unindicted co-conspirator."
+  },
+  {
+   "from": "tceastman",
+   "to": "j6pardons",
+   "type": "s",
+   "why": "Eastman was among the fake-elector-plan allies pardoned federally in 2025, which did not affect state bar discipline."
+  },
+  {
+   "from": "tcclark",
+   "to": "j6",
+   "type": "s",
+   "why": "Clark's Georgia letter push is described in the federal January 6 indictment."
+  },
+  {
+   "from": "tcclark",
+   "to": "georgia",
+   "type": "s",
+   "why": "Clark was a defendant in the Georgia case before its 2025 dismissal."
+  },
+  {
+   "from": "tcpowell",
+   "to": "georgia",
+   "type": "s",
+   "why": "Powell's plea came in the Georgia racketeering case."
+  },
+  {
+   "from": "tcellis",
+   "to": "georgia",
+   "type": "s",
+   "why": "Ellis's plea came in the Georgia racketeering case."
+  },
+  {
+   "from": "tcchesebro",
+   "to": "georgia",
+   "type": "s",
+   "why": "Chesebro's plea came in the Georgia racketeering case."
+  },
+  {
+   "from": "tcchesebro",
+   "to": "j6pardons",
+   "type": "s",
+   "why": "Chesebro, Powell and Ellis were among those named in Trump's November 2025 fake-elector pardon."
+  },
+  {
+   "from": "tcmeadows",
+   "to": "georgia",
+   "type": "s",
+   "why": "Meadows's charges ended with the dismissal of the Georgia case."
+  },
+  {
+   "from": "tcmeadows",
+   "to": "sctrumpvus",
+   "type": "t",
+   "why": "Meadows cited presidential immunity arguments in seeking Supreme Court review."
+  },
+  {
+   "from": "tcnauta",
+   "to": "docs",
+   "type": "s",
+   "why": "Nauta and De Oliveira were Trump's co-defendants in the classified documents case."
+  },
+  {
+   "from": "tcnauta",
+   "to": "sccannon",
+   "type": "s",
+   "why": "Cannon's dismissal of the case set up the appeal that DOJ then dropped."
+  },
+  {
+   "from": "tcbarrack",
+   "to": "tahnoon",
+   "type": "t",
+   "why": "Barrack's alleged UAE contacts involved the same Abu Dhabi leadership later tied to Trump family deals."
+  },
+  {
+   "from": "tchegsig",
+   "to": "yemen",
+   "type": "s",
+   "why": "The Signal chat discussed the March 2025 Yemen strikes."
+  },
+  {
+   "from": "tcwitkoff",
+   "to": "wlf",
+   "type": "s",
+   "why": "Witkoff co-founded World Liberty and his son sold the UAE deal."
+  },
+  {
+   "from": "tcwitkoff",
+   "to": "mgx",
+   "type": "s",
+   "why": "Zach Witkoff announced the MGX $2 billion deal using World Liberty's USD1."
+  },
+  {
+   "from": "tcwitkoff",
+   "to": "jet",
+   "type": "s",
+   "why": "Witkoff helped broker Qatar's offer of the 747."
+  }
+ ]
+}

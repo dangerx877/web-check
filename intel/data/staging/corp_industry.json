@@ -1,0 +1,450 @@
+{
+ "items": [
+  {
+   "id": "civwdiesel",
+   "area": "trump1",
+   "level": "business",
+   "title": "Volkswagen pleads guilty in diesel emissions cheating, pays $4.3 billion",
+   "grade": "g1",
+   "date": "2015–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Volkswagen fitted about 590,000 U.S. diesel cars with 'defeat device' software that cheated emissions tests. In January 2017 the company agreed to plead guilty to conspiracy to defraud, obstruction of justice and entry of goods by false statement and pay $2.8 billion in criminal penalties plus $1.5 billion in civil penalties; Judge Sean Cox accepted the plea in March 2017. Six executives were indicted; separate civil settlements required over $15 billion for buybacks and pollution mitigation.",
+   "response": "Volkswagen admitted the conduct, apologized and said it was working to regain trust.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/01/11/509318791/volkswagen-to-plead-guilty-pay-4-3-billion-in-emissions-scheme-settlement"
+    }
+   ]
+  },
+  {
+   "id": "cigmignition",
+   "area": "recent",
+   "level": "business",
+   "title": "GM admits hiding ignition-switch defect, forfeits $900 million under deferred prosecution",
+   "grade": "g2",
+   "date": "2014–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "General Motors admitted it failed to disclose a deadly ignition-switch defect to NHTSA and misled consumers for years; the defect was later tied to more than 100 deaths in GM's own compensation program. In September 2015 the Manhattan U.S. Attorney filed wire-fraud and concealment charges deferred for three years, with a $900 million forfeiture and an independent monitor. No individual executive was charged, which drew criticism.",
+   "response": "GM CEO Mary Barra called the episode a failure and set up a victim compensation fund; GM accepted responsibility under the agreement.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-criminal-charges-against-general-motors-and-deferred"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/storyline/gm-recall/gm-appoint-monitor-pay-900m-fine-over-faulty-ignition-switches-n429136"
+    }
+   ]
+  },
+  {
+   "id": "citoyota",
+   "area": "recent",
+   "level": "business",
+   "title": "Toyota pays $1.2 billion criminal penalty for misleading public on unintended acceleration",
+   "grade": "g2",
+   "date": "2009–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Toyota admitted it concealed and made deceptive statements about two safety defects causing unintended acceleration, behind the recall of more than 10 million vehicles in 2009–2010. In March 2014 it entered a deferred prosecution agreement on a wire-fraud charge with a $1.2 billion penalty, then the largest criminal penalty imposed on an automaker, plus an independent monitor. Toyota separately settled a class action for about $1.2 billion in 2012.",
+   "response": "Toyota said it had made changes to become a more responsive company and accepted the agreement.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-criminal-charge-against-toyota-motor-corporation-and"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2014/03/19/291475017/toyotas-1-2b-settlement-puts-criminal-probe-to-rest"
+    }
+   ]
+  },
+  {
+   "id": "citakata",
+   "area": "trump1",
+   "level": "business",
+   "title": "Takata pleads guilty to airbag test fraud, pays $1 billion",
+   "grade": "g1",
+   "date": "2000–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Japanese airbag maker Takata falsified test data to hide that its ammonium-nitrate inflators could rupture and spray metal fragments, a defect linked to at least 16 deaths at the time and the largest auto recall in U.S. history. On February 27, 2017 it pleaded guilty to wire fraud and was sentenced to $1 billion: a $25 million fine, $125 million for victims and $850 million for automakers. Three executives were indicted.",
+   "response": "Takata's CEO apologized and the company later filed for bankruptcy.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/takata-corporation-pleads-guilty-sentenced-pay-1-billion-criminal-penalties-airbag-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/02/28/517647864/takata-pleads-guilty-in-air-bag-scheme-will-pay-1-billion-in-penalties"
+    }
+   ]
+  },
+  {
+   "id": "civaldez",
+   "area": "modern",
+   "level": "business",
+   "title": "Exxon pleads guilty over Exxon Valdez spill; $1 billion criminal and civil settlement",
+   "grade": "g1",
+   "date": "1989–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "finding": "The tanker Exxon Valdez spilled about 11 million gallons of crude into Alaska's Prince William Sound in March 1989. In 1991 Exxon Corporation and Exxon Shipping pleaded guilty to misdemeanor environmental charges in a package of about $1 billion in criminal fines, restitution and civil damages, then the largest ever for environmental violations. The spill also prompted the Oil Pollution Act of 1990.",
+   "response": "Exxon accepted the settlement and said it had spent billions on cleanup.",
+   "sources": [
+    {
+     "name": "EPA (archive)",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/exxon-pay-record-one-billion-dollars-criminal-fines-and-civil-damages-connection-alaskan.html"
+    }
+   ]
+  },
+  {
+   "id": "ciexxonbaker",
+   "area": "recent",
+   "level": "courts",
+   "title": "Exxon Shipping v. Baker: Supreme Court cuts Valdez punitive damages from $2.5 billion to about $500 million",
+   "grade": "lw",
+   "date": "1994–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "A 1994 Alaska jury awarded $5 billion in punitive damages to fishermen and others harmed by the Valdez spill; the Ninth Circuit cut it to $2.5 billion. In June 2008 the Supreme Court, 5-3, held that under maritime law punitive damages should not exceed compensatory damages, reducing the award to about $507.5 million. The 1:1 ratio is cited in later corporate punitive-damages fights.",
+   "response": "Exxon argued it had already paid billions in cleanup and settlements; plaintiffs said the ruling let it off lightly after 19 years of litigation.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2008/06/25/supreme-court-slashes-2-5b-exxon-valdez-award/"
+    },
+    {
+     "name": "Cornell (Social Science and the Law)",
+     "url": "https://blogs.cornell.edu/social-science-and-the-law/student-projects/punitive-damages-exxon-v-baker"
+    }
+   ]
+  },
+  {
+   "id": "cipgecamp",
+   "area": "trump1",
+   "level": "business",
+   "title": "PG&E pleads guilty to 84 counts of involuntary manslaughter for 2018 Camp Fire",
+   "grade": "g1",
+   "date": "2018–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Camp Fire, started by PG&E transmission equipment in November 2018, killed 85 people and destroyed most of Paradise, California. On June 16, 2020 the utility pleaded guilty in Butte County to 84 counts of involuntary manslaughter and one count of unlawfully starting a fire; the penalty was about $3.5 million in fines and fees, while victims were compensated through PG&E's bankruptcy.",
+   "response": "CEO Bill Johnson told the court: 'Our equipment started that fire,' and apologized.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/06/16/879008760/pg-e-pleads-guilty-on-2018-california-camp-fire-our-equipment-started-that-fire"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/pg-e-pleads-guilty-84-counts-manslaughter-devastating-camp-fire-n1231256"
+    }
+   ]
+  },
+  {
+   "id": "cipgesanbruno",
+   "area": "recent",
+   "level": "business",
+   "title": "PG&E convicted of pipeline-safety violations and obstructing NTSB after San Bruno blast",
+   "grade": "g1",
+   "date": "2010–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A PG&E gas pipeline exploded in San Bruno, California in September 2010, killing eight people. In August 2016 a federal jury convicted PG&E of five Natural Gas Pipeline Safety Act violations and obstructing the NTSB investigation, acquitting it of other counts. The court imposed the $3 million maximum fine, five years of probation and a compliance program; the probation later expanded to wildfire oversight.",
+   "response": "PG&E said it disagreed with the verdict but had made changes to improve safety.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Cal.",
+     "url": "https://www.justice.gov/usao-ndca/pr/pge-found-guilty-obstruction-agency-proceeding-and-multiple-violations-natural-gas"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/08/09/489401025/utility-giant-pg-e-convicted-of-violating-gas-pipeline-safety-laws"
+    }
+   ]
+  },
+  {
+   "id": "ciexxonclimate",
+   "area": "trump1",
+   "level": "business",
+   "title": "ExxonMobil climate-deception probes and state suits; Supreme Court lets Massachusetts case proceed",
+   "grade": "g5",
+   "date": "2015–present",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After 2015 reporting that Exxon scientists studied climate risks from the late 1970s while the company publicly cast doubt on the science, Massachusetts and New York investigated whether it misled investors and consumers. In January 2019 the Supreme Court declined Exxon's appeal, letting Massachusetts demand records back to 1976; the state sued in 2019 and its high court later let the suit go forward. New York's securities-fraud suit ended in a December 2019 trial ruling for Exxon. Dozens of states and cities have filed similar suits, none yet decided on the merits against Exxon.",
+   "response": "Exxon calls the suits 'meritless' and politically motivated, and says it disclosed climate risks properly.",
+   "sources": [
+    {
+     "name": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/07012019/exxon-climate-fraud-investigation-supreme-court-ruling-massachusetts-attorney-general-healey"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/climate-change-massachusetts-exxon-lawsuit-proceed"
+    }
+   ]
+  },
+  {
+   "id": "cipfaswater",
+   "area": "biden",
+   "level": "business",
+   "title": "DuPont, Chemours, Corteva and 3M agree to more than $11 billion in PFAS drinking-water settlements",
+   "grade": "g4",
+   "date": "1950s–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Utilities sued the makers of PFAS 'forever chemicals' used in Teflon, Scotchgard and firefighting foam for contaminating drinking water. In June 2023 DuPont, Chemours and Corteva agreed to pay $1.185 billion and 3M at least $10 billion (about $10.3 billion) to public water systems in federal multidistrict litigation, just before the first bellwether trial. The companies admitted no wrongdoing; state and federal claims remain separate, and EPA set the first national PFAS drinking-water limits in 2024.",
+   "response": "The companies denied liability and said the settlements avoided costly litigation; 3M said it would stop making PFAS by the end of 2025.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2023/06/02/pfas-chemicals-companies-billions-settlement-water"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/1-18-billion-deal-reached-over-drinking-water-contamination-by-forever-chemicals"
+    }
+   ]
+  },
+  {
+   "id": "ci3mearplug",
+   "area": "biden",
+   "level": "business",
+   "title": "3M pays $6 billion to settle service members' defective Combat Arms earplug suits",
+   "grade": "g4",
+   "date": "2003–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "3M and its acquired unit Aearo sold Combat Arms Earplugs Version 2 to the military from about 2003 to 2015. In 2018 3M paid $9.1 million to resolve a whistleblower False Claims Act suit alleging it knew the plugs were too short to fit properly, with no admission of liability. About 260,000 veterans then sued over hearing loss; after an Aearo bankruptcy maneuver was dismissed, 3M agreed in August 2023 to pay $6 billion through 2029, without admitting fault.",
+   "response": "3M said the settlement was not an admission of liability and that the earplugs were safe and effective when used properly.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/3m-company-agrees-pay-91-million-resolve-allegations-it-supplied-united-states-defective-dual"
+    },
+    {
+     "name": "3M",
+     "url": "https://news.3m.com/2023-08-29-3M-Announces-Combat-Arms-Settlement"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/industry/2023/08/29/3m-agrees-to-pay-6b-to-settle-earplug-lawsuits/"
+    }
+   ]
+  },
+  {
+   "id": "ciroundup",
+   "area": "trump1",
+   "level": "business",
+   "title": "Bayer agrees to pay up to $10.9 billion to settle Monsanto Roundup cancer suits",
+   "grade": "g4",
+   "date": "2015–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the WHO's cancer agency classed glyphosate as 'probably carcinogenic' in 2015, juries returned large verdicts against Monsanto, which Bayer bought in 2018, including a $2 billion award in 2019 (later reduced). In June 2020 Bayer agreed to pay up to $10.9 billion to resolve about 75% of some 125,000 claims, without admitting liability. EPA has maintained that glyphosate is not likely carcinogenic when used as directed.",
+   "response": "Bayer says decades of science and regulators worldwide show Roundup is safe, and that it settled to end uncertainty.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/bayer-roundup-monsanto-settle-lawsuits"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/bayer-will-pay-up-to-10.9b-to-resolve-roundup-litigation"
+    }
+   ]
+  },
+  {
+   "id": "cidurnell",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Monsanto v. Durnell: Supreme Court bars state failure-to-warn suits over Roundup labels",
+   "grade": "lw",
+   "date": "2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "On June 25, 2026 the Supreme Court ruled for Bayer, with Justice Kavanaugh writing that federal pesticide law demands uniform labels, so consumers cannot sue under state law for the lack of a cancer warning EPA did not require. The ruling is expected to end thousands of Roundup failure-to-warn claims; Bayer had separately proposed a $7.25 billion class settlement earlier in 2026. The Trump administration's solicitor general backed Bayer's position.",
+   "response": "Bayer welcomed the decision; plaintiffs' lawyers said it leaves cancer victims without a remedy and that other claims will continue.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-ruling-blocks-thousands-of-lawsuits-against-maker-of-roundup-weedkiller"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/06/25/roundup-supreme-court-durnell-cancer-warning-bayer/"
+    }
+   ]
+  },
+  {
+   "id": "cidukecoalash",
+   "area": "recent",
+   "level": "business",
+   "title": "Duke Energy subsidiaries plead guilty to coal-ash Clean Water Act crimes, pay $102 million",
+   "grade": "g1",
+   "date": "2014–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "In February 2014 a pipe under a Duke Energy coal-ash pond in Eden, North Carolina collapsed, coating about 70 miles of the Dan River in ash. In May 2015 three Duke subsidiaries pleaded guilty to nine misdemeanor Clean Water Act counts at several plants and paid $102 million, then the largest federal criminal environmental fine in North Carolina history, with five years of probation. Prosecutors said employees had warned of leaks for years without action.",
+   "response": "Duke Energy said it was 'accountable' and committed to closing its ash basins safely.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/duke-energy-subsidiaries-plead-guilty-and-sentenced-pay-102-million-clean-water-act-crimes"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2015/05/14/duke-energy-pleads-guilty-to-environmental-crimes-in-north-carolina/"
+    }
+   ]
+  },
+  {
+   "id": "cibhopal",
+   "area": "modern",
+   "level": "business",
+   "title": "Bhopal gas leak at Union Carbide's Indian plant kills thousands; $470 million settlement, local unit later convicted",
+   "grade": "g1",
+   "date": "1984–2010",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "None",
+   "finding": "On December 2–3, 1984 methyl isocyanate leaked from a pesticide plant run by Union Carbide India Limited, majority-owned by U.S.-based Union Carbide, killing 2,259 people by official count and thousands more by other estimates. U.S. courts sent the suits to India, where Union Carbide paid $470 million in a 1989 settlement critics called inadequate. CEO Warren Anderson was briefly arrested but never returned to face charges; in 2010 an Indian court convicted Union Carbide India and seven Indian executives of negligence. Dow bought Union Carbide in 2001.",
+   "response": "Dow says it never owned or operated the plant and that the 1989 settlement resolved Union Carbide's liability.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/seven-convicted-in-india-gas-leak"
+    },
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/asa200022009en.pdf"
+    },
+    {
+     "name": "Dow",
+     "url": "https://corporate.dow.com/en-us/about/legal/issues/bhopal"
+    }
+   ]
+  },
+  {
+   "id": "cieastpal",
+   "area": "biden",
+   "level": "business",
+   "title": "Norfolk Southern East Palestine derailment: $310 million federal settlement and $600 million class deal",
+   "grade": "g4",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A Norfolk Southern train carrying vinyl chloride derailed in East Palestine, Ohio on February 3, 2023; crews vented and burned five tank cars, forcing evacuations. The NTSB tied the crash to an overheated wheel bearing and found the vent-and-burn was unnecessary. In May 2024 Norfolk Southern agreed to pay over $310 million to resolve federal claims, including a $15 million civil penalty, plus a separate $600 million class settlement with residents. A bipartisan Railway Safety Act stalled in Congress.",
+   "response": "Norfolk Southern said it had made 'meaningful progress' and committed to East Palestine's recovery, while disputing some NTSB findings.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/united-states-reaches-over-310-million-settlement-norfolk-southern-address-harms-caused-east"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/05/23/nx-s1-4977548/norfolk-southern-will-pay-310-million-for-2023-ohio-train-derailment"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "civaldez",
+   "to": "ciexxonbaker",
+   "type": "s",
+   "why": "The Valdez spill's private damages case produced the Supreme Court's 1:1 punitive-damages cap."
+  },
+  {
+   "from": "cipgesanbruno",
+   "to": "cipgecamp",
+   "type": "s",
+   "why": "PG&E was still on federal criminal probation from the San Bruno case when its equipment started the Camp Fire."
+  },
+  {
+   "from": "cigmignition",
+   "to": "citoyota",
+   "type": "s",
+   "why": "The SDNY modeled GM's deferred prosecution and forfeiture on the Toyota agreement a year earlier."
+  },
+  {
+   "from": "civwdiesel",
+   "to": "cboeing",
+   "type": "t",
+   "why": "Both are corporate pleas or deals for defrauding regulators; Boeing's case ended with the charge dropped rather than a plea."
+  },
+  {
+   "from": "cstdoil",
+   "to": "ciexxonclimate",
+   "type": "s",
+   "why": "ExxonMobil descends from the Standard Oil companies broken up in 1911."
+  },
+  {
+   "from": "civaldez",
+   "to": "zbpplea",
+   "type": "t",
+   "why": "Valdez set the environmental-penalty record that BP's 2013 Deepwater Horizon plea far exceeded."
+  },
+  {
+   "from": "cibhopal",
+   "to": "ciroundup",
+   "type": "t",
+   "why": "Union Carbide and Monsanto were both U.S. chemical makers whose liabilities passed to buyers (Dow, Bayer)."
+  },
+  {
+   "from": "ciroundup",
+   "to": "cidurnell",
+   "type": "s",
+   "why": "The Roundup litigation wave led Bayer to seek Supreme Court preemption of failure-to-warn claims."
+  },
+  {
+   "from": "cipfaswater",
+   "to": "ci3mearplug",
+   "type": "t",
+   "why": "3M faced its two largest mass-tort settlements, PFAS and earplugs, in the same year."
+  },
+  {
+   "from": "bstaggers",
+   "to": "cieastpal",
+   "type": "t",
+   "why": "Rail deregulation since the Staggers Act framed the debate over safety rules after East Palestine."
+  },
+  {
+   "from": "zubb",
+   "to": "cidukecoalash",
+   "type": "t",
+   "why": "Both were Obama-era criminal cases over Appalachian coal operations' safety and environmental failures."
+  },
+  {
+   "from": "cidukecoalash",
+   "to": "cipgesanbruno",
+   "type": "t",
+   "why": "Both utilities were placed on federal criminal probation with monitors in the mid-2010s."
+  }
+ ]
+}

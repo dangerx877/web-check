@@ -100,3 +100,21 @@ Each agent gets a cap of 25–30 searches and its own scratch folder. Before mer
   - the 2018 SEC settlement and the 2025 SEC suit;
   - the 2025 split with Trump.
   Link to the existing usaid item.
+
+## Round 5 (partial, stopped by the usage limit on 2026-12-10)
+Merged so far: trump_circle (18 items), jfk_lbj (8), corp_finance_health (18), corp_industry (16).
+To resume, rerun these agents with the same files; each loads its file and continues:
+- musk (mu): saved nothing
+- tech_network (tn): saved nothing
+- trump_circle (tc)
+- jfk_lbj (jl)
+- corp_finance_health (cf)
+- corp_industry (ci)
+
+New request: government contracting corruption and related businesses (prefix gc). Topics:
+- revolving door and contractor fraud;
+- the False Claims Act's biggest recoveries;
+- no-bid and emergency contracts: Iraq, Katrina, COVID PPE, the 2025 detention and wall contracts;
+- earmarks and Duke Cunningham–style bribery;
+- the GSA and Pentagon procurement scandals: Ill Wind and Fat Leonard, both of which exist, so link to them.
+Also pending: the 50 states (5 agents).

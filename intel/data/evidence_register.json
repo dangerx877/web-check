@@ -25465,6 +25465,1586 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2"
+  },
+  {
+   "id": "tcbannon",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-Trump strategist Steve Bannon convicted of contempt of Congress, sentenced to four months",
+   "grade": "g1",
+   "date": "2022–2024",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "A federal jury in July 2022 convicted Steve Bannon, Trump's former White House chief strategist, on two misdemeanor counts of contempt of Congress for defying a subpoena from the House January 6 committee. Judge Carl Nichols sentenced him in October 2022 to four months and a $6,500 fine; after his appeal failed he served the sentence in 2024.",
+   "response": "Bannon called the prosecution political and said he relied on Trump's claim of executive privilege and his lawyer's advice.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office D.C.",
+     "url": "https://www.justice.gov/usao-dc/pr/stephen-k-bannon-sentenced-four-months-prison-two-counts-contempt-congress"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/10/21/1130327514/steve-bannon-sentencing-jan-6-committee"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcbannonwall",
+   "area": "trump2",
+   "level": "business",
+   "title": "Bannon pleads guilty in New York 'We Build the Wall' donor-fraud case after federal pardon",
+   "grade": "g1",
+   "date": "2020–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Federal prosecutors charged Bannon in August 2020 over the We Build the Wall fundraising campaign; Trump pardoned him in January 2021 before trial. The Manhattan DA then brought state charges, and on February 11, 2025, Bannon pleaded guilty to first-degree scheme to defraud, receiving a three-year conditional discharge with no jail time and a bar on running or fundraising for charities in New York.",
+   "response": "Bannon called the case 'political persecution'; his lawyer called it flimsy.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/steve-bannon-pleads-guilty-new-york-build-wall-case-rcna191672"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/steve-bannon-guilty-plea-we-build-the-wall-donor-fraud-new-york"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcnavarro",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-trade adviser Peter Navarro convicted of contempt of Congress, serves four months",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "A jury convicted Peter Navarro in September 2023 on two misdemeanor counts for refusing documents and testimony to the House January 6 committee. Judge Amit Mehta sentenced him in January 2024 to four months and a $9,500 fine; he became the first former White House official imprisoned for contempt of Congress, and in 2025 returned as Trump's senior trade counselor.",
+   "response": "Navarro said executive privilege barred his testimony and called the case a partisan prosecution.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/01/25/1226836737/peter-navarro-sentence-contempt-congress"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/trump-adviser-peter-navarro-sentenced-defying-jan-6-committee-subpoena-rcna135457"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcweisstax",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump Organization CFO Allen Weisselberg pleads guilty to 15 tax-fraud felonies",
+   "grade": "g1",
+   "date": "2021–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Allen Weisselberg, longtime Trump Organization chief financial officer, pleaded guilty in August 2022 to 15 felonies over about $1.7 million in untaxed perks such as an apartment, cars and school tuition. He testified against the company, which was convicted in December 2022, and served about 100 days at Rikers Island in 2023.",
+   "response": "The Trump Organization said Weisselberg pleaded to avoid a long sentence and that the case was political.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/ex-trump-cfo-allen-weisselberg-sentenced-perjury-trump-civil-fraud-tri-rcna147144"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcweissperj",
+   "area": "biden",
+   "level": "business",
+   "title": "Weisselberg pleads guilty to perjury from Trump civil-fraud testimony, jailed five months",
+   "grade": "g1",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In March 2024 Weisselberg pleaded guilty to two counts of perjury for lying under oath in the New York attorney general's civil fraud case, including about the size of Trump's Trump Tower triplex. He was sentenced in April 2024 to five months at Rikers Island, his second jail term.",
+   "response": "His lawyer said he wanted to put the matter behind him; he did not implicate Trump in the plea.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/allen-weisselberg-perjury-sentencing-trump-organization-cfo"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/ex-trump-cfo-allen-weisselberg-sentenced-perjury-trump-civil-fraud-tri-rcna147144"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcgiuli148",
+   "area": "biden",
+   "level": "courts",
+   "title": "Jury orders Rudy Giuliani to pay $148 million for defaming Georgia election workers",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After a federal judge found Trump lawyer Rudy Giuliani liable by default for falsely accusing election workers Ruby Freeman and Shaye Moss of fraud, a jury in December 2023 awarded them about $148 million. Giuliani filed for bankruptcy, was held in contempt for stalling asset turnover, and settled in January 2025, agreeing to stop defaming them.",
+   "response": "Giuliani said the verdict was 'absurd' and that he did not get a fair trial; he later agreed not to repeat the accusations.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-disbarred-new-york-spreading-donald-trumps-2020-election-rcna159972"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2024/07/02/rudy-giuliani-disbarred-new-york"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcgiulibar",
+   "area": "biden",
+   "level": "courts",
+   "title": "New York court disbars Giuliani for false statements about the 2020 election",
+   "grade": "g2",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "New York suspended Giuliani's law license in June 2021, and on July 2, 2024, the Appellate Division, First Department, disbarred him, finding he made false and sometimes perjurious statements to courts, state lawmakers and the grievance committee about the 2020 election. D.C. also disbarred him later in 2024.",
+   "response": "Giuliani's lawyer said they were weighing appeals; Giuliani called the decision politically motivated.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/giuliani-disbarred-in-new-york-as-court-finds-he-repeatedly-lied-about-trumps-2020-election-loss"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-disbarred-new-york-spreading-donald-trumps-2020-election-rcna159972"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tceastman",
+   "area": "trump2",
+   "level": "courts",
+   "title": "California disbars Trump election lawyer John Eastman",
+   "grade": "g2",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A State Bar Court judge recommended in March 2024 that John Eastman, author of the plan for Vice President Pence to reject electoral votes, be disbarred; the review department affirmed in July 2025, and the California Supreme Court ordered him disbarred for egregious and deceitful conduct. He was also charged in Georgia and Arizona; the Georgia charges were dismissed in November 2025.",
+   "response": "Eastman's lawyers said he gave good-faith legal advice protected by the First Amendment and sought U.S. Supreme Court review.",
+   "sources": [
+    {
+     "name": "State Bar of California",
+     "url": "https://www.calbar.ca.gov/news/attorney-john-eastman-disbarred-california-supreme-court"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/attorney-john-eastman-gets-disbarred"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcclark",
+   "area": "trump2",
+   "level": "courts",
+   "title": "D.C. disciplinary board recommends disbarring ex-DOJ official Jeffrey Clark, now a Trump regulatory official",
+   "grade": "g2",
+   "date": "2022–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Jeffrey Clark, the acting civil division chief who in late 2020 pushed a DOJ letter urging Georgia to reconsider its results, was charged by the D.C. bar. On July 31, 2025, a majority of the Board on Professional Responsibility recommended disbarment for attempted dishonesty; two members favored a three-year suspension, and the D.C. Court of Appeals holds the final decision. Clark was serving as acting head of the White House regulatory office (OIRA) at the time.",
+   "response": "Clark called it 'disappointing news from a 100% politicized DC Bar process.'",
+   "sources": [
+    {
+     "name": "D.C. Bar",
+     "url": "https://dcbar.org/Attorney-Discipline/Disciplinary-Decisions/Disciplinary-Case?docketno=22-BD-039"
+    },
+    {
+     "name": "E&E News",
+     "url": "https://www.eenews.net/articles/trump-regulatory-czar-jeffrey-clark-should-be-disbarred-for-role-in-2020-election-plot-disciplinary-board-rules"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcpowell",
+   "area": "biden",
+   "level": "courts",
+   "title": "Trump campaign lawyer Sidney Powell pleads guilty in Georgia election case",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On October 19, 2023, Sidney Powell pleaded guilty to six misdemeanor counts of conspiracy to commit intentional interference with election duties, tied to the Coffee County voting-system breach. She received six years' probation and a $6,000 fine and agreed to testify; first-offender status allows the record to be cleared.",
+   "response": "Powell said little publicly; Trump's lawyer said the plea showed the racketeering case was weak.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/10/19/1207076719/sidney-powell-georgia-guilty-plea"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcellis",
+   "area": "biden",
+   "level": "courts",
+   "title": "Trump campaign lawyer Jenna Ellis pleads guilty to a Georgia felony",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On October 24, 2023, Jenna Ellis pleaded guilty to aiding and abetting false statements to Georgia legislators, receiving five years' probation, $5,000 restitution and community service. In court she tearfully said she should have verified the fraud claims she repeated. Colorado had already censured her in March 2023 for false election statements.",
+   "response": "Ellis apologized in court; she later said she remained a Trump supporter.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/10/24/1208198441/jenna-ellis-georgia-guilty-plea"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/jenna-ellis-pleads-guilty-over-efforts-in-georgia-to-overturn-2020-election"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcchesebro",
+   "area": "biden",
+   "level": "courts",
+   "title": "Fake-elector architect Kenneth Chesebro pleads guilty in Georgia",
+   "grade": "g1",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Kenneth Chesebro, who wrote memos proposing alternate Trump electors in states Biden won, pleaded guilty on October 20, 2023, to one felony count of conspiracy to file false documents. He received five years' probation and $5,000 restitution. He faced related charges in Wisconsin and Arizona, and Wisconsin's bar later disciplined him.",
+   "response": "His lawyers said he took the deal to avoid a racketeering trial and maintained his legal theories were good-faith advocacy.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/lawyer-kenneth-chesebro-pleads-guilty-over-efforts-to-overturn-trumps-2020-loss-in-georgia"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcmeadows",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Ex-chief of staff Mark Meadows: Georgia racketeering charges dismissed after failed federal-removal bid",
+   "grade": "g3",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Mark Meadows was indicted in Georgia in August 2023, including over Trump's call asking Georgia's secretary of state to 'find' votes, and in Arizona in April 2024 over fake electors. Courts refused to move the Georgia case to federal court, and the Supreme Court declined review in November 2024. Georgia's substitute prosecutor Peter Skandalakis dropped the whole case in November 2025.",
+   "response": "Meadows pleaded not guilty and argued he acted as a federal official; Skandalakis said the conduct belonged in federal court and pursuing it would not serve Georgians.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-request-by-ex-trump-chief-of-staff-meadows-to-move-georgia-case"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcnauta",
+   "area": "trump2",
+   "level": "business",
+   "title": "Trump aide Walt Nauta and Mar-a-Lago manager Carlos De Oliveira: documents charges dropped",
+   "grade": "g3",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Valet Walt Nauta (eight counts) and property manager Carlos De Oliveira (four counts) were charged alongside Trump with obstruction and false statements, including an alleged effort to delete Mar-a-Lago security footage. After Judge Cannon dismissed the case in July 2024, the special counsel appealed as to them; the Justice Department dropped the appeal in January 2025 and the case ended in February 2025.",
+   "response": "Both pleaded not guilty; the interim U.S. attorney gave no reason for dropping the case.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/11/nx-s1-5293113/trump-document-case-nauta-de-oliveira"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-documents-case-walt-nauta-carlos-de-oliveira-case-dismissed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcbarrack",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump inaugural chair Tom Barrack acquitted of acting as UAE agent",
+   "grade": "g3",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Tom Barrack, chair of Trump's 2017 inaugural committee, was charged in 2021 with secretly advancing UAE interests with the campaign and administration and with lying to the FBI. A Brooklyn jury acquitted him of all nine counts in November 2022. Trump named him ambassador to Turkey in 2025.",
+   "response": "Barrack's lawyers said the UAE contacts were normal business and that the government mischaracterized investments in his firm Colony.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/jury-finds-trump-ally-tom-barrack-not-guilty-of-foreign-agent-charges"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2022/11/4/trump-ally-tom-barrack-acquitted-of-illicit-uae-lobbying"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tctmtginsider",
+   "area": "biden",
+   "level": "business",
+   "title": "Three investors in Trump Media's SPAC imprisoned for insider trading",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Brothers Michael and Gerald Shvartsman of Florida pleaded guilty and Bruce Garelick, a director of Digital World Acquisition Corp., was convicted at trial for trading on secret news of the planned merger with Trump Media, making more than $22 million. They received 28, 22 and 28 months in 2024. No one at Trump Media was accused.",
+   "response": "Trump Media was not a party; the defendants admitted or were found guilty of the trades.",
+   "sources": [
+    {
+     "name": "U.S. Attorney SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/two-individuals-plead-guilty-participating-insider-trading-scheme-based-spac-merger"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/business-news/investor-convicted-trump-media-insider-trading-case-rcna151537"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tchegsig",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Pentagon inspector general: Hegseth's Signal chat on Yemen strikes risked troops and broke rules",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After a journalist was accidentally added to a March 2025 Signal chat, the Defense Department inspector general found Secretary Pete Hegseth sent sensitive, nonpublic operational details of Houthi strikes from his personal phone, risking compromise that could harm U.S. personnel, and violated department device and records rules. The report did not decide whether he had declassified the material, which he had authority to do.",
+   "response": "Hegseth posted: 'No classified information. Total exoneration. Case closed.' FactCheck.org said the report was not an exoneration.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/03/nx-s1-5630519/signalgate-pete-hegseth-inspector-general-report"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/12/pentagon-inspector-general-report-not-total-exoneration-for-hegseth/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcwitkoff",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Envoy Steve Witkoff kept World Liberty crypto stake while negotiating with Gulf states",
+   "grade": "g4",
+   "date": "2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Steve Witkoff, Trump's Middle East and later Russia envoy, co-founded World Liberty Financial with the Trump family; his son Zach announced an Abu Dhabi fund's $2 billion deal using the firm's stablecoin. Disclosures showed he earned about $107 million from the venture and still held an interest months after promising divestment, and he helped broker Qatar's offer of a 747. Senators and House Democrats sought investigations; no official finding has been made.",
+   "response": "A spokesman said Witkoff 'does not discuss WLF or any other personal business while conducting his official duties' and is divesting.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-09-17/steve-witkoff-is-still-holding-trump-linked-crypto-assets"
+    },
+    {
+     "name": "Sen. Warren",
+     "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-murphy-investigate-ethics-conflicts-related-to-trumps-envoy-to-the-middle-east"
+    },
+    {
+     "name": "Good Morning America",
+     "url": "https://www.goodmorningamerica.com/news/story/steve-witkoff-earned-107m-trump-affiliated-crypto-venture-136307300"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "jl1948box13",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Lyndon Johnson wins 1948 Texas Senate runoff by 87 votes after late 'Box 13' returns",
+   "grade": "g4",
+   "date": "1948",
+   "year": 1948,
+   "president": "Harry S. Truman",
+   "finding": "Six days after the August 28, 1948 Democratic runoff against Coke Stevenson, officials in Alice, Jim Wells County, reported 202 additional Precinct 13 ballots, 200 for Johnson and 2 for Stevenson, giving Johnson an 87-vote statewide margin. The area was dominated by George Parr, the 'Duke of Duval'. In 1977 election judge Luis Salas told the AP that Parr had directed about 200 votes be added and that he had lied in the 1948 inquiry. No court ever ruled on the fraud question; the original ballot box was never produced.",
+   "response": "Johnson maintained he won fairly and that Stevenson's side also benefited from irregular votes elsewhere; biographer Robert Caro concludes the election was stolen, while other historians stress that vote fraud was common on both sides in Texas then.",
+   "sources": [
+    {
+     "name": "Wikipedia: Box 13 scandal",
+     "url": "https://www.Wikipedia.com/wiki/Box_13_scandal"
+    },
+    {
+     "name": "AP via KSAT: Uncovering LBJ's stolen election",
+     "url": "https://www.ksat.com/news/politics/2023/03/31/ap-was-there-uncovering-lyndon-b-johnsons-stolen-election/"
+    },
+    {
+     "name": "Seattle Times (1998): Box 13 still a mystery",
+     "url": "https://archive.seattletimes.com/archive/19980823/2768084/9-is-still-a-mystery----ballot-box-is-symbol-of-controversy-over-lbj-election-result"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlfortas48",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Abe Fortas wins Justice Hugo Black's stay that keeps Johnson on the 1948 ballot",
+   "grade": "wn",
+   "date": "Sept. 1948",
+   "year": 1948,
+   "president": "Harry S. Truman",
+   "finding": "After the state Democratic executive committee certified Johnson by one vote, Stevenson obtained a federal district court injunction keeping Johnson's name off the general-election ballot pending a fraud inquiry. Johnson's lawyer Abe Fortas took the case to Justice Hugo Black, the circuit justice, who stayed the injunction on jurisdictional grounds (federal courts had no authority over a state party primary). The fraud inquiry ended and Johnson won the November election; the merits of the Box 13 returns were never adjudicated.",
+   "response": "Johnson's side argued federal courts lacked jurisdiction over a party primary; Stevenson's side said the ruling blocked any examination of the evidence.",
+   "sources": [
+    {
+     "name": "Wikipedia: 1948 U.S. Senate election in Texas",
+     "url": "https://www.wikipedia.com/wiki/1948_United_States_Senate_election_in_Texas"
+    },
+    {
+     "name": "The Jackson List: LBJ v. Stevenson",
+     "url": "https://thejacksonlist.com/wp-content/uploads/2014/02/20081103-Jackson-List-LBJ-v.-Stevenson.pdf"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlktbc",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Johnsons build broadcasting fortune from KTBC after favorable FCC rulings",
+   "grade": "g4",
+   "date": "1943–1963",
+   "year": 1943,
+   "president": "Franklin D. Roosevelt",
+   "finding": "In 1943 Lady Bird Johnson bought failing Austin station KTBC for $17,500 from her inheritance while her husband sat on the House Naval Affairs Committee. The FCC quickly approved the purchase and later expansions in power and hours, and KTBC-TV went on air in 1952, for years without VHF competition in Austin. Robert Caro and other historians document Lyndon Johnson's contacts with FCC officials; by 1964 Time described the family as multimillionaires, largely from broadcasting.",
+   "response": "Johnson said he never sought favors and that the station was his wife's; the FCC told Time that Johnson never tried to intervene in its rulings. The holdings were placed in a trust when he became president.",
+   "sources": [
+    {
+     "name": "Slate: The honest graft of Lady Bird Johnson",
+     "url": "https://www.slate.com/articles/news_and_politics/press_box/2007/07/the_honest_graft_of_lady_bird_johnson.html"
+    },
+    {
+     "name": "Time (1964): The Multimillionaire",
+     "url": "https://time.com/archive/6813738/the-presidency-the-multimillionaire"
+    },
+    {
+     "name": "Reason/Volokh: LBJ's TV station and the blind trust",
+     "url": "https://reason.com/volokh/2025/01/01/president-lyndon-b-johnsons-tv-station-and-the-blind-trust/"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlbrownroot",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "IRS finds Brown & Root bonuses funneled to Rep. Johnson's 1941 Senate campaign; probe halted",
+   "grade": "g4",
+   "date": "1940–1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "finding": "Brown & Root, the Houston contractor of Herman and George Brown, won major federal work with Johnson's support, including the 1940 Corpus Christi Naval Air Station contract. An IRS investigation (1942–1944) led by agent Elmer Charles Werner found company bonuses paid to executives that were routed into Johnson's 1941 Senate campaign and deducted as business expenses. After Johnson met President Roosevelt in January 1944 the inquiry was curtailed and the company settled for a fraction of the taxes and penalties; no one was charged.",
+   "response": "Johnson denied using personal influence on the Corpus Christi contract; the Browns called their support ordinary political giving.",
+   "sources": [
+    {
+     "name": "Accounting Today: Princeton acquires IRS investigator's LBJ records",
+     "url": "https://www.accountingtoday.com/news/princeton-library-acquires-irs-investigators-records-of-lbj-campaign-contributions"
+    },
+    {
+     "name": "Texas Observer (1956)",
+     "url": "https://www.texasobserver.org/explore/ustxtxb_obs_1956_03_28_50_00003-00000_000pdf517/"
+    },
+    {
+     "name": "NPR: Halliburton deals recall Vietnam-era controversy",
+     "url": "https://www.npr.org/2003/12/24/1569483/halliburton-deals-recall-vietnam-era-controversy"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlrmk",
+   "area": "watergate",
+   "level": "business",
+   "title": "Brown & Root consortium gets Vietnam base-building contracts; critics tie them to Johnson donations",
+   "grade": "g5",
+   "date": "1965–1972",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "finding": "Brown & Root was part of the RMK-BRJ consortium that built much of the U.S. military infrastructure in South Vietnam under cost-plus contracts worth billions. By the mid-1960s columnists and congressional Republicans suggested the company's contracts were tied to its long financial support of Johnson. Auditors faulted the consortium's accounting for materials, but no investigation found that contracts were awarded as a political favor.",
+   "response": "The company and administration said the consortium was chosen for its capacity to build quickly; Johnson defenders said the allegations were partisan.",
+   "sources": [
+    {
+     "name": "NPR: Halliburton deals recall Vietnam-era controversy",
+     "url": "https://www.npr.org/2003/12/24/1569483/halliburton-deals-recall-vietnam-era-controversy"
+    },
+    {
+     "name": "Encyclopedia.com: Kellogg Brown & Root",
+     "url": "https://encyclopedia.com/books/politics-and-business-magazines/kellogg-brown-root-inc"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlestes",
+   "area": "watergate",
+   "level": "business",
+   "title": "Texas financier and Democratic donor Billie Sol Estes convicted of fraud",
+   "grade": "g1",
+   "date": "1962–1965",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "finding": "Estes, a Pecos, Texas, promoter, ran a multimillion-dollar swindle using mortgages on nonexistent fertilizer tanks and cotton-acreage allotments transferred from displaced farmers through lease-back deals. The FBI arrested him in March 1962; he was convicted on federal fraud and conspiracy charges and sentenced to 15 years. His separate Texas swindling conviction was reversed in Estes v. Texas (1965) because the trial had been televised. Estes had given to Democratic candidates including Vice President Johnson.",
+   "response": "Estes argued his deals were legal and that he was a political target; Johnson's office said contributions did not buy favors.",
+   "sources": [
+    {
+     "name": "ABA Journal: Sept. 24, 1962, Estes scandal goes to court",
+     "url": "https://www.abajournal.com/magazine/article/sept-24-1962-estes-scandal-goes-to-court"
+    },
+    {
+     "name": "EBSCO: Billie Sol Estes is arrested for corporate fraud",
+     "url": "https://ebsco.com/research-starters/law/billie-sol-estes-arrested-corporate-fraud"
+    },
+    {
+     "name": "Time (1962): Decline & Fall",
+     "url": "https://time.com/archive/6831227/investigations-decline-fall"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlestesusda",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Agriculture Department named Estes to cotton advisory board after fining him for illegal allotments",
+   "grade": "g4",
+   "date": "1961–1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "finding": "In September 1961 the Agriculture Department fined Estes $42,000 for planting on illegally obtained cotton allotments; two months later Secretary Orville Freeman's department appointed him to the National Cotton Advisory Committee. After his arrest, congressional hearings examined USDA's handling, several department officials resigned or were dismissed for accepting favors, and Freeman acknowledged mistakes. No finding tied the secretary or the White House to the fraud.",
+   "response": "Freeman called the appointment an error and said the department itself had uncovered and penalized the allotment scheme.",
+   "sources": [
+    {
+     "name": "EBSCO: Billie Sol Estes is arrested for corporate fraud",
+     "url": "https://ebsco.com/research-starters/law/billie-sol-estes-arrested-corporate-fraud"
+    },
+    {
+     "name": "Time (1962): Still Digging",
+     "url": "https://time.com/archive/6871446/investigations-still-digging"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlmarshall",
+   "area": "watergate",
+   "level": "president",
+   "title": "Estes's uncorroborated claim that Johnson was linked to USDA official Henry Marshall's 1961 death",
+   "grade": "g5",
+   "date": "1961–1985",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "finding": "Henry Marshall, a USDA official who had questioned Estes's cotton-allotment transfers, was found shot five times with his own rifle in June 1961; the death was ruled a suicide. In 1984 a Robertson County grand jury heard Estes testify that Johnson had been involved; the grand jury and later the death certificate changed the cause of death to homicide. No one was charged, and no evidence beyond Estes's own testimony has ever connected Johnson.",
+   "response": "Johnson died in 1973; his associates and historians generally reject Estes's claim as unsupported, noting Estes's record as a convicted swindler.",
+   "sources": [
+    {
+     "name": "UPI (1984): Investigator says victim was in the way",
+     "url": "https://www.upi.com/Archives/1984/03/23/Investigator-says-victim-was-in-the-way/3819448866000/"
+    },
+    {
+     "name": "Texas Observer (1986)",
+     "url": "https://www.texasobserver.org/explore/ustxtxb_obs_1986_11_07_50_00007-00000_000pdf15865/"
+    }
+   ],
+   "party": "Democratic",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cfgsk",
+   "area": "recent",
+   "title": "GlaxoSmithKline pleads guilty, pays $3 billion over Paxil, Wellbutrin and Avandia",
+   "grade": "g1",
+   "date": "2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "GSK pleaded guilty to three misdemeanor counts: misbranding Paxil (promoted for under-18 patients) and Wellbutrin, and failing to report Avandia safety data to the FDA. It paid $1 billion in criminal fines and forfeiture and $2 billion in civil False Claims Act settlements, which DOJ called the largest health care fraud settlement in U.S. history. No executive was charged.",
+   "response": "GSK said it had learned from its mistakes and changed its sales practices.",
+   "sources": [
+    {
+     "name": "DOJ (2012)",
+     "url": "https://www.justice.gov/opa/pr/2012/July/12-civ-842.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2012/07/02/156116607/glaxo-pleads-guilty-to-3-charges-in-sweeping-health-settlement"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfjjrisperdal",
+   "area": "recent",
+   "title": "Johnson & Johnson pays $2.2 billion; Janssen pleads guilty over Risperdal marketing",
+   "grade": "g1",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "J&J and subsidiaries paid more than $2.2 billion, including $485 million in criminal fines and forfeiture and $1.72 billion in civil settlements, over Risperdal, Invega and Natrecor. Janssen pleaded guilty to a misdemeanor for promoting the antipsychotic Risperdal for elderly dementia patients, an unapproved use; the government also alleged kickbacks to doctors and the nursing-home pharmacy Omnicare.",
+   "response": "J&J settled civil claims without admitting liability and said the conduct reflected past practices.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/johnson-johnson-pay-more-22-billion-resolve-criminal-and-civil-investigations"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2013/11/04/242989557/risperdal-johnson-johnson-to-pay-2-2-billion-in-marketing-settlement"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfabbott",
+   "area": "recent",
+   "title": "Abbott pleads guilty, pays $1.5 billion over Depakote off-label marketing",
+   "grade": "g1",
+   "date": "2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Abbott Laboratories pleaded guilty to misbranding the anti-seizure drug Depakote by promoting it to control agitation and aggression in elderly dementia patients without FDA approval. It paid a $500 million criminal fine, forfeited $198.5 million, took five years of probation and paid $800 million in civil settlements with the federal government and states.",
+   "response": "Abbott settled civil claims without admitting liability.",
+   "sources": [
+    {
+     "name": "DOJ (2012)",
+     "url": "https://www.justice.gov/opa/pr/2012/May/12-civ-585.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/abbott-labs-agrees-pay-1-5b-over-depakote-flna758704"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfvioxx",
+   "area": "recent",
+   "title": "Merck pleads guilty, pays $950 million over Vioxx promotion",
+   "grade": "g1",
+   "date": "1999–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Merck withdrew the painkiller Vioxx in 2004 after studies tied it to heart attacks and strokes; it paid $4.85 billion in 2007 to settle about 27,000 private suits. In 2011 Merck Sharp & Dohme pleaded guilty to misbranding Vioxx (promoting it for rheumatoid arthritis before approval), paying a $321.6 million criminal fine and $628 million in civil claims that included false cardiovascular-safety statements.",
+   "response": "Merck said the civil settlement 'does not constitute any admission by Merck of any liability or wrongdoing.'",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/us-pharmaceutical-company-merck-sharp-dohme-pay-nearly-one-billion-dollars-over-promotion"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2011/11/22/142668225/remember-vioxx-merck-settles-marketing-charges-from-way-back"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfinsys",
+   "area": "trump1",
+   "title": "Insys founder John Kapoor and four executives convicted of opioid racketeering",
+   "grade": "g1",
+   "date": "2012–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A Boston jury in May 2019 convicted Insys founder John Kapoor and four executives of racketeering conspiracy for bribing doctors with sham 'speaker fees' to prescribe Subsys, a fentanyl spray, and deceiving insurers into paying for it. Kapoor was the first pharmaceutical CEO convicted in an opioid case; he received 66 months, convictions were upheld on appeal in 2021, and Insys paid $225 million and went bankrupt.",
+   "response": "Kapoor's lawyers argued rogue sales staff were responsible.",
+   "sources": [
+    {
+     "name": "DOJ (D. Mass.)",
+     "url": "https://www.justice.gov/usao-ma/pr/founder-and-four-executives-insys-therapeutics-convicted-racketeering-conspiracy"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/05/02/711346081/opioid-executive-john-kapoor-found-guilty-in-landmark-bribery-case"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cfmckinsey",
+   "area": "biden",
+   "title": "McKinsey pays $650 million for Purdue opioid advice; ex-partner pleads guilty to obstruction",
+   "grade": "g1",
+   "date": "2004–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "McKinsey advised Purdue Pharma on 'turbocharging' OxyContin sales, including a proposal to pay distributors rebates per overdose. After paying nearly $1 billion to states and other plaintiffs, it entered a five-year deferred prosecution agreement in December 2024 and paid $650 million to resolve federal criminal and civil probes; former senior partner Martin Elling agreed to plead guilty to obstruction for deleting Purdue-related records.",
+   "response": "McKinsey accepted responsibility in the DPA and said it should not have worked for Purdue; it does not admit civil liability.",
+   "sources": [
+    {
+     "name": "DOJ (D. Mass.)",
+     "url": "https://www.justice.gov/usao-ma/pr/justice-department-announces-resolution-criminal-and-civil-investigations-mckinsey"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/13/nx-s1-5155962/mckinsey-purdue-opioid-prosecution-doj"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfdistrib",
+   "area": "biden",
+   "title": "McKesson, Cardinal, AmerisourceBergen and J&J agree to $26 billion opioid settlement",
+   "grade": "g4",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "The three largest drug distributors agreed to pay up to $21 billion over 18 years (McKesson $7.4 billion, Cardinal $6 billion, AmerisourceBergen $6.1 billion) and J&J $5 billion over nine years to resolve state and local claims that they fueled the opioid epidemic; the deal took effect in April 2022. Liability was never adjudicated and no executive was charged.",
+   "response": "The companies denied wrongdoing and said the deal would speed help to communities.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/02/25/1082901958/opioid-settlement-johnson-26-billionhttp:"
+    },
+    {
+     "name": "NY Attorney General",
+     "url": "https://ag.ny.gov/press-release/2021/attorney-general-james-announces-proposed-26-billion-global-agreement-opioid"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfjjtalc",
+   "area": "trump2",
+   "title": "Judge rejects J&J's third 'Texas two-step' bankruptcy to end talc cancer suits",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "J&J spun its talc liabilities into subsidiaries (LTL Management, then Red River Talc) and put them into bankruptcy to cap tens of thousands of ovarian-cancer and mesothelioma claims. Courts dismissed the first two filings, and on March 31, 2025, Houston bankruptcy judge Christopher Lopez dismissed Red River's case, ending a roughly $9 billion settlement plan over flawed voting and overbroad releases.",
+   "response": "J&J says its talc is safe and said it would return to fighting claims in trials.",
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/litigation/j-j-effort-to-use-bankruptcy-to-end-talc-cancer-claims-rejected"
+    },
+    {
+     "name": "Law360",
+     "url": "https://law360.com/articles/2318313"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "cftobaccoceos",
+   "area": "modern",
+   "title": "Seven tobacco CEOs testify under oath that nicotine is not addictive",
+   "grade": "g6",
+   "date": "1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "On April 14, 1994, the heads of the seven largest U.S. tobacco companies told Rep. Henry Waxman's House health subcommittee that they believed nicotine was not addictive and denied manipulating nicotine levels. Internal industry documents later published by newspapers and in litigation contradicted the testimony; DOJ opened a perjury inquiry but closed it without charges, citing the 'belief' wording.",
+   "response": "The executives maintained they had answered truthfully about their beliefs.",
+   "sources": [
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/settlement/timelines/april94.html"
+    },
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/specials/packages/article/0,28804,2084137_2084138_2084167,00.html"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cftobaccomsa",
+   "area": "modern",
+   "title": "Tobacco Master Settlement Agreement: at least $206 billion to 46 states",
+   "grade": "lw",
+   "date": "1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "On November 23, 1998, Philip Morris, R.J. Reynolds, Brown & Williamson and Lorillard settled Medicaid cost-recovery suits with 46 states, D.C. and five territories (four states had settled earlier) for a minimum of $206 billion over the first 25 years, with payments continuing indefinitely. The deal restricted youth marketing and cartoon characters, disbanded the Tobacco Institute, opened internal documents and funded a $1.45 billion public education fund; most states spent the money on general budgets rather than tobacco control.",
+   "response": "The companies admitted no wrongdoing; health groups criticized states for diverting the funds.",
+   "sources": [
+    {
+     "name": "California Attorney General",
+     "url": "https://oag.ca.gov/node/235"
+    },
+    {
+     "name": "American Lung Association",
+     "url": "https://www.lung.org/blog/who-benefit-tobacco-settlement"
+    },
+    {
+     "name": "CNN Money (1998)",
+     "url": "https://money.cnn.com/1998/11/20/companies/tobacco_deal/"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cftobaccorico",
+   "area": "recent",
+   "title": "Judge Kessler finds cigarette makers violated RICO in 50-year fraud (U.S. v. Philip Morris)",
+   "grade": "g2",
+   "date": "1999–2017",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "The Clinton Justice Department sued nine cigarette makers and two trade groups under RICO in 1999. On August 17, 2006, Judge Gladys Kessler ruled that the companies had conspired for decades to deceive the public about smoking's health risks, nicotine addiction and 'light' cigarettes. Appeals courts barred money remedies such as disgorgement, so the main sanction was court-ordered corrective statements, which finally ran in newspapers and on TV in 2017–2018.",
+   "response": "The companies appealed, arguing the government sought to punish past conduct already addressed by the 1998 settlement.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2006/08/judge-tobacco-industry-violated-rico"
+    },
+    {
+     "name": "Public Health Law Center",
+     "url": "https://www.publichealthlawcenter.org/resources/video-%E2%80%93-game-changer-look-back-tobacco-racketeering-case-us-v-philip-morris"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cftobaccocut",
+   "area": "recent",
+   "title": "Bush Justice Department cuts tobacco remedy demand from $130 billion to $10 billion",
+   "grade": "g4",
+   "date": "2005–2007",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In June 2005, during closing arguments of the RICO trial, Justice Department leadership lowered the government's request for a smoking-cessation program from $130 billion to $10 billion, against the advice of its own expert witness. Lead trial attorney Sharon Eubanks later said 'political people' in the department ordered the change; Associate Attorney General Robert McCallum, who oversaw the case, had earlier been a law partner at a firm that represented R.J. Reynolds.",
+   "response": "Attorney General Alberto Gonzales said the $10 billion request was based on the merits and a prior appeals ruling; McCallum said Eubanks's claims were 'totally false' and the Office of Professional Responsibility found them groundless.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna8136714"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/lead-govt-tobacco-lawyer-quits/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2005/06/doj-defends-decision-to-reduce/"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfmadoff",
+   "area": "recent",
+   "title": "Bernard Madoff pleads guilty to $65 billion Ponzi scheme, gets 150 years",
+   "grade": "g1",
+   "date": "1990s–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Former Nasdaq chairman Bernard Madoff confessed in December 2008 and pleaded guilty in March 2009 to 11 felonies for running the largest Ponzi scheme in history, with about $65 billion in fictitious account balances; he was sentenced to 150 years and died in prison in 2021. A court-appointed trustee later recovered more than $14 billion for victims.",
+   "response": "Madoff said he acted alone; several employees were later convicted.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/id/32660130"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/Business/sec-mishandled-madoff-probes-agency-watchdog/story?id=8477616"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfmadoffsec",
+   "area": "recent",
+   "title": "SEC inspector general: agency botched five Madoff probes despite repeated warnings",
+   "grade": "g2",
+   "date": "1992–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Inspector General H. David Kotz's 450-page report (August 31, 2009) found the SEC received six substantive complaints from 1992 to 2008, including Harry Markopolos's detailed warnings, and conducted five examinations or investigations without ever verifying Madoff's trades with third parties. It found no evidence of improper ties to Madoff but attributed the failures to inexperience and poor follow-up; a 2010 Kotz report found similar SEC failures over Allen Stanford.",
+   "response": "SEC Chair Mary Schapiro said the report 'makes clear that the agency missed numerous opportunities to discover the fraud' and announced reforms.",
+   "sources": [
+    {
+     "name": "SEC (Kotz testimony)",
+     "url": "https://www.sec.gov/news/testimony/2009/ts091009hdk.htm"
+    },
+    {
+     "name": "Senate Banking hearing",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg55785/pdf/CHRG-111shrg55785.pdf"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfmilken",
+   "area": "modern",
+   "title": "'Junk bond king' Michael Milken pleads guilty to securities fraud; Drexel collapses",
+   "grade": "g1",
+   "date": "1986–1991",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "finding": "After arbitrageur Ivan Boesky's 1986 insider-trading plea implicated him, Drexel Burnham Lambert executive Michael Milken was indicted on 98 counts of racketeering and fraud. Drexel pleaded guilty and paid $650 million in 1988–89 and went bankrupt in 1990; Milken pleaded guilty in 1990 to six securities and tax felonies, paid $600 million, was sentenced to 10 years (served about two) and was barred for life from the securities industry.",
+   "response": "Milken's supporters argued his offenses were technical violations and that he was targeted for financing corporate takeovers.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-02-18/junk-bond-king-michael-milken-wins-redemption-with-trump-pardon"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2020/feb/18/donald-trump-grants-clemency-financier-michael-mil/"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cfmilkenpardon",
+   "area": "trump1",
+   "title": "Trump pardons Michael Milken in February 2020 clemency batch",
+   "grade": "g4",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On February 18, 2020, Trump pardoned Milken alongside Edward DeBartolo Jr. and Bernard Kerik and commuted Rod Blagojevich's sentence. Supporters including Treasury Secretary Steven Mnuchin, Rudy Giuliani (who as U.S. attorney had prosecuted him) and wealthy donors such as Sheldon Adelson and Nelson Peltz had urged clemency, bypassing the Office of the Pardon Attorney. The lifetime securities-industry ban remained.",
+   "response": "The White House cited Milken's cancer-research philanthropy and said he had paid his debt; critics called it clemency for the well-connected.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-commutes-blagojevich-sentence-pardons-others"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-02-18/junk-bond-king-michael-milken-wins-redemption-with-trump-pardon"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cfstanford",
+   "area": "recent",
+   "title": "Allen Stanford sentenced to 110 years for $7 billion Ponzi scheme",
+   "grade": "g1",
+   "date": "1990s–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Texas financier R. Allen Stanford sold fraudulent certificates of deposit through his Antigua-based Stanford International Bank and diverted about $7 billion of investor money to his own businesses. He was convicted in March 2012 and sentenced to 110 years. A 2010 SEC inspector general report found SEC examiners had concluded as early as 1997 that he was likely running a Ponzi scheme but the agency did not act; Stanford had also been a major donor to members of Congress of both parties.",
+   "response": "Stanford denied running a Ponzi scheme and blamed the government for destroying his business.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/06/14/155033471/110-year-prison-sentence-for-ponzi-scheming-tycoon-r-allen-stanford"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfarchegos",
+   "area": "biden",
+   "title": "Archegos founder Bill Hwang convicted, sentenced to 18 years after $36 billion collapse",
+   "grade": "g1",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Hwang's family office Archegos Capital used total-return swaps to build hidden, heavily leveraged positions in a handful of stocks and lied to banks about its exposure; its March 2021 collapse wiped out about $36 billion and cost banks more than $10 billion, including about $5.5 billion at Credit Suisse. A jury convicted Hwang in July 2024 of racketeering conspiracy, securities fraud and market manipulation, and he was sentenced to 18 years.",
+   "response": "Hwang said he never intended to harm anyone and is appealing.",
+   "sources": [
+    {
+     "name": "DOJ (SDNY)",
+     "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/archegos-bill-hwang-sentenced-18-years-prison-massive-us-fraud-rcna181134"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "civwdiesel",
+   "area": "trump1",
+   "level": "business",
+   "title": "Volkswagen pleads guilty in diesel emissions cheating, pays $4.3 billion",
+   "grade": "g1",
+   "date": "2015–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Volkswagen fitted about 590,000 U.S. diesel cars with 'defeat device' software that cheated emissions tests. In January 2017 the company agreed to plead guilty to conspiracy to defraud, obstruction of justice and entry of goods by false statement and pay $2.8 billion in criminal penalties plus $1.5 billion in civil penalties; Judge Sean Cox accepted the plea in March 2017. Six executives were indicted; separate civil settlements required over $15 billion for buybacks and pollution mitigation.",
+   "response": "Volkswagen admitted the conduct, apologized and said it was working to regain trust.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/01/11/509318791/volkswagen-to-plead-guilty-pay-4-3-billion-in-emissions-scheme-settlement"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cigmignition",
+   "area": "recent",
+   "level": "business",
+   "title": "GM admits hiding ignition-switch defect, forfeits $900 million under deferred prosecution",
+   "grade": "g2",
+   "date": "2014–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "General Motors admitted it failed to disclose a deadly ignition-switch defect to NHTSA and misled consumers for years; the defect was later tied to more than 100 deaths in GM's own compensation program. In September 2015 the Manhattan U.S. Attorney filed wire-fraud and concealment charges deferred for three years, with a $900 million forfeiture and an independent monitor. No individual executive was charged, which drew criticism.",
+   "response": "GM CEO Mary Barra called the episode a failure and set up a victim compensation fund; GM accepted responsibility under the agreement.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-criminal-charges-against-general-motors-and-deferred"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/storyline/gm-recall/gm-appoint-monitor-pay-900m-fine-over-faulty-ignition-switches-n429136"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "citoyota",
+   "area": "recent",
+   "level": "business",
+   "title": "Toyota pays $1.2 billion criminal penalty for misleading public on unintended acceleration",
+   "grade": "g2",
+   "date": "2009–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Toyota admitted it concealed and made deceptive statements about two safety defects causing unintended acceleration, behind the recall of more than 10 million vehicles in 2009–2010. In March 2014 it entered a deferred prosecution agreement on a wire-fraud charge with a $1.2 billion penalty, then the largest criminal penalty imposed on an automaker, plus an independent monitor. Toyota separately settled a class action for about $1.2 billion in 2012.",
+   "response": "Toyota said it had made changes to become a more responsive company and accepted the agreement.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-criminal-charge-against-toyota-motor-corporation-and"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2014/03/19/291475017/toyotas-1-2b-settlement-puts-criminal-probe-to-rest"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "citakata",
+   "area": "trump1",
+   "level": "business",
+   "title": "Takata pleads guilty to airbag test fraud, pays $1 billion",
+   "grade": "g1",
+   "date": "2000–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Japanese airbag maker Takata falsified test data to hide that its ammonium-nitrate inflators could rupture and spray metal fragments, a defect linked to at least 16 deaths at the time and the largest auto recall in U.S. history. On February 27, 2017 it pleaded guilty to wire fraud and was sentenced to $1 billion: a $25 million fine, $125 million for victims and $850 million for automakers. Three executives were indicted.",
+   "response": "Takata's CEO apologized and the company later filed for bankruptcy.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/takata-corporation-pleads-guilty-sentenced-pay-1-billion-criminal-penalties-airbag-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/02/28/517647864/takata-pleads-guilty-in-air-bag-scheme-will-pay-1-billion-in-penalties"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "civaldez",
+   "area": "modern",
+   "level": "business",
+   "title": "Exxon pleads guilty over Exxon Valdez spill; $1 billion criminal and civil settlement",
+   "grade": "g1",
+   "date": "1989–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "finding": "The tanker Exxon Valdez spilled about 11 million gallons of crude into Alaska's Prince William Sound in March 1989. In 1991 Exxon Corporation and Exxon Shipping pleaded guilty to misdemeanor environmental charges in a package of about $1 billion in criminal fines, restitution and civil damages, then the largest ever for environmental violations. The spill also prompted the Oil Pollution Act of 1990.",
+   "response": "Exxon accepted the settlement and said it had spent billions on cleanup.",
+   "sources": [
+    {
+     "name": "EPA (archive)",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/exxon-pay-record-one-billion-dollars-criminal-fines-and-civil-damages-connection-alaskan.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "ciexxonbaker",
+   "area": "recent",
+   "level": "courts",
+   "title": "Exxon Shipping v. Baker: Supreme Court cuts Valdez punitive damages from $2.5 billion to about $500 million",
+   "grade": "lw",
+   "date": "1994–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "A 1994 Alaska jury awarded $5 billion in punitive damages to fishermen and others harmed by the Valdez spill; the Ninth Circuit cut it to $2.5 billion. In June 2008 the Supreme Court, 5-3, held that under maritime law punitive damages should not exceed compensatory damages, reducing the award to about $507.5 million. The 1:1 ratio is cited in later corporate punitive-damages fights.",
+   "response": "Exxon argued it had already paid billions in cleanup and settlements; plaintiffs said the ruling let it off lightly after 19 years of litigation.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2008/06/25/supreme-court-slashes-2-5b-exxon-valdez-award/"
+    },
+    {
+     "name": "Cornell (Social Science and the Law)",
+     "url": "https://blogs.cornell.edu/social-science-and-the-law/student-projects/punitive-damages-exxon-v-baker"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cipgecamp",
+   "area": "trump1",
+   "level": "business",
+   "title": "PG&E pleads guilty to 84 counts of involuntary manslaughter for 2018 Camp Fire",
+   "grade": "g1",
+   "date": "2018–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Camp Fire, started by PG&E transmission equipment in November 2018, killed 85 people and destroyed most of Paradise, California. On June 16, 2020 the utility pleaded guilty in Butte County to 84 counts of involuntary manslaughter and one count of unlawfully starting a fire; the penalty was about $3.5 million in fines and fees, while victims were compensated through PG&E's bankruptcy.",
+   "response": "CEO Bill Johnson told the court: 'Our equipment started that fire,' and apologized.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/06/16/879008760/pg-e-pleads-guilty-on-2018-california-camp-fire-our-equipment-started-that-fire"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/pg-e-pleads-guilty-84-counts-manslaughter-devastating-camp-fire-n1231256"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cipgesanbruno",
+   "area": "recent",
+   "level": "business",
+   "title": "PG&E convicted of pipeline-safety violations and obstructing NTSB after San Bruno blast",
+   "grade": "g1",
+   "date": "2010–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A PG&E gas pipeline exploded in San Bruno, California in September 2010, killing eight people. In August 2016 a federal jury convicted PG&E of five Natural Gas Pipeline Safety Act violations and obstructing the NTSB investigation, acquitting it of other counts. The court imposed the $3 million maximum fine, five years of probation and a compliance program; the probation later expanded to wildfire oversight.",
+   "response": "PG&E said it disagreed with the verdict but had made changes to improve safety.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Cal.",
+     "url": "https://www.justice.gov/usao-ndca/pr/pge-found-guilty-obstruction-agency-proceeding-and-multiple-violations-natural-gas"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/08/09/489401025/utility-giant-pg-e-convicted-of-violating-gas-pipeline-safety-laws"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "ciexxonclimate",
+   "area": "trump1",
+   "level": "business",
+   "title": "ExxonMobil climate-deception probes and state suits; Supreme Court lets Massachusetts case proceed",
+   "grade": "g5",
+   "date": "2015–present",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After 2015 reporting that Exxon scientists studied climate risks from the late 1970s while the company publicly cast doubt on the science, Massachusetts and New York investigated whether it misled investors and consumers. In January 2019 the Supreme Court declined Exxon's appeal, letting Massachusetts demand records back to 1976; the state sued in 2019 and its high court later let the suit go forward. New York's securities-fraud suit ended in a December 2019 trial ruling for Exxon. Dozens of states and cities have filed similar suits, none yet decided on the merits against Exxon.",
+   "response": "Exxon calls the suits 'meritless' and politically motivated, and says it disclosed climate risks properly.",
+   "sources": [
+    {
+     "name": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/07012019/exxon-climate-fraud-investigation-supreme-court-ruling-massachusetts-attorney-general-healey"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/climate-change-massachusetts-exxon-lawsuit-proceed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cipfaswater",
+   "area": "biden",
+   "level": "business",
+   "title": "DuPont, Chemours, Corteva and 3M agree to more than $11 billion in PFAS drinking-water settlements",
+   "grade": "g4",
+   "date": "1950s–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Utilities sued the makers of PFAS 'forever chemicals' used in Teflon, Scotchgard and firefighting foam for contaminating drinking water. In June 2023 DuPont, Chemours and Corteva agreed to pay $1.185 billion and 3M at least $10 billion (about $10.3 billion) to public water systems in federal multidistrict litigation, just before the first bellwether trial. The companies admitted no wrongdoing; state and federal claims remain separate, and EPA set the first national PFAS drinking-water limits in 2024.",
+   "response": "The companies denied liability and said the settlements avoided costly litigation; 3M said it would stop making PFAS by the end of 2025.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2023/06/02/pfas-chemicals-companies-billions-settlement-water"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/1-18-billion-deal-reached-over-drinking-water-contamination-by-forever-chemicals"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "ci3mearplug",
+   "area": "biden",
+   "level": "business",
+   "title": "3M pays $6 billion to settle service members' defective Combat Arms earplug suits",
+   "grade": "g4",
+   "date": "2003–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "3M and its acquired unit Aearo sold Combat Arms Earplugs Version 2 to the military from about 2003 to 2015. In 2018 3M paid $9.1 million to resolve a whistleblower False Claims Act suit alleging it knew the plugs were too short to fit properly, with no admission of liability. About 260,000 veterans then sued over hearing loss; after an Aearo bankruptcy maneuver was dismissed, 3M agreed in August 2023 to pay $6 billion through 2029, without admitting fault.",
+   "response": "3M said the settlement was not an admission of liability and that the earplugs were safe and effective when used properly.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/3m-company-agrees-pay-91-million-resolve-allegations-it-supplied-united-states-defective-dual"
+    },
+    {
+     "name": "3M",
+     "url": "https://news.3m.com/2023-08-29-3M-Announces-Combat-Arms-Settlement"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/industry/2023/08/29/3m-agrees-to-pay-6b-to-settle-earplug-lawsuits/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "ciroundup",
+   "area": "trump1",
+   "level": "business",
+   "title": "Bayer agrees to pay up to $10.9 billion to settle Monsanto Roundup cancer suits",
+   "grade": "g4",
+   "date": "2015–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the WHO's cancer agency classed glyphosate as 'probably carcinogenic' in 2015, juries returned large verdicts against Monsanto, which Bayer bought in 2018, including a $2 billion award in 2019 (later reduced). In June 2020 Bayer agreed to pay up to $10.9 billion to resolve about 75% of some 125,000 claims, without admitting liability. EPA has maintained that glyphosate is not likely carcinogenic when used as directed.",
+   "response": "Bayer says decades of science and regulators worldwide show Roundup is safe, and that it settled to end uncertainty.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/bayer-roundup-monsanto-settle-lawsuits"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/bayer-will-pay-up-to-10.9b-to-resolve-roundup-litigation"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cidurnell",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Monsanto v. Durnell: Supreme Court bars state failure-to-warn suits over Roundup labels",
+   "grade": "lw",
+   "date": "2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "On June 25, 2026 the Supreme Court ruled for Bayer, with Justice Kavanaugh writing that federal pesticide law demands uniform labels, so consumers cannot sue under state law for the lack of a cancer warning EPA did not require. The ruling is expected to end thousands of Roundup failure-to-warn claims; Bayer had separately proposed a $7.25 billion class settlement earlier in 2026. The Trump administration's solicitor general backed Bayer's position.",
+   "response": "Bayer welcomed the decision; plaintiffs' lawyers said it leaves cancer victims without a remedy and that other claims will continue.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-ruling-blocks-thousands-of-lawsuits-against-maker-of-roundup-weedkiller"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/06/25/roundup-supreme-court-durnell-cancer-warning-bayer/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "cidukecoalash",
+   "area": "recent",
+   "level": "business",
+   "title": "Duke Energy subsidiaries plead guilty to coal-ash Clean Water Act crimes, pay $102 million",
+   "grade": "g1",
+   "date": "2014–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "In February 2014 a pipe under a Duke Energy coal-ash pond in Eden, North Carolina collapsed, coating about 70 miles of the Dan River in ash. In May 2015 three Duke subsidiaries pleaded guilty to nine misdemeanor Clean Water Act counts at several plants and paid $102 million, then the largest federal criminal environmental fine in North Carolina history, with five years of probation. Prosecutors said employees had warned of leaks for years without action.",
+   "response": "Duke Energy said it was 'accountable' and committed to closing its ash basins safely.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/duke-energy-subsidiaries-plead-guilty-and-sentenced-pay-102-million-clean-water-act-crimes"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2015/05/14/duke-energy-pleads-guilty-to-environmental-crimes-in-north-carolina/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cibhopal",
+   "area": "modern",
+   "level": "business",
+   "title": "Bhopal gas leak at Union Carbide's Indian plant kills thousands; $470 million settlement, local unit later convicted",
+   "grade": "g1",
+   "date": "1984–2010",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "None",
+   "finding": "On December 2–3, 1984 methyl isocyanate leaked from a pesticide plant run by Union Carbide India Limited, majority-owned by U.S.-based Union Carbide, killing 2,259 people by official count and thousands more by other estimates. U.S. courts sent the suits to India, where Union Carbide paid $470 million in a 1989 settlement critics called inadequate. CEO Warren Anderson was briefly arrested but never returned to face charges; in 2010 an Indian court convicted Union Carbide India and seven Indian executives of negligence. Dow bought Union Carbide in 2001.",
+   "response": "Dow says it never owned or operated the plant and that the 1989 settlement resolved Union Carbide's liability.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/seven-convicted-in-india-gas-leak"
+    },
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/asa200022009en.pdf"
+    },
+    {
+     "name": "Dow",
+     "url": "https://corporate.dow.com/en-us/about/legal/issues/bhopal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cieastpal",
+   "area": "biden",
+   "level": "business",
+   "title": "Norfolk Southern East Palestine derailment: $310 million federal settlement and $600 million class deal",
+   "grade": "g4",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A Norfolk Southern train carrying vinyl chloride derailed in East Palestine, Ohio on February 3, 2023; crews vented and burned five tank cars, forcing evacuations. The NTSB tied the crash to an overheated wheel bearing and found the vent-and-burn was unnecessary. In May 2024 Norfolk Southern agreed to pay over $310 million to resolve federal claims, including a $15 million civil penalty, plus a separate $600 million class settlement with residents. A bipartisan Railway Safety Act stalled in Congress.",
+   "response": "Norfolk Southern said it had made 'meaningful progress' and committed to East Palestine's recovery, while disputing some NTSB findings.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/united-states-reaches-over-310-million-settlement-norfolk-southern-address-harms-caused-east"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/05/23/nx-s1-4977548/norfolk-southern-will-pay-310-million-for-2023-ohio-train-derailment"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -33328,6 +34908,412 @@
    "to": "cmenendez",
    "type": "documented_sequence",
    "why": "After the first case collapsed, Menendez was indicted again in 2023 and convicted in 2024."
+  },
+  {
+   "id": "L1124",
+   "from": "tcbannon",
+   "to": "j6",
+   "type": "timing_or_shared_actors",
+   "why": "Bannon's contempt case grew out of the House investigation of the same January 6 events later charged against Trump."
+  },
+  {
+   "id": "L1125",
+   "from": "tcnavarro",
+   "to": "tcbannon",
+   "type": "timing_or_shared_actors",
+   "why": "Same charge, same committee and same four-month sentence for two Trump advisers."
+  },
+  {
+   "id": "L1126",
+   "from": "tcbannonwall",
+   "to": "pmuellerpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Bannon's federal wall-fraud pardon came in the same first-term clemency wave; the state case proceeded anyway."
+  },
+  {
+   "id": "L1127",
+   "from": "tcbannonwall",
+   "to": "kpardonclause",
+   "type": "documented_sequence",
+   "why": "Presidential pardons reach only federal offenses, so New York could still prosecute Bannon."
+  },
+  {
+   "id": "L1128",
+   "from": "tcweisstax",
+   "to": "taxfraud",
+   "type": "documented_sequence",
+   "why": "Weisselberg's plea and testimony led to the Trump Organization's tax-fraud conviction."
+  },
+  {
+   "id": "L1129",
+   "from": "tcweissperj",
+   "to": "civfraud",
+   "type": "documented_sequence",
+   "why": "His perjury plea concerned false testimony in the New York civil fraud case."
+  },
+  {
+   "id": "L1130",
+   "from": "tcweissperj",
+   "to": "tcweisstax",
+   "type": "timing_or_shared_actors",
+   "why": "Second criminal case against the same Trump CFO."
+  },
+  {
+   "id": "L1131",
+   "from": "tcgiulibar",
+   "to": "stolen",
+   "type": "documented_sequence",
+   "why": "The disbarment rested on Giuliani's false 2020 'stolen election' statements."
+  },
+  {
+   "id": "L1132",
+   "from": "tcgiuli148",
+   "to": "georgia",
+   "type": "timing_or_shared_actors",
+   "why": "Giuliani's false claims about Freeman and Moss were also part of the Georgia racketeering indictment."
+  },
+  {
+   "id": "L1133",
+   "from": "tcgiuli148",
+   "to": "foparnas",
+   "type": "timing_or_shared_actors",
+   "why": "Parnas and Fruman were Giuliani's associates in the Ukraine campaign."
+  },
+  {
+   "id": "L1134",
+   "from": "tceastman",
+   "to": "j6",
+   "type": "documented_sequence",
+   "why": "Eastman's electoral-count plan is central to the federal January 6 case in which he was an unindicted co-conspirator."
+  },
+  {
+   "id": "L1135",
+   "from": "tceastman",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "Eastman was among the fake-elector-plan allies pardoned federally in 2025, which did not affect state bar discipline."
+  },
+  {
+   "id": "L1136",
+   "from": "tcclark",
+   "to": "j6",
+   "type": "documented_sequence",
+   "why": "Clark's Georgia letter push is described in the federal January 6 indictment."
+  },
+  {
+   "id": "L1137",
+   "from": "tcclark",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Clark was a defendant in the Georgia case before its 2025 dismissal."
+  },
+  {
+   "id": "L1138",
+   "from": "tcpowell",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Powell's plea came in the Georgia racketeering case."
+  },
+  {
+   "id": "L1139",
+   "from": "tcellis",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Ellis's plea came in the Georgia racketeering case."
+  },
+  {
+   "id": "L1140",
+   "from": "tcchesebro",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Chesebro's plea came in the Georgia racketeering case."
+  },
+  {
+   "id": "L1141",
+   "from": "tcchesebro",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "Chesebro, Powell and Ellis were among those named in Trump's November 2025 fake-elector pardon."
+  },
+  {
+   "id": "L1142",
+   "from": "tcmeadows",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Meadows's charges ended with the dismissal of the Georgia case."
+  },
+  {
+   "id": "L1143",
+   "from": "tcmeadows",
+   "to": "sctrumpvus",
+   "type": "timing_or_shared_actors",
+   "why": "Meadows cited presidential immunity arguments in seeking Supreme Court review."
+  },
+  {
+   "id": "L1144",
+   "from": "tcnauta",
+   "to": "docs",
+   "type": "documented_sequence",
+   "why": "Nauta and De Oliveira were Trump's co-defendants in the classified documents case."
+  },
+  {
+   "id": "L1145",
+   "from": "tcnauta",
+   "to": "sccannon",
+   "type": "documented_sequence",
+   "why": "Cannon's dismissal of the case set up the appeal that DOJ then dropped."
+  },
+  {
+   "id": "L1146",
+   "from": "tcbarrack",
+   "to": "tahnoon",
+   "type": "timing_or_shared_actors",
+   "why": "Barrack's alleged UAE contacts involved the same Abu Dhabi leadership later tied to Trump family deals."
+  },
+  {
+   "id": "L1147",
+   "from": "tchegsig",
+   "to": "yemen",
+   "type": "documented_sequence",
+   "why": "The Signal chat discussed the March 2025 Yemen strikes."
+  },
+  {
+   "id": "L1148",
+   "from": "tcwitkoff",
+   "to": "wlf",
+   "type": "documented_sequence",
+   "why": "Witkoff co-founded World Liberty and his son sold the UAE deal."
+  },
+  {
+   "id": "L1149",
+   "from": "tcwitkoff",
+   "to": "mgx",
+   "type": "documented_sequence",
+   "why": "Zach Witkoff announced the MGX $2 billion deal using World Liberty's USD1."
+  },
+  {
+   "id": "L1150",
+   "from": "tcwitkoff",
+   "to": "jet",
+   "type": "documented_sequence",
+   "why": "Witkoff helped broker Qatar's offer of the 747."
+  },
+  {
+   "id": "L1151",
+   "from": "cfmckinsey",
+   "to": "cpurdue",
+   "type": "documented_sequence",
+   "why": "McKinsey's criminal case stems from its advice to Purdue on boosting OxyContin sales."
+  },
+  {
+   "id": "L1152",
+   "from": "cfinsys",
+   "to": "cpurdue",
+   "type": "timing_or_shared_actors",
+   "why": "Both are opioid makers convicted for marketing practices; Insys executives, unlike the Sacklers, were prosecuted individually."
+  },
+  {
+   "id": "L1153",
+   "from": "cfdistrib",
+   "to": "cpurdue",
+   "type": "timing_or_shared_actors",
+   "why": "Distributor and manufacturer settlements resolved parallel state opioid claims."
+  },
+  {
+   "id": "L1154",
+   "from": "cfjjtalc",
+   "to": "cpurdue",
+   "type": "documented_sequence",
+   "why": "The 2024 Supreme Court ruling against Purdue's nonconsensual third-party releases shaped the Red River judge's rejection of J&J's releases."
+  },
+  {
+   "id": "L1155",
+   "from": "cfjjrisperdal",
+   "to": "bpfizer",
+   "type": "timing_or_shared_actors",
+   "why": "Part of the same wave of off-label marketing pleas by large drugmakers under the False Claims Act."
+  },
+  {
+   "id": "L1156",
+   "from": "cfgsk",
+   "to": "bpfizer",
+   "type": "timing_or_shared_actors",
+   "why": "GSK's $3 billion topped Pfizer's $2.3 billion as the largest health-fraud settlement."
+  },
+  {
+   "id": "L1157",
+   "from": "cfabbott",
+   "to": "cfjjrisperdal",
+   "type": "timing_or_shared_actors",
+   "why": "Both pleas involved promoting drugs to sedate elderly dementia patients."
+  },
+  {
+   "id": "L1158",
+   "from": "cftobaccoceos",
+   "to": "cftobaccomsa",
+   "type": "documented_sequence",
+   "why": "The testimony and leaked documents fueled the state lawsuits that ended in the 1998 settlement."
+  },
+  {
+   "id": "L1159",
+   "from": "cftobaccomsa",
+   "to": "cftobaccorico",
+   "type": "documented_sequence",
+   "why": "The federal RICO suit followed a year after the states' settlement, which did not cover federal claims."
+  },
+  {
+   "id": "L1160",
+   "from": "cftobaccocut",
+   "to": "cftobaccorico",
+   "type": "documented_sequence",
+   "why": "The reduced remedy request shaped the limited outcome of the RICO case."
+  },
+  {
+   "id": "L1161",
+   "from": "cftobaccoceos",
+   "to": "cftobaccorico",
+   "type": "documented_sequence",
+   "why": "Kessler's findings relied on the same addiction denials contradicted by internal documents."
+  },
+  {
+   "id": "L1162",
+   "from": "cfmadoff",
+   "to": "cfmadoffsec",
+   "type": "documented_sequence",
+   "why": "Madoff's confession prompted the inspector general's review of the SEC's missed warnings."
+  },
+  {
+   "id": "L1163",
+   "from": "cfstanford",
+   "to": "cfmadoffsec",
+   "type": "timing_or_shared_actors",
+   "why": "Kotz found parallel SEC failures in both Ponzi schemes."
+  },
+  {
+   "id": "L1164",
+   "from": "cfmilken",
+   "to": "cfmilkenpardon",
+   "type": "documented_sequence",
+   "why": "The pardon erased Milken's 1990 felony convictions."
+  },
+  {
+   "id": "L1165",
+   "from": "cfmilkenpardon",
+   "to": "donorpardons",
+   "type": "timing_or_shared_actors",
+   "why": "Milken's clemency, urged by wealthy donors, is an early example of the donor-linked pardon pattern."
+  },
+  {
+   "id": "L1166",
+   "from": "cfmilkenpardon",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "The Milken pardon bypassed the Pardon Attorney process, as many later grants did."
+  },
+  {
+   "id": "L1167",
+   "from": "cfmilkenpardon",
+   "to": "cblago",
+   "type": "timing_or_shared_actors",
+   "why": "Milken's pardon and Blagojevich's commutation were announced the same day."
+  },
+  {
+   "id": "L1168",
+   "from": "cfmilken",
+   "to": "psandl",
+   "type": "timing_or_shared_actors",
+   "why": "Drexel junk bonds were heavily held by savings and loans that later failed, including Lincoln Savings."
+  },
+  {
+   "id": "L1169",
+   "from": "cfarchegos",
+   "to": "bltcm",
+   "type": "timing_or_shared_actors",
+   "why": "Both were leveraged fund collapses that imposed large losses on major banks."
+  },
+  {
+   "id": "L1170",
+   "from": "civaldez",
+   "to": "ciexxonbaker",
+   "type": "documented_sequence",
+   "why": "The Valdez spill's private damages case produced the Supreme Court's 1:1 punitive-damages cap."
+  },
+  {
+   "id": "L1171",
+   "from": "cipgesanbruno",
+   "to": "cipgecamp",
+   "type": "documented_sequence",
+   "why": "PG&E was still on federal criminal probation from the San Bruno case when its equipment started the Camp Fire."
+  },
+  {
+   "id": "L1172",
+   "from": "cigmignition",
+   "to": "citoyota",
+   "type": "documented_sequence",
+   "why": "The SDNY modeled GM's deferred prosecution and forfeiture on the Toyota agreement a year earlier."
+  },
+  {
+   "id": "L1173",
+   "from": "civwdiesel",
+   "to": "cboeing",
+   "type": "timing_or_shared_actors",
+   "why": "Both are corporate pleas or deals for defrauding regulators; Boeing's case ended with the charge dropped rather than a plea."
+  },
+  {
+   "id": "L1174",
+   "from": "cstdoil",
+   "to": "ciexxonclimate",
+   "type": "documented_sequence",
+   "why": "ExxonMobil descends from the Standard Oil companies broken up in 1911."
+  },
+  {
+   "id": "L1175",
+   "from": "civaldez",
+   "to": "zbpplea",
+   "type": "timing_or_shared_actors",
+   "why": "Valdez set the environmental-penalty record that BP's 2013 Deepwater Horizon plea far exceeded."
+  },
+  {
+   "id": "L1176",
+   "from": "cibhopal",
+   "to": "ciroundup",
+   "type": "timing_or_shared_actors",
+   "why": "Union Carbide and Monsanto were both U.S. chemical makers whose liabilities passed to buyers (Dow, Bayer)."
+  },
+  {
+   "id": "L1177",
+   "from": "ciroundup",
+   "to": "cidurnell",
+   "type": "documented_sequence",
+   "why": "The Roundup litigation wave led Bayer to seek Supreme Court preemption of failure-to-warn claims."
+  },
+  {
+   "id": "L1178",
+   "from": "cipfaswater",
+   "to": "ci3mearplug",
+   "type": "timing_or_shared_actors",
+   "why": "3M faced its two largest mass-tort settlements, PFAS and earplugs, in the same year."
+  },
+  {
+   "id": "L1179",
+   "from": "bstaggers",
+   "to": "cieastpal",
+   "type": "timing_or_shared_actors",
+   "why": "Rail deregulation since the Staggers Act framed the debate over safety rules after East Palestine."
+  },
+  {
+   "id": "L1180",
+   "from": "zubb",
+   "to": "cidukecoalash",
+   "type": "timing_or_shared_actors",
+   "why": "Both were Obama-era criminal cases over Appalachian coal operations' safety and environmental failures."
+  },
+  {
+   "id": "L1181",
+   "from": "cidukecoalash",
+   "to": "cipgesanbruno",
+   "type": "timing_or_shared_actors",
+   "why": "Both utilities were placed on federal criminal probation with monitors in the mid-2010s."
   }
  ],
  "threads": [

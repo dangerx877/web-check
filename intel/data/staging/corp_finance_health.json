@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "cfgsk",
+   "area": "recent",
+   "title": "GlaxoSmithKline pleads guilty, pays $3 billion over Paxil, Wellbutrin and Avandia",
+   "grade": "g1",
+   "date": "2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "GSK pleaded guilty to three misdemeanor counts: misbranding Paxil (promoted for under-18 patients) and Wellbutrin, and failing to report Avandia safety data to the FDA. It paid $1 billion in criminal fines and forfeiture and $2 billion in civil False Claims Act settlements, which DOJ called the largest health care fraud settlement in U.S. history. No executive was charged.",
+   "response": "GSK said it had learned from its mistakes and changed its sales practices.",
+   "sources": [
+    {
+     "name": "DOJ (2012)",
+     "url": "https://www.justice.gov/opa/pr/2012/July/12-civ-842.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2012/07/02/156116607/glaxo-pleads-guilty-to-3-charges-in-sweeping-health-settlement"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfjjrisperdal",
+   "area": "recent",
+   "title": "Johnson & Johnson pays $2.2 billion; Janssen pleads guilty over Risperdal marketing",
+   "grade": "g1",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "J&J and subsidiaries paid more than $2.2 billion, including $485 million in criminal fines and forfeiture and $1.72 billion in civil settlements, over Risperdal, Invega and Natrecor. Janssen pleaded guilty to a misdemeanor for promoting the antipsychotic Risperdal for elderly dementia patients, an unapproved use; the government also alleged kickbacks to doctors and the nursing-home pharmacy Omnicare.",
+   "response": "J&J settled civil claims without admitting liability and said the conduct reflected past practices.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/johnson-johnson-pay-more-22-billion-resolve-criminal-and-civil-investigations"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2013/11/04/242989557/risperdal-johnson-johnson-to-pay-2-2-billion-in-marketing-settlement"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfabbott",
+   "area": "recent",
+   "title": "Abbott pleads guilty, pays $1.5 billion over Depakote off-label marketing",
+   "grade": "g1",
+   "date": "2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Abbott Laboratories pleaded guilty to misbranding the anti-seizure drug Depakote by promoting it to control agitation and aggression in elderly dementia patients without FDA approval. It paid a $500 million criminal fine, forfeited $198.5 million, took five years of probation and paid $800 million in civil settlements with the federal government and states.",
+   "response": "Abbott settled civil claims without admitting liability.",
+   "sources": [
+    {
+     "name": "DOJ (2012)",
+     "url": "https://www.justice.gov/opa/pr/2012/May/12-civ-585.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/abbott-labs-agrees-pay-1-5b-over-depakote-flna758704"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfvioxx",
+   "area": "recent",
+   "title": "Merck pleads guilty, pays $950 million over Vioxx promotion",
+   "grade": "g1",
+   "date": "1999–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Merck withdrew the painkiller Vioxx in 2004 after studies tied it to heart attacks and strokes; it paid $4.85 billion in 2007 to settle about 27,000 private suits. In 2011 Merck Sharp & Dohme pleaded guilty to misbranding Vioxx (promoting it for rheumatoid arthritis before approval), paying a $321.6 million criminal fine and $628 million in civil claims that included false cardiovascular-safety statements.",
+   "response": "Merck said the civil settlement 'does not constitute any admission by Merck of any liability or wrongdoing.'",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/us-pharmaceutical-company-merck-sharp-dohme-pay-nearly-one-billion-dollars-over-promotion"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2011/11/22/142668225/remember-vioxx-merck-settles-marketing-charges-from-way-back"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfinsys",
+   "area": "trump1",
+   "title": "Insys founder John Kapoor and four executives convicted of opioid racketeering",
+   "grade": "g1",
+   "date": "2012–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A Boston jury in May 2019 convicted Insys founder John Kapoor and four executives of racketeering conspiracy for bribing doctors with sham 'speaker fees' to prescribe Subsys, a fentanyl spray, and deceiving insurers into paying for it. Kapoor was the first pharmaceutical CEO convicted in an opioid case; he received 66 months, convictions were upheld on appeal in 2021, and Insys paid $225 million and went bankrupt.",
+   "response": "Kapoor's lawyers argued rogue sales staff were responsible.",
+   "sources": [
+    {
+     "name": "DOJ (D. Mass.)",
+     "url": "https://www.justice.gov/usao-ma/pr/founder-and-four-executives-insys-therapeutics-convicted-racketeering-conspiracy"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/05/02/711346081/opioid-executive-john-kapoor-found-guilty-in-landmark-bribery-case"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmckinsey",
+   "area": "biden",
+   "title": "McKinsey pays $650 million for Purdue opioid advice; ex-partner pleads guilty to obstruction",
+   "grade": "g1",
+   "date": "2004–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "McKinsey advised Purdue Pharma on 'turbocharging' OxyContin sales, including a proposal to pay distributors rebates per overdose. After paying nearly $1 billion to states and other plaintiffs, it entered a five-year deferred prosecution agreement in December 2024 and paid $650 million to resolve federal criminal and civil probes; former senior partner Martin Elling agreed to plead guilty to obstruction for deleting Purdue-related records.",
+   "response": "McKinsey accepted responsibility in the DPA and said it should not have worked for Purdue; it does not admit civil liability.",
+   "sources": [
+    {
+     "name": "DOJ (D. Mass.)",
+     "url": "https://www.justice.gov/usao-ma/pr/justice-department-announces-resolution-criminal-and-civil-investigations-mckinsey"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/13/nx-s1-5155962/mckinsey-purdue-opioid-prosecution-doj"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfdistrib",
+   "area": "biden",
+   "title": "McKesson, Cardinal, AmerisourceBergen and J&J agree to $26 billion opioid settlement",
+   "grade": "g4",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "The three largest drug distributors agreed to pay up to $21 billion over 18 years (McKesson $7.4 billion, Cardinal $6 billion, AmerisourceBergen $6.1 billion) and J&J $5 billion over nine years to resolve state and local claims that they fueled the opioid epidemic; the deal took effect in April 2022. Liability was never adjudicated and no executive was charged.",
+   "response": "The companies denied wrongdoing and said the deal would speed help to communities.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/02/25/1082901958/opioid-settlement-johnson-26-billionhttp:"
+    },
+    {
+     "name": "NY Attorney General",
+     "url": "https://ag.ny.gov/press-release/2021/attorney-general-james-announces-proposed-26-billion-global-agreement-opioid"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfjjtalc",
+   "area": "trump2",
+   "title": "Judge rejects J&J's third 'Texas two-step' bankruptcy to end talc cancer suits",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "J&J spun its talc liabilities into subsidiaries (LTL Management, then Red River Talc) and put them into bankruptcy to cap tens of thousands of ovarian-cancer and mesothelioma claims. Courts dismissed the first two filings, and on March 31, 2025, Houston bankruptcy judge Christopher Lopez dismissed Red River's case, ending a roughly $9 billion settlement plan over flawed voting and overbroad releases.",
+   "response": "J&J says its talc is safe and said it would return to fighting claims in trials.",
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/litigation/j-j-effort-to-use-bankruptcy-to-end-talc-cancer-claims-rejected"
+    },
+    {
+     "name": "Law360",
+     "url": "https://law360.com/articles/2318313"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cftobaccoceos",
+   "area": "modern",
+   "title": "Seven tobacco CEOs testify under oath that nicotine is not addictive",
+   "grade": "g6",
+   "date": "1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "On April 14, 1994, the heads of the seven largest U.S. tobacco companies told Rep. Henry Waxman's House health subcommittee that they believed nicotine was not addictive and denied manipulating nicotine levels. Internal industry documents later published by newspapers and in litigation contradicted the testimony; DOJ opened a perjury inquiry but closed it without charges, citing the 'belief' wording.",
+   "response": "The executives maintained they had answered truthfully about their beliefs.",
+   "sources": [
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/settlement/timelines/april94.html"
+    },
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/specials/packages/article/0,28804,2084137_2084138_2084167,00.html"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cftobaccomsa",
+   "area": "modern",
+   "title": "Tobacco Master Settlement Agreement: at least $206 billion to 46 states",
+   "grade": "lw",
+   "date": "1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "On November 23, 1998, Philip Morris, R.J. Reynolds, Brown & Williamson and Lorillard settled Medicaid cost-recovery suits with 46 states, D.C. and five territories (four states had settled earlier) for a minimum of $206 billion over the first 25 years, with payments continuing indefinitely. The deal restricted youth marketing and cartoon characters, disbanded the Tobacco Institute, opened internal documents and funded a $1.45 billion public education fund; most states spent the money on general budgets rather than tobacco control.",
+   "response": "The companies admitted no wrongdoing; health groups criticized states for diverting the funds.",
+   "sources": [
+    {
+     "name": "California Attorney General",
+     "url": "https://oag.ca.gov/node/235"
+    },
+    {
+     "name": "American Lung Association",
+     "url": "https://www.lung.org/blog/who-benefit-tobacco-settlement"
+    },
+    {
+     "name": "CNN Money (1998)",
+     "url": "https://money.cnn.com/1998/11/20/companies/tobacco_deal/"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cftobaccorico",
+   "area": "recent",
+   "title": "Judge Kessler finds cigarette makers violated RICO in 50-year fraud (U.S. v. Philip Morris)",
+   "grade": "g2",
+   "date": "1999–2017",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "The Clinton Justice Department sued nine cigarette makers and two trade groups under RICO in 1999. On August 17, 2006, Judge Gladys Kessler ruled that the companies had conspired for decades to deceive the public about smoking's health risks, nicotine addiction and 'light' cigarettes. Appeals courts barred money remedies such as disgorgement, so the main sanction was court-ordered corrective statements, which finally ran in newspapers and on TV in 2017–2018.",
+   "response": "The companies appealed, arguing the government sought to punish past conduct already addressed by the 1998 settlement.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2006/08/judge-tobacco-industry-violated-rico"
+    },
+    {
+     "name": "Public Health Law Center",
+     "url": "https://www.publichealthlawcenter.org/resources/video-%E2%80%93-game-changer-look-back-tobacco-racketeering-case-us-v-philip-morris"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cftobaccocut",
+   "area": "recent",
+   "title": "Bush Justice Department cuts tobacco remedy demand from $130 billion to $10 billion",
+   "grade": "g4",
+   "date": "2005–2007",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In June 2005, during closing arguments of the RICO trial, Justice Department leadership lowered the government's request for a smoking-cessation program from $130 billion to $10 billion, against the advice of its own expert witness. Lead trial attorney Sharon Eubanks later said 'political people' in the department ordered the change; Associate Attorney General Robert McCallum, who oversaw the case, had earlier been a law partner at a firm that represented R.J. Reynolds.",
+   "response": "Attorney General Alberto Gonzales said the $10 billion request was based on the merits and a prior appeals ruling; McCallum said Eubanks's claims were 'totally false' and the Office of Professional Responsibility found them groundless.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna8136714"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/lead-govt-tobacco-lawyer-quits/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2005/06/doj-defends-decision-to-reduce/"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmadoff",
+   "area": "recent",
+   "title": "Bernard Madoff pleads guilty to $65 billion Ponzi scheme, gets 150 years",
+   "grade": "g1",
+   "date": "1990s–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Former Nasdaq chairman Bernard Madoff confessed in December 2008 and pleaded guilty in March 2009 to 11 felonies for running the largest Ponzi scheme in history, with about $65 billion in fictitious account balances; he was sentenced to 150 years and died in prison in 2021. A court-appointed trustee later recovered more than $14 billion for victims.",
+   "response": "Madoff said he acted alone; several employees were later convicted.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/id/32660130"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/Business/sec-mishandled-madoff-probes-agency-watchdog/story?id=8477616"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmadoffsec",
+   "area": "recent",
+   "title": "SEC inspector general: agency botched five Madoff probes despite repeated warnings",
+   "grade": "g2",
+   "date": "1992–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Inspector General H. David Kotz's 450-page report (August 31, 2009) found the SEC received six substantive complaints from 1992 to 2008, including Harry Markopolos's detailed warnings, and conducted five examinations or investigations without ever verifying Madoff's trades with third parties. It found no evidence of improper ties to Madoff but attributed the failures to inexperience and poor follow-up; a 2010 Kotz report found similar SEC failures over Allen Stanford.",
+   "response": "SEC Chair Mary Schapiro said the report 'makes clear that the agency missed numerous opportunities to discover the fraud' and announced reforms.",
+   "sources": [
+    {
+     "name": "SEC (Kotz testimony)",
+     "url": "https://www.sec.gov/news/testimony/2009/ts091009hdk.htm"
+    },
+    {
+     "name": "Senate Banking hearing",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg55785/pdf/CHRG-111shrg55785.pdf"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmilken",
+   "area": "modern",
+   "title": "'Junk bond king' Michael Milken pleads guilty to securities fraud; Drexel collapses",
+   "grade": "g1",
+   "date": "1986–1991",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "finding": "After arbitrageur Ivan Boesky's 1986 insider-trading plea implicated him, Drexel Burnham Lambert executive Michael Milken was indicted on 98 counts of racketeering and fraud. Drexel pleaded guilty and paid $650 million in 1988–89 and went bankrupt in 1990; Milken pleaded guilty in 1990 to six securities and tax felonies, paid $600 million, was sentenced to 10 years (served about two) and was barred for life from the securities industry.",
+   "response": "Milken's supporters argued his offenses were technical violations and that he was targeted for financing corporate takeovers.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-02-18/junk-bond-king-michael-milken-wins-redemption-with-trump-pardon"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2020/feb/18/donald-trump-grants-clemency-financier-michael-mil/"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmilkenpardon",
+   "area": "trump1",
+   "title": "Trump pardons Michael Milken in February 2020 clemency batch",
+   "grade": "g4",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On February 18, 2020, Trump pardoned Milken alongside Edward DeBartolo Jr. and Bernard Kerik and commuted Rod Blagojevich's sentence. Supporters including Treasury Secretary Steven Mnuchin, Rudy Giuliani (who as U.S. attorney had prosecuted him) and wealthy donors such as Sheldon Adelson and Nelson Peltz had urged clemency, bypassing the Office of the Pardon Attorney. The lifetime securities-industry ban remained.",
+   "response": "The White House cited Milken's cancer-research philanthropy and said he had paid his debt; critics called it clemency for the well-connected.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-commutes-blagojevich-sentence-pardons-others"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-02-18/junk-bond-king-michael-milken-wins-redemption-with-trump-pardon"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfstanford",
+   "area": "recent",
+   "title": "Allen Stanford sentenced to 110 years for $7 billion Ponzi scheme",
+   "grade": "g1",
+   "date": "1990s–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Texas financier R. Allen Stanford sold fraudulent certificates of deposit through his Antigua-based Stanford International Bank and diverted about $7 billion of investor money to his own businesses. He was convicted in March 2012 and sentenced to 110 years. A 2010 SEC inspector general report found SEC examiners had concluded as early as 1997 that he was likely running a Ponzi scheme but the agency did not act; Stanford had also been a major donor to members of Congress of both parties.",
+   "response": "Stanford denied running a Ponzi scheme and blamed the government for destroying his business.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/06/14/155033471/110-year-prison-sentence-for-ponzi-scheming-tycoon-r-allen-stanford"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfarchegos",
+   "area": "biden",
+   "title": "Archegos founder Bill Hwang convicted, sentenced to 18 years after $36 billion collapse",
+   "grade": "g1",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Hwang's family office Archegos Capital used total-return swaps to build hidden, heavily leveraged positions in a handful of stocks and lied to banks about its exposure; its March 2021 collapse wiped out about $36 billion and cost banks more than $10 billion, including about $5.5 billion at Credit Suisse. A jury convicted Hwang in July 2024 of racketeering conspiracy, securities fraud and market manipulation, and he was sentenced to 18 years.",
+   "response": "Hwang said he never intended to harm anyone and is appealing.",
+   "sources": [
+    {
+     "name": "DOJ (SDNY)",
+     "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/archegos-bill-hwang-sentenced-18-years-prison-massive-us-fraud-rcna181134"
+    }
+   ],
+   "level": "business"
+  }
+ ],
+ "links": [
+  {
+   "from": "cfmckinsey",
+   "to": "cpurdue",
+   "type": "s",
+   "why": "McKinsey's criminal case stems from its advice to Purdue on boosting OxyContin sales."
+  },
+  {
+   "from": "cfinsys",
+   "to": "cpurdue",
+   "type": "t",
+   "why": "Both are opioid makers convicted for marketing practices; Insys executives, unlike the Sacklers, were prosecuted individually."
+  },
+  {
+   "from": "cfdistrib",
+   "to": "cpurdue",
+   "type": "t",
+   "why": "Distributor and manufacturer settlements resolved parallel state opioid claims."
+  },
+  {
+   "from": "cfjjtalc",
+   "to": "cpurdue",
+   "type": "s",
+   "why": "The 2024 Supreme Court ruling against Purdue's nonconsensual third-party releases shaped the Red River judge's rejection of J&J's releases."
+  },
+  {
+   "from": "cfjjrisperdal",
+   "to": "bpfizer",
+   "type": "t",
+   "why": "Part of the same wave of off-label marketing pleas by large drugmakers under the False Claims Act."
+  },
+  {
+   "from": "cfgsk",
+   "to": "bpfizer",
+   "type": "t",
+   "why": "GSK's $3 billion topped Pfizer's $2.3 billion as the largest health-fraud settlement."
+  },
+  {
+   "from": "cfabbott",
+   "to": "cfjjrisperdal",
+   "type": "t",
+   "why": "Both pleas involved promoting drugs to sedate elderly dementia patients."
+  },
+  {
+   "from": "cftobaccoceos",
+   "to": "cftobaccomsa",
+   "type": "s",
+   "why": "The testimony and leaked documents fueled the state lawsuits that ended in the 1998 settlement."
+  },
+  {
+   "from": "cftobaccomsa",
+   "to": "cftobaccorico",
+   "type": "s",
+   "why": "The federal RICO suit followed a year after the states' settlement, which did not cover federal claims."
+  },
+  {
+   "from": "cftobaccocut",
+   "to": "cftobaccorico",
+   "type": "s",
+   "why": "The reduced remedy request shaped the limited outcome of the RICO case."
+  },
+  {
+   "from": "cftobaccoceos",
+   "to": "cftobaccorico",
+   "type": "s",
+   "why": "Kessler's findings relied on the same addiction denials contradicted by internal documents."
+  },
+  {
+   "from": "cfmadoff",
+   "to": "cfmadoffsec",
+   "type": "s",
+   "why": "Madoff's confession prompted the inspector general's review of the SEC's missed warnings."
+  },
+  {
+   "from": "cfstanford",
+   "to": "cfmadoffsec",
+   "type": "t",
+   "why": "Kotz found parallel SEC failures in both Ponzi schemes."
+  },
+  {
+   "from": "cfmilken",
+   "to": "cfmilkenpardon",
+   "type": "s",
+   "why": "The pardon erased Milken's 1990 felony convictions."
+  },
+  {
+   "from": "cfmilkenpardon",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Milken's clemency, urged by wealthy donors, is an early example of the donor-linked pardon pattern."
+  },
+  {
+   "from": "cfmilkenpardon",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "The Milken pardon bypassed the Pardon Attorney process, as many later grants did."
+  },
+  {
+   "from": "cfmilkenpardon",
+   "to": "cblago",
+   "type": "t",
+   "why": "Milken's pardon and Blagojevich's commutation were announced the same day."
+  },
+  {
+   "from": "cfmilken",
+   "to": "psandl",
+   "type": "t",
+   "why": "Drexel junk bonds were heavily held by savings and loans that later failed, including Lincoln Savings."
+  },
+  {
+   "from": "cfarchegos",
+   "to": "bltcm",
+   "type": "t",
+   "why": "Both were leveraged fund collapses that imposed large losses on major banks."
+  }
+ ]
+}
