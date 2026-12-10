@@ -551,6 +551,240 @@
      "url": "https://www.senate.gov/states/KS/timeline.htm"
     }
    ]
+  },
+  {
+   "id": "sedorsey",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Former Sen. Stephen Dorsey (R-AR) acquitted in Star Route mail-contract frauds",
+   "grade": "g3",
+   "date": "1882–1883",
+   "year": 1883,
+   "president": "Chester A. Arthur",
+   "party": "Republican",
+   "finding": "Dorsey, a former Arkansas senator and Republican campaign secretary in 1880, was indicted on March 4, 1882, with Second Assistant Postmaster General Thomas Brady for conspiring to defraud the government of about $400,000 on western mail routes. After a hung jury in 1882, a second jury acquitted all defendants in 1883.",
+   "response": "Dorsey, defended by Robert Ingersoll, called the prosecution political persecution by the Garfield-Arthur administration.",
+   "sources": [
+    {
+     "name": "Wikipedia: Star Route scandal",
+     "url": "https://Www.wikipedia.org/wiki/Star_Route_Scandal"
+    },
+    {
+     "name": "UNT thesis on Stephen Dorsey",
+     "url": "https://digital.library.unt.edu/ark:/67531/metadc504075/m2/1/high_res_d/1002773241-Lowry.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sequay",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Matthew Quay (R-PA) indicted over bank-fund conspiracy, acquitted",
+   "grade": "g3",
+   "date": "October 1898–April 1899",
+   "year": 1899,
+   "president": "William McKinley",
+   "party": "Republican",
+   "finding": "Quay, Pennsylvania's Republican boss, was arrested on October 3, 1898, for conspiring to use state funds deposited in the People's Bank of Philadelphia for private stock speculation. A jury acquitted him in April 1899; the Senate later refused to seat him on the governor's appointment, and the legislature re-elected him in 1901.",
+   "response": "Quay called the case a political plot by his factional enemies.",
+   "sources": [
+    {
+     "name": "Wikipedia: Matthew Quay",
+     "url": "https://en.wikipedia.org/wiki/Matthew_Quay"
+    },
+    {
+     "name": "Encyclopedia.com: Matthew Stanley Quay",
+     "url": "https://encyclopedia.com/people/history/us-history-biographies/matthew-stanley-quay"
+    }
+   ]
+  },
+  {
+   "id": "seclark",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. William A. Clark (D-MT) resigns after committee finds he bought his election",
+   "grade": "g2",
+   "date": "1899–1900",
+   "year": 1900,
+   "president": "William McKinley",
+   "party": "Democratic",
+   "finding": "The copper magnate was accused of bribing Montana legislators to win his 1899 election. After hearing 96 witnesses, the Committee on Privileges and Elections unanimously found he was not entitled to his seat, and Clark resigned on May 15, 1900; a legislature he had helped finance re-elected him in 1901.",
+   "response": "Clark denied bribery and said the charges came from his rival Marcus Daly.",
+   "sources": [
+    {
+     "name": "Senate.gov: William Clark case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/089William_Clark.htm"
+    },
+    {
+     "name": "Senate.gov: Contested Senate elections",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections"
+    }
+   ]
+  },
+  {
+   "id": "setillman",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Benjamin Tillman (D-SC) censured for fistfight on the Senate floor",
+   "grade": "g2",
+   "date": "February 22–28, 1902",
+   "year": 1902,
+   "president": "Theodore Roosevelt",
+   "party": "Democratic",
+   "finding": "Tillman accused fellow South Carolina Democrat John McLaurin of corruption on the floor, and the two exchanged blows on February 22, 1902. The Senate censured both senators 54–12 and they were barred from speaking until the Senate permitted it.",
+   "response": "Tillman apologized to the Senate but not to McLaurin.",
+   "sources": [
+    {
+     "name": "Senate.gov: Censure cases",
+     "url": "https://www.senate.gov/about/powers-procedures/censure.htm"
+    },
+    {
+     "name": "Riddick's Senate Procedure: Censure",
+     "url": "https://riddick.gpo.gov/documents/Censure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "semclaurin",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. John McLaurin (D-SC) censured for fistfight with Tillman",
+   "grade": "g2",
+   "date": "February 22–28, 1902",
+   "year": 1902,
+   "president": "Theodore Roosevelt",
+   "party": "Democratic",
+   "finding": "McLaurin called Tillman's accusation that he had traded his treaty vote for patronage a 'willful, malicious and deliberate lie,' and Tillman punched him. The Senate censured both men on February 28, 1902.",
+   "response": "McLaurin said he had been provoked by a false charge of corruption.",
+   "sources": [
+    {
+     "name": "Senate.gov: Censure cases",
+     "url": "https://www.senate.gov/about/powers-procedures/censure.htm"
+    },
+    {
+     "name": "Riddick's Senate Procedure: Censure",
+     "url": "https://riddick.gpo.gov/documents/Censure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sedietrich",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Charles Dietrich (R-NE) indicted for selling a postmastership; charges quashed",
+   "grade": "g3",
+   "date": "1903–1904",
+   "year": 1904,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "A federal grand jury in Omaha indicted Dietrich in late 1903 for taking a bribe to secure the Hastings postmaster appointment for Jacob Fisher and for holding a government lease. In January 1904 Judge Willis Van Devanter quashed the charges because the acts took place after his election but before he was sworn in.",
+   "response": "Dietrich denied wrongdoing; a Senate committee later cleared him.",
+   "sources": [
+    {
+     "name": "Time: Indicted senators",
+     "url": "https://time.com/3767693/indicted-senators/"
+    },
+    {
+     "name": "Fox News: Senators indicted while in office",
+     "url": "https://www.foxnews.com/story/fox-facts-senators-indicted-while-in-office"
+    }
+   ]
+  },
+  {
+   "id": "sejhmitchell",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. John H. Mitchell (R-OR) convicted in Oregon land frauds",
+   "grade": "g1",
+   "date": "1905",
+   "year": 1905,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Mitchell was convicted in July 1905 of taking fees to press land-office officials on behalf of clients seeking fraudulent public-land claims. He was sentenced to six months in prison and a $1,000 fine but died on December 8, 1905, while his appeal was pending.",
+   "response": "Mitchell maintained his innocence to his death.",
+   "sources": [
+    {
+     "name": "Oregon Encyclopedia: John Hipple Mitchell",
+     "url": "https://oregonencyclopedia.org/articles/mitchell_john_hipple_1835_1905_/"
+    },
+    {
+     "name": "Oregon Encyclopedia: Oregon land fraud trials",
+     "url": "https://oregonencyclopedia.org/articles/oregon_land_fraud_trials_1904_1910_"
+    }
+   ]
+  },
+  {
+   "id": "seburton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Joseph Burton (R-KS), first sitting senator whose conviction was upheld",
+   "grade": "g1",
+   "date": "1904–1906",
+   "year": 1906,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Burton was convicted of taking $2,500 to intervene with the Post Office for the Rialto Grain and Securities Company. The Supreme Court reversed his first conviction on venue but upheld the second on May 21, 1906 (Burton v. United States); he resigned June 4, 1906, before the Senate acted on expulsion, and served about five months in jail.",
+   "response": "Burton argued Congress could not punish a senator for legal work and that the prosecution infringed on Senate privilege.",
+   "sources": [
+    {
+     "name": "Senate.gov: Joseph Burton expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/092JosephBurton_expulsion.htm"
+    },
+    {
+     "name": "Burton v. United States, 202 U.S. 344 (Cornell LII)",
+     "url": "https://law.cornell.edu/supremecourt/text/202/344"
+    }
+   ]
+  },
+  {
+   "id": "selafollette",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Robert La Follette (R-WI) faces expulsion for antiwar speech; charges dismissed",
+   "grade": "g3",
+   "date": "1917–1919",
+   "year": 1919,
+   "president": "Woodrow Wilson",
+   "party": "Republican",
+   "finding": "After a September 1917 St. Paul speech opposing U.S. entry into World War I, the Minnesota Commission of Public Safety petitioned for La Follette's expulsion for disloyalty. On January 16, 1919, the Senate voted 50–21 to dismiss the charges and later paid his legal costs.",
+   "response": "La Follette defended the right of free speech in wartime in an October 1917 Senate speech.",
+   "sources": [
+    {
+     "name": "Senate.gov: Robert La Follette expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/101RobertLaFollette_expulsion.htm"
+    },
+    {
+     "name": "Senate.gov: La Follette and free speech in wartime",
+     "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/lafollette-free-speech-wartime.htm"
+    }
+   ]
+  },
+  {
+   "id": "senewberry",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Truman Newberry (R-MI) convicted of campaign overspending; Supreme Court reverses",
+   "grade": "g3",
+   "date": "1920–1922",
+   "year": 1920,
+   "president": "Woodrow Wilson",
+   "party": "Republican",
+   "finding": "Newberry and associates were convicted on March 20, 1920, of violating federal spending limits in his 1918 primary against Henry Ford. The Supreme Court reversed 5–4 on May 2, 1921, holding that Congress could not regulate primaries; the Senate seated him in 1922 while condemning the spending, and he resigned that November.",
+   "response": "Newberry said the money was spent by supporters without his knowledge.",
+   "sources": [
+    {
+     "name": "Senate.gov: Ford v. Newberry case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/102Ford_Newberry.htm"
+    },
+    {
+     "name": "Newberry v. United States, 256 U.S. 232 (Justia)",
+     "url": "https://supreme.justia.com/cases/federal/us/256/232/case.html"
+    },
+    {
+     "name": "Senate Historical Office: Senator Condemned for Excessive Campaign Expenditures",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090102235059/http://senate.gov/artandhistory/history/minute/Senator_Condemned_for_Excessive_Campaign_Expenditures.htm"
+    }
+   ]
   }
  ],
  "links": []

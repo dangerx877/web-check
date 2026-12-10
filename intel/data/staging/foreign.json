@@ -387,6 +387,210 @@
      "url": "https://www.npr.org/sections/thetwo-way/2018/01/04/575609816/scandalous-decision-how-a-turkish-bankers-conviction-in-u-s-is-roiling-ankara"
     }
    ]
+  },
+  {
+   "id": "fohalkbank",
+   "area": "trump1",
+   "level": "business",
+   "title": "Turkey's state-owned Halkbank indicted for helping Iran evade sanctions; courts reject immunity",
+   "grade": "g5",
+   "date": "2019–2025",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In October 2019 prosecutors in Manhattan charged Halkbank with fraud, money laundering and sanctions conspiracy for moving billions in Iranian oil revenue. The Supreme Court held in April 2023 that the Foreign Sovereign Immunities Act does not bar the prosecution; the Second Circuit rejected common-law immunity in October 2024, and the Supreme Court declined review in October 2025.",
+   "response": "Halkbank pleaded not guilty and argued that as a state-owned bank it was immune; Turkey called the case politically motivated.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/04/19/supreme-court-says-turkey-owned-bank-can-be-prosecuted-for-iran-sanctions-violations.html"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supct/cert/21-1450"
+    },
+    {
+     "name": "ABA Banking Journal",
+     "url": "https://bankingjournal.aba.com/2025/11/u-s-supreme-court-declines-to-review-second-circuit-ruling-on-foreign-sovereign-immunity/"
+    }
+   ]
+  },
+  {
+   "id": "fohalkbolton",
+   "area": "trump1",
+   "level": "president",
+   "title": "Bolton: Trump told Erdogan he would 'take care of' the Halkbank case",
+   "grade": "g5",
+   "date": "2018–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In his June 2020 memoir, former national security adviser John Bolton wrote that after Turkish President Erdogan sent a memo insisting Halkbank was innocent, Trump told Erdogan he would take care of things, saying the Southern District prosecutors were not his people. Sen. Ron Wyden called the account damning and sought more information. No court or inspector general examined the claim.",
+   "response": "Turkey's communications director called Bolton's account one-sided and manipulative; Trump disputed Bolton's book generally. The indictment went forward in 2019.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-06-18/bolton-book-shows-trump-eager-to-help-autocrats-in-u-s-courts"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://al-monitor.com/originals/2020/06/bolton-trump-halkbank-erdogan-drop-charges-schiff-wyden.html"
+    }
+   ]
+  },
+  {
+   "id": "fohalkdpa",
+   "area": "biden",
+   "level": "executive",
+   "title": "Justice Department agrees to end Halkbank prosecution with no fine or admission",
+   "grade": "g3",
+   "date": "March 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March 2026 DOJ and Halkbank agreed to a deferred prosecution agreement under which the bank hires a compliance reviewer and avoids certain Iran-linked transactions, pays no fine, admits no wrongdoing, and the parties later seek dismissal. Prosecutors cited foreign-policy considerations, including Turkey's help with the Israel-Hamas ceasefire. Reports said Turkish officials had floated a roughly $100 million resolution at a September 2025 Erdogan-Trump meeting; Judge Richard Berman's approval was required.",
+   "response": "DOJ said the deal served U.S. foreign-policy interests; critics said it rewarded political pressure after courts had rejected every immunity argument.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/3/10/us-to-end-prosecution-of-turkiyes-halkbank-over-alleged-business-with-iran"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/doj-says-deal-reached-to-end-case-against-turkeys-halkbank"
+    },
+    {
+     "name": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/halkbank-doj-aml-iran-sanctions-turkey-agreement-case-dismiss/814330/"
+    }
+   ]
+  },
+  {
+   "id": "fokian",
+   "area": "biden",
+   "level": "business",
+   "title": "Flynn partner Bijan Kian's Turkey agent conviction vacated; case dropped",
+   "grade": "g3",
+   "date": "2018–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Bijan Kian (Rafiekian), Michael Flynn's business partner, was convicted in July 2019 of acting as an unregistered agent of Turkey in a lobbying campaign against cleric Fethullah Gulen, paid through Turkish businessman Ekim Alptekin's company. The trial judge vacated the verdict; the Fourth Circuit reinstated it in 2021, then upheld a new-trial order in 2023, and DOJ dismissed the case in September 2023. Flynn admitted false FARA filings about the Turkey work in his own plea.",
+   "response": "Kian maintained he acted for a private client, not Turkey's government; Alptekin denied directing the work for Ankara.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/fourth-circuit-upholds-jury-conviction-foreign-agent-prosecution"
+    },
+    {
+     "name": "Justia (4th Cir. 2021)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/19-4803/19-4803-2021-03-18.html"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2023/sep/11/justice-dept-drops-case-against-bijan-rafiekian-fo/"
+    }
+   ]
+  },
+  {
+   "id": "foira",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Mueller indicts Russia's Internet Research Agency and 13 Russians; GRU officers charged for 2016 hacks",
+   "grade": "g3",
+   "date": "2018–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In February 2018 special counsel Robert Mueller charged the St. Petersburg troll farm Internet Research Agency, two Concord companies and 13 Russians with defrauding the U.S. by impersonating Americans online to influence the 2016 election; in July 2018 he charged 12 GRU military-intelligence officers with hacking Democratic Party and Clinton campaign emails. In March 2020 DOJ dropped the case against Concord, the only defendant to appear, citing risks to sensitive evidence; the individual defendants remain charged and at large.",
+   "response": "Russia denied interfering; Concord called the case baseless. Trump at times disputed the intelligence findings.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/03/17/817215010/citing-security-feds-drop-case-against-russians-linked-to-election-interference"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/why-did-justice-department-drop-its-prosecution-2-firms-linked-n1161886"
+    }
+   ]
+  },
+  {
+   "id": "fossci",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Bipartisan Senate Intelligence report: Manafort shared campaign data with a Russian intelligence officer",
+   "grade": "dt",
+   "date": "August 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Volume 5 of the Republican-led Senate Intelligence Committee's report found Russia interfered in 2016 to help Trump, called Manafort's deputy Konstantin Kilimnik a Russian intelligence officer, and said Manafort's sharing of internal polling and strategy with him was a 'grave counterintelligence threat.' The committee could not determine why the data was shared or where it went, and noted information suggesting Kilimnik may have been connected to the GRU hack-and-leak operation.",
+   "response": "Acting chair Marco Rubio said the committee found no evidence that Trump or his campaign colluded with the Russian government; Kilimnik denied being an intelligence officer.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/08/18/903512647/senate-report-former-trump-aide-paul-manafort-shared-campaign-info-with-russia"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/08/18/senate-intelligence-russia-interference"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-a-senate-panels-inquiry-into-2016-uncovered-about-trump-campaigns-russia-links"
+    }
+   ]
+  },
+  {
+   "id": "fokilimnik",
+   "area": "biden",
+   "level": "executive",
+   "title": "Treasury sanctions Kilimnik, saying he gave Trump campaign polling data to Russian intelligence",
+   "grade": "g2",
+   "date": "April 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On April 15, 2021, Treasury sanctioned Konstantin Kilimnik as a 'known Russian Intelligence Services agent,' stating he provided Russian intelligence with sensitive information on polling and campaign strategy and tried to interfere in the 2020 election. He had been indicted with Manafort in 2018 on witness-tampering charges and remains in Russia.",
+   "response": "Kilimnik has denied working for Russian intelligence.",
+   "sources": [
+    {
+     "name": "Treasury",
+     "url": "https://home.treasury.gov/news/press-releases/jy0126"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/?p=260144"
+    }
+   ]
+  },
+  {
+   "id": "fokhashoggi",
+   "area": "biden",
+   "level": "executive",
+   "title": "U.S. intelligence: Saudi crown prince approved Khashoggi operation; no sanctions on him",
+   "grade": "g2",
+   "date": "2018–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A declassified ODNI assessment released February 26, 2021 concluded that Crown Prince Mohammed bin Salman approved the operation to 'capture or kill' Washington Post columnist Jamal Khashoggi, killed in Saudi Arabia's Istanbul consulate in October 2018. The Trump administration had resisted releasing it. Biden imposed visa restrictions on 76 Saudis but did not sanction the crown prince.",
+   "response": "Saudi Arabia 'completely rejects' the assessment. Trump said in 2018 'maybe he did and maybe he didn't'; rights groups criticized Biden for not sanctioning the crown prince.",
+   "sources": [
+    {
+     "name": "ODNI",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Assessment-Saudi-Gov-Role-in-JK-Death-20210226v2.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/02/25/971215788/biden-administration-poised-to-release-report-on-killing-of-jamal-khashoggi"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2021/02/26/khashoggi-report"
+    }
+   ]
   }
  ],
  "links": []

@@ -19486,6 +19486,1030 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "claims"
+  },
+  {
+   "id": "halyonexpel",
+   "area": "founding",
+   "level": "congress",
+   "title": "House fails to expel Rep. Matthew Lyon (DR-VT) after he spits on Rep. Griswold",
+   "grade": "nf",
+   "date": "January–February 1798",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Democratic-Republican",
+   "finding": "After Lyon spat on Rep. Roger Griswold (F-CT) during a floor quarrel, a resolution to expel him got a 52–44 majority but fell short of the two-thirds required. It is the first House expulsion case on record.",
+   "response": "Lyon's supporters called it a partisan Federalist move; he was later convicted under the Sedition Act.",
+   "sources": [
+    {
+     "name": "House Ethics Committee historical chart",
+     "url": "https://ethics.house.gov/wp-content/uploads/2024/01/Historical_Chart_Final_Version-in-Word_0.pdf"
+    },
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "hagriswold",
+   "area": "founding",
+   "level": "congress",
+   "title": "House declines to expel Rep. Roger Griswold (F-CT) for caning Rep. Lyon",
+   "grade": "nf",
+   "date": "February 1798",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "Griswold attacked Lyon with a cane on the House floor in February 1798. Expulsion resolutions against both men failed, and neither was disciplined.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House Ethics Committee historical chart",
+     "url": "https://ethics.house.gov/wp-content/uploads/2024/01/Historical_Chart_Final_Version-in-Word_0.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "hastanbery",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. William Stanbery (Anti-Jacksonian-OH) becomes the first House member censured",
+   "grade": "g2",
+   "date": "July 11, 1832",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Whig",
+   "finding": "The House censured Stanbery 93–44 for remarks suggesting Speaker Andrew Stevenson's eye was on the White House. Months earlier Sam Houston had beaten him with a cane over a floor speech. Stanbery's Anti-Jacksonian faction later became the Whigs.",
+   "response": "Stanbery lost renomination in 1832.",
+   "sources": [
+    {
+     "name": "Wikipedia: William Stanbery",
+     "url": "https://en.wikipedia.org/wiki/William_Stanbery"
+    },
+    {
+     "name": "WETA: A Congressional Beating",
+     "url": "https://blogs.weta.org/2013/01/10/congressional-beating-sam-houston-and-william-stanbery"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "hagiddings",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. Joshua Giddings (Whig-OH) censured over antislavery Creole resolutions",
+   "grade": "g2",
+   "date": "March 22, 1842",
+   "year": 1842,
+   "president": "John Tyler",
+   "party": "Whig",
+   "finding": "Giddings offered resolutions saying the slaves who took over the ship Creole had acted lawfully; the House censured him under the gag-rule era without letting him speak. He resigned and was reelected in a special election by a lopsided margin, returning in 1842.",
+   "response": "Giddings appealed to his voters, who returned him over his own party's opposition.",
+   "sources": [
+    {
+     "name": "House History: Giddings biography",
+     "url": "https://history.house.gov/People/Detail/13776"
+    },
+    {
+     "name": "EBSCO Research Starter",
+     "url": "https://ebsco.com/research-starters/biography/joshua-reed-giddings"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "hakeitt",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. Laurence Keitt (D-SC) censured for role in caning of Sen. Sumner",
+   "grade": "g2",
+   "date": "July 15, 1856",
+   "year": 1856,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "Keitt held off senators with a cane and pistol while Rep. Preston Brooks beat Sen. Charles Sumner on May 22, 1856. The House censured him; he resigned and was reelected to his own seat weeks later.",
+   "response": "Keitt defended the attack and was returned by his district.",
+   "sources": [
+    {
+     "name": "House History: Brooks attack on Sumner",
+     "url": "https://history.house.gov/Historical-Highlights/1851-1900/South-Carolina-Representative-Preston-Brooks-s-attack-on-Senator-Charles-Sumner-of-Massachusetts/"
+    },
+    {
+     "name": "Senate.gov: The Caning of Senator Charles Sumner",
+     "url": "https://www.senate.gov/artandhistory/history/minute/The_Caning_of_Senator_Charles_Sumner.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "haherbert",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. Philemon Herbert (D-CA) acquitted after killing a Willard Hotel waiter",
+   "grade": "g3",
+   "date": "May–July 1856",
+   "year": 1856,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "Herbert shot and killed head waiter Thomas Keating at the Willard Hotel after a dispute over breakfast service on May 8, 1856. A District of Columbia jury acquitted him after he claimed self-defense; the House took no disciplinary action.",
+   "response": "Herbert said he acted in self-defense.",
+   "sources": [
+    {
+     "name": "Library of Congress-indexed case report",
+     "url": "https://law.resource.org/pub/us/case/reporter/F.Cas/0026.f.cas/0026.f.cas.0287.pdf"
+    },
+    {
+     "name": "History News Network",
+     "url": "https://www.historynewsnetwork.org/article/169399"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "hasickles",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Rep. Daniel Sickles (D-NY) acquitted of murdering Philip Barton Key",
+   "grade": "g3",
+   "date": "February–April 1859",
+   "year": 1859,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "Sickles shot and killed U.S. Attorney Philip Barton Key, his wife's lover, across from the White House in February 1859. A jury acquitted him on April 26, 1859, in the first U.S. use of a temporary-insanity defense.",
+   "response": "His lawyers, including Edwin Stanton, argued he was temporarily insane.",
+   "sources": [
+    {
+     "name": "National Archives Prologue blog",
+     "url": "https://prologue.blogs.archives.gov/2010/12/22/a-temporarily-insane-congressman/"
+    },
+    {
+     "name": "Britannica: Daniel Sickles",
+     "url": "https://www.britannica.com/biography/Daniel-Edgar-Sickles"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "haclark",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John B. Clark (D-MO) expelled for joining the Confederacy",
+   "grade": "g2",
+   "date": "July 13, 1861",
+   "year": 1861,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "The House expelled Clark 94–45 for disloyalty after he took up arms with Missouri secessionist forces. He was the first of three House members expelled in 1861.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    },
+    {
+     "name": "Sunlight Foundation: history of House discipline",
+     "url": "https://sunlightfoundation.com/2010/11/18/history-discipline-house/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hareid",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John W. Reid (D-MO) expelled after leaving to fight for the Confederacy",
+   "grade": "g2",
+   "date": "December 2, 1861",
+   "year": 1861,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Reid had left Washington and joined Confederate forces; the House expelled him for disloyalty in December 1861, though he had effectively quit his seat months earlier.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    },
+    {
+     "name": "Axios: members expelled before Santos",
+     "url": "https://www.axios.com/2023/12/01/george-santos-expelled-congress-members-list"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "haburnett",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Henry C. Burnett (D-KY) expelled for supporting the rebellion",
+   "grade": "g2",
+   "date": "December 3, 1861",
+   "year": 1861,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Burnett presided over Kentucky's pro-Confederate convention and joined the Confederate army; the House expelled him for disloyalty. He later sat in the Confederate Senate.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    },
+    {
+     "name": "Sunlight Foundation: history of House discipline",
+     "url": "https://sunlightfoundation.com/2010/11/18/history-discipline-house/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "halong",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Alexander Long (D-OH) censured for urging recognition of the Confederacy",
+   "grade": "g2",
+   "date": "April 14, 1864",
+   "year": 1864,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Long told the House the Union should recognize the Confederacy and make peace. Speaker Schuyler Colfax moved to expel him; lacking two-thirds, the House censured him for 'treasonable utterances.'",
+   "response": "Long and Peace Democrats said they were exercising free speech in debate.",
+   "sources": [
+    {
+     "name": "House History: Long biography",
+     "url": "https://history.house.gov/People/Detail/17102"
+    },
+    {
+     "name": "House Divided project",
+     "url": "https://hd.housedivided.dickinson.edu/node/42730"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "haharris",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Benjamin G. Harris (D-MD) censured for defending secession in debate",
+   "grade": "g2",
+   "date": "April 1864",
+   "year": 1864,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Speaking in Long's defense, Harris said he hoped the South would never be subjugated. An expulsion vote failed 84–58, short of two-thirds, and the House then censured him.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    },
+    {
+     "name": "Downfall Dictionary",
+     "url": "https://downfalldictionary.blogspot.com/2010/06/benjamin-g-harris-two-dollar-treason.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "haharriscm",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Benjamin G. Harris (D-MD) convicted by military commission for aiding Confederate soldiers",
+   "grade": "g1",
+   "date": "May 1865",
+   "year": 1865,
+   "president": "Andrew Johnson",
+   "party": "Democratic",
+   "finding": "While still a sitting member, Harris was tried by a military commission for giving money to paroled Confederate soldiers and sentenced to prison; President Johnson remitted the sentence.",
+   "response": "Harris called the trial an unconstitutional military prosecution of a civilian.",
+   "sources": [
+    {
+     "name": "Downfall Dictionary",
+     "url": "https://downfalldictionary.blogspot.com/2010/06/benjamin-g-harris-two-dollar-treason.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hachanler",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John W. Chanler (D-NY) censured for insulting the House",
+   "grade": "g2",
+   "date": "May 14, 1866",
+   "year": 1866,
+   "president": "Andrew Johnson",
+   "party": "Democratic",
+   "finding": "Chanler offered a resolution praising President Johnson that the House judged insulting to itself, and it censured him for the language.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Hinds' Precedents Vol. 2",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V2/html/GPO-HPREC-HINDS-V2-16.htm"
+    },
+    {
+     "name": "Wikipedia: John Winthrop Chanler",
+     "url": "https://en.wikipedia.org/wiki/John_Winthrop_Chanler"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "harousseau",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Lovell Rousseau (Unionist-KY) reprimanded for caning Rep. Josiah Grinnell",
+   "grade": "g2",
+   "date": "July 1866",
+   "year": 1866,
+   "president": "Andrew Johnson",
+   "party": "Independent",
+   "finding": "On June 14, 1866, Rousseau beat Rep. Josiah Grinnell (R-IA) with a cane outside the House chamber over Grinnell's remarks about his war record. The House voted to reprimand him and the Speaker delivered it; Rousseau resigned and was reelected in the special election.",
+   "response": "Rousseau said he was answering an insult to his honor.",
+   "sources": [
+    {
+     "name": "National Archives Prologue blog",
+     "url": "https://prologue.blogs.archives.gov/?p=8238"
+    },
+    {
+     "name": "Biographical Directory via House Divided",
+     "url": "https://hd.housedivided.dickinson.edu/node/6512"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hahunter",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John W. Hunter (D-NY) censured for insulting a colleague",
+   "grade": "g2",
+   "date": "January 26, 1867",
+   "year": 1867,
+   "president": "Andrew Johnson",
+   "party": "Democratic",
+   "finding": "The House censured Hunter 77–33 for unparliamentary language directed at another member in debate.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House History: Hunter biography (archived)",
+     "url": "https://webharvest.gov/congress115th/20180920222500/http://history.house.gov/People/Listing/H/HUNTER,-John-Ward-(H000984)"
+    },
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hawood",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Fernando Wood (D-NY) censured for calling a Reconstruction bill a 'monstrosity'",
+   "grade": "g2",
+   "date": "January 15, 1868",
+   "year": 1868,
+   "president": "Andrew Johnson",
+   "party": "Democratic",
+   "finding": "Wood, a former New York mayor and Copperhead, called a Reconstruction measure 'a monstrosity' and among the most infamous acts of 'this infamous Congress.' The House censured him for unparliamentary language.",
+   "response": "Wood stood by his criticism of Radical Reconstruction.",
+   "sources": [
+    {
+     "name": "House History collection: Censure of Fernando Wood",
+     "url": "https://history.house.gov/Collection/Detail/30410"
+    },
+    {
+     "name": "National Park Service: Fernando Wood",
+     "url": "https://www.nps.gov/people/fernando-wood.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "haholbrook",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Delegate Edward D. Holbrook (D-Idaho Terr.) censured for unparliamentary language",
+   "grade": "g2",
+   "date": "February 4, 1869",
+   "year": 1869,
+   "president": "Andrew Johnson",
+   "party": "Democratic",
+   "finding": "Holbrook said in debate that another member had made false assertions, and the House censured him; no roll call was recorded.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia list of disciplined representatives",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    },
+    {
+     "name": "CRS discipline report (archived)",
+     "url": "https://www.webharvest.gov/congress111th/20101205022259/http://rangel.house.gov/CRS%20Discipline%20Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hawhittemore",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Benjamin Whittemore (R-SC) censured for selling military academy appointments",
+   "grade": "g2",
+   "date": "February 24, 1870",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "An investigation found Whittemore had sold appointments to the service academies, reportedly for up to $2,000 each. He resigned under threat of expulsion and the House censured him anyway.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House History: Whittemore biography",
+     "url": "https://history.house.gov/People/Listing/W/WHITTEMORE,-Benjamin-Franklin-(W000427)/"
+    },
+    {
+     "name": "Wikipedia: Benjamin Franklin Whittemore",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin_Whittemore"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hawhitseat",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "House refuses to seat Whittemore after his reelection",
+   "grade": "g2",
+   "date": "June 1870",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "South Carolina voters reelected Whittemore after his resignation, but when he presented credentials on June 18, 1870, the House declined to seat him because of the cadetship sales.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House History: Whittemore biography",
+     "url": "https://history.house.gov/People/Listing/W/WHITTEMORE,-Benjamin-Franklin-(W000427)/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hadeweese",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John T. Deweese (R-NC) censured for selling a Naval Academy appointment",
+   "grade": "g2",
+   "date": "March 1, 1870",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Deweese resigned in February 1870 during the cadetship-sales investigation; the House censured him after his resignation for selling an appointment to the Naval Academy.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House History: Deweese biography",
+     "url": "https://history.house.gov/People/Listing/D/DEWEESE,-John-Thomas-(D000291)/"
+    },
+    {
+     "name": "NCpedia: Deweese",
+     "url": "https://www.ncpedia.org/biography/deweese-john-thomas"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "habutler",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Roderick Butler (R-TN) censured for selling a West Point appointment",
+   "grade": "g2",
+   "date": "March 17, 1870",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "The House censured Butler for accepting payment to recommend a cadet to West Point after a motion to expel him failed. Unlike Whittemore and Deweese, he stayed in office and was reelected.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "House History: Butler biography",
+     "url": "https://history.house.gov/People/Listing/B/BUTLER,-Roderick-Randum-(B001188)/"
+    },
+    {
+     "name": "Wikipedia: Roderick R. Butler",
+     "url": "https://en.wikipedia.org/wiki/Roderick_R._Butler"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "haames",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. Oakes Ames (R-MA) censured for distributing Crédit Mobilier stock to colleagues",
+   "grade": "g2",
+   "date": "February 27, 1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Ames sold Crédit Mobilier shares to members of Congress and executive officials below value to influence them; the House censured him 182–36. The investigating committee had recommended expulsion.",
+   "response": "Ames said he placed the stock 'where it will do most good' and denied bribery.",
+   "sources": [
+    {
+     "name": "House History: Ames biography",
+     "url": "https://history.house.gov/People/Listing/A/AMES,-Oakes-(A000175)/"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-ames/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "habrooks",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. James Brooks (D-NY) censured for taking Crédit Mobilier shares",
+   "grade": "g2",
+   "date": "February 27, 1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Democratic",
+   "finding": "Brooks, a government director of the Union Pacific, accepted 50 undervalued Crédit Mobilier shares; the House censured him 174–32 instead of expelling him. He died two months later.",
+   "response": "Brooks denied wrongdoing.",
+   "sources": [
+    {
+     "name": "House History: Brooks biography",
+     "url": "https://history.house.gov/People/Listing/B/BROOKS,-James-(B000881)/"
+    },
+    {
+     "name": "Wikipedia: James Brooks",
+     "url": "https://en.wikipedia.org/wiki/James_Brooks_(politician)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "hajybrown",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Rep. John Young Brown (D-KY) censured for denouncing Rep. Benjamin Butler",
+   "grade": "g2",
+   "date": "February 4, 1875",
+   "year": 1875,
+   "president": "Ulysses S. Grant",
+   "party": "Democratic",
+   "finding": "Brown delivered a speech excoriating Rep. Benjamin F. Butler (R-MA) and was censured for unparliamentary language; the censure was later expunged from the record.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Voteview: John Young Brown",
+     "url": "https://voteview.com/person/1123/john-young-brown"
+    },
+    {
+     "name": "Wikipedia: John Y. Brown",
+     "url": "https://en.wikipedia.org/wiki/John_Y._Brown_(politician,_born_1835)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "habynum",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. William D. Bynum (D-IN) censured on a party-line vote",
+   "grade": "g2",
+   "date": "May 17, 1890",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "Democratic",
+   "finding": "The Republican majority censured Bynum for unparliamentary language after he accused a Republican colleague of lying in a forgery dispute. Democrats backed him, and he called the rebuke a 'decoration of honor.'",
+   "response": "Bynum said he accepted the censure as a badge of honor.",
+   "sources": [
+    {
+     "name": "House History: Bynum biography",
+     "url": "https://history.house.gov/People/Listing/B/BYNUM,-William-Dallas-(B001205)/"
+    },
+    {
+     "name": "Wikipedia: William D. Bynum",
+     "url": "https://en.wikipedia.org/wiki/William_D._Bynum"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "haroberts",
+   "area": "gilded",
+   "level": "congress",
+   "title": "House excludes Rep.-elect Brigham H. Roberts (D-UT) over polygamy",
+   "grade": "g2",
+   "date": "January 25, 1900",
+   "year": 1900,
+   "president": "William McKinley",
+   "party": "Democratic",
+   "finding": "After an investigation of Roberts's plural marriages, the House voted 268–50 to deny him his seat. Roberts had earlier been convicted of unlawful cohabitation in Utah Territory.",
+   "response": "Roberts argued the House could not add qualifications to those in the Constitution.",
+   "sources": [
+    {
+     "name": "Hinds' Precedents Vol. 1",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V1/html/GPO-HPREC-HINDS-V1-16.htm"
+    },
+    {
+     "name": "Deseret News",
+     "url": "https://www.deseret.com/2010/9/14/20140559/b-h-roberts-almost-goes-to-washington/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hawilliamson",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. John N. Williamson (R-OR) convicted in Oregon land fraud; Supreme Court reverses",
+   "grade": "g3",
+   "date": "1905–1908",
+   "year": 1905,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Williamson was convicted in 1905 of subornation of perjury in a scheme to obtain public timberland through false homestead claims. The Supreme Court reversed the conviction in Williamson v. United States (1908).",
+   "response": "Williamson maintained his innocence.",
+   "sources": [
+    {
+     "name": "Oregon Encyclopedia: land fraud trials",
+     "url": "https://oregonencyclopedia.org/articles/oregon_land_fraud_trials_1904_1910_"
+    },
+    {
+     "name": "Oregon History Project",
+     "url": "https://www.oregonhistoryproject.org/articles/historical-records/williamson-gesner-fraud"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hahermann",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. Binger Hermann (R-OR) indicted in Oregon land fraud; not convicted",
+   "grade": "g3",
+   "date": "1905–1910",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "Republican",
+   "finding": "Hermann, a sitting congressman and former General Land Office commissioner, was indicted for destroying public records and land-fraud conspiracy. A Washington jury acquitted him on the records charge and the remaining case was never retried.",
+   "response": "Hermann denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Oregon Encyclopedia: Binger Hermann",
+     "url": "https://www.oregonencyclopedia.org/articles/hermann_binger_1843_1926_/"
+    },
+    {
+     "name": "Wikipedia: Oregon land fraud scandal",
+     "url": "https://en.wikipedia.org/wiki/Oregon_land_fraud_scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hamcdermott",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Lobby committee recommends rebuke of Rep. James T. McDermott (D-IL) over Mulhall payments",
+   "grade": "g4",
+   "date": "1913–1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Lobbyist Martin Mulhall testified that McDermott was secretly paid by the National Association of Manufacturers while posing as a labor champion. The House select committee in March 1914 found he took loans from Mulhall but not the sums alleged, and recommended a rebuke; some members urged expulsion.",
+   "response": "McDermott denied being corrupted.",
+   "sources": [
+    {
+     "name": "Nebraska newspaper archive, 1913",
+     "url": "https://nebnewspapers.unl.edu/lccn/46032385/1913-07-11/ed-1/seq-3.pdf"
+    },
+    {
+     "name": "Congressional Record 1914",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt2-v51/pdf/GPO-CRECB-1914-pt2-v51-5-2.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "habuchanan",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. Frank Buchanan (D-IL) indicted in German-funded munitions strike plot",
+   "grade": "g5",
+   "date": "December 28, 1915",
+   "year": 1915,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "A federal grand jury in New York indicted Buchanan, former Rep. H. Robert Fowler and German agent Franz von Rintelen for conspiring through Labor's National Peace Council to foment strikes in munitions plants. The sources found do not record his final verdict.",
+   "response": "Buchanan said the peace council was a legitimate antiwar effort.",
+   "sources": [
+    {
+     "name": "Papers Past (AP report)",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/AS19151229.2.25.19"
+    },
+    {
+     "name": "Utah Digital Newspapers",
+     "url": "https://newspapers.lib.utah.edu/details?id=6838910"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "habergerseat",
+   "area": "gilded",
+   "level": "congress",
+   "title": "House twice refuses to seat Socialist Rep.-elect Victor Berger (WI)",
+   "grade": "g2",
+   "date": "November 1919–January 1920",
+   "year": 1919,
+   "president": "Woodrow Wilson",
+   "party": "Independent",
+   "finding": "Berger, the Socialist Party's first congressman, was convicted under the Espionage Act for antiwar writings. The House excluded him after his 1918 election and again after he won the December 1919 special election.",
+   "response": "Berger called the exclusion a denial of his voters' choice.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-last-insurrection-case-considered-by-congress"
+    },
+    {
+     "name": "Cannon's Precedents Vol. 6",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-CANNONS-V6/html/GPO-HPREC-CANNONS-V6-10.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "habergerconv",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Victor Berger's Espionage Act conviction reversed by the Supreme Court",
+   "grade": "g3",
+   "date": "1919–1921",
+   "year": 1921,
+   "president": "Woodrow Wilson",
+   "party": "Independent",
+   "finding": "Judge Kenesaw Mountain Landis sentenced Berger to 20 years in 1919. The Supreme Court voided the conviction on January 31, 1921, because Landis should have stepped aside after anti-German remarks; charges were later dropped and Berger was seated in 1923.",
+   "response": "Berger maintained his antiwar writings were protected speech.",
+   "sources": [
+    {
+     "name": "Wisconsin Historical Society",
+     "url": "https://wisconsinhistory.org/Records/Article/CS5397"
+    },
+    {
+     "name": "Wikipedia: Berger v. United States",
+     "url": "https://en.wikipedia.org/wiki/Berger_v._United_States"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hablanton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. Thomas Blanton (D-TX) censured for obscene material in the Record",
+   "grade": "g2",
+   "date": "October 27, 1921",
+   "year": 1921,
+   "president": "Warren G. Harding",
+   "party": "Democratic",
+   "finding": "Blanton inserted a letter containing obscene language into the Congressional Record. An expulsion motion fell short of two-thirds, the House voted 293–0 to censure him, and the passage was expunged 314–1.",
+   "response": "Blanton said he printed the letter to expose union intimidation.",
+   "sources": [
+    {
+     "name": "Cannon's Precedents Vol. 6",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-CANNONS-V6/html/GPO-HPREC-CANNONS-V6-28.htm"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/USA/Politics/2010/1202/Charles-Rangel-censure-vote-Five-others-the-House-has-slapped-down/Rep.-Thomas-Blanton-1921"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "halangley",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. John W. Langley (R-KY) convicted of conspiring to violate Prohibition",
+   "grade": "g1",
+   "date": "1924–1926",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "Langley was convicted in 1924 of conspiring to transport and sell whiskey illegally and sentenced to two years in the Atlanta penitentiary. After the Supreme Court declined review he resigned on January 11, 1926; his wife Katherine won the seat.",
+   "response": "Langley's family said he was the victim of a political conspiracy.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starter",
+     "url": "https://www.ebsco.com/research-starters/law/kentucky-congressman-john-w-langley-convicted-violating-volstead-act"
+    },
+    {
+     "name": "Time magazine",
+     "url": "https://content.time.com/time/magazine/article/0,9171,727853,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hamichaelson",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. M. Alfred Michaelson (R-IL) indicted over liquor in his trunks; cleared",
+   "grade": "g3",
+   "date": "1927–1928",
+   "year": 1928,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "A Florida federal grand jury indicted dry congressman Michaelson after liquor leaked from trunks he brought from Panama through Key West. A Key West jury cleared him in 1928 after his brother-in-law claimed the liquor.",
+   "response": "Michaelson said he was overjoyed at his vindication.",
+   "sources": [
+    {
+     "name": "Time magazine: Prohibition",
+     "url": "https://content.time.com/time/magazine/article/0,9171,723623,00.html"
+    },
+    {
+     "name": "Wikipedia: M. Alfred Michaelson",
+     "url": "https://en.wikipedia.org/wiki/M._Alfred_Michaelson"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hashoemaker",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. Francis Shoemaker (Farmer-Labor-MN) elected after Leavenworth term",
+   "grade": "g1",
+   "date": "1930–1933",
+   "year": 1930,
+   "president": "Herbert Hoover",
+   "party": "Independent",
+   "finding": "Shoemaker was convicted of sending 'scurrilous matter' through the mail about a banker and served about nine months in Leavenworth. Minnesota voters elected him at-large in 1932; he later received a Roosevelt pardon.",
+   "response": "Shoemaker called the prosecution political persecution by bankers.",
+   "sources": [
+    {
+     "name": "MNopedia: Francis Shoemaker",
+     "url": "https://www.mnhs.org/mnopedia/search/index/person/shoemaker-francis-h-1889-1958"
+    },
+    {
+     "name": "Star Tribune",
+     "url": "https://www.startribune.com/minnesota-history-francis-shoemaker-notable-scoundrel-of-state-politics/288929451"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "harowbottom",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Rep. Harry Rowbottom (R-IN) convicted of taking bribes for post office jobs",
+   "grade": "g1",
+   "date": "1931",
+   "year": 1931,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "After losing reelection in 1930, Rowbottom was convicted of accepting bribes, including $750 for promising a rural mail-carrier post, in return for Postal Service appointments, and sentenced to a year in Leavenworth.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Time magazine",
+     "url": "https://content.time.com/time/magazine/article/0,9171,740993,00.html"
+    },
+    {
+     "name": "Wikipedia: Harry E. Rowbottom",
+     "url": "https://en.wikipedia.org/wiki/Harry_E._Rowbottom"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "hasnow",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Former Rep. Donald F. Snow (R-ME) convicted of bribery",
+   "grade": "g1",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Snow, who served in the House 1929–1933, is recorded as convicted of bribery in 1935.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia: federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "hahoeppel",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. John H. Hoeppel (D-CA) convicted of conspiring to sell a West Point appointment",
+   "grade": "g1",
+   "date": "1934–1936",
+   "year": 1936,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Hoeppel, an Army veteran, was convicted of conspiring to sell an appointment to West Point for $1,000 and sentenced to 4–12 months in jail and fined.",
+   "response": "Hoeppel claimed he was framed.",
+   "sources": [
+    {
+     "name": "Wikipedia: John H. Hoeppel",
+     "url": "https://en.wikipedia.org/wiki/John_H._Hoeppel"
+    },
+    {
+     "name": "Wikipedia: federal officials convicted of corruption",
+     "url": "https://Www.Wikipedia.org/wiki/List_of_United_States_federal_officials_convicted_of_corruption_offenses"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
   }
  ],
  "links": [
@@ -25732,6 +26756,251 @@
    "to": "blanche",
    "type": "documented_sequence",
    "why": "Deputy AG Blanche announced and oversaw the January 2026 release."
+  },
+  {
+   "id": "L893",
+   "from": "halyonexpel",
+   "to": "hlyon",
+   "type": "timing_or_shared_actors",
+   "why": "The failed 1798 expulsion of Lyon preceded his Sedition Act conviction later that year."
+  },
+  {
+   "id": "L894",
+   "from": "halyonexpel",
+   "to": "hagriswold",
+   "type": "documented_sequence",
+   "why": "Lyon's spitting led directly to Griswold's caning attack and paired expulsion votes."
+  },
+  {
+   "id": "L895",
+   "from": "hastanbery",
+   "to": "xgosar",
+   "type": "timing_or_shared_actors",
+   "why": "Stanbery's 1832 censure was the first in a line of House censures that runs to modern cases."
+  },
+  {
+   "id": "L896",
+   "from": "hagiddings",
+   "to": "hgagrule",
+   "type": "documented_sequence",
+   "why": "Giddings was censured under the gag-rule regime that suppressed antislavery debate."
+  },
+  {
+   "id": "L897",
+   "from": "hakeitt",
+   "to": "hsumner",
+   "type": "documented_sequence",
+   "why": "Keitt was censured for guarding Preston Brooks during the Sumner caning."
+  },
+  {
+   "id": "L898",
+   "from": "haclark",
+   "to": "hblount",
+   "type": "timing_or_shared_actors",
+   "why": "The 1861 expulsions followed the Blount precedent of expulsion for disloyalty."
+  },
+  {
+   "id": "L899",
+   "from": "haclark",
+   "to": "hareid",
+   "type": "timing_or_shared_actors",
+   "why": "Expelled for the same disloyalty in 1861."
+  },
+  {
+   "id": "L900",
+   "from": "hareid",
+   "to": "haburnett",
+   "type": "timing_or_shared_actors",
+   "why": "Expelled a day apart in December 1861."
+  },
+  {
+   "id": "L901",
+   "from": "haburnett",
+   "to": "csantos",
+   "type": "timing_or_shared_actors",
+   "why": "The three 1861 expulsions were the House's only ones until Myers (1980), Traficant and Santos."
+  },
+  {
+   "id": "L902",
+   "from": "haburnett",
+   "to": "xtraficant",
+   "type": "timing_or_shared_actors",
+   "why": "Traficant's 2002 expulsion was the first since the Civil War era cases."
+  },
+  {
+   "id": "L903",
+   "from": "halong",
+   "to": "haharris",
+   "type": "documented_sequence",
+   "why": "Harris was censured for speaking in defense of Long's resolution."
+  },
+  {
+   "id": "L904",
+   "from": "haharris",
+   "to": "haharriscm",
+   "type": "timing_or_shared_actors",
+   "why": "Same member disciplined by the House and then convicted by military commission."
+  },
+  {
+   "id": "L905",
+   "from": "harousseau",
+   "to": "hsumner",
+   "type": "timing_or_shared_actors",
+   "why": "Rousseau's caning of Grinnell echoed Brooks's caning of Sumner a decade earlier."
+  },
+  {
+   "id": "L906",
+   "from": "hawhittemore",
+   "to": "hawhitseat",
+   "type": "documented_sequence",
+   "why": "The cadetship sales that drew censure led the House to refuse Whittemore's seat."
+  },
+  {
+   "id": "L907",
+   "from": "hawhittemore",
+   "to": "hadeweese",
+   "type": "timing_or_shared_actors",
+   "why": "Both censured in the same 1870 investigation of academy appointment sales."
+  },
+  {
+   "id": "L908",
+   "from": "hadeweese",
+   "to": "habutler",
+   "type": "timing_or_shared_actors",
+   "why": "Both censured in the 1870 academy appointment scandal."
+  },
+  {
+   "id": "L909",
+   "from": "hahoeppel",
+   "to": "habutler",
+   "type": "timing_or_shared_actors",
+   "why": "Hoeppel was convicted in 1936 for selling a West Point appointment, the offense Butler was censured for in 1870."
+  },
+  {
+   "id": "L910",
+   "from": "haames",
+   "to": "ccreditmob",
+   "type": "documented_sequence",
+   "why": "Individual roster entry for the Ames censure summarized in the joint Crédit Mobilier record."
+  },
+  {
+   "id": "L911",
+   "from": "habrooks",
+   "to": "ccreditmob",
+   "type": "documented_sequence",
+   "why": "Individual roster entry for the Brooks censure summarized in the joint Crédit Mobilier record."
+  },
+  {
+   "id": "L912",
+   "from": "haames",
+   "to": "gcreditmob",
+   "type": "documented_sequence",
+   "why": "Ames was the central figure in distributing Crédit Mobilier stock."
+  },
+  {
+   "id": "L913",
+   "from": "haames",
+   "to": "bpacrr",
+   "type": "proven_money_flow",
+   "why": "Crédit Mobilier profited from construction contracts funded under the Pacific Railway Acts."
+  },
+  {
+   "id": "L914",
+   "from": "habrooks",
+   "to": "haames",
+   "type": "documented_sequence",
+   "why": "Brooks took shares in the scheme Ames organized; both were censured the same day."
+  },
+  {
+   "id": "L915",
+   "from": "haroberts",
+   "to": "habergerseat",
+   "type": "timing_or_shared_actors",
+   "why": "Both are early-1900s cases where the House excluded an elected member."
+  },
+  {
+   "id": "L916",
+   "from": "hawilliamson",
+   "to": "hahermann",
+   "type": "timing_or_shared_actors",
+   "why": "Both Oregon representatives were indicted in the same land-fraud prosecutions."
+  },
+  {
+   "id": "L917",
+   "from": "hahermann",
+   "to": "g17th",
+   "type": "timing_or_shared_actors",
+   "why": "The Oregon land frauds, which also convicted Sen. Mitchell, fed the push for direct election of senators."
+  },
+  {
+   "id": "L918",
+   "from": "hamcdermott",
+   "to": "clda",
+   "type": "timing_or_shared_actors",
+   "why": "The 1913 Mulhall lobby probe was an early congressional look at lobbying later regulated by the 1995 LDA."
+  },
+  {
+   "id": "L919",
+   "from": "habuchanan",
+   "to": "ktwea",
+   "type": "timing_or_shared_actors",
+   "why": "The German-funded strike plot indictment came as Congress moved toward wartime economic controls."
+  },
+  {
+   "id": "L920",
+   "from": "habergerseat",
+   "to": "gsedition",
+   "type": "documented_sequence",
+   "why": "Berger was prosecuted under the 1917 Espionage Act during the wartime speech prosecutions."
+  },
+  {
+   "id": "L921",
+   "from": "habergerseat",
+   "to": "habergerconv",
+   "type": "documented_sequence",
+   "why": "The conviction was the basis for the House's refusal to seat him."
+  },
+  {
+   "id": "L922",
+   "from": "hablanton",
+   "to": "crangel",
+   "type": "timing_or_shared_actors",
+   "why": "Blanton's 1921 censure was the last before the modern censures that resumed in 1979."
+  },
+  {
+   "id": "L923",
+   "from": "halangley",
+   "to": "hamichaelson",
+   "type": "timing_or_shared_actors",
+   "why": "Both 1920s representatives faced Prohibition liquor charges."
+  },
+  {
+   "id": "L924",
+   "from": "halangley",
+   "to": "kmay",
+   "type": "timing_or_shared_actors",
+   "why": "Langley and May were both Kentucky congressmen convicted of federal crimes."
+  },
+  {
+   "id": "L925",
+   "from": "harowbottom",
+   "to": "cbribery201",
+   "type": "timing_or_shared_actors",
+   "why": "Rowbottom's appointment bribery predates the consolidated federal bribery statute of 1962."
+  },
+  {
+   "id": "L926",
+   "from": "hahoeppel",
+   "to": "kmay",
+   "type": "timing_or_shared_actors",
+   "why": "Both House members convicted of corruption tied to military matters."
+  },
+  {
+   "id": "L927",
+   "from": "hasickles",
+   "to": "haherbert",
+   "type": "timing_or_shared_actors",
+   "why": "Both 1850s representatives were acquitted of homicide in Washington."
   }
  ],
  "threads": [
