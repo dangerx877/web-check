@@ -1245,14 +1245,14 @@
   {
    "id": "sekelly",
    "area": "trump2",
-   "level": "congress",
-   "title": "Sen. Mark Kelly (D-AZ) censured by Defense Secretary over 'illegal orders' video; judge blocks punishment",
-   "grade": "g3",
+   "level": "executive",
+   "title": "Pentagon censures Sen. Mark Kelly over 'illegal orders' video; judge blocks it as a First Amendment violation",
+   "grade": "g2",
    "date": "November 2025–February 2026",
    "year": 2026,
    "president": "Donald Trump",
-   "party": "Democratic",
-   "finding": "After Kelly, a retired Navy captain, joined other Democratic lawmakers in a video telling troops they may refuse unlawful orders, Defense Secretary Pete Hegseth issued a letter of censure on January 5, 2026, and began proceedings to reduce his retired rank and pay. On February 12, 2026, Judge Richard Leon temporarily blocked any adverse action, finding the Pentagon had 'trampled on Senator Kelly's First Amendment freedoms.'",
+   "party": "Republican",
+   "finding": "After Kelly, a retired Navy captain, joined other Democratic lawmakers in a video telling troops they may refuse unlawful orders, Defense Secretary Pete Hegseth issued a letter of censure on January 5, 2026, and began proceedings to reduce his retired rank and pay. On February 12, 2026, Judge Richard Leon temporarily blocked any adverse action, finding the Pentagon had 'trampled on Senator Kelly's First Amendment freedoms.' Kelly was not accused of any crime; the action was taken against him by the administration.",
    "response": "President Trump called the video seditious and Hegseth vowed an immediate appeal; Kelly said the case might not be over.",
    "sources": [
     {
@@ -1554,12 +1554,6 @@
    "to": "cmenendez",
    "type": "s",
    "why": "After the first case collapsed, Menendez was indicted again in 2023 and convicted in 2024."
-  },
-  {
-   "from": "sekelly",
-   "to": "iran",
-   "type": "t",
-   "why": "The 'illegal orders' video and Kelly's censure came amid disputes over military actions without congressional authorization."
   }
  ]
 }

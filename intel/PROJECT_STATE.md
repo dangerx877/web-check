@@ -70,3 +70,15 @@ Each agent gets a cap of 25 web searches and its own scratch folder. The id and 
   - May's 1952 pardon: no source.
   - 2004 Trump bankruptcy figures: not fully checked.
 - Still missing: Greitens, Paul Powell, Bruno, pre-1900 Northeast; al-Awlaki, Katrina, the Interior royalty scandal; Sarbanes-Oxley; GENIUS Act.
+
+## Status after round 4 (rosters, courts, foreign, Epstein)
+- Register: 954 items, 1,123 links. Merged files: se, ha, hm, sc, fo, ep.
+- Congress row: 339 items, 223 of them misconduct.
+- sekelly was refiled: it is an administration action blocked by a court (g2, executive), not misconduct by Kelly.
+- Blocked hosts: senate.gov, history.house.gov, ethics.house.gov and wikipedia.org did not resolve, so the official discipline lists were not read in full. Roster items come from search results.
+- Gaps:
+  - Congress: D'Amato 1991, Kellogg, Fossella, McDade, Boner, Driggs.
+  - Foreign: Firtash, Derkach, Wynn FARA.
+  - Epstein: Brunel, Barak, MCC guards.
+  - Judges: Judicial Conduct Act 1980, Pickering.
+- Unsourced or single-source items: Snow, Harris, Lukens and Tucker, the McLaurin quote, May's 1952 pardon.
