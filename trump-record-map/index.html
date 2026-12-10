@@ -76,6 +76,7 @@ svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
  <aside class="panel">
   <div class="ctl" role="group" aria-label="Colour by"><button id="cParty" aria-pressed="true">Colour by party</button><button id="cGrade" aria-pressed="false">Colour by evidence</button></div>
   <div class="ctl" role="group" aria-label="Filter"><button id="wOnly" aria-pressed="false">Wrongdoing only</button></div>
+  <div class="ctl" role="group" aria-label="Show rows" id="rowsC"><span class="mute" style="font-size:14px;align-self:center">Rows:</span></div>
   <div class="ctl" role="group" aria-label="Trace connections"><span class="mute" style="font-size:14px;align-self:center">Trace:</span><button data-d="1" aria-pressed="true">1 step</button><button data-d="2" aria-pressed="false">2 steps</button><button data-d="3" aria-pressed="false">3 steps</button></div>
   <p class="mute" id="chain" style="font-size:14px;margin:0"></p>
   <ul class="key" id="key"></ul>
@@ -90,7 +91,7 @@ svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
 <section class="band" id="tally"><div class="wrap">
 <h2>Party tally: what the record holds, not a final score</h2>
 <p>Counts of items in this register by party and grade. They reflect what has been researched so far, and one item can cover many people. The second Trump term is researched in far more detail than earlier eras, so compare grades within eras rather than raw totals.</p>
-<div class="scroll"><table id="tallyT"></table></div>
+<p class="mute" id="tallyH"></p><div class="scroll"><table id="tallyT"></table></div>
 </div></section>
 <section class="band" id="threads" style="padding-top:0"><div class="wrap">
 <h2>Long threads: links that span 20 years or more</h2>
@@ -119,13 +120,13 @@ const eraOf=i=>i.era&&ERA.find(e=>e[0]===i.era)?i.era:(ERA.find(e=>i.year>=e[1]&
 function key(){document.getElementById('key').innerHTML=mode==='party'?Object.entries(PN).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${v}</li>`).join(''):Object.entries(R.grades).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${esc(v)}</li>`).join('')}
 function draw(){
  const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
- const L=110,P=16,top=34,lh=(H-top-20)/LN.length,X=y=>L+xf(y)*(W-L-P);
+ const RS=focus?[focus]:LN;const L=110,P=16,top=34,lh=(H-top-20)/RS.length,X=y=>L+xf(y)*(W-L-P);
  const qs=q.toLowerCase(),hit=i=>!qs||(i.title+' '+i.finding+' '+(i.president||'')+' '+(i.state||'')).toLowerCase().includes(qs);
  let h='';
  [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
- LN.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials'}[l]||(R.levels||{})[l]||l)}</text>`});
- const vis=R.items.filter(i=>showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade)));const buckets={};
- vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,LN.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
+ RS.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials'}[l]||(R.levels||{})[l]||l)}</text>`});
+ const vis=R.items.filter(i=>RS.includes(i.level)&&showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade)));const buckets={};R.items.forEach(i=>{i._y=null});
+ vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,RS.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
  const lit=new Set();if(sel){lit.add(sel);let fr=[sel];for(let d=0;d<depth;d++){const nx=[];fr.forEach(id=>(adj[id]||[]).forEach(l=>{const o=l.from===id?l.to:l.from;if(!lit.has(o)){lit.add(o);nx.push(o)}}));fr=nx}}
  document.getElementById('chain').textContent=sel?`${lit.size-1} items within ${depth} step${depth>1?'s':''} of the selected item.`:'';
  R.links.forEach(l=>{const a=byId[l.from],b=byId[l.to];if(!a||!b||a._y==null||b._y==null||!showP[pk(a.party)]||!showP[pk(b.party)])return;
@@ -137,9 +138,10 @@ function draw(){
  svg.innerHTML=h}
 function show(id){sel=id;const i=byId[id];if(!i)return;
  det.innerHTML=`${badge(i.grade)} <span class="badge" style="background:var(--${pk(i.party)})">${esc(i.party||'')}</span><h3 style="margin-top:8px">${esc(i.title)}</h3><div class="mute" style="font-size:14px">${esc(i.date)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(i.state):''}</div><p style="font-size:15px">${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[id]||[]).length?`<h3 style="font-size:16px">Connections (${adj[id].length})</h3><ul class="links">${adj[id].map(l=>{const o=l.from===id?l.to:l.from;return `<li><b>${LT[l.type][0]}:</b> <button class="jump" data-go="${esc(o)}">${esc(byId[o]?.title||o)}</button> <span class="mute">(${esc(byId[o]?.year||'')})</span><br><span class="mute">${esc(l.why)}</span></li>`}).join('')}</ul>`:''}<p><a href="#i-${esc(id)}">Full entry</a></p>`;draw()}
-function tables(){
- const gs=Object.keys(R.grades),cols=['dem','rep','oth','both'];const cnt={};R.items.forEach(i=>{const k=i.grade+'|'+pk(i.party);cnt[k]=(cnt[k]||0)+1});
+function tally(){const gs=Object.keys(R.grades),cols=['dem','rep','oth','both'];const cnt={};R.items.filter(i=>!focus||i.level===focus).forEach(i=>{const k=i.grade+'|'+pk(i.party);cnt[k]=(cnt[k]||0)+1});
  document.getElementById('tallyT').innerHTML=`<thead><tr><th>Grade</th>${cols.map(c=>`<th class="n">${PN[c]}</th>`).join('')}</tr></thead><tbody>${gs.map(g=>`<tr><td>${esc(R.grades[g])}</td>${cols.map(c=>`<td class="n">${cnt[g+'|'+c]||''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ document.getElementById('tallyH').textContent=focus?'Showing: '+(ROWN[focus]||focus):'Showing: all rows';}
+function tables(){tally();
  const long=R.links.filter(l=>byId[l.from]&&byId[l.to]&&Math.abs(byId[l.from].year-byId[l.to].year)>=20).sort((a,b)=>Math.min(byId[a.from].year,byId[a.to].year)-Math.min(byId[b.from].year,byId[b.to].year));
  document.getElementById('longT').innerHTML=long.map(l=>`<tr><td><button class="jump" data-go="${esc(l.from)}">${esc(byId[l.from].title)}</button> (${byId[l.from].year})</td><td><button class="jump" data-go="${esc(l.to)}">${esc(byId[l.to].title)}</button> (${byId[l.to].year})</td><td>${LT[l.type][0]}</td><td>${esc(l.why)}</td></tr>`).join('')||'<tr><td colspan="4">No cross-era links yet.</td></tr>';
  const lab=Object.assign({trump2:'2025–2026: Trump second term'},R.eras||{});
@@ -157,6 +159,9 @@ svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){show(b.dataset.go);document.querySelector('.fig').scrollIntoView({block:'center'})}});
 document.getElementById('parties').addEventListener('change',e=>{const p=e.target.dataset.p;if(p){showP[p]=e.target.checked;draw()}});
 document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim();draw()});
+let focus=null;const ROWN={president:'Presidents',executive:'Officials',congress:'Congress',state:'States',business:'Business',courts:'Courts'};
+document.getElementById('rowsC').insertAdjacentHTML('beforeend',[['','All']].concat(Object.entries(ROWN)).map(([k,v])=>`<button data-row="${k}" aria-pressed="${k===''}">${v}</button>`).join(''));
+document.getElementById('rowsC').addEventListener('click',e=>{const b=e.target.closest('[data-row]');if(!b)return;focus=b.dataset.row||null;document.querySelectorAll('[data-row]').forEach(x=>x.setAttribute('aria-pressed',x===b));tally();draw()});
 let depth=1;document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{depth=+b.dataset.d;document.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
 let wOnly=false;const NEUTRAL=new Set(['lw','ac','wn','nf']);document.getElementById('wOnly').onclick=e=>{wOnly=!wOnly;e.currentTarget.setAttribute('aria-pressed',wOnly);draw()};
 const setMode=m=>{mode=m;document.getElementById('cParty').setAttribute('aria-pressed',m==='party');document.getElementById('cGrade').setAttribute('aria-pressed',m==='grade');key();draw()};
