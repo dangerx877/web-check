@@ -335,6 +335,166 @@
      "url": "https://www.bridgemi.com/michigan-government/former-michigan-marijuana-chair-sentenced-55-months-bribery"
     }
    ]
+  },
+  {
+   "id": "s2burke",
+   "area": "biden",
+   "level": "state",
+   "state": "IL",
+   "title": "Chicago Ald. Ed Burke (D), longest-serving alderman, convicted of federal racketeering and bribery",
+   "grade": "g1",
+   "date": "2017–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Burke, chair of the City Council Finance Committee for decades, used his office to steer property-tax appeal business to his private law firm, including by holding up permits for a Burger King and for the Old Post Office redevelopment. A federal jury in December 2023 convicted him on 13 of 14 counts, including racketeering conspiracy, federal program bribery and attempted extortion. In June 2024 Judge Virginia Kendall sentenced him to two years and a $2 million fine; his $96,000 city pension was suspended.",
+   "response": "Burke's lawyers argued he did nothing more than seek legitimate legal clients and appealed.",
+   "sources": [
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/chicago/news/former-alderman-ed-burke-sentencing-racketeering-bribery/"
+    },
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2024/07/09/board-yanked-convicted-ex-ald-ed-burke-s-96k-annual-city-pension-just-minutes-after"
+    }
+   ]
+  },
+  {
+   "id": "s2hodge",
+   "area": "newdeal",
+   "level": "state",
+   "state": "IL",
+   "title": "Illinois Auditor Orville Hodge (R) pleads guilty to embezzling state funds; office later abolished",
+   "grade": "g1",
+   "date": "1952–1956",
+   "year": 1956,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "State Auditor Orville Hodge issued fraudulent state warrants and pocketed the proceeds, estimated at about $1.5 million or more. The Chicago Daily News exposed the scheme in 1956 and won a Pulitzer Prize. Hodge forfeited his assets, pleaded guilty to federal and state charges and served about six and a half years in prison. The scandal contributed to Illinois abolishing the auditor's office in favor of a comptroller under the 1970 constitution.",
+   "response": "Hodge resigned and pleaded guilty.",
+   "sources": [
+    {
+     "name": "NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/local/chicago-politics/the-12-most-corrupt-public-officials-in-illinois-history-orville-hodge/1926618/"
+    },
+    {
+     "name": "NPR Illinois",
+     "url": "https://www.nprillinois.org/politics/2018-10-11/the-race-for-comptroller-treasurer-the-story-of-how-one-office-became-two"
+    }
+   ]
+  },
+  {
+   "id": "s2lensmall",
+   "area": "gilded",
+   "level": "state",
+   "state": "IL",
+   "title": "Illinois Gov. Len Small (R) acquitted of embezzling state interest; civil court orders repayment",
+   "grade": "g3",
+   "date": "1917–1927",
+   "year": 1922,
+   "president": "Warren G. Harding",
+   "party": "Republican",
+   "finding": "Small was indicted while governor on charges that, as state treasurer, he had deposited state funds in a sham bank and kept the interest. A jury acquitted him in 1922 after about 90 minutes, and eight jurors later received state jobs, prompting jury-tampering suspicions. In a civil suit, courts held he owed the state about $1 million in interest, settled at roughly $650,000, which state employees and contractors were reportedly pressed to help pay.",
+   "response": "Small denied wrongdoing and called the prosecution political; he was re-elected in 1924.",
+   "sources": [
+    {
+     "name": "Illinois Times",
+     "url": "https://illinoistimes.com/springfield/illinois-governors-in-trouble/Content?oid=11442090"
+    },
+    {
+     "name": "Journal-Courier",
+     "url": "https://www.myjournalcourier.com/news/article/Illinois-political-scandals-are-nothing-new-12640525.php"
+    }
+   ]
+  },
+  {
+   "id": "s2pdouglas",
+   "area": "modern",
+   "level": "state",
+   "state": "NE",
+   "title": "Nebraska Attorney General Paul Douglas (R) impeached over Commonwealth Savings dealings; acquitted, perjury conviction reversed",
+   "grade": "im",
+   "date": "1983–1985",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "After Lincoln's Commonwealth Savings Company failed in 1983, wiping out depositors in a state-chartered industrial bank, the unicameral Legislature impeached Douglas in March 1984 for misrepresenting payments and dealings with Commonwealth vice president Marvin Copple. The Nebraska Supreme Court, sitting as the court of impeachment, acquitted him in May 1984 because it lacked the required fifth vote to convict. A Lancaster County jury then convicted him of perjury before a legislative committee; he resigned in December 1984, and the conviction was overturned on appeal. His law license was suspended.",
+   "response": "Douglas denied wrongdoing and said his investments with Copple were personal and lawful.",
+   "sources": [
+    {
+     "name": "Lincoln Journal Star",
+     "url": "https://journalstar.com/news/state-and-regional/nebraska/lessons-linger-30-years-after-commonwealth-savings-collapse/article_9afdfbec-596e-5232-8c5b-313e5e3a1ba9.html"
+    },
+    {
+     "name": "State v. Douglas (Neb. 1984), CourtListener",
+     "url": "https://www.courtlistener.com/opinion/1820486/state-v-douglas/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Archives/1984/12/20/Nebraska-attorney-generals-law-license-suspended/7588472366800/"
+    }
+   ]
+  },
+  {
+   "id": "s2kssenate",
+   "area": "civilwar",
+   "level": "state",
+   "state": "KS",
+   "title": "Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses",
+   "grade": "g2",
+   "date": "1871–1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "A U.S. Senate committee found that Alexander Caldwell had won his 1871 election by the Kansas legislature through bribery of members, and he resigned in 1873 before an expulsion vote. In January 1873 state Sen. A.M. York stood in the Kansas legislature and displayed $7,000 he said Sen. Samuel Pomeroy had paid for his vote; Pomeroy lost re-election, and a Senate committee investigated but his term expired without action. The cases became standard evidence for direct election of senators.",
+   "response": "Caldwell and Pomeroy denied bribery; Pomeroy said the York money was for a legitimate purpose.",
+   "sources": [
+    {
+     "name": "U.S. Senate: Pomeroy and Caldwell cases",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/061Pomeroy_Caldwell.htm"
+    }
+   ]
+  },
+  {
+   "id": "s2waltz",
+   "area": "trump1",
+   "level": "state",
+   "state": "IN",
+   "title": "Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty",
+   "grade": "g1",
+   "date": "2015–2022",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Federal prosecutors indicted Waltz and casino executive John Keeler in 2020 on charges that about $41,000 in corporate money from the casino company was routed through straw donors to Waltz's 2016 congressional campaign, in violation of federal limits on corporate contributions, and that Waltz lied to the FBI. Waltz pleaded guilty in 2022 and was sentenced to federal prison. The probe of the casino company also produced the 2023 case against state Rep. Sean Eberhart.",
+   "response": "Keeler contested the charges; Waltz accepted responsibility at his plea.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/former-indiana-state-senator-and-gaming-executive-indicted-violations-federal-campaign"
+    }
+   ]
+  },
+  {
+   "id": "s2eberhart",
+   "area": "biden",
+   "level": "state",
+   "state": "IN",
+   "title": "Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job",
+   "grade": "g1",
+   "date": "2019–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Federal prosecutors charged that Eberhart, a senior House Republican, supported 2019 legislation favorable to the casino company Spectacle Entertainment in exchange for a promised job paying at least $350,000 a year. He agreed in 2023 to plead guilty to conspiracy to commit honest-services fraud, one of the bribe-and-kickback theories left standing after Skilling.",
+   "response": "Eberhart admitted the conduct in his plea agreement and left the legislature.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, S.D. Indiana",
+     "url": "https://www.justice.gov/usao-sdin/pr/former-indiana-state-representative-agrees-plead-guilty-federal-corruption-charge"
+    }
+   ]
   }
  ],
  "links": [
@@ -411,12 +571,6 @@
    "why": "Prosecutors framed the case around specific official acts (incentive votes) as McDonnell requires."
   },
   {
-   "from": "s2gearup",
-   "to": "wigact",
-   "type": "t",
-   "why": "Federal Education Department review of the misused GEAR UP grant followed the inspector-general and audit oversight model."
-  },
-  {
    "from": "s2edjackson",
    "to": "s2mccray",
    "type": "s",
@@ -445,6 +599,90 @@
    "to": "csnyder",
    "type": "t",
    "why": "Prosecutors charged a quid-pro-quo bribe rather than a gratuity, the line the Supreme Court drew in Snyder."
+  },
+  {
+   "from": "s2burke",
+   "to": "cmadigan",
+   "type": "t",
+   "why": "Burke and Madigan, the two longest-serving Chicago Democratic powers, were convicted in parallel federal cases."
+  },
+  {
+   "from": "s2burke",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Burke was convicted of federal program bribery under §666, the statute Snyder narrowed months later."
+  },
+  {
+   "from": "s2burke",
+   "to": "fdaley",
+   "type": "t",
+   "why": "Burke rose inside the Daley-era Chicago machine."
+  },
+  {
+   "from": "s2lensmall",
+   "to": "glorimer",
+   "type": "t",
+   "why": "Small was a leader of the Lorimer Republican faction whose legislative bribery voided Lorimer's Senate seat."
+  },
+  {
+   "from": "s2hodge",
+   "to": "cryan",
+   "type": "t",
+   "why": "Hodge and Ryan are bookend cases of Illinois Republican statewide officials imprisoned for corruption."
+  },
+  {
+   "from": "s2pdouglas",
+   "to": "s2butler",
+   "type": "t",
+   "why": "Douglas was the next Nebraska state official impeached after Gov. Butler in 1871."
+  },
+  {
+   "from": "s2kssenate",
+   "to": "g17th",
+   "type": "s",
+   "why": "Legislative bribery in Senate elections like the Kansas cases drove the push for the 17th Amendment."
+  },
+  {
+   "from": "s2kssenate",
+   "to": "glorimer",
+   "type": "t",
+   "why": "Lorimer's 1912 case repeated the Kansas pattern of buying a Senate seat from a legislature."
+  },
+  {
+   "from": "s2waltz",
+   "to": "cfeca",
+   "type": "s",
+   "why": "Waltz was charged with violating federal campaign contribution limits created by FECA."
+  },
+  {
+   "from": "s2waltz",
+   "to": "s2eberhart",
+   "type": "s",
+   "why": "Both cases came from the same federal investigation of Spectacle Entertainment's political dealings."
+  },
+  {
+   "from": "s2eberhart",
+   "to": "cskilling",
+   "type": "s",
+   "why": "The honest-services count relied on the bribe-for-official-action theory Skilling preserved."
+  },
+  {
+   "from": "s2eberhart",
+   "to": "cpercoco",
+   "type": "t",
+   "why": "Eberhart's plea came weeks after Percoco and Ciminelli further narrowed federal fraud theories."
+  },
+  {
+   "from": "s2mccray",
+   "to": "s2edjackson",
+   "type": "t",
+   "why": "The Klan's push for influence in McCray's administration produced the bribery charges against his successor."
+  },
+  {
+   "from": "s2stenger",
+   "to": "s2stlalder",
+   "type": "t",
+   "why": "Successive federal corruption cases in St. Louis County and City government."
   }
  ]
 }

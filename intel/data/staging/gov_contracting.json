@@ -376,6 +376,244 @@
      "url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/2020-07-14.Clyburn%20to%20Fuentes%20contractor%20re%20PPE.pdf"
     }
    ]
+  },
+  {
+   "id": "gcearmarkdisc",
+   "area": "recent",
+   "level": "congress",
+   "title": "Congress adopts earmark disclosure rules after Cunningham and Abramoff scandals",
+   "grade": "lw",
+   "date": "2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "In the 110th Congress (2007), the House and Senate adopted formal rules requiring members to disclose their earmark requests and certify they have no financial interest in them, with lists published by committees. The rules followed the Cunningham defense-earmark bribery and Abramoff lobbying scandals. They remain in force whether or not earmarks are allowed.",
+   "response": "Watchdog groups said disclosure was incomplete without limits on volume.",
+   "sources": [
+    {
+     "name": "Congressional Research Service (via EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/files/2020-12-03_R45429_87f5921b74879a94d5acee2667f53b7a8f864bb7.html"
+    }
+   ]
+  },
+  {
+   "id": "gcearmarkban",
+   "area": "recent",
+   "level": "congress",
+   "title": "Republican House and Senate impose earmark moratorium",
+   "grade": "ac",
+   "date": "2010–2021",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "After winning the House in 2010, House Republicans under John Boehner agreed by unanimous consent to extend their earmark moratorium through the 112th Congress (2011–2012), and the Senate adopted a similar ban. The moratorium was a party and committee policy, not a chamber rule enforceable by points of order, and lasted about a decade.",
+   "response": "Some appropriators argued the ban shifted spending decisions to executive agencies and weakened Congress's power of the purse.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2010/11/18/house-republicans-extend-earmark-ban/"
+    },
+    {
+     "name": "Congressional Research Service (via EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/files/2020-12-03_R45429_87f5921b74879a94d5acee2667f53b7a8f864bb7.html"
+    },
+    {
+     "name": "House Appropriations Committee",
+     "url": "https://appropriations.house.gov/news/press-releases/lewis-statement-gop-earmark-moratorium"
+    }
+   ]
+  },
+  {
+   "id": "gcearmarkreturn",
+   "area": "biden",
+   "level": "congress",
+   "title": "Congress restores earmarks as 'Community Project Funding' with new limits",
+   "grade": "lw",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In 2021 House Democrats brought back earmarks under the names Community Project Funding and Congressionally Directed Spending, capped at about 1 percent of discretionary spending, barred for for-profit recipients and requiring online disclosure. On March 17, 2021 the House Republican Conference voted 102–84 to repeal its own earmark ban and take part.",
+   "response": "The Heritage Foundation and other fiscal conservatives urged a renewed ban, calling earmarks a source of wasteful spending and corruption.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/sites/default/files/2021-03/BG3602.pdf"
+    },
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/budget-and-spending/report/fact-sheet-renew-the-earmark-ban"
+    }
+   ]
+  },
+  {
+   "id": "gcgaorevolving",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: 52 defense contractors employed 2,435 former Pentagon officials",
+   "grade": "dt",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "GAO report GAO-08-485 (May 2008) found that in 2006, 52 defense contractors employed 2,435 former Defense Department senior and acquisition officials, including generals, admirals, program managers and contracting officers; about 65 percent worked for seven firms such as SAIC, Northrop Grumman, Booz Allen Hamilton and Lockheed Martin. Contractors' own data reported only 1,263, about half the number found in IRS records. A 2021 GAO follow-up found 14 major contractors had hired about 1,700 recent former senior officials.",
+   "response": "Contractors said they followed post-employment ethics rules; DOD agreed to improve tracking.",
+   "sources": [
+    {
+     "name": "GAO",
+     "url": "https://www.gao.gov/products/GAO-08-485"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/defense/2008/05/gao-post-government-employment-of-defense-contracting-officials-could-pose-conflict-of-interest/26931"
+    }
+   ]
+  },
+  {
+   "id": "gcpogobrass",
+   "area": "trump1",
+   "level": "executive",
+   "title": "POGO 'Brass Parachutes' tracks senior Pentagon officials moving to contractors",
+   "grade": "dt",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Project On Government Oversight's 2018 report 'Brass Parachutes' tracked hundreds of senior Pentagon officials and officers who became lobbyists, board members, executives or consultants for defense contractors, many at the top five contractors. It said the most recent government-wide data were GAO's 2006 figures and that weak disclosure laws hid most moves.",
+   "response": "Industry groups say former officials bring needed expertise and are bound by cooling-off and recusal rules.",
+   "sources": [
+    {
+     "name": "POGO",
+     "url": "https://pogo.org/reports/brass-parachutes"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://adops.motherjones.com/politics/2018/11/thanks-to-messy-transparency-laws-the-pentagons-revolving-door-still-spins"
+    }
+   ]
+  },
+  {
+   "id": "gcndaa847",
+   "area": "recent",
+   "level": "congress",
+   "title": "2008 defense law requires written ethics opinions before ex-officials join contractors",
+   "grade": "lw",
+   "date": "2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Section 847 of the National Defense Authorization Act for Fiscal Year 2008, enacted in January 2008, requires senior and acquisition officials who leave the Defense Department to obtain a written ethics opinion before taking compensation from a contractor within two years, and bars contractors from hiring them without one. GAO said the rule would make the opinions more available to contractors.",
+   "response": "GAO and POGO later said tracking remained weak.",
+   "sources": [
+    {
+     "name": "GAO (accessible text of GAO-08-485)",
+     "url": "https://gao.gov/assets/a275722.html"
+    }
+   ]
+  },
+  {
+   "id": "gcbooz",
+   "area": "biden",
+   "level": "business",
+   "title": "Booz Allen pays $377 million to settle claims it billed commercial costs to government contracts",
+   "grade": "g4",
+   "date": "2011–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Booz Allen Hamilton agreed in July 2023 to pay $377,453,150 to resolve allegations that from 2011 to 2021 it improperly charged costs of its commercial and international businesses to U.S. government contracts. DOJ called it one of the largest procurement fraud settlements in history. The case began as a whistleblower suit by former employee Sarah Feinberg, who was set to receive about $70 million.",
+   "response": "Booz Allen admitted no liability and said it settled to avoid the delay, uncertainty and expense of litigation.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/booz-allen-agrees-pay-37745-million-settle-false-claims-act-allegations"
+    },
+    {
+     "name": "Booz Allen Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364623000164/bah-20230721.htm"
+    }
+   ]
+  },
+  {
+   "id": "gcfca2025",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Record $6.8 billion in False Claims Act recoveries in fiscal 2025",
+   "grade": "dt",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Justice Department reported in January 2026 that False Claims Act settlements and judgments in fiscal 2025 exceeded $6.8 billion, the most in the law's history, bringing recoveries since the 1986 amendments to more than $85 billion. Whistleblowers filed a record 1,297 qui tam suits, and qui tam cases produced about $5.3 billion. More than $5.7 billion involved health care; defense and procurement cases made up a smaller share.",
+   "response": "Law firms noted much of the total is under appeal and some recoveries predate the administration; DOJ did not report the number of recoveries.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/doj-received-record-6-8-billion-from-false-claims-act-in-2025"
+    },
+    {
+     "name": "Taxpayers Against Fraud",
+     "url": "https://www.taf.org/fiscal-year-2025-numbers-at-a-glance/"
+    }
+   ]
+  },
+  {
+   "id": "gccampeast",
+   "area": "trump2",
+   "level": "business",
+   "title": "Small firm with no detention experience gets $1.2 billion Fort Bliss 'Camp East Montana' contract; later replaced",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On July 18, 2025 the Army awarded Acquisition Logistics LLC a contract worth up to about $1.2 billion to build and run a tent detention camp at Fort Bliss, Texas, planned as the nation's largest immigration detention site. The small business had no listed corrections experience and had never won a federal contract above $16 million. After scrutiny of conditions and a bid protest by a competitor, DHS moved to give a 180-day no-bid contract to run the camp to Amentum; nearly $600 million had been committed under the original contract.",
+   "response": "The administration said the emergency required speed and that the camp met detention standards; the company did not explain its selection publicly.",
+   "sources": [
+    {
+     "name": "AP via WRDW",
+     "url": "https://www.wrdw.com/2025/08/28/mystery-surrounds-12-billion-army-contract-build-huge-detention-tent-camp-texas-desert/"
+    },
+    {
+     "name": "NBC DFW",
+     "url": "https://www.nbcdfw.com/news/local/texas-news/ice-replaces-contractor-camp-east-montana-texas-el-paso/3996503/"
+    },
+    {
+     "name": "Public Citizen",
+     "url": "https://www.citizen.org/wp-content/uploads/Billion-Dollar-Collapse-of-an-ICE-Detention-Center-Contract.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gcfisher",
+   "area": "trump1",
+   "level": "business",
+   "title": "Fisher Sand & Gravel border-wall award: Pentagon inspector general finds it proper but cannot trace White House contacts",
+   "grade": "nf",
+   "date": "2019–2021",
+   "year": 2021,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In December 2019 the Army Corps of Engineers awarded Fisher Sand & Gravel about $400 million to build roughly 31 miles of border barrier in Yuma County, Arizona, after Trump had repeatedly and publicly urged the Corps to hire the firm. At the request of House Homeland Security Chairman Bennie Thompson, the Defense Department inspector general reviewed the award and in 2021 found contracting officials awarded it properly. The IG said it could not determine the full extent of interactions White House officials may have had with Corps officials.",
+   "response": "An administration official said Fisher's roughly $13 million-per-mile bid was the lowest and met technical specifications.",
+   "sources": [
+    {
+     "name": "DoD Inspector General",
+     "url": "https://www.dodig.mil/reports.html/Article/2842822/audit-of-the-us-army-corps-of-engineers-border-infrastructure-contract-dodig-20/"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/oversight/2021/11/ig-400m-border-contract-awarded-properly-though-investigators-met-roadblocks-interviews/186909"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/pentagon-watchdog-investigating-400-million-border-wall-contract"
+    }
+   ]
   }
  ],
  "links": [
@@ -524,16 +762,130 @@
    "why": "Feeding Our Future exploited the same relaxed pandemic-era controls in a federal nutrition program."
   },
   {
-   "from": "xcovidtrades",
-   "to": "gcppp",
-   "type": "t",
-   "why": "Both are 2020 pandemic-era integrity controversies."
-  },
-  {
    "from": "gcppp",
    "to": "bfca1986",
    "type": "s",
    "why": "DOJ has used the False Claims Act to recover improper PPP loans."
+  },
+  {
+   "from": "ccunningham",
+   "to": "gcearmarkdisc",
+   "type": "s",
+   "why": "Cunningham's sale of defense earmarks prompted the 2007 disclosure rules."
+  },
+  {
+   "from": "cabramoff",
+   "to": "gcearmarkdisc",
+   "type": "s",
+   "why": "The Abramoff scandal drove the 2007 ethics and earmark rules."
+  },
+  {
+   "from": "gcearmarkdisc",
+   "to": "gcearmarkban",
+   "type": "s",
+   "why": "Disclosure was followed by an outright moratorium after the 2010 election."
+  },
+  {
+   "from": "gcearmarkban",
+   "to": "gcearmarkreturn",
+   "type": "s",
+   "why": "The decade-long moratorium was ended by the 2021 Community Project Funding rules."
+  },
+  {
+   "from": "bdruyun",
+   "to": "gcgaorevolving",
+   "type": "s",
+   "why": "Druyun's job deal with Boeing helped prompt congressional demands for revolving-door data and GAO's review."
+  },
+  {
+   "from": "gcgaorevolving",
+   "to": "gcpogobrass",
+   "type": "s",
+   "why": "POGO built on GAO's 2006 counts as the latest official revolving-door data."
+  },
+  {
+   "from": "gcpogobrass",
+   "to": "frevolving",
+   "type": "t",
+   "why": "Both document the revolving door into influence work."
+  },
+  {
+   "from": "bprocint",
+   "to": "gcgaorevolving",
+   "type": "s",
+   "why": "GAO assessed how post-employment rules dating to the 1988 Procurement Integrity Act worked in practice."
+  },
+  {
+   "from": "gcgaorevolving",
+   "to": "gcndaa847",
+   "type": "t",
+   "why": "GAO reviewed the new 2008 post-employment rule in the same report."
+  },
+  {
+   "from": "bfca1986",
+   "to": "gcbooz",
+   "type": "s",
+   "why": "Feinberg's suit used the qui tam provisions revived in 1986."
+  },
+  {
+   "from": "gcgaorevolving",
+   "to": "gcbooz",
+   "type": "t",
+   "why": "Booz Allen was one of seven firms employing most former DOD officials in GAO's count."
+  },
+  {
+   "from": "bfca1986",
+   "to": "gcfca2025",
+   "type": "s",
+   "why": "The 1986 amendments underpin the $85 billion in recoveries and the record qui tam filings."
+  },
+  {
+   "from": "gfca1863",
+   "to": "gcfca2025",
+   "type": "s",
+   "why": "The Civil War law is the statute that produced the 2025 record."
+  },
+  {
+   "from": "zobbbadet",
+   "to": "gccampeast",
+   "type": "m",
+   "why": "The 2025 budget law's detention money funds camps like Camp East Montana."
+  },
+  {
+   "from": "gccampeast",
+   "to": "contractors",
+   "type": "t",
+   "why": "The Fort Bliss award is part of the 2025–2026 detention contracting surge."
+  },
+  {
+   "from": "gccampeast",
+   "to": "deaths",
+   "type": "t",
+   "why": "Camp East Montana's conditions drew scrutiny amid record deaths in ICE custody."
+  },
+  {
+   "from": "gccampeast",
+   "to": "zdelaney",
+   "type": "t",
+   "why": "Both are large 2025 detention contracts awarded with limited competition."
+  },
+  {
+   "from": "gckatrinanobid",
+   "to": "gccampeast",
+   "type": "t",
+   "why": "Emergency no-bid awards to untested firms echo Katrina-era contracting."
+  },
+  {
+   "from": "gcfisher",
+   "to": "pborderwall",
+   "type": "t",
+   "why": "Fisher's contract was funded during the border-wall push whose fund transfers the Ninth Circuit ruled unlawful."
+  },
+  {
+   "from": "gcfisher",
+   "to": "tcbannonwall",
+   "type": "t",
+   "why": "Fisher built a private wall segment for Bannon's 'We Build the Wall' group."
   }
  ]
 }

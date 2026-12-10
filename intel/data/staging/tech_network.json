@@ -407,7 +407,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "Meta agreed to pay $25 million to end Trump's 2021 lawsuit over his Facebook and Instagram suspension after Jan. 6, a suit legal experts considered weak. $22 million goes to the foundation for Trump's future presidential library and the rest to legal fees and co-plaintiffs. The deal followed Mark Zuckerberg's Mar-a-Lago visit, Meta's $1 million inaugural gift and its end of third-party fact-checking.",
-   "response": "Meta admitted no wrongdoing and declined further comment.",
+   "response": "Meta admitted no wrongdoing.",
    "sources": [
     {
      "name": "NPR",
@@ -484,7 +484,7 @@
    "president": "Joe Biden",
    "party": "None",
    "finding": "Disney's ABC News agreed to give $15 million to a future Trump presidential foundation and museum, plus $1 million in legal fees, and post an editor's note of regret. Trump had sued over George Stephanopoulos repeatedly saying Trump was 'found liable for rape'; the jury in E. Jean Carroll's case found sexual abuse, which the judge said was rape in the common sense. Settling avoided depositions; it was the first of the media settlements with the president-elect.",
-   "response": "ABC said it was 'pleased that the parties have reached an agreement to dismiss the lawsuit'. Press-freedom advocates said it encouraged suits against the media.",
+   "response": "ABC said it was 'pleased that the parties have reached an agreement to dismiss the lawsuit on the terms in the court filing'.",
    "sources": [
     {
      "name": "PBS NewsHour",
@@ -497,6 +497,133 @@
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/media/abc-news-pay-15-million-legal-settlement-trump-george-stephanopoulos-rcna184269"
+    }
+   ]
+  },
+  {
+   "id": "tncolbert",
+   "area": "trump2",
+   "level": "business",
+   "title": "CBS cancels Colbert's Late Show three days after he calls Paramount's Trump payout a 'big fat bribe'",
+   "grade": "g5",
+   "date": "July 17, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On July 14, 2025, Stephen Colbert criticized Paramount's $16 million settlement of Trump's 60 Minutes suit as a 'big fat bribe'. On July 17, CBS announced The Late Show would end in May 2026, while Paramount's Skydance merger awaited FCC approval. Sen. Elizabeth Warren and other Democrats asked whether the move was political; Trump celebrated the cancellation. No investigation has established the motive.",
+   "response": "CBS said it was 'purely a financial decision against a challenging backdrop in late night' and not related to the show's content or other matters at Paramount.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/stephen-colberts-late-show-canceled-by-cbs-ends-may-2026"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/18/why-was-stephen-colbert-canceled-by-cbs-paramount-trump/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/7/18/cbs-cancels-colberts-late-show-amid-pending-paramount-skydance-merger"
+    }
+   ]
+  },
+  {
+   "id": "tnmelania",
+   "area": "trump2",
+   "level": "business",
+   "title": "Amazon pays $40 million for Melania Trump documentary, plus about $35 million to market it",
+   "grade": "g4",
+   "date": "Dec 2024–Jan 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Amazon MGM bought rights to a documentary about the first lady for a reported $40 million, a price far above typical documentary deals, with a reported share going to Melania Trump as executive producer, and spent about $35 million more on marketing. 'Melania' opened Jan. 30, 2026, earning about $7 million domestically, the best documentary opening in about a decade but short of its estimated $40–45 million break-even. Amazon founder Jeff Bezos had dined with the Trumps and Amazon gave $1 million to the inauguration.",
+   "response": "Amazon said it licensed the film because it expected customers to love it. None found from the first lady's office on her compensation.",
+   "sources": [
+    {
+     "name": "People via AOL",
+     "url": "https://www.aol.com/articles/melania-trump-documentary-earns-7-181144661.html"
+    },
+    {
+     "name": "Rolling Stone",
+     "url": "https://www.rollingstone.com/politics/politics-news/melania-exceeds-low-expectations-7-million-opening-weekend-1235508824/"
+    },
+    {
+     "name": "Variety",
+     "url": "https://au.variety.com/2026/film/box-office/melania-documentary-box-office-strong-opening-weekend-send-help-32578/"
+    }
+   ]
+  },
+  {
+   "id": "tntmtg2025",
+   "area": "trump2",
+   "level": "business",
+   "title": "Trump Media loses $712 million in 2025 on tiny revenue as crypto bets sour",
+   "grade": "dt",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Trump Media & Technology Group, owner of Truth Social, in which Trump's stake is held in a trust, reported a 2025 consolidated net loss of $712.3 million, mostly unrealized losses on digital assets, against revenue of a few million dollars. It ended the year with about $2.5 billion in financial assets after capital raises. Losses continued in 2026: $405.9 million in Q1 and $238.1 million in Q2.",
+   "response": "The company said its balance sheet was strong and it would adopt a more disciplined crypto treasury framework.",
+   "sources": [
+    {
+     "name": "Trump Media release via Finviz",
+     "url": "https://finviz.com/news/325803/trump-media-technology-group-reports-full-year-2025-results"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/9/parent-company-of-trumps-truth-social-site-reports-400m-loss-this-year"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/08/11/trump-media-crypto-firm-238-million-quarterly-loss/"
+    }
+   ]
+  },
+  {
+   "id": "tntmtgbtc",
+   "area": "trump2",
+   "level": "business",
+   "title": "Trump Media raises about $2.4 billion to buy bitcoin while the president sets crypto policy",
+   "grade": "g4",
+   "date": "May 2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In mid-2025 TMTG raised nearly $2.4 billion in a private placement to build a bitcoin treasury, holding about 9,477 bitcoin by June 2026. The president, whose family-linked stake is the company's largest, was simultaneously promoting a strategic bitcoin reserve and pro-crypto regulation, tying the value of his holding to his own policy decisions.",
+   "response": "Trump Media said the strategy protects the company against discrimination by financial institutions.",
+   "sources": [
+    {
+     "name": "Fortune (Aug 2025)",
+     "url": "https://fortune.com/2025/08/04/trump-media-earnings-20-million-loss-bitcoin/"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/trump-media-posts-238-million-quarterly-loss-and-pledges-a-more-disciplined-crypto-treasury/"
+    }
+   ]
+  },
+  {
+   "id": "tntmtgtae",
+   "area": "trump2",
+   "level": "business",
+   "title": "Trump Media agrees all-stock merger with fusion firm TAE Technologies",
+   "grade": "g4",
+   "date": "Dec 2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In December 2025 TMTG announced an all-stock merger with TAE Technologies, a nuclear-fusion developer, moving the president's media company into an energy sector shaped by federal funding and regulation from his own administration. The company later said it expected the deal to close in the fourth quarter of 2026.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/9/parent-company-of-trumps-truth-social-site-reports-400m-loss-this-year"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/business/article/parent-company-of-trumps-truth-social-reports-400m-loss/"
     }
    ]
   }

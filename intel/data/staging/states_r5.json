@@ -340,7 +340,7 @@
    "president": "Joe Biden",
    "party": "Democratic",
    "finding": "Both pleaded guilty in February 2022 to honest-services wire fraud for taking cash and casino chips from wastewater contractor Milton Choy to influence cesspool and wastewater legislation. English took $18,305 and was sentenced to 40 months; Cullen took more than $25,000 in cash plus $22,000 in poker chips and got two years, reduced for cooperating with the FBI.",
-   "response": "Both apologized in court.",
+   "response": "None found.",
    "sources": [
     {
      "name": "U.S. Attorney, District of Hawaii",
@@ -368,7 +368,7 @@
    "president": "George W. Bush",
    "party": "Democratic",
    "finding": "Federal prosecutors charged that Vigil and his predecessor demanded kickbacks from financial advisers for steering state investment business. After a mistrial, a jury in 2006 convicted Vigil on one count of attempted extortion and acquitted him on 23 others; he was sentenced to 37 months and the Tenth Circuit upheld the conviction.",
-   "response": "Vigil denied wrongdoing and resigned under impeachment pressure.",
+   "response": "Vigil denied wrongdoing and appealed.",
    "sources": [
     {
      "name": "NBC News",
@@ -383,7 +383,342 @@
      "url": "https://www.cfo.com/news/exnew-mexico-treasurer-sentenced-to-prison/673866/"
     }
    ]
+  },
+  {
+   "id": "s5montoyanm",
+   "area": "recent",
+   "level": "state",
+   "state": "NM",
+   "title": "Former New Mexico Treasurer Michael Montoya (D) pleads guilty to federal extortion",
+   "grade": "g1",
+   "date": "2005–2007",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Montoya, Vigil's predecessor, pleaded guilty in federal court in November 2005 to extortion, admitting he received $278,500 in kickbacks from a financial adviser doing business with the state. He cooperated as a key witness against Vigil and received a 40-month federal sentence, with a concurrent state racketeering term.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia (Vigil)",
+     "url": "https://en.wikipedia.org/wiki/Robert_E._Vigil"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna15077192"
+    }
+   ]
+  },
+  {
+   "id": "s5sidhu",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Anaheim Mayor Harry Sidhu (R) pleads guilty to obstructing FBI probe of Angel Stadium sale",
+   "grade": "g1",
+   "date": "2022–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Sidhu resigned in 2022 after an FBI affidavit described him leaking confidential negotiation information to the Angels during the city's $320 million stadium sale. In 2023 he agreed to plead guilty to wire fraud, obstruction of justice (destroying records) and false statements to the FBI and the Federal Aviation Administration. In March 2025 he was sentenced to two months in federal prison and a $55,000 fine. The city council voided the stadium sale.",
+   "response": "Sidhu disputed prosecutors' claim that he expected a $1 million campaign contribution from the Angels.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, C.D. Cal.",
+     "url": "https://www.justice.gov/usao-cdca/pr/former-mayor-anaheim-agrees-plead-guilty-federal-charges-stemming-attempted-sale-angel"
+    },
+    {
+     "name": "LAist",
+     "url": "https://laist.com/news/criminal-justice/former-anaheim-mayor-convicted-in-corruption-scandal-sentenced-to-two-months-in-custody"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/former-anaheim-mayor-gets-two-months-for-obstructing-corruption-probe-into-angel-stadium-sale/"
+    }
+   ]
+  },
+  {
+   "id": "s5borah",
+   "area": "gilded",
+   "level": "state",
+   "state": "ID",
+   "title": "Idaho Senator-elect William Borah (R) acquitted in federal timber-land fraud case",
+   "grade": "g3",
+   "date": "1907",
+   "year": 1907,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "U.S. Attorney N. M. Ruick indicted Borah, officers of the Barber Lumber Company and others for conspiring to defraud the United States of Boise County timber lands through dummy entrymen; Borah had been counsel to the company and to former Gov. Frank Steunenberg. The trial came months after Borah prosecuted the Haywood murder case. A jury acquitted him in October 1907 after brief deliberation.",
+   "response": "Borah's defense said he acted only as attorney, first for Steunenberg and then for the lumber company.",
+   "sources": [
+    {
+     "name": "Famous Trials (UMKC)",
+     "url": "https://famous-trials.com/haywood/219-borah"
+    },
+    {
+     "name": "Morning Oregonian, Oct. 1907",
+     "url": "https://oregonnews.uoregon.edu/lccn/sn84024878/1907-10-10/ed-1/seq-6/"
+    },
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/subject/borah-william-edgar-1865-1940/page/2"
+    }
+   ]
+  },
+  {
+   "id": "s5ruef",
+   "area": "gilded",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco boss Abe Ruef convicted of bribery after Roosevelt-backed graft prosecution",
+   "grade": "g1",
+   "date": "1906–1911",
+   "year": 1908,
+   "president": "Theodore Roosevelt",
+   "party": "Independent",
+   "finding": "Ruef ran the Union Labor Party machine that controlled Mayor Eugene Schmitz, the police and the Board of Supervisors, collecting fees from utilities and the United Railroads. With President Roosevelt's cooperation, federal prosecutor Francis J. Heney and Secret Service detective William J. Burns were brought in, funded by reformer Rudolph Spreckels. Ruef pleaded guilty to extortion in 1907, was convicted of bribery in 1908 and sentenced to 14 years; he was the only defendant imprisoned, as cases against corporate executives collapsed.",
+   "response": "Ruef said the payments to him were legal attorney's fees.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/San_Francisco_graft_trials"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/people/history/us-history-biographies/abraham-ruef"
+    },
+    {
+     "name": "Online Archive of California",
+     "url": "https://oac.cdlib.org/findaid/ark:/13030/kt5q2nd3nf"
+    }
+   ]
+  },
+  {
+   "id": "s5schmitz",
+   "area": "gilded",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco Mayor Eugene Schmitz convicted of extortion and removed; conviction overturned",
+   "grade": "g3",
+   "date": "1907–1908",
+   "year": 1907,
+   "president": "Theodore Roosevelt",
+   "party": "Independent",
+   "finding": "Schmitz, elected in 1901 on the Union Labor ticket, was indicted in 1907 with Ruef on graft counts. After Ruef testified against him he was convicted of extortion in June 1907 and removed from office, but appellate courts overturned the conviction on technical grounds and he was never imprisoned.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/san-francisco-mayor-schmitz-found-guilty-extortion"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/San_Francisco_graft_trials"
+    }
+   ]
+  },
+  {
+   "id": "s5warren",
+   "area": "gilded",
+   "level": "state",
+   "state": "WY",
+   "title": "Wyoming Gov. and Sen. Francis E. Warren (R) accused of illegally fencing federal range land",
+   "grade": "g4",
+   "date": "1885–1906",
+   "year": 1906,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Warren, Wyoming's territorial and first state governor and a U.S. senator from 1890, built the Warren Live Stock Company into one of the state's largest ranches. Under the federal Unlawful Inclosures of Public Lands Act of 1885, the government pursued Wyoming cattle companies for fencing the public domain; a House Interior committee report examined charges that the Interior Department tolerated the Warren company's fencing of 46,330 acres, and a federal fencing case was brought against Warren in 1906. The available record does not show a judgment against him.",
+   "response": "None found. A WyoHistory essay notes the charges never dented his popularity with voters; he served in the Senate until 1929.",
+   "sources": [
+    {
+     "name": "WyoHistory.org",
+     "url": "https://wyohistory.org/essays/francis-e-warren-massachusetts-farm-boy-who-changed-wyoming"
+    },
+    {
+     "name": "Archives West (Warren papers)",
+     "url": "https://archiveswest.orbiscascade.org/ark:80444/xv156726"
+    },
+    {
+     "name": "UNT catalog (House report)",
+     "url": "https://mocat.library.unt.edu/catalog/217-ch310"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "nkefauver",
+   "to": "s5nvgaming",
+   "type": "s",
+   "why": "Fear of federal action after the Kefauver hearings pushed Nevada to create its Gaming Control Board in 1955."
+  },
+  {
+   "from": "s5nvgaming",
+   "to": "s5blackbook",
+   "type": "s",
+   "why": "The Black Book was issued under the licensing system the 1955 and 1959 laws created."
+  },
+  {
+   "from": "s5gsting",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "The Clark County commissioners were convicted of extortion under color of official right, the Hobbs Act theory."
+  },
+  {
+   "from": "s5shrimpscam",
+   "to": "wabscam",
+   "type": "t",
+   "why": "Shrimpscam copied the FBI's Abscam method of a sham business offering legislators money."
+  },
+  {
+   "from": "s5shrimpscam",
+   "to": "s5nolan",
+   "type": "s",
+   "why": "Nolan's guilty plea arose from the Shrimpscam sting."
+  },
+  {
+   "from": "s5nolan",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Nolan's 2019 pardon is an early example of Trump clemency for convicted officials."
+  },
+  {
+   "from": "s5nolan",
+   "to": "ccasada",
+   "type": "t",
+   "why": "Both are state legislative leaders convicted federally and pardoned by Trump."
+  },
+  {
+   "from": "s5puter",
+   "to": "sejhmitchell",
+   "type": "s",
+   "why": "Puter's cooperation after his conviction supplied evidence used against Sen. John H. Mitchell."
+  },
+  {
+   "from": "s5puter",
+   "to": "hahermann",
+   "type": "t",
+   "why": "Puter's ring and Rep. Hermann were targets of the same federal land-fraud prosecutions."
+  },
+  {
+   "from": "s5puter",
+   "to": "s5mays",
+   "type": "s",
+   "why": "Puter's conviction opened the Heney prosecutions that later reached Mays and Hall."
+  },
+  {
+   "from": "s5mays",
+   "to": "hawilliamson",
+   "type": "t",
+   "why": "Mays and Rep. Williamson were prosecuted in the same Heney land-fraud campaign."
+  },
+  {
+   "from": "s5mays",
+   "to": "kpardonclause",
+   "type": "t",
+   "why": "Taft used the federal pardon power to free Oregon land-fraud convicts."
+  },
+  {
+   "from": "s5puter",
+   "to": "s5ruef",
+   "type": "t",
+   "why": "Prosecutor Francis J. Heney moved from the Oregon land frauds to the San Francisco graft case with Roosevelt's backing."
+  },
+  {
+   "from": "s5ruef",
+   "to": "s5schmitz",
+   "type": "s",
+   "why": "Ruef's guilty plea and testimony led to Mayor Schmitz's conviction."
+  },
+  {
+   "from": "s5borah",
+   "to": "sejhmitchell",
+   "type": "t",
+   "why": "Both arose from Roosevelt-era federal prosecutions of timber and homestead fraud on western public land."
+  },
+  {
+   "from": "s5warren",
+   "to": "s5borah",
+   "type": "t",
+   "why": "Both western Republicans faced Roosevelt-era federal public-land cases."
+  },
+  {
+   "from": "s5warren",
+   "to": "gteapot",
+   "type": "t",
+   "why": "Both concern private use of federal land in Wyoming by politically connected interests."
+  },
+  {
+   "from": "seclark",
+   "to": "s5mtcpa",
+   "type": "s",
+   "why": "Clark's bribery of the 1899 legislature was a main grievance behind Montana's 1912 Corrupt Practices Act."
+  },
+  {
+   "from": "s5mtcpa",
+   "to": "g17th",
+   "type": "t",
+   "why": "Montana's 1912 law and the 17th Amendment both responded to legislatures bought by copper and rail money."
+  },
+  {
+   "from": "s5mtcpa",
+   "to": "s5atp",
+   "type": "s",
+   "why": "The 1912 law was the statute struck down in American Tradition Partnership v. Bullock."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "s5atp",
+   "type": "s",
+   "why": "The Supreme Court reversed Montana solely on the authority of Citizens United."
+  },
+  {
+   "from": "s5peters",
+   "to": "kpardonclause",
+   "type": "s",
+   "why": "The Pardon Clause reaches only offenses against the United States, so it cannot undo Peters' state conviction."
+  },
+  {
+   "from": "s5peters",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Trump's Peters pardon extends his clemency for 2020-election defendants."
+  },
+  {
+   "from": "s5peters",
+   "to": "elections",
+   "type": "t",
+   "why": "Peters' case and the blocked elections orders are part of the same 2025 election-administration dispute."
+  },
+  {
+   "from": "s5englishcullen",
+   "to": "cskilling",
+   "type": "s",
+   "why": "They pleaded to honest-services wire fraud, the bribe-and-kickback core left after Skilling."
+  },
+  {
+   "from": "s5vigil",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "Vigil was convicted of attempted extortion under the Hobbs Act."
+  },
+  {
+   "from": "s5montoyanm",
+   "to": "s5vigil",
+   "type": "s",
+   "why": "Montoya's guilty plea and testimony were central to Vigil's prosecution."
+  },
+  {
+   "from": "s5sidhu",
+   "to": "swhuizar",
+   "type": "t",
+   "why": "Both are federal cases against Southern California city officials over development deals."
+  },
+  {
+   "from": "s5kitzhaber",
+   "to": "cmcdonnellv",
+   "type": "t",
+   "why": "Federal prosecutors closed the Kitzhaber probe without charges in 2017, the year after McDonnell narrowed what counts as an 'official act'."
+  }
+ ]
 }
