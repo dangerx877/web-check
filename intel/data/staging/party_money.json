@@ -771,6 +771,342 @@
      "url": "https://www.yahoo.com/now/liberal-dark-money-behemoth-funneled-140006601.html"
     }
    ]
+  },
+  {
+   "id": "fmagainc",
+   "area": "biden",
+   "level": "business",
+   "title": "MAGA Inc. becomes the largest super PAC of 2024",
+   "grade": "dt",
+   "date": "2022–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "The pro-Trump super PAC Make America Great Again Inc. reported about $410.5 million in 2024-cycle receipts, the most of any independent-expenditure-only committee in FEC data. It kept raising after the election; the existing register records a $4.4 million gift from a subsidiary of contractor GEO Group and $3.5 million from the daughter of later-pardoned banker Julio Herrera Velutini.",
+   "response": "MAGA Inc. says it operates independently of the president and complies with FEC rules.",
+   "sources": [
+    {
+     "name": "FEC: 2024 PAC table 12a",
+     "url": "https://www.fec.gov/resources/campaign-finance-statistics/2024/tables/pac/PAC12a_2024_24m.pdf"
+    },
+    {
+     "name": "FEC: 2024 PAC table 3a",
+     "url": "https://www.fec.gov/resources/campaign-finance-statistics/2024/tables/pac/PAC3a_2024_24m.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmarble",
+   "area": "biden",
+   "level": "business",
+   "title": "$1.6 billion gift to Leonard Leo's Marble Freedom Trust",
+   "grade": "dt",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Electronics manufacturer Barre Seid gave 100 percent of the stock of Tripp Lite to the Marble Freedom Trust, chaired by Federalist Society co-chairman Leonard Leo; the trust sold the company in March 2021 for about $1.6 billion, the largest known donation to a political advocacy group in U.S. history. The structure let Seid avoid as much as $400 million in taxes, and the nondisclosing trust passed hundreds of millions to other dark-money groups within a year. It became public through tax filings reported in August 2022.",
+   "response": "Leo said conservatives need resources to counter liberal groups' spending; the gift was legal.",
+   "sources": [
+    {
+     "name": "ProPublica: How a secretive billionaire handed his fortune to the architect of the right-wing takeover of the courts",
+     "url": "https://propublica.org/article/dark-money-leonard-leo-barre-seid"
+    },
+    {
+     "name": "JTA: Barre Seid behind $1.6 billion donation",
+     "url": "https://www.jta.org/2022/08/22/politics/barre-seid-secretive-donor-to-pro-israel-causes-is-behind-1-6-billion-donation-to-conservative-nonprofit"
+    }
+   ]
+  },
+  {
+   "id": "fafp",
+   "area": "biden",
+   "level": "business",
+   "title": "Koch network's Americans for Prosperity Action backs Haley against Trump",
+   "grade": "dt",
+   "date": "2023–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Americans for Prosperity, the Charles Koch-founded conservative network, and its super PAC AFP Action are among the largest Republican-aligned outside spenders. AFP Action raised more than $70 million in the first half of 2023 and on November 28, 2023, endorsed Nikki Haley in the Republican primary, committing its canvassing operation, mail and TV ads against Trump's nomination.",
+   "response": "Trump's campaign attacked the group as part of a 'China-first' movement; AFP said it backed the most electable candidate.",
+   "sources": [
+    {
+     "name": "NBC News: Koch network endorses Nikki Haley",
+     "url": "https://www.nbcnews.com/politics/2024-election/anti-trump-koch-endorses-nikki-haley-desantis-rcna126605"
+    },
+    {
+     "name": "NPR (Nov 28, 2023)",
+     "url": "https://www.npr.org/2023/11/28/1215562976"
+    },
+    {
+     "name": "Axios: Koch network endorses Haley",
+     "url": "https://www.axios.com/2023/11/28/nikki-haley-koch-endorsement-2024-gop-primary?stream=top"
+    }
+   ]
+  },
+  {
+   "id": "factblue",
+   "area": "biden",
+   "level": "business",
+   "title": "ActBlue and WinRed process billions in small-dollar money",
+   "grade": "dt",
+   "date": "2004–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "The parties' online conduit platforms dominate small-dollar giving. In 2024 FEC filings, Democratic platform ActBlue reported about $3.07 billion in receipts (press estimates of total processing range to $3.8 billion) and Republican platform WinRed about $1.26 billion; WinRed says it processed $1.8 billion from 4.5 million donors. Conduit platforms itemize each donor, unlike dark-money nonprofits.",
+   "response": "Each party has accused the other's platform of enabling straw or foreign donations; both platforms say they verify donors.",
+   "sources": [
+    {
+     "name": "ProPublica Itemizer: ActBlue 2024",
+     "url": "https://projects.propublica.org/itemizer/committee/C00401224/2024"
+    },
+    {
+     "name": "ProPublica Itemizer: WinRed 2024",
+     "url": "https://projects.propublica.org/itemizer/committee/C00694323/2024"
+    },
+    {
+     "name": "WinRed: 2024 cycle",
+     "url": "https://winred.com/blog/2024-cycle"
+    }
+   ]
+  },
+  {
+   "id": "flobby24",
+   "area": "biden",
+   "level": "business",
+   "title": "Federal lobbying hits a record $4.4 billion in 2024",
+   "grade": "dt",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "OpenSecrets counted a record $4.4 billion in reported federal lobbying in 2024, about $150 million more than 2023's record $4.2 billion; Bloomberg Government put the total above $4.5 billion. Tech firms including Apple, Microsoft and Intel spent over $250 million combined, and real estate lobbying rose 37 percent. Disclosed lobbying excludes unregistered 'strategic advice' and grassroots campaigns.",
+   "response": "Industry groups say lobbying is protected petitioning that informs lawmakers.",
+   "sources": [
+    {
+     "name": "Washington Examiner: Federal lobbying hit record $4.4 billion in 2024",
+     "url": "https://www.washingtonexaminer.com/politics/3320366/federal-lobbying-hit-record-4-4-billion-in-2024/"
+    },
+    {
+     "name": "NBC News: Lobbyists spent record $4.2 billion in 2023",
+     "url": "https://www.nbcnews.com/investigations/lobbyists-spent-record-42-billion-2023-federal-lawmakers-rcna135943"
+    },
+    {
+     "name": "Bloomberg Law: DC influence industry surpasses $4.5 billion",
+     "url": "https://news.bloomberglaw.com/health-law-and-business/dc-influence-industry-surpasses-4-5-billion-bgov-report"
+    }
+   ]
+  },
+  {
+   "id": "frevolving",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Revolving door: most departing lawmakers with outside jobs go into influence work",
+   "grade": "dt",
+   "date": "1998–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "Public Citizen found that 43 percent of members of Congress who left office from 1998 to 2005 and were eligible to lobby became lobbyists (50 percent of senators, 42 percent of House members). Of the 115th Congress members who took jobs outside politics, 59 percent (26 of 44) went into lobbying or strategic consulting. Academic work finds partisan differences among former House members virtually absent.",
+   "response": "Former members say their expertise is legitimately valuable; cooling-off periods of one to two years apply.",
+   "sources": [
+    {
+     "name": "Public Citizen: Revolving Congress (2019)",
+     "url": "https://www.citizen.org/article/revolving-congress/"
+    },
+    {
+     "name": "Public Citizen: Members increasingly use revolving door",
+     "url": "https://www.citizen.org/news/members-of-congress-increasingly-use-revolving-door-to-launch-lucrative-lobbying-careers/"
+    }
+   ]
+  },
+  {
+   "id": "fpodesta",
+   "area": "trump1",
+   "level": "business",
+   "title": "Podesta Group and Weber probed over Manafort's Ukraine lobbying; no charges",
+   "grade": "nf",
+   "date": "2012–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Paul Manafort directed the Podesta Group, led by Democratic lobbyist Tony Podesta, and Mercury Public Affairs, including former Republican congressman Vin Weber, to lobby for the pro-Yanukovych European Centre for a Modern Ukraine in 2012–2014; neither firm registered under FARA until after media reports. Tony Podesta resigned in October 2017 hours after Manafort's indictment and the firm shut down. In September 2019 prosecutors ended the investigation of Podesta and Weber without charges.",
+   "response": "The Podesta Group said ECMU certified it was not controlled by a foreign government or party, so it registered under the Lobbying Disclosure Act instead.",
+   "sources": [
+    {
+     "name": "NBC News: DOJ ends investigation of Tony Podesta, Vin Weber without charges",
+     "url": "https://www.nbcnews.com/politics/justice-department/justice-department-ends-investigation-tony-podesta-vin-weber-without-charges-n1058306"
+    },
+    {
+     "name": "NPR: Mueller investigation brings down a top Democratic lobbyist",
+     "url": "https://www.npr.org/2017/10/30/560988849/mueller-investigation-brings-down-a-top-democratic-lobbyist"
+    },
+    {
+     "name": "PBS NewsHour: Tony Podesta resigns",
+     "url": "https://www.pbs.org/newshour/politics/democratic-lobbyist-tony-podesta-resigns-from-firm-after-manafort-indictment"
+    }
+   ]
+  },
+  {
+   "id": "fmenendez",
+   "area": "biden",
+   "level": "congress",
+   "state": "NJ",
+   "title": "Sen. Bob Menendez convicted of bribery and acting as an agent of Egypt",
+   "grade": "g1",
+   "date": "2018–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury convicted New Jersey Democrat Bob Menendez, former Senate Foreign Relations chairman, in July 2024 of taking bribes including 13 gold bars, nearly $500,000 in cash and a Mercedes-Benz, and of acting as an agent of Egypt, the first senator convicted of that offense. He resigned and was sentenced on January 29, 2025, to 11 years and ordered to forfeit $922,188; businessmen Wael Hana and Fred Daibes received 8 and 7 years.",
+   "response": "Menendez denied taking bribes, said the gold belonged to his wife, and appealed; he asked Trump for a pardon.",
+   "sources": [
+    {
+     "name": "PBS NewsHour: Menendez receives 11-year sentence",
+     "url": "https://www.pbs.org/newshour/politics/former-sen-bob-menendez-receives-11-year-prison-sentence-for-bribery-conviction"
+    },
+    {
+     "name": "Fortune: Menendez sentenced to 11 years",
+     "url": "https://fortune.com/2025/01/30/sen-bob-menendez-sentenced-11-years-bribes-gold-bars-cash-agent-egypt/"
+    },
+    {
+     "name": "Al Jazeera: Menendez given 11-year sentence",
+     "url": "https://www.aljazeera.com/news/2025/1/30/former-us-senator-bob-menendez-given-11-year-prison-sentence-for-bribery"
+    }
+   ]
+  },
+  {
+   "id": "fbroidy",
+   "area": "trump1",
+   "level": "business",
+   "title": "Ex-RNC finance official Elliott Broidy pleads guilty to foreign-agent conspiracy; pardoned",
+   "grade": "g1",
+   "date": "2017–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Elliott Broidy, a former RNC deputy finance chair and Trump fund-raiser, pleaded guilty in October 2020 to conspiring to violate FARA by lobbying the administration, for millions in fees, to drop the 1MDB investigation of Malaysian financier Jho Low and to deport a Chinese dissident; he agreed to forfeit $6.6 million. Trump pardoned him on January 20, 2021, his last day in office.",
+   "response": "Broidy's supporters, including several rabbis, sought the pardon citing his philanthropy.",
+   "sources": [
+    {
+     "name": "DOJ: Elliott Broidy pleads guilty",
+     "url": "https://www.justice.gov/opa/pr/elliott-broidy-pleads-guilty-back-channel-lobbying-campaign-drop-1mdb-investigation-and"
+    },
+    {
+     "name": "Axios: Trump pardons former GOP fundraiser Elliott Broidy",
+     "url": "https://www.axios.com/2021/01/20/trump-elliott-broidy-pardon"
+    },
+    {
+     "name": "CBS LA: Broidy pleads guilty",
+     "url": "https://www.cbsnews.com/losangeles/news/gop-fundraiser-former-rnc-deputy-finance-chair-elliottt-broidy-guilty-conspiracy-foreign-lobbying-effort/"
+    }
+   ]
+  },
+  {
+   "id": "fmichel",
+   "area": "biden",
+   "level": "business",
+   "title": "Pras Michel convicted of funneling Jho Low's money into Obama's 2012 campaign",
+   "grade": "g1",
+   "date": "2012–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A federal jury convicted Fugees rapper Pras Michel in April 2023 on 10 counts, including conspiracy, straw-donor contributions and acting as an unregistered agent of China. Prosecutors showed he received over $120 million from Malaysian financier Jho Low and steered part of it through straw donors to Barack Obama's 2012 re-election effort; he also lobbied the Trump administration with Broidy to end the 1MDB probe. He was sentenced in November 2025 to 14 years. The Obama campaign was not accused of knowing.",
+   "response": "Michel testified he considered Low's money 'basically free money' and denied conspiring to funnel it into the campaign.",
+   "sources": [
+    {
+     "name": "NPR: Pras Michel convicted in foreign influence case",
+     "url": "https://www.npr.org/2023/04/26/1172342471/pras-michel-trial-verdict-guilty"
+    },
+    {
+     "name": "PBS NewsHour: Michel sentenced to 14 years",
+     "url": "https://www.pbs.org/newshour/politics/rapper-pras-michel-sentenced-to-14-years-in-prison-over-illegal-donations-to-obama-campaign"
+    }
+   ]
+  },
+  {
+   "id": "fsouthern",
+   "area": "watergate",
+   "level": "president",
+   "title": "Republican 'Southern strategy' and the 1964–1994 realignment; RNC chair apologizes in 2005",
+   "grade": "dt",
+   "date": "1964–2005",
+   "year": 1968,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After Democrats passed the Civil Rights Act (1964) and Voting Rights Act (1965), Republican strategists from Goldwater's and Nixon's campaigns onward sought white Southern voters who had been solidly Democratic, and the formerly Democratic South became the Republican base by the 1990s. On July 14, 2005, RNC chairman Ken Mehlman told the NAACP convention that some Republicans had sought to benefit from racial polarization: 'I am here as Republican chairman to tell you we were wrong.'",
+   "response": "Mehlman later said 'it's a mistake when people talk about a Southern strategy'; some historians attribute the realignment more to economics, suburbanization and religion than to race.",
+   "sources": [
+    {
+     "name": "Wikipedia: Southern strategy",
+     "url": "https://en.wikipedia.com/wiki/Southern_Strategy"
+    },
+    {
+     "name": "NPR: Republicans seek to increase African-American support (2005)",
+     "url": "https://www.npr.org/2005/08/22/4810209/republicans-seek-to-increase-african-american-support"
+    },
+    {
+     "name": "Washington Times (Aug 10, 2005)",
+     "url": "https://www.washingtontimes.com/news/2005/aug/10/20050810-104958-9504r/"
+    }
+   ]
+  },
+  {
+   "id": "fshelby",
+   "area": "recent",
+   "level": "courts",
+   "title": "Shelby County v. Holder strikes the Voting Rights Act preclearance formula",
+   "grade": "lw",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "On June 25, 2013, the Supreme Court ruled 5–4 (Roberts, joined by Scalia, Kennedy, Thomas and Alito) that the Section 4(b) coverage formula of the 1965 Voting Rights Act, last reauthorized in 2006 by votes of 390–33 and 98–0, was unconstitutional because it rested on decades-old data. Section 5 preclearance survives on paper but is inoperable until Congress writes a new formula, which it has not done. Covered states, mostly Republican-led, then enacted voting rules that previously required federal approval.",
+   "response": "Justice Ginsburg's dissent: discarding preclearance 'is like throwing away your umbrella in a rainstorm because you are not getting wet.'",
+   "sources": [
+    {
+     "name": "Justia: Shelby County v. Holder, 570 U.S. 529",
+     "url": "https://supreme.justia.com/cases/federal/us/570/529"
+    },
+    {
+     "name": "Britannica: Shelby County v. Holder",
+     "url": "https://britannica.com/event/Shelby-County-v-Holder"
+    },
+    {
+     "name": "SCOTUSblog case file",
+     "url": "https://www.scotusblog.com/case-files/cases/shelby-county-v-holder/"
+    }
+   ]
+  },
+  {
+   "id": "frucho",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Rucho v. Common Cause: federal courts cannot police partisan gerrymanders",
+   "grade": "lw",
+   "date": "2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "On June 27, 2019, the Supreme Court ruled 5–4 in Rucho v. Common Cause (a Republican-drawn North Carolina map) and Lamone v. Benisek (a Democratic-drawn Maryland map) that partisan-gerrymandering claims are political questions beyond federal courts, lacking 'judicially discoverable and manageable standards.' The Court left remedies to state courts, state legislatures and Congress, opening the way for the mid-decade redistricting fights of 2025.",
+   "response": "Justice Kagan's dissent, joined by Ginsburg, Breyer and Sotomayor, said the gerrymanders 'debased and dishonored our democracy.'",
+   "sources": [
+    {
+     "name": "Cornell LII: Rucho v. Common Cause",
+     "url": "https://law.cornell.edu/supremecourt/text/18-422"
+    },
+    {
+     "name": "Ballotpedia: Rucho v. Common Cause",
+     "url": "https://ballotpedia.org/Rucho_v._Common_Cause"
+    },
+    {
+     "name": "Harvard Law Review: Rucho v. Common Cause",
+     "url": "https://harvardlawreview.org/print/vol-133/rucho-v-common-cause/"
+    }
+   ]
   }
  ],
  "links": []

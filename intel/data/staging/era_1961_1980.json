@@ -891,5 +891,342 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "wbobbybaker",
+   "to": "wsenethics",
+   "type": "s",
+   "why": "The Baker investigation prompted the Senate to create its first ethics committee in 1964."
+  },
+  {
+   "from": "wsenethics",
+   "to": "wabscam",
+   "type": "s",
+   "why": "The Senate ethics committee recommended Harrison Williams's expulsion after his Abscam conviction."
+  },
+  {
+   "from": "wtonkin",
+   "to": "wtonkinrepeal",
+   "type": "s",
+   "why": "Congress repealed the resolution it had passed in 1964 after the war widened into Cambodia."
+  },
+  {
+   "from": "wtonkin",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "Open-ended war authority under the Tonkin Resolution drove Congress to pass the War Powers Resolution."
+  },
+  {
+   "from": "wtonkinrepeal",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "The repeal and Cooper-Church limits were the first steps toward the 1973 War Powers Resolution."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "plibya",
+   "type": "s",
+   "why": "Obama kept bombing Libya past the resolution's 60-day limit, arguing it did not amount to hostilities."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "psoleimani",
+   "type": "s",
+   "why": "After the Soleimani strike Congress passed an Iran war-powers resolution under this framework; Trump vetoed it."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "iran",
+   "type": "s",
+   "why": "Trump's 60-day 'hostilities terminated' notice and the June 2026 war-powers resolution on Iran both operate under the 1973 law."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "venezuela",
+   "type": "t",
+   "why": "The Venezuela strike and Maduro capture proceeded without the congressional authorization the resolution contemplates."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "boats",
+   "type": "t",
+   "why": "The boat strikes were carried out without specific congressional authorization, the gap the resolution was meant to police."
+  },
+  {
+   "from": "wpentagonpapers",
+   "to": "wbreakin",
+   "type": "s",
+   "why": "The White House 'Plumbers' unit formed after the leak included Hunt and Liddy, later convicted for the Watergate break-in."
+  },
+  {
+   "from": "wbreakin",
+   "to": "wwatergateaides",
+   "type": "s",
+   "why": "McCord's letter after the burglars' trial exposed the cover-up that led to the aides' convictions."
+  },
+  {
+   "from": "wwatergateaides",
+   "to": "wusvnixon",
+   "type": "s",
+   "why": "The cover-up prosecution subpoenaed the tapes the Supreme Court ordered released."
+  },
+  {
+   "from": "wusvnixon",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "The tapes released after the ruling showed Nixon's role in the cover-up, and he resigned within 16 days."
+  },
+  {
+   "from": "wenemies",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "Misuse of the IRS against opponents formed the core of Article II, abuse of power."
+  },
+  {
+   "from": "wenemies",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee examined political misuse of the IRS along with the intelligence agencies."
+  },
+  {
+   "from": "wenemies",
+   "to": "pirstaxex",
+   "type": "t",
+   "why": "The 2013 IRS screening controversy revived comparisons with Nixon's attempts to use the IRS against opponents."
+  },
+  {
+   "from": "wnixonimpeach",
+   "to": "pimpeach1",
+   "type": "s",
+   "why": "The 2019 House Judiciary report on Trump's first impeachment relied on the Nixon abuse-of-power article as precedent."
+  },
+  {
+   "from": "wnixonimpeach",
+   "to": "wnixonpardon",
+   "type": "s",
+   "why": "Nixon's resignation ahead of an impeachment vote led directly to Ford's pardon a month later."
+  },
+  {
+   "from": "wnixonpardon",
+   "to": "pircpardons",
+   "type": "s",
+   "why": "Bush's pre-trial pardon of Weinberger relied on the same power to end a prosecution of executive officials."
+  },
+  {
+   "from": "wnixonpardon",
+   "to": "ppreemptive",
+   "type": "s",
+   "why": "Biden's preemptive pardons followed the Nixon precedent of pardoning before any charge."
+  },
+  {
+   "from": "wnixonpardon",
+   "to": "phunterpardon",
+   "type": "s",
+   "why": "Biden's pardon of his son covered a broad span of possible offenses, like Ford's Nixon pardon."
+  },
+  {
+   "from": "wnixonpardon",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Mass pardons for January 6 defendants are the largest later use of the clemency power Ford used preemptively."
+  },
+  {
+   "from": "wnixonfitz",
+   "to": "wharlow",
+   "type": "s",
+   "why": "The two cases were decided the same day, splitting absolute presidential immunity from aides' qualified immunity."
+  },
+  {
+   "from": "wnixonfitz",
+   "to": "j6",
+   "type": "t",
+   "why": "Trump v. United States (2024), decided while the January 6 case was pending, extended the immunity reasoning first set out in Fitzgerald to criminal cases."
+  },
+  {
+   "from": "wtrainnyc",
+   "to": "wica",
+   "type": "t",
+   "why": "Lower-court losses on impoundment and the pending Train case ran alongside passage of the 1974 Act."
+  },
+  {
+   "from": "wcleanwater",
+   "to": "wtrainnyc",
+   "type": "s",
+   "why": "Nixon's refusal to allot the Clean Water Act's sewage grants produced the Train case."
+  },
+  {
+   "from": "wica",
+   "to": "pukrainehold",
+   "type": "s",
+   "why": "GAO found the 2019 Ukraine aid hold violated the Impoundment Control Act."
+  },
+  {
+   "from": "wica",
+   "to": "impound",
+   "type": "s",
+   "why": "GAO found the 2026 pocket rescission and earlier withholdings violated the 1974 Act."
+  },
+  {
+   "from": "wagnew",
+   "to": "w25th",
+   "type": "s",
+   "why": "Agnew's resignation triggered the first use of the 25th Amendment to fill the vice presidency."
+  },
+  {
+   "from": "w25th",
+   "to": "wnixonpardon",
+   "type": "s",
+   "why": "Ford, appointed vice president under the amendment, became president and issued the pardon."
+  },
+  {
+   "from": "witt",
+   "to": "wkleindienst",
+   "type": "s",
+   "why": "Kleindienst's testimony about the ITT settlement at his confirmation hearing was the basis of his guilty plea."
+  },
+  {
+   "from": "wmilkfund",
+   "to": "wconnally",
+   "type": "s",
+   "why": "The milk price decision led to Connally's bribery indictment and acquittal."
+  },
+  {
+   "from": "wmilkfund",
+   "to": "wfeca",
+   "type": "s",
+   "why": "Hidden corporate and dummy-committee money such as the dairy contributions drove the 1974 FECA amendments."
+  },
+  {
+   "from": "wwatergateaides",
+   "to": "wfeca",
+   "type": "s",
+   "why": "Watergate's secret campaign cash led Congress to set contribution limits and create the FEC in 1974."
+  },
+  {
+   "from": "wfeca",
+   "to": "wbuckley",
+   "type": "s",
+   "why": "Buckley v. Valeo ruled on the 1974 amendments, striking spending limits and the FEC's structure."
+  },
+  {
+   "from": "wcointelpro",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee's Book III documented COINTELPRO and found it unconstitutional."
+  },
+  {
+   "from": "wmkultra",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee first reported the CIA drug-testing programs, leading to the 1977 MKUltra hearing."
+  },
+  {
+   "from": "wassassplots",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The committee's interim report detailed the CIA plots against foreign leaders."
+  },
+  {
+   "from": "wchurch",
+   "to": "wssci",
+   "type": "s",
+   "why": "The committee's recommendations led to S.Res. 400 creating the permanent Senate Intelligence Committee."
+  },
+  {
+   "from": "wpike",
+   "to": "wssci",
+   "type": "s",
+   "why": "The Pike investigation led the House to create its permanent intelligence committee in 1977."
+  },
+  {
+   "from": "wchurch",
+   "to": "wfisa",
+   "type": "s",
+   "why": "FISA and its warrant court implemented Church Committee recommendations on domestic surveillance."
+  },
+  {
+   "from": "wfisa",
+   "to": "pnsawiretap",
+   "type": "s",
+   "why": "The post-9/11 NSA program bypassed FISA's warrant requirement and was later folded into FISA in 2008."
+  },
+  {
+   "from": "wchurch",
+   "to": "wlockheed",
+   "type": "s",
+   "why": "Church's foreign-relations subcommittee held the 1975–76 hearings exposing Lockheed's foreign payments."
+  },
+  {
+   "from": "wlockheed",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Lockheed's admitted payments were the leading case behind the 1977 ban on foreign bribery."
+  },
+  {
+   "from": "wwatergateaides",
+   "to": "weiga",
+   "type": "s",
+   "why": "The Watergate prosecutions and Cox's firing led Congress to create court-appointed independent counsels."
+  },
+  {
+   "from": "weiga",
+   "to": "pmorrison",
+   "type": "s",
+   "why": "Morrison v. Olson upheld the act's independent counsel provisions in 1988."
+  },
+  {
+   "from": "weiga",
+   "to": "pwhitewater",
+   "type": "s",
+   "why": "The Whitewater inquiry was run by an independent counsel appointed under the 1978 act."
+  },
+  {
+   "from": "weiga",
+   "to": "piracontra",
+   "type": "s",
+   "why": "Lawrence Walsh investigated Iran-Contra as an independent counsel under the act."
+  },
+  {
+   "from": "wigact",
+   "to": "preaganigs",
+   "type": "s",
+   "why": "Reagan's 1981 removal of all inspectors general was the first major test of the 1978 act."
+  },
+  {
+   "from": "wigact",
+   "to": "pigfire2020",
+   "type": "s",
+   "why": "Trump's 2020 IG removals were made under the act's notice-to-Congress requirement."
+  },
+  {
+   "from": "wigact",
+   "to": "igs",
+   "type": "s",
+   "why": "Judge Reyes ruled the 2025 firings of about 17 inspectors general unlawful for lacking the notice the act requires."
+  },
+  {
+   "from": "wbuckley",
+   "to": "pjohnnychung",
+   "type": "t",
+   "why": "The 1996 fundraising scandal exploited soft-money gaps left in the post-Buckley FECA framework."
+  },
+  {
+   "from": "wpentagonpapers",
+   "to": "wenemies",
+   "type": "s",
+   "why": "After the leak, Nixon aides formed the Plumbers and targeted perceived enemies, conduct later cited in Article II."
+  },
+  {
+   "from": "wtonkin",
+   "to": "psoleimani",
+   "type": "t",
+   "why": "Both raised whether presidents can use force without specific congressional authorization; the 2020 response used the War Powers process built after Tonkin."
+  },
+  {
+   "from": "wtuskegee",
+   "to": "wmkultra",
+   "type": "t",
+   "why": "Both federal programs experimented on people without informed consent and were exposed in the 1970s."
+  }
+ ]
 }

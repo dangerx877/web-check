@@ -6872,6 +6872,1010 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "newdeal"
+  },
+  {
+   "id": "wbobbybaker",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate aide Bobby Baker resigns, later convicted of tax evasion and fraud",
+   "grade": "g1",
+   "date": "1963–1967",
+   "year": 1963,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Bobby Baker, secretary to the Senate Democratic majority and a protege of Lyndon Johnson, resigned in October 1963 amid allegations he used his post for private business gain. The Senate Rules Committee in 1964 found 'gross improprieties' but no legal conflict of interest. In 1967 a federal jury convicted him of tax evasion, theft and fraud, and he served prison time. The case helped push the Senate to create its ethics committee in 1964.",
+   "response": "Baker denied wrongdoing and invoked the Fifth Amendment before the Rules Committee; Johnson distanced himself from his former aide.",
+   "sources": [
+    {
+     "name": "Senate Ethics Committee history",
+     "url": "https://www.ethics.senate.gov/public/index.cfm/history"
+    },
+    {
+     "name": "Encyclopedia.com: Baker Case",
+     "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/baker-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wtonkin",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Gulf of Tonkin Resolution authorizes Vietnam escalation on a disputed attack",
+   "grade": "dt",
+   "date": "1964–1970",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After U.S. destroyers reported attacks by North Vietnamese boats on August 2 and 4, 1964, Congress passed the Gulf of Tonkin Resolution (Public Law 88-408) on August 7, unanimously in the House and 88–2 in the Senate. It became the legal basis for escalating the Vietnam War without a declaration of war. Senior officials, and probably Johnson, had concluded the August 4 attack had likely not occurred. The Senate repealed the resolution in 1970.",
+   "response": "Johnson told the nation U.S. ships had been attacked on the high seas and called the response limited; officials long defended the reports.",
+   "sources": [
+    {
+     "name": "National Archives: Tonkin Gulf Resolution",
+     "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution"
+    },
+    {
+     "name": "Office of the Historian: Gulf of Tonkin",
+     "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin"
+    },
+    {
+     "name": "Miller Center: The Tonkin Gulf Resolution",
+     "url": "https://millercenter.org/the-presidency/educational-resources/tonkin-gulf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wpentagonpapers",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Pentagon Papers: Supreme Court rejects Nixon's bid to stop publication (NYT v. United States)",
+   "grade": "g2",
+   "date": "1971",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Daniel Ellsberg leaked a classified Defense Department history of the Vietnam War to the New York Times, which began publishing it on June 13, 1971. The Nixon administration obtained temporary restraining orders, the first federal prior restraint on a newspaper on national-security grounds. On June 30, 1971, the Supreme Court ruled 6–3 that the government had not met the heavy burden needed to justify prior restraint (403 U.S. 713).",
+   "response": "The administration argued publication would cause grave and immediate harm to national security and diplomacy.",
+   "sources": [
+    {
+     "name": "Free Speech Center (MTSU): NYT v. United States",
+     "url": "https://firstamendment.mtsu.edu/article/new-york-times-co-v-united-states-1971/"
+    },
+    {
+     "name": "National Constitution Center: Pentagon Papers case",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/new-york-times-co-v-united-states-the-pentagon-papers-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wchurch",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Church Committee documents CIA, FBI, IRS and NSA abuses",
+   "grade": "g2",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "The Senate Select Committee chaired by Frank Church (D-ID), created January 27, 1975, reviewed more than 100,000 documents and reported on April 29, 1976. It found a wide range of abuses: FBI COINTELPRO operations against citizens, CIA assassination plots against foreign leaders, NSA interception of Americans' telegrams, and IRS misuse. Its work led to the permanent Senate Intelligence Committee (1976) and informed FISA (1978).",
+   "response": "The Ford administration and intelligence agencies resisted some disclosures, arguing they harmed national security.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Britannica: Church Committee",
+     "url": "https://britannica.com/topic/Church-Committee"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wcointelpro",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI COINTELPRO targets civil rights leaders, antiwar and political groups",
+   "grade": "g2",
+   "date": "1956–1971",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "From 1956 to 1971 the FBI under J. Edgar Hoover ran counterintelligence programs to disrupt domestic groups, including civil rights organizations, the antiwar movement, Black nationalist groups, the Communist Party and white hate groups. Tactics included anonymous letters, leaks and attempts to provoke conflict; Martin Luther King Jr. was wiretapped and sent an anonymous letter urging suicide. The Church Committee's Book III found the programs violated constitutional rights. The programs spanned Eisenhower through Nixon.",
+   "response": "The FBI said it ended COINTELPRO in 1971 after records were stolen from its Media, Pennsylvania office and published.",
+   "sources": [
+    {
+     "name": "Britannica: Counterintelligence Program",
+     "url": "https://www.britannica.com/topic/Counterintelligence-Program"
+    },
+    {
+     "name": "Senate Intelligence Committee: Church Committee Book III",
+     "url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-iii.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wmkultra",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA MKUltra drug and behavior experiments, many without consent",
+   "grade": "g2",
+   "date": "1953–1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "The CIA's MKUltra program ran 149 subprojects on behavior modification, including administering drugs such as LSD to people without their knowledge, using universities and front organizations. Director Richard Helms ordered most records destroyed in 1973. Surviving financial files found by a FOIA request led to an August 3, 1977 joint Senate hearing, where Director Stansfield Turner described the program.",
+   "response": "CIA Director Turner acknowledged the program and called the surreptitious testing abhorrent while noting it had ended.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: 1977 MKUltra hearing",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf"
+    },
+    {
+     "name": "CIA reading room: Turner statement, 1977",
+     "url": "https://www.cia.gov/readingroom/node/982071"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wtuskegee",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Public Health Service's Tuskegee syphilis study exposed and ended",
+   "grade": "dt",
+   "date": "1932–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "The U.S. Public Health Service followed 399 Black men with syphilis (and 201 controls) in Alabama from 1932 without telling them their diagnosis, and did not offer penicillin even after it became standard treatment in the 1940s. After an Associated Press story in 1972, a federal advisory panel found the study ethically unjustified and it was ended that November. A class action brought a $10 million settlement in 1974, and Clinton apologized in 1997.",
+   "response": "Federal health officials ended the study after the panel's review; the government apologized in 1997.",
+   "sources": [
+    {
+     "name": "CDC: Tuskegee timeline",
+     "url": "https://www.cdc.gov/tuskegee/about/timeline.html"
+    },
+    {
+     "name": "CDC: About the study",
+     "url": "https://www.cdc.gov/tuskegee/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wpike",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House Pike Committee probe of intelligence agencies; report suppressed by House vote",
+   "grade": "g4",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "The House Select Committee on Intelligence, chaired by Otis Pike (D-NY) from July 1975, examined CIA, FBI and NSA activities and clashed with the Ford White House and Kissinger over access to documents. In January 1976 the House voted 246–124 not to release its report until the president certified it; a draft leaked to the Village Voice. Its work led to the permanent House Intelligence Committee in 1977.",
+   "response": "The Ford White House argued the committee's handling of classified material endangered intelligence sources.",
+   "sources": [
+    {
+     "name": "CIA Studies in Intelligence: The Pike Committee investigations",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-winter-1998-1999/the-pike-committee-investigations-and-the-cia"
+    },
+    {
+     "name": "National Security Archive: White House, CIA and the Pike Committee",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2017-06-02/white-house-cia-pike-committee-1975"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wwatergateaides",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Watergate cover-up: Mitchell, Haldeman and Ehrlichman convicted",
+   "grade": "g1",
+   "date": "1972–1977",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After the June 1972 break-in at Democratic headquarters by operatives tied to Nixon's reelection committee, a jury on January 1, 1975 convicted former Attorney General John Mitchell, chief of staff H.R. Haldeman and adviser John Ehrlichman of conspiracy, obstruction of justice and perjury. Judge John Sirica sentenced them to 2.5 to 8 years; each served about 18–19 months. Overall the Watergate investigations produced 69 indictments and 48 convictions. Nixon himself was never charged.",
+   "response": "The defendants maintained their innocence and appealed; the Supreme Court declined review in 1977.",
+   "sources": [
+    {
+     "name": "JURIST: Mitchell sentenced",
+     "url": "https://jurist.org/thisday/2010/02/21/former-nixon-ag-mitchell-sentenced-to-prison-for-watergate"
+    },
+    {
+     "name": "Time: Watergate stiff sentences",
+     "url": "https://time.com/archive/6842473/watergate-stiff-sentences"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wusvnixon",
+   "area": "watergate",
+   "level": "courts",
+   "title": "United States v. Nixon: unanimous Court orders release of the tapes",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "On July 24, 1974, the Supreme Court ruled 8–0 (Rehnquist recused) that Nixon must turn over subpoenaed White House tapes to Special Prosecutor Leon Jaworski. The Court recognized a qualified executive privilege but held that a generalized claim cannot override the specific need for evidence in a criminal trial. The 'smoking gun' tape released afterward led to Nixon's resignation 16 days later.",
+   "response": "Nixon said he was disappointed but would comply with the decision.",
+   "sources": [
+    {
+     "name": "Oyez: United States v. Nixon",
+     "url": "https://api.oyez.org/cases/1973/73-1766"
+    },
+    {
+     "name": "GovInfo: 418 U.S. 683",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-418/USREPORTS-418-683"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wnixonimpeach",
+   "area": "watergate",
+   "level": "president",
+   "title": "House Judiciary Committee approves three impeachment articles; Nixon resigns",
+   "grade": "im",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Between July 27 and 30, 1974, the House Judiciary Committee approved three articles against Nixon: obstruction of justice (27–11), abuse of power and contempt of Congress; two other articles were rejected. The full House never voted because Nixon resigned on August 9, 1974, the first president to do so, after the tapes showed his role in the cover-up. The House later accepted the committee report (H. Rept. 93-1305).",
+   "response": "Nixon said in his resignation speech that he no longer had a strong enough political base in Congress, and denied criminal intent.",
+   "sources": [
+    {
+     "name": "History, Art & Archives, House: Watergate",
+     "url": "https://history.house.gov/Blog/2022/June/6-17-Education-Watergate/"
+    },
+    {
+     "name": "American Presidency Project: Articles of impeachment",
+     "url": "https://presidency.ucsb.edu/documents/articles-impeachment-adopted-the-house-representatives-committee-the-judiciary"
+    },
+    {
+     "name": "Cornell LII: Nixon and impeachable offenses",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/president-richard-nixon-and-impeachable-offenses"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wnixonfitz",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Nixon v. Fitzgerald: presidents absolutely immune from civil damages for official acts",
+   "grade": "lw",
+   "date": "1982",
+   "year": 1982,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Air Force analyst A. Ernest Fitzgerald sued Nixon, claiming he was fired in retaliation for testifying to Congress about C-5A cost overruns. On June 24, 1982, the Supreme Court ruled 5–4 that a president has absolute immunity from civil damages for acts within the 'outer perimeter' of official duties. In the companion Harlow v. Fitzgerald, aides received only qualified immunity. The ruling is a foundation for later presidential-immunity doctrine.",
+   "response": "The dissent warned the ruling placed the president above the law for civil purposes; Nixon had paid Fitzgerald $142,000 before the decision.",
+   "sources": [
+    {
+     "name": "Justia: Nixon v. Fitzgerald, 457 U.S. 731",
+     "url": "https://supreme.justia.com/cases/federal/us/457/731/case.html"
+    },
+    {
+     "name": "Cornell LII: Nixon v. Fitzgerald",
+     "url": "https://www.law.cornell.edu/supremecourt/text/457/731"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wenemies",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon enemies list and attempts to use the IRS against opponents",
+   "grade": "g4",
+   "date": "1971–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "White House aides compiled lists of political opponents and sought to use federal agencies against them, including asking the IRS to audit about 200 Democrats and McGovern donors. IRS Commissioner Johnnie Walters refused. The misuse of the IRS, FBI and CIA was the core of Article II (abuse of power) approved by the House Judiciary Committee in 1974.",
+   "response": "White House counsel John Dean described the aim as using 'the available federal machinery to screw our political enemies'; Nixon defenders noted the IRS largely did not act on the lists.",
+   "sources": [
+    {
+     "name": "Miller Center: How Nixon's enemies list led to impeachment",
+     "url": "https://millercenter.org/how-nixons-enemies-list-led-impeachment-effort"
+    },
+    {
+     "name": "History.com: Nixon's enemies list",
+     "url": "https://www.history.com/articles/richard-nixon-enemies-list-who-was-on-it"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wtrainnyc",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Train v. City of New York: Nixon could not impound Clean Water Act funds",
+   "grade": "g2",
+   "date": "1972–1975",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Nixon ordered EPA Administrator Russell Train to allot less than the full sewage-treatment funding Congress authorized in the 1972 Clean Water Act amendments, which Congress had passed over his veto. New York City and other municipalities sued. On February 18, 1975, the Supreme Court unanimously held the statute did not give the executive discretion to withhold the money (420 U.S. 35). Lower courts had ruled against most of Nixon's impoundments.",
+   "response": "The administration argued the act gave it discretion to control spending to fight inflation.",
+   "sources": [
+    {
+     "name": "GovInfo: Train v. City of New York, 420 U.S. 35",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-420/USREPORTS-420-35"
+    },
+    {
+     "name": "Taxpayers for Common Sense: Train v. City of New York",
+     "url": "https://www.taxpayer.net/budget-appropriations-tax/train-v-city-of-new-york-a-landmark-case-in-budgetary-authority/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "witt",
+   "area": "watergate",
+   "level": "executive",
+   "title": "ITT antitrust settlement and Republican convention pledge",
+   "grade": "g4",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In 1972 columnist Jack Anderson published a memo by ITT lobbyist Dita Beard linking the Justice Department's July 1971 settlement of antitrust suits against ITT to a pledge of up to $400,000 toward the Republican convention in San Diego. Senate hearings on Richard Kleindienst's nomination as attorney general examined the claim. White House involvement in the settlement was later documented, but no one was charged with bribery over the pledge.",
+   "response": "Kleindienst and Mitchell denied any link between the settlement and the pledge; Beard said the memo was a forgery.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: ITT Affair",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/itt-affair"
+    },
+    {
+     "name": "George Mason Law Review: Revisiting the ITT Affair",
+     "url": "https://lawreview.gmu.edu/forum/politics-policy-and-antitrust-revisiting-the-itt-affair"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wmilkfund",
+   "area": "watergate",
+   "level": "business",
+   "title": "Dairy co-op contributions and the 1971 milk price support increase",
+   "grade": "g4",
+   "date": "1971–1975",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In March 1971 Nixon overrode his Agriculture Secretary and raised federal milk price supports, worth hundreds of millions of dollars a year to dairy farmers, after meetings with cooperative leaders who had pledged up to $2 million to his reelection; the co-ops gave hundreds of thousands, much of it through dummy committees. The Senate Watergate Committee and House Judiciary Committee examined the link but no impeachment article was based on it.",
+   "response": "Nixon said the increase was based on congressional pressure and economics, not contributions; Connally denied taking money.",
+   "sources": [
+    {
+     "name": "Time: Big John Connally acquitted",
+     "url": "https://content.time.com/time/magazine/article/0,9171,917370,00.html"
+    },
+    {
+     "name": "Time: Connally's spilt milk",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,911215,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wagnew",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Vice President Agnew pleads no contest to tax evasion and resigns",
+   "grade": "g1",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Federal prosecutors in Maryland investigated Spiro Agnew for taking bribes and kickbacks from contractors as Baltimore County executive, Maryland governor and vice president. On October 10, 1973, he resigned and pleaded nolo contendere to one count of evading taxes on $29,500 of 1967 income; bribery charges were dropped under the deal. He was fined $10,000 and given three years' probation. Gerald Ford became vice president under the 25th Amendment.",
+   "response": "Agnew denied the bribery allegations and said he pleaded to spare the nation a long fight.",
+   "sources": [
+    {
+     "name": "Britannica: Spiro T. Agnew",
+     "url": "https://britannica.com/biography/Spiro-T-Agnew"
+    },
+    {
+     "name": "UPI archives: The fall of Spiro Agnew",
+     "url": "https://www.upi.com/Archives/1973/10/13/The-fall-of-Spiro-Agnew/5948130122572"
+    },
+    {
+     "name": "American Presidency Project: Agnew resignation letter",
+     "url": "https://www.presidency.ucsb.edu/documents/letter-resignation-from-the-vice-president-the-president"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wnixonpardon",
+   "area": "watergate",
+   "level": "president",
+   "title": "Ford grants Nixon a full pardon (Proclamation 4311)",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "On September 8, 1974, one month after Nixon resigned, Ford granted him a 'full, free, and absolute pardon' for any federal offenses committed from January 20, 1969 through August 9, 1974, before any charges were filed. The pardon set the precedent for preemptive clemency. Ford's press secretary resigned in protest and Ford testified before a House subcommittee that there was 'no deal.'",
+   "response": "Ford said the pardon was needed to end 'our long national nightmare' and that acceptance implied guilt (citing Burdick v. United States).",
+   "sources": [
+    {
+     "name": "Ford Library: Nixon pardon",
+     "url": "https://www.fordlibrarymuseum.gov/nixon-pardon"
+    },
+    {
+     "name": "American Presidency Project: Proclamation 4311",
+     "url": "https://www.presidency.ucsb.edu/documents/proclamation-4311-granting-pardon-richard-nixon"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wbuckley",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Buckley v. Valeo upholds contribution limits, strikes spending limits",
+   "grade": "lw",
+   "date": "1971–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "On January 30, 1976, the Supreme Court upheld the 1974 FECA amendments' contribution limits, disclosure rules and public presidential financing but struck down limits on candidate and independent spending as violating the First Amendment, treating money spent on campaigns as protected speech. It also held the FEC's original structure, with members appointed by Congress, violated the Appointments Clause. Congress reconstituted the FEC in 1976. Buckley remains the base of U.S. campaign finance law.",
+   "response": "Challengers including Sen. James Buckley argued the law restricted political speech; supporters said limits prevented corruption.",
+   "sources": [
+    {
+     "name": "FEC: Buckley v. Valeo",
+     "url": "https://www.fec.gov/legal-resources/court-cases/buckley-v-valeo"
+    },
+    {
+     "name": "Britannica: Buckley v. Valeo",
+     "url": "https://www.britannica.com/event/Buckley-v-Valeo"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wwarpowers",
+   "area": "watergate",
+   "level": "congress",
+   "title": "War Powers Resolution enacted over Nixon's veto",
+   "grade": "lw",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Responding to Vietnam and the secret bombing of Cambodia, Congress passed the War Powers Resolution requiring the president to report to Congress within 48 hours of introducing forces into hostilities and to withdraw within 60 days absent authorization. Nixon vetoed it on October 24, 1973; on November 7 the House (284–135) and Senate (75–18) overrode him. Presidents of both parties have since disputed its constitutionality.",
+   "response": "Nixon's veto message called the restrictions unconstitutional and dangerous to the nation's ability to act in crises.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Nixon veto of War Powers Resolution",
+     "url": "https://www.presidency.ucsb.edu/documents/veto-the-war-powers-resolution"
+    },
+    {
+     "name": "Nixon Library: War Powers Resolution 1973",
+     "url": "https://www.nixonlibrary.gov/news/war-powers-resolution-1973"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wica",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congressional Budget and Impoundment Control Act of 1974",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "After Nixon withheld billions in appropriated funds for programs he opposed, Congress passed the Congressional Budget and Impoundment Control Act (P.L. 93-344), signed July 12, 1974. Title X requires the president to propose rescissions to Congress (funds released if Congress does not act in 45 days) and report deferrals, with GAO monitoring compliance. It also created the budget committees and the Congressional Budget Office.",
+   "response": "Nixon signed it; later presidents have argued it limits executive flexibility, and some officials have claimed it is unconstitutional.",
+   "sources": [
+    {
+     "name": "GAO: Impoundment Control Act",
+     "url": "https://www.gao.gov/legal/appropriations-law/impoundment-control-act"
+    },
+    {
+     "name": "History, Art & Archives, House: Budget Act highlight",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/36867?ret=True"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wbreakin",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Watergate burglars and Nixon campaign aides Liddy and Hunt convicted",
+   "grade": "g1",
+   "date": "1972–1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Five men were arrested inside the Democratic National Committee offices at the Watergate on June 17, 1972. They and former White House aides G. Gordon Liddy and E. Howard Hunt, who had worked for Nixon's reelection committee and the White House 'Plumbers' unit, were convicted or pleaded guilty in January 1973. Burglar James McCord's letter to Judge Sirica alleging perjury and political pressure opened the cover-up investigation.",
+   "response": "The White House press secretary called the break-in a 'third-rate burglary' and denied White House involvement.",
+   "sources": [
+    {
+     "name": "Wikipedia: Watergate Seven",
+     "url": "https://en.wikipedia.org/wiki/Watergate_Seven"
+    },
+    {
+     "name": "Papers Past (1975): Watergate has put dozens in gaol",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19750224.2.134"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wsenethics",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate creates its ethics committee after the Bobby Baker case",
+   "grade": "ac",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Prompted by the Bobby Baker investigation, the Senate in July 1964 created the Select Committee on Standards and Conduct, the forerunner of today's Select Committee on Ethics, which adopted the Senate's first written code of conduct in 1968. The committee later handled the Abscam case of Sen. Harrison Williams.",
+   "response": "Some senators had argued that the Rules Committee was sufficient; Sen. John Sherman Cooper pressed for a bipartisan ethics panel during the Baker inquiry.",
+   "sources": [
+    {
+     "name": "Senate Ethics Committee history",
+     "url": "https://www.ethics.senate.gov/public/index.cfm/history"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wssci",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate and House create permanent intelligence oversight committees",
+   "grade": "lw",
+   "date": "1976–1977",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "Following the Church and Pike investigations, the Senate adopted Resolution 400 in May 1976 to create the Select Committee on Intelligence, and the House created the Permanent Select Committee on Intelligence in July 1977 (H.Res. 658). The committees authorize intelligence budgets and receive notice of covert actions, a structure that remains in place.",
+   "response": "Intelligence agencies initially worried about leaks; later DCIs accepted the committees as the regular oversight channel.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "CIA Studies in Intelligence: The Pike Committee investigations",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-winter-1998-1999/the-pike-committee-investigations-and-the-cia"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wassassplots",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee finds CIA plotted to kill foreign leaders",
+   "grade": "g2",
+   "date": "1960–1975",
+   "year": 1975,
+   "president": "John F. Kennedy",
+   "party": "Both",
+   "finding": "The Church Committee's 1975 interim report found the CIA had plotted against Fidel Castro (including attempts using Mafia figures in the Kennedy era) and Patrice Lumumba, and was involved in events surrounding the deaths of other leaders, though it found no foreign leader was killed directly by the CIA in those plots. The plots spanned the Eisenhower, Kennedy and Johnson administrations. Ford then banned political assassination by executive order in 1976.",
+   "response": "Former officials disputed whether presidents had authorized the plots; the committee could not establish clear presidential authorization.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Britannica: Church Committee",
+     "url": "https://britannica.com/topic/Church-Committee"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "weiga",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Ethics in Government Act of 1978: independent counsel and financial disclosure",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by Carter in October 1978 in response to Watergate and the 'Saturday Night Massacre' firing of Special Prosecutor Archibald Cox, the act created court-appointed independent counsels removable only for good cause, required public financial disclosure by senior officials in all three branches, created the Office of Government Ethics, and restricted post-employment lobbying. The Supreme Court upheld the counsel provisions in Morrison v. Olson (1988); Congress let them lapse in 1999, but disclosure rules remain.",
+   "response": "Critics including later Justice Scalia argued an unaccountable prosecutor violated the separation of powers.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Morrison v. Olson",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/morrison-v-olson"
+    },
+    {
+     "name": "National Constitution Center: Morrison v. Olson",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/morrison-v-olson"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wigact",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Inspector General Act of 1978 creates independent agency watchdogs",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by Carter in October 1978, the act created statutory inspectors general in 12 departments and agencies to audit and investigate fraud, waste and abuse, reporting to both agency heads and Congress. IGs are presidentially appointed and confirmed, and the president must give Congress notice and reasons before removing one (30 days under 2008 amendments). Reagan removed all IGs on taking office in 1981, the first test of the law.",
+   "response": "The Justice Department under Carter raised constitutional concerns about IGs reporting directly to Congress.",
+   "sources": [
+    {
+     "name": "Democracy Journal: Firing the inspectors general",
+     "url": "https://democracyjournal.org/magazine/specialissue/firing-the-inspectors-general"
+    },
+    {
+     "name": "Brookings: Watchdogs at large",
+     "url": "https://www.brookings.edu/articles/watchdogs-at-large"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wfisa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Foreign Intelligence Surveillance Act of 1978 requires warrants for domestic national-security wiretaps",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Drawing on Church Committee findings of warrantless surveillance of Americans by the FBI and NSA, Congress passed FISA and Carter signed it in October 1978. It created the Foreign Intelligence Surveillance Court to approve electronic surveillance of foreign powers and their agents inside the United States and made FISA the exclusive means for such wiretaps. The law was later bypassed by the post-9/11 NSA program and expanded in 2008 (Section 702).",
+   "response": "Some officials argued it intruded on the president's inherent foreign-intelligence powers; Carter supported it.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "EBSCO: Wiretapping and the war on terrorism",
+     "url": "https://ebsco.com/research-starters/political-science/wiretapping-war-terrorism"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wlockheed",
+   "area": "watergate",
+   "level": "business",
+   "title": "Lockheed admits paying foreign officials to win aircraft sales",
+   "grade": "g4",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "None",
+   "finding": "Senate (Church subcommittee) and SEC inquiries in 1975–76 found that Lockheed, which had received a $250 million federal loan guarantee in 1971, paid bribes to officials in Japan, the Netherlands, Italy and elsewhere; the company acknowledged making payments abroad. Japan's former Prime Minister Kakuei Tanaka was later convicted and the Dutch Prince Bernhard resigned his posts. No U.S. law then barred bribing foreign officials.",
+   "response": "Lockheed executives said the payments were customary and necessary to compete abroad; chairman Daniel Haughton and president Carl Kotchian resigned in 1976.",
+   "sources": [
+    {
+     "name": "SEC Historical Society: Three illicit payments",
+     "url": "https://sechistorical.org/museum/galleries/wwr/wwr04a-three-illicit.php"
+    },
+    {
+     "name": "EBSCO: Lockheed implicated in bribing foreign officials",
+     "url": "https://www.ebsco.com/research-starters/law/lockheed-implicated-bribing-foreign-officials"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wfcpa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Foreign Corrupt Practices Act of 1977",
+   "grade": "lw",
+   "date": "1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "After SEC and Senate inquiries found hundreds of U.S. companies had made questionable foreign payments, led by Lockheed, Congress passed the FCPA and Carter signed it in December 1977. It was the first law by any country to criminalize bribing foreign officials and added books-and-records and internal-controls rules for public companies. In February 2025 an executive order paused new DOJ FCPA enforcement pending new guidelines.",
+   "response": "Business groups argued it disadvantaged U.S. firms abroad; Congress narrowed some provisions in 1988.",
+   "sources": [
+    {
+     "name": "SEC Historical Society: Three landmark laws",
+     "url": "https://sechistorical.org/museum/galleries/wwr/wwr04c-three-landmark.php"
+    },
+    {
+     "name": "DOJ: 1977 House report on FCPA",
+     "url": "https://www.justice.gov/criminal/fraud/fcpa/history/1977/houseprt-95-640.pdf"
+    },
+    {
+     "name": "Harvard Law corporate governance forum: FCPA pause",
+     "url": "https://corpgov.law.harvard.edu/2025/02/24/takeaways-from-the-pause-on-foreign-corrupt-practices-act-enforcement/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wabscam",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Abscam sting: a senator and six House members convicted of bribery",
+   "grade": "g1",
+   "date": "1978–1982",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "In an FBI sting revealed in February 1980, agents posing as representatives of a fictional Arab sheikh offered cash for official favors. Sen. Harrison Williams (D-NJ) and six House members (five Democrats and Republican Richard Kelly of Florida) were convicted in 1980–81. Rep. Michael Myers was expelled from the House in 1980, the first expulsion since 1861; Williams resigned in 1982 as the Senate prepared to expel him.",
+   "response": "Defendants argued entrapment; appeals courts upheld the convictions while criticizing some FBI tactics.",
+   "sources": [
+    {
+     "name": "Senate.gov: Harrison Williams expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/140HarrisonWilliams_expulsion.htm"
+    },
+    {
+     "name": "UPI (1981): The seven congressmen convicted",
+     "url": "https://www.upi.com/Archives/1981/05/02/The-seven-congressmen-convicted-of-political-corruption-in-the/5589357624000/"
+    },
+    {
+     "name": "ABA Journal: Abscam revealed",
+     "url": "https://www.abajournal.com/magazine/article/feb-2-1980-abscam-bribery-investigation-revealed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wfeca",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Federal Election Campaign Act 1971 and 1974 amendments create the FEC",
+   "grade": "lw",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "FECA, signed by Nixon in February 1972, required disclosure of federal campaign contributions and spending. After Watergate exposed secret corporate cash given to Nixon's reelection committee, Congress amended it in October 1974 (signed by Ford) to cap contributions and spending, create public financing of presidential campaigns, and establish the Federal Election Commission, which began operating in 1975 and ran the first publicly funded presidential election in 1976.",
+   "response": "Ford signed the 1974 amendments while voicing doubts about their constitutionality.",
+   "sources": [
+    {
+     "name": "FEC: Mission and history",
+     "url": "https://www.fec.gov/info/mission.shtml"
+    },
+    {
+     "name": "FEC historical timeline",
+     "url": "https://www.fec.gov/about/fec-historical-timeline/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wkleindienst",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Attorney General Kleindienst pleads guilty to misleading Senate on ITT",
+   "grade": "g1",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "At his 1972 confirmation hearings Richard Kleindienst testified he had faced no White House pressure on the ITT antitrust cases; tapes and records later showed Nixon had ordered the department to drop an appeal. Investigated by the Watergate special prosecutor, he pleaded guilty in May 1974 to a misdemeanor of refusing to answer questions accurately before a Senate committee, the first attorney general convicted of a crime. He received a 30-day suspended sentence and a $100 fine.",
+   "response": "Kleindienst said he had not intended to mislead and that the settlement was decided on the merits.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: ITT Affair",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/itt-affair"
+    },
+    {
+     "name": "Time: The ITT controversy revisited",
+     "url": "https://content.time.com/time/magazine/article/0,9171,907661,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wconnally",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Former Treasury Secretary John Connally acquitted in milk fund bribery case",
+   "grade": "g3",
+   "date": "1974–1975",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Watergate prosecutors indicted John Connally, Nixon's Treasury secretary in 1971, on charges of accepting $10,000 from the Associated Milk Producers' lawyer Jake Jacobsen for urging the 1971 price support increase, plus perjury and conspiracy counts. Jacobsen testified against him. A jury acquitted Connally in April 1975 and the remaining counts were dropped.",
+   "response": "Connally denied taking any money, saying he declined Jacobsen's offer of contributions.",
+   "sources": [
+    {
+     "name": "Time: Big John Connally acquitted",
+     "url": "https://content.time.com/time/magazine/article/0,9171,917370,00.html"
+    },
+    {
+     "name": "Time: Big John indicted",
+     "url": "https://time.com/archive/6842472/investigations-big-john-indicted"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wharlow",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Harlow v. Fitzgerald: presidential aides get only qualified immunity",
+   "grade": "lw",
+   "date": "1982",
+   "year": 1982,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Decided with Nixon v. Fitzgerald on June 24, 1982, Harlow v. Fitzgerald held that senior White House aides Bryce Harlow and Alexander Butterfield did not share the president's absolute immunity from civil damages. Officials are shielded only if their conduct does not violate clearly established law that a reasonable person would have known. The 'qualified immunity' standard it set governs suits against federal and state officials today.",
+   "response": "Critics across the spectrum argue the standard makes it too hard to sue officials who violate rights.",
+   "sources": [
+    {
+     "name": "Wikipedia: Harlow v. Fitzgerald",
+     "url": "https://en.wikipedia.org/wiki/Harlow_v._Fitzgerald"
+    },
+    {
+     "name": "Encyclopedia.com: Nixon v. Fitzgerald and Harlow v. Fitzgerald",
+     "url": "https://www.encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/nixon-v-fitzgerald-457-us-731-1982-harlow-v"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "w25th",
+   "area": "watergate",
+   "level": "congress",
+   "title": "25th Amendment first used: Ford appointed vice president after Agnew resigns",
+   "grade": "lw",
+   "date": "1967–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "The 25th Amendment, ratified in 1967 after Kennedy's assassination, lets the president fill a vice-presidential vacancy with confirmation by both houses. After Agnew resigned, Nixon nominated House Minority Leader Gerald Ford, confirmed in December 1973; Ford became president when Nixon resigned and then appointed Nelson Rockefeller, so for a time neither top officeholder had been elected to their office.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "EBSCO: Spiro T. Agnew resigns",
+     "url": "https://www.ebsco.com/research-starters/history/spiro-t-agnew-resigns-vice-presidency-disgrace"
+    },
+    {
+     "name": "Britannica Kids: Spiro Agnew",
+     "url": "https://kids.britannica.com/students/article/Spiro-Agnew/4048"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wtonkinrepeal",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate repeals the Gulf of Tonkin Resolution",
+   "grade": "ac",
+   "date": "1970–1971",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "After the 1970 invasion of Cambodia, the Senate voted on June 24, 1970 to repeal the Gulf of Tonkin Resolution, and the repeal became law in January 1971. Congress followed with the Cooper-Church restrictions on ground forces in Cambodia and, in 1973, the War Powers Resolution and a cutoff of funding for combat in Indochina.",
+   "response": "The Nixon administration did not oppose repeal, arguing it relied on the president's commander-in-chief power rather than the resolution.",
+   "sources": [
+    {
+     "name": "Miller Center: The Tonkin Gulf Resolution",
+     "url": "https://millercenter.org/the-presidency/educational-resources/tonkin-gulf"
+    },
+    {
+     "name": "Britannica: Gulf of Tonkin Resolution",
+     "url": "https://www.britannica.com/event/Gulf-of-Tonkin-Resolution"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "wcleanwater",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Clean Water Act of 1972 enacted over Nixon's veto",
+   "grade": "ac",
+   "date": "1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Congress passed the Federal Water Pollution Control Act Amendments of 1972, authorizing billions of dollars in grants for municipal sewage treatment and setting national discharge permits, and overrode Nixon's October 1972 veto, which he based on cost. The act, administered by the EPA Nixon had created in 1970, is credited with major reductions in water pollution; Nixon's attempt to withhold its funds was rejected in Train v. City of New York.",
+   "response": "Nixon called the spending 'budget-wrecking' while endorsing the law's goals.",
+   "sources": [
+    {
+     "name": "Taxpayers for Common Sense: Train v. City of New York",
+     "url": "https://www.taxpayer.net/budget-appropriations-tax/train-v-city-of-new-york-a-landmark-case-in-budgetary-authority/"
+    },
+    {
+     "name": "Environmental Law Reporter: Train v. New York",
+     "url": "https://elr.info/litigation/train-v-new-york-city"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
   }
  ],
  "links": [
@@ -8827,6 +9831,398 @@
    "to": "nsocsec",
    "type": "timing_or_shared_actors",
    "why": "Both built the New Deal-era federal benefits system."
+  },
+  {
+   "id": "L280",
+   "from": "wbobbybaker",
+   "to": "wsenethics",
+   "type": "documented_sequence",
+   "why": "The Baker investigation prompted the Senate to create its first ethics committee in 1964."
+  },
+  {
+   "id": "L281",
+   "from": "wsenethics",
+   "to": "wabscam",
+   "type": "documented_sequence",
+   "why": "The Senate ethics committee recommended Harrison Williams's expulsion after his Abscam conviction."
+  },
+  {
+   "id": "L282",
+   "from": "wtonkin",
+   "to": "wtonkinrepeal",
+   "type": "documented_sequence",
+   "why": "Congress repealed the resolution it had passed in 1964 after the war widened into Cambodia."
+  },
+  {
+   "id": "L283",
+   "from": "wtonkin",
+   "to": "wwarpowers",
+   "type": "documented_sequence",
+   "why": "Open-ended war authority under the Tonkin Resolution drove Congress to pass the War Powers Resolution."
+  },
+  {
+   "id": "L284",
+   "from": "wtonkinrepeal",
+   "to": "wwarpowers",
+   "type": "documented_sequence",
+   "why": "The repeal and Cooper-Church limits were the first steps toward the 1973 War Powers Resolution."
+  },
+  {
+   "id": "L285",
+   "from": "wwarpowers",
+   "to": "plibya",
+   "type": "documented_sequence",
+   "why": "Obama kept bombing Libya past the resolution's 60-day limit, arguing it did not amount to hostilities."
+  },
+  {
+   "id": "L286",
+   "from": "wwarpowers",
+   "to": "psoleimani",
+   "type": "documented_sequence",
+   "why": "After the Soleimani strike Congress passed an Iran war-powers resolution under this framework; Trump vetoed it."
+  },
+  {
+   "id": "L287",
+   "from": "wwarpowers",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "Trump's 60-day 'hostilities terminated' notice and the June 2026 war-powers resolution on Iran both operate under the 1973 law."
+  },
+  {
+   "id": "L288",
+   "from": "wwarpowers",
+   "to": "venezuela",
+   "type": "timing_or_shared_actors",
+   "why": "The Venezuela strike and Maduro capture proceeded without the congressional authorization the resolution contemplates."
+  },
+  {
+   "id": "L289",
+   "from": "wwarpowers",
+   "to": "boats",
+   "type": "timing_or_shared_actors",
+   "why": "The boat strikes were carried out without specific congressional authorization, the gap the resolution was meant to police."
+  },
+  {
+   "id": "L290",
+   "from": "wpentagonpapers",
+   "to": "wbreakin",
+   "type": "documented_sequence",
+   "why": "The White House 'Plumbers' unit formed after the leak included Hunt and Liddy, later convicted for the Watergate break-in."
+  },
+  {
+   "id": "L291",
+   "from": "wbreakin",
+   "to": "wwatergateaides",
+   "type": "documented_sequence",
+   "why": "McCord's letter after the burglars' trial exposed the cover-up that led to the aides' convictions."
+  },
+  {
+   "id": "L292",
+   "from": "wwatergateaides",
+   "to": "wusvnixon",
+   "type": "documented_sequence",
+   "why": "The cover-up prosecution subpoenaed the tapes the Supreme Court ordered released."
+  },
+  {
+   "id": "L293",
+   "from": "wusvnixon",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "The tapes released after the ruling showed Nixon's role in the cover-up, and he resigned within 16 days."
+  },
+  {
+   "id": "L294",
+   "from": "wenemies",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "Misuse of the IRS against opponents formed the core of Article II, abuse of power."
+  },
+  {
+   "id": "L295",
+   "from": "wenemies",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee examined political misuse of the IRS along with the intelligence agencies."
+  },
+  {
+   "id": "L296",
+   "from": "wenemies",
+   "to": "pirstaxex",
+   "type": "timing_or_shared_actors",
+   "why": "The 2013 IRS screening controversy revived comparisons with Nixon's attempts to use the IRS against opponents."
+  },
+  {
+   "id": "L297",
+   "from": "wnixonimpeach",
+   "to": "pimpeach1",
+   "type": "documented_sequence",
+   "why": "The 2019 House Judiciary report on Trump's first impeachment relied on the Nixon abuse-of-power article as precedent."
+  },
+  {
+   "id": "L298",
+   "from": "wnixonimpeach",
+   "to": "wnixonpardon",
+   "type": "documented_sequence",
+   "why": "Nixon's resignation ahead of an impeachment vote led directly to Ford's pardon a month later."
+  },
+  {
+   "id": "L299",
+   "from": "wnixonpardon",
+   "to": "pircpardons",
+   "type": "documented_sequence",
+   "why": "Bush's pre-trial pardon of Weinberger relied on the same power to end a prosecution of executive officials."
+  },
+  {
+   "id": "L300",
+   "from": "wnixonpardon",
+   "to": "ppreemptive",
+   "type": "documented_sequence",
+   "why": "Biden's preemptive pardons followed the Nixon precedent of pardoning before any charge."
+  },
+  {
+   "id": "L301",
+   "from": "wnixonpardon",
+   "to": "phunterpardon",
+   "type": "documented_sequence",
+   "why": "Biden's pardon of his son covered a broad span of possible offenses, like Ford's Nixon pardon."
+  },
+  {
+   "id": "L302",
+   "from": "wnixonpardon",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Mass pardons for January 6 defendants are the largest later use of the clemency power Ford used preemptively."
+  },
+  {
+   "id": "L303",
+   "from": "wnixonfitz",
+   "to": "wharlow",
+   "type": "documented_sequence",
+   "why": "The two cases were decided the same day, splitting absolute presidential immunity from aides' qualified immunity."
+  },
+  {
+   "id": "L304",
+   "from": "wnixonfitz",
+   "to": "j6",
+   "type": "timing_or_shared_actors",
+   "why": "Trump v. United States (2024), decided while the January 6 case was pending, extended the immunity reasoning first set out in Fitzgerald to criminal cases."
+  },
+  {
+   "id": "L305",
+   "from": "wtrainnyc",
+   "to": "wica",
+   "type": "timing_or_shared_actors",
+   "why": "Lower-court losses on impoundment and the pending Train case ran alongside passage of the 1974 Act."
+  },
+  {
+   "id": "L306",
+   "from": "wcleanwater",
+   "to": "wtrainnyc",
+   "type": "documented_sequence",
+   "why": "Nixon's refusal to allot the Clean Water Act's sewage grants produced the Train case."
+  },
+  {
+   "id": "L307",
+   "from": "wica",
+   "to": "pukrainehold",
+   "type": "documented_sequence",
+   "why": "GAO found the 2019 Ukraine aid hold violated the Impoundment Control Act."
+  },
+  {
+   "id": "L308",
+   "from": "wica",
+   "to": "impound",
+   "type": "documented_sequence",
+   "why": "GAO found the 2026 pocket rescission and earlier withholdings violated the 1974 Act."
+  },
+  {
+   "id": "L309",
+   "from": "wagnew",
+   "to": "w25th",
+   "type": "documented_sequence",
+   "why": "Agnew's resignation triggered the first use of the 25th Amendment to fill the vice presidency."
+  },
+  {
+   "id": "L310",
+   "from": "w25th",
+   "to": "wnixonpardon",
+   "type": "documented_sequence",
+   "why": "Ford, appointed vice president under the amendment, became president and issued the pardon."
+  },
+  {
+   "id": "L311",
+   "from": "witt",
+   "to": "wkleindienst",
+   "type": "documented_sequence",
+   "why": "Kleindienst's testimony about the ITT settlement at his confirmation hearing was the basis of his guilty plea."
+  },
+  {
+   "id": "L312",
+   "from": "wmilkfund",
+   "to": "wconnally",
+   "type": "documented_sequence",
+   "why": "The milk price decision led to Connally's bribery indictment and acquittal."
+  },
+  {
+   "id": "L313",
+   "from": "wmilkfund",
+   "to": "wfeca",
+   "type": "documented_sequence",
+   "why": "Hidden corporate and dummy-committee money such as the dairy contributions drove the 1974 FECA amendments."
+  },
+  {
+   "id": "L314",
+   "from": "wwatergateaides",
+   "to": "wfeca",
+   "type": "documented_sequence",
+   "why": "Watergate's secret campaign cash led Congress to set contribution limits and create the FEC in 1974."
+  },
+  {
+   "id": "L315",
+   "from": "wfeca",
+   "to": "wbuckley",
+   "type": "documented_sequence",
+   "why": "Buckley v. Valeo ruled on the 1974 amendments, striking spending limits and the FEC's structure."
+  },
+  {
+   "id": "L316",
+   "from": "wcointelpro",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee's Book III documented COINTELPRO and found it unconstitutional."
+  },
+  {
+   "id": "L317",
+   "from": "wmkultra",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee first reported the CIA drug-testing programs, leading to the 1977 MKUltra hearing."
+  },
+  {
+   "id": "L318",
+   "from": "wassassplots",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The committee's interim report detailed the CIA plots against foreign leaders."
+  },
+  {
+   "id": "L319",
+   "from": "wchurch",
+   "to": "wssci",
+   "type": "documented_sequence",
+   "why": "The committee's recommendations led to S.Res. 400 creating the permanent Senate Intelligence Committee."
+  },
+  {
+   "id": "L320",
+   "from": "wpike",
+   "to": "wssci",
+   "type": "documented_sequence",
+   "why": "The Pike investigation led the House to create its permanent intelligence committee in 1977."
+  },
+  {
+   "id": "L321",
+   "from": "wchurch",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "FISA and its warrant court implemented Church Committee recommendations on domestic surveillance."
+  },
+  {
+   "id": "L322",
+   "from": "wfisa",
+   "to": "pnsawiretap",
+   "type": "documented_sequence",
+   "why": "The post-9/11 NSA program bypassed FISA's warrant requirement and was later folded into FISA in 2008."
+  },
+  {
+   "id": "L323",
+   "from": "wchurch",
+   "to": "wlockheed",
+   "type": "documented_sequence",
+   "why": "Church's foreign-relations subcommittee held the 1975–76 hearings exposing Lockheed's foreign payments."
+  },
+  {
+   "id": "L324",
+   "from": "wlockheed",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Lockheed's admitted payments were the leading case behind the 1977 ban on foreign bribery."
+  },
+  {
+   "id": "L325",
+   "from": "wwatergateaides",
+   "to": "weiga",
+   "type": "documented_sequence",
+   "why": "The Watergate prosecutions and Cox's firing led Congress to create court-appointed independent counsels."
+  },
+  {
+   "id": "L326",
+   "from": "weiga",
+   "to": "pmorrison",
+   "type": "documented_sequence",
+   "why": "Morrison v. Olson upheld the act's independent counsel provisions in 1988."
+  },
+  {
+   "id": "L327",
+   "from": "weiga",
+   "to": "pwhitewater",
+   "type": "documented_sequence",
+   "why": "The Whitewater inquiry was run by an independent counsel appointed under the 1978 act."
+  },
+  {
+   "id": "L328",
+   "from": "weiga",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "Lawrence Walsh investigated Iran-Contra as an independent counsel under the act."
+  },
+  {
+   "id": "L329",
+   "from": "wigact",
+   "to": "preaganigs",
+   "type": "documented_sequence",
+   "why": "Reagan's 1981 removal of all inspectors general was the first major test of the 1978 act."
+  },
+  {
+   "id": "L330",
+   "from": "wigact",
+   "to": "pigfire2020",
+   "type": "documented_sequence",
+   "why": "Trump's 2020 IG removals were made under the act's notice-to-Congress requirement."
+  },
+  {
+   "id": "L331",
+   "from": "wigact",
+   "to": "igs",
+   "type": "documented_sequence",
+   "why": "Judge Reyes ruled the 2025 firings of about 17 inspectors general unlawful for lacking the notice the act requires."
+  },
+  {
+   "id": "L332",
+   "from": "wbuckley",
+   "to": "pjohnnychung",
+   "type": "timing_or_shared_actors",
+   "why": "The 1996 fundraising scandal exploited soft-money gaps left in the post-Buckley FECA framework."
+  },
+  {
+   "id": "L333",
+   "from": "wpentagonpapers",
+   "to": "wenemies",
+   "type": "documented_sequence",
+   "why": "After the leak, Nixon aides formed the Plumbers and targeted perceived enemies, conduct later cited in Article II."
+  },
+  {
+   "id": "L334",
+   "from": "wtonkin",
+   "to": "psoleimani",
+   "type": "timing_or_shared_actors",
+   "why": "Both raised whether presidents can use force without specific congressional authorization; the 2020 response used the War Powers process built after Tonkin."
+  },
+  {
+   "id": "L335",
+   "from": "wtuskegee",
+   "to": "wmkultra",
+   "type": "timing_or_shared_actors",
+   "why": "Both federal programs experimented on people without informed consent and were exposed in the 1970s."
   }
  ],
  "threads": [

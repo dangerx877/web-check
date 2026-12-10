@@ -548,6 +548,432 @@
      "url": "https://www.factcheck.org/2023/03/what-to-know-about-trump-era-bank-deregulation-and-bank-failures/"
     }
    ]
+  },
+  {
+   "id": "bsecact",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Securities Act 1933 and Exchange Act 1934 create federal securities regulation and the SEC",
+   "grade": "lw",
+   "date": "1933–1934",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Out of the Pecora hearings, Congress passed the Securities Act of 1933, requiring registration and disclosure for new securities, and the Securities Exchange Act of 1934, which created the Securities and Exchange Commission to police markets. These laws underpin later enforcement such as the Enron, WorldCom and Countrywide cases.",
+   "response": "Wall Street warned the disclosure rules would choke capital raising.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/pecora.htm"
+    },
+    {
+     "name": "Wikipedia: Pecora Commission",
+     "url": "https://en.wikipedia.org/wiki/Pecora_Commission"
+    }
+   ]
+  },
+  {
+   "id": "bnorris",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Norris–La Guardia Act curbs federal strike injunctions",
+   "grade": "lw",
+   "date": "1932",
+   "year": 1932,
+   "president": "Herbert Hoover",
+   "party": "Both",
+   "finding": "Federal courts had used the injunction approved in In re Debs (1895) as the model for stopping strikes for decades. The Norris–La Guardia Act of 1932, signed by Hoover, barred federal courts from issuing injunctions in most nonviolent labor disputes, reversing that practice.",
+   "response": "Employers' groups opposed the limits.",
+   "sources": [
+    {
+     "name": "Wikipedia: In re Debs",
+     "url": "https://en.wikipedia.org/wiki/In_re_Debs"
+    },
+    {
+     "name": "Britannica: Pullman Strike – the injunction",
+     "url": "https://www.britannica.com:443/event/Pullman-Strike/The-injunction"
+    }
+   ]
+  },
+  {
+   "id": "bfca1863",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "False Claims Act ('Lincoln Law') against war-contractor fraud",
+   "grade": "lw",
+   "date": "1863",
+   "year": 1863,
+   "president": "Abraham Lincoln",
+   "party": "Both",
+   "finding": "Responding to Union Army suppliers who sold defective goods and billed for phantom deliveries, Congress passed the False Claims Act in 1863, letting the government recover damages from contractors who defrauded it and letting private whistleblowers sue on its behalf (qui tam). It remains the government's main civil tool against contractor and health-care fraud.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/justice-department-celebrates-25th-anniversary-false-claims-act-amendments-1986"
+    },
+    {
+     "name": "Justice Department: False Claims Act",
+     "url": "https://justice.gov/civil/false-claims-act"
+    }
+   ]
+  },
+  {
+   "id": "bfca1986",
+   "area": "modern",
+   "level": "congress",
+   "title": "1986 False Claims Act amendments revive whistleblower suits",
+   "grade": "ac",
+   "date": "1986–2023",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "Amid defense-procurement scandals, Sen. Charles Grassley (R) and Rep. Howard Berman (D) led 1986 amendments raising damages to triple and strengthening whistleblower incentives. DOJ credits the changes with an unprecedented rise in cases: recoveries exceeded $62 billion from 1986 through FY2019, and FY2023 settlements and judgments exceeded $2.68 billion with 712 qui tam suits filed.",
+   "response": "Industry groups argue qui tam suits impose costly litigation; DOJ calls the law its most important fraud tool.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/justice-department-celebrates-25th-anniversary-false-claims-act-amendments-1986"
+    },
+    {
+     "name": "Justice Department FY2023",
+     "url": "https://justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-268-billion-fiscal-year-2023"
+    },
+    {
+     "name": "Justice Department FY2019",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-recovers-over-3-billion-false-claims-act-cases-fiscal-year-2019"
+    }
+   ]
+  },
+  {
+   "id": "bnye",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Nye Committee investigates 'merchants of death' munitions industry",
+   "grade": "g4",
+   "date": "1934–1936",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Sen. Gerald Nye (R-ND) chaired the Special Committee on Investigation of the Munitions Industry from April 1934 to February 1936, holding 93 hearings with more than 200 witnesses including the du Ponts and J.P. Morgan Jr. It documented large World War I arms and banking profits but found little support for the theory that industry conspired to draw the U.S. into the war. It failed to nationalize the arms industry but inspired the Neutrality Acts of 1935–37.",
+   "response": "Executives denied influencing the decision to enter the war; the committee lost funding after Nye criticized Woodrow Wilson.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/merchants-of-death.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nye_Committee"
+    }
+   ]
+  },
+  {
+   "id": "bwwii",
+   "area": "newdeal",
+   "level": "business",
+   "title": "World War II production concentrates contracts in large corporations",
+   "grade": "dt",
+   "date": "1940–1945",
+   "year": 1942,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "The War Production Board allocated materials and converted civilian industry to war output, and government-financed plants built ships, aircraft and tanks at unprecedented scale. A February 1942 Senate Small Business Committee report found 56 corporations held over 75% of war contracts; historians report the top ten received about a third. Critics said WPB chair Donald Nelson favored big corporations.",
+   "response": "Officials argued only large firms could deliver mass production quickly.",
+   "sources": [
+    {
+     "name": "EBSCO: War Production Board",
+     "url": "https://www.ebsco.com/research-starters/military-history-and-science/war-production-board"
+    },
+    {
+     "name": "GovInfo: War Production in 1942",
+     "url": "https://www.govinfo.gov/content/pkg/GOVPUB-P32_4800-088b03a699be3f11c42acab056dd6662/html/GOVPUB-P32_4800-088b03a699be3f11c42acab056dd6662.htm"
+    },
+    {
+     "name": "Henretta, America's History",
+     "url": "https://digfir-published.macmillanusa.com/henretta8e/henretta8e_ch24_9.html"
+    }
+   ]
+  },
+  {
+   "id": "btruman",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Truman Committee polices wartime defense contractors",
+   "grade": "ac",
+   "date": "1941–1948",
+   "year": 1941,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Sen. Harry Truman (D-MO) created the Special Committee to Investigate the National Defense Program in 1941 to investigate waste and fraud in camp construction and war contracting. The Senate credits it with saving millions by reducing contractor waste and corruption; Truman estimated $15 billion. It made Truman a national figure, and in 1948 it became the permanent Senate Permanent Subcommittee on Investigations.",
+   "response": "Some contractors and military officials resented the scrutiny; the committee was praised across parties.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/truman.htm"
+    },
+    {
+     "name": "Senate.gov image caption",
+     "url": "https://www.senate.gov/artandhistory/history/common/image/truman_committee.htm"
+    },
+    {
+     "name": "HistoryNet",
+     "url": "https://historynet.com/when-everybody-loved-congress-2/"
+    }
+   ]
+  },
+  {
+   "id": "bmic",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Eisenhower warns of the 'military-industrial complex'",
+   "grade": "dt",
+   "date": "January 17, 1961",
+   "year": 1961,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In his televised farewell address, Eisenhower, a former five-star general, warned that 'in the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.' The phrase became the standard frame for later defense-contracting scandals.",
+   "response": "Historians still debate what Eisenhower intended and who coined the phrase (speechwriters Malcolm Moos and Ralph Williams drafted it).",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address"
+    },
+    {
+     "name": "Eisenhower Library",
+     "url": "https://www.eisenhowerlibrary.gov/research/online-documents/farewell-address"
+    }
+   ]
+  },
+  {
+   "id": "blockloan",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Lockheed bailout: Emergency Loan Guarantee Act passes Senate 49–48",
+   "grade": "lw",
+   "date": "1971–1977",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "After military cost overruns and Rolls-Royce's collapse left Lockheed unable to borrow, Congress passed a $250 million loan-guarantee law with Nixon's backing; the Senate vote on August 2, 1971 was 49–48. Lockheed was the only applicant, and the program backstopped up to $245 million in loans until 1977, when they were repaid. Lockheed's foreign-bribery scandal surfaced in 1975–76 while the guarantee was outstanding.",
+   "response": "Nixon called the vote 'in the public interest' to save jobs; opponents such as Sen. William Proxmire called it corporate welfare.",
+   "sources": [
+    {
+     "name": "American Presidency Project",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-about-senate-approval-the-emergency-loan-guarantee-act"
+    },
+    {
+     "name": "Voteview roll call",
+     "url": "https://voteview.com/rollcall/RS0920164"
+    },
+    {
+     "name": "GAO",
+     "url": "https://www.gao.gov/products/PSAD-78-66"
+    }
+   ]
+  },
+  {
+   "id": "bchrysler",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Chrysler Loan Guarantee Act; loans repaid early",
+   "grade": "ac",
+   "date": "1979–1983",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Carter signed the Chrysler Corporation Loan Guarantee Act on January 7, 1980, authorizing up to $1.5 billion in federal guarantees conditioned on concessions from lenders, unions and suppliers. Chrysler borrowed $1.2 billion and repaid the guaranteed loans ahead of schedule, so the government incurred no budgetary cost and gained from stock warrants. It became the model cited for the 2008–09 auto rescue.",
+   "response": "Opponents argued it rewarded mismanagement; supporters pointed to saved jobs.",
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/files/20081208_R40005_fad8b5bab1cfc0e2e0101170063aea3e4c8b10b0.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2008/11/12/96922222/examining-chryslers-1979-rescue"
+    }
+   ]
+  },
+  {
+   "id": "billwind",
+   "area": "modern",
+   "level": "executive",
+   "title": "Operation Ill Wind: Pentagon officials convicted of selling contract information",
+   "grade": "g1",
+   "date": "1986–1990s",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "None",
+   "finding": "An FBI and Naval Investigative Service probe, made public June 14, 1988, found consultants bribing Pentagon officials for inside bid information. Former Assistant Navy Secretary Melvyn Paisley pleaded guilty to bribery and served four years; Deputy Assistant Navy Secretary James Gaines and Deputy Assistant Air Force Secretary Victor Cohen were also convicted, among more than 50 convictions. The FBI calls it the largest defense procurement fraud investigation in U.S. history.",
+   "response": "The Pentagon said the cases reflected individual corruption; Congress responded with the 1988 Procurement Integrity Act.",
+   "sources": [
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/history/famous-cases/operation-illwind"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Ill_Wind"
+    }
+   ]
+  },
+  {
+   "id": "bunisys",
+   "area": "modern",
+   "level": "business",
+   "title": "Unisys pleads guilty in Ill Wind and pays up to $190M",
+   "grade": "g1",
+   "date": "1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "finding": "In September 1991 Unisys pleaded guilty to eight counts including conspiracy to defraud the U.S., bribery and filing false statements, and agreed to pay up to $190 million. It was the sixth corporation convicted in Ill Wind, bringing fines and penalties to $225 million; Teledyne and others were also implicated. Unisys's defense unit had also made illegal campaign contributions.",
+   "response": "Unisys said the conduct involved former employees of Sperry, which it had acquired.",
+   "sources": [
+    {
+     "name": "Seattle Times",
+     "url": "https://archive.seattletimes.com/archive/19910906/1303956/unisys-corp-pleads-guilty-to-fraud"
+    },
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/history/famous-cases/operation-illwind"
+    }
+   ]
+  },
+  {
+   "id": "bprocint",
+   "area": "modern",
+   "level": "congress",
+   "title": "Procurement Integrity Act of 1988",
+   "grade": "lw",
+   "date": "1988",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "Prompted by Operation Ill Wind, Congress passed the Procurement Integrity Act, barring disclosure of contractor bid and source-selection information and restricting procurement officials' job talks with bidders. Its employment-negotiation rules were the basis for the 2004 case against Air Force official Darleen Druyun and Boeing's Michael Sears.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia: Operation Ill Wind",
+     "url": "https://en.wikipedia.org/wiki/Operation_Ill_Wind"
+    }
+   ]
+  },
+  {
+   "id": "bdruyun",
+   "area": "recent",
+   "level": "executive",
+   "title": "Air Force acquisition chief Darleen Druyun convicted in Boeing job deal",
+   "grade": "g1",
+   "date": "2002–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Darleen Druyun, the Air Force's principal deputy assistant secretary for acquisition, negotiated a job with Boeing while overseeing its proposed $20+ billion KC-767 tanker lease, and admitted she had favored Boeing in contracts. She pleaded guilty to conspiracy and was sentenced on October 1, 2004 to nine months in federal prison. The Pentagon canceled the tanker deal.",
+   "response": "Druyun said she had been influenced by her daughter's and her own employment at Boeing.",
+   "sources": [
+    {
+     "name": "U.S. Air Force",
+     "url": "https://www.af.mil/News/Article-Display/Article/135899/former-air-force-official-gets-nine-months-in-prison"
+    },
+    {
+     "name": "Tufts: Boeing Tanker Case",
+     "url": "https://sites.tufts.edu/corruptarmsdeals/?p=202"
+    }
+   ]
+  },
+  {
+   "id": "bsears",
+   "area": "recent",
+   "level": "business",
+   "title": "Boeing CFO Michael Sears jailed; Boeing pays $615M",
+   "grade": "g1",
+   "date": "2003–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Boeing CFO Michael Sears pleaded guilty to aiding and abetting Druyun's illegal employment negotiations and was sentenced on February 18, 2005 to four months in prison; CEO Phil Condit resigned in 2003. In June 2006 Boeing paid $615 million — a $565 million civil settlement and a $50 million criminal penalty under a non-prosecution agreement — to resolve the tanker matter and its misuse of Lockheed Martin rocket-bid documents.",
+   "response": "Boeing accepted responsibility and said it had strengthened its ethics program.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archive/opa/pr/2006/June/06_civ_412.html"
+    },
+    {
+     "name": "Defense Department (Sears sentencing)",
+     "url": "https://media.defense.gov/2005/Feb/18/2001711086/-1/-1/1/SearsSent021805.pdf"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna6993477"
+    }
+   ]
+  },
+  {
+   "id": "bpartd",
+   "area": "recent",
+   "level": "congress",
+   "title": "Medicare Part D bars government from negotiating drug prices",
+   "grade": "lw",
+   "date": "2003–2022",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Medicare Prescription Drug, Improvement, and Modernization Act of 2003 created the Part D drug benefit delivered by private plans and included a 'noninterference' clause barring the HHS secretary from interfering in price negotiations or setting prices. Critics called it a drug-industry giveaway; the clause stood until the 2022 Inflation Reduction Act allowed Medicare to negotiate some prices.",
+   "response": "Sen. Chuck Grassley and Senate Republicans argued the clause protected competition and first appeared in Democratic bills (S. 2342 in 2000).",
+   "sources": [
+    {
+     "name": "Senate Republican Policy Committee",
+     "url": "https://www.rpc.senate.gov/policy-papers/medicare-part-d-the-noninterference-clause"
+    },
+    {
+     "name": "Harvard Kennedy School",
+     "url": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/inflation-reduction-act-recasting-medicare-prescription-drug"
+    }
+   ]
+  },
+  {
+   "id": "btauzin",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Billy Tauzin writes Medicare drug law, then leads PhRMA",
+   "grade": "g4",
+   "date": "2003–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Rep. Billy Tauzin (R-LA), chairman of the House Energy and Commerce Committee and a chief architect of the 2003 Medicare drug law, left Congress and in 2004 became president of the drug-industry lobby PhRMA at a reported salary of about $2 million a year. Critics said he may have negotiated the job while shaping the legislation; no ethics finding was made.",
+   "response": "Tauzin denied any connection between the law and the job.",
+   "sources": [
+    {
+     "name": "Wikipedia: Medicare Modernization Act",
+     "url": "https://en.wikipedia.com/wiki/Medicare_modernization_act"
+    }
+   ]
+  },
+  {
+   "id": "bpfizer",
+   "area": "recent",
+   "level": "business",
+   "title": "Pfizer pays $2.3B, subsidiary pleads guilty over Bextra marketing",
+   "grade": "g1",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "In September 2009 Pfizer agreed to pay $2.3 billion, then the largest health-care fraud settlement in DOJ history. Subsidiary Pharmacia & Upjohn pleaded guilty to a felony misbranding of the painkiller Bextra and paid a $1.195 billion fine plus $105 million forfeiture; Pfizer paid $1 billion more under the False Claims Act over off-label promotion and kickbacks for Bextra, Geodon, Zyvox and Lyrica.",
+   "response": "Pfizer said it regretted the conduct and had strengthened compliance.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/2009/September/09-civ-900.html"
+    },
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/news/stories/2009/september/pfizer_settlement_090209"
+    }
+   ]
   }
  ],
  "links": []

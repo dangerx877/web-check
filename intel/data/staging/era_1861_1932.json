@@ -351,7 +351,7 @@
    "year": 1876,
    "president": "Ulysses S. Grant",
    "party": "Republican",
-   "finding": "Babcock, Grant's White House secretary, was indicted in the Whiskey Ring. Grant gave a deposition on his behalf, the only time a sitting president testified for a criminal defendant in that era, and Babcock was acquitted in February 1876. Grant then removed him from the White House.",
+   "finding": "Babcock, Grant's White House secretary, was indicted in the Whiskey Ring. Grant gave a deposition on his behalf, and Babcock was acquitted in February 1876. Grant then removed him from the White House.",
    "response": "Grant said he believed Babcock innocent.",
    "sources": [
     {
@@ -416,7 +416,7 @@
    "year": 1869,
    "president": "Ulysses S. Grant",
    "party": "None",
-   "finding": "Jay Gould and James Fisk bought gold and used Abel Corbin, Grant's brother-in-law, to press Grant not to sell Treasury gold. When Grant ordered a $4 million sale, gold collapsed from about $163 to $133 and the market panicked. Gould sold early; no one was convicted. A House inquiry did not find Grant complicit.",
+   "finding": "Jay Gould and James Fisk bought gold and used Abel Corbin, Grant's brother-in-law, to press Grant not to sell Treasury gold. When Grant ordered a $4 million sale, gold collapsed from about $163 to $133 and the market panicked. Gould sold early; no one was convicted, and no source shows Grant was complicit.",
    "response": "Grant ordered the gold sale that broke the corner.",
    "sources": [
     {
@@ -441,7 +441,7 @@
    "president": "Ulysses S. Grant",
    "party": "Democratic",
    "finding": "William M. Tweed's Tammany Hall ring stole tens of millions from New York City through padded contracts. After New York Times exposés and Thomas Nast cartoons, Tweed's first trial hung; in November 1873 he was convicted on more than 200 counts and sentenced to 12 years. He escaped to Spain, was returned, and died in jail in 1878.",
-   "response": "Tweed reportedly said of Nast's cartoons: 'my constituents can't read, but they can see pictures.'",
+   "response": "None found.",
    "sources": [
     {
      "name": "Britannica",
@@ -921,7 +921,612 @@
      "url": "https://www.ebsco.com/research-starters/history/us-senate-investigates-veterans-bureau-chief-fraud"
     }
    ]
+  },
+  {
+   "id": "gohiogang",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Ohio Gang: AG Harry Daugherty tried twice, hung juries; Alien Property Custodian Thomas Miller convicted",
+   "grade": "g3",
+   "date": "1921–1927",
+   "year": 1927,
+   "president": "Warren G. Harding",
+   "party": "Republican",
+   "finding": "Daugherty's aide Jess Smith, suspected of selling liquor permits and favors, died by suicide in 1923. Daugherty and Alien Property Custodian Thomas Miller were charged with conspiring to take part of a $441,000 fee for releasing seized American Metal Co. assets. In 1927 Miller was convicted; juries could not agree on Daugherty, and his indictment was dropped. Coolidge forced Daugherty out in 1924 after he refused Senate requests for records.",
+   "response": "Daugherty denied wrongdoing and declined to testify, citing confidential matters involving Harding.",
+   "sources": [
+    {
+     "name": "Wikipedia (Harry M. Daugherty)",
+     "url": "https://en.Wikipedia.com/wiki/Harry_Daugherty"
+    },
+    {
+     "name": "TIME archive",
+     "url": "https://time.com/archive/6818156/corruption-trial/"
+    },
+    {
+     "name": "Evening Post via Papers Past (1927)",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/EP19270305.2.59"
+    }
+   ]
+  },
+  {
+   "id": "gmcgrain",
+   "area": "gilded",
+   "level": "courts",
+   "title": "McGrain v. Daugherty upholds Congress's power to compel testimony",
+   "grade": "lw",
+   "date": "January 17, 1927",
+   "year": 1927,
+   "president": "Calvin Coolidge",
+   "party": "Both",
+   "finding": "Mally Daugherty, brother of the former attorney general, refused a Senate subpoena in the Justice Department investigation and was arrested by the Senate's deputy sergeant at arms. The Supreme Court (273 U.S. 135) held that the power to investigate and compel testimony is an essential auxiliary of the legislative function. It is the foundation for modern congressional subpoenas.",
+   "response": "Critics note the case concerned a private witness, not an executive-branch official.",
+   "sources": [
+    {
+     "name": "Justia (273 U.S. 135)",
+     "url": "https://supreme.justia.com/cases/federal/us/273/135/case.html"
+    },
+    {
+     "name": "Cornell LII (Constitution Annotated)",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-18/postbellum-and-pre-war-congressional-investigation-and-oversight-doctrine-1865-1940"
+    }
+   ]
+  },
+  {
+   "id": "gfcpa1925",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Corrupt Practices Act of 1925",
+   "grade": "lw",
+   "date": "1925",
+   "year": 1925,
+   "president": "Calvin Coolidge",
+   "party": "Both",
+   "finding": "Prompted by Teapot Dome and the Newberry ruling, the act required quarterly reports and disclosure of contributions over $100 and restated the corporate contribution ban. It had no enforcement agency or meaningful penalties and was widely evaded. It remained the main federal campaign finance law until 1971.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "EBSCO",
+     "url": "https://www.ebsco.com/research-starters/history/corrupt-practices-act-1925"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Federal_Corrupt_Practices_Act"
+    }
+   ]
+  },
+  {
+   "id": "gmyers",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Myers v. United States: president may fire executive officers without Senate consent",
+   "grade": "lw",
+   "date": "October 25, 1926",
+   "year": 1926,
+   "president": "Calvin Coolidge",
+   "party": "Both",
+   "finding": "Wilson removed Portland postmaster Frank Myers without the Senate consent an 1876 law required. In a 6–3 opinion by Chief Justice (and former president) Taft, the Court held the removal power belongs to the president alone. Humphrey's Executor (1935) limited it for independent agencies; Seila Law (2020) read Myers broadly again.",
+   "response": "Justices Holmes, McReynolds and Brandeis dissented.",
+   "sources": [
+    {
+     "name": "Cornell LII",
+     "url": "https://law.cornell.edu/supremecourt/text/272/52"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/Myers-v-United-States"
+    }
+   ]
+  },
+  {
+   "id": "gbonus",
+   "area": "gilded",
+   "level": "president",
+   "title": "Hoover orders Army to clear the Bonus Army; MacArthur exceeds orders",
+   "grade": "dt",
+   "date": "July 28, 1932",
+   "year": 1932,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "About 15,000–20,000 World War I veterans camped in Washington seeking early payment of bonuses due in 1945. After a police clash, Hoover ordered the Army to clear federal property. Troops under Gen. Douglas MacArthur used cavalry, tanks and tear gas and burned the Anacostia camp, crossing the river despite Hoover's order to halt. Two veterans had been killed by police earlier that day.",
+   "response": "Hoover said the marchers included criminals and communists; Eisenhower, MacArthur's aide, advised against MacArthur leading the action.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/the-1932-bonus-army.htm"
+    },
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/62836"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/history/marching-on-history-75797769/"
+    }
+   ]
+  },
+  {
+   "id": "ghomestead",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Homestead Act of 1862",
+   "grade": "ac",
+   "date": "May 20, 1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "The act offered 160 acres of surveyed public land to any adult head of family who lived on and worked it for five years and paid a small fee. About 80 million of the 500 million acres the Land Office dispersed by 1904 went to homesteaders. Its land came largely from territory taken from Native nations.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/homestead-act"
+    },
+    {
+     "name": "National Archives (Center for Legislative Archives)",
+     "url": "https://www.archives.gov/legislative/features/homestead-act"
+    }
+   ]
+  },
+  {
+   "id": "gpurefood",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Pure Food and Drug Act and Meat Inspection Act of 1906",
+   "grade": "ac",
+   "date": "June 30, 1906",
+   "year": 1906,
+   "president": "Theodore Roosevelt",
+   "party": "Both",
+   "finding": "After nearly 100 failed bills since 1879 and the outcry over Upton Sinclair's The Jungle, Roosevelt pushed through both laws. The Food and Drugs Act banned adulterated and misbranded food and drugs in interstate commerce, enforced by Harvey Wiley's Bureau of Chemistry, the forerunner of the FDA.",
+   "response": "Meatpackers and patent-medicine makers had opposed regulation.",
+   "sources": [
+    {
+     "name": "FDA",
+     "url": "https://www.fda.gov/about-fda/changes-science-law-and-regulatory-authorities/part-i-1906-food-and-drugs-act-and-its-enforcement"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Pure-Food-and-Drug-Act"
+    }
+   ]
+  },
+  {
+   "id": "gyellowstone",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Yellowstone becomes the first national park",
+   "grade": "ac",
+   "date": "March 1, 1872",
+   "year": 1872,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "Grant signed the Yellowstone National Park Protection Act setting the land aside 'for the benefit and enjoyment of the people' and withdrawing it from sale. Congress gave it no funding at first, and park officials later kept Native peoples from using it.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/000/president-grant-and-the-yellowstone-national-park-protection-act.htm"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park"
+    }
+   ]
+  },
+  {
+   "id": "gantiquities",
+   "area": "gilded",
+   "level": "president",
+   "title": "Antiquities Act of 1906 and Roosevelt's national monuments",
+   "grade": "ac",
+   "date": "June 8, 1906",
+   "year": 1906,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Prompted by looting of Southwestern archaeological sites, the act let presidents proclaim national monuments on federal land. Roosevelt began with Devils Tower in September 1906 and proclaimed 18 monuments, including the Grand Canyon. Presidents of both parties have used it since.",
+   "response": "Western critics called the Grand Canyon designation an overreach; courts upheld it.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/subjects/archeology/antiquities-act.htm"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2008/05/23/90631198/the-highs-and-lows-of-the-antiquities-act"
+    }
+   ]
+  },
+  {
+   "id": "gnpsact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "National Park Service Organic Act of 1916",
+   "grade": "ac",
+   "date": "August 25, 1916",
+   "year": 1916,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Wilson signed the act creating the National Park Service to conserve scenery, natural and historic objects and wildlife 'unimpaired for the enjoyment of future generations.' It unified management of the parks and monuments.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/yell/learn/management/national-park-service-organic-act-1916.htm"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/National-Park-Service"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "gmerryman",
+   "to": "ghabeasact",
+   "type": "s",
+   "why": "Taney's ruling that only Congress may suspend the writ led Congress to authorize suspension by statute in 1863."
+  },
+  {
+   "from": "gmerryman",
+   "to": "gmilligan",
+   "type": "s",
+   "why": "Milligan resolved the wartime detention questions Merryman raised, limiting military jurisdiction over civilians."
+  },
+  {
+   "from": "gmilligan",
+   "to": "guard",
+   "type": "s",
+   "why": "Milligan's limit on military power over civilians where courts are open is part of the legal backdrop to challenges to 2025 Guard deployments."
+  },
+  {
+   "from": "gmilligan",
+   "to": "aea",
+   "type": "t",
+   "why": "Both concern wartime-style executive detention of people without ordinary civilian process."
+  },
+  {
+   "from": "gwarprofit",
+   "to": "gfca1863",
+   "type": "s",
+   "why": "Documented Union contractor fraud prompted Congress to pass the False Claims Act."
+  },
+  {
+   "from": "gfca1863",
+   "to": "contractors",
+   "type": "t",
+   "why": "The False Claims Act is the main civil tool for recovering fraud by government contractors, including private detention operators."
+  },
+  {
+   "from": "gfca1863",
+   "to": "restitution",
+   "type": "t",
+   "why": "Both concern government recovery of money from fraud against the public."
+  },
+  {
+   "from": "g14th",
+   "to": "gwongkimark",
+   "type": "s",
+   "why": "Wong Kim Ark interpreted the 14th Amendment's citizenship clause."
+  },
+  {
+   "from": "gwongkimark",
+   "to": "birthright",
+   "type": "s",
+   "why": "Courts blocking the 2025 birthright citizenship order relied on Wong Kim Ark."
+  },
+  {
+   "from": "g14th",
+   "to": "birthright",
+   "type": "s",
+   "why": "The 2025 order was struck down as contrary to the 14th Amendment's citizenship clause."
+  },
+  {
+   "from": "g14th",
+   "to": "j6",
+   "type": "t",
+   "why": "Section 3 of the 14th Amendment (insurrection disqualification) was litigated over Trump after January 6."
+  },
+  {
+   "from": "g15th",
+   "to": "elections",
+   "type": "s",
+   "why": "The 15th Amendment's voting protections are part of the federal framework invoked against 2025 elections orders."
+  },
+  {
+   "from": "g13th",
+   "to": "g14th",
+   "type": "s",
+   "why": "The 13th Amendment ended slavery; the 14th then defined citizenship for the freed population."
+  },
+  {
+   "from": "g14th",
+   "to": "g15th",
+   "type": "s",
+   "why": "The 15th Amendment extended Reconstruction protections to voting."
+  },
+  {
+   "from": "gcomp1877",
+   "to": "gposse",
+   "type": "s",
+   "why": "After troops were withdrawn under the 1877 settlement, Southern Democrats passed Posse Comitatus to bar Army use in law enforcement."
+  },
+  {
+   "from": "gcomp1877",
+   "to": "geca1887",
+   "type": "s",
+   "why": "The 1876–77 deadlock over competing electors led Congress to pass the Electoral Count Act."
+  },
+  {
+   "from": "geca1887",
+   "to": "j6",
+   "type": "s",
+   "why": "The Electoral Count Act governed the January 6, 2021 count that the federal case concerned."
+  },
+  {
+   "from": "geca1887",
+   "to": "stolen",
+   "type": "s",
+   "why": "Efforts to overturn 2020 relied on objections and fake slates under the Electoral Count Act's procedures."
+  },
+  {
+   "from": "geca1887",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Fake-elector schemes pardoned in 2025 were built around the Act's elector-certificate process."
+  },
+  {
+   "from": "gposse",
+   "to": "guard",
+   "type": "s",
+   "why": "Rulings that 2025 Guard deployments were unlawful turned on the Posse Comitatus Act."
+  },
+  {
+   "from": "gpullman",
+   "to": "guard",
+   "type": "s",
+   "why": "Cleveland's deployment over a governor's objection is the leading historical precedent cited in disputes over federalizing troops against state wishes."
+  },
+  {
+   "from": "gpullman",
+   "to": "gposse",
+   "type": "t",
+   "why": "Cleveland used troops under statutory exceptions to the 1878 act to protect the mail and interstate commerce."
+  },
+  {
+   "from": "gajimpeach",
+   "to": "gmyers",
+   "type": "s",
+   "why": "Johnson's dispute over firing Stanton under the Tenure of Office Act was effectively vindicated by Myers' reading of removal power."
+  },
+  {
+   "from": "gmyers",
+   "to": "cook",
+   "type": "s",
+   "why": "The Fed governor firing dispute turns on how far Myers' removal power reaches independent agencies."
+  },
+  {
+   "from": "gmyers",
+   "to": "igs",
+   "type": "s",
+   "why": "Firing inspectors general rests on the presidential removal power Myers recognized."
+  },
+  {
+   "from": "gmyers",
+   "to": "bls",
+   "type": "t",
+   "why": "The BLS commissioner firing relies on the at-will removal power traced to Myers."
+  },
+  {
+   "from": "gfedres",
+   "to": "cook",
+   "type": "s",
+   "why": "The Federal Reserve Act's fixed terms and for-cause protection are at issue in the Cook firing."
+  },
+  {
+   "from": "gcreditmob",
+   "to": "gwhiskey",
+   "type": "t",
+   "why": "Both Grant-era scandals involved officials profiting from federally backed enterprises."
+  },
+  {
+   "from": "gwhiskey",
+   "to": "gbabcock",
+   "type": "s",
+   "why": "Babcock was indicted in the Whiskey Ring prosecutions."
+  },
+  {
+   "from": "gwhiskey",
+   "to": "gmcdpardon",
+   "type": "s",
+   "why": "McDonald's Whiskey Ring conviction was followed by Grant's pardon."
+  },
+  {
+   "from": "gmcdpardon",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "An early instance of a president pardoning an associate convicted in his administration's scandal, a pattern tracked in modern pardon data."
+  },
+  {
+   "from": "gmcdpardon",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Both involve clemency for people tied politically to the president."
+  },
+  {
+   "from": "gbelknap",
+   "to": "pimpeach2",
+   "type": "s",
+   "why": "Belknap's trial after resignation was the main precedent for the Senate's 2021 trial of former President Trump."
+  },
+  {
+   "from": "gtweed",
+   "to": "glorimer",
+   "type": "t",
+   "why": "Both show machine-era buying of officials that fueled Progressive reforms."
+  },
+  {
+   "from": "ggarfield",
+   "to": "gpendleton",
+   "type": "s",
+   "why": "Garfield's assassination by a spoils-seeker drove passage of the Pendleton Act."
+  },
+  {
+   "from": "gstarroute",
+   "to": "gpendleton",
+   "type": "t",
+   "why": "The Star Route frauds added to pressure for civil service reform."
+  },
+  {
+   "from": "gpendleton",
+   "to": "rifs",
+   "type": "s",
+   "why": "Merit-system protections created by the Pendleton Act underlie the civil service laws used to block mass layoffs."
+  },
+  {
+   "from": "gpendleton",
+   "to": "igs",
+   "type": "t",
+   "why": "Both concern removal protections for career and oversight officials."
+  },
+  {
+   "from": "gica",
+   "to": "gsherman",
+   "type": "t",
+   "why": "The two acts began federal regulation of railroads and trusts within three years."
+  },
+  {
+   "from": "gsherman",
+   "to": "gstdoil",
+   "type": "s",
+   "why": "The Standard Oil breakup applied the Sherman Act."
+  },
+  {
+   "from": "gsherman",
+   "to": "gpullman",
+   "type": "s",
+   "why": "In re Debs relied partly on the Sherman Act to uphold the strike injunction."
+  },
+  {
+   "from": "gtillman",
+   "to": "gpublicity",
+   "type": "s",
+   "why": "The corporate contribution ban was followed by the first disclosure law."
+  },
+  {
+   "from": "gpublicity",
+   "to": "gfcpa1925",
+   "type": "s",
+   "why": "The 1925 act replaced the Publicity Act after Newberry and Teapot Dome."
+  },
+  {
+   "from": "gteapot",
+   "to": "gfcpa1925",
+   "type": "s",
+   "why": "Teapot Dome was a stated impetus for the 1925 Federal Corrupt Practices Act."
+  },
+  {
+   "from": "gteapot",
+   "to": "gmcgrain",
+   "type": "s",
+   "why": "The Senate investigations of the Harding scandals produced the subpoena dispute decided in McGrain."
+  },
+  {
+   "from": "gohiogang",
+   "to": "gmcgrain",
+   "type": "s",
+   "why": "McGrain arose from the Senate's investigation of Attorney General Daugherty's Justice Department."
+  },
+  {
+   "from": "gmcgrain",
+   "to": "bondi",
+   "type": "s",
+   "why": "Congressional subpoenas to attorneys general rest on the power McGrain recognized."
+  },
+  {
+   "from": "gteapot",
+   "to": "gdoheny",
+   "type": "s",
+   "why": "Doheny and Sinclair were the oilmen who paid Fall."
+  },
+  {
+   "from": "gtillman",
+   "to": "citizens",
+   "type": "t",
+   "why": "Citizens United left the Tillman Act's direct-contribution ban intact while striking limits on independent spending."
+  },
+  {
+   "from": "g17th",
+   "to": "glorimer",
+   "type": "s",
+   "why": "The Lorimer bribery investigation pushed the Senate to approve the 17th Amendment."
+  },
+  {
+   "from": "g16th",
+   "to": "tariffs",
+   "type": "s",
+   "why": "The income tax displaced tariffs as the main federal revenue source, the baseline against which 2025 tariff revenue is measured."
+  },
+  {
+   "from": "gsedition",
+   "to": "gdebs",
+   "type": "s",
+   "why": "Debs was convicted under the Espionage Act as amended in 1918."
+  },
+  {
+   "from": "gsedition",
+   "to": "gpalmer",
+   "type": "t",
+   "why": "Both were wartime and postwar crackdowns on dissent by the Wilson administration."
+  },
+  {
+   "from": "gpalmer",
+   "to": "aaup",
+   "type": "t",
+   "why": "Both involve deportation of noncitizens for political views."
+  },
+  {
+   "from": "gpalmer",
+   "to": "aea",
+   "type": "t",
+   "why": "Both used wartime-era immigration powers for mass removals with limited process."
+  },
+  {
+   "from": "gsedition",
+   "to": "comey8647",
+   "type": "t",
+   "why": "Both concern prosecution of political speech critical of the president."
+  },
+  {
+   "from": "gbonus",
+   "to": "guard",
+   "type": "t",
+   "why": "Both involve deploying troops against protesters in Washington and other cities."
+  },
+  {
+   "from": "gforbes",
+   "to": "gteapot",
+   "type": "t",
+   "why": "Both were Harding appointees convicted for crimes in office."
+  },
+  {
+   "from": "gyellowstone",
+   "to": "gnpsact",
+   "type": "s",
+   "why": "The 1916 act created an agency to manage Yellowstone and the parks that followed."
+  },
+  {
+   "from": "gantiquities",
+   "to": "gnpsact",
+   "type": "s",
+   "why": "Monuments proclaimed under the Antiquities Act came under the new Park Service."
+  },
+  {
+   "from": "ghomestead",
+   "to": "gyellowstone",
+   "type": "t",
+   "why": "Both Civil War–era laws set federal policy for western public lands."
+  }
+ ]
 }

@@ -699,6 +699,248 @@
      "url": "https://papersofabrahamlincoln.org/persons/SW46554"
     }
    ]
+  },
+  {
+   "id": "hbankwar",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Jackson vetoes Bank recharter and removes federal deposits",
+   "grade": "lw",
+   "date": "1832–1836",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "On July 10, 1832, Jackson vetoed early recharter of the Second Bank of the United States, calling it unconstitutional despite McCulloch v. Maryland and attacking it as a privileged monopoly. After re-election he had Treasury Secretary Roger Taney move federal deposits to selected state banks in 1833, after firing a secretary who refused. The charter lapsed in 1836. The veto set a precedent for vetoing bills on policy, not only constitutional, grounds.",
+   "response": "Jackson said the Bank served the rich and foreign stockholders; Clay and Biddle called the removal lawless.",
+   "sources": [
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/56976"
+    },
+    {
+     "name": "NEH Humanities: King Andrew and the Bank",
+     "url": "https://neh.gov/humanities/2008/januaryfebruary/feature/king-andrew-and-the-bank"
+    },
+    {
+     "name": "Richmond Fed",
+     "url": "https://www.richmondfed.org/publications/research/econ_focus/2023/q2_economic_history"
+    }
+   ]
+  },
+  {
+   "id": "hcensure",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Senate censures President Jackson; later expunged",
+   "grade": "g2",
+   "date": "1834–1837",
+   "year": 1834,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "On March 28, 1834, the Whig-led Senate adopted Henry Clay's resolution that Jackson had assumed authority and power not conferred by the Constitution and laws in removing the deposits. Jackson protested that the Senate had in effect convicted him without impeachment. After Democrats gained a majority, the Senate voted on January 16, 1837 to expunge the censure; he remains the only president censured by the Senate.",
+   "response": "Jackson's Protest message called the censure unconstitutional.",
+   "sources": [
+    {
+     "name": "Senate.gov: Censure of President Jackson",
+     "url": "https://www.senate.gov/about/parties-leadership/censure-president-jackson.htm"
+    },
+    {
+     "name": "Senate.gov: Senate Reverses a Presidential Censure",
+     "url": "https://www.senate.gov/about/parties-leadership/senate-reverses-a-presidential-censure.htm"
+    }
+   ]
+  },
+  {
+   "id": "hwhigparty",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Whig Party organized against 'King Andrew'",
+   "grade": "lw",
+   "date": "1834–1856",
+   "year": 1834,
+   "president": "Andrew Jackson",
+   "party": "Whig",
+   "finding": "National Republicans, Anti-Masons and anti-Jackson Democrats, led by Henry Clay, formally organized as the Whigs in 1834 in opposition to what they called the executive tyranny of 'King Andrew' Jackson, taking a name associated with resisting royal power. The party elected Harrison (1840) and Taylor (1848) but split over slavery and collapsed after the Kansas-Nebraska Act.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Whig-Party"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/topics/us-history/whig-party"
+    }
+   ]
+  },
+  {
+   "id": "htariff1828",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "'Tariff of Abominations,' nullification and the Force Bill",
+   "grade": "lw",
+   "date": "1828–1833",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Both",
+   "finding": "Congress's 1828 tariff raised duties to as much as 50 percent on some manufactures, hurting Southern exporters. South Carolina declared the 1828 and 1832 tariffs void in 1832; Jackson denied any state right of nullification, and Congress passed the Force Bill authorizing military enforcement of customs collection alongside Clay's compromise Tariff of 1833. The crisis confirmed tariffs as a congressional power under Article I that states cannot nullify.",
+   "response": "Calhoun argued states could nullify unconstitutional federal laws.",
+   "sources": [
+    {
+     "name": "Britannica: Force Bill",
+     "url": "https://www.britannica.com/topic/Force-Bill"
+    },
+    {
+     "name": "Bill of Rights Institute",
+     "url": "https://www.billofrightsinstitute.org/essays/the-nullification-crisis"
+    }
+   ]
+  },
+  {
+   "id": "hindianremoval",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Indian Removal Act and the Trail of Tears",
+   "grade": "dt",
+   "date": "1830–1850",
+   "year": 1838,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "Signed by Jackson in May 1830, the act authorized exchanging tribal lands east of the Mississippi for western land, aimed at the Cherokee, Chickasaw, Choctaw, Creek and Seminole. About 60,000 people were forcibly removed by 1850. Roughly 4,000 of some 16,000 Cherokee died on the 1838–39 march under Van Buren; estimates across all removals run to 13,000 or more deaths.",
+   "response": "Jackson presented removal as protecting tribes from white encroachment.",
+   "sources": [
+    {
+     "name": "House History: Indian Removal Act",
+     "url": "https://history.house.gov/Historical-Highlights/1800-1850/1830_05_26_Indian_Removal_Act/"
+    },
+    {
+     "name": "Britannica: Trail of Tears",
+     "url": "https://www.britannica.com:443/event/Trail-of-Tears"
+    },
+    {
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/ten-best-ten-worst-us-foreign-policy-decisions/forcible-removal-of-the-cherokee-nation"
+    }
+   ]
+  },
+  {
+   "id": "hworcester",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Worcester v. Georgia rules for Cherokee; ruling not enforced",
+   "grade": "g2",
+   "date": "1832",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "In 1832 the Marshall Court held Georgia's laws over Cherokee territory void and recognized the Cherokee Nation as a distinct sovereign. Georgia ignored the ruling, and the Jackson administration did not act to protect the Cherokee, who were removed by force in 1838. It is the leading early example of a court ruling left unenforced by the executive.",
+   "response": "Jackson supported Georgia's position; his often-quoted retort to Marshall is not documented.",
+   "sources": [
+    {
+     "name": "OpenStax U.S. History: Indian Removal",
+     "url": "https://openstax.org/books/us-history/pages/10-4-indian-removal"
+    },
+    {
+     "name": "Lumen Learning: The Indian Removal Act",
+     "url": "https://courses.lumenlearning.com/wm-ushistory1/chapter/the-indian-removal-act/"
+    }
+   ]
+  },
+  {
+   "id": "hgagrule",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "House 'gag rule' blocks antislavery petitions",
+   "grade": "g4",
+   "date": "1836–1844",
+   "year": 1836,
+   "president": "Andrew Jackson",
+   "party": "Both",
+   "finding": "In May 1836 the House began automatically tabling all petitions about slavery without hearing them, renewing and tightening the rule each Congress. Former President John Quincy Adams, then a representative, fought it as a violation of the First Amendment right to petition. The House rescinded it 108–80 on December 3, 1844; the Senate never adopted one.",
+   "response": "Southern members argued the petitions threatened the Union.",
+   "sources": [
+    {
+     "name": "National Archives: Treasures of Congress",
+     "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page10_text.html"
+    },
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/1070/gag-rule"
+    }
+   ]
+  },
+  {
+   "id": "hmexwar",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Polk's Mexican War: House says it was begun unconstitutionally",
+   "grade": "g2",
+   "date": "1846–1848",
+   "year": 1848,
+   "president": "James K. Polk",
+   "party": "Democratic",
+   "finding": "Polk sent troops into territory disputed with Mexico, then told Congress in May 1846 that Mexico had 'shed American blood upon the American soil,' and Congress declared war. On January 3, 1848, the Whig House adopted an amendment by Rep. George Ashmun stating the war had been 'unnecessarily and unconstitutionally begun by the President.' The 1848 treaty transferred about half of Mexico's territory to the United States.",
+   "response": "Polk maintained Mexico started the war on U.S. soil; Democrats called the House vote unpatriotic.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/blog/twe-remembers-abraham-lincoln-and-spot-resolutions"
+    },
+    {
+     "name": "Teaching American History",
+     "url": "https://teachingamericanhistory.org/document/spot-resolutions-in-the-u-s-house-of-representatives/"
+    }
+   ]
+  },
+  {
+   "id": "hspot",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Lincoln's 'spot resolutions' challenge Polk",
+   "grade": "g5",
+   "date": "1847–1848",
+   "year": 1847,
+   "president": "James K. Polk",
+   "party": "Whig",
+   "finding": "On December 22, 1847, first-term Rep. Abraham Lincoln introduced resolutions demanding Polk identify the exact 'spot' where American blood was first shed and whether it was U.S. territory. The House never acted on them, and critics nicknamed him 'spotty Lincoln.' Days later Lincoln voted for the Ashmun amendment declaring the war unconstitutionally begun.",
+   "response": "Democrats called the resolutions unpatriotic.",
+   "sources": [
+    {
+     "name": "Papers of Abraham Lincoln",
+     "url": "https://papersofabrahamlincoln.org/documents/D200434"
+    },
+    {
+     "name": "National Archives Educator Resources",
+     "url": "https://www.archives.gov/education/lessons/lincoln-resolutions"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Spot-Resolutions"
+    }
+   ]
+  },
+  {
+   "id": "hgalphin",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Galphin affair: War Secretary collects on his own client's claim",
+   "grade": "g4",
+   "date": "1849–1850",
+   "year": 1850,
+   "president": "Zachary Taylor",
+   "party": "Whig",
+   "finding": "Secretary of War George Crawford had long been attorney for the Galphin heirs' colonial-era claim, with a half share of any recovery. After he joined Taylor's cabinet, Treasury officials paid about $191,000 in interest in 1850, of which Crawford kept about $94,000. A House select committee investigated, the comptroller found the interest payment not in conformity with law and precedent, and Crawford left the cabinet amid the scandal.",
+   "response": "Crawford said the claim was lawful and predated his office.",
+   "sources": [
+    {
+     "name": "House Report No. 334, 31st Congress (record)",
+     "url": "https://shareok.org/handle/11244/37321?show=full"
+    },
+    {
+     "name": "Civil War Encyclopedia: History of the U.S. vol. 1",
+     "url": "https://civilwarencyclopedia.org/history-of-the-us-vol-1-ch-3-pt-1"
+    }
+   ]
   }
  ],
  "links": []
