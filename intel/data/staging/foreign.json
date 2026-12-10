@@ -1,0 +1,201 @@
+{
+ "items": [
+  {
+   "id": "foxyz",
+   "area": "founding",
+   "level": "executive",
+   "title": "XYZ Affair: French agents demand a bribe from U.S. envoys",
+   "grade": "g4",
+   "date": "1797–1798",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "Agents of French Foreign Minister Talleyrand, labeled X, Y and Z by Adams, told U.S. envoys Pinckney, Marshall and Gerry that talks required a $250,000 payment to Talleyrand and a $10 million loan to France. The envoys refused. Adams released the dispatches in 1798, setting off the undeclared Quasi-War with France.",
+   "response": "Jefferson and the Republicans believed Adams and the Federalists overreacted to the dispatches; France denied official sanction of the demands.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/XYZ-Affair"
+    },
+    {
+     "name": "Office of the Historian",
+     "url": "https://history.state.gov/milestones/1784-1800/xyz"
+    },
+    {
+     "name": "Monticello",
+     "url": "https://www.monticello.org/encyclopedia/xyz-affair"
+    }
+   ]
+  },
+  {
+   "id": "foriady",
+   "area": "recent",
+   "level": "business",
+   "title": "Lippo Group's James Riady pleads guilty, pays record $8.6 million fine for foreign-funded donations",
+   "grade": "g1",
+   "date": "January 2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Indonesian Lippo Group executive James Riady pleaded guilty to a felony conspiracy for reimbursing U.S. campaign donors with foreign corporate funds, including contributions tied to Bill Clinton's 1992 campaign. He agreed to a record $8.6 million criminal fine, two years' probation and 400 hours of community service. Former Lippo executive John Huang was a central figure in the 1996 Democratic fundraising probe.",
+   "response": "Riady accepted the plea; the Lippo Group did not contest the charge.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archive/opa/pr/2001/January/017crm.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/clinton-donor-pleads-guilty"
+    }
+   ]
+  },
+  {
+   "id": "fotongsun",
+   "area": "recent",
+   "level": "business",
+   "title": "Koreagate figure Tongsun Park convicted as an unregistered agent of Saddam Hussein's Iraq",
+   "grade": "g1",
+   "date": "2006–2007",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "South Korean businessman Tongsun Park, central to the 1970s Koreagate influence scandal, was convicted by a federal jury in July 2006 of conspiracy, money laundering and acting as an unregistered agent of Iraq while Baghdad sought influence over the UN Oil-for-Food program. He was sentenced to five years in prison in February 2007.",
+   "response": "Park maintained he was a legitimate businessman and lobbyist and denied knowingly acting for Iraq.",
+   "sources": [
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/07/federal-jury-convicts-ex-lobbyist-in/"
+    },
+    {
+     "name": "New York Sun",
+     "url": "https://www.nysun.com/article/national-south-korean-businessman-park-is-sentenced-in-oil"
+    }
+   ]
+  },
+  {
+   "id": "fosiemens",
+   "area": "recent",
+   "level": "business",
+   "title": "Siemens pleads guilty, pays $800 million in then-record FCPA case",
+   "grade": "g1",
+   "date": "December 2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "German conglomerate Siemens AG pleaded guilty to FCPA books-and-records and internal-controls violations after paying bribes worldwide; three subsidiaries also pleaded guilty. It paid a $450 million criminal fine and $350 million in SEC disgorgement, the largest FCPA penalty to that date, and more than $1.6 billion including German penalties.",
+   "response": "Siemens cooperated, replaced top management and rebuilt its compliance program.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archive/opa/documents/siemens.pdf"
+    },
+    {
+     "name": "Ropes & Gray",
+     "url": "https://www.ropesgray.com/en/newsroom/alerts/2008/12/siemens-agrees-to-pay-the-largest-fcpa-penalty-ever-imposed"
+    },
+    {
+     "name": "Stanford FCPA Clearinghouse",
+     "url": "https://fcpa.stanford.edu/enforcement-action.html?id=194"
+    }
+   ]
+  },
+  {
+   "id": "foalstom",
+   "area": "recent",
+   "level": "business",
+   "title": "France's Alstom pleads guilty, pays $772 million for bribes abroad",
+   "grade": "g1",
+   "date": "December 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Alstom S.A. pleaded guilty to FCPA books-and-records and internal-controls charges and paid a $772.29 million criminal fine, then the largest FCPA criminal penalty. Prosecutors said it paid more than $75 million in bribes to win about $4 billion in projects in Indonesia, Egypt, Saudi Arabia, the Bahamas and elsewhere. Two U.S. subsidiaries entered deferred prosecution agreements; several executives were charged.",
+   "response": "Alstom accepted responsibility. Former executive Frédéric Pierucci later argued the U.S. used the case as leverage as GE acquired Alstom's power business, a claim U.S. officials did not accept.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/alstom-pleads-guilty-and-agrees-pay-772-million-criminal-penalty-resolve-foreign-bribery"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2014/12/22/alstom-to-pay-record-772-million-to-settle-bribery-charges/"
+    }
+   ]
+  },
+  {
+   "id": "foodebrecht",
+   "area": "recent",
+   "level": "business",
+   "title": "Brazil's Odebrecht and Braskem plead guilty, pay at least $3.5 billion worldwide",
+   "grade": "g1",
+   "date": "December 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Brazilian builder Odebrecht and petrochemical affiliate Braskem pleaded guilty in Brooklyn to conspiring to violate the FCPA, in a scheme that grew out of Brazil's Car Wash probe and ran for more than a decade across many countries. The combined U.S., Brazilian and Swiss penalties were at least $3.5 billion, then the largest foreign-bribery resolution. Braskem's U.S. criminal penalty was $632 million.",
+   "response": "Odebrecht publicly apologized in Brazil and said it could pay only about $2.6 billion, which the court accepted.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/odebrecht-and-braskem-plead-guilty-and-agree-pay-least-35-billion-global-penalties-resolve"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/12/21/506297795/justice-department-announces-largest-corporate-bribery-penalty-ever"
+    }
+   ]
+  },
+  {
+   "id": "foembraer",
+   "area": "recent",
+   "level": "business",
+   "title": "Brazilian planemaker Embraer pays $205 million over bribes in three countries",
+   "grade": "g2",
+   "date": "October 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Embraer S.A. entered a deferred prosecution agreement with a $107 million penalty and paid more than $98 million in SEC disgorgement and interest. The SEC said it made more than $83 million in profits from bribes paid through agents to officials in the Dominican Republic, Saudi Arabia and Mozambique.",
+   "response": "Embraer cooperated and agreed to an independent compliance monitor.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/embraer-agrees-pay-more-107-million-resolve-foreign-corrupt-practices-act-charges"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2016-224"
+    }
+   ]
+  },
+  {
+   "id": "fotelia",
+   "area": "trump1",
+   "level": "business",
+   "title": "Sweden's Telia pays $965 million over bribes to Uzbek president's daughter's circle",
+   "grade": "g1",
+   "date": "September 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Telia Company AB entered a deferred prosecution agreement and its Uzbek subsidiary Coscom pleaded guilty to FCPA conspiracy over bribes tied to Gulnara Karimova, daughter of Uzbekistan's president. Telia agreed to more than $965 million in U.S. and Dutch penalties, including a DOJ criminal fine over $508 million and $457 million in SEC disgorgement.",
+   "response": "Telia accepted responsibility and said it had overhauled its management and compliance.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/telia-company-ab-and-its-uzbek-subsidiary-enter-global-foreign-bribery-resolution-more-965"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2017-171"
+    },
+    {
+     "name": "OCCRP",
+     "url": "https://www.occrp.org/en/daily/7032-telia-to-pay-us-965-million-to-resolve-karimova-bribery-case"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
