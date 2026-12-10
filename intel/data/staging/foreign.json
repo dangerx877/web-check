@@ -1000,5 +1000,336 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "foxyz",
+   "to": "hemolclause",
+   "type": "t",
+   "why": "The XYZ demands came a decade after the framers barred officials from taking foreign presents, the same fear of foreign money."
+  },
+  {
+   "from": "foxyz",
+   "to": "jet",
+   "type": "t",
+   "why": "Both involve a foreign government offering something of value to U.S. leaders; in 1798 the envoys refused, in 2025 the jet was accepted."
+  },
+  {
+   "from": "foriady",
+   "to": "pjohnnychung",
+   "type": "s",
+   "why": "Riady's plea closed out the foreign-money investigations that began with the 1996 Democratic fundraising scandal."
+  },
+  {
+   "from": "foriady",
+   "to": "fhuang",
+   "type": "t",
+   "why": "John Huang was a former Lippo executive and Riady associate."
+  },
+  {
+   "from": "fotongsun",
+   "to": "kkoreagate",
+   "type": "t",
+   "why": "Tongsun Park was the central figure of Koreagate before his Iraq conviction three decades later."
+  },
+  {
+   "from": "fotongsun",
+   "to": "cfara",
+   "type": "s",
+   "why": "Park was convicted of acting as an unregistered foreign agent, a charge rooted in the 1938 FARA."
+  },
+  {
+   "from": "wlockheed",
+   "to": "fosiemens",
+   "type": "s",
+   "why": "Lockheed-era bribery led to the FCPA, which produced the record Siemens penalty."
+  },
+  {
+   "from": "fosiemens",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Siemens was prosecuted under the FCPA's accounting provisions."
+  },
+  {
+   "from": "foalstom",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Alstom pleaded guilty to FCPA violations."
+  },
+  {
+   "from": "foodebrecht",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Odebrecht and Braskem pleaded guilty to FCPA conspiracy."
+  },
+  {
+   "from": "fopetrobras",
+   "to": "foodebrecht",
+   "type": "s",
+   "why": "Both cases came out of Brazil's Car Wash investigation of Petrobras contracts."
+  },
+  {
+   "from": "foembraer",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Embraer's deferred prosecution agreement resolved FCPA charges."
+  },
+  {
+   "from": "fotelia",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Telia and its subsidiary resolved FCPA bribery charges."
+  },
+  {
+   "from": "foairbus",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Airbus's U.S. agreement charged conspiracy to violate the FCPA."
+  },
+  {
+   "from": "foericsson",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Ericsson's DPA and later guilty plea were under the FCPA."
+  },
+  {
+   "from": "foglencore",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Glencore pleaded guilty to FCPA bribery charges."
+  },
+  {
+   "from": "fogoldman",
+   "to": "fojholow",
+   "type": "t",
+   "why": "Jho Low arranged the 1MDB bond deals and bribes with Goldman bankers."
+  },
+  {
+   "from": "fong",
+   "to": "fogoldman",
+   "type": "s",
+   "why": "Ng's and Leissner's prosecutions grew out of the same 1MDB investigation that led to Goldman's resolution."
+  },
+  {
+   "from": "fojholow",
+   "to": "fmichel",
+   "type": "m",
+   "why": "Jho Low's money was funneled through Pras Michel into the 2012 U.S. election."
+  },
+  {
+   "from": "fogoldman",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "Goldman's Malaysian unit pleaded guilty to FCPA conspiracy."
+  },
+  {
+   "from": "fozarrab",
+   "to": "fohalkbank",
+   "type": "s",
+   "why": "Zarrab's testimony and Atilla's conviction laid the evidence for the 2019 Halkbank indictment."
+  },
+  {
+   "from": "fohalkbank",
+   "to": "fohalkbolton",
+   "type": "t",
+   "why": "Bolton's account describes Erdogan lobbying Trump about the Halkbank case."
+  },
+  {
+   "from": "fohalkbolton",
+   "to": "fohalkdpa",
+   "type": "a",
+   "why": "Critics tie the 2026 no-fine deal to Erdogan's long lobbying of Trump; DOJ cited foreign-policy reasons."
+  },
+  {
+   "from": "fohalkbank",
+   "to": "fohalkdpa",
+   "type": "s",
+   "why": "After losing every immunity appeal, the bank secured a deferred prosecution agreement."
+  },
+  {
+   "from": "fokian",
+   "to": "pflynn",
+   "type": "t",
+   "why": "Kian ran Flynn Intel Group with Flynn, whose plea admitted false FARA filings on the Turkey work."
+  },
+  {
+   "from": "fokian",
+   "to": "cfara",
+   "type": "t",
+   "why": "The Turkey lobbying case tested foreign-agent law and the line between FARA and §951."
+  },
+  {
+   "from": "foira",
+   "to": "pmueller",
+   "type": "s",
+   "why": "The IRA and GRU indictments were the core interference findings of the Mueller report."
+  },
+  {
+   "from": "fossci",
+   "to": "pmanafort",
+   "type": "s",
+   "why": "The Senate report detailed Manafort's dealings with Kilimnik during the campaign."
+  },
+  {
+   "from": "fokilimnik",
+   "to": "pmanafort",
+   "type": "s",
+   "why": "Treasury said Kilimnik passed the polling data Manafort gave him to Russian intelligence."
+  },
+  {
+   "from": "fossci",
+   "to": "fokilimnik",
+   "type": "s",
+   "why": "Treasury's 2021 sanction confirmed the committee's view of Kilimnik."
+  },
+  {
+   "from": "fossci",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Manafort was pardoned after the committee called his contacts a grave counterintelligence threat."
+  },
+  {
+   "from": "fokhashoggi",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "The PIF board that overruled its panel on Kushner's fund is chaired by the crown prince the ODNI tied to Khashoggi's killing."
+  },
+  {
+   "from": "fopifaffinity",
+   "to": "kushner",
+   "type": "s",
+   "why": "The 2021 Saudi investment is the foundation of Affinity, whose Gulf ties continue in the 2026 record."
+  },
+  {
+   "from": "fosaudihotel",
+   "to": "ptrumpforeign",
+   "type": "s",
+   "why": "The Saudi bookings are among the foreign-government payments to Trump businesses tallied by House Oversight."
+  },
+  {
+   "from": "fosaudihotel",
+   "to": "pemolsuits",
+   "type": "t",
+   "why": "Foreign-government hotel spending was at the heart of the emoluments suits later dismissed as moot."
+  },
+  {
+   "from": "fochinatm",
+   "to": "hemolclause",
+   "type": "t",
+   "why": "Critics argued that trademark grants from a foreign government were emoluments."
+  },
+  {
+   "from": "fochinatm",
+   "to": "emol",
+   "type": "t",
+   "why": "Foreign-government benefits to Trump businesses resurfaced in the 2026 emoluments lawsuit."
+  },
+  {
+   "from": "fogarcialuna",
+   "to": "fojoh",
+   "type": "t",
+   "why": "Both were U.S.-backed Latin American security leaders convicted in New York of taking cartel bribes."
+  },
+  {
+   "from": "fojoh",
+   "to": "fojohpardon",
+   "type": "s",
+   "why": "Trump pardoned Hernández 18 months into his 45-year sentence."
+  },
+  {
+   "from": "fojohpardon",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "The Hernández grant is part of the second-term clemency pattern."
+  },
+  {
+   "from": "fonadine",
+   "to": "fmenendez",
+   "type": "s",
+   "why": "Nadine Menendez was tried separately for the same Egypt-linked bribery scheme."
+  },
+  {
+   "from": "fohana",
+   "to": "fmenendez",
+   "type": "s",
+   "why": "Hana and Daibes were convicted alongside Menendez as the bribe payers."
+  },
+  {
+   "from": "fohana",
+   "to": "fonadine",
+   "type": "t",
+   "why": "Hana and Daibes's payments went through Nadine Menendez."
+  },
+  {
+   "from": "foparnas",
+   "to": "pimpeach1",
+   "type": "t",
+   "why": "Parnas and Fruman helped Giuliani's Ukraine campaign at the center of the first impeachment."
+  },
+  {
+   "from": "foparnas",
+   "to": "pbidenfamily",
+   "type": "t",
+   "why": "Parnas and Fruman sought Ukrainian investigations of the Bidens."
+  },
+  {
+   "from": "fosmirnov",
+   "to": "pbidenfamily",
+   "type": "s",
+   "why": "Smirnov's fabricated bribe claim was the most serious allegation about the Bidens' Burisma ties."
+  },
+  {
+   "from": "fosmirnov",
+   "to": "pbideninquiry",
+   "type": "s",
+   "why": "Smirnov's indictment undercut the House impeachment inquiry, which ended without articles."
+  },
+  {
+   "from": "fotenet",
+   "to": "cfara",
+   "type": "s",
+   "why": "The RT employees were charged with conspiring to violate FARA."
+  },
+  {
+   "from": "foiranhack",
+   "to": "foira",
+   "type": "t",
+   "why": "Both cases charge foreign intelligence services with hack-and-leak operations against a U.S. campaign."
+  },
+  {
+   "from": "foolson",
+   "to": "jet",
+   "type": "t",
+   "why": "Qatar's U.S. influence efforts, from Olson's 2017 work to the 2025 jet."
+  },
+  {
+   "from": "foolson",
+   "to": "fbroidy",
+   "type": "t",
+   "why": "Olson's Qatar work and Broidy's anti-Qatar work for UAE interests were rival sides of the 2017 Gulf lobbying fight."
+  },
+  {
+   "from": "fofcpapause",
+   "to": "wfcpa",
+   "type": "s",
+   "why": "The order suspended enforcement of the 1977 FCPA."
+  },
+  {
+   "from": "fofcpapause",
+   "to": "foadani",
+   "type": "a",
+   "why": "Critics link DOJ's move to drop the Adani FCPA case to the 2025 enforcement pause."
+  },
+  {
+   "from": "fomeng",
+   "to": "fohuawei",
+   "type": "s",
+   "why": "Meng's deal resolved her part of the Huawei Iran indictment."
+  },
+  {
+   "from": "fohalkdpa",
+   "to": "fofcpapause",
+   "type": "t",
+   "why": "Both reflect a 2025–2026 DOJ retreat from prosecuting foreign corporations."
+  }
+ ]
 }
