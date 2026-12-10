@@ -769,7 +769,7 @@
    "grade": "g1",
    "date": "2024–2025",
    "year": 2025,
-   "president": "Joe Biden",
+   "president": "Donald Trump",
    "party": "None",
    "finding": "Wael Hana, whose company IS EG Halal won an Egyptian government monopoly on halal certification of U.S. food exports, and New Jersey developer Fred Daibes were convicted with Sen. Bob Menendez in July 2024. In January 2025 Hana got about eight years and a $1.3 million fine, and Daibes seven years and a $1.75 million fine. Prosecutors said Hana served as a conduit between Menendez and Egyptian officials.",
    "response": "Both men denied bribery and appealed.",
@@ -781,6 +781,221 @@
     {
      "name": "The Real Deal",
      "url": "https://therealdeal.com/new-york/tristate/2025/01/29/new-jersey-developer-tied-to-menendez-scandal-sentenced"
+    }
+   ]
+  },
+  {
+   "id": "foparnas",
+   "area": "biden",
+   "level": "business",
+   "title": "Giuliani associates Parnas and Fruman convicted over donations including a Russian businessman's money",
+   "grade": "g1",
+   "date": "2019–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lev Parnas was convicted in October 2021 of campaign-finance crimes, including routing foreign money from Russian businessman Andrey Muraviev (about $100,000 used for political contributions) to U.S. candidates and hiding the source of a $325,000 donation to the pro-Trump America First Action super PAC; he was sentenced to 20 months. Igor Fruman pleaded guilty to soliciting a foreign national's contribution and got 366 days. Both had helped Rudy Giuliani seek Ukrainian investigations of the Bidens.",
+   "response": "Parnas's defense said Muraviev's money was a business investment; Parnas later cooperated with House impeachment investigators.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/10/22/1048523571/lev-parnas-rudy-giuliani-campaign-finance-convicted"
+    },
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/lev-parnas-sentenced-20-months-prison-campaign-finance-wire-fraud-and-false-statements"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2021/9/10/former-giuliani-associate-igor-fruman-guilty-in-campaign-charge"
+    }
+   ]
+  },
+  {
+   "id": "fosmirnov",
+   "area": "biden",
+   "level": "business",
+   "title": "FBI informant Alexander Smirnov gets six years for fabricating Biden-Burisma bribe claim",
+   "grade": "g1",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Alexander Smirnov, a longtime FBI informant, falsely claimed that Burisma executives paid Joe and Hunter Biden $5 million each; House Republicans cited the claim in their impeachment push. Special Counsel David Weiss charged him in 2024; prosecutors said he had reported contacts with Russian intelligence officials. He pleaded guilty to lying to the FBI and tax evasion and was sentenced on January 8, 2025, to six years.",
+   "response": "Smirnov admitted the claim was false. Some House Republicans said the case did not resolve other questions about the Bidens' foreign business.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/joe-biden/alexander-smirnov-ex-fbi-informant-joe-biden-hunter-six-years-rcna186918"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/01/09/ex-fbi-informant-ukraine-bribery-story-biden-son-hunter-6-years-prison/"
+    }
+   ]
+  },
+  {
+   "id": "fotenet",
+   "area": "biden",
+   "level": "executive",
+   "title": "Two RT employees charged with secretly funding U.S. influencer company with nearly $10 million",
+   "grade": "g5",
+   "date": "September 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "DOJ charged RT employees Kostiantyn Kalashnikov and Elena Afanasyeva with FARA and money-laundering conspiracies for covertly paying nearly $10 million to a Tennessee content company, identified in reporting as Tenet Media, that paid prominent right-wing commentators. Treasury sanctioned RT leaders and DOJ seized Russian 'Doppelganger' domains the same week. The defendants are in Moscow and at large.",
+   "response": "Commentators paid by Tenet said they were unaware of Russian funding and called themselves victims; RT mocked the charges. Tenet shut down.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/two-rt-employees-indicted-covertly-funding-and-directing-us-company-published-thousands"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/russia-tenet-media-right-wing-influencers-justice-department"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://lawfaremedia.org/article/the-u.s.-government's-busy-week-combating-russian-operatives"
+    }
+   ]
+  },
+  {
+   "id": "foiranhack",
+   "area": "biden",
+   "level": "executive",
+   "title": "Three Iranians indicted for hacking the Trump campaign and leaking its documents",
+   "grade": "g5",
+   "date": "September 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "DOJ indicted Iranian nationals Masoud Jalili, Seyyed Ali Aghamiri and Yasar Balaghi, alleged to work for Iran's Revolutionary Guard, for spear-phishing Trump campaign associates, stealing internal documents and offering them to reporters and to people tied to the Biden campaign, who did not respond. The defendants are in Iran.",
+   "response": "Iran denied involvement in hacking U.S. campaigns.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/investigations/us-garland-indicts-three-iranians-trump-campaign-hack-rcna173001"
+    }
+   ]
+  },
+  {
+   "id": "foolson",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-ambassador Richard Olson pleads guilty over secret help to Qatar's lobbying",
+   "grade": "g1",
+   "date": "2022–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Richard Olson, former U.S. ambassador to the UAE and Pakistan, pleaded guilty in June 2022 to two misdemeanors, including violating the one-year post-employment ban by helping Qatar influence U.S. policy in 2017 while working for donor Imaad Zuberi, and failing to report a gift. He was sentenced to probation and a fine. Retired Gen. John Allen, who worked on the same Qatar effort, was investigated but not charged.",
+   "response": "Olson said he did not know the rules applied and asked why Allen was not charged; Allen denied acting as a Qatari agent and left the Brookings presidency.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-dc/pr/former-ambassador-and-us-special-representative-afghanistan-and-pakistan-violating"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/former-us-ambassador-richard-olson-pleads-guilty-illegal-foreign-lobbying"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/04/27/richard-olson-qatar-illegal-foreign-lobbying"
+    }
+   ]
+  },
+  {
+   "id": "fofcpapause",
+   "area": "biden",
+   "level": "president",
+   "title": "Trump orders a pause in Foreign Corrupt Practices Act enforcement",
+   "grade": "g4",
+   "date": "February 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Executive Order 14209 (February 10, 2025) directed the attorney general to halt new FCPA investigations and actions for 180 days, review existing cases, and issue new guidelines; future cases require the attorney general's specific authorization. The order said enforcement harmed U.S. competitiveness. DOJ issued narrower guidelines in June 2025 and several pending cases were later dropped.",
+   "response": "The White House said the law had been 'stretched beyond proper bounds' and disadvantaged U.S. firms; anti-corruption groups said it signaled tolerance for bribery abroad.",
+   "sources": [
+    {
+     "name": "White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-ec"
+    },
+    {
+     "name": "Harvard Law Forum on Corporate Governance",
+     "url": "https://corpgov.law.harvard.edu/2025/02/24/takeaways-from-the-pause-on-foreign-corrupt-practices-act-enforcement/"
+    }
+   ]
+  },
+  {
+   "id": "foadani",
+   "area": "biden",
+   "level": "business",
+   "title": "India's Gautam Adani indicted over $250 million bribe plan; DOJ later moves to drop the case",
+   "grade": "g3",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In November 2024 Brooklyn prosecutors charged billionaire Gautam Adani and others with a plan to pay Indian officials more than $250 million in bribes for solar contracts while misleading U.S. investors. In May 2026 DOJ moved to dismiss with prejudice, days after the SEC announced civil settlements of $6 million (Gautam) and $12 million (Sagar Adani) without admission; the New York Times reported his lawyer had offered a $10 billion U.S. investment. Judge Nicholas Garaufis ordered DOJ to explain; as of July 2026 he had not ruled.",
+   "response": "The Adani Group called the charges baseless. DOJ said the case was legally flawed and diplomatically counterproductive and denied the investment offer influenced it.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/billionaire-chairman-conglomerate-and-seven-other-senior-business-executives-indicted"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/justice-department-defends-move-to-drop-adani-criminal-charges"
+    },
+    {
+     "name": "Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/news/nation-world/justice-department-drop-case-gautam-adani-india-bribes-us-investment-mccotter-20260705.html"
+    }
+   ]
+  },
+  {
+   "id": "fohuawei",
+   "area": "trump1",
+   "level": "business",
+   "title": "Huawei indicted for Iran sanctions fraud, trade-secret theft and racketeering",
+   "grade": "g5",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In January 2019 DOJ charged Huawei with bank fraud tied to concealing its Iran business through Hong Kong shell company Skycom, and separately with stealing T-Mobile trade secrets; a 2020 superseding indictment added racketeering conspiracy. CFO Meng Wanzhou was arrested in Canada in December 2018 at U.S. request.",
+   "response": "Huawei pleaded not guilty and called the charges politically motivated; China called them an attempt to suppress Chinese companies.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2021/9/24/huawei-cfo-meng-wanzhou-strikes-deal-with-us-prosecutors"
+    }
+   ]
+  },
+  {
+   "id": "fomeng",
+   "area": "biden",
+   "level": "business",
+   "title": "Huawei CFO Meng Wanzhou admits misleading a bank, goes home under deferred prosecution",
+   "grade": "g3",
+   "date": "September 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Meng entered a deferred prosecution agreement admitting she misled HSBC about Huawei's Iran business, and DOJ withdrew its extradition request; she flew to China on September 24, 2021, the same day China released two detained Canadians, Michael Kovrig and Michael Spavor. Her charges were later dismissed under the agreement; the case against Huawei continued.",
+   "response": "Meng thanked China's leadership; critics called the outcome hostage diplomacy, which China denied.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/huawei-cfo-wanzhou-meng-admits-misleading-global-financial-institution"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2021/09/24/huawei-executive-resolves-criminal-charges-with-u-s/"
     }
    ]
   }

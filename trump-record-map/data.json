@@ -21519,6 +21519,1400 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2"
+  },
+  {
+   "id": "hmpowell",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House excludes Rep. Adam Clayton Powell Jr. (D-NY) over misuse of committee funds",
+   "grade": "g2",
+   "date": "1967",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "After a select committee found Powell, chairman of the Education and Labor Committee, had misused committee travel funds and his wife's payroll salary, the House voted on March 1, 1967 to exclude him rather than seat and censure him. Harlem voters re-elected him in a special election and again in 1968; the House then seated him but fined him $25,000 and stripped his seniority.",
+   "response": "Powell called the exclusion racially motivated and sued; he lost the 1970 primary to Charles Rangel.",
+   "sources": [
+    {
+     "name": "History, Art & Archives, U.S. House",
+     "url": "https://history.house.gov/People/Detail/19872"
+    },
+    {
+     "name": "Encyclopedia.com: Powell case",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/powell-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmpowellvmc",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Powell v. McCormack: House may exclude only for constitutional qualifications",
+   "grade": "lw",
+   "date": "1969",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "On June 16, 1969 the Supreme Court ruled 7–1 (Chief Justice Warren) that the House unlawfully excluded Powell because he met the Constitution's age, citizenship and residency requirements. The House may punish or expel a seated member by two-thirds vote, but cannot add qualifications by majority exclusion. The ruling still governs challenges to seating members.",
+   "response": "Justice Stewart dissented that the case was moot because Powell had been seated in 1969.",
+   "sources": [
+    {
+     "name": "Cornell LII: 395 U.S. 486",
+     "url": "https://www.law.cornell.edu//supremecourt/text/395/486"
+    },
+    {
+     "name": "GovInfo: U.S. Reports 395 U.S. 486",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-395/pdf/USREPORTS-395-486.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmmyers",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Michael 'Ozzie' Myers (D-PA) convicted in Abscam and expelled 376–30",
+   "grade": "g1",
+   "date": "1980–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Myers was filmed taking $50,000 from FBI agents posing as an Arab sheik's representatives and was convicted of bribery and conspiracy in August 1980. On October 2, 1980 the House expelled him 376–30, the first House expulsion since the Civil War; he was sentenced to three years. In 2022 he pleaded guilty to bribing a Philadelphia election judge to stuff ballot boxes.",
+   "response": "Myers argued he was entrapped by the FBI and called the expulsion unfair.",
+   "sources": [
+    {
+     "name": "UPI (1980)",
+     "url": "https://www.upi.com/Archives/1980/10/03/Michael-Ozzie-Myers-a-former-Philadelphia-dockworker-who-became/8980339393600/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/who-are-the-other-house-members-expelled-from-congress"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/former-philly-congressman-convicted-in-abscam-sting-now-charged-with-election-fraud"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmlederer",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Raymond Lederer (D-PA) convicted in Abscam; resigns before expulsion vote",
+   "grade": "g1",
+   "date": "1981",
+   "year": 1981,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "Lederer was convicted in January 1981 of agreeing to sponsor a private immigration bill for a fictitious sheik in exchange for $50,000. The ethics committee recommended expulsion and he resigned in April 1981. He was sentenced to three years and fined $20,000.",
+   "response": "Lederer, re-elected after his indictment, maintained he was entrapped.",
+   "sources": [
+    {
+     "name": "UPI (1981)",
+     "url": "https://www.upi.com/Archives/1981/05/02/The-seven-congressmen-convicted-of-political-corruption-in-the/5589357624000/"
+    },
+    {
+     "name": "House report on expulsion of Rep. Lederer (OUP)",
+     "url": "https://learninglink.oup.com/protected/files/content/file/1622893744912-house_report_on_the_expulsion_of_representative_lederer.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2008/12/former_rep_ray_lederer_exgop_b.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmjenrette",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. John Jenrette (D-SC) convicted of taking $50,000 Abscam bribe",
+   "grade": "g1",
+   "date": "1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Jenrette was convicted in October 1980 of bribery and conspiracy for taking $50,000 in exchange for promising to introduce private immigration legislation. He lost re-election and resigned in December 1980, and served about 13 months in prison.",
+   "response": "Jenrette appealed, claiming entrapment; the conviction was upheld.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor (1980)",
+     "url": "https://csmonitor.com/1980/1009/100932.html"
+    },
+    {
+     "name": "UPI (1981)",
+     "url": "https://www.upi.com/Archives/1981/05/02/The-seven-congressmen-convicted-of-political-corruption-in-the/5589357624000/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmfthompson",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Frank Thompson Jr. (D-NJ) convicted of Abscam bribery",
+   "grade": "g1",
+   "date": "1980–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Thompson, chairman of the House Administration Committee, was convicted in December 1980 by a Brooklyn jury of bribery and conspiracy after he was recorded accepting money for an Abscam 'sheik.' He had already lost re-election in November 1980 and was sentenced to three years.",
+   "response": "Thompson claimed entrapment; appeals courts affirmed.",
+   "sources": [
+    {
+     "name": "UPI (1981)",
+     "url": "https://www.upi.com/Archives/1981/08/13/Six-Abscam-defendants-sentenced-to-prison/2135366523200/"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/archive/6856075/nation-abscam-contd-2"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmjmurphy",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. John M. Murphy (D-NY) convicted of taking an unlawful gratuity in Abscam",
+   "grade": "g1",
+   "date": "1980–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Murphy, chairman of the Merchant Marine and Fisheries Committee, was convicted alongside Frank Thompson of receiving an unlawful gratuity, conflict of interest and conspiracy. He lost re-election in 1980 and was sentenced to three years in prison.",
+   "response": "Murphy denied wrongdoing and claimed entrapment.",
+   "sources": [
+    {
+     "name": "UPI (1981)",
+     "url": "https://www.upi.com/Archives/1981/08/13/Six-Abscam-defendants-sentenced-to-prison/2135366523200/"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/archive/6856075/nation-abscam-contd-2"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmkelly",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Richard Kelly (R-FL), only Republican convicted in Abscam",
+   "grade": "g1",
+   "date": "1981–1983",
+   "year": 1981,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Kelly was videotaped stuffing $25,000 into his pockets and was convicted of bribery in January 1981. A district judge set the verdict aside on entrapment grounds in 1982, but an appeals court reinstated it and he served about 13 months.",
+   "response": "Kelly said he took the cash as part of his own private investigation of suspicious characters.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2009/01/on_this_day_in_1981_kelly_conv.html"
+    },
+    {
+     "name": "UPI (1981)",
+     "url": "https://www.upi.com/Archives/1981/05/02/The-seven-congressmen-convicted-of-political-corruption-in-the/5589357624000/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmkoreagaterep",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Koreagate: House reprimands Reps. John McFall, Edward Roybal and Charles H. Wilson (all D-CA)",
+   "grade": "g2",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "After the ethics committee's Korean influence probe, the House reprimanded three California Democrats on October 13, 1978: McFall for failing to report Tongsun Park's contributions and using funds personally, Roybal for failing to report a $1,000 gift and a false sworn statement, and Wilson for a false statement about a cash gift. Rep. Edward Patten was cleared.",
+   "response": "The members said the omissions were errors; critics including Time called the probe's results meager.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,946849,00.html"
+    },
+    {
+     "name": "EBSCO Research Starter",
+     "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
+    },
+    {
+     "name": "CRS discipline report (webharvest)",
+     "url": "https://www.webharvest.gov/congress111th/20101205022259/http://rangel.house.gov/CRS%20Discipline%20Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmchwilson",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Charles H. Wilson (D-CA) censured for gifts, ghost employees and campaign funds",
+   "grade": "g2",
+   "date": "1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "On June 10, 1980 the House censured Wilson, already reprimanded in 1978, for accepting improper gifts from a person with interest in legislation, keeping 'ghost' employees and converting campaign funds to personal use. He lost his primary later that year.",
+   "response": "Wilson said the money was loans and denied intentional wrongdoing.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,954510,00.html"
+    },
+    {
+     "name": "CRS discipline report (webharvest)",
+     "url": "https://www.webharvest.gov/congress111th/20101205022259/http://rangel.house.gov/CRS%20Discipline%20Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmdiggs",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Charles Diggs (D-MI) convicted of payroll fraud and censured 414–0",
+   "grade": "g1",
+   "date": "1978–1980",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Diggs was convicted in October 1978 on 11 counts of mail fraud and false statements for inflating staff salaries and taking kickbacks to pay personal and office expenses. Re-elected, he was censured by the House 414–0 on July 31, 1979, resigned in June 1980 after the Supreme Court declined his appeal, and served 14 months.",
+   "response": "Diggs admitted misusing his payroll and agreed to repay about $40,000, but called the prosecution selective.",
+   "sources": [
+    {
+     "name": "History, Art & Archives, U.S. House",
+     "url": "https://history.house.gov/People/Detail/12254"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/USA/Politics/2010/1202/Charles-Rangel-censure-vote-Five-others-the-House-has-slapped-down/Rep.-Charles-Diggs-1979"
+    },
+    {
+     "name": "Christian Science Monitor (1980)",
+     "url": "https://csmonitor.com/1980/0715/071509.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmflood",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Daniel Flood (D-PA) resigns and pleads guilty to conspiracy over payoffs",
+   "grade": "g1",
+   "date": "1978–1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Flood, a senior Appropriations subcommittee chairman, was indicted for taking payoffs to steer federal grants; his 1979 trial ended in a hung jury. He resigned January 31, 1980 and in February pleaded guilty to one count of conspiracy to violate campaign laws, receiving a year of probation.",
+   "response": "Flood said he pleaded because a jury might find him guilty.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,912392,00.html"
+    },
+    {
+     "name": "Voteview",
+     "url": "https://voteview.com/person/3224/daniel-john-flood"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmbrehm",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Walter Brehm (R-OH) convicted of taking campaign contributions from his clerk",
+   "grade": "g1",
+   "date": "1951",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Republican",
+   "finding": "On April 30, 1951 a federal jury convicted Brehm of accepting a campaign contribution from one of his congressional clerks, a violation of the federal ban on officials soliciting money from employees; he was acquitted on a second count. He received a suspended sentence and fine and did not seek re-election in 1952.",
+   "response": "Brehm denied knowing the contribution was illegal.",
+   "sources": [
+    {
+     "name": "Wikipedia: Walter E. Brehm",
+     "url": "https://en.wikipedia.org/wiki/Walter_E._Brehm"
+    },
+    {
+     "name": "Time: The congress kickback",
+     "url": "https://time.com/archive/6797916/the-congress-kickback"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "hmbramblett",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Ernest Bramblett (R-CA) convicted over payroll padding",
+   "grade": "g1",
+   "date": "1954–1955",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "A federal jury found Bramblett guilty in 1954 of making false statements to the House disbursing office by listing staff who did no work and taking their salaries. He got a suspended sentence and $5,000 fine. In United States v. Bramblett (1955) the Supreme Court held the federal false-statements law covers statements to the legislative branch.",
+   "response": "Bramblett argued the House disbursing office was not a federal 'department or agency' under the statute; the Supreme Court rejected that.",
+   "sources": [
+    {
+     "name": "Wikipedia: Ernest K. Bramblett",
+     "url": "https://wikipedia.com/wiki/Ernest_K._Bramblett"
+    },
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "hmtlane",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Thomas J. Lane (D-MA) convicted of income tax evasion, then re-elected",
+   "grade": "g1",
+   "date": "1956",
+   "year": 1956,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Lane was convicted in 1956 of evading taxes on income including his congressional pay and served four months in prison. Massachusetts voters re-elected him three more times.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "hmboykinjohnson",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Reps. Frank Boykin (D-AL) and Thomas F. Johnson (D-MD) convicted in savings-and-loan influence case",
+   "grade": "g1",
+   "date": "1963–1968",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "In 1963 Boykin and Johnson were convicted of conflict of interest and conspiracy for taking money to press the Justice Department to drop mail-fraud indictments against a Maryland savings and loan; Johnson also gave a House speech defending the industry that the firm distributed. Boykin was fined $40,000 and pardoned by President Johnson in 1965. Johnson's conspiracy count was voided by the Supreme Court in 1966; he was retried and convicted on the conflict counts in 1968 and served about six months.",
+   "response": "Both denied wrongdoing; Johnson argued his speech was constitutionally protected.",
+   "sources": [
+    {
+     "name": "Justia: United States v. Johnson, 383 U.S. 169",
+     "url": "https://supreme.justia.com/cases/federal/us/383/169/case.html"
+    },
+    {
+     "name": "Wikipedia: United States v. Johnson (1966)",
+     "url": "https://en.wikipedia.org/wiki/United_States_v._Johnson_(1966)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmusvjohnson",
+   "area": "watergate",
+   "level": "courts",
+   "title": "United States v. Johnson: Speech or Debate Clause bars prosecutions built on a member's floor speech",
+   "grade": "lw",
+   "date": "1966",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "On February 24, 1966 the Supreme Court held that the government could not prove a bribery conspiracy using Rep. Thomas Johnson's House speech and his motives for it, because the Speech or Debate Clause protects legislative acts. It allowed retrial on charges that did not rely on the speech. Defense lawyers for members charged with corruption still invoke the precedent.",
+   "response": "The government argued the clause should not shield bribery; the Court left room to prosecute non-legislative conduct.",
+   "sources": [
+    {
+     "name": "Cornell LII: 383 U.S. 169",
+     "url": "https://www.law.cornell.edu/supremecourt/text/383/169"
+    },
+    {
+     "name": "Justia",
+     "url": "https://supreme.justia.com/cases/federal/us/383/169/case.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmdowdy",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. John Dowdy (D-TX) convicted of bribery and perjury; serves time for perjury",
+   "grade": "g1",
+   "date": "1971–1973",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "In 1971 Dowdy was convicted on eight counts, including taking a $25,000 bribe to intervene in a federal investigation of a Maryland home-improvement firm, and five perjury counts. In 1973 the Fourth Circuit overturned the bribery and conspiracy counts on Speech or Debate grounds, but he served 18 months for perjury.",
+   "response": "Dowdy maintained his innocence and did not seek re-election in 1972.",
+   "sources": [
+    {
+     "name": "Wikipedia: John Dowdy",
+     "url": "https://en.wikipedia.com/wiki/John_Dowdy"
+    },
+    {
+     "name": "Texas Observer (1972)",
+     "url": "https://www.texasobserver.org/explore/ustxtxb_obs_1972_01_21_50_00003-00000_000pdf7247/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmgallagher",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Cornelius Gallagher (D-NJ) pleads guilty to tax evasion",
+   "grade": "g1",
+   "date": "1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "Gallagher, indicted for income tax evasion, perjury and conspiracy, pleaded guilty in December 1972 to one tax-evasion count and served about two years in prison. He had lost his 1972 primary.",
+   "response": "Gallagher said he had been targeted by the FBI for criticizing J. Edgar Hoover.",
+   "sources": [
+    {
+     "name": "Fox News: Other congressmen convicted of crimes",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    },
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmpodell",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Bertram Podell (D-NY) pleads guilty to conspiracy and conflict of interest",
+   "grade": "g1",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "Podell pleaded guilty in October 1974 to conspiracy and conflict of interest for taking money funneled through his law firm to help a Florida airline win a route to the Bahamas. He was fined $5,000 and served four months in prison.",
+   "response": "Podell had insisted on his innocence until changing his plea mid-trial.",
+   "sources": [
+    {
+     "name": "Fox News: Other congressmen convicted of crimes",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    },
+    {
+     "name": "Wikipedia: List of United States federal officials convicted of corruption offenses",
+     "url": "https://Www.Wikipedia.org/wiki/List_of_United_States_federal_officials_convicted_of_corruption_offenses"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmbrasco",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Frank Brasco (D-NY) convicted of conspiracy over mob trucking payoffs",
+   "grade": "g1",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "Brasco was indicted in 1973 and convicted in 1974 of conspiracy to defraud the United States for taking payoffs from a Mafia-linked Bronx trucking company seeking Post Office mail-hauling contracts. He did not seek re-election and was sentenced to prison.",
+   "response": "Brasco denied taking bribes.",
+   "sources": [
+    {
+     "name": "Wikipedia: Frank J. Brasco",
+     "url": "https://Www.Wikipedia.org/wiki/Frank_Brasco"
+    },
+    {
+     "name": "Fox News: Other congressmen convicted of crimes",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmhinshaw",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Andrew Hinshaw (R-CA) convicted of bribery from his time as county assessor",
+   "grade": "g1",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "Hinshaw was convicted in January 1976 of accepting bribes while serving as Orange County tax assessor before entering Congress. He lost his primary that year and spent about a year in jail.",
+   "response": "Hinshaw denied the charges and served out his term.",
+   "sources": [
+    {
+     "name": "Fox News: Other congressmen convicted of crimes",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmhastingsny",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. James F. Hastings (R-NY) resigns, convicted of mail fraud over staff kickbacks",
+   "grade": "g1",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "Hastings resigned in January 1976 and was convicted later that year of mail fraud and false statements for a scheme in which staff members kicked back part of their salaries to him. He was sentenced to prison.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    },
+    {
+     "name": "Roll Call (2005)",
+     "url": "https://rollcall.com/2005/01/20/lamentable-ethics-in-congress-its-as-old-as-the-hill/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmsikes",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Robert Sikes (D-FL) reprimanded 381–3 for undisclosed financial interests",
+   "grade": "g2",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "After a Common Cause complaint, the Standards of Official Conduct Committee found Sikes, a senior Appropriations subcommittee chairman, failed to disclose holdings in companies that benefited from government contracts and his legislation. The House reprimanded him in July 1976 (H. Rept. 94-1364). He lost his subcommittee chairmanship in 1977 and retired in 1979.",
+   "response": "Sikes said the investments were open knowledge and did not influence his work.",
+   "sources": [
+    {
+     "name": "Voteview",
+     "url": "https://voteview.com/person/8507/robert-lee-fulton-sikes"
+    },
+    {
+     "name": "Wikipedia: Bob Sikes",
+     "url": "https://en.wikipedia.org/wiki/Bob_Sikes"
+    },
+    {
+     "name": "CRS discipline report (webharvest)",
+     "url": "https://www.webharvest.gov/congress111th/20101205022259/http://rangel.house.gov/CRS%20Discipline%20Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmtonry",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Richard Tonry (D-LA) resigns amid vote fraud, pleads guilty to illegal contributions",
+   "grade": "g1",
+   "date": "1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Tonry resigned in May 1977 amid a House challenge alleging vote fraud in his 1976 primary, then pleaded guilty to receiving illegal campaign contributions and served about six months. He lost the special primary to regain the seat.",
+   "response": "Tonry said he was unaware of fraud by supporters.",
+   "sources": [
+    {
+     "name": "Fox News: Other congressmen convicted of crimes",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmhelstoski",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Henry Helstoski (D-NJ) bribery indictment dismissed under Speech or Debate Clause",
+   "grade": "g3",
+   "date": "1976–1980",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "Helstoski was indicted in 1976 for allegedly taking money from aliens in exchange for introducing private immigration bills, and lost re-election that year. After the Supreme Court ruled in 1979 that evidence of legislative acts could not be used, the trial court found the grand jury was tainted and dismissed the indictment; the Third Circuit affirmed.",
+   "response": "Helstoski denied wrongdoing and argued the prosecution relied on his legislative acts.",
+   "sources": [
+    {
+     "name": "Justia: law.justia.com 635 F.2d 200",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/635/200/136145/"
+    },
+    {
+     "name": "Cornell LII: 442 U.S. 477",
+     "url": "https://www.law.cornell.edu/supremecourt/text/442/477"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmusvhelstoski",
+   "area": "watergate",
+   "level": "courts",
+   "title": "United States v. Helstoski: prosecutors may not use evidence of a member's legislative acts",
+   "grade": "lw",
+   "date": "1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "On June 18, 1979 the Supreme Court held that in a bribery prosecution the government may not introduce evidence of past legislative acts, such as introducing bills, and in a companion case that a member can appeal before trial because the clause protects against being tried. The ruling shapes every later corruption case against members, including Jefferson's and Menendez's.",
+   "response": "Dissenters warned the rule would make bribery of members very hard to prove.",
+   "sources": [
+    {
+     "name": "Cornell LII: 442 U.S. 477",
+     "url": "https://www.law.cornell.edu/supremecourt/text/442/477"
+    },
+    {
+     "name": "Justia",
+     "url": "https://supreme.justia.com/cases/federal/us/442/477/case.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmeilberg",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Rep. Joshua Eilberg (D-PA) pleads guilty to conflict of interest",
+   "grade": "g1",
+   "date": "1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Eilberg, chairman of the House immigration subcommittee, lost re-election in 1978 and three months later pleaded guilty to conflict-of-interest charges over fees his law firm received from a Philadelphia hospital seeking a federal grant. He was sentenced to five years' probation and a $10,000 fine. His call to President Carter had preceded the firing of U.S. Attorney David Marston, who was investigating him.",
+   "response": "Eilberg denied influencing Marston's firing.",
+   "sources": [
+    {
+     "name": "Wikipedia: Joshua Eilberg",
+     "url": "https://en.wikipedia.org/wiki/Joshua_Eilberg"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmrichmond",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Fred Richmond (D-NY) pleads guilty to tax evasion and illegal gratuity, resigns",
+   "grade": "g1",
+   "date": "1982",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "In August 1982 Richmond resigned and pleaded guilty to income tax evasion, marijuana possession and paying an illegal gratuity to a Brooklyn Navy Yard employee. He served about nine months in prison.",
+   "response": "Richmond apologized and withdrew from his re-election race.",
+   "sources": [
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    },
+    {
+     "name": "Roll Call (2005)",
+     "url": "https://rollcall.com/2005/01/20/lamentable-ethics-in-congress-its-as-old-as-the-hill/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmhansen",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. George Hansen (R-ID) convicted of false disclosure and reprimanded 354–52",
+   "grade": "g1",
+   "date": "1983–1984",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Hansen was the first member convicted under the 1978 Ethics in Government Act's disclosure rules: in April 1984 a jury found he concealed about $334,000 in loans and profits, including an $87,000 silver-trading profit and loans linked to Nelson Bunker Hunt. The House reprimanded him July 31, 1984 (H. Res. 558) and he narrowly lost re-election; he was sentenced to 5–15 months. The disclosure conviction was later vacated after a 1995 Supreme Court ruling narrowed the false-statements law.",
+   "response": "Hansen said the disclosure rules were unclear and that his wife's finances were separate.",
+   "sources": [
+    {
+     "name": "History, Art & Archives, U.S. House",
+     "url": "https://history.house.gov/People/Listing/H/HANSEN,-George-Vernon-(H000171)/"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/archive/6860529/washington-facing-a-house-reprimand"
+    },
+    {
+     "name": "Christian Science Monitor (1984)",
+     "url": "https://csmonitor.com/1984/0404/040442.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmaumurphy",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Austin Murphy (D-PA) reprimanded 324–68 for ghost voting and no-show staffer",
+   "grade": "g2",
+   "date": "1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "The ethics committee found Murphy let another person cast his votes on the House floor, kept a person on a subcommittee payroll who did not perform official duties, and let official resources benefit his former law firm. The House reprimanded him December 18, 1987 (H. Res. 335). He served until 1995.",
+   "response": "Murphy accepted the reprimand but disputed several findings.",
+   "sources": [
+    {
+     "name": "Voteview",
+     "url": "https://voteview.com/person/14441/austin-john-murphy"
+    },
+    {
+     "name": "Observer-Reporter (2024)",
+     "url": "https://www.observer-reporter.com/news/local-news/2024/apr/17/austin-murphy-longtime-congressman-regional-political-leader-dies-at-96/"
+    },
+    {
+     "name": "CRS discipline report (webharvest)",
+     "url": "https://www.webharvest.gov/congress111th/20101205022259/http://rangel.house.gov/CRS%20Discipline%20Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmbiaggi",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Mario Biaggi (D-NY) convicted twice, including Wedtech racketeering; resigns",
+   "grade": "g1",
+   "date": "1987–1988",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "Biaggi was convicted in 1987 of accepting an illegal gratuity (a vacation) from Brooklyn party boss Meade Esposito, and in August 1988 of 15 counts including racketeering, extortion and bribery for taking $1.8 million in Wedtech stock to help the Bronx company win no-bid defense contracts. He resigned August 5, 1988 as the House moved toward expulsion and was sentenced to eight years.",
+   "response": "Biaggi, a decorated former police officer, maintained his innocence; he was released early in 1991 for ill health.",
+   "sources": [
+    {
+     "name": "UPI (1988)",
+     "url": "https://www.upi.com/Archives/1988/11/19/Ex-Congressman-Biaggi-ordered-imprisoned/4874595918800/"
+    },
+    {
+     "name": "Deseret News (1988)",
+     "url": "https://www.deseret.com/1988/11/18/18784752/biaggi-gets-8-years-for-wedtech-role/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmgarcia",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Robert Garcia (D-NY) convicted in Wedtech extortion; convictions overturned twice",
+   "grade": "g3",
+   "date": "1989–1992",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "Garcia was convicted in October 1989 of extorting payments from Wedtech through his wife and resigned in January 1990. An appeals court overturned the verdict, he was convicted again on retrial in 1991, and that verdict was also overturned; prosecutors did not try him a third time.",
+   "response": "Garcia maintained the payments were a legitimate loan and consulting fee.",
+   "sources": [
+    {
+     "name": "Wikipedia: Wedtech scandal",
+     "url": "https://en.wikipedia.org/wiki/Wedtech_scandal"
+    },
+    {
+     "name": "Riverdale Press",
+     "url": "https://riverdalepress.com/stories/wedtech-trial-finally-begins-bronx-pols-jailed,36570"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmswindall",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Pat Swindall (R-GA) convicted of perjury over money-laundering sting",
+   "grade": "g1",
+   "date": "1988–1989",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Swindall was indicted in 1988 for lying to a federal grand jury about his discussions with an undercover agent offering a loan of laundered drug money, and lost re-election. In June 1989 a jury convicted him on nine perjury counts; he was sentenced to a year in prison and fined $30,450, and served the term after appeals.",
+   "response": "Swindall said he was entrapped and that he had not known the money was illicit.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor (1989)",
+     "url": "https://m.csmonitor.com/1989/0622/aperj.html"
+    },
+    {
+     "name": "Atlanta Magazine",
+     "url": "https://www.atlantamagazine.com/great-reads/pat-swindall-2011/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmlukens",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Donald 'Buz' Lukens (R-OH) convicted of sex with a 16-year-old; later of bribery",
+   "grade": "g1",
+   "date": "1989–1996",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Lukens was convicted in 1989 of contributing to the delinquency of a minor for having sex with a 16-year-old girl. He lost his 1990 primary and resigned that October as the ethics committee opened an inquiry into a separate allegation involving a Capitol elevator operator. In 1996 he was convicted of bribery and conspiracy for taking payments while in office.",
+   "response": "Lukens denied the elevator allegation and appealed his convictions.",
+   "sources": [
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmbustamante",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Albert Bustamante (D-TX) convicted of racketeering and taking an illegal gratuity",
+   "grade": "g1",
+   "date": "1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "After losing re-election in 1992, Bustamante was tried in 1993 on racketeering and influence-peddling charges, including taking money to help a food-service contractor keep an Air Force contract in San Antonio. He was convicted of racketeering and accepting an illegal gratuity and sentenced to prison.",
+   "response": "Bustamante denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Houston Press",
+     "url": "https://www.houstonpress.com/?p=224052"
+    },
+    {
+     "name": "Wikipedia: List of United States federal officials convicted of corruption offenses",
+     "url": "https://Www.Wikipedia.org/wiki/List_of_United_States_federal_officials_convicted_of_corruption_offenses"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmmavroules",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Nicholas Mavroules (D-MA) pleads guilty to 15 counts including racketeering",
+   "grade": "g1",
+   "date": "1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Indicted in 1992 on 17 counts of racketeering, bribery, extortion and tax charges tied to gifts and favors while he chaired a House Armed Services subcommittee, Mavroules lost re-election and in 1993 pleaded guilty to 15 counts. He served 15 months in prison.",
+   "response": "Mavroules had initially denied all charges.",
+   "sources": [
+    {
+     "name": "Wikipedia: Nicholas Mavroules",
+     "url": "https://en.wikipedia.org/wiki/Nicholas_Mavroules"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmhubbard",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Carroll Hubbard (D-KY) pleads guilty to three felonies after House bank scandal",
+   "grade": "g1",
+   "date": "1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Hubbard wrote 152 overdrafts at the House bank and lost his 1992 primary. In 1994 he pleaded guilty to three felonies including conspiracy to impede the Federal Election Commission, theft of government property by using staff for his wife's campaign, and obstruction, and served about two years in prison.",
+   "response": "Hubbard apologized; he later sought office again unsuccessfully.",
+   "sources": [
+    {
+     "name": "Wikipedia: Carroll Hubbard",
+     "url": "https://en.wikipedia.org/wiki/Carroll_Hubbard"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://www.rollcall.com/news/home/tbt-disgraced-member-finds-love-after-prison"
+    },
+    {
+     "name": "Spectrum News (2022)",
+     "url": "https://spectrumnews1.com/ky/louisville/news/2022/11/15/former-kentucky-congressman-carroll-hubbard-dies"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmfauntroy",
+   "area": "modern",
+   "level": "congress",
+   "title": "Del. Walter Fauntroy (D-DC) pleads guilty to false financial disclosure",
+   "grade": "g1",
+   "date": "1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Arising from the Justice Department's House bank investigation, the former D.C. delegate was charged in March 1995 with filing a false disclosure form that hid unauthorized income, and pleaded guilty under an agreement recommending probation.",
+   "response": "Fauntroy accepted responsibility and received probation and community service.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (1995)",
+     "url": "https://www.justice.gov/archive/opa/pr/Pre_96/March95/153.txt.html"
+    },
+    {
+     "name": "History, Art & Archives, U.S. House",
+     "url": "https://history.house.gov/People/Listing/F/FAUNTROY%2C-Walter-Edward-%28F000046%29/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmwtucker",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Walter Tucker III (D-CA) convicted of extortion as Compton mayor and tax evasion",
+   "grade": "g1",
+   "date": "1995–1996",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Tucker was convicted in December 1995 of extorting about $30,000 in bribes from a company seeking a waste-to-energy project while he was mayor of Compton, and of tax evasion. He resigned and was sentenced in 1996 to 27 months in prison.",
+   "response": "Tucker said he was entrapped by an FBI informant.",
+   "sources": [
+    {
+     "name": "Black Americans in Congress profile (webharvest)",
+     "url": "https://www.webharvest.gov/congress111th/20101202103033/http://baic.house.gov/member-profiles/profile.html?intID=54"
+    },
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmkolter",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Joseph Kolter (D-PA) pleads guilty in House Post Office embezzlement",
+   "grade": "g1",
+   "date": "1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "House Postmaster Robert Rota's 1993 guilty plea implicated Kolter and Dan Rostenkowski in converting office stamp vouchers to cash. Kolter pleaded guilty in 1996 to conspiring with Rota to embezzle about $9,300 in public funds, and was sentenced to six months, a $20,000 fine and restitution.",
+   "response": "Kolter had denied the charges before pleading.",
+   "sources": [
+    {
+     "name": "Wikipedia: Joseph P. Kolter",
+     "url": "https://en.wikipedia.org/wiki/Joseph_P._Kolter"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmhousecode",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House creates Standards of Official Conduct committee and first Code of Conduct",
+   "grade": "ac",
+   "date": "1967–1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After the Powell and Bobby Baker affairs, the House made a select ethics committee permanent as the Committee on Standards of Official Conduct in 1967 and adopted its first Code of Official Conduct and financial disclosure rule in 1968. The committee's investigations underlie every later House reprimand and censure, including Koreagate, Gingrich, Rangel and Santos.",
+   "response": "Critics long faulted the committee for rarely acting without outside pressure, leading to the 2008 Office of Congressional Ethics.",
+   "sources": [
+    {
+     "name": "Deschler's Precedents, vol. 3 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V3/html/GPO-HPREC-DESCHLERS-V3-3.htm"
+    },
+    {
+     "name": "House Practice, ch. 26 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-26.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "hmhford",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Harold Ford Sr. (D-TN) acquitted of bank and mail fraud after six-year case",
+   "grade": "g3",
+   "date": "1987–1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Ford was indicted in 1987 on bank fraud, mail fraud and conspiracy charges alleging he took about $1.2 million in sham loans from the Butcher brothers' banking empire. A 1990 trial ended in a hung jury; in April 1993 a second jury, drawn from outside Memphis, acquitted him on all 18 counts.",
+   "response": "Ford called the prosecution racially and politically motivated; the Clinton Justice Department's attempt to drop the case before retrial was refused by the judge.",
+   "sources": [
+    {
+     "name": "UPI (1993)",
+     "url": "https://www.upi.com/Archives/1993/04/10/Tennessee-Congressman-Ford-acquitted-on-fraud-charges/6804734414400/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2009/04/on_this_day_in_3.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmshuster",
+   "area": "modern",
+   "level": "congress",
+   "title": "Ethics Committee rebukes Rep. Bud Shuster (R-PA) over ties to lobbyist ex-aide",
+   "grade": "g2",
+   "date": "2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "In October 2000 the ethics committee found that Shuster, chairman of the Transportation Committee, brought discredit on the House through his dealings with his former chief of staff turned lobbyist Ann Eppard, including letting her lobby his office within a year of leaving and accepting improper campaign and travel benefits, and issued a letter of reproval. Shuster resigned in early 2001.",
+   "response": "Shuster accepted the finding and said he had violated no laws.",
+   "sources": [
+    {
+     "name": "House Report 106-1044 (Congress.gov)",
+     "url": "https://www.congress.gov/106/crpt/hrpt1044/CRPT-106hrpt1044.pdf#page=+17"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "hmjanklow",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Bill Janklow (R-SD) convicted of manslaughter in fatal crash; resigns",
+   "grade": "g1",
+   "date": "2003–2004",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Janklow, a four-term governor, ran a stop sign at speed on August 16, 2003 and killed motorcyclist Randy Scott. A jury convicted him on December 8, 2003 of second-degree manslaughter, reckless driving, speeding and running a stop sign; he resigned effective January 20, 2004, avoiding an ethics inquiry, and served 100 days in jail.",
+   "response": "Janklow testified a diabetic reaction caused the crash and apologized to the Scott family.",
+   "sources": [
+    {
+     "name": "NPR (2003)",
+     "url": "https://www.npr.org/2003/12/09/1538846/rep-janklow-to-resign-after-manslaughter-conviction"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/janklow-guilty-in-fatal-crash"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/law-july-dec03-janklow_12-09"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "hmdelayadmon",
+   "area": "recent",
+   "level": "congress",
+   "title": "Ethics Committee admonishes Majority Leader Tom DeLay (R-TX) three times",
+   "grade": "g2",
+   "date": "2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In a unanimous October 6, 2004 letter the ethics committee admonished DeLay for creating the appearance of linking political donations from Westar Energy to legislative action and for using the Federal Aviation Administration to track Texas Democratic legislators during redistricting. Days earlier it had admonished him for offering to back a member's son's campaign in exchange for his Medicare vote.",
+   "response": "DeLay said the committee had dismissed the complaint's core charges and that he broke no laws.",
+   "sources": [
+    {
+     "name": "House Ethics Committee letter to Rep. DeLay",
+     "url": "https://ethics.house.gov/?p=8367"
+    },
+    {
+     "name": "NPR (2004)",
+     "url": "https://www.npr.org/2004/10/07/4074847/house-ethics-committee-again-reprimands-delay"
+    },
+    {
+     "name": "Christian Science Monitor (2004)",
+     "url": "https://www.csmonitor.com/2004/1006/p02s01-uspo.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "hmfoley",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Mark Foley (R-FL) page scandal: Ethics finds House leaders negligent, no sanctions",
+   "grade": "g4",
+   "date": "2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Foley resigned in September 2006 after sexually explicit messages to former teenage House pages surfaced. The ethics committee's December 8, 2006 report (H. Rept. 109-733) found Speaker Hastert's office and others were negligent and 'willfully ignorant' of warnings, but that no House rules were broken and no member was sanctioned. Foley was not charged.",
+   "response": "Public Citizen called the report a cover-up; Republican leaders said they acted on what they knew.",
+   "sources": [
+    {
+     "name": "House Report 109-733 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-109hrpt733/html/CRPT-109hrpt733.htm"
+    },
+    {
+     "name": "NPR (2006)",
+     "url": "https://www.npr.org/2006/12/08/6599949/house-leadership-chided-for-foley-scandal"
+    },
+    {
+     "name": "Public Citizen",
+     "url": "https://www.citizen.org/news/foley-report-shows-house-ethics-process-is-a-cover-up-makes-clear-the-need-for-independent-ethics-monitor/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "hmlrichardson",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Laura Richardson (D-CA) reprimanded and fined for forcing staff to work on her campaign",
+   "grade": "g2",
+   "date": "2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The ethics committee found Richardson compelled official staff to work on her 2010 campaign and run personal errands, and obstructed its inquiry. The House reprimanded her by unanimous consent on August 2, 2012 (H. Res. 755) and she was fined $10,000. She lost re-election that November.",
+   "response": "Richardson accepted the findings while saying she did not intend to violate rules.",
+   "sources": [
+    {
+     "name": "Roll Call (2020)",
+     "url": "https://rollcall.com/2020/07/31/rep-schweikert-sanctioned-in-rare-action-on-house-floor/"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/richardson-only-latest-house-member-face-punishment-164616691.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "hmhastert",
+   "area": "recent",
+   "level": "congress",
+   "title": "Former Speaker Dennis Hastert (R-IL) pleads guilty to structuring hush-money withdrawals",
+   "grade": "g1",
+   "date": "2015–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Hastert, House Speaker 1999–2007, pleaded guilty in October 2015 to structuring bank withdrawals to evade reporting rules while paying $3.5 million in hush money to a man he had sexually abused as a high school wrestling coach. In April 2016 a judge called him a 'serial child molester' and sentenced him to 15 months; the statute of limitations barred sex charges.",
+   "response": "Hastert apologized in court for mistreating some of his former athletes.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/dennis_hastert_sentenced"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/dennis-hastert-sentenced-to-15-months-in-prison"
+    },
+    {
+     "name": "Illinois Public Media",
+     "url": "https://will.illinois.edu/news/story/hastert-sentenced-to-15-months-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "hmweiner",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Former Rep. Anthony Weiner (D-NY) pleads guilty to sending obscene material to a minor",
+   "grade": "g1",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Weiner, who resigned from Congress in 2011 over a sexting scandal, pleaded guilty in May 2017 to transferring obscene material to a 15-year-old girl. On September 25, 2017 Judge Denise Cote sentenced him to 21 months in prison and he must register as a sex offender. The FBI's probe of his laptop led to Comey's October 2016 letter reopening the Clinton email review.",
+   "response": "Weiner told the court: 'I have a disease but I do not have an excuse.'",
+   "sources": [
+    {
+     "name": "NPR (2017)",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/09/25/553455099/anthony-weiner-sentenced-to-21-months-in-prison"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/anthony-weiner-sentenced-21-months-sexting-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "hmschweikert",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. David Schweikert (R-AZ) reprimanded and fined $50,000 for 11 ethics violations",
+   "grade": "g2",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The ethics committee found Schweikert let his office misuse taxpayer funds, failed to report campaign loans and expenditures accurately, pressured staff to do campaign work and was not candid with investigators. The House reprimanded him by voice vote on July 31, 2020 (H. Res. 1074), the first floor reprimand since 2012, and he paid a $50,000 fine.",
+   "response": "Schweikert accepted the findings and blamed his former chief of staff for many of the violations.",
+   "sources": [
+    {
+     "name": "House Report 116-465 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-116hrpt465/html/CRPT-116hrpt465-pt1.htm"
+    },
+    {
+     "name": "Roll Call (2020)",
+     "url": "https://rollcall.com/2020/07/30/misuse-of-taxpayer-funds-leads-ethics-committee-to-reprimand-and-fine-rep-schweikert/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "hmmtg",
+   "area": "biden",
+   "level": "congress",
+   "title": "House strips Rep. Marjorie Taylor Greene (R-GA) of committee seats 230–199",
+   "grade": "g2",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On February 4, 2021 the House voted 230–199, with 11 Republicans joining Democrats, to remove Greene from the Education and Budget committees over social media posts promoting conspiracy theories and endorsing violence against Speaker Pelosi before she took office. It was the first time the majority removed a minority member from committees this way; Republicans did the same to Democrats Ilhan Omar, Adam Schiff and Eric Swalwell in 2023.",
+   "response": "Greene said she regretted some past posts; Republicans called it a dangerous partisan precedent.",
+   "sources": [
+    {
+     "name": "NPR (2021)",
+     "url": "https://www.npr.org/2021/02/04/963785609/house-to-vote-on-stripping-rep-marjorie-taylor-greene-from-2-key-committees"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/house-votes-to-remove-rep-marjorie-taylor-greene-from-committees"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "hmmyers2022",
+   "area": "biden",
+   "level": "congress",
+   "title": "Ex-Rep. Ozzie Myers (D-PA) pleads guilty to bribing election officials to stuff ballot boxes",
+   "grade": "g1",
+   "date": "2020–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Four decades after his Abscam expulsion, Myers pleaded guilty in 2022 to paying a Philadelphia judge of elections to add fraudulent votes for candidates his consulting clients backed in primaries from 2014 to 2018. He was sentenced to 30 months in prison.",
+   "response": "Myers had initially pleaded not guilty.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, E.D. Pa.",
+     "url": "https://www.justice.gov/usao-edpa/pr/former-us-congressman-and-philadelphia-political-operative-pleads-guilty-election-fraud"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/former-pennsylvania-democratic-congressman-charged-bribery-ballot-stuffing-n1234704"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -28325,6 +29719,342 @@
    "to": "scroberts25",
    "type": "timing_or_shared_actors",
    "why": "Modern judicial removals, through Porteous in 2010, rested on corruption or crimes, not on how judges ruled."
+  },
+  {
+   "id": "L973",
+   "from": "hmpowell",
+   "to": "hmpowellvmc",
+   "type": "documented_sequence",
+   "why": "Powell's exclusion led directly to his lawsuit and the 1969 Supreme Court ruling."
+  },
+  {
+   "id": "L974",
+   "from": "hmpowellvmc",
+   "to": "csantos",
+   "type": "documented_sequence",
+   "why": "Because Powell bars exclusion for misconduct, the House had to use a two-thirds expulsion vote to remove George Santos."
+  },
+  {
+   "id": "L975",
+   "from": "hmpowellvmc",
+   "to": "hmmyers",
+   "type": "documented_sequence",
+   "why": "Under the Powell rule the House removed Myers by two-thirds expulsion rather than exclusion."
+  },
+  {
+   "id": "L976",
+   "from": "hmpowell",
+   "to": "hmhousecode",
+   "type": "documented_sequence",
+   "why": "The Powell affair helped push the House to make its ethics committee permanent and adopt a code of conduct."
+  },
+  {
+   "id": "L977",
+   "from": "hmhousecode",
+   "to": "hmsikes",
+   "type": "documented_sequence",
+   "why": "The 1968 disclosure rule was the basis for Sikes's 1976 reprimand for undisclosed holdings."
+  },
+  {
+   "id": "L978",
+   "from": "hmhousecode",
+   "to": "xoce2008",
+   "type": "documented_sequence",
+   "why": "Complaints that the 1967 committee rarely acted led to creation of the independent Office of Congressional Ethics."
+  },
+  {
+   "id": "L979",
+   "from": "hmmyers",
+   "to": "cabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Myers was one of the six House members convicted in the Abscam sting."
+  },
+  {
+   "id": "L980",
+   "from": "hmlederer",
+   "to": "cabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Lederer was convicted in the same Abscam sting."
+  },
+  {
+   "id": "L981",
+   "from": "hmjenrette",
+   "to": "wabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Jenrette was convicted in the Abscam sting."
+  },
+  {
+   "id": "L982",
+   "from": "hmfthompson",
+   "to": "wabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Thompson was convicted in the Abscam sting."
+  },
+  {
+   "id": "L983",
+   "from": "hmjmurphy",
+   "to": "hmfthompson",
+   "type": "timing_or_shared_actors",
+   "why": "Murphy and Thompson were tried and convicted together by the same Brooklyn jury."
+  },
+  {
+   "id": "L984",
+   "from": "hmkelly",
+   "to": "cabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Kelly was the only Republican convicted in Abscam."
+  },
+  {
+   "id": "L985",
+   "from": "hmmyers",
+   "to": "hmlederer",
+   "type": "documented_sequence",
+   "why": "Myers's expulsion set the precedent that led the ethics committee to recommend Lederer's expulsion, prompting his resignation."
+  },
+  {
+   "id": "L986",
+   "from": "hmmyers",
+   "to": "hmmyers2022",
+   "type": "timing_or_shared_actors",
+   "why": "The same former member expelled for Abscam bribery later pleaded guilty to election bribery."
+  },
+  {
+   "id": "L987",
+   "from": "hmkoreagaterep",
+   "to": "kkoreagate",
+   "type": "timing_or_shared_actors",
+   "why": "The reprimands came from the same Korean influence investigation that produced Richard Hanna's guilty plea."
+  },
+  {
+   "id": "L988",
+   "from": "hmkoreagaterep",
+   "to": "kpassman",
+   "type": "timing_or_shared_actors",
+   "why": "Passman was the other former member prosecuted in Koreagate."
+  },
+  {
+   "id": "L989",
+   "from": "hmkoreagaterep",
+   "to": "hmchwilson",
+   "type": "documented_sequence",
+   "why": "Wilson, reprimanded in 1978, was censured in 1980 for further misconduct."
+  },
+  {
+   "id": "L990",
+   "from": "hmdiggs",
+   "to": "hmchwilson",
+   "type": "timing_or_shared_actors",
+   "why": "The 1979 Diggs and 1980 Wilson censures were the first House censures since 1921."
+  },
+  {
+   "id": "L991",
+   "from": "hmdiggs",
+   "to": "xstuddscrane",
+   "type": "timing_or_shared_actors",
+   "why": "Diggs's censure was the precedent the House next followed in censuring Studds and Crane in 1983."
+  },
+  {
+   "id": "L992",
+   "from": "hmusvjohnson",
+   "to": "hmboykinjohnson",
+   "type": "documented_sequence",
+   "why": "The Johnson ruling arose from and partly voided the Boykin-Johnson conviction."
+  },
+  {
+   "id": "L993",
+   "from": "hmusvjohnson",
+   "to": "hmdowdy",
+   "type": "documented_sequence",
+   "why": "The Fourth Circuit applied the Johnson Speech or Debate rule to overturn Dowdy's bribery counts."
+  },
+  {
+   "id": "L994",
+   "from": "hmusvjohnson",
+   "to": "hmusvhelstoski",
+   "type": "documented_sequence",
+   "why": "Helstoski extended Johnson's bar on using legislative acts as evidence."
+  },
+  {
+   "id": "L995",
+   "from": "hmusvhelstoski",
+   "to": "hmhelstoski",
+   "type": "documented_sequence",
+   "why": "After the ruling the trial court dismissed Helstoski's indictment."
+  },
+  {
+   "id": "L996",
+   "from": "hmusvhelstoski",
+   "to": "cjefferson",
+   "type": "documented_sequence",
+   "why": "Jefferson's defense invoked Speech or Debate protections shaped by Helstoski, contesting the raid on his House office."
+  },
+  {
+   "id": "L997",
+   "from": "hmusvhelstoski",
+   "to": "cmenendez",
+   "type": "documented_sequence",
+   "why": "Menendez's bribery prosecution had to avoid evidence of legislative acts under the Helstoski rule."
+  },
+  {
+   "id": "L998",
+   "from": "cbribery201",
+   "to": "hmjenrette",
+   "type": "documented_sequence",
+   "why": "Abscam members were prosecuted under the 1962 federal bribery statute."
+  },
+  {
+   "id": "L999",
+   "from": "cbribery201",
+   "to": "hmjmurphy",
+   "type": "documented_sequence",
+   "why": "Murphy's unlawful-gratuity conviction rested on the 1962 bribery and gratuity statute."
+  },
+  {
+   "id": "L1000",
+   "from": "weiga",
+   "to": "hmhansen",
+   "type": "documented_sequence",
+   "why": "Hansen was the first member convicted for false disclosure under the 1978 Ethics in Government Act."
+  },
+  {
+   "id": "L1001",
+   "from": "weiga",
+   "to": "hmfauntroy",
+   "type": "documented_sequence",
+   "why": "Fauntroy pleaded guilty to filing a false disclosure form required by the 1978 act."
+  },
+  {
+   "id": "L1002",
+   "from": "hmbiaggi",
+   "to": "pwedtech",
+   "type": "timing_or_shared_actors",
+   "why": "Biaggi was the central congressional figure convicted in the Wedtech contracting scandal."
+  },
+  {
+   "id": "L1003",
+   "from": "hmgarcia",
+   "to": "pwedtech",
+   "type": "timing_or_shared_actors",
+   "why": "Garcia was the second Bronx congressman charged in the Wedtech scandal."
+  },
+  {
+   "id": "L1004",
+   "from": "hmhubbard",
+   "to": "chousebank",
+   "type": "timing_or_shared_actors",
+   "why": "Hubbard's 152 House bank overdrafts preceded his defeat and prosecution."
+  },
+  {
+   "id": "L1005",
+   "from": "hmfauntroy",
+   "to": "chousebank",
+   "type": "documented_sequence",
+   "why": "Fauntroy's charge came out of the Justice Department's House bank investigation."
+  },
+  {
+   "id": "L1006",
+   "from": "hmkolter",
+   "to": "xrostenkowski",
+   "type": "timing_or_shared_actors",
+   "why": "Kolter and Rostenkowski were both implicated by the House Postmaster in the Post Office scandal."
+  },
+  {
+   "id": "L1007",
+   "from": "hmeilberg",
+   "to": "hmflood",
+   "type": "timing_or_shared_actors",
+   "why": "Both Pennsylvania Democrats were under investigation by U.S. Attorney David Marston, whose 1978 firing followed Eilberg's call to Carter."
+  },
+  {
+   "id": "L1008",
+   "from": "hmdelayadmon",
+   "to": "cdelay",
+   "type": "timing_or_shared_actors",
+   "why": "DeLay's 2004 admonishments preceded his 2005 Texas indictment and resignation as majority leader."
+  },
+  {
+   "id": "L1009",
+   "from": "hmdelayadmon",
+   "to": "cabramoff",
+   "type": "timing_or_shared_actors",
+   "why": "DeLay's ethics troubles overlapped with the Abramoff scandal involving his former aides."
+  },
+  {
+   "id": "L1010",
+   "from": "hmfoley",
+   "to": "hmhastert",
+   "type": "timing_or_shared_actors",
+   "why": "Speaker Hastert was faulted in the Foley report years before his own abuse of minors came to light."
+  },
+  {
+   "id": "L1011",
+   "from": "hmfoley",
+   "to": "xoce2008",
+   "type": "documented_sequence",
+   "why": "Criticism of the Foley inquiry fed the push for an independent Office of Congressional Ethics."
+  },
+  {
+   "id": "L1012",
+   "from": "hmweiner",
+   "to": "pclintonemail",
+   "type": "documented_sequence",
+   "why": "The FBI's seizure of Weiner's laptop led Comey to reopen the Clinton email review in October 2016."
+  },
+  {
+   "id": "L1013",
+   "from": "hmlrichardson",
+   "to": "hmschweikert",
+   "type": "timing_or_shared_actors",
+   "why": "Schweikert's 2020 reprimand was the first on the House floor since Richardson's in 2012."
+  },
+  {
+   "id": "L1014",
+   "from": "hmmtg",
+   "to": "xgosar",
+   "type": "timing_or_shared_actors",
+   "why": "Greene's removal set the pattern followed when the House censured Gosar and stripped his committees in 2021."
+  },
+  {
+   "id": "L1015",
+   "from": "hmmtg",
+   "to": "xschiffcensure",
+   "type": "timing_or_shared_actors",
+   "why": "After Greene's removal, the next majority used committee removals and censures against Democrats including Schiff."
+  },
+  {
+   "id": "L1016",
+   "from": "hmchwilson",
+   "to": "crangel",
+   "type": "timing_or_shared_actors",
+   "why": "Rangel's 2010 censure was for financial misconduct like Wilson's 1980 censure."
+  },
+  {
+   "id": "L1017",
+   "from": "kmay",
+   "to": "hmbrehm",
+   "type": "timing_or_shared_actors",
+   "why": "The first postwar convictions of House members came in quick succession under Truman."
+  },
+  {
+   "id": "L1018",
+   "from": "kparnell",
+   "to": "hmbramblett",
+   "type": "timing_or_shared_actors",
+   "why": "Thomas and Bramblett were both convicted of congressional payroll padding."
+  },
+  {
+   "id": "L1019",
+   "from": "hmbramblett",
+   "to": "hmdiggs",
+   "type": "timing_or_shared_actors",
+   "why": "Diggs's payroll kickbacks were prosecuted as false statements, as Bramblett's were."
+  },
+  {
+   "id": "L1020",
+   "from": "hmjanklow",
+   "to": "xtraficant",
+   "type": "timing_or_shared_actors",
+   "why": "Janklow resigned to avoid the ethics inquiry and expulsion that Traficant had faced a year earlier."
   }
  ],
  "threads": [
