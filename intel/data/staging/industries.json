@@ -1,0 +1,243 @@
+{
+ "items": [
+  {
+   "id": "bpacrr",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Pacific Railway Acts grant land and bonds to railroads",
+   "grade": "lw",
+   "date": "1862–1864",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Both",
+   "finding": "The 1862 Pacific Railway Act, signed by Lincoln, gave the Union Pacific and Central Pacific alternating sections of public land and federal bonds ($16,000–$48,000 per mile) to build the transcontinental line; the 1864 act doubled the land grants. Congress granted roughly 174 million acres to railroads in this era, the first large direct land grants to corporations. The subsidy structure set up the Crédit Mobilier construction-company fraud.",
+   "response": "Supporters argued the grants were the only way to finance a line through unsettled territory and bind California to the Union.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/pacific-railway-act"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/common/generic/PacificRailwayActof1862.htm"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/money/Pacific-Railway-Acts"
+    }
+   ]
+  },
+  {
+   "id": "bicc",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Interstate Commerce Act creates first federal regulator of an industry",
+   "grade": "lw",
+   "date": "1887",
+   "year": 1887,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "After farmers and shippers complained of railroad rate discrimination and the Supreme Court's 1886 Wabash ruling barred states from regulating interstate rates, Congress passed the Interstate Commerce Act, banning pooling and long-haul/short-haul discrimination and creating the five-member Interstate Commerce Commission. Early enforcement was weak; later laws (Hepburn Act 1906) let the ICC set maximum rates. The ICC was abolished in 1995.",
+   "response": "Railroads initially fought the law, then many later accommodated to ICC rate oversight.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/interstate-commerce-act"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Interstate_Commerce_Act_Is_Passed.htm"
+    }
+   ]
+  },
+  {
+   "id": "bsherman",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sherman Antitrust Act",
+   "grade": "lw",
+   "date": "1890",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "Both",
+   "finding": "Passed 51–1 in the Senate and 242–0 in the House and signed by Harrison, the Sherman Act outlawed contracts and combinations in restraint of trade and monopolization. It was rarely and unsuccessfully used against industrial trusts for a decade (United States v. E.C. Knight, 1895) and was turned against labor unions, before Theodore Roosevelt's 'trust busting.' It remains the basis of modern antitrust cases against Standard Oil, AT&T, Microsoft and Google.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/sherman-anti-trust-act"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/Sherman-Antitrust-Act"
+    }
+   ]
+  },
+  {
+   "id": "bnorsec",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Northern Securities v. United States breaks up Morgan-Hill railroad trust",
+   "grade": "lw",
+   "date": "1904",
+   "year": 1904,
+   "president": "Theodore Roosevelt",
+   "party": "Both",
+   "finding": "J.P. Morgan and James J. Hill formed the Northern Securities Company in 1901 to combine the Northern Pacific, Great Northern and Burlington railroads. Roosevelt's Justice Department sued under the Sherman Act, and on March 14, 1904 the Supreme Court ordered the holding company dissolved, 5–4 (Harlan for the majority; Holmes dissenting). It established the government's willingness to use antitrust law against large corporations.",
+   "response": "Holmes's dissent argued the merger did not restrain trade as the statute meant it; Morgan reportedly asked Roosevelt to 'send your man to my man' to fix it.",
+   "sources": [
+    {
+     "name": "Justia",
+     "url": "https://supreme.justia.com/us/193/197/case.html"
+    },
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/encyclopedia/capitalism-and-labor/northern-securities-case/"
+    }
+   ]
+  },
+  {
+   "id": "bdebs",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Pullman strike: federal injunction and troops; In re Debs upheld",
+   "grade": "lw",
+   "date": "1894–1895",
+   "year": 1895,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "During the 1894 Pullman strike, Attorney General Richard Olney, a former railroad lawyer and director, obtained a federal injunction against the American Railway Union, and Cleveland sent troops to Chicago over the Illinois governor's objection; about 30 people died in the clashes. On May 27, 1895 the Supreme Court unanimously upheld the injunction and Eugene Debs's contempt sentence. Labor injunctions on this model were curbed by the Norris–La Guardia Act of 1932.",
+   "response": "The administration said it was protecting the U.S. mail and interstate commerce.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://Www.Britannica.Com/money/In-re-Debs"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/sites/default/files/trials/Debs%20Teacher%20Handout.pdf"
+    }
+   ]
+  },
+  {
+   "id": "boildeplete",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Oil depletion allowance: 27.5% tax deduction for oil and gas",
+   "grade": "lw",
+   "date": "1926–1969",
+   "year": 1926,
+   "president": "Calvin Coolidge",
+   "party": "Both",
+   "finding": "The Revenue Act of 1926 let oil and gas producers deduct 27.5% of gross income from a well (capped at 50% of net income) regardless of actual investment, a 'percentage depletion' far larger than cost recovery. The provision survived four decades, defended by oil-state legislators such as Sens. Robert Kerr and Lyndon Johnson and House Speaker Sam Rayburn, until the Tax Reform Act of 1969 cut it to 22%.",
+   "response": "The industry argued the allowance offset the high risk of dry holes and encouraged domestic supply.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/money/depletion-allowance"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/oil-depletion-allowance"
+    }
+   ]
+  },
+  {
+   "id": "boilrepeal",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Tax Reduction Act of 1975 ends depletion allowance for major oil companies",
+   "grade": "ac",
+   "date": "1975",
+   "year": 1975,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "After the 1973 oil embargo and public anger at oil profits, Congress repealed percentage depletion for major integrated oil companies, keeping it for independent producers and royalty owners at a rate reduced to 15% by 1984. The Supreme Court described the exemption for independents as intended to encourage domestic production (Commissioner v. Engle, 1984). The independents' allowance remains in the tax code (26 U.S.C. 613A).",
+   "response": "Independent producers lobbied successfully to keep their share of the allowance.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/oil-depletion-allowance"
+    },
+    {
+     "name": "Cornell LII (464 U.S. 206)",
+     "url": "https://www.law.cornell.edu/supremecourt/text/464/206"
+    }
+   ]
+  },
+  {
+   "id": "bpanic1907",
+   "area": "gilded",
+   "level": "business",
+   "title": "Panic of 1907: J.P. Morgan and the Treasury rescue banks",
+   "grade": "dt",
+   "date": "1907",
+   "year": 1907,
+   "president": "Theodore Roosevelt",
+   "party": "None",
+   "finding": "When the Knickerbocker Trust failed in October 1907, J.P. Morgan organized private bankers to pool funds for failing trust companies, while Treasury Secretary George Cortelyou deposited roughly $25–64 million in federal funds (estimates vary) in national banks, much of it routed through Morgan's effort. Roosevelt also approved U.S. Steel's purchase of Tennessee Coal & Iron during the panic. The episode showed the country depended on one private banker and led directly to the Aldrich-Vreeland Act and the Federal Reserve.",
+   "response": "Morgan was praised for halting the panic; critics, including the later Pujo Committee, saw it as proof of a 'money trust.'",
+   "sources": [
+    {
+     "name": "FDIC",
+     "url": "https://www.fdic.gov/about/history/deposit-insurance/1900-1919.html"
+    },
+    {
+     "name": "History.com",
+     "url": "https://history.com/articles/federal-reserve-bank-origins-history"
+    },
+    {
+     "name": "ABA Banking Journal",
+     "url": "https://bankingjournal.aba.com/2018/07/j-p-morgan-to-the-rescue/"
+    }
+   ]
+  },
+  {
+   "id": "bpujo",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Pujo Committee documents a Wall Street 'money trust'",
+   "grade": "g4",
+   "date": "1912–1913",
+   "year": 1913,
+   "president": "William Howard Taft",
+   "party": "Democratic",
+   "finding": "A House Banking subcommittee chaired by Rep. Arsène Pujo (D-La.) held hearings from May 1912 to February 1913, questioning J.P. Morgan himself. Its February 28, 1913 report found that Morgan, National City, First National, Guaranty Trust and Bankers Trust held 341 directorships in 112 corporations with over $22 billion in resources. The findings fed the Federal Reserve Act and the Clayton Act's interlocking-directorate ban.",
+   "response": "Morgan testified that credit was based on character, not money or property, and denied any monopoly.",
+   "sources": [
+    {
+     "name": "FRASER (St. Louis Fed)",
+     "url": "https://fraser.stlouisfed.org/files/docs/historical/house/money_trust/montru_report.pdf"
+    },
+    {
+     "name": "FRASER",
+     "url": "https://fraser.stlouisfed.org/title/1329"
+    }
+   ]
+  },
+  {
+   "id": "bfedact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Reserve Act creates a public lender of last resort",
+   "grade": "lw",
+   "date": "1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "After the 1907 panic and the Pujo findings, Congress passed and Wilson signed the Federal Reserve Act on December 23, 1913, on nearly party-line votes, creating twelve regional reserve banks and a Washington board to act as lender of last resort in place of private bankers. Section 13(3) emergency lending authority, added in 1932, was later used for Bear Stearns and AIG in 2008.",
+   "response": "Bankers had sought a bank-controlled central reserve (the Aldrich plan); the final law added public board oversight.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

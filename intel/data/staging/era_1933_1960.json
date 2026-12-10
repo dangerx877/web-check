@@ -1,0 +1,485 @@
+{
+ "items": [
+  {
+   "id": "ncourtpack",
+   "area": "newdeal",
+   "level": "president",
+   "title": "FDR court-packing plan defeated",
+   "grade": "g4",
+   "date": "1937",
+   "year": 1937,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "After the Supreme Court struck down several New Deal laws, Roosevelt proposed in February 1937 the Judicial Procedures Reform Bill, which would have let him add one justice for each sitting justice over 70, up to six. The Senate Judiciary Committee reported against it and the Senate voted 70-20 on July 22, 1937 to recommit it, killing the plan. The episode set a lasting norm against changing the Court's size for political ends.",
+   "response": "Roosevelt said the courts were overburdened and needed 'new blood'; critics in both parties called it an attack on judicial independence.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/history/timeline/fdrs-court-packing-plan"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/how-fdr-lost-his-brief-war-on-the-supreme-court-2"
+    }
+   ]
+  },
+  {
+   "id": "nhatch",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Hatch Act of 1939 bars coercion of federal workers",
+   "grade": "lw",
+   "date": "1939",
+   "year": 1939,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Sen. Carl Hatch (D-NM) introduced the bill after reports that WPA relief officials pressured workers to support candidates in 1938 Senate races. 'An Act to Prevent Pernicious Political Activities' passed the House 241-134 and Roosevelt signed it August 2, 1939; a 1940 amendment extended it to state and local employees paid with federal funds. It remains the main limit on partisan activity by federal employees, enforced by the Office of Special Counsel.",
+   "response": "Roosevelt signed it while objecting to parts of it in a message to Congress.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/Hatch-Act-United-States-1939"
+    },
+    {
+     "name": "American Presidency Project",
+     "url": "https://www.presidency.ucsb.edu/documents/message-congress-the-hatch-act"
+    },
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/hatch-act-of-1939/"
+    }
+   ]
+  },
+  {
+   "id": "nfara",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Foreign Agents Registration Act of 1938",
+   "grade": "lw",
+   "date": "1938",
+   "year": 1938,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Congress passed FARA (Public Law 75-583) in June 1938 after the McCormack-Dickstein committee documented Nazi propaganda efforts in the U.S. It requires people acting for foreign principals in political or publicity work to register and disclose; enforcement moved to the Justice Department in 1942 and 23 criminal cases were brought in World War II. Amended in 1942, 1966 and 1995, it was rarely prosecuted until the 2010s.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/reports/R46435.html"
+    },
+    {
+     "name": "Justice Department Criminal Resource Manual",
+     "url": "https://www.justice.gov/archives/usam/criminal-resource-manual-2062-foreign-agents-registration-act-enforcement"
+    }
+   ]
+  },
+  {
+   "id": "nkorematsu",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Korematsu v. United States upholds exclusion of Japanese Americans",
+   "grade": "lw",
+   "date": "1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "In December 1944 the Supreme Court, 6-3, upheld Fred Korematsu's conviction for violating the military exclusion order that followed Executive Order 9066, accepting the government's claim of military necessity. Justices Murphy, Jackson and Roberts dissented. Korematsu's conviction was vacated in 1983 after evidence surfaced that the government suppressed intelligence reports, and in Trump v. Hawaii (2018) Chief Justice Roberts wrote that Korematsu 'was gravely wrong the day it was decided.'",
+   "response": "The government argued exclusion was a military necessity; it was later shown to have withheld contrary intelligence findings.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/print/article/322462"
+    },
+    {
+     "name": "Yale Law Journal",
+     "url": "https://www.yalelawjournal.org/forum/trump-v-hawaii"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/on-this-day-the-supreme-court-issues-the-korematsu-decision"
+    }
+   ]
+  },
+  {
+   "id": "nalienww2",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Alien Enemies Act used against German, Italian and Japanese nationals",
+   "grade": "dt",
+   "date": "1941–1951",
+   "year": 1941,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "After Pearl Harbor, Roosevelt issued proclamations on December 7-8, 1941 declaring Japanese, German and Italian nationals 'alien enemies' under the 1798 law. The Justice Department's Enemy Alien Control Program detained about 31,000 people; Truman kept using the law for internment and deportations until 1951, and the Supreme Court upheld that extended use in Ludecke v. Watkins (1948). This was the last use of the Act before 2025.",
+   "response": "The government said the measures were needed for wartime security; Congress later called the Italian American internment a 'fundamental injustice.'",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/research/immigration/enemy-aliens/ww2"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://brennancenter.org/our-work/policy-solutions/alien-enemies-act"
+    },
+    {
+     "name": "Densho Encyclopedia",
+     "url": "https://encyclopedia.densho.org/Alien_Enemies_Act_of_1798/"
+    }
+   ]
+  },
+  {
+   "id": "ntrumancomm",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Truman Committee exposes war-contract waste and profiteering",
+   "grade": "ac",
+   "date": "1941–1948",
+   "year": 1941,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Sen. Harry Truman's resolution creating the Special Committee to Investigate the National Defense Program passed unanimously on March 1, 1941. Its hearings on waste, profiteering and faulty work by defense contractors pushed the executive branch to centralize procurement in the War Production Board and are credited with saving large sums; the work made Truman a national figure. The Senate made the committee permanent in 1948 as the Permanent Subcommittee on Investigations.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/truman.htm"
+    },
+    {
+     "name": "Senate Historical Office",
+     "url": "https://www.senate.gov/about/resources/pdf/truman-committee-full-citations.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nbirscandal",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Bureau of Internal Revenue corruption purge and reorganization",
+   "grade": "g4",
+   "date": "1949–1952",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Congressional investigations (the King subcommittee) found bribery, extortion and tax-fixing in the Bureau of Internal Revenue; in 1951 dozens of mostly low-level officials resigned or were fired, and seven of 47 politically appointed collectors were removed in a year. Truman responded with Reorganization Plan No. 1 of 1952, abolishing the 64 patronage collector posts and putting the bureau under civil service. Attorney General J. Howard McGrath was fired in 1952 after he dismissed special corruption investigator Newbold Morris.",
+   "response": "Truman said those found guilty would be removed and pushed the civil-service reorganization through Congress.",
+   "sources": [
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/1/statement-president-reorganization-bureau-internal-revenue"
+    },
+    {
+     "name": "The New Republic",
+     "url": "https://newrepublic.com/article/93523/tax-corruption-evasion-reform"
+    },
+    {
+     "name": "History News Network",
+     "url": "https://www.historynewsnetwork.org/article/how-do-you-fire-a-special-prosecutor-ask-harry-tru"
+    }
+   ]
+  },
+  {
+   "id": "nfivepct",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "\"Five percenters\" influence-peddling and Gen. Harry Vaughan",
+   "grade": "g5",
+   "date": "1949–1951",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "The Senate Investigations Subcommittee under Sen. Clyde Hoey (D-NC) investigated in 1949 brokers who took 5 percent fees for steering government contracts. Truman's military aide Maj. Gen. Harry Vaughan testified about helping businesses and receiving gifts, including deep freezers from a client of a five-percenter. Some brokers were convicted, but Vaughan was not charged.",
+   "response": "Vaughan said he only extended aid 'whenever that could properly be done'; Truman defended him and kept him on staff.",
+   "sources": [
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/vaughanh.htm"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6602931/the-administration-the-deep-freeze-set"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/node/133088"
+    }
+   ]
+  },
+  {
+   "id": "nyoungstown",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Youngstown v. Sawyer strikes down Truman steel seizure",
+   "grade": "g2",
+   "date": "1952",
+   "year": 1952,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "During the Korean War, Truman issued Executive Order 10340 in April 1952 directing Commerce Secretary Charles Sawyer to seize steel mills to head off a strike. On June 2, 1952 the Supreme Court ruled 6-3 that the seizure was unconstitutional because Congress had not authorized it. Justice Jackson's concurrence set the three-tier test for presidential power still used to judge emergency and tariff actions.",
+   "response": "Truman said he acted to protect the war effort and returned the mills after the ruling.",
+   "sources": [
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supremecourt/text/343/579"
+    },
+    {
+     "name": "Cornell LII Wex",
+     "url": "https://www.law.cornell.edu/wex/youngstown_sheet_tube_co._v._sawyer_%281952%29"
+    }
+   ]
+  },
+  {
+   "id": "nmccensure",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Senate censures Sen. Joseph McCarthy",
+   "grade": "g2",
+   "date": "1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "Sen. Ralph Flanders (R-VT) introduced a censure resolution on July 30, 1954; after a select committee under Sen. Arthur Watkins (R-UT) reported, the Senate voted 67-22 on December 2, 1954 to condemn McCarthy (R-WI) for conduct that obstructed Senate processes and brought it into 'dishonor and disrepute.' Democrats voted unanimously for it and Republicans split evenly. McCarthy lost influence and died in 1957.",
+   "response": "McCarthy called the proceedings a 'lynch party' and accused the committee of aiding communists.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/133Joseph_McCarthy.htm"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/censure-of-senator-joseph-mccarthy"
+    }
+   ]
+  },
+  {
+   "id": "nconnelly",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Truman aide Matthew Connelly and DOJ tax chief T. Lamar Caudle convicted",
+   "grade": "g1",
+   "date": "1955–1956",
+   "year": 1956,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Matthew Connelly, Truman's appointments secretary, and T. Lamar Caudle, former head of the Justice Department's Tax Division, were convicted by a St. Louis jury on March 23, 1956 of conspiring to fix the tax-fraud case of shoe salesman Irving Sachs. Each received two years in prison and a $2,500 fine; the Supreme Court declined review in 1958. Kennedy pardoned Connelly in 1962 and Johnson pardoned Caudle in 1965.",
+   "response": "Both maintained their innocence.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/criminal/history/assistant-attorneys-general/theron-lamar-caudle"
+    },
+    {
+     "name": "NCpedia",
+     "url": "https://www.ncpedia.org/biography/caudle-theron-lamar"
+    }
+   ]
+  },
+  {
+   "id": "nlittlerock",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Eisenhower sends troops to enforce Little Rock desegregation",
+   "grade": "ac",
+   "date": "1957",
+   "year": 1957,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "After Arkansas Gov. Orval Faubus used the state National Guard to block nine Black students from Central High School in defiance of federal court orders, Eisenhower issued a proclamation and then Executive Order 10730 (September 24, 1957). Relying on the statutory authority now called the Insurrection Act, he federalized the Arkansas Guard and sent about 1,000 soldiers of the 101st Airborne to escort the students. It is the leading precedent for using troops to enforce federal court orders over a governor's objection.",
+   "response": "Faubus called it an occupation; Eisenhower said he acted to uphold federal court rulings.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/executive-order-10730"
+    },
+    {
+     "name": "Eisenhower Library",
+     "url": "https://eisenhowerlibrary.gov/research/online-documents/civil-rights-little-rock-school-integration-crisis"
+    }
+   ]
+  },
+  {
+   "id": "nmic",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Eisenhower warns of the military-industrial complex",
+   "grade": "ac",
+   "date": "1961",
+   "year": 1961,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In his January 17, 1961 farewell address, Eisenhower warned against 'unwarranted influence, whether sought or unsought, by the military-industrial complex' and said the combination must never 'endanger our liberties or democratic processes.' Drafts by aides Malcolm Moos and Ralph Williams show the phrase evolved from 'war-based industrial complex.' The speech remains the standard reference in debates over defense contracting.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address"
+    },
+    {
+     "name": "Eisenhower Library",
+     "url": "https://www.eisenhowerlibrary.gov/research/online-documents/farewell-address"
+    }
+   ]
+  },
+  {
+   "id": "niran53",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA-backed coup overthrows Iran's Prime Minister Mossadegh",
+   "grade": "dt",
+   "date": "1953",
+   "year": 1953,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In August 1953 the CIA, with British intelligence, organized Operation TPAJAX to remove Prime Minister Mohammad Mossadegh, who had nationalized the Anglo-Iranian Oil Company, and restored power to the Shah. The CIA formally acknowledged its role in documents released in 2013, and the State Department's Foreign Relations series later published over 1,000 related documents. The coup is widely cited as a root of Iranian hostility to the U.S. after 1979.",
+   "response": "U.S. officials at the time cited the risk of communist influence; the CIA's internal history calls the coup an act of U.S. foreign policy approved at the highest levels.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/media/cia-documents-acknowledge-its-role-irans-1953-coup"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2013/09/01/217976304/declassified-documents-reveal-cia-role-in-1953-iranian-coup"
+    }
+   ]
+  },
+  {
+   "id": "nguat54",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA Operation PBSUCCESS ousts Guatemala's President Árbenz",
+   "grade": "dt",
+   "date": "1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "The CIA organized, armed and trained a rebel force under Carlos Castillo Armas that invaded Guatemala in June 1954; elected President Jacobo Árbenz resigned on June 27. Árbenz's Decree 900 land reform had expropriated uncultivated land of the United Fruit Company, which had close ties to Secretary of State John Foster Dulles and CIA Director Allen Dulles. Military rule followed, and a civil war from 1960 to 1996 killed about 200,000 people.",
+   "response": "The administration presented the change as a Guatemalan uprising against communism and denied U.S. involvement for decades.",
+   "sources": [
+    {
+     "name": "National Archives blog",
+     "url": "https://text-message.blogs.archives.gov/2012/02/13/the-cia-in-guatemala/"
+    },
+    {
+     "name": "JSTOR Daily",
+     "url": "https://daily.jstor.org/a-private-coup-guatemala-1954"
+    }
+   ]
+  },
+  {
+   "id": "nkefauver",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Kefauver Committee televised organized-crime hearings",
+   "grade": "ac",
+   "date": "1950–1951",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "The Senate created the Special Committee to Investigate Crime in Interstate Commerce in May 1950 on Vice President Barkley's tie-breaking vote, chaired by Sen. Estes Kefauver (D-TN). It held hearings in 14 cities on gambling and mob ties to local police and politicians; the 1951 televised New York hearings with Frank Costello drew huge audiences. The hearings damaged Democratic city machines and figures such as former New York Mayor William O'Dwyer but produced few new federal laws.",
+   "response": "Democratic leaders in affected cities criticized the committee.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/kefauver.htm"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/16/nx-s1-5668261/75-years-ago-viral-senate-tv-hearings-mafia"
+    }
+   ]
+  },
+  {
+   "id": "n22nd",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "22nd Amendment limits presidents to two terms",
+   "grade": "lw",
+   "date": "1947–1951",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "After Roosevelt won four elections, the Republican-led 80th Congress proposed a two-term limit in March 1947 with support from Southern Democrats. Minnesota became the 36th state to ratify on February 27, 1951. The amendment bars anyone from being elected president more than twice and exempted the sitting president, Truman.",
+   "response": "Supporters said it codified Washington's two-term precedent; critics called it a posthumous rebuke of Roosevelt.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/exhibits/running-for-office/larger-image.php?image=44.1"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/how-we-wound-up-with-the-constitutions-only-term-limits-amendment"
+    }
+   ]
+  },
+  {
+   "id": "nsocsec",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Social Security Act of 1935",
+   "grade": "ac",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Roosevelt signed the Social Security Act (P.L. 74-271) on August 14, 1935, creating federal old-age insurance funded by payroll taxes on workers and employers, plus unemployment insurance and aid to dependent children. The Supreme Court upheld it in 1937. Agricultural and domestic workers, disproportionately Black, were initially excluded until amendments in the 1950s.",
+   "response": "Republican opponents warned of the payroll tax's cost and federal control.",
+   "sources": [
+    {
+     "name": "Social Security Administration",
+     "url": "https://www.ssa.gov/history/35actinx.html"
+    },
+    {
+     "name": "Social Security Administration",
+     "url": "https://www.ssa.gov/history/law.html"
+    }
+   ]
+  },
+  {
+   "id": "ngibill",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "GI Bill of Rights (Servicemen's Readjustment Act)",
+   "grade": "ac",
+   "date": "1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Roosevelt signed the Servicemen's Readjustment Act on June 22, 1944 after it passed both chambers unanimously; the American Legion drafted its main features. It paid for college and training, unemployment pay and guaranteed home loans for World War II veterans, helping millions attend college and buy homes. Local administration meant many Black veterans, especially in the South, were denied full benefits.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/servicemens-readjustment-act"
+    },
+    {
+     "name": "NEH Humanities",
+     "url": "https://www.neh.gov/humanities/2014/julyaugust/feature/how-the-gi-bill-became-law-in-spite-some-veterans-groups"
+    }
+   ]
+  },
+  {
+   "id": "nmarshall",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Marshall Plan rebuilds Western Europe",
+   "grade": "ac",
+   "date": "1947–1952",
+   "year": 1948,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "Following Secretary of State George Marshall's June 1947 Harvard speech, the Republican-controlled Congress passed and Truman signed the Economic Cooperation Act on April 3, 1948. About $13 billion went to 16 European countries from 1948 to 1952, and by its end every participant's economy exceeded pre-war levels. CRS calls it generally considered the most effective U.S. foreign aid program ever.",
+   "response": "Some Republicans and the Soviet bloc opposed it; Sen. Arthur Vandenberg (R-MI) led bipartisan support.",
+   "sources": [
+    {
+     "name": "Office of the Historian",
+     "url": "https://history.state.gov/milestones/1945-1952/marshall-plan"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://www.archives.gov/milestone-documents/marshall-plan"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

@@ -8,6 +8,7 @@
    "grade": "lw",
    "date": "1962",
    "year": 1962,
+   "president": "John F. Kennedy",
    "party": "Both",
    "finding": "Section 201 makes it a crime for a federal official to seek or accept anything of value in exchange for being influenced in an 'official act' (bribery), and separately bars gifts given 'for or because of' an official act (illegal gratuity). In United States v. Sun-Diamond Growers (1999) the Supreme Court held the gratuity offense requires a link to a specific official act, not just the giver's wish to curry favor with an official.",
    "response": "None found.",
@@ -34,6 +35,7 @@
    "grade": "lw",
    "date": "1946; Evans v. US 1992",
    "year": 1946,
+   "president": "Harry S. Truman",
    "party": "Both",
    "finding": "The 1946 Hobbs Act criminalizes extortion affecting commerce, including obtaining property 'under color of official right'. Prosecutors use it against state and local officials who take payments. In McCormick (1991) and Evans v. United States (1992) the Supreme Court held the government need not prove the official induced the payment, but must prove it was given in return for official acts (a quid pro quo); for campaign contributions the exchange must be explicit.",
    "response": "Justice Thomas, joined by Rehnquist and Scalia, dissented in Evans, arguing it federalized ordinary state bribery.",
@@ -56,6 +58,7 @@
    "grade": "lw",
    "date": "1987–1988",
    "year": 1987,
+   "president": "Ronald Reagan",
    "party": "Both",
    "finding": "In McNally (1987) the Supreme Court held the mail-fraud statute protects only money and property, ending prosecutors' 'intangible right to honest services' theory used against corrupt officials. Congress responded in 1988 with 18 U.S.C. 1346, defining fraud to include schemes to deprive another of 'the intangible right of honest services'.",
    "response": "None found.",
@@ -82,6 +85,7 @@
    "grade": "lw",
    "date": "June 24, 2010",
    "year": 2010,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "Arising from the Enron prosecution of CEO Jeffrey Skilling, the Court unanimously declined to strike 18 U.S.C. 1346 as vague but confined it to bribery and kickback schemes, excluding undisclosed self-dealing and conflicts of interest. Convictions of other executives and an Alaska legislator were vacated the same day; Skilling's sentence was later cut by about 10 years.",
    "response": "Justice Scalia (with Thomas and Kennedy) would have held the statute unconstitutionally vague.",
@@ -108,6 +112,7 @@
    "grade": "lw",
    "date": "June 27, 2016",
    "year": 2016,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "The Court unanimously vacated former Virginia Gov. Bob McDonnell's (R) corruption convictions, holding that setting up meetings, making calls or hosting events, without more, is not an 'official act' under the bribery, Hobbs Act and honest-services statutes. An official act must involve a formal exercise of government power on a specific question, or pressure or advice to another official to take one. Defendants including Menendez and William Jefferson later invoked the ruling.",
    "response": "Chief Justice Roberts wrote that the case was not about 'tawdry tales of Ferraris, Rolexes, and ball gowns' but the bounds of federal law.",
@@ -130,6 +135,7 @@
    "grade": "lw",
    "date": "May 7, 2020",
    "year": 2020,
+   "president": "Donald Trump",
    "party": "Both",
    "finding": "The Court unanimously reversed the wire-fraud and federal-program-fraud convictions of Bridget Kelly and Bill Baroni, aides to N.J. Gov. Chris Christie (R), who closed George Washington Bridge lanes in 2013 to punish a mayor. Justice Kagan wrote that the scheme was an abuse of power but its object was not money or property, and that 'not every corrupt act by state or local officials is a federal crime.'",
    "response": "Kelly and Baroni called the ruling vindication; the Court called the conduct 'deception, corruption, abuse of power'.",
@@ -156,6 +162,7 @@
    "grade": "lw",
    "date": "May 11, 2023",
    "year": 2023,
+   "president": "Joe Biden",
    "party": "Both",
    "finding": "In two New York cases tied to Gov. Andrew Cuomo's (D) circle, the Court unanimously reversed convictions. Ciminelli rejected the 'right to control' theory of wire fraud used in the Buffalo Billion bid-rigging case; Percoco held jury instructions too vague on when a private citizen (a former top Cuomo aide between government jobs) owes honest services to the public.",
    "response": "None found.",
@@ -178,6 +185,7 @@
    "grade": "lw",
    "date": "June 26, 2024",
    "year": 2024,
+   "president": "Joe Biden",
    "party": "Both",
    "finding": "By 6–3 the Court reversed the conviction of former Portage, Indiana mayor James Snyder, who took $13,000 from a truck company after it won city contracts. The majority held 18 U.S.C. 666, the main statute for state and local corruption, reaches only bribes agreed before the official act, not after-the-fact 'gratuities', leaving such payments to state law and ethics rules.",
    "response": "Justice Jackson, joined by Sotomayor and Kagan, dissented, arguing the text covers rewards and that the ruling invites officials to accept after-the-fact payments.",
@@ -204,6 +212,7 @@
    "grade": "lw",
    "date": "1987–2024",
    "year": 2024,
+   "president": "Joe Biden",
    "party": "Both",
    "finding": "Taken together, McNally, Skilling, McDonnell, Kelly, Percoco, Ciminelli and Snyder require prosecutors to prove an explicit or implicit agreement trading something of value for a specific, formal exercise of government power, agreed before the act. Undisclosed conflicts, access-for-money, after-the-fact rewards, and abuses of power that do not take money or property are generally outside federal criminal law; Citizens United adds that independent spending and access are not corruption. Gifts, donations and payments to officials therefore increasingly fall to disclosure rules, state law, ethics bodies and voters.",
    "response": "Defense lawyers and some justices say the rulings prevent federal overreach into ordinary politics; prosecutors and reform groups say they make modern corruption hard to charge.",
@@ -230,6 +239,7 @@
    "grade": "lw",
    "date": "January 26, 1907",
    "year": 1907,
+   "president": "Theodore Roosevelt",
    "party": "Both",
    "finding": "The first federal campaign-finance law, sponsored by Sen. Ben Tillman (D-SC) and signed by Theodore Roosevelt (R), barred corporations and national banks from contributing money to federal campaigns, after revelations that insurers and corporations funded the 1904 campaigns. The direct-contribution ban survives today, including after Citizens United.",
    "response": "None found.",
@@ -252,6 +262,7 @@
    "grade": "lw",
    "date": "February 28, 1925",
    "year": 1925,
+   "president": "Calvin Coolidge",
    "party": "Both",
    "finding": "Passed after the Teapot Dome scandal, the act required quarterly disclosure of contributions and spending by multi-state party committees and set spending caps for congressional races. It created no enforcement agency and had weak penalties; it remained the main federal campaign law until FECA replaced it in 1971.",
    "response": "None found.",
@@ -274,6 +285,7 @@
    "grade": "lw",
    "date": "1972; 1974",
    "year": 1974,
+   "president": "Gerald Ford",
    "party": "Both",
    "finding": "FECA (signed by Nixon in February 1972) required disclosure of federal campaign contributions and spending. After Watergate exposed secret corporate cash given to Nixon's 1972 reelection committee, Congress amended it in 1974 to cap contributions and spending, create presidential public financing, and establish the Federal Election Commission, which opened in 1975.",
    "response": "Critics such as the Cato Institute argue the 1974 law restricted political speech and entrenched incumbents.",
@@ -300,6 +312,7 @@
    "grade": "lw",
    "date": "January 30, 1976",
    "year": 1976,
+   "president": "Gerald Ford",
    "party": "Both",
    "finding": "The Court upheld FECA's contribution limits and disclosure rules as justified by preventing 'corruption or the appearance of corruption', but struck down limits on candidate, independent and total campaign spending as First Amendment violations. It also found the original FEC appointment structure unconstitutional. Its contribution/expenditure split governs campaign finance law to this day.",
    "response": "None found.",
@@ -322,6 +335,7 @@
    "grade": "lw",
    "date": "March 2002; upheld Dec. 10, 2003",
    "year": 2002,
+   "president": "George W. Bush",
    "party": "Both",
    "finding": "Sponsored by Sens. John McCain (R) and Russ Feingold (D) and signed by George W. Bush, BCRA banned unlimited 'soft money' donations to national parties and restricted corporate and union-funded 'electioneering communications' before elections. The Supreme Court upheld its core 5–4 in McConnell v. FEC (2003); the electioneering limits on corporations were struck in Citizens United (2010).",
    "response": "Sen. Mitch McConnell (R), the lead challenger, argued it violated free speech.",
@@ -344,6 +358,7 @@
    "grade": "lw",
    "date": "January 21, 2010",
    "year": 2010,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "By 5–4 the Court held that the government may not bar corporations and unions from spending treasury money on independent political expenditures, overruling Austin (1990) and part of McConnell. The majority said independent expenditures 'do not give rise to corruption or the appearance of corruption', narrowing the anti-corruption rationale to quid pro quo exchanges. Disclosure requirements were upheld 8–1; the ban on direct corporate contributions remains.",
    "response": "Justice Stevens' dissent warned of corporate influence; President Obama criticized the ruling in his 2010 State of the Union.",
@@ -370,6 +385,7 @@
    "grade": "lw",
    "date": "March 26, 2010",
    "year": 2010,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "Applying Citizens United, the D.C. Circuit held that contribution limits cannot apply to groups that only make independent expenditures. The FEC then recognized 'independent expenditure-only committees' (super PACs) that may take unlimited money from individuals, corporations and unions, provided they disclose donors and do not coordinate with candidates.",
    "response": "None found.",
@@ -396,6 +412,7 @@
    "grade": "lw",
    "date": "April 2, 2014",
    "year": 2014,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "By 5–4 the Court struck down the cap on the total a donor may give to all federal candidates, parties and PACs in a two-year cycle, leaving per-candidate limits in place. Chief Justice Roberts' plurality said the government may target only quid pro quo corruption, not 'ingratiation and access'.",
    "response": "Justice Breyer's dissent said the ruling 'creates a loophole that will allow a single individual to contribute millions of dollars to a political party or to a candidate's campaign.'",
@@ -422,6 +439,7 @@
    "grade": "lw",
    "date": "December 19, 1977",
    "year": 1977,
+   "president": "Jimmy Carter",
    "party": "Both",
    "finding": "Signed by Jimmy Carter after SEC and Senate inquiries found hundreds of U.S. companies had paid foreign officials, led by Lockheed's admitted payments of over $200 million abroad. The FCPA was the first law by any country to criminalize bribing foreign officials and added books-and-records rules for public companies. On Feb. 10, 2025 Executive Order 14209 paused new DOJ FCPA enforcement for 180 days pending new guidelines; the SEC's civil authority and the statute itself were unchanged.",
    "response": "The 2025 order said FCPA enforcement had been 'stretched beyond proper bounds and abused' and harmed U.S. competitiveness.",
@@ -448,6 +466,7 @@
    "grade": "lw",
    "date": "1995 (effective Jan. 1, 1996)",
    "year": 1995,
+   "president": "Bill Clinton",
    "party": "Both",
    "finding": "Replaced the weak 1946 lobbying law with a requirement that paid federal lobbyists register with the House Clerk and Senate Secretary and report clients, issues and income. It was the law in force during the Abramoff scandal and was later tightened by the 2007 HLOGA.",
    "response": "None found.",
@@ -470,6 +489,7 @@
    "grade": "lw",
    "date": "September 2007",
    "year": 2007,
+   "president": "George W. Bush",
    "party": "Both",
    "finding": "Enacted after the Abramoff, Cunningham and related scandals, HLOGA moved lobbying reports to quarterly, required disclosure of lobbyists' campaign contributions and 'bundled' donations, banned lobbyist gifts and travel to members, and lengthened 'revolving door' cooling-off periods for senators and senior staff.",
    "response": "Watchdogs later argued enforcement of the law's disclosure rules has been weak.",
@@ -492,6 +512,7 @@
    "grade": "lw",
    "date": "April 4, 2012",
    "year": 2012,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "Signed by Barack Obama, the Stop Trading on Congressional Knowledge Act affirmed that members and staff owe a duty not to trade on nonpublic information and required public reports of trades over $1,000 within 45 days. Penalties for late filing are typically $200, and no member has been prosecuted under the act itself.",
    "response": "At the signing Obama urged further limits on officials owning stocks in industries they oversee.",
@@ -514,6 +535,7 @@
    "grade": "lw",
    "date": "1938",
    "year": 1938,
+   "president": "Franklin D. Roosevelt",
    "party": "Both",
    "finding": "Passed amid concern over Nazi propaganda and signed by Franklin Roosevelt, FARA requires people acting for foreign governments or principals to influence U.S. policy or opinion to register with the Justice Department and disclose their activities and payments. Rarely prosecuted for decades, it was used more after 2016 (Manafort) and the related crime of acting as an unregistered agent of a foreign government (18 U.S.C. 219) was charged against Sen. Menendez (Egypt) and Rep. Cuellar (Azerbaijan).",
    "response": "None found.",
@@ -536,6 +558,7 @@
    "grade": "g2",
    "date": "1867–1873",
    "year": 1873,
+   "president": "Ulysses S. Grant",
    "party": "Both",
    "finding": "Union Pacific insiders formed Crédit Mobilier as a construction company that overbilled the federally subsidized railroad. Rep. Oakes Ames (R-MA) sold or gave its shares at below-market prices to members of Congress; exposed in 1872, a House committee recommended expelling Ames and Rep. James Brooks (D-NY), but the House censured both in February 1873. Vice President Schuyler Colfax and other members were implicated but not punished.",
    "response": "Ames maintained he had only sold stock to friends and that it was a legitimate investment.",
@@ -562,6 +585,7 @@
    "grade": "g1",
    "date": "1978–1981",
    "year": 1980,
+   "president": "Jimmy Carter",
    "party": "Both",
    "finding": "In an FBI sting using agents posing as representatives of a fictional Arab sheikh, Sen. Harrison Williams (D-NJ) and six House members (five Democrats and Rep. Richard Kelly, R-FL) were convicted of bribery-related charges in 1980–81. Rep. Michael 'Ozzie' Myers (D-PA) was expelled from the House in 1980, the first expulsion since 1861; Williams resigned in 1982 as the Senate moved to expel him.",
    "response": "Defendants argued entrapment; Kelly's conviction was set aside by the trial judge but reinstated on appeal, and the convictions were upheld.",
@@ -588,6 +612,7 @@
    "grade": "g2",
    "date": "1987–1991",
    "year": 1991,
+   "president": "George H. W. Bush",
    "party": "Both",
    "finding": "Five senators (Democrats Cranston, DeConcini, Glenn, Riegle and Republican McCain) who received about $1.3 million in combined contributions from Charles Keating met regulators in 1987 on behalf of his Lincoln Savings and Loan, whose 1989 collapse cost taxpayers about $3 billion. In 1991 the Ethics Committee found Cranston linked fundraising and official acts and he was reprimanded; DeConcini and Riegle were criticized for improper conduct, and Glenn and McCain for 'poor judgment'.",
    "response": "Cranston denied violating Senate norms and said all senators did the same; McCain later called it the worst mistake of his life and championed campaign finance reform.",
@@ -614,6 +639,7 @@
    "grade": "g4",
    "date": "1991–1992",
    "year": 1992,
+   "president": "George H. W. Bush",
    "party": "Both",
    "finding": "The House's internal bank let members overdraw accounts without penalty; more than 24,000 overdrafts were written, and the Ethics Committee named 22 current and former members as the worst abusers. Most were cleared of crimes; a handful of former members and the House sergeant at arms were later convicted on related charges. The scandal helped end many careers in 1992 and the bank was closed.",
    "response": "Many members said the overdrafts cost taxpayers nothing; the Republican 'Gang of Seven' used the scandal to press for House reform.",
@@ -636,6 +662,7 @@
    "grade": "g1",
    "date": "2005–2006",
    "year": 2005,
+   "president": "George W. Bush",
    "party": "Republican",
    "finding": "Rep. Randy 'Duke' Cunningham (R-CA) resigned in November 2005 after pleading guilty to taking at least $2.4 million in cash, a yacht, a Rolls-Royce, antiques and other items from defense contractors in exchange for steering contracts. In March 2006 he received 8 years 4 months, then a record for a member of Congress. Trump granted him a conditional pardon in January 2021.",
    "response": "Cunningham said in court: 'I broke the law, concealed my conduct, and disgraced my office.'",
@@ -658,6 +685,7 @@
    "grade": "g1",
    "date": "2005–2017",
    "year": 2009,
+   "president": "Barack Obama",
    "party": "Democratic",
    "finding": "FBI agents found $90,000 wrapped in foil in the freezer of Rep. William Jefferson (D-LA) in 2005. A jury convicted him in August 2009 on 11 of 16 counts of bribery, racketeering and money laundering tied to African business deals, and he was sentenced to 13 years. After McDonnell (2016) narrowed 'official act', several counts were vacated and in December 2017 his sentence was reduced to time served (about 5 years 5 months).",
    "response": "The defense argued he acted as a private business consultant, not in his official capacity.",
@@ -684,6 +712,7 @@
    "grade": "g1",
    "date": "2006–2007",
    "year": 2006,
+   "president": "George W. Bush",
    "party": "Republican",
    "finding": "Lobbyist Jack Abramoff pleaded guilty in January 2006 to conspiracy, fraud and tax evasion for defrauding Native American tribal clients of millions and giving gifts, trips and meals to officials. Rep. Bob Ney (R-OH) pleaded guilty to conspiracy and false statements and was sentenced to 30 months in January 2007; about 20 people, including congressional aides and Bush administration official J. Steven Griles, were convicted.",
    "response": "Ney said he had been 'blinded by alcohol' and accepted responsibility.",
@@ -711,6 +740,7 @@
    "grade": "g3",
    "date": "2005–2014",
    "year": 2010,
+   "president": "Barack Obama",
    "party": "Republican",
    "finding": "House Majority Leader Tom DeLay (R-TX) stepped down after a 2005 Texas indictment alleging $190,000 in corporate money was routed through the RNC to Texas legislative candidates in 2002. A Travis County jury convicted him in 2010 and he got three years, but a state appeals court acquitted him in 2013 and the Texas Court of Criminal Appeals affirmed 8–1 in 2014, finding the evidence did not prove a crime. A federal probe of his Abramoff ties closed in 2010 without charges.",
    "response": "DeLay called the prosecution politically motivated by a Democratic district attorney.",
@@ -733,6 +763,7 @@
    "grade": "g2",
    "date": "December 2, 2010",
    "year": 2010,
+   "president": "Barack Obama",
    "party": "Democratic",
    "finding": "The House voted 333–79 to censure Rep. Charles Rangel (D-NY), former Ways and Means chairman, after the Ethics Committee found 11 violations, including failing to report rental income from a Dominican villa, unpaid taxes, and soliciting donations from businesses with matters before Congress for a college center bearing his name. A motion to reduce it to a reprimand failed.",
    "response": "Rangel said he had made mistakes but was not corrupt and called the vote 'very, very political'.",
@@ -755,6 +786,7 @@
    "grade": "g1",
    "date": "2017–2020",
    "year": 2019,
+   "president": "Donald Trump",
    "party": "Republican",
    "finding": "Rep. Chris Collins (R-NY), a board member of biotech Innate Immunotherapeutics, learned of a failed drug trial in June 2017 while at a White House picnic and tipped his son, who avoided about $570,900 in losses. Collins resigned and pleaded guilty in October 2019 to securities-fraud conspiracy and lying to the FBI, receiving 26 months in January 2020. Trump pardoned him on December 22, 2020.",
    "response": "The White House said the pardon came at 'the request of many members of Congress'.",
@@ -777,6 +809,7 @@
    "grade": "g1",
    "date": "2018–2020",
    "year": 2019,
+   "president": "Donald Trump",
    "party": "Republican",
    "finding": "Rep. Duncan D. Hunter (R-CA) pleaded guilty in December 2019 to conspiring to convert campaign funds to personal use; prosecutors said about $250,000 went to family vacations, shopping and other personal costs. He was sentenced to 11 months in March 2020 but never served it: Trump pardoned him on December 22, 2020.",
    "response": "Hunter initially called the case a politically motivated 'witch hunt' before pleading guilty; former FEC commissioner Bradley Smith backed the pardon, saying it could have been a civil matter.",
@@ -799,6 +832,7 @@
    "grade": "g1",
    "date": "2023–2025",
    "year": 2024,
+   "president": "Joe Biden",
    "party": "Republican",
    "finding": "After a House Ethics report found he used campaign funds for personal expenses, the House expelled George Santos (R-NY) on December 1, 2023, 311–114. He pleaded guilty in August 2024 to wire fraud and aggravated identity theft (stealing donors' identities and deceiving contributors) and was sentenced in April 2025 to about seven years. Trump commuted the sentence to time served on October 17, 2025, after under three months in prison, wiping out restitution.",
    "response": "Trump called Santos 'somewhat of a rogue' who 'always voted Republican'; Rep. Nick LaLota (R-NY) said his crimes warranted more than three months.",
@@ -822,6 +856,7 @@
    "grade": "g1",
    "date": "1865–1873",
    "year": 1873,
+   "president": "Ulysses S. Grant",
    "party": "Democratic",
    "finding": "William M. 'Boss' Tweed, leader of New York's Democratic Tammany Hall machine, and associates looted New York City through padded contracts and fraudulent invoices (notably the county courthouse), with estimates from $30 million to $200 million in 1860s–70s dollars. Exposed by the New York Times, Harper's cartoonist Thomas Nast and reformer Samuel Tilden (D), Tweed was convicted in November 1873; he later escaped to Spain, was returned, and died in jail in 1878.",
    "response": "Tweed reportedly said of Nast's cartoons that his constituents could not read but could 'see pictures'.",
@@ -849,6 +884,7 @@
    "grade": "g1",
    "date": "1973",
    "year": 1973,
+   "president": "Richard Nixon",
    "party": "Democratic",
    "finding": "Otto Kerner, Illinois governor 1961–68 and later a federal appeals judge, was convicted in 1973 of mail fraud, conspiracy, perjury and tax charges for accepting discounted racetrack stock from a racing executive while governor, in return for favorable racing dates. Prosecuted by future Gov. James Thompson (R), he was the first sitting federal appellate judge convicted; he served less than a year due to terminal cancer.",
    "response": "Kerner maintained his innocence.",
@@ -872,6 +908,7 @@
    "grade": "g1",
    "date": "1987",
    "year": 1987,
+   "president": "Ronald Reagan",
    "party": "Democratic",
    "finding": "Dan Walker, governor 1973–77, pleaded guilty in 1987 to bank fraud, misapplication of funds and perjury tied to his savings and loan after leaving office; he served about 18 months of a seven-year sentence. The crimes were unrelated to his governorship.",
    "response": "Walker apologized and later wrote a memoir about the case.",
@@ -895,6 +932,7 @@
    "grade": "g1",
    "date": "1994–2006",
    "year": 2006,
+   "president": "George W. Bush",
    "party": "Republican",
    "finding": "A probe into a 1994 crash that killed six Willis children, caused by a trucker who bribed his way to a license in the secretary of state's office Ryan then ran, grew into 'Operation Safe Road' with about 75 convictions. Ryan, governor 1999–2003, was convicted in April 2006 on 18 counts including racketeering and mail fraud for steering state business to friends for gifts and money, and sentenced to 6½ years.",
    "response": "Ryan denied knowing of the bribery and said in 2008 'I didn't kill the Willis children'; he is also known for halting executions in Illinois.",
@@ -918,6 +956,7 @@
    "grade": "g1",
    "date": "2008–2025",
    "year": 2011,
+   "president": "Barack Obama",
    "party": "Democratic",
    "finding": "Arrested in December 2008 for trying to sell the appointment to Barack Obama's vacated Senate seat and shaking down donors, Blagojevich was impeached and removed by the legislature in January 2009 and convicted in 2011 on 17 counts, receiving 14 years. Trump commuted the sentence in February 2020 after about 8 years served and granted a full pardon on February 10, 2025.",
    "response": "Trump said Blagojevich 'was set up by a lot of bad people'; Gov. JB Pritzker (D) and Illinois Senate GOP leader John Curran criticized the pardon.",
@@ -945,6 +984,7 @@
    "grade": "g1",
    "date": "2000–2001",
    "year": 2000,
+   "president": "Bill Clinton",
    "party": "Democratic",
    "finding": "Four-term Louisiana governor Edwin Edwards, acquitted in 1980s federal trials, was convicted in May 2000 on 17 counts of racketeering, extortion, mail and wire fraud and money laundering for extorting payments from companies seeking riverboat casino licenses. He was sentenced in January 2001 to 10 years and served about 8½.",
    "response": "Edwards denied wrongdoing and attacked the use of secret recordings.",
@@ -972,6 +1012,7 @@
    "grade": "g1",
    "date": "2015–2018",
    "year": 2018,
+   "president": "Donald Trump",
    "party": "Democratic",
    "finding": "Silver, Assembly speaker for two decades, was convicted in 2015 of taking nearly $4 million in referral fees in exchange for state grants and actions. The conviction was vacated after McDonnell narrowed 'official act'; he was convicted again in May 2018 and sentenced to 7 years, later reduced to 6½ after an appeals court trimmed some counts.",
    "response": "Silver said he did nothing wrong and his outside law income was legal.",
@@ -995,6 +1036,7 @@
    "grade": "g1",
    "date": "2015–2018",
    "year": 2018,
+   "president": "Donald Trump",
    "party": "Republican",
    "finding": "Skelos and his son Adam were convicted in 2015 of extorting jobs and payments for Adam from companies with business before the state. The convictions were vacated after McDonnell; at a 2018 retrial both were convicted on all eight counts, and Dean Skelos was sentenced to 4 years 3 months.",
    "response": "Skelos apologized at sentencing.",
@@ -1018,6 +1060,7 @@
    "grade": "g4",
    "date": "2021",
    "year": 2021,
+   "president": "Joe Biden",
    "party": "Democratic",
    "finding": "Cuomo announced his resignation on August 10, 2021, after an investigation by Attorney General Letitia James (D) found he sexually harassed 11 women. A separate January 2021 AG report found the state undercounted nursing-home COVID-19 deaths by up to 50%. Earlier, his aide Joseph Percoco and Buffalo Billion developer Louis Ciminelli were convicted, though the Supreme Court reversed both in 2023. Cuomo was not charged with a crime.",
    "response": "Cuomo denied the harassment findings and called the report politically motivated.",
@@ -1041,6 +1084,7 @@
    "grade": "g1",
    "date": "2017–2023",
    "year": 2023,
+   "president": "Joe Biden",
    "party": "Republican",
    "finding": "FirstEnergy and affiliates secretly funneled about $60 million through a dark-money group, Generation Now, to Householder's political operation in exchange for passing House Bill 6, a roughly $1 billion ratepayer bailout of the company's nuclear plants (2019). A jury convicted Householder of racketeering conspiracy in March 2023 and he received the 20-year maximum; ex-Ohio GOP chair Matt Borges got 5 years. Ohio lawmakers later repealed HB6's nuclear subsidies.",
    "response": "Householder maintained the money was lawful political spending and appealed.",
@@ -1064,6 +1108,7 @@
    "grade": "g3",
    "date": "2014–2016",
    "year": 2014,
+   "president": "Barack Obama",
    "party": "Republican",
    "finding": "McDonnell and his wife accepted roughly $175,000 in loans, a Rolex, vacations and other gifts from businessman Jonnie Williams, whose Star Scientific sought state-backed research on a supplement; the governor arranged meetings and hosted an event. A jury convicted him in 2014 (2-year sentence), but the Supreme Court unanimously vacated in June 2016 and federal prosecutors dropped the case that September. Virginia then tightened its gift laws.",
    "response": "McDonnell said he was 'delighted' to be 'vindicated' and that he never took official action for Williams.",
@@ -1087,6 +1132,7 @@
    "grade": "g1",
    "date": "2019–2025",
    "year": 2025,
+   "president": "Donald Trump",
    "party": "Republican",
    "finding": "Casada and his former chief of staff Cade Cothren were convicted in May 2025 of bribery, kickback and fraud charges for steering state-funded constituent mail work to Phoenix Solutions, a vendor secretly run by Cothren under a fake name, with kickbacks to Casada and Rep. Robin Smith (R), who pleaded guilty. Casada got 3 years and Cothren 2½. Trump pardoned both in November 2025, days before Casada was to report to prison.",
    "response": "A White House official said the Biden Justice Department 'significantly over-prosecuted these individuals for a minor issue'; Casada said he was grateful.",
@@ -1114,6 +1160,7 @@
    "grade": "g1",
    "date": "2020–2025",
    "year": 2025,
+   "president": "Donald Trump",
    "party": "Democratic",
    "finding": "Madigan, the longest-serving legislative leader in U.S. history (Illinois House speaker most years 1983–2021), was convicted in February 2025 on 10 counts including bribery conspiracy and wire fraud, centered on ComEd paying about $1.3 million to Madigan allies through no-work contracts to win his favor on utility legislation. He was sentenced on June 13, 2025 to 7½ years and fined $2.5 million; the judge found he lied on the stand.",
    "response": "Madigan denied wrongdoing, saying he never made a legislative decision with improper motives, and appealed.",
@@ -1137,6 +1184,7 @@
    "grade": "g1",
    "date": "2016–2023",
    "year": 2016,
+   "president": "Barack Obama",
    "party": "Republican",
    "finding": "Hubbard, architect of the 2010 Republican takeover of the Alabama legislature, was convicted in June 2016 on 12 felony counts of using his office for personal gain, including soliciting investments and consulting work from lobbyists and businesses; the ethics law he had championed was used against him. After the Alabama Supreme Court reversed some counts, his sentence was cut from 4 years to 28 months; he was released in January 2023.",
    "response": "Hubbard initially called the case a political witch hunt; in 2021 he apologized and sought early release.",
@@ -1160,6 +1208,7 @@
    "grade": "g1",
    "date": "2006–2012",
    "year": 2006,
+   "president": "George W. Bush",
    "party": "Democratic",
    "finding": "A federal jury convicted Siegelman, governor 1999–2003, and HealthSouth founder Richard Scrushy in June 2006 of bribery and related counts: Scrushy gave $500,000 to Siegelman's state lottery campaign and was appointed to a hospital regulatory board. The 11th Circuit upheld most counts, ruling an explicit but not express quid pro quo sufficed for campaign donations; Siegelman was resentenced to 78 months in 2012.",
    "response": "Siegelman says the prosecution was politically driven by Republicans; career prosecutors denied it, and more than 100 former state attorneys general urged review of the case.",
@@ -1183,6 +1232,7 @@
    "grade": "g1",
    "date": "2004–2014",
    "year": 2004,
+   "president": "George W. Bush",
    "party": "Republican",
    "finding": "Rowland resigned on July 1, 2004 facing impeachment and pleaded guilty that December to a corruption conspiracy for accepting gifts and renovations to his lake cottage from state contractors; he served 10 months. In September 2014 a federal jury convicted him on all seven counts for hiding paid consulting work for two congressional campaigns, and he received 30 months.",
    "response": "Rowland apologized in 2004; in 2014 he maintained his consulting was lawful.",
@@ -1206,6 +1256,7 @@
    "grade": "g3",
    "date": "2013–2020",
    "year": 2016,
+   "president": "Barack Obama",
    "party": "Republican",
    "finding": "In September 2013 Port Authority official David Wildstein and Christie aides Bridget Kelly and Bill Baroni closed George Washington Bridge access lanes in Fort Lee to punish its Democratic mayor for not endorsing Christie. Wildstein pleaded guilty; Kelly and Baroni were convicted in 2016, but the Supreme Court reversed their convictions in 2020 because the scheme did not seek money or property. Gov. Chris Christie was not charged.",
    "response": "Christie denied knowing of the plan in advance.",
@@ -1229,6 +1280,7 @@
    "grade": "g1",
    "date": "1992–1995",
    "year": 1993,
+   "president": "Bill Clinton",
    "party": "Both",
    "finding": "An FBI probe of lobbyist payoffs tied to horse-racing legislation produced about 21 convictions, including Democratic House Speaker Don Blandford (64 months for extortion and racketeering) and legislators of both parties. Kentucky passed a 1993 ethics law limiting lobbyist gifts to legislators, upheld by a federal appeals court in 2019.",
    "response": "None found.",
@@ -1252,6 +1304,7 @@
    "grade": "g1",
    "date": "2007–2012",
    "year": 2012,
+   "president": "Barack Obama",
    "party": "Both",
    "finding": "State investigations found legislative caucuses paid taxpayer-funded bonuses and used staff and computer systems for campaigns. About 20 people were convicted or pleaded guilty, including former Democratic House leader Bill DeWeese (convicted 2012, 2½–5 years) and former Republican Speaker John Perzel (pleaded guilty 2011).",
    "response": "DeWeese maintained his innocence; reports noted no major reforms followed.",
@@ -1275,6 +1328,7 @@
    "grade": "g3",
    "date": "1997–2001",
    "year": 1997,
+   "president": "Bill Clinton",
    "party": "Republican",
    "finding": "Symington resigned in September 1997 after a federal jury convicted him of bank fraud for false financial statements in his real estate business before he was governor. The Ninth Circuit reversed in 1999 because a juror was improperly dismissed; before a retrial, President Clinton (D) pardoned him in January 2001.",
    "response": "Symington maintained his innocence.",
@@ -1298,6 +1352,7 @@
    "grade": "g3",
    "date": "2009–2011",
    "year": 2009,
+   "president": "Barack Obama",
    "party": "Republican",
    "finding": "Sansom resigned as Florida House speaker and was charged in 2009 over a budget item for an emergency operations building that prosecutors said was really an aircraft hangar for a developer and political donor, Jay Odom. The prosecutor dropped the case in 2011 after Sansom and Odom agreed to repay $206,000 in design costs; the state later paid $600,000 to settle Sansom's legal-fee claim.",
    "response": "Sansom said the building was for storm emergency operations.",
@@ -1317,6 +1372,7 @@
    "grade": "g3",
    "date": "2022–2023",
    "year": 2023,
+   "president": "Joe Biden",
    "party": "Democratic",
    "finding": "The former Tallahassee mayor and 2018 Democratic nominee for governor was indicted in 2022 for wire-fraud conspiracy (routing campaign donations to himself) and lying to the FBI about gifts from undercover agents posing as developers. A jury acquitted him of lying in May 2023 and deadlocked on the rest; prosecutors then dropped the remaining charges.",
    "response": "Gillum called the case politically motivated.",
@@ -1339,6 +1395,7 @@
    "grade": "g1",
    "date": "2023–2025",
    "year": 2024,
+   "president": "Joe Biden",
    "party": "Democratic",
    "finding": "A jury convicted Sen. Bob Menendez (D-NJ) in July 2024 on 16 counts, including bribery, extortion, honest-services fraud and acting as an agent of Egypt, for taking gold bars, nearly $500,000 in cash and a Mercedes-Benz from New Jersey businessmen. He resigned in August 2024 and was sentenced on January 29, 2025 to 11 years. A 2017 trial on earlier charges had ended in a hung jury, and the government dropped that case.",
    "response": "Menendez denied taking bribes, said the gold was his wife's, and sought a pardon from Trump, praising him publicly.",
@@ -1361,6 +1418,7 @@
    "grade": "g5",
    "date": "2024–2025",
    "year": 2024,
+   "president": "Joe Biden",
    "party": "Democratic",
    "finding": "Rep. Henry Cuellar (D-TX) and his wife were indicted in May 2024 on bribery, money-laundering and foreign-agent charges, accused of taking about $600,000 from an Azerbaijani state oil company and a Mexico City bank through sham consulting contracts in exchange for official acts. Before any trial, Trump granted both a full pardon on December 3, 2025, calling the case 'weaponization' by the Biden Justice Department. A House Ethics inquiry continued.",
    "response": "Cuellar denied wrongdoing throughout; after the pardon he filed for reelection as a Democrat.",
@@ -1383,6 +1441,7 @@
    "grade": "g4",
    "date": "2012–2025",
    "year": 2025,
+   "president": "Donald Trump",
    "party": "Both",
    "finding": "Members of both parties have repeatedly filed STOCK Act trade reports late, sometimes by many months, with penalties typically a $200 fee, and well-timed trades (such as sales before the 2020 COVID market drop) prompted inquiries that ended without charges. By late 2025 at least 25 bills to restrict member stock ownership were pending; a Senate committee advanced S. 1498 in July 2025, but neither chamber had passed a ban.",
    "response": "Leaders of both parties have at times defended members' right to trade; supporters of a ban cite public distrust.",
@@ -1409,6 +1468,7 @@
    "grade": "g2",
    "date": "May 15, 1911",
    "year": 1911,
+   "president": "William Howard Taft",
    "party": "None",
    "finding": "After decades of complaints about rebates, railroad deals and political influence by John D. Rockefeller's trust, the Supreme Court upheld its dissolution into 34 companies (some say 33 affiliates) for monopolizing oil refining in violation of the 1890 Sherman Antitrust Act. The case set the 'rule of reason' test still used in antitrust law; successors include Exxon, Mobil and Chevron.",
    "response": "Rockefeller and later scholars (e.g. Cato) argued Standard's dominance came from efficiency and lower prices.",
@@ -1435,6 +1495,7 @@
    "grade": "g3",
    "date": "1926–1930",
    "year": 1929,
+   "president": "Herbert Hoover",
    "party": "None",
    "finding": "Oil executives Harry Sinclair and Edward Doheny obtained leases to Navy oil reserves from Interior Secretary Albert Fall, who received about $400,000 from them. Fall was convicted of taking a bribe from Doheny, but juries acquitted Doheny of paying it and acquitted Sinclair of conspiracy. Sinclair served about 6½ months for contempt of the Senate and for having detectives shadow his jurors.",
    "response": "Doheny described his $100,000 to Fall as a personal loan to an old friend.",
@@ -1461,6 +1522,7 @@
    "grade": "g4",
    "date": "1950s–1976",
    "year": 1976,
+   "president": "Gerald Ford",
    "party": "None",
    "finding": "Senate (Church subcommittee) and SEC inquiries in 1975–76 revealed that Lockheed, which had received a 1971 federal loan guarantee, paid tens of millions in bribes to officials in Japan, the Netherlands, Italy and elsewhere to sell aircraft; the company admitted over $200 million in payments to foreign 'consultants'. Japan's former Prime Minister Kakuei Tanaka was convicted. No U.S. law then barred foreign bribery, prompting the 1977 FCPA.",
    "response": "Lockheed executives said such payments were customary to win contracts abroad.",
@@ -1483,6 +1545,7 @@
    "grade": "g4",
    "date": "1971–1972",
    "year": 1972,
+   "president": "Richard Nixon",
    "party": "Republican",
    "finding": "A memo by ITT lobbyist Dita Beard, published by Jack Anderson in 1972, linked a pledge of up to $400,000 toward the 1972 Republican convention to the Nixon Justice Department's favorable settlement of three antitrust cases against ITT. Attorney General nominee Richard Kleindienst denied involvement; later released tapes showed Nixon had ordered the department to drop an ITT appeal, and Kleindienst pleaded guilty in 1974 to a misdemeanor for misleading Congress. The affair led to the 1974 Tunney Act requiring court review of antitrust settlements.",
    "response": "ITT and the administration denied any link; some scholars argue antitrust chief Richard McLaren acted on policy grounds.",
@@ -1509,6 +1572,7 @@
    "grade": "g1",
    "date": "2001–2006",
    "year": 2006,
+   "president": "George W. Bush",
    "party": "None",
    "finding": "Enron, a major political donor, collapsed in December 2001 after hiding debt in off-books partnerships. In May 2006 a Houston jury convicted founder Kenneth Lay on all six counts and ex-CEO Jeffrey Skilling on 19 of 28 counts of fraud, conspiracy and insider trading; Lay died before sentencing and his conviction was vacated. Skilling's appeal produced the 2010 Supreme Court ruling narrowing honest-services fraud; he was released in 2019. With WorldCom, Enron led to the 2002 Sarbanes-Oxley Act.",
    "response": "Lay and Skilling insisted Enron was sound and blamed a market panic.",
@@ -1531,6 +1595,7 @@
    "grade": "g3",
    "date": "2002–2005",
    "year": 2002,
+   "president": "George W. Bush",
    "party": "None",
    "finding": "Enron's auditor was convicted in June 2002 of obstructing justice by shredding Enron documents, effectively ending the firm and its 28,000 U.S. jobs. On May 31, 2005 the Supreme Court unanimously reversed, finding the jury instructions failed to require proof of consciousness of wrongdoing; the government did not retry.",
    "response": "Andersen said the ruling vindicated it, though the firm never recovered.",
@@ -1553,6 +1618,7 @@
    "grade": "g1",
    "date": "2002–2005",
    "year": 2005,
+   "president": "George W. Bush",
    "party": "None",
    "finding": "WorldCom overstated profits by about $11 billion by booking expenses as capital investments, the largest U.S. accounting fraud at the time, and filed for bankruptcy in 2002. CEO Bernard Ebbers was convicted in March 2005 on nine counts and sentenced to 25 years. Congress passed the Sarbanes-Oxley Act in July 2002 in response to Enron and WorldCom.",
    "response": "Ebbers testified he did not know of the fraud.",
@@ -1575,6 +1641,7 @@
    "grade": "g4",
    "date": "2003–2023",
    "year": 2005,
+   "president": "George W. Bush",
    "party": "None",
    "finding": "KBR, then a Halliburton subsidiary (Dick Cheney was Halliburton CEO 1995–2000), received the LOGCAP III logistics contract and no-bid Iraq oil work. Pentagon auditors questioned over $1 billion in charges; in 2005 the Army paid most of a disputed $1.2 billion dining bill. KBR later paid False Claims Act settlements, including $13.7 million (2022) over subcontractor kickbacks and $108.75 million (2023) over unnecessary charges, without admitting liability.",
    "response": "Halliburton and KBR denied overbilling and said costs reflected wartime conditions; Cheney said he had no role in contract awards.",
@@ -1601,6 +1668,7 @@
    "grade": "g2",
    "date": "2008–2014",
    "year": 2014,
+   "president": "Barack Obama",
    "party": "None",
    "finding": "Countrywide, the largest subprime lender, collapsed and was sold to Bank of America in 2008; Congress passed the $700 billion TARP bailout (Emergency Economic Stabilization Act) that October, ultimately disbursing $443.5 billion with a lifetime cost of about $31 billion per GAO (bank investments returned a profit). CEO Angelo Mozilo paid a record $67.5 million SEC settlement in 2010 without admitting wrongdoing; in 2014 Bank of America agreed to a $16.65 billion DOJ settlement over Countrywide and Merrill Lynch mortgage securities. No top bank executive was criminally convicted.",
    "response": "Banks settled without admitting most allegations; critics questioned the lack of individual prosecutions.",
@@ -1627,6 +1695,7 @@
    "grade": "g1",
    "date": "2007–2025",
    "year": 2020,
+   "president": "Donald Trump",
    "party": "None",
    "finding": "Purdue pleaded guilty to federal OxyContin misbranding in 2007 and again in November 2020 to three felonies, including conspiracy to defraud the U.S. and paying kickbacks to doctors and a health-records firm. After the Supreme Court in 2024 rejected a bankruptcy plan shielding the Sacklers, a $7.4 billion settlement (up to $7 billion from Sackler family members over 15 years) was approved in November 2025; no Sackler was criminally charged.",
    "response": "The Sacklers denied wrongdoing and said they acted lawfully.",
@@ -1653,6 +1722,7 @@
    "grade": "g4",
    "date": "2021–2025",
    "year": 2025,
+   "president": "Donald Trump",
    "party": "None",
    "finding": "After two 737 MAX crashes killed 346 people, Boeing entered a 2021 deferred prosecution agreement on conspiracy to defraud the FAA. DOJ found Boeing breached it and in 2024 Boeing agreed to plead guilty, but Judge Reed O'Connor rejected the plea in December 2024. The Trump Justice Department in May 2025 dropped the guilty-plea demand for a non-prosecution deal with about $1.1 billion in payments; the judge dismissed the case in November 2025, saying the deal 'fails to secure the necessary accountability' but that he lacked power to refuse.",
    "response": "Boeing said it would comply with the agreement; some victims' families called it a sweetheart deal.",
@@ -1675,6 +1745,7 @@
    "grade": "g2",
    "date": "July 22, 2021",
    "year": 2021,
+   "president": "Joe Biden",
    "party": "None",
    "finding": "FirstEnergy was charged with conspiracy to commit honest-services wire fraud and, in a three-year deferred prosecution agreement, admitted it paid millions to an elected state official (Speaker Householder) through Generation Now in exchange for HB6's bailout. It paid a $230 million penalty, split between the U.S. Treasury and Ohio. Two former executives were later charged by Ohio; the federal charge against the company was resolved without conviction.",
    "response": "FirstEnergy said it accepted responsibility and had overhauled its leadership; consumer advocates called the penalty a 'slap on the wrist'.",
@@ -1697,6 +1768,7 @@
    "grade": "g2",
    "date": "July 17, 2020",
    "year": 2020,
+   "president": "Donald Trump",
    "party": "None",
    "finding": "Commonwealth Edison, Illinois' largest utility, admitted in a deferred prosecution agreement that from 2011 to 2019 it arranged jobs, contracts and about $1.3 million in payments for associates of House Speaker Michael Madigan to influence legislation worth far more to the company, and paid a $200 million fine. The charge was dismissed after ComEd complied; four ComEd executives and lobbyists ('ComEd Four') were convicted in 2023.",
    "response": "Exelon's CEO apologized; Madigan's spokeswoman said he never made a decision with improper motives.",
@@ -1719,6 +1791,7 @@
    "grade": "g4",
    "date": "2016–2025",
    "year": 2017,
+   "president": "Donald Trump",
    "party": "None",
    "finding": "A GEO Group subsidiary gave $225,000 to a pro-Trump super PAC in 2016 (a complaint argued federal contractors may not donate), and GEO and CoreCivic each gave $250,000 to Trump's 2017 inauguration; CoreCivic gave $500,000 for 2025. Biden's January 2021 order ended DOJ prison contracts (not immigration detention); Trump rescinded it on his first day in 2025, and both companies won expanded ICE detention contracts as their stocks rose.",
    "response": "GEO said its donation came from a non-contracting subsidiary; CoreCivic cited routine bipartisan inaugural support.",
@@ -1745,6 +1818,7 @@
    "grade": "g1",
    "date": "2013–2026",
    "year": 2015,
+   "president": "Barack Obama",
    "party": "None",
    "finding": "Leonard Glenn Francis, owner of Singapore ship-husbanding firm Glenn Defense Marine Asia, pleaded guilty in 2015 to bribing more than 30 Navy officials with cash, luxury travel and prostitutes to steer port contracts and overbill the Navy by about $35 million. Dozens of officers were charged, though several convictions were later dismissed over prosecutorial misconduct. Francis fled house arrest in 2022, was returned in a December 2023 U.S.–Venezuela prisoner swap, and was sentenced to 15 years; in 2026 he sought a Trump pardon.",
    "response": "Francis cooperated with prosecutors; Navy leaders called it a failure of ethics and oversight.",
@@ -1764,5 +1838,546 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "clockheed",
+   "to": "cfcpa",
+   "type": "s",
+   "why": "Lockheed's admitted $200M+ in foreign payoffs, exposed by the Church subcommittee and SEC, was the main scandal that produced the 1977 FCPA."
+  },
+  {
+   "from": "cmcnally",
+   "to": "cskilling",
+   "type": "s",
+   "why": "Congress answered McNally with the honest-services statute (18 U.S.C. 1346), which Skilling then confined to bribes and kickbacks."
+  },
+  {
+   "from": "cenron",
+   "to": "cskilling",
+   "type": "s",
+   "why": "Jeffrey Skilling's Enron conviction was the appeal in which the Court narrowed honest-services fraud."
+  },
+  {
+   "from": "cskilling",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "McDonnell read honest-services fraud as Skilling had limited it (bribery) and then narrowed the 'official act' element of that bribery."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "csnyder",
+   "type": "s",
+   "why": "Snyder continued the McDonnell line of narrowing federal corruption statutes, holding §666 reaches bribes but not after-the-fact gratuities."
+  },
+  {
+   "from": "cmcnally",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "McNally was the first of the rulings that together limit federal corruption law to explicit exchanges of value for official acts."
+  },
+  {
+   "from": "cskilling",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "Skilling removed undisclosed self-dealing and conflicts of interest from honest-services fraud, a core step in the trend."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "McDonnell's narrow 'official act' definition is the central element of the higher quid pro quo bar."
+  },
+  {
+   "from": "ckellyv",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "Kelly held that abuses of power not aimed at money or property are not federal fraud, part of the trend."
+  },
+  {
+   "from": "cpercoco",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "Percoco and Ciminelli struck the 'right to control' theory and limited honest services owed by private citizens, extending the trend."
+  },
+  {
+   "from": "csnyder",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "Snyder removed after-the-fact gratuities from §666, the latest ruling in the trend."
+  },
+  {
+   "from": "cbribery201",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "McDonnell interpreted the 'official act' definition in §201 and applied it to the honest-services and Hobbs Act charges against the governor."
+  },
+  {
+   "from": "chobbsact",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "McDonnell's Hobbs Act extortion counts were vacated along with the rest under the narrowed 'official act' standard."
+  },
+  {
+   "from": "cmcdonnellva",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "The Virginia governor's gift convictions were the case the Supreme Court vacated in McDonnell v. United States."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "cjefferson",
+   "type": "s",
+   "why": "After McDonnell, several of Rep. Jefferson's counts were vacated and his sentence cut to time served."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "csilver",
+   "type": "s",
+   "why": "Silver's 2015 conviction was vacated because the jury instructions on 'official act' did not meet McDonnell; he was convicted again in 2018."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "cskelos",
+   "type": "s",
+   "why": "The Skelos convictions were vacated in light of McDonnell before the 2018 retrial."
+  },
+  {
+   "from": "cmcdonnellv",
+   "to": "cmenendez",
+   "type": "s",
+   "why": "Menendez invoked McDonnell to attack the bribery charges against him."
+  },
+  {
+   "from": "cbridgegate",
+   "to": "ckellyv",
+   "type": "s",
+   "why": "The Bridgegate convictions of Kelly and Baroni were the case the Supreme Court reversed in Kelly v. United States."
+  },
+  {
+   "from": "ccuomo",
+   "to": "cpercoco",
+   "type": "s",
+   "why": "Cuomo aide Joseph Percoco and Buffalo Billion developer Louis Ciminelli, convicted in cases from his administration, won reversals in 2023."
+  },
+  {
+   "from": "chobbsact",
+   "to": "csiegelman",
+   "type": "s",
+   "why": "The 11th Circuit applied the McCormick/Evans quid pro quo standard for campaign donations to uphold Siegelman's and Scrushy's convictions."
+  },
+  {
+   "from": "cskilling",
+   "to": "csiegelman",
+   "type": "s",
+   "why": "The Supreme Court sent Siegelman's appeal back for reconsideration in light of Skilling; the 11th Circuit reaffirmed most counts."
+  },
+  {
+   "from": "cskilling",
+   "to": "cryan",
+   "type": "s",
+   "why": "Ryan sought to overturn his conviction after Skilling narrowed honest-services fraud; the Seventh Circuit rejected the challenge."
+  },
+  {
+   "from": "cabscam",
+   "to": "cbribery201",
+   "type": "s",
+   "why": "The Abscam defendants were convicted under federal bribery and related statutes after taking cash from agents posing as a sheikh's representatives."
+  },
+  {
+   "from": "ccunningham",
+   "to": "cbribery201",
+   "type": "s",
+   "why": "Cunningham pleaded guilty to conspiracy to commit bribery for taking cash and goods from defense contractors."
+  },
+  {
+   "from": "cfatleonard",
+   "to": "cbribery201",
+   "type": "s",
+   "why": "Navy officers in the Fat Leonard case were charged with federal bribery for steering port contracts to Francis's firm."
+  },
+  {
+   "from": "cfara",
+   "to": "cmenendez",
+   "type": "s",
+   "why": "Menendez was convicted of acting as an agent of Egypt, the foreign-agent offense related to FARA's registration regime."
+  },
+  {
+   "from": "cfara",
+   "to": "ccuellar",
+   "type": "s",
+   "why": "Cuellar was charged with acting as an agent of Azerbaijan and a Mexican bank, the same foreign-agent offense used against Menendez."
+  },
+  {
+   "from": "cfara",
+   "to": "pmanafort",
+   "type": "s",
+   "why": "Manafort's guilty plea included conspiracy over unregistered lobbying for Ukraine, the leading modern FARA prosecution."
+  },
+  {
+   "from": "ctillman",
+   "to": "cfcpa1925",
+   "type": "s",
+   "why": "The 1925 act carried forward the Tillman Act's ban on corporate contributions while adding disclosure rules."
+  },
+  {
+   "from": "cteapotoil",
+   "to": "cfcpa1925",
+   "type": "s",
+   "why": "The Teapot Dome bribery revelations prompted the Federal Corrupt Practices Act of 1925."
+  },
+  {
+   "from": "cfcpa1925",
+   "to": "cfeca",
+   "type": "s",
+   "why": "FECA replaced the 1925 act in 1971 as the main federal campaign finance law."
+  },
+  {
+   "from": "cfeca",
+   "to": "cbuckley",
+   "type": "s",
+   "why": "Buckley was the challenge to the 1974 FECA amendments, upholding contribution limits and striking spending limits."
+  },
+  {
+   "from": "cbuckley",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Citizens United extended Buckley's protection of independent expenditures to corporate and union treasury money."
+  },
+  {
+   "from": "cbcra",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Citizens United struck BCRA's limits on corporate and union electioneering communications."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "cspeechnow",
+   "type": "s",
+   "why": "SpeechNow applied Citizens United to strike contribution limits for independent-expenditure groups, creating super PACs."
+  },
+  {
+   "from": "cbuckley",
+   "to": "cmccutcheon",
+   "type": "s",
+   "why": "McCutcheon struck the aggregate contribution limit that Buckley had upheld, while keeping Buckley's base limits."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "cmccutcheon",
+   "type": "s",
+   "why": "McCutcheon relied on Citizens United's limitation of corruption to quid pro quo exchanges, not 'ingratiation and access'."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "cqpqtrend",
+   "type": "s",
+   "why": "Citizens United's holding that independent spending and access are not corruption narrowed the anti-corruption rationale the trend relies on."
+  },
+  {
+   "from": "ctillman",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Citizens United left in place the direct corporate contribution ban that began with the Tillman Act."
+  },
+  {
+   "from": "ckeating5",
+   "to": "cbcra",
+   "type": "s",
+   "why": "McCain, rebuked in the Keating Five inquiry, later championed campaign finance reform and co-sponsored McCain-Feingold."
+  },
+  {
+   "from": "pjohnnychung",
+   "to": "cbcra",
+   "type": "s",
+   "why": "The 1996 soft-money fundraising scandals were a main argument for BCRA's ban on party soft money."
+  },
+  {
+   "from": "cabramoff",
+   "to": "chloga",
+   "type": "s",
+   "why": "The Abramoff scandal led directly to HLOGA's lobbyist gift and travel bans and disclosure rules."
+  },
+  {
+   "from": "ccunningham",
+   "to": "chloga",
+   "type": "s",
+   "why": "Cunningham's bribery case was among the scandals cited for passing HLOGA in 2007."
+  },
+  {
+   "from": "clda",
+   "to": "chloga",
+   "type": "s",
+   "why": "HLOGA amended the 1995 Lobbying Disclosure Act, moving reports to quarterly and adding contribution disclosure."
+  },
+  {
+   "from": "cabramoff",
+   "to": "pabramoff",
+   "type": "t",
+   "why": "Same Abramoff scandal; the register item covers the lobbyist, Ney and Griles convictions."
+  },
+  {
+   "from": "cabramoff",
+   "to": "cdelay",
+   "type": "t",
+   "why": "DeLay was a close Abramoff ally; a federal probe of those ties closed in 2010 without charges."
+  },
+  {
+   "from": "ckeating5",
+   "to": "pkeating5",
+   "type": "t",
+   "why": "Same Keating Five episode, recorded in the register from the presidency view."
+  },
+  {
+   "from": "ckeating5",
+   "to": "psandl",
+   "type": "s",
+   "why": "The Keating Five intervened for Lincoln Savings, whose 1989 failure was one of the costliest in the savings and loan collapse."
+  },
+  {
+   "from": "cwalker",
+   "to": "psandl",
+   "type": "t",
+   "why": "Walker's bank fraud involved his own savings and loan during the same thrift-industry crisis."
+  },
+  {
+   "from": "cstockact",
+   "to": "cstocktrade",
+   "type": "s",
+   "why": "Weak STOCK Act enforcement (late reports, $200 fees) is the basis for pending bills to ban member stock trading."
+  },
+  {
+   "from": "cstockact",
+   "to": "ccollins",
+   "type": "t",
+   "why": "Collins's insider-trading prosecution came five years after the STOCK Act affirmed members' duty not to trade on nonpublic information, though he was charged under securities law."
+  },
+  {
+   "from": "cfirstenergy",
+   "to": "chouseholder",
+   "type": "m",
+   "why": "FirstEnergy admitted routing about $60M through Generation Now to Householder's operation in exchange for HB6."
+  },
+  {
+   "from": "ccomed",
+   "to": "cmadigan",
+   "type": "m",
+   "why": "ComEd admitted paying about $1.3M to Madigan associates through no-work contracts, the core of Madigan's conviction."
+  },
+  {
+   "from": "cenron",
+   "to": "candersen",
+   "type": "s",
+   "why": "Andersen was convicted of obstruction for shredding Enron documents as the Enron collapse was investigated."
+  },
+  {
+   "from": "cenron",
+   "to": "cworldcom",
+   "type": "t",
+   "why": "The Enron and WorldCom frauds together prompted the 2002 Sarbanes-Oxley Act."
+  },
+  {
+   "from": "ckbr",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Same Halliburton/KBR Iraq contracts; the register item covers the auditors' questioned costs."
+  },
+  {
+   "from": "cfcpa",
+   "to": "ckbr",
+   "type": "s",
+   "why": "KBR pleaded guilty in 2009 to FCPA violations for bribing Nigerian officials, with KBR and Halliburton paying $579M."
+  },
+  {
+   "from": "ccountrywide",
+   "to": "ptarp",
+   "type": "s",
+   "why": "Countrywide's collapse was part of the 2008 crisis that led Congress to pass TARP."
+  },
+  {
+   "from": "cprisons",
+   "to": "contractors",
+   "type": "s",
+   "why": "The private-prison donations and Trump's 2025 rescission of Biden's order precede the expanded ICE contracts and GEO's $4.4M to MAGA Inc."
+  },
+  {
+   "from": "cspeechnow",
+   "to": "contractors",
+   "type": "s",
+   "why": "The super PAC model created after SpeechNow is how a GEO subsidiary could give $4.4M to MAGA Inc. despite the contractor-contribution ban."
+  },
+  {
+   "from": "cspeechnow",
+   "to": "donorpardons",
+   "type": "s",
+   "why": "Herrera Velutini's daughter gave $3.5M to a Trump super PAC, a vehicle that exists because of SpeechNow."
+  },
+  {
+   "from": "cqpqtrend",
+   "to": "donorpardons",
+   "type": "a",
+   "why": "Critics allege pay-to-play pardons; under the narrowed quid pro quo standard, donations without a proven explicit exchange are not prosecuted as bribery."
+  },
+  {
+   "from": "csnyder",
+   "to": "ballroom",
+   "type": "a",
+   "why": "Critics allege the ballroom gifts reward official favors; after Snyder, payments not agreed before an official act are outside the main federal statute for state and local officials and leave the question to disclosure and ethics rules."
+  },
+  {
+   "from": "cqpqtrend",
+   "to": "ballroom",
+   "type": "a",
+   "why": "Ballroom gifts from firms with matters before the government are the kind of access-linked giving the narrowed rulings leave to disclosure rather than criminal law."
+  },
+  {
+   "from": "cbribery201",
+   "to": "apple",
+   "type": "a",
+   "why": "Under §201 and Sun-Diamond, a gift is a crime only if linked to a specific official act; Apple's gifts alongside tariff exemptions raise that question but no charge or finding exists."
+  },
+  {
+   "from": "cbribery201",
+   "to": "nvidia",
+   "type": "a",
+   "why": "Nvidia's ballroom gift alongside personally set export terms tests the official-act link §201 requires; no charge or finding exists."
+  },
+  {
+   "from": "cmccutcheon",
+   "to": "memecoin",
+   "type": "a",
+   "why": "McCutcheon held that buying 'ingratiation and access' is not corruption, the legal frame for paid access such as the memecoin dinner; whether it fits is disputed."
+  },
+  {
+   "from": "clockheed",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Lockheed (now Lockheed Martin), whose 1970s foreign bribes produced the FCPA, is a $10M ballroom donor."
+  },
+  {
+   "from": "cfeca",
+   "to": "pcohen",
+   "type": "s",
+   "why": "Cohen pleaded guilty to FECA violations (an unlawful corporate contribution and an excessive contribution) for the 2016 hush payments."
+  },
+  {
+   "from": "ctillman",
+   "to": "pcohen",
+   "type": "s",
+   "why": "The AMI payment Cohen arranged was charged as an unlawful corporate contribution, the ban that began with the Tillman Act."
+  },
+  {
+   "from": "cfeca",
+   "to": "hush",
+   "type": "s",
+   "why": "New York prosecutors cited FECA violations as one of the 'unlawful means' that made the falsified records a felony."
+  },
+  {
+   "from": "cfeca",
+   "to": "adams",
+   "type": "s",
+   "why": "Adams was charged with soliciting illegal foreign and straw-donor contributions barred by federal campaign finance law; DOJ dropped the case."
+  },
+  {
+   "from": "cmenendez",
+   "to": "adams",
+   "type": "t",
+   "why": "Both were SDNY public-corruption cases tied to foreign governments (Egypt, Turkey); Menendez went to trial and was convicted, Adams's case was dropped."
+  },
+  {
+   "from": "ccuellar",
+   "to": "adams",
+   "type": "t",
+   "why": "Both Democratic officials' bribery cases ended before trial under Trump, Cuellar's by pardon and Adams's by DOJ dismissal."
+  },
+  {
+   "from": "ccuellar",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Cuellar's pre-trial pardon is part of the 2025–26 clemency record whose process the analyses examine."
+  },
+  {
+   "from": "ccasada",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "The Casada and Cothren pardons, days before prison, are part of the 2025–26 clemency record whose process the analyses examine."
+  },
+  {
+   "from": "cblago",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Blagojevich's February 2025 full pardon is part of the second-term clemency record."
+  },
+  {
+   "from": "csantos",
+   "to": "restitution",
+   "type": "t",
+   "why": "Santos's commutation wiped out restitution to defrauded donors, the kind of loss the 'Pardons, Inc.' report totals."
+  },
+  {
+   "from": "ccollins",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Collins was pardoned on December 22, 2020, in the same clemency batch as the Mueller-probe defendants."
+  },
+  {
+   "from": "chunter",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Hunter was pardoned on December 22, 2020, in the same clemency batch as the Mueller-probe defendants."
+  },
+  {
+   "from": "csymington",
+   "to": "pmarcrich",
+   "type": "t",
+   "why": "Symington's pardon was among Clinton's January 2001 end-of-term grants, alongside Marc Rich's."
+  },
+  {
+   "from": "ccuomo",
+   "to": "comeyjames",
+   "type": "t",
+   "why": "Letitia James, whose 2021 report led to Cuomo's resignation, was later indicted after Trump demanded prosecutions; the case was dismissed."
+  },
+  {
+   "from": "citt",
+   "to": "cfeca",
+   "type": "t",
+   "why": "The ITT convention pledge and Watergate's secret corporate cash were the 1972 campaign-money scandals preceding the 1974 FECA amendments."
+  },
+  {
+   "from": "citt",
+   "to": "paramount",
+   "type": "a",
+   "why": "Critics compare the pattern: a payment while a company awaited a government decision (ITT antitrust, Paramount merger); causation was denied in both."
+  },
+  {
+   "from": "ckerner",
+   "to": "cryan",
+   "type": "t",
+   "why": "Both were Illinois governors convicted of corruption, part of a run of four Illinois governors imprisoned."
+  },
+  {
+   "from": "cryan",
+   "to": "cblago",
+   "type": "t",
+   "why": "Blagojevich succeeded Ryan, and both were convicted in investigations led by U.S. Attorney Patrick Fitzgerald's office."
+  },
+  {
+   "from": "ccreditmob",
+   "to": "ctweed",
+   "type": "t",
+   "why": "Both Gilded Age corruption scandals reached their climax in 1873 under Grant."
+  },
+  {
+   "from": "cfirstenergy",
+   "to": "ccomed",
+   "type": "t",
+   "why": "Both utilities admitted in deferred prosecution agreements to buying legislative favor from a state House speaker."
+  },
+  {
+   "from": "chouseholder",
+   "to": "cmadigan",
+   "type": "t",
+   "why": "Both state House speakers were convicted in 2023 and 2025 for selling favor on utility legislation."
+  }
+ ]
 }

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "id": "wbobbybaker",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate aide Bobby Baker resigns, later convicted of tax evasion and fraud",
+   "grade": "g1",
+   "date": "1963–1967",
+   "year": 1963,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Bobby Baker, secretary to the Senate Democratic majority and a protege of Lyndon Johnson, resigned in October 1963 amid allegations he used his post for private business gain. The Senate Rules Committee in 1964 found 'gross improprieties' but no legal conflict of interest. In 1967 a federal jury convicted him of tax evasion, theft and fraud, and he served prison time. The case helped push the Senate to create its ethics committee in 1964.",
+   "response": "Baker denied wrongdoing and invoked the Fifth Amendment before the Rules Committee; Johnson distanced himself from his former aide.",
+   "sources": [
+    {
+     "name": "Senate Ethics Committee history",
+     "url": "https://www.ethics.senate.gov/public/index.cfm/history"
+    },
+    {
+     "name": "Encyclopedia.com: Baker Case",
+     "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/baker-case"
+    }
+   ]
+  },
+  {
+   "id": "wtonkin",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Gulf of Tonkin Resolution authorizes Vietnam escalation on a disputed attack",
+   "grade": "dt",
+   "date": "1964–1970",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After U.S. destroyers reported attacks by North Vietnamese boats on August 2 and 4, 1964, Congress passed the Gulf of Tonkin Resolution (Public Law 88-408) on August 7, unanimously in the House and 88–2 in the Senate. It became the legal basis for escalating the Vietnam War without a declaration of war. Senior officials, and probably Johnson, had concluded the August 4 attack had likely not occurred. The Senate repealed the resolution in 1970.",
+   "response": "Johnson told the nation U.S. ships had been attacked on the high seas and called the response limited; officials long defended the reports.",
+   "sources": [
+    {
+     "name": "National Archives: Tonkin Gulf Resolution",
+     "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution"
+    },
+    {
+     "name": "Office of the Historian: Gulf of Tonkin",
+     "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin"
+    },
+    {
+     "name": "Miller Center: The Tonkin Gulf Resolution",
+     "url": "https://millercenter.org/the-presidency/educational-resources/tonkin-gulf"
+    }
+   ]
+  },
+  {
+   "id": "wpentagonpapers",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Pentagon Papers: Supreme Court rejects Nixon's bid to stop publication (NYT v. United States)",
+   "grade": "g2",
+   "date": "1971",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Daniel Ellsberg leaked a classified Defense Department history of the Vietnam War to the New York Times, which began publishing it on June 13, 1971. The Nixon administration obtained temporary restraining orders, the first federal prior restraint on a newspaper on national-security grounds. On June 30, 1971, the Supreme Court ruled 6–3 that the government had not met the heavy burden needed to justify prior restraint (403 U.S. 713).",
+   "response": "The administration argued publication would cause grave and immediate harm to national security and diplomacy.",
+   "sources": [
+    {
+     "name": "Free Speech Center (MTSU): NYT v. United States",
+     "url": "https://firstamendment.mtsu.edu/article/new-york-times-co-v-united-states-1971/"
+    },
+    {
+     "name": "National Constitution Center: Pentagon Papers case",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/new-york-times-co-v-united-states-the-pentagon-papers-case"
+    }
+   ]
+  },
+  {
+   "id": "wchurch",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Church Committee documents CIA, FBI, IRS and NSA abuses",
+   "grade": "g2",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "The Senate Select Committee chaired by Frank Church (D-ID), created January 27, 1975, reviewed more than 100,000 documents and reported on April 29, 1976. It found a wide range of abuses: FBI COINTELPRO operations against citizens, CIA assassination plots against foreign leaders, NSA interception of Americans' telegrams, and IRS misuse. Its work led to the permanent Senate Intelligence Committee (1976) and informed FISA (1978).",
+   "response": "The Ford administration and intelligence agencies resisted some disclosures, arguing they harmed national security.",
+   "sources": [
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Britannica: Church Committee",
+     "url": "https://britannica.com/topic/Church-Committee"
+    }
+   ]
+  },
+  {
+   "id": "wcointelpro",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI COINTELPRO targets civil rights leaders, antiwar and political groups",
+   "grade": "g2",
+   "date": "1956–1971",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "From 1956 to 1971 the FBI under J. Edgar Hoover ran counterintelligence programs to disrupt domestic groups, including civil rights organizations, the antiwar movement, Black nationalist groups, the Communist Party and white hate groups. Tactics included anonymous letters, leaks and attempts to provoke conflict; Martin Luther King Jr. was wiretapped and sent an anonymous letter urging suicide. The Church Committee's Book III found the programs violated constitutional rights. The programs spanned Eisenhower through Nixon.",
+   "response": "The FBI said it ended COINTELPRO in 1971 after records were stolen from its Media, Pennsylvania office and published.",
+   "sources": [
+    {
+     "name": "Britannica: Counterintelligence Program",
+     "url": "https://www.britannica.com/topic/Counterintelligence-Program"
+    },
+    {
+     "name": "Senate Intelligence Committee: Church Committee Book III",
+     "url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-iii.pdf"
+    }
+   ]
+  },
+  {
+   "id": "wmkultra",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA MKUltra drug and behavior experiments, many without consent",
+   "grade": "g2",
+   "date": "1953–1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "The CIA's MKUltra program ran 149 subprojects on behavior modification, including administering drugs such as LSD to people without their knowledge, using universities and front organizations. Director Richard Helms ordered most records destroyed in 1973. Surviving financial files found by a FOIA request led to an August 3, 1977 joint Senate hearing, where Director Stansfield Turner described the program.",
+   "response": "CIA Director Turner acknowledged the program and called the surreptitious testing abhorrent while noting it had ended.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: 1977 MKUltra hearing",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf"
+    },
+    {
+     "name": "CIA reading room: Turner statement, 1977",
+     "url": "https://www.cia.gov/readingroom/node/982071"
+    }
+   ]
+  },
+  {
+   "id": "wtuskegee",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Public Health Service's Tuskegee syphilis study exposed and ended",
+   "grade": "dt",
+   "date": "1932–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "The U.S. Public Health Service followed 399 Black men with syphilis (and 201 controls) in Alabama from 1932 without telling them their diagnosis, and did not offer penicillin even after it became standard treatment in the 1940s. After an Associated Press story in 1972, a federal advisory panel found the study ethically unjustified and it was ended that November. A class action brought a $10 million settlement in 1974, and Clinton apologized in 1997.",
+   "response": "Federal health officials ended the study after the panel's review; the government apologized in 1997.",
+   "sources": [
+    {
+     "name": "CDC: Tuskegee timeline",
+     "url": "https://www.cdc.gov/tuskegee/about/timeline.html"
+    },
+    {
+     "name": "CDC: About the study",
+     "url": "https://www.cdc.gov/tuskegee/"
+    }
+   ]
+  },
+  {
+   "id": "wpike",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House Pike Committee probe of intelligence agencies; report suppressed by House vote",
+   "grade": "g4",
+   "date": "1975–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "The House Select Committee on Intelligence, chaired by Otis Pike (D-NY) from July 1975, examined CIA, FBI and NSA activities and clashed with the Ford White House and Kissinger over access to documents. In January 1976 the House voted 246–124 not to release its report until the president certified it; a draft leaked to the Village Voice. Its work led to the permanent House Intelligence Committee in 1977.",
+   "response": "The Ford White House argued the committee's handling of classified material endangered intelligence sources.",
+   "sources": [
+    {
+     "name": "CIA Studies in Intelligence: The Pike Committee investigations",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-winter-1998-1999/the-pike-committee-investigations-and-the-cia"
+    },
+    {
+     "name": "National Security Archive: White House, CIA and the Pike Committee",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2017-06-02/white-house-cia-pike-committee-1975"
+    }
+   ]
+  },
+  {
+   "id": "wwatergateaides",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Watergate cover-up: Mitchell, Haldeman and Ehrlichman convicted",
+   "grade": "g1",
+   "date": "1972–1977",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After the June 1972 break-in at Democratic headquarters by operatives tied to Nixon's reelection committee, a jury on January 1, 1975 convicted former Attorney General John Mitchell, chief of staff H.R. Haldeman and adviser John Ehrlichman of conspiracy, obstruction of justice and perjury. Judge John Sirica sentenced them to 2.5 to 8 years; each served about 18–19 months. Overall the Watergate investigations produced 69 indictments and 48 convictions. Nixon himself was never charged.",
+   "response": "The defendants maintained their innocence and appealed; the Supreme Court declined review in 1977.",
+   "sources": [
+    {
+     "name": "JURIST: Mitchell sentenced",
+     "url": "https://jurist.org/thisday/2010/02/21/former-nixon-ag-mitchell-sentenced-to-prison-for-watergate"
+    },
+    {
+     "name": "Time: Watergate stiff sentences",
+     "url": "https://time.com/archive/6842473/watergate-stiff-sentences"
+    }
+   ]
+  },
+  {
+   "id": "wusvnixon",
+   "area": "watergate",
+   "level": "courts",
+   "title": "United States v. Nixon: unanimous Court orders release of the tapes",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "On July 24, 1974, the Supreme Court ruled 8–0 (Rehnquist recused) that Nixon must turn over subpoenaed White House tapes to Special Prosecutor Leon Jaworski. The Court recognized a qualified executive privilege but held that a generalized claim cannot override the specific need for evidence in a criminal trial. The 'smoking gun' tape released afterward led to Nixon's resignation 16 days later.",
+   "response": "Nixon said he was disappointed but would comply with the decision.",
+   "sources": [
+    {
+     "name": "Oyez: United States v. Nixon",
+     "url": "https://api.oyez.org/cases/1973/73-1766"
+    },
+    {
+     "name": "GovInfo: 418 U.S. 683",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-418/USREPORTS-418-683"
+    }
+   ]
+  },
+  {
+   "id": "wnixonimpeach",
+   "area": "watergate",
+   "level": "president",
+   "title": "House Judiciary Committee approves three impeachment articles; Nixon resigns",
+   "grade": "im",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Between July 27 and 30, 1974, the House Judiciary Committee approved three articles against Nixon: obstruction of justice (27–11), abuse of power and contempt of Congress; two other articles were rejected. The full House never voted because Nixon resigned on August 9, 1974, the first president to do so, after the tapes showed his role in the cover-up. The House later accepted the committee report (H. Rept. 93-1305).",
+   "response": "Nixon said in his resignation speech that he no longer had a strong enough political base in Congress, and denied criminal intent.",
+   "sources": [
+    {
+     "name": "History, Art & Archives, House: Watergate",
+     "url": "https://history.house.gov/Blog/2022/June/6-17-Education-Watergate/"
+    },
+    {
+     "name": "American Presidency Project: Articles of impeachment",
+     "url": "https://presidency.ucsb.edu/documents/articles-impeachment-adopted-the-house-representatives-committee-the-judiciary"
+    },
+    {
+     "name": "Cornell LII: Nixon and impeachable offenses",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/president-richard-nixon-and-impeachable-offenses"
+    }
+   ]
+  },
+  {
+   "id": "wnixonfitz",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Nixon v. Fitzgerald: presidents absolutely immune from civil damages for official acts",
+   "grade": "lw",
+   "date": "1982",
+   "year": 1982,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Air Force analyst A. Ernest Fitzgerald sued Nixon, claiming he was fired in retaliation for testifying to Congress about C-5A cost overruns. On June 24, 1982, the Supreme Court ruled 5–4 that a president has absolute immunity from civil damages for acts within the 'outer perimeter' of official duties. In the companion Harlow v. Fitzgerald, aides received only qualified immunity. The ruling is a foundation for later presidential-immunity doctrine.",
+   "response": "The dissent warned the ruling placed the president above the law for civil purposes; Nixon had paid Fitzgerald $142,000 before the decision.",
+   "sources": [
+    {
+     "name": "Justia: Nixon v. Fitzgerald, 457 U.S. 731",
+     "url": "https://supreme.justia.com/cases/federal/us/457/731/case.html"
+    },
+    {
+     "name": "Cornell LII: Nixon v. Fitzgerald",
+     "url": "https://www.law.cornell.edu/supremecourt/text/457/731"
+    }
+   ]
+  },
+  {
+   "id": "wenemies",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon enemies list and attempts to use the IRS against opponents",
+   "grade": "g4",
+   "date": "1971–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "White House aides compiled lists of political opponents and sought to use federal agencies against them, including asking the IRS to audit about 200 Democrats and McGovern donors. IRS Commissioner Johnnie Walters refused. The misuse of the IRS, FBI and CIA was the core of Article II (abuse of power) approved by the House Judiciary Committee in 1974.",
+   "response": "White House counsel John Dean described the aim as using 'the available federal machinery to screw our political enemies'; Nixon defenders noted the IRS largely did not act on the lists.",
+   "sources": [
+    {
+     "name": "Miller Center: How Nixon's enemies list led to impeachment",
+     "url": "https://millercenter.org/how-nixons-enemies-list-led-impeachment-effort"
+    },
+    {
+     "name": "History.com: Nixon's enemies list",
+     "url": "https://www.history.com/articles/richard-nixon-enemies-list-who-was-on-it"
+    }
+   ]
+  },
+  {
+   "id": "wtrainnyc",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Train v. City of New York: Nixon could not impound Clean Water Act funds",
+   "grade": "g2",
+   "date": "1972–1975",
+   "year": 1975,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Nixon ordered EPA Administrator Russell Train to allot less than the full sewage-treatment funding Congress authorized in the 1972 Clean Water Act amendments, which Congress had passed over his veto. New York City and other municipalities sued. On February 18, 1975, the Supreme Court unanimously held the statute did not give the executive discretion to withhold the money (420 U.S. 35). Lower courts had ruled against most of Nixon's impoundments.",
+   "response": "The administration argued the act gave it discretion to control spending to fight inflation.",
+   "sources": [
+    {
+     "name": "GovInfo: Train v. City of New York, 420 U.S. 35",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-420/USREPORTS-420-35"
+    },
+    {
+     "name": "Taxpayers for Common Sense: Train v. City of New York",
+     "url": "https://www.taxpayer.net/budget-appropriations-tax/train-v-city-of-new-york-a-landmark-case-in-budgetary-authority/"
+    }
+   ]
+  },
+  {
+   "id": "witt",
+   "area": "watergate",
+   "level": "executive",
+   "title": "ITT antitrust settlement and convention pledge; Kleindienst pleads guilty to misleading Senate",
+   "grade": "g1",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In 1972 columnist Jack Anderson published an ITT lobbyist's memo (Dita Beard) linking the Justice Department's 1971 settlement of antitrust suits against ITT to a pledge of up to $400,000 for the Republican convention. Richard Kleindienst, confirmed as attorney general despite the controversy, pleaded guilty in May 1974 to a misdemeanor for failing to testify accurately to the Senate about White House involvement. He received a suspended 30-day sentence and $100 fine.",
+   "response": "Kleindienst and Mitchell denied any link between the settlement and the pledge; Beard said the memo was a forgery.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: ITT Affair",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/itt-affair"
+    },
+    {
+     "name": "George Mason Law Review: Revisiting the ITT Affair",
+     "url": "https://lawreview.gmu.edu/forum/politics-policy-and-antitrust-revisiting-the-itt-affair"
+    }
+   ]
+  },
+  {
+   "id": "wmilkfund",
+   "area": "watergate",
+   "level": "business",
+   "title": "Dairy co-op contributions and the 1971 milk price support increase",
+   "grade": "g3",
+   "date": "1971–1975",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In March 1971 Nixon reversed his Agriculture Department and raised federal milk price supports, worth hundreds of millions a year to farmers, after meetings with dairy cooperative leaders who had pledged up to $2 million to his reelection. Associated Milk Producers Inc. pleaded guilty to illegal corporate contributions. Former Treasury Secretary John Connally was charged with taking $10,000 to influence the decision and was acquitted in 1975.",
+   "response": "Nixon said the increase was based on congressional pressure and economics, not contributions; Connally denied taking money.",
+   "sources": [
+    {
+     "name": "Time: Big John Connally acquitted",
+     "url": "https://content.time.com/time/magazine/article/0,9171,917370,00.html"
+    },
+    {
+     "name": "Time: Connally's spilt milk",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,911215,00.html"
+    }
+   ]
+  },
+  {
+   "id": "wagnew",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Vice President Agnew pleads no contest to tax evasion and resigns",
+   "grade": "g1",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Federal prosecutors in Maryland investigated Spiro Agnew for taking bribes and kickbacks from contractors as Baltimore County executive, Maryland governor and vice president. On October 10, 1973, he resigned and pleaded nolo contendere to one count of evading taxes on $29,500 of 1967 income; bribery charges were dropped under the deal. He was fined $10,000 and given three years' probation. Gerald Ford became vice president under the 25th Amendment.",
+   "response": "Agnew denied the bribery allegations and said he pleaded to spare the nation a long fight.",
+   "sources": [
+    {
+     "name": "Britannica: Spiro T. Agnew",
+     "url": "https://britannica.com/biography/Spiro-T-Agnew"
+    },
+    {
+     "name": "UPI archives: The fall of Spiro Agnew",
+     "url": "https://www.upi.com/Archives/1973/10/13/The-fall-of-Spiro-Agnew/5948130122572"
+    },
+    {
+     "name": "American Presidency Project: Agnew resignation letter",
+     "url": "https://www.presidency.ucsb.edu/documents/letter-resignation-from-the-vice-president-the-president"
+    }
+   ]
+  },
+  {
+   "id": "wnixonpardon",
+   "area": "watergate",
+   "level": "president",
+   "title": "Ford grants Nixon a full pardon (Proclamation 4311)",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "On September 8, 1974, one month after Nixon resigned, Ford granted him a 'full, free, and absolute pardon' for any federal offenses committed from January 20, 1969 through August 9, 1974, before any charges were filed. The pardon set the precedent for preemptive clemency. Ford's press secretary resigned in protest and Ford testified before a House subcommittee that there was 'no deal.'",
+   "response": "Ford said the pardon was needed to end 'our long national nightmare' and that acceptance implied guilt (citing Burdick v. United States).",
+   "sources": [
+    {
+     "name": "Ford Library: Nixon pardon",
+     "url": "https://www.fordlibrarymuseum.gov/nixon-pardon"
+    },
+    {
+     "name": "American Presidency Project: Proclamation 4311",
+     "url": "https://www.presidency.ucsb.edu/documents/proclamation-4311-granting-pardon-richard-nixon"
+    }
+   ]
+  },
+  {
+   "id": "wbuckley",
+   "area": "watergate",
+   "level": "courts",
+   "title": "FECA 1971/1974 creates the FEC; Buckley v. Valeo strikes spending limits",
+   "grade": "lw",
+   "date": "1971–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "The Federal Election Campaign Act of 1971 required disclosure of contributions; after Watergate's illegal corporate cash, the 1974 amendments set contribution and spending limits, public presidential financing, and created the Federal Election Commission. On January 30, 1976, the Supreme Court in Buckley v. Valeo upheld contribution limits and disclosure but struck down spending limits as violating the First Amendment, and found the FEC's appointment method unconstitutional. Congress fixed the FEC in 1976.",
+   "response": "Challengers including Sen. James Buckley argued the law restricted political speech; supporters said limits prevented corruption.",
+   "sources": [
+    {
+     "name": "FEC: Buckley v. Valeo",
+     "url": "https://www.fec.gov/legal-resources/court-cases/buckley-v-valeo"
+    },
+    {
+     "name": "Britannica: Buckley v. Valeo",
+     "url": "https://www.britannica.com/event/Buckley-v-Valeo"
+    }
+   ]
+  },
+  {
+   "id": "wwarpowers",
+   "area": "watergate",
+   "level": "congress",
+   "title": "War Powers Resolution enacted over Nixon's veto",
+   "grade": "lw",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Responding to Vietnam and the secret bombing of Cambodia, Congress passed the War Powers Resolution requiring the president to report to Congress within 48 hours of introducing forces into hostilities and to withdraw within 60 days absent authorization. Nixon vetoed it on October 24, 1973; on November 7 the House (284–135) and Senate (75–18) overrode him. Presidents of both parties have since disputed its constitutionality.",
+   "response": "Nixon's veto message called the restrictions unconstitutional and dangerous to the nation's ability to act in crises.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Nixon veto of War Powers Resolution",
+     "url": "https://www.presidency.ucsb.edu/documents/veto-the-war-powers-resolution"
+    },
+    {
+     "name": "Nixon Library: War Powers Resolution 1973",
+     "url": "https://www.nixonlibrary.gov/news/war-powers-resolution-1973"
+    }
+   ]
+  },
+  {
+   "id": "wica",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congressional Budget and Impoundment Control Act of 1974",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "After Nixon withheld billions in appropriated funds for programs he opposed, Congress passed the Congressional Budget and Impoundment Control Act (P.L. 93-344), signed July 12, 1974. Title X requires the president to propose rescissions to Congress (funds released if Congress does not act in 45 days) and report deferrals, with GAO monitoring compliance. It also created the budget committees and the Congressional Budget Office.",
+   "response": "Nixon signed it; later presidents have argued it limits executive flexibility, and some officials have claimed it is unconstitutional.",
+   "sources": [
+    {
+     "name": "GAO: Impoundment Control Act",
+     "url": "https://www.gao.gov/legal/appropriations-law/impoundment-control-act"
+    },
+    {
+     "name": "History, Art & Archives, House: Budget Act highlight",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/36867?ret=True"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

@@ -1,0 +1,270 @@
+{
+ "items": [
+  {
+   "id": "fspoils",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Jackson's 'rotation in office' launches the federal spoils system",
+   "grade": "dt",
+   "date": "1829–1837",
+   "year": 1829,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "Andrew Jackson replaced appointed federal officials with party loyalists, calling it rotation in office. Historian Daniel Walker Howe counts 919 officials removed early in the administration, nearly 10 percent of federal posts; a textbook estimate of almost 50 percent of appointed civil officers is less well sourced. Senator William L. Marcy's phrase 'to the victor belong the spoils' gave the system its name, and patronage jobs became the main currency of both parties' machines for half a century.",
+   "response": "Jackson presented rotation as a reform that removed entrenched and sometimes corrupt officeholders. Some historians note the practice predates him.",
+   "sources": [
+    {
+     "name": "Wikipedia: Spoils system",
+     "url": "https://en.wikipedia.org/wiki/Spoils_system"
+    },
+    {
+     "name": "OpenStax U.S. History 10.2",
+     "url": "https://openstax.org/books/us-history/pages/10-2-the-rise-of-american-democracy"
+    },
+    {
+     "name": "EBSCO: Spoils system",
+     "url": "https://ebsco.com/research-starters/political-science/spoils-system"
+    }
+   ]
+  },
+  {
+   "id": "ftweed",
+   "area": "civilwar",
+   "level": "state",
+   "state": "NY",
+   "title": "Tammany boss William M. Tweed convicted of corruption",
+   "grade": "g1",
+   "date": "1858–1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Democratic",
+   "finding": "Tammany Hall, the executive committee of New York City's Democratic Party, held power through patronage jobs and charity. Under William M. Tweed the 'Tweed Ring' padded city contracts, most notoriously for the Tweed Courthouse; estimates of the theft range from about $9 million in courthouse overbilling to a headline figure of more than $200 million. Tweed was convicted in 1873 and sentenced to 12 years; Thomas Nast's Harper's Weekly cartoons drove public pressure.",
+   "response": "Tweed's defenders argued that Tammany patronage fed and employed immigrant New Yorkers; sources disagree on how far the Tweed era departed from earlier Tammany practice.",
+   "sources": [
+    {
+     "name": "Britannica: Tammany Hall",
+     "url": "https://www.britannica.com/topic/Tammany-Hall"
+    },
+    {
+     "name": "NY Courts Historical Society: Boss Tweed",
+     "url": "https://history.nycourts.gov/figure/boss-tweed"
+    },
+    {
+     "name": "Gotham Center: Boss Tweed and the Tammany Republicans",
+     "url": "https://www.gothamcenter.org/blog/boss-tweed-and-the-tammany-republicans"
+    }
+   ]
+  },
+  {
+   "id": "fpendleton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Pendleton Civil Service Act creates merit hiring after Garfield's assassination",
+   "grade": "lw",
+   "date": "1883",
+   "year": 1883,
+   "president": "Chester A. Arthur",
+   "party": "Both",
+   "finding": "After a disappointed office-seeker, Charles Guiteau, shot President Garfield in 1881, Congress passed the Pendleton Act, sponsored by Ohio Democrat George H. Pendleton; it cleared the Senate 39–5 and Republican Chester Arthur signed it on January 16, 1883. It required that covered federal jobs be filled by competitive examination and created the U.S. Civil Service Commission, and it barred requiring political contributions from covered employees, cutting the parties' assessment income.",
+   "response": "Spoils-system defenders in both parties had blocked reform until the assassination.",
+   "sources": [
+    {
+     "name": "National Archives Milestone Documents: Pendleton Act",
+     "url": "https://www.archives.gov/milestone-documents/pendleton-act"
+    },
+    {
+     "name": "Britannica: Pendleton Civil Service Act",
+     "url": "https://www.britannica.com/topic/Pendleton-Civil-Service-Act"
+    },
+    {
+     "name": "History.com: Garfield assassination and the spoils system",
+     "url": "https://www.history.com/articles/garfield-assassination-spoils-system-reforms-federal-employees"
+    }
+   ]
+  },
+  {
+   "id": "fquay",
+   "area": "gilded",
+   "level": "state",
+   "state": "PA",
+   "title": "Pennsylvania Republican boss Matthew Quay acquitted over state-fund deposits",
+   "grade": "g3",
+   "date": "1887–1904",
+   "year": 1899,
+   "president": "William McKinley",
+   "party": "Republican",
+   "finding": "The Pennsylvania Republican machine founded by Simon Cameron passed to Matthew Quay, who for almost twenty years influenced appointments to thousands of state and federal jobs whose holders were expected to help finance the machine. After the People's Bank of Philadelphia failed in 1898, Quay was charged with conspiring to use state funds deposited there for private gain, including a $100,000 loan tied to his son. A jury acquitted him in April 1899 (his defense invoked the statute of limitations); reformers blocked his re-election that year, but he returned to the Senate and served until 1904.",
+   "response": "Quay called the prosecution a political attack by reform-faction opponents.",
+   "sources": [
+    {
+     "name": "Britannica: Matthew S. Quay",
+     "url": "https://www.britannica.com/biography/Matthew-S-Quay"
+    },
+    {
+     "name": "Wikipedia: Cameron machine",
+     "url": "https://en.wikipedia.org/wiki/Cameron_machine"
+    },
+    {
+     "name": "Wikipedia: Peoples Bank of Philadelphia",
+     "url": "https://en.wikipedia.org/wiki/Peoples_Bank_of_Philadelphia"
+    }
+   ]
+  },
+  {
+   "id": "fpenrose",
+   "area": "gilded",
+   "level": "state",
+   "state": "PA",
+   "title": "Boies Penrose runs the Pennsylvania Republican machine",
+   "grade": "g4",
+   "date": "1904–1921",
+   "year": 1904,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Boies Penrose, author of two books on political reform, joined Quay's machine and after Quay's death in 1904 led it for 17 years as U.S. senator, the most powerful political operative in Pennsylvania. The Cameron–Quay–Penrose machine controlled much of the state's politics for about seven decades through patronage and corporate support; after Penrose died in 1921 no single boss dominated it again.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Britannica: Boies Penrose",
+     "url": "https://www.britannica.com:443/biography/Boies-Penrose"
+    },
+    {
+     "name": "Wikipedia: Boies Penrose",
+     "url": "https://en.wikipedia.org/wiki/Boies_Penrose"
+    }
+   ]
+  },
+  {
+   "id": "fhanna",
+   "area": "gilded",
+   "level": "business",
+   "title": "Mark Hanna raises about $3.5 million from corporations and banks for McKinley",
+   "grade": "dt",
+   "date": "1896",
+   "year": 1896,
+   "president": "William McKinley",
+   "party": "Republican",
+   "finding": "Republican chairman Mark Hanna visited the leaders of large corporations and banks after the 1896 convention and asked firms to give in proportion to their size, reportedly assessing banks a quarter of one percent of capital and surplus. McKinley's national committee raised just over $3.5 million (estimates of the full war chest run to $10 million), many times Bryan's funds; much of the money came from businesses fearing Bryan's free-silver policy. Corporate contributions to federal campaigns were legal until the 1907 Tillman Act.",
+   "response": "Hanna argued the money paid for an educational campaign of pamphlets and speakers on the gold standard.",
+   "sources": [
+    {
+     "name": "Senate.gov: Hanna and the 1896 election",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Hanna_1896Election.htm"
+    },
+    {
+     "name": "NPR: Big money and politics",
+     "url": "https://www.npr.org/2003/11/04/1491981/big-money-and-politics"
+    },
+    {
+     "name": "Britannica: Mark Hanna",
+     "url": "https://www.Britannica.com/money/Mark-Hanna"
+    }
+   ]
+  },
+  {
+   "id": "fpendergast",
+   "area": "newdeal",
+   "level": "state",
+   "state": "MO",
+   "title": "Kansas City Democratic boss Tom Pendergast pleads guilty to tax evasion",
+   "grade": "g1",
+   "date": "1925–1939",
+   "year": 1939,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Tom Pendergast's Democratic machine dominated Kansas City and Missouri politics; a federal investigation led by U.S. Attorney Maurice Milligan uncovered vote fraud, tax evasion and an insurance-settlement payoff. Indicted April 7, 1939, Pendergast pleaded guilty on May 22, 1939, to income tax evasion (the indictment covered about $443,500 in evaded income; total owed with penalties about $841,000) and served 15 months at Leavenworth, ending the machine.",
+   "response": "Pendergast changed his not-guilty plea to guilty because the case was strong; Harry Truman, whose career the machine launched, attended his 1945 funeral.",
+   "sources": [
+    {
+     "name": "U.S. District Court: United States v. Pendergast (1939)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/28/601/1811307/"
+    },
+    {
+     "name": "DOJ W.D. Mo.: Maurice Milligan history",
+     "url": "https://www.justice.gov/usao-wdmo/historical-resources/snapshot-history-maurice-milligan"
+    },
+    {
+     "name": "Britannica: Thomas J. Pendergast",
+     "url": "https://www.britannica.com/biography/Thomas-J-Pendergast"
+    }
+   ]
+  },
+  {
+   "id": "fhague",
+   "area": "newdeal",
+   "level": "state",
+   "state": "NJ",
+   "title": "Jersey City mayor Frank Hague's 3 percent salary kickbacks",
+   "grade": "g4",
+   "date": "1917–1949",
+   "year": 1937,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Democratic mayor Frank Hague ran Jersey City and Hudson County for three decades; Time reported collectors took about 3 percent of annual salary from the 8,000–9,000 people on city and county payrolls. Hague said in 1937, 'I am the law in Jersey City.' After he left office, the city sued his nephew and a former deputy mayor for $15 million on behalf of employees forced to kick back from 1917 to 1949; the suit was dismissed and Hague was never convicted.",
+   "response": "Hague dismissed the uproar, saying 3 percent was the rate for city employees and contractors.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Frank Hague",
+     "url": "https://www.encyclopedia.com:443/people/history/us-history-biographies/frank-hague"
+    },
+    {
+     "name": "American Heritage: The Political Machine II – 'I Am the Law'",
+     "url": "https://www.americanheritage.com/political-machine-ii-case-history-i-am-law"
+    },
+    {
+     "name": "Time (archive)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,812726,00.html"
+    }
+   ]
+  },
+  {
+   "id": "fdaley",
+   "area": "watergate",
+   "level": "state",
+   "state": "IL",
+   "title": "Richard J. Daley's Chicago machine controls 35,000+ patronage jobs",
+   "grade": "dt",
+   "date": "1955–1976",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Mayor Richard J. Daley chaired the Cook County Democratic Party for 22 years and brought the machine to its peak, controlling more than 35,000 patronage jobs whose holders worked precincts on election day. He was reelected five times before dying in office in 1976. Patronage hiring was legal in this period and was curtailed by the Shakman decrees.",
+   "response": "Daley defended party loyalty as a basis for public service.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Chicago: Political machine",
+     "url": "https://encyclopedia.chicagohistory.org/pages/774.html"
+    },
+    {
+     "name": "UIC exhibit: Remembering Richard J. Daley – Loyalty in Politics",
+     "url": "https://exhibits.library.uic.edu/remembering-richard-j-daley/loyalty-in-politics.21"
+    }
+   ]
+  },
+  {
+   "id": "fshakman",
+   "area": "watergate",
+   "level": "courts",
+   "state": "IL",
+   "title": "Shakman decrees bar political hiring and firing in Chicago",
+   "grade": "lw",
+   "date": "1969–1983",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Attorney Michael Shakman sued the Democratic Organization of Cook County in 1969. A 1972 consent decree barred firing public employees for political reasons, and a 1983 decree barred refusing to hire qualified applicants for political reasons, exempting policymaking jobs. The decrees largely ended traditional patronage in Chicago and Cook County and remained under court monitoring for decades.",
+   "response": "Machine leaders argued patronage was lawful and necessary to party organization.",
+   "sources": [
+    {
+     "name": "Wikipedia: Shakman Decrees",
+     "url": "https://en.wikipedia.org/wiki/Shakman_Decrees"
+    },
+    {
+     "name": "WFAE/NPR: Could political patronage in Chicago be a thing of the past?",
+     "url": "https://www.wfae.org/2014-06-16/could-political-patronage-in-chicago-be-a-thing-of-the-past"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

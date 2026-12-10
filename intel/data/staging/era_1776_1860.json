@@ -1,0 +1,231 @@
+{
+ "items": [
+  {
+   "id": "hemolclause",
+   "area": "founding",
+   "level": "courts",
+   "title": "Foreign Emoluments Clause written into the Constitution",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "None",
+   "finding": "Article I, Section 9, Clause 8 bars any federal officeholder from accepting any present, emolument, office or title from a foreign state without the consent of Congress. Unlike its Articles of Confederation predecessor, it lets Congress consent. Its reach to the President and what counts as an emolument were never settled by the Supreme Court, and standing rules have blocked most lawsuits to enforce it.",
+   "response": "Scholars dispute whether ordinary commercial payments to an officeholder's business count as emoluments.",
+   "sources": [
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-9/clause-8/the-foreign-emoluments-clause-generally"
+    },
+    {
+     "name": "CRS: The Emoluments Clauses",
+     "url": "https://www.everycrsreport.com/reports/IF11086.html"
+    }
+   ]
+  },
+  {
+   "id": "hdomemol",
+   "area": "founding",
+   "level": "courts",
+   "title": "Domestic Emoluments Clause fixes the President's pay",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "None",
+   "finding": "Article II, Section 1, Clause 7 says the President receives a fixed compensation and no other emolument from the United States or any state during the term. Unlike the foreign clause, Congress cannot consent to exceptions. It is one of three constitutional emoluments provisions alongside the Foreign Emoluments and Ineligibility Clauses.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-1/clause-7/emoluments-clause-and-presidential-compensation"
+    },
+    {
+     "name": "CRS: The Emoluments Clauses",
+     "url": "https://www.everycrsreport.com/reports/IF11086.html"
+    }
+   ]
+  },
+  {
+   "id": "hfranklinbox",
+   "area": "founding",
+   "level": "congress",
+   "title": "Congress weighs Franklin's diamond portrait from Louis XVI",
+   "grade": "lw",
+   "date": "1785",
+   "year": 1785,
+   "president": "None (Confederation Congress)",
+   "party": "None",
+   "finding": "When Benjamin Franklin left Paris in 1785, Louis XVI gave him a portrait of the king set in several hundred diamonds, a customary gift to departing envoys. The gift went before Congress, which let him keep it; Jefferson's notes record envoys consulting Congress on such presents. The episode is often cited as the concern behind the Foreign Emoluments Clause's consent requirement.",
+   "response": "Accounts differ on the exact form of congressional approval.",
+   "sources": [
+    {
+     "name": "American Philosophical Society",
+     "url": "https://amphilsoc.org/exhibits/treasures/louis.htm"
+    },
+    {
+     "name": "Founders Online: Jefferson notes on presents to diplomats",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-16-02-0206-0004"
+    },
+    {
+     "name": "NHPR",
+     "url": "https://www.nhpr.org/2017-03-10/how-ben-franklin-and-king-louis-xvi-inspired-emoluments-clause"
+    }
+   ]
+  },
+  {
+   "id": "hwarclause",
+   "area": "founding",
+   "level": "courts",
+   "title": "Declare War Clause and the Quasi-War precedent",
+   "grade": "lw",
+   "date": "1787–1800",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "None",
+   "finding": "Article I, Section 8, Clause 11 gives Congress, not the President, the power to declare war. During the undeclared Quasi-War with France (1798–1800), Congress authorized limited naval hostilities by statute rather than a declaration, an early model of limited congressional authorization that later war-powers debates rely on.",
+   "response": "Executive-branch lawyers have long argued the President may use force without authorization in some circumstances.",
+   "sources": [
+    {
+     "name": "Cornell LII Constitution Annotated: Quasi War and War Powers",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-1/quasi-war-with-france-from-1798-1800-and-war-powers"
+    }
+   ]
+  },
+  {
+   "id": "hbarreme",
+   "area": "founding",
+   "level": "courts",
+   "title": "Little v. Barreme: Adams order exceeded what Congress authorized",
+   "grade": "g2",
+   "date": "1799–1804",
+   "year": 1804,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "Congress authorized seizure of U.S. ships sailing to French ports; President Adams ordered captures of ships sailing to or from French ports. In 1804 the Supreme Court under Chief Justice Marshall held the naval captain who followed the order liable for damages, ruling that presidential instructions could not authorize what the statute did not. It is cited as an early limit on executive action beyond congressional authorization in wartime.",
+   "response": "Some scholars (e.g., J. Gregory Sidak) argue the case says little about the allocation of war powers.",
+   "sources": [
+    {
+     "name": "Justia: Little v. Barreme, 6 U.S. 170",
+     "url": "https://supreme.justia.com/cases/federal/us/6/170/"
+    },
+    {
+     "name": "Cornell LII opinion text",
+     "url": "https://www.law.cornell.edu/supremecourt/text/6/170"
+    }
+   ]
+  },
+  {
+   "id": "hwar1812",
+   "area": "founding",
+   "level": "congress",
+   "title": "Congress declares war on Britain, first formal declaration",
+   "grade": "lw",
+   "date": "June 1812",
+   "year": 1812,
+   "president": "James Madison",
+   "party": "Democratic-Republican",
+   "finding": "At Madison's request, the House voted 79–49 on June 4, 1812, and the Senate 19–13 on June 17 to declare war on Great Britain; Madison signed it June 18. It was the first use of Congress's declare-war power and remains the closest vote among the five formally declared wars. All Federalists in Congress voted no.",
+   "response": "Federalists called it 'Mr. Madison's War' and opposed it as unnecessary.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/images/documents/war-of-1812-senate-amendments.htm"
+    },
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/mr-madison-s-war.htm"
+    }
+   ]
+  },
+  {
+   "id": "himpclause",
+   "area": "founding",
+   "level": "courts",
+   "title": "Impeachment clause and its first uses (1789–1860)",
+   "grade": "lw",
+   "date": "1787–1860",
+   "year": 1787,
+   "president": "None",
+   "party": "None",
+   "finding": "Article II, Section 4 provides that the President, Vice President and civil officers shall be removed on impeachment for and conviction of treason, bribery, or other high crimes and misdemeanors. Before 1860 the House impeached a senator (Blount), a justice (Chase) and several judges, establishing that the Senate needs a two-thirds vote to convict and leaving open whether legislators are impeachable.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Cornell LII Constitution Annotated: Impeachable Offenses 1789–1860",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/jurisprudence-on-impeachable-offenses-1789-1860"
+    }
+   ]
+  },
+  {
+   "id": "hblount",
+   "area": "founding",
+   "level": "congress",
+   "title": "Senator William Blount impeached and expelled over plot",
+   "grade": "im",
+   "date": "1797–1799",
+   "year": 1797,
+   "president": "John Adams",
+   "party": "Democratic-Republican",
+   "finding": "Senator Blount of Tennessee was found to have schemed with the British to seize Spanish Florida and Louisiana. The House impeached him on July 7, 1797, and the Senate expelled him 25–1 the next day, its first expulsion. In January 1799 the Senate dismissed the impeachment for lack of jurisdiction, leaving unresolved whether a senator is a civil officer subject to impeachment.",
+   "response": "Blount's counsel argued senators are not impeachable officers.",
+   "sources": [
+    {
+     "name": "Senate.gov: Blount expulsion",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/Blount_expulsion.htm"
+    },
+    {
+     "name": "Senate.gov: Blount impeachment",
+     "url": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-blount.htm"
+    }
+   ]
+  },
+  {
+   "id": "hchase",
+   "area": "founding",
+   "level": "courts",
+   "title": "Justice Samuel Chase impeached, acquitted",
+   "grade": "im",
+   "date": "1804–1805",
+   "year": 1805,
+   "president": "Thomas Jefferson",
+   "party": "Federalist",
+   "finding": "The Jeffersonian-controlled House adopted eight articles against Federalist Justice Chase, all centered on partisan conduct on the bench. On March 1, 1805, the Senate acquitted him on every article; at least six Republicans joined the nine Federalists, and the closest article fell four votes short of two-thirds. The outcome is read as a precedent that judges are not removed for their rulings or politics.",
+   "response": "Chase's defenders argued impeachment requires an indictable offense.",
+   "sources": [
+    {
+     "name": "Senate.gov: Chase impeachment",
+     "url": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-chase.htm"
+    },
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/node/13936"
+    }
+   ]
+  },
+  {
+   "id": "htyler",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "House rejects first move to impeach a president (Tyler)",
+   "grade": "nf",
+   "date": "1842–1843",
+   "year": 1843,
+   "president": "John Tyler",
+   "party": "Whig",
+   "finding": "After Tyler vetoed Whig bank and tariff bills, Whig Rep. John Minor Botts offered charges including abuse of the veto power. In January 1843 the House rejected the resolution to investigate, 127 to 83 (Hinds' Precedents records yeas 84, nays 127). It was the first impeachment effort against a sitting president, led by members of his own nominal party.",
+   "response": "Tyler defended the veto as a constitutional duty.",
+   "sources": [
+    {
+     "name": "Hinds' Precedents, Vol. 3 (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V3/html/GPO-HPREC-HINDS-V3-24.htm"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/attempts-impeach-john-tyler"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
