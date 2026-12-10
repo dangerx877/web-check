@@ -1,0 +1,802 @@
+{
+ "items": [
+  {
+   "id": "kpardonclause",
+   "area": "founding",
+   "level": "courts",
+   "title": "Pardon Clause gives the President power to pardon federal offenses except impeachment",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "Both",
+   "finding": "Article II, Section 2 gives the President 'Power to grant Reprieves and Pardons for Offences against the United States, except in Cases of Impeachment.' The power covers only federal crimes and is not subject to review by Congress or the courts. Every later clemency fight, from Washington's Whiskey Rebellion pardons to the 2025 January 6 pardons, rests on this clause.",
+   "response": "Hamilton defended a broad, unshared power in Federalist No. 74; critics at the convention warned it could shield the President's own associates.",
+   "sources": [
+    {
+     "name": "Cornell LII, Constitution Annotated: Overview of Pardon Power",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+    },
+    {
+     "name": "Justia: Pardons and Reprieves",
+     "url": "https://law.justia.com/constitution/us/article-2/14-pardons-and-reprieves.html"
+    }
+   ]
+  },
+  {
+   "id": "kapprops",
+   "area": "founding",
+   "level": "courts",
+   "title": "Appropriations Clause: no money from the Treasury without a law",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "Both",
+   "finding": "Article I, Section 9, Clause 7 says 'No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law.' It gives Congress the power of the purse and is the constitutional basis for the Antideficiency Act, the Impoundment Control Act and GAO's appropriations-law rulings. It is the clause at issue whenever a President spends money Congress did not provide or withholds money it did.",
+   "response": "Presidents of both parties have argued for discretion over timing and use of funds; GAO and CRS treat the clause as a limit on executive spending.",
+   "sources": [
+    {
+     "name": "CRS: Congress's Power Over Appropriations (R46417)",
+     "url": "https://sgp.fas.org/crs/misc/R46417.pdf"
+    },
+    {
+     "name": "GAO: Appropriations law resources",
+     "url": "https://www.gao.gov/legal/appropriations-law/resources"
+    }
+   ]
+  },
+  {
+   "id": "kgarland",
+   "area": "civilwar",
+   "level": "courts",
+   "title": "Ex parte Garland: pardon power 'unlimited' except impeachment, and can come before conviction",
+   "grade": "lw",
+   "date": "1866–1867",
+   "year": 1866,
+   "president": "Andrew Johnson",
+   "party": "Both",
+   "finding": "Former Confederate senator Augustus Garland, pardoned by President Andrew Johnson in 1865, challenged a federal test oath that barred him from practicing before federal courts. The Supreme Court ruled 5–4 that the oath could not be applied to him and described the pardon power as unlimited except in impeachment cases, reaching offenses 'either before legal proceedings are taken, or during their pendency, or after conviction.' The case is the main precedent for pre-emptive pardons and for the rule that Congress cannot limit a pardon's effect.",
+   "response": "The four dissenters argued Congress could set qualifications to practice law regardless of a pardon.",
+   "sources": [
+    {
+     "name": "Justia: Ex parte Garland, 71 U.S. 333",
+     "url": "https://supreme.justia.com/cases/federal/us/71/333/case.html"
+    },
+    {
+     "name": "Cornell LII: Legal Effect of a Pardon",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/legal-effect-of-a-pardon"
+    }
+   ]
+  },
+  {
+   "id": "kantidefic",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Antideficiency Act bars agencies from spending beyond or ahead of appropriations",
+   "grade": "lw",
+   "date": "1870–1906",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "Congress first barred agencies in 1870 from spending more than their appropriations, after departments spent their full appropriation early and then sought deficiency funds; amendments in 1905–1906 added apportionment and penalties. The Act, now 31 U.S.C. 1341 and following, prohibits obligating or spending funds in advance of or in excess of an appropriation and accepting voluntary services, with administrative and criminal sanctions. It is why agencies shut down during funding lapses, and GAO reports violations to Congress.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "GAO: Appropriations law resources",
+     "url": "https://www.gao.gov/legal/appropriations-law/resources"
+    },
+    {
+     "name": "CRS: Congress's Power Over Appropriations (R46417)",
+     "url": "https://sgp.fas.org/crs/misc/R46417.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kamistad",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Amistad: Supreme Court frees captive Africans over Van Buren administration's appeal",
+   "grade": "g2",
+   "date": "1839–1841",
+   "year": 1841,
+   "president": "Martin Van Buren",
+   "party": "Democratic",
+   "finding": "In 1839 Africans held illegally as slaves on the Spanish schooner La Amistad seized the ship; it was taken into custody off Long Island. The Van Buren administration sought to return them to Spanish authorities in Cuba and appealed lower-court rulings in their favor. On March 9, 1841 the Supreme Court ruled 7–1 in United States v. The Amistad that they had been illegally enslaved and were free; former President John Quincy Adams argued their case and accused Van Buren of abusing executive power.",
+   "response": "The administration argued treaty obligations to Spain required returning the ship and its 'cargo'.",
+   "sources": [
+    {
+     "name": "Library of Congress: U.S. Reports, 40 U.S. 518",
+     "url": "https://www.loc.gov/item/usrep040518"
+    },
+    {
+     "name": "National Archives at Boston: Amistad warrant",
+     "url": "https://www.archives.gov/boston/featured-documents/amistad-warrant.html"
+    },
+    {
+     "name": "DocsTeach: Opinion of the Supreme Court in U.S. v. the Amistad",
+     "url": "https://docsteach.org/documents/document/amistad-opinion"
+    }
+   ]
+  },
+  {
+   "id": "kchinexcl",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Chinese Exclusion Act of 1882, first federal law to bar an ethnic group",
+   "grade": "lw",
+   "date": "1882–1943",
+   "year": 1882,
+   "president": "Chester A. Arthur",
+   "party": "Both",
+   "finding": "Signed by President Chester Arthur on May 6, 1882, the Act suspended immigration of Chinese laborers for ten years and required Chinese residents who left to obtain certificates to re-enter. It was extended by the Geary Act of 1892, made permanent in 1902 and repealed only in 1943. Litigation it produced, including United States v. Wong Kim Ark (1898), still shapes immigration and birthright-citizenship law.",
+   "response": "Supporters cited labor competition on the West Coast; the 1943 repeal came during the wartime alliance with China.",
+   "sources": [
+    {
+     "name": "National Archives: Chinese Exclusion Act (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+    },
+    {
+     "name": "Office of the Historian: Chinese Exclusion Act (1882)",
+     "url": "https://history.state.gov/tags/chinese-exclusion-act-1882"
+    }
+   ]
+  },
+  {
+   "id": "kplessy",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Plessy v. Ferguson upholds state-mandated racial segregation",
+   "grade": "lw",
+   "date": "1896",
+   "year": 1896,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "Homer Plessy deliberately sat in a whites-only car to challenge Louisiana's 1890 Separate Car Act. On May 18, 1896 the Supreme Court ruled 7–1 that segregated accommodations did not violate the 14th Amendment if equal, giving constitutional cover to Jim Crow laws. Justice John Marshall Harlan dissented that 'Our Constitution is color-blind.' Brown v. Board of Education rejected the doctrine for public schools in 1954.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Britannica: Plessy v. Ferguson",
+     "url": "https://www.britannica.com/event/Plessy-v-Ferguson-1896"
+    },
+    {
+     "name": "Cornell LII Wex: Plessy v. Ferguson (1896)",
+     "url": "https://www.law.cornell.edu/wex/plessy_v_ferguson_(1896)"
+    },
+    {
+     "name": "National Park Service: The Road to Separate but Equal",
+     "url": "https://www.nps.gov/articles/000/the-road-to-separate-but-equal.htm"
+    }
+   ]
+  },
+  {
+   "id": "kbrown",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Brown v. Board of Education strikes down school segregation",
+   "grade": "lw",
+   "date": "1954–1955",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Both",
+   "finding": "On May 17, 1954 a unanimous Supreme Court, in an opinion by Chief Justice Earl Warren, held that separating children in public schools by race was unconstitutional and that 'separate but equal' had no place in education. A 1955 follow-up ruling (Brown II) ordered desegregation 'with all deliberate speed.' Massive resistance followed in Southern states, leading to federal enforcement such as the 1957 Little Rock deployment.",
+   "response": "Southern members of Congress issued the 1956 'Southern Manifesto' opposing the decision.",
+   "sources": [
+    {
+     "name": "National Archives: Brown v. Board of Education (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+    },
+    {
+     "name": "National Park Service: 1954 Brown v. Board of Education",
+     "url": "https://www.nps.gov/articles/brown-v-board-of-education.htm"
+    }
+   ]
+  },
+  {
+   "id": "ktwea",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Trading with the Enemy Act of 1917 gives the President wartime economic powers",
+   "grade": "lw",
+   "date": "1917",
+   "year": 1917,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Enacted October 6, 1917 after the U.S. entered World War I, the Act let the President regulate or prohibit trade and financial transactions with enemy nations. Section 5(b) was later stretched to peacetime emergencies, including FDR's 1933 bank holiday and Nixon's 1971 import surcharge. In 1977 Congress limited it to wartime and moved peacetime emergency powers into IEEPA.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "CRS: The International Emergency Economic Powers Act (IN11129)",
+     "url": "https://www.everycrsreport.com/reports/IN11129.html"
+    },
+    {
+     "name": "Cambridge: The Secret Life of Statutes: A Century of the Trading with the Enemy Act",
+     "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/77DD7CF528D3190CFC8CF8FF6DDAACB0/S2515045618000123a.pdf/the-secret-life-of-statutes-a-century-of-the-trading-with-the-enemy-act.pdf"
+    }
+   ]
+  },
+  {
+   "id": "knixonsurcharge",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon's 10% emergency import surcharge, upheld under the Trading with the Enemy Act in Yoshida",
+   "grade": "wn",
+   "date": "1971–1975",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On August 15, 1971 Nixon declared a national emergency (Proclamation 4074) and imposed a 10% surcharge on most imports during a monetary crisis; it ended in December 1971 with the Smithsonian Agreement. Importers sued, and in 1975 the appeals court in Yoshida International v. United States upheld the surcharge as authorized by Section 5(b) of the Trading with the Enemy Act. The ruling was the main precedent the Trump administration cited for its 2025 IEEPA tariffs.",
+   "response": "The administration's public justification cited tariff laws; Nixon reportedly disliked invoking 'trading with the enemy' against allies such as Japan.",
+   "sources": [
+    {
+     "name": "PIIE: How unprecedented are Trump's emergency tariffs?",
+     "url": "https://www.piie.com/blogs/realtime-economics/2025/how-unprecedented-are-trumps-emergency-tariffs"
+    },
+    {
+     "name": "CRS: Legal Authority for the President to Impose Tariffs Under IEEPA (LSB11281)",
+     "url": "https://www.everycrsreport.com/reports/LSB11281.html"
+    }
+   ]
+  },
+  {
+   "id": "kieepa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "International Emergency Economic Powers Act of 1977 restricts and replaces peacetime TWEA powers",
+   "grade": "lw",
+   "date": "1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by President Carter on December 28, 1977, IEEPA was meant to clarify and restrict presidential emergency economic powers after decades of open-ended use of the Trading with the Enemy Act. It lets the President block transactions and freeze assets to deal with an 'unusual and extraordinary threat' from abroad after declaring a national emergency, and it became the basis of most U.S. sanctions programs. It was not used to impose tariffs until Trump's 2025 tariffs, which courts later struck down.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "farmdoc daily: Legislative History of the International Emergency Economic Powers Act",
+     "url": "https://farmdocdaily.illinois.edu/2025/11/legislative-history-of-the-international-emergency-economic-powers-act.html"
+    },
+    {
+     "name": "CRS: The International Emergency Economic Powers Act (IN11129)",
+     "url": "https://www.everycrsreport.com/reports/IN11129.html"
+    }
+   ]
+  },
+  {
+   "id": "ksmoot",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Smoot-Hawley Tariff: industry lobbying drives record duty increases",
+   "grade": "dt",
+   "date": "1929–1930",
+   "year": 1930,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "The House Ways and Means Committee under Willis Hawley held 43 days of hearings in 1929 and heard from about 1,100 witnesses, mostly industries seeking protection; the Senate Finance Committee under Reed Smoot then added more increases through vote trading. Hoover signed the Tariff Act on June 17, 1930, raising duties on thousands of goods. Trading partners retaliated, and in 1934 Congress delegated tariff bargaining to the President through the Reciprocal Trade Agreements Act.",
+   "response": "Hoover defended the bill as protecting farmers and workers; economists debate how much it deepened the Depression.",
+   "sources": [
+    {
+     "name": "Senate.gov: Senate Passes Smoot-Hawley Tariff",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_Smoot_Hawley_Tariff.htm"
+    },
+    {
+     "name": "NBER: Irwin chapter on Smoot-Hawley",
+     "url": "https://www.nber.org/chapters/c13858.pdf"
+    },
+    {
+     "name": "Irwin and Soderbery: Optimal Tariffs and Trade Policy Formation",
+     "url": "https://economics.princeton.edu/wp-content/uploads/2021/10/Irwin_Soderbery_political.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kbingham",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Senate censures Sen. Hiram Bingham (R-CT) for putting a manufacturers' lobbyist on the payroll during tariff writing",
+   "grade": "g2",
+   "date": "1929",
+   "year": 1929,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "While the Finance Committee drafted the 1929–30 tariff bill, Bingham placed Charles Eyanson of the Connecticut Manufacturers' Association on the Senate payroll and brought him into closed committee sessions, while the association continued to pay him. A lobbying investigation condemned the arrangement. On November 4, 1929 the Senate voted 54–22 to censure Bingham; he lost re-election in 1932.",
+   "response": "Bingham said he needed an expert on tariff schedules and that Eyanson's help was proper.",
+   "sources": [
+    {
+     "name": "Senate.gov: Censure of Hiram Bingham",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/112HiramBingham.htm"
+    },
+    {
+     "name": "Senate.gov: Featured Bio, Hiram Bingham",
+     "url": "https://www.senate.gov/senators/FeaturedBios/Featured_Bio_Bingham.htm"
+    }
+   ]
+  },
+  {
+   "id": "kbudgetact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Budget and Accounting Act of 1921 creates the executive budget and the GAO",
+   "grade": "lw",
+   "date": "1921",
+   "year": 1921,
+   "president": "Warren G. Harding",
+   "party": "Both",
+   "finding": "Before 1921 there was no unified federal budget. The Act, signed by Harding, required the President to submit an annual budget, created the Bureau of the Budget (later OMB) and created the General Accounting Office (now Government Accountability Office) under a Comptroller General as an independent auditor of federal spending. GAO's legal rulings on appropriations later found impoundments, including the 2019 Ukraine aid hold, unlawful.",
+   "response": "Wilson vetoed a 1920 version over the Comptroller General's removal protections; Harding signed a revised bill.",
+   "sources": [
+    {
+     "name": "GAO: History",
+     "url": "https://www.gao.gov/about/what-gao-does/history"
+    },
+    {
+     "name": "GovInfo: Statute, 42 Stat. 20",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-42/pdf/STATUTE-42-Pg20.pdf"
+    },
+    {
+     "name": "Brookings: Brookings' role in 1921 budget reform",
+     "url": "https://www.brookings.edu/blog/brookings-now/2016/10/12/brookings-role-in-1921-budget-reform/"
+    }
+   ]
+  },
+  {
+   "id": "khuac",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "House Un-American Activities Committee; Hollywood Ten jailed for contempt and blacklisted",
+   "grade": "dt",
+   "date": "1938–1975",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "The Dies Committee, formed in 1938, became the permanent House Un-American Activities Committee in 1945. In October 1947 it subpoenaed screenwriters, directors and producers; ten refused to answer questions on Communist Party membership, were cited for contempt and served 6 to 12 months in prison. Studios began a formal blacklist on November 25, 1947. Historians note little evidence tied the Ten to subversive acts; the House abolished the committee's successor in 1975.",
+   "response": "Committee members said they were exposing Communist infiltration; the Ten called the hearings unconstitutional.",
+   "sources": [
+    {
+     "name": "Britannica: Hollywood Ten",
+     "url": "https://www.britannica.com/topic/Hollywood-Ten"
+    },
+    {
+     "name": "History.com: Hollywood Ten",
+     "url": "https://www.history.com/articles/hollywood-ten"
+    },
+    {
+     "name": "Time: HUAC Hollywood hearings",
+     "url": "https://time.com/3513597/huac-hollywood-hearings"
+    }
+   ]
+  },
+  {
+   "id": "kparnell",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "HUAC chairman Rep. J. Parnell Thomas (R-NJ) convicted of payroll fraud",
+   "grade": "g1",
+   "date": "1948–1950",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "Republican",
+   "finding": "After columnist Drew Pearson reported in 1948 that Thomas put people on his House payroll who kicked back their salaries to him, he was indicted. He pleaded no contest in late 1949, was sentenced to 6 to 18 months and a $10,000 fine, and resigned on January 2, 1950. He served about nine months at Danbury prison, where two of the Hollywood Ten he had cited for contempt were also held.",
+   "response": "Thomas called the charges politically motivated before entering his plea.",
+   "sources": [
+    {
+     "name": "EBSCO: Columnist Drew Pearson Exposes Congressman's Corruption",
+     "url": "https://www.ebsco.com/research-starters/history/columnist-drew-pearson-exposes-congressmans-corruption"
+    },
+    {
+     "name": "Time: Investigations: Accuser Accused",
+     "url": "https://time.com/archive/6607140/investigations-accuser-accused/"
+    }
+   ]
+  },
+  {
+   "id": "kmay",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Andrew J. May (D-KY), House Military Affairs chairman, convicted of taking bribes from war contractors",
+   "grade": "g1",
+   "date": "1946–1952",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "A Senate war-investigating committee found in 1946 that May, chairman of the House Military Affairs Committee, had pressed the Army on behalf of the Garsson brothers' munitions combine, which won tens of millions of dollars in wartime contracts. In July 1947 a federal jury convicted May and Murray and Henry Garsson of bribery and conspiracy to defraud the United States; payments to May totaled about $53,000. He served about nine months in prison, and Truman pardoned him in 1952.",
+   "response": "May maintained the payments were for his lumber company and not for official acts.",
+   "sources": [
+    {
+     "name": "Time: Sequel No. 2",
+     "url": "https://time.com/archive/6615640/sequel-no-2"
+    },
+    {
+     "name": "Wikipedia: Murray Garsson",
+     "url": "https://en.wikipedia.org/wiki/Murray_Garsson"
+    },
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ]
+  },
+  {
+   "id": "kleche",
+   "area": "newdeal",
+   "level": "state",
+   "title": "Louisiana 'Hayride' scandals: Gov. Richard Leche (D) resigns and is convicted",
+   "grade": "g1",
+   "date": "1939–1940",
+   "year": 1940,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In 1939 federal prosecutors indicted Gov. Richard Leche, Louisiana State University president James Monroe Smith and other heirs of the Huey Long machine in what became known as the 'Louisiana Scandals.' Leche resigned on June 26, 1939, and in 1940 was convicted of mail fraud over kickbacks on state truck purchases and sentenced to ten years, the first Louisiana governor imprisoned. Smith fled to Canada, was returned and imprisoned for misusing university funds. Leche was paroled in 1945 and pardoned by Truman in 1953.",
+   "response": "Leche cited ill health when he resigned.",
+   "sources": [
+    {
+     "name": "64 Parishes: Richard W. Leche",
+     "url": "https://64parishes.org/entry/richard-w-leche/"
+    },
+    {
+     "name": "Louisiana Secretary of State: Richard W. Leche",
+     "url": "https://www.sos.la.gov/HistoricalResources/AboutLouisiana/LouisianaGovernors1877-Present/Pages/RichardWLeche.aspx"
+    },
+    {
+     "name": "National Governors Association: Richard Webster Leche",
+     "url": "https://www.nga.org/governor/richard-webster-leche"
+    }
+   ],
+   "state": "LA"
+  },
+  {
+   "id": "krfc",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Reconstruction Finance Corporation 'favoritism and influence' scandal",
+   "grade": "g4",
+   "date": "1950–1951",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "A Senate Banking subcommittee led by J. William Fulbright reported in February 1951 that the independence and integrity of the Reconstruction Finance Corporation had been impaired by outside influence on its loans, naming people close to the White House. A White House stenographer received a mink coat linked to a lawyer who arranged RFC loans; the coat became a symbol of the 'mess in Washington.' Truman had to reconsider his renominations of the RFC board, and Congress replaced the board with a single administrator later in 1951.",
+   "response": "Truman publicly dismissed the interim report and said the senators were trying to dictate appointments.",
+   "sources": [
+    {
+     "name": "Truman Library: President's News Conference, February 8, 1951",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/33/presidents-news-conference"
+    },
+    {
+     "name": "Time: National Affairs: The First Mink",
+     "url": "https://time.com/archive/6886641/national-affairs-the-first-mink"
+    }
+   ]
+  },
+  {
+   "id": "kcra64",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Civil Rights Act of 1964 bans segregation in public accommodations and job discrimination",
+   "grade": "ac",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Signed by Johnson on July 2, 1964 after a record Senate filibuster was broken by cloture, the Act outlawed discrimination in public accommodations, barred employment discrimination (Title VII), created the Equal Employment Opportunity Commission and barred discrimination in federally funded programs. It was the most sweeping civil rights law since Reconstruction but left voting barriers largely unaddressed.",
+   "response": "Most Southern Democrats opposed it; a larger share of Republicans than Democrats voted for it in both chambers.",
+   "sources": [
+    {
+     "name": "Library of Congress: The Civil Rights Act of 1964 (exhibit epilogue)",
+     "url": "https://loc.gov/exhibits/civil-rights-act/epilogue.html"
+    },
+    {
+     "name": "House history: Civil Rights (archived)",
+     "url": "https://webarchive.library.unt.edu/web/20170118214717/http://history.house.gov/Exhibitions-and-Publications/Civil-Rights/Civil-Rights"
+    }
+   ]
+  },
+  {
+   "id": "kvra65",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Voting Rights Act of 1965 bans discriminatory voting practices and requires federal preclearance",
+   "grade": "lw",
+   "date": "1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After 'Bloody Sunday' in Selma, Congress passed and Johnson signed the Voting Rights Act on August 6, 1965. It banned literacy tests and other discriminatory practices, let federal examiners register voters, and under Section 5 required jurisdictions with a history of discrimination to get federal approval before changing voting rules, using the Section 4(b) coverage formula. In Shelby County v. Holder (2013) the Supreme Court struck down that formula, ending preclearance; Section 2 suits remain.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Park Service: Voting Rights Act of 1965",
+     "url": "https://www.nps.gov/articles/votingrightsact.htm"
+    },
+    {
+     "name": "Britannica: Voting Rights Act",
+     "url": "https://britannica.com:443/event/Voting-Rights-Act"
+    },
+    {
+     "name": "Reagan Library: The Dawn of the Voting Rights Act",
+     "url": "https://www.reaganlibrary.gov/dawn-voting-rights-act-voting-rights-act-1965"
+    }
+   ]
+  },
+  {
+   "id": "kmedicare",
+   "area": "watergate",
+   "level": "president",
+   "title": "Johnson signs Medicare and Medicaid into law",
+   "grade": "ac",
+   "date": "1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "On July 30, 1965, at the Truman Library in Independence, Missouri, Johnson signed the Social Security Amendments creating Medicare health insurance for people 65 and older and Medicaid for low-income people; Harry Truman, who had proposed national health insurance 20 years earlier, received the first Medicare card. About 19 million older Americans enrolled when Medicare began in July 1966.",
+   "response": "The American Medical Association had campaigned against it as 'socialized medicine.'",
+   "sources": [
+    {
+     "name": "National Archives: Medicare and Medicaid Act (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/medicare-and-medicaid-act"
+    },
+    {
+     "name": "Senate.gov: Medicare Signed Into Law",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Medicare_Signed_Into_Law.htm"
+    },
+    {
+     "name": "CMS: Tracing the History of CMS Programs",
+     "url": "https://WWW.CMS.GOV/about-cms/agency-information/history/downloads/bushsignmma2003.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kfoia66",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Freedom of Information Act of 1966 creates a public right to federal records",
+   "grade": "ac",
+   "date": "1966",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After a decade-long push led by Rep. John Moss (D-CA), Congress passed the Freedom of Information Act, which Johnson signed on July 4, 1966, despite agency opposition. It gave any person a right to request federal agency records, subject to exemptions, and to sue when denied. Weak deadlines and broad exemptions led to its 1974 strengthening.",
+   "response": "Johnson signed it reluctantly after agencies objected.",
+   "sources": [
+    {
+     "name": "National Security Archive: FOIA Legislative History",
+     "url": "https://nsarchive.gwu.edu/foia/foia-legislative-history"
+    }
+   ]
+  },
+  {
+   "id": "kfoia74",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congress overrides Ford's veto to strengthen FOIA",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "After Watergate, Congress passed amendments setting response deadlines, allowing judges to review classified records in camera, and awarding attorney fees. Ford vetoed the bill on October 17, 1974, on advice that court review of classification was unconstitutional; the House overrode 371–31 on November 20 and the Senate 65–27 on November 21. The amendments are the basis for most modern FOIA litigation over executive records.",
+   "response": "Ford said the bill would harm national security and intelligence sources; declassified records show Rumsfeld, Cheney and Antonin Scalia urged the veto.",
+   "sources": [
+    {
+     "name": "House History: Historical Highlight, FOIA veto override",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/35741"
+    },
+    {
+     "name": "National Archives FOIA blog: 1974 FOIA Amendments Mark Golden Anniversary",
+     "url": "https://foia.blogs.archives.gov/2024/11/21/1974-foia-amendments-mark-golden-anniversary"
+    },
+    {
+     "name": "National Security Archive: Ford veto documents",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB142/"
+    }
+   ]
+  },
+  {
+   "id": "kprivacy",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Privacy Act of 1974 limits federal agencies' collection and sharing of personal records",
+   "grade": "lw",
+   "date": "1974–1975",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "Passed in response to illegal surveillance exposed in Watergate and FBI COINTELPRO, and to growing computerized government files, the Act was signed by Ford on December 31, 1974 and took effect September 27, 1975. It bars agencies from disclosing records about individuals without consent except under listed exceptions, requires public notice of record systems, and gives people the right to see and correct their files. The Justice Department calls it a difficult statute to apply because of imprecise language and limited legislative history.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Justice Department OPCL: Overview of the Privacy Act, Introduction",
+     "url": "https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction"
+    },
+    {
+     "name": "Justice Department OPCL: Legislative History",
+     "url": "https://www.justice.gov/archives/opcl/legislative-history"
+    },
+    {
+     "name": "IAPP: Watergate and the Privacy Act of 1974",
+     "url": "https://iapp.org/news/a/a-view-from-dc-watergate-and-the-privacy-act-of-1974"
+    }
+   ]
+  },
+  {
+   "id": "knixongsa",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Nixon v. Administrator of General Services upholds federal seizure of Nixon's papers and tapes",
+   "grade": "lw",
+   "date": "1974–1977",
+   "year": 1977,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After resigning, Nixon signed an agreement with the General Services Administration giving him control of his papers and tapes, including the right to destroy recordings. Congress voided it with the Presidential Recordings and Materials Preservation Act of December 1974, placing the materials in federal custody. On June 28, 1977 the Supreme Court ruled 7–2 that the law did not violate separation of powers, executive privilege or Nixon's privacy.",
+   "response": "Nixon argued the Act was an unconstitutional bill of attainder aimed at him personally.",
+   "sources": [
+    {
+     "name": "Library of Congress: U.S. Reports, 433 U.S. 425",
+     "url": "https://www.loc.gov/item/usrep433425"
+    },
+    {
+     "name": "First Amendment Encyclopedia: Nixon v. Administrator of General Services",
+     "url": "https://firstamendment.mtsu.edu/article/nixon-v-administrator-of-general-services-1977/"
+    },
+    {
+     "name": "National Archives Prologue: More Than Watergate: The PRMPA",
+     "url": "https://prologue.blogs.archives.gov/2024/12/19/more-than-watergate-the-prmpa"
+    }
+   ]
+  },
+  {
+   "id": "kpra",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Presidential Records Act of 1978 makes presidential records public property",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Enacted in response to the fight over Nixon's papers, the Act established that the official records of Presidents and Vice Presidents belong to the public, not the officeholder, and pass to the National Archives at the end of an administration. It applies to records created on or after January 20, 1981, starting with Reagan. Its custody rules were central to the 2022–2024 classified-documents investigations of both Trump and Biden.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives: Presidential Records Act of 1978",
+     "url": "https://www.archives.gov/presidential-libraries/laws/1978-act.html"
+    },
+    {
+     "name": "Reagan Library: Presidential Records Act",
+     "url": "https://reaganlibrary.gov/presidential-records-act"
+    }
+   ]
+  },
+  {
+   "id": "kfbiterm",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congress limits FBI directors to a single ten-year term after Hoover's 48 years",
+   "grade": "lw",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "J. Edgar Hoover led the Bureau from 1924 until his death in 1972, and later inquiries documented COINTELPRO and files he kept on public figures. After Senate-passed bills died in 1974 and 1975, Congress in October 1976 (Public Law 94-503, sponsored by Sen. Robert Byrd) limited directors to one ten-year term, non-renewable so a director would have no incentive to curry favor with the President. The Senate report said it did not limit the President's power to remove a director.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "CRS: FBI Director: Appointment and Tenure (R41850)",
+     "url": "https://www.everycrsreport.com/reports/R41850.html"
+    },
+    {
+     "name": "Lawfare: Why did Congress set a ten-year term for the FBI director?",
+     "url": "https://www.lawfaremedia.org/article/why-did-congress-set-ten-year-term-fbi-director"
+    },
+    {
+     "name": "Senate Report 112-23",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-112srpt23/html/CRPT-112srpt23.htm"
+    }
+   ]
+  },
+  {
+   "id": "klance",
+   "area": "watergate",
+   "level": "executive",
+   "title": "OMB Director Bert Lance resigns over banking practices; later acquitted",
+   "grade": "g3",
+   "date": "1977–1980",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Bert Lance, Carter's budget director and a Georgia banker, came under federal and Senate scrutiny in 1977 over large overdrafts and loans at banks he had run, including Calhoun First National Bank. He resigned on September 21, 1977. Indicted on bank-fraud charges, he was acquitted of nine counts in April 1980 after a 16-week trial; the jury deadlocked on three and prosecutors dropped them.",
+   "response": "Carter defended Lance at first, saying 'Bert, I'm proud of you'; Lance said the practices were common among rural bankers.",
+   "sources": [
+    {
+     "name": "New Georgia Encyclopedia: Bert Lance",
+     "url": "https://www.georgiaencyclopedia.org/articles/government-politics/bert-lance-1931-2013"
+    },
+    {
+     "name": "NBC News: Bert Lance, OMB director under Jimmy Carter, dies at 82",
+     "url": "https://www.nbcnews.com/news/us-news/bert-lance-omb-director-under-jimmy-carter-dies-82-flna6C10930964"
+    },
+    {
+     "name": "American Presidency Project: Carter news conference on Lance",
+     "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-124"
+    }
+   ]
+  },
+  {
+   "id": "kbillycarter",
+   "area": "watergate",
+   "level": "president",
+   "title": "President's brother Billy Carter registers as an agent of Libya after $220,000 payment",
+   "grade": "g4",
+   "date": "1979–1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Billy Carter, the President's brother, took trips to Libya and received $220,000 from the Libyan government, which he called a loan. He registered under the Foreign Agents Registration Act in July 1980 only after the Justice Department sued; earlier letters urging him to register were ignored. A Senate Judiciary subcommittee reported in October 1980 that he and the White House showed poor judgment but found no crime, and that the Attorney General had not acted improperly in telling the President his brother needed to register.",
+   "response": "The White House said the report confirmed there was no interference in the Justice Department investigation.",
+   "sources": [
+    {
+     "name": "Senate Report 96-1015: Inquiry into the Matter of Billy Carter and Libya",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/961015.pdf"
+    },
+    {
+     "name": "American Presidency Project: White House statement on the final report",
+     "url": "https://www.presidency.ucsb.edu/documents/billy-carters-activities-with-the-libyan-government-white-house-statement-the-final-report"
+    },
+    {
+     "name": "Christian Science Monitor: Senate Billygate panel: 'poor judgment, no crime'",
+     "url": "https://csmonitor.com/1980/1003/100319.html"
+    }
+   ]
+  },
+  {
+   "id": "kkoreagate",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Koreagate: former Rep. Richard Hanna (D-CA) pleads guilty in South Korean influence scheme",
+   "grade": "g1",
+   "date": "1976–1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Investigations found that Korean businessman Tongsun Park, working with South Korean intelligence, gave cash and gifts to members of Congress to keep U.S. troops and aid flowing to Seoul. Park received immunity and testified in 1978, naming about 31 current and former members. Former Rep. Richard Hanna pleaded guilty to conspiracy to defraud the government and served about a year in prison; in October 1978 the House reprimanded Reps. Edward Roybal, John McFall and Charles Wilson (all D-CA).",
+   "response": "South Korea denied directing the scheme; reprimanded members said they had broken no law.",
+   "sources": [
+    {
+     "name": "EBSCO: U.S. Congress Members Are Implicated in Koreagate Scandal",
+     "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
+    },
+    {
+     "name": "Time: A House probe's meager results",
+     "url": "https://content.time.com/time/magazine/article/0,9171,946849,00.html"
+    },
+    {
+     "name": "Wikipedia: Koreagate",
+     "url": "https://en.wikipedia.org/wiki/Koreagate"
+    }
+   ]
+  },
+  {
+   "id": "kpassman",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Former Rep. Otto Passman (D-LA) acquitted in Koreagate bribery case",
+   "grade": "g3",
+   "date": "1978–1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Passman, long-time chairman of the House foreign aid appropriations subcommittee, was indicted in 1978 on charges of taking payments from Tongsun Park in connection with U.S. rice sales to South Korea. His trial was moved to his home district in Monroe, Louisiana, where a jury acquitted him in 1979. He and Hanna were the only members of Congress indicted in the scandal.",
+   "response": "Passman denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Wikipedia: Koreagate",
+     "url": "https://en.wikipedia.org/wiki/Koreagate"
+    },
+    {
+     "name": "EBSCO: U.S. Congress Members Are Implicated in Koreagate Scandal",
+     "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

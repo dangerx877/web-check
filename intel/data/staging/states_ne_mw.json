@@ -1,0 +1,617 @@
+{
+ "items": [
+  {
+   "id": "sncianci",
+   "area": "recent",
+   "title": "Providence Mayor Buddy Cianci convicted in 'Plunder Dome' racketeering conspiracy",
+   "grade": "g1",
+   "date": "1998–2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Independent",
+   "state": "RI",
+   "finding": "An FBI probe dubbed Operation Plunder Dome found bribes paid for city jobs, contracts and tax breaks at Providence City Hall. In June 2002 a federal jury convicted Mayor Vincent 'Buddy' Cianci Jr. of one count of racketeering conspiracy while acquitting him on 11 other counts; he was sentenced to 5 years 4 months and the First Circuit upheld the conviction. It was his second forced exit: he had resigned in 1984 after pleading no contest to assaulting a man.",
+   "response": "Cianci maintained his innocence and appealed; the conviction was upheld 2–1.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/2002/06/24/RI-Mayor-Cianci-guilty-in-split-verdict/UPI-56341024944978/"
+    },
+    {
+     "name": "UPI (sentencing)",
+     "url": "https://www.upi.com/Top_News/2002/09/06/RI-mayor-sentenced-for-corruption/UPI-59811031332578/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2002/06/25/1145567/mayor-cianci"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snfox",
+   "area": "recent",
+   "title": "Rhode Island House Speaker Gordon Fox (D) pleads guilty to bribery and fraud",
+   "grade": "g1",
+   "date": "2008–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "RI",
+   "finding": "Fox admitted taking a $52,500 bribe while vice chairman of the Providence Board of Licenses to help a bar owner get a liquor license, and using campaign donations for personal expenses from 2008 to 2014. He resigned as speaker after a 2014 FBI raid, pleaded guilty in March 2015 to bribery, wire fraud and filing a false tax return, and was sentenced to three years in federal prison.",
+   "response": "Fox apologized in court and accepted responsibility.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D.R.I.",
+     "url": "https://www.justice.gov/usao-ri/pr/former-house-speaker-gordon-fox-sentenced-3-years-federal-prison"
+    },
+    {
+     "name": "CBS Boston",
+     "url": "https://cbsnews.com/amp/boston/news/ex-rhode-island-speaker-fox-pleads-guilty-to-federal-charges"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snflaherty",
+   "area": "modern",
+   "title": "Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion",
+   "grade": "g1",
+   "date": "1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "Speaker Charles Flaherty resigned in 1996 and pleaded guilty to federal income-tax evasion; he also admitted state ethics violations involving gifts from lobbyists. He did not serve prison time. He was the first of three consecutive Massachusetts speakers to plead guilty or be convicted of federal crimes.",
+   "response": "Flaherty admitted the tax charge as part of a plea agreement.",
+   "sources": [
+    {
+     "name": "Bangor Daily News (AP)",
+     "url": "https://www.bangordailynews.com/2011/07/04/news/convictions-of-3-mass-speakers-show-lure-of-power/"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snfinneran",
+   "area": "recent",
+   "title": "Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony",
+   "grade": "g1",
+   "date": "2002–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "A federal court found the 2001 Massachusetts House redistricting plan diluted Black and minority voting strength, and Speaker Finneran testified he had no role in drawing it. Indicted in 2005 for perjury and obstruction, he pleaded guilty in January 2007 to one count of obstruction of justice and received probation and a fine.",
+   "response": "Finneran acknowledged his testimony was false in a plea agreement; he had left the House in 2004 to lead a biotech trade group.",
+   "sources": [
+    {
+     "name": "Bangor Daily News (AP)",
+     "url": "https://www.bangordailynews.com/2011/07/04/news/convictions-of-3-mass-speakers-show-lure-of-power/"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Finneran"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sndimasi",
+   "area": "recent",
+   "title": "Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks",
+   "grade": "g1",
+   "date": "2006–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "A federal jury in June 2011 convicted former Speaker Salvatore DiMasi on seven of nine counts for steering two state contracts worth $17.5 million to software firm Cognos in exchange for payments routed through his law associate. He was sentenced to eight years in prison; an associate, Richard McDonough, was also convicted and another, Richard Vitale, acquitted.",
+   "response": "DiMasi denied wrongdoing at trial and said payments to his associate were legitimate legal fees.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Mass.",
+     "url": "https://www.justice.gov/archive/usao/ma/news/2011/June/DimasiVerdictPR.html"
+    },
+    {
+     "name": "U.S. Attorney, D. Mass. (sentencing)",
+     "url": "https://justice.gov/archive/usao/ma/news/2011/September/DimasiSentencingPR.html"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snkidscash",
+   "area": "recent",
+   "title": "Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks",
+   "grade": "g1",
+   "date": "2003–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "Luzerne County judges Mark Ciavarella and Michael Conahan took about $2.8 million from the developer and builder of for-profit juvenile detention centers while Ciavarella sent thousands of children there, often without lawyers. Conahan pleaded guilty to racketeering conspiracy in 2010; Ciavarella was convicted at trial and sentenced in 2011 to 28 years. The Pennsylvania Supreme Court vacated thousands of juvenile adjudications he had entered from 2003 to 2008.",
+   "response": "Ciavarella denied sentencing children for money but admitted taking undisclosed payments he called finder's fees.",
+   "sources": [
+    {
+     "name": "FBI Philadelphia",
+     "url": "https://www.fbi.gov/philadelphia/press-releases/2011/former-pennsylvania-county-president-judge-and-juvenile-judge-mark-ciavarella-sentenced-to-28-years-in-prison/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2009/10/pennsylvania-court-overturns-thousands/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna33539621"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sncoingate",
+   "area": "recent",
+   "title": "Ohio 'Coingate': GOP fundraiser Tom Noe convicted of stealing from state rare-coin fund",
+   "grade": "g1",
+   "date": "1998–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "The Ohio Bureau of Workers' Compensation gave coin dealer and Republican fundraiser Tom Noe $50 million in 1998 and 2001 to invest in rare coins. A state jury convicted him in November 2006 of theft, corrupt activity, money laundering and forgery; he was sentenced to 18 years and ordered to repay $13.7 million. Separately, he was convicted federally of illegally funneling about $45,000 to the 2004 Bush campaign.",
+   "response": "Noe's defense said the bureau permitted his handling of the money and that the fund earned a profit.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gop-fundraiser-gets-18-years-in-prison/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/11/ohio-gop-fundraiser-sentenced-to-18/?edition=US"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Coingate_scandal"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snkilpatrick",
+   "area": "recent",
+   "title": "Detroit Mayor Kwame Kilpatrick (D) convicted of racketeering; 28 years, commuted by Trump",
+   "grade": "g1",
+   "date": "2002–2021",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "MI",
+   "finding": "After resigning in 2008 and pleading guilty to state obstruction charges in a perjury-and-texts scandal, Kilpatrick was convicted in federal court in 2013 of racketeering conspiracy, extortion, fraud and tax crimes for steering city contracts to contractor Bobby Ferguson and shaking down others. Judge Nancy Edmunds imposed 28 years. Trump commuted the sentence on January 20, 2021, after about seven years; the conviction and restitution stand.",
+   "response": "Kilpatrick apologized at sentencing; Trump's U.S. Attorney in Detroit, Matthew Schneider, called him 'a notorious and unrepentant criminal' after the commutation.",
+   "sources": [
+    {
+     "name": "Michigan Public",
+     "url": "https://michiganpublic.org/news/2021-01-20/trump-commutes-sentence-of-former-detroit-mayor-kwame-kilpatrick"
+    },
+    {
+     "name": "CBS Detroit",
+     "url": "https://www.cbsnews.com/detroit/news/donald-trump-commutes-sentence-of-ex-detroit-mayor-kwame-kilpatrick"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snaddonizio",
+   "area": "watergate",
+   "title": "Newark Mayor Hugh Addonizio (D) convicted of extortion conspiracy",
+   "grade": "g1",
+   "date": "1962–1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "state": "NJ",
+   "finding": "Indicted in December 1969 with city officials and alleged organized-crime figures, Addonizio was convicted by a federal jury in July 1970 on one conspiracy count and 63 extortion counts for a scheme that skimmed kickbacks from city contractors. He was sentenced to ten years and fined $25,000, and served about half the term. He lost the 1970 mayoral race to Kenneth Gibson during the trial.",
+   "response": "Addonizio denied the charges and appealed unsuccessfully.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hugh_J._Addonizio"
+    },
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/magazine/article/0,9171,941775,00.html"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snbidrig",
+   "area": "recent",
+   "title": "Operation Bid Rig: 44 arrested in New Jersey, including three mayors",
+   "grade": "g1",
+   "date": "2002–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "state": "NJ",
+   "finding": "A years-long FBI and IRS sting culminated on July 23, 2009 in the arrest of 44 people, including the mayors of Hoboken, Secaucus and Ridgefield, Jersey City's deputy mayor, state legislators and five rabbis accused of money laundering. Hoboken Mayor Peter Cammarano (D), in office three weeks, pleaded guilty to extortion for taking $25,000 in bribes and got 24 months. Most defendants pleaded guilty or were convicted; some were acquitted after entrapment defenses.",
+   "response": "Defendants including several officials argued entrapment by a cooperating developer-witness; some juries agreed.",
+   "sources": [
+    {
+     "name": "FBI Newark",
+     "url": "https://www.fbi.gov/newark/press-releases/2009/nk072309.htm"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2009/07/23/106918289/3-n-j-mayors-arrested-in-major-corruption-probe"
+    },
+    {
+     "name": "Hoboken Patch",
+     "url": "https://patch.com/new-jersey/hoboken/cammarano-sentenced-to-24-months"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snsharpejames",
+   "area": "recent",
+   "title": "Newark Mayor Sharpe James (D) convicted over discounted city land sales",
+   "grade": "g1",
+   "date": "2001–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "NJ",
+   "finding": "A federal jury in April 2008 convicted the five-term mayor, who was also a sitting state senator during the conduct, of fraud and conspiracy for steering steeply discounted city lots to his companion Tamika Riley, who resold them for more than $430,000 profit. He was sentenced in July 2008 to 27 months and a $100,000 fine; prosecutors had sought far more.",
+   "response": "James apologized at sentencing but maintained he had not intended to defraud the city; the judge found the city lost no money.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D.N.J.",
+     "url": "https://www.justice.gov/sites/default/files/usao-nj/legacy/2013/11/29/jame0729%20rel.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ex-newark-mayor-gets-27-months-for-scandal"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snganim",
+   "area": "recent",
+   "title": "Bridgeport Mayor Joseph Ganim (D) convicted of racketeering; re-elected after prison",
+   "grade": "g1",
+   "date": "1991–2015",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "CT",
+   "finding": "Ganim was convicted in 2003 on 16 federal counts including racketeering, extortion and bribery for taking cash, clothes and home renovations from contractors seeking city work. He resigned and was sentenced to nine years, serving about seven. Bridgeport voters returned him to office in 2015 and re-elected him in 2019.",
+   "response": "Ganim later apologized and asked voters for a second chance.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mayor-convicted-of-corruption-elected-again-in-connecticut"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2015/11/04/bridgeport-mayor-prison/"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snhevesi",
+   "area": "recent",
+   "title": "New York Comptroller Alan Hevesi (D) pleads guilty in pension-fund pay-to-play",
+   "grade": "g1",
+   "date": "2003–2011",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "NY",
+   "finding": "An investigation by Attorney General Andrew Cuomo found that placement agents linked to Hevesi's political consultant Hank Morris collected fees from firms seeking investments from the $125 billion state pension fund. Hevesi pleaded guilty in October 2010 to a felony of receiving a reward for official misconduct, admitting he steered $250 million to a private equity fund whose principal gave him nearly $1 million in benefits. He was sentenced to one to four years.",
+   "response": "Hevesi apologized in court.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/former-ny-comptroller-gets-jail-time-for-fraud"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2010-10-07/ex-new-york-comptroller-hevesi-to-plead-guilty-of-corruption-in-fund-probe"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snpvb",
+   "area": "modern",
+   "title": "New York Parking Violations Bureau scandal: Bronx boss Stanley Friedman convicted",
+   "grade": "g1",
+   "date": "1985–1987",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "state": "NY",
+   "finding": "Officials took bribes from collection agencies holding city contracts, and Bronx Democratic leader Stanley Friedman, Queens Borough President Donald Manes and others held stakes in Citisource, which won a handheld-ticket-computer contract. Manes died by suicide in March 1986. Friedman was convicted on federal racketeering charges in a case prosecuted by U.S. Attorney Rudolph Giuliani and sentenced to 12 years, serving about four.",
+   "response": "Friedman denied the charges; Mayor Ed Koch said he had been unaware of the corruption.",
+   "sources": [
+    {
+     "name": "Wikipedia (Friedman)",
+     "url": "https://en.wikipedia.org/wiki/Stanley_M._Friedman"
+    },
+    {
+     "name": "Wikipedia (Manes)",
+     "url": "https://en.wikipedia.org/wiki/Donald_Manes"
+    },
+    {
+     "name": "Riverdale Press",
+     "url": "https://riverdalepress.com/stories/guilty-scandal-brings-down-stanley-friedman,36568"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sndiprete",
+   "area": "modern",
+   "title": "Former Rhode Island Gov. Edward DiPrete (R) pleads guilty to bribery and racketeering",
+   "grade": "g1",
+   "date": "1985–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "state": "RI",
+   "finding": "DiPrete, governor from 1985 to 1991, pleaded guilty on December 11, 1998 to 18 counts of bribery, extortion and racketeering, admitting he took about $250,000 in exchange for state contracts. He served a year in the state prison's work-release program, the first former Rhode Island governor to be jailed.",
+   "response": "DiPrete said he pleaded guilty to spare his family and keep his son, a co-defendant, out of jail.",
+   "sources": [
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/news/2025/07/09/former-rhode-island-governor-edward-diprete-obituary"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snpugh",
+   "area": "trump1",
+   "title": "Baltimore Mayor Catherine Pugh (D) sentenced to 3 years in 'Healthy Holly' book fraud",
+   "grade": "g1",
+   "date": "2011–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "state": "MD",
+   "finding": "Pugh sold bulk orders of her self-published 'Healthy Holly' children's books to the University of Maryland Medical System, where she sat on the board, and to firms doing business with the city, collecting about $800,000, double-selling and never delivering many books. She resigned in May 2019, pleaded guilty to conspiracy and tax charges, and was sentenced in February 2020 to three years in prison.",
+   "response": "Pugh apologized to Baltimore residents at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Md.",
+     "url": "https://www.justice.gov/usao-md/pr/former-baltimore-mayor-catherine-pugh-sentenced-three-years-federal-prison-fraud"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/02/27/809929622/ex-baltimore-mayor-to-be-sentenced-for-healthy-holly-children-s-book-scheme"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sncaucus",
+   "area": "recent",
+   "title": "Wisconsin legislative caucus scandal: leaders of both parties charged; five lawmakers convicted",
+   "grade": "g1",
+   "date": "2001–2010",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "WI",
+   "finding": "A Wisconsin State Journal investigation found the partisan caucus offices of both chambers had state-paid staff doing campaign work. In 2002 Dane County prosecutors charged Senate Majority Leader Chuck Chvala (D), Assembly Speaker Scott Jensen (R) and others with felonies; Chvala pleaded guilty in 2005 and served jail time, and five lawmakers in all were convicted. Jensen's 2006 felony conviction was overturned on appeal and later resolved without a felony.",
+   "response": "Both leaders denied wrongdoing at first and called the caucus practices long-standing in both parties.",
+   "sources": [
+    {
+     "name": "Stateline (Pew)",
+     "url": "https://stateline.org/2002/10/18/wisconsin-corruption-charges-a-political-bombshell"
+    },
+    {
+     "name": "Badger Herald",
+     "url": "https://badgerherald.com/news/2005/03/28/legislators-to-go-to/"
+    },
+    {
+     "name": "WPR",
+     "url": "https://wpr.org/caucus-scandal-shedding-light-dark-chapter"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sngab",
+   "area": "recent",
+   "title": "Wisconsin creates nonpartisan Government Accountability Board after caucus scandal",
+   "grade": "lw",
+   "date": "2007–2015",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "WI",
+   "finding": "2007 Wisconsin Act 1, passed in a January 2007 special session with bipartisan support, merged the Elections Board and Ethics Board into a Government Accountability Board run by retired judges, with its own investigators. A Republican legislature dissolved it in 2015, replacing it with separate partisan-appointed Elections and Ethics Commissions after the board took part in a campaign-finance investigation of Gov. Scott Walker's allies.",
+   "response": "Republicans said the board had become partisan; Democrats and good-government groups called the dissolution retaliation.",
+   "sources": [
+    {
+     "name": "Wisconsin Legislature (2007 Act 1)",
+     "url": "https://docs.legis.wisconsin.gov/2007/related/acts/1.pdf"
+    },
+    {
+     "name": "Legislative Fiscal Bureau",
+     "url": "https://docs.legis.wisconsin.gov/misc/lfb/bill_summaries/2007_09/0002_sb_1_ab_1_creation_of_a_government_accountability_board_1_19_07.pdf"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snfof",
+   "area": "biden",
+   "title": "Minnesota 'Feeding Our Future' $250M child-nutrition fraud: leader Aimee Bock convicted",
+   "grade": "g1",
+   "date": "2020–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "state": "MN",
+   "finding": "Feeding Our Future, a nonprofit sponsor of federally funded child meal sites administered by the Minnesota Department of Education, fraudulently claimed and disbursed more than $240 million during the pandemic, with about $18 million in kickbacks. A federal jury convicted founder Aimee Bock in March 2025 of wire fraud and federal-programs bribery; she was sentenced in May 2026 to about 41.5 years. Prosecutors charged 78 people, with more than 60 convicted or pleading guilty.",
+   "response": "Bock told the court 'I failed the public.' State officials said the education department had tried to halt payments but was sued by the group; critics said state oversight was inadequate.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Minn.",
+     "url": "https://www.justice.gov/usao-mn/pr/federal-jury-finds-feeding-our-future-mastermind-and-co-defendant-guilty-250-million"
+    },
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/feeding-our-future-ringleader-sentenced-500-months"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2025/03/19/feeding-our-future-head-aimee-bock-convicted-on-all-fraud-charges"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snmandel",
+   "area": "watergate",
+   "title": "Maryland Gov. Marvin Mandel (D) convicted of mail fraud; vacated after McNally",
+   "grade": "g3",
+   "date": "1977–1988",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "state": "MD",
+   "finding": "Mandel and five co-defendants were convicted in 1977 of mail fraud and racketeering over secret benefits from friends who owned Marlboro Race Track while he pushed legislation raising its racing days. He served 19 months before President Reagan commuted his sentence in 1981. After the Supreme Court's 1987 McNally ruling that mail fraud did not cover 'honest services,' a federal judge vacated the conviction, affirmed by the Fourth Circuit in 1988.",
+   "response": "Mandel always maintained his innocence.",
+   "sources": [
+    {
+     "name": "Justia (672 F. Supp. 864)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/672/864/2091366/"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/law/law-magazines/marvin-mandel-trial-1977"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/colorful-former-maryland-gov-marvin-mandel-dies-95-n418596"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sndimora",
+   "area": "recent",
+   "title": "Cuyahoga County Commissioner Jimmy Dimora (D) gets 28 years in county corruption probe",
+   "grade": "g1",
+   "date": "2008–2022",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "OH",
+   "finding": "A federal probe of Cuyahoga County (Cleveland) government produced dozens of convictions. Commissioner and county Democratic chair Jimmy Dimora was convicted in 2012 of racketeering, bribery, Hobbs Act conspiracy and tax crimes for trading official favors for meals, trips, home work and cash, and sentenced to 28 years. County Auditor Frank Russo pleaded guilty, cooperated and received 14 years. In 2022 a judge threw out two counts and cut Dimora's sentence by five years.",
+   "response": "Dimora argued the gifts were friendship and not linked to official acts.",
+   "sources": [
+    {
+     "name": "FBI Cleveland",
+     "url": "https://www.fbi.gov/cleveland/press-releases/2012/former-cuyahoa-county-commissioner-sentenced-to-28-years-in-prison-for-racketeering-other-crimes"
+    },
+    {
+     "name": "Ideastream",
+     "url": "https://www.ideastream.org/news/government-politics/2022-06-08/federal-judge-cuts-5-years-from-jimmy-dimoras-prison-sentence-moving-release-date-to-2031"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sncurley",
+   "area": "newdeal",
+   "title": "Boston Mayor James Michael Curley (D) jailed for mail fraud while in office; Truman commutes and pardons",
+   "grade": "g1",
+   "date": "1947–1950",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "Curley, a four-time Boston mayor and former governor, was convicted in 1946–47 of mail fraud in a wartime scheme to obtain defense contracts through a sham firm and sentenced to 6 to 18 months. He served five months, keeping his mayoral office, before Truman commuted the sentence in November 1947; Truman granted a full pardon in 1950. Curley lost re-election in 1949.",
+   "response": "Curley maintained he was innocent; Truman's commutation drew heavy public mail now held at the Truman Library.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://britannica.com/print/article/146980"
+    },
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/education/trivia/pardon-list"
+    },
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/magazine/article/0,9171,934111,00.html"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snfumo",
+   "area": "recent",
+   "title": "Pennsylvania state Sen. Vince Fumo (D) convicted on all 137 counts",
+   "grade": "g1",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "A federal jury in March 2009 convicted Fumo, a powerful Philadelphia Democrat, of fraud, conspiracy, tax and obstruction counts for using Senate staff, a nonprofit and a maritime museum to serve his personal and political needs, defrauding them of more than $3.5 million, and destroying email evidence. He was sentenced to 55 months, later increased to 61 on resentencing.",
+   "response": "Fumo argued the staff work was customary and that he did not intend to defraud.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/2009/03/16/Fumo-convicted-on-all-137-counts/27301237257043/"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/guilty-former-state-senator-vince-fumo-convicted"
+    },
+    {
+     "name": "CBS Philadelphia",
+     "url": "https://www.cbsnews.com/philadelphia/news/ex-pa-state-senator-re-sentenced-to-61-months"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "sntaft",
+   "area": "recent",
+   "title": "Ohio Gov. Bob Taft (R) becomes first Ohio governor convicted of a crime (ethics misdemeanors)",
+   "grade": "g1",
+   "date": "2005–2006",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "As the Coingate scandal unfolded, Taft disclosed unreported golf outings, including with coin dealer Tom Noe. In August 2005 he pleaded no contest to four misdemeanor counts of failing to report gifts, was found guilty and fined $4,000. The Ohio Supreme Court later publicly reprimanded him, and four former aides pleaded no contest to similar charges.",
+   "response": "Taft apologized, said the omissions were not intentional, and refused to resign.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/no-contest-plea-for-ohio-gov"
+    },
+    {
+     "name": "Toledo Blade",
+     "url": "https://www.toledoblade.com/State/2005/08/19/Taft-declared-guilty.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna16369076"
+    }
+   ],
+   "level": "state"
+  }
+ ],
+ "links": []
+}

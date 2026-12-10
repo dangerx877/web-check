@@ -12809,6 +12809,815 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
+  },
+  {
+   "id": "zattbreak",
+   "area": "modern",
+   "level": "courts",
+   "title": "AT&T consent decree breaks up the Bell System",
+   "grade": "lw",
+   "date": "1974–1984",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The Justice Department's 1974 antitrust suit against AT&T ended in a January 1982 settlement, entered by Judge Harold Greene in August 1982 as the Modification of Final Judgment. AT&T kept long distance and Western Electric but divested its local Bell operating companies, which became seven regional holding companies on January 1, 1984; AT&T's book value fell about 70%. The case, pursued across the Ford, Carter and Reagan administrations, remains the largest structural antitrust breakup in U.S. history.",
+   "response": "AT&T agreed to the decree to end the litigation and enter computing markets barred by a 1956 decree.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/history/spotlight-judicial-history/breakup-ma-bell"
+    },
+    {
+     "name": "Wikipedia: Modification of Final Judgment",
+     "url": "https://en.wikipedia.org/wiki/Modification_of_Final_Judgment"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "zmsantitrust",
+   "area": "recent",
+   "level": "courts",
+   "title": "United States v. Microsoft: monopoly ruling upheld, breakup reversed",
+   "grade": "g2",
+   "date": "1998–2002",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "In June 2001 the en banc D.C. Circuit unanimously upheld the finding that Microsoft illegally maintained its Windows operating-system monopoly, but reversed the attempted-monopolization finding, remanded the tying claim, and vacated Judge Thomas Penfield Jackson's order splitting the company. In September 2001 the Bush Justice Department dropped its breakup demand and later settled for conduct remedies; some states continued and the settlement was largely upheld in 2004.",
+   "response": "Microsoft said it was innovating, not monopolizing; critics said the settlement was too weak.",
+   "sources": [
+    {
+     "name": "Justia: 253 F.3d 34",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F3/253/34/576095/"
+    },
+    {
+     "name": "Harvard Berkman (case archive)",
+     "url": "https://cyber.harvard.edu/msdoj/msft_ruling.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zgoogsearch",
+   "area": "biden",
+   "level": "courts",
+   "title": "Google ruled an illegal search monopolist (United States v. Google)",
+   "grade": "g2",
+   "date": "2020–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In August 2024 Judge Amit Mehta ruled that Google illegally maintained a monopoly in general search, largely through exclusive default-placement payments to Apple and others. The suit was filed by Trump's Justice Department in October 2020 and tried under Biden, making it a bipartisan case.",
+   "response": "Google said it would appeal, arguing people use Google because it is the best search engine.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zgoogremedy",
+   "area": "corp",
+   "level": "courts",
+   "title": "Google search remedies: no Chrome sale, exclusive deals barred",
+   "grade": "dt",
+   "date": "September 2, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Judge Mehta's September 2025 remedies ruling rejected the Justice Department's request that Google sell Chrome or Android, writing that Chrome divestiture was 'a poor fit for this case.' He barred exclusive distribution contracts for Search, Chrome, Assistant and Gemini and ordered some index and user-interaction data shared with qualified rivals for six years, but let Google keep paying for default placement.",
+   "response": "DOJ said the ruling 'recognizes the need for remedies'; critics called the remedies weak.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/09/02/google-antitrust-remedy-ruling-exclusive-search-distribution-deals-chrome/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "corp"
+  },
+  {
+   "id": "zgoogads",
+   "area": "corp",
+   "level": "courts",
+   "title": "Google ruled an illegal ad-tech monopolist",
+   "grade": "g2",
+   "date": "April 17, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Judge Leonie Brinkema (E.D. Va.) ruled that Google illegally monopolized publisher ad servers and ad exchanges and unlawfully tied them, but rejected the claim about advertiser-side tools and found its DoubleClick and Admeld acquisitions not themselves anticompetitive. The case was filed under Biden in 2023 and continued under Trump.",
+   "response": "Google: 'We won half of this case and we will appeal the other half.'",
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/antitrust/google-partially-loses-us-advertising-tech-antitrust-case"
+    },
+    {
+     "name": "Simpson Thacher",
+     "url": "https://www.stblaw.com/district-court-rules-google-is-a-monopolist-in-ad-tech/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "corp"
+  },
+  {
+   "id": "ztechlobby",
+   "area": "biden",
+   "level": "business",
+   "title": "Big Tech lobbying hits records; Meta tops $24 million in 2024",
+   "grade": "dt",
+   "date": "2022–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Federal lobbying disclosures show Meta spent a record about $24.4 million in 2024 (up 27%), Amazon about $17.6 million and Alphabet about $14.8 million; Issue One counted $61.5 million across major tech firms, and Axios tallied $85.6 million for the sector, up from $68 million in 2023. Spending focused on antitrust, child online safety, AI rules and later on blocking state AI laws.",
+   "response": "Companies describe lobbying as lawful participation in policymaking.",
+   "sources": [
+    {
+     "name": "Issue One",
+     "url": "https://issueone.org/articles/big-tech-spent-record-sums-on-lobbying-last-year/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/pro/tech-policy/2025/01/22/2024-tech-lobbying-in-review"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zinaugtech",
+   "area": "corp",
+   "level": "business",
+   "title": "Tech firms and CEOs give $1 million each to Trump's 2025 inauguration",
+   "grade": "g4",
+   "date": "December 2024–January 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After post-election Mar-a-Lago visits, Meta, Amazon, Google, Microsoft, Adobe, Uber and OpenAI CEO Sam Altman each gave about $1 million to Trump's inaugural fund, with Apple's Tim Cook reported to give personally; Amazon also streamed the event. Several donors faced pending antitrust cases or regulatory decisions. Inaugural gifts are legal; the conflict concern is access and timing.",
+   "response": "Companies said they routinely support inaugurations of both parties; Salesforce's Marc Benioff declined to give.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/13/nx-s1-5227874/trump-bezos-zuckerberg-amazon-facebook-open-ai-meta-inauguration-fund"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-01-09/microsoft-google-donate-1-million-to-trump-s-inaugural-fund"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-tech-ceos-meta-amazon-donate-millions-inauguration"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "corp"
+  },
+  {
+   "id": "zyatesmemo",
+   "area": "recent",
+   "level": "executive",
+   "title": "DOJ orders federal private-prison phase-out; Sessions reverses it",
+   "grade": "ac",
+   "date": "August 2016–February 2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Deputy Attorney General Sally Yates's August 18, 2016 memo told the Bureau of Prisons to decline or substantially reduce private-prison contracts as they expired, citing safety, cost and a falling inmate population (220,000 in 2013 to 195,000). It did not cover ICE detention. Attorney General Jeff Sessions rescinded it on February 21, 2017, saying it impaired the Bureau's future needs; private-prison stocks rose.",
+   "response": "Sessions said the memo 'changed long-standing policy' and impaired the Bureau of Prisons.",
+   "sources": [
+    {
+     "name": "Bureau of Prisons",
+     "url": "https://www.bop.gov/news/20170224_doj_memo.jsp"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/02/23/516916688/private-prisons-back-in-mix-for-federal-inmates-as-sessions-rescinds-order"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zeo14006",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden order ends DOJ private-prison contracts but spares ICE detention",
+   "grade": "ac",
+   "date": "January 26, 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Executive Order 14006 directed the Attorney General not to renew Justice Department contracts with privately operated criminal detention facilities, affecting the Bureau of Prisons and later Marshals Service contracts as they expired. It did not cover ICE, part of DHS, so most private immigration detention continued; PolitiFact rated Biden's broader campaign promise a 'Compromise.' Trump rescinded the order in January 2025.",
+   "response": "White House adviser Susan Rice said the order was 'silent on what may or may not transpire with ICE facilities.'",
+   "sources": [
+    {
+     "name": "American Presidency Project",
+     "url": "https://www.presidency.ucsb.edu/documents/executive-order-14006-reforming-our-incarceration-system-eliminate-the-use-privately"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/breaking-down-bidens-order-eliminate-doj-private-prison-contracts"
+    },
+    {
+     "name": "Brennan Center (reversal)",
+     "url": "https://brennancenter.org/our-work/analysis-opinion/trump-reverses-biden-order-eliminated-doj-contracts-private-prisons"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zdelaney",
+   "area": "ice",
+   "level": "business",
+   "title": "GEO Group wins $1 billion, 15-year ICE contract for Delaney Hall",
+   "grade": "dt",
+   "date": "February 26, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "ICE awarded GEO Group a 15-year contract to run its company-owned 1,000-bed Delaney Hall in Newark, New Jersey, valued by GEO at about $1 billion, the first detention expansion of Trump's second term. GEO had sued New Jersey over a state law barring ICE detention contracts. GEO's chairman told investors he expected more bids after Congress passed reconciliation funding.",
+   "response": "GEO said the facility would provide high-quality support services to ICE.",
+   "sources": [
+    {
+     "name": "GEO Group (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20250226902647/en/The-GEO-Group-Awarded-15-Year-Contract-by-U.S.-Immigration-and-Customs-Enforcement-for-Company-Owned-1000-Bed-Delaney-Hall-Facility-in-New-Jersey"
+    },
+    {
+     "name": "States Newsroom",
+     "url": "https://dailymontanan.com/2025/02/27/repub/ice-awards-1b-contract-to-private-prison-firm-for-major-immigrant-detention-center/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "ice"
+  },
+  {
+   "id": "zobbbadet",
+   "area": "ice",
+   "level": "congress",
+   "title": "2025 budget law gives ICE $45 billion for detention; private jailers gain",
+   "grade": "dt",
+   "date": "July 4, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The One Big Beautiful Bill Act provided about $45 billion for ICE detention within roughly $170 billion for immigration enforcement, aimed at expanding capacity from about 56,000 to over 100,000 beds. CoreCivic and GEO Group, which with executives and subsidiaries gave nearly $2.8 million to Trump's 2024 campaign efforts and inaugural fund per CREW, had already won nine new or expanded contracts; their stocks rose 56% and 73% after the election.",
+   "response": "Supporters said capacity was needed for deportations; the companies cite lawful bipartisan giving.",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://brennancenter.org/our-work/analysis-opinion/budget-bill-massively-increases-funding-immigration-detention"
+    },
+    {
+     "name": "CREW",
+     "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/trumps-budget-bill-benefits-private-immigration-detention-companies-that-donated-to-trump/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "ice"
+  },
+  {
+   "id": "zfarmconc",
+   "area": "biden",
+   "level": "congress",
+   "title": "Farm subsidies concentrate: top 10% get about 79% of payments",
+   "grade": "dt",
+   "date": "1995–2021",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "Environmental Working Group's analysis of USDA data found the top 10% of farm-subsidy recipients collected more than 79% of payments from 1995 to 2021 and the top 1% about 27%; in ARC/PLC commodity programs (2014–2019) the bottom 80% got 23%. Crop-insurance subsidies cannot be disclosed by recipient under federal law. EWG is an advocacy group; the concentration tracks acreage-based payment formulas written by Congress.",
+   "response": "Farm groups say payments follow production and large farms carry most of the risk.",
+   "sources": [
+    {
+     "name": "EWG",
+     "url": "https://www.ewg.org/research/under-trump-farm-subsidies-soared-and-rich-got-richer"
+    },
+    {
+     "name": "Missouri Independent",
+     "url": "https://missouriindependent.com/2023/02/01/billions-in-federal-farm-payments-flow-to-a-select-group-of-producers-report-shows/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zmfp",
+   "area": "trump1",
+   "level": "executive",
+   "title": "$23 billion trade-war farm bailout (Market Facilitation Program)",
+   "grade": "g4",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "USDA paid $23 billion in 2018–2019 Market Facilitation Program payments to offset Chinese retaliation against Trump's tariffs, using Commodity Credit Corporation authority without new appropriation. GAO found an 'inappropriately high' baseline, unequal rates, overpayment to corn (about $3 billion above estimated trade damage), weak spot checks, and $163 million to recipients with income over $900,000; the South got the highest per-acre rates.",
+   "response": "USDA's Farm Service Agency agreed with GAO's recommendations, citing pandemic workload.",
+   "sources": [
+    {
+     "name": "GAO-22-104259",
+     "url": "https://www.gao.gov/products/GAO-22-104259"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/trump-s-trade-war-payments-farmers-needed-more-oversight-watchdog-n1288570"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "zfarm2025",
+   "area": "corp",
+   "level": "executive",
+   "title": "$12 billion 'bridge' payments to farmers hurt by 2025 tariffs",
+   "grade": "dt",
+   "date": "December 8, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "USDA announced $12 billion in one-time payments, up to $11 billion through a Farmer Bridge Assistance program for row crops, after China halted U.S. soybean purchases in May 2025 in retaliation for tariffs (China bought about $12.6 billion of $25.8 billion in U.S. soybean exports in 2024). Like 2018–19, the money came through Commodity Credit Corporation authority.",
+   "response": "The White House called it a bridge until its economic policies take effect; Sen. Klobuchar said it 'may fall short.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/08/nx-s1-5637476/trump-administration-announcing-12-billion-in-one-time-payments-to-farmers"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/white-house-12-billion-aid-package-farmers"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "corp"
+  },
+  {
+   "id": "zbpplea",
+   "area": "recent",
+   "level": "business",
+   "title": "BP pleads guilty to 11 manslaughter counts, pays record $4 billion",
+   "grade": "g1",
+   "date": "November 2012–January 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "BP Exploration and Production pleaded guilty to 14 counts over the April 2010 Deepwater Horizon blowout that killed 11 workers: 11 felony manslaughter counts, obstruction of Congress (a senior executive understated the flow rate), and Clean Water and Migratory Bird Treaty Act violations. Judge Sarah Vance accepted the plea in January 2013, imposing a then-record $4 billion criminal penalty and an ethics monitor.",
+   "response": "BP said it accepted responsibility and had moved to improve safety.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/bp-exploration-and-production-inc-pleads-guilty-sentencedto-pay-record-4-billion-crimes"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/01/29/170572924/judge-approves-bps-manslaughter-plea-in-2010-gulf-oil-spill"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zbpcivil",
+   "area": "recent",
+   "level": "business",
+   "title": "BP's $20.8 billion civil settlement with U.S. and five Gulf states",
+   "grade": "g2",
+   "date": "2015–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "After a federal court found BP grossly negligent, the U.S. and five Gulf states settled civil claims for about $20.8 billion, including a $5.5 billion Clean Water Act penalty (the largest in environmental law), $8.1 billion in natural-resource damages and $4.9 billion to the states. Most of the penalty went to Gulf restoration under the 2012 RESTORE Act.",
+   "response": "BP said the added $2.1 billion over its earlier estimate 'does not reflect a new settlement or any new money.'",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/us-and-five-gulf-states-reach-historic-settlement-bp-resolve-civil-lawsuit-over-deepwater"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/u-s-five-states-announce-settlement-bp-gulf-oil-spill"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zblankenship",
+   "area": "recent",
+   "level": "business",
+   "title": "Massey CEO Don Blankenship convicted of mine-safety conspiracy",
+   "grade": "g1",
+   "date": "2015–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "On December 3, 2015 a federal jury convicted former Massey Energy CEO Don Blankenship of a misdemeanor conspiracy to willfully violate mine safety standards at Upper Big Branch, where a 2010 explosion killed 29 miners; he was acquitted of felony securities-fraud and false-statement counts. In April 2016 he received the maximum one year in prison and a $250,000 fine. Blankenship, a major political donor, later ran unsuccessfully for U.S. Senate in 2018.",
+   "response": "Blankenship maintained his innocence and called himself a political prisoner; families said the sentence was too light.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/former-massey-energy-ceo-sentenced-year-federal-prison"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/04/06/473256648/former-coal-executive-don-blankenship-sentenced-to-1-year-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zubb",
+   "area": "recent",
+   "level": "business",
+   "title": "Upper Big Branch: MSHA finds 369 violations; Alpha pays $209 million",
+   "grade": "g2",
+   "date": "April 2010–December 2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "The April 5, 2010 coal-dust explosion at Massey's Upper Big Branch mine in West Virginia killed 29 miners, the deadliest U.S. mine disaster in 40 years. MSHA's December 2011 final report cited 369 violations, 12 contributing to the blast. Alpha Natural Resources, which bought Massey, signed a non-prosecution agreement worth $209 million in restitution, safety investment, a research trust and penalties; individual managers remained subject to prosecution.",
+   "response": "Massey had argued a natural-gas inundation caused the blast; Alpha accepted the agreement.",
+   "sources": [
+    {
+     "name": "DOJ (2011)",
+     "url": "https://www.justice.gov/opa/pr/2011/December/11-ag-1577.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/12/06/143191383/coal-company-reportedly-set-to-pay-200-million-in-w-va-disaster"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zhca",
+   "area": "modern",
+   "level": "business",
+   "title": "Columbia/HCA pleads guilty, pays record $1.7 billion in Medicare fraud",
+   "grade": "g1",
+   "date": "1997–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "A federal investigation made public in 1997 found Columbia/HCA overbilled Medicare and other programs through upcoded diagnoses, inflated cost reports and kickbacks to doctors. Its subsidiaries pleaded guilty to 14 felonies; settlements in 2000 ($840 million) and 2002–2003 ($881 million plus) totaled about $1.7 billion, then the largest health-care fraud recovery, much of it driven by False Claims Act whistleblowers.",
+   "response": "HCA said the problems were resolved and adopted a corporate integrity agreement.",
+   "sources": [
+    {
+     "name": "DOJ (2003)",
+     "url": "https://www.justice.gov/archive/opa/pr/2003/June/03_civ_386.htm"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/health-shots/2010/11/03/131044677/florida-governor-rick-scott-columbia-hca-fraud-justice-department"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "zrickscott",
+   "area": "modern",
+   "level": "business",
+   "title": "Columbia/HCA CEO Rick Scott ousted, never charged; later governor and senator",
+   "grade": "nf",
+   "date": "1997–2018",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Rick Scott resigned as Columbia/HCA chief executive on July 25, 1997, four months after the fraud investigation became public, under board pressure. He was never charged. He later won election as Florida governor (2010, 2014) and U.S. senator (2018); PolitiFact rated 'Mostly True' the claim that he oversaw the largest Medicare fraud in history.",
+   "response": "Scott said he took responsibility as CEO, that some problems predated his company, and later said he was 'persecuted.'",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/florida/statements/2014/mar/03/florida-democratic-party/rick-scott-rick-scott-oversaw-largest-medicare-fra/"
+    },
+    {
+     "name": "Wikipedia: Rick Scott",
+     "url": "https://en.wikipedia.org/wiki/Rick_Scott"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "zandersen",
+   "area": "recent",
+   "level": "courts",
+   "title": "Arthur Andersen's Enron obstruction conviction overturned",
+   "grade": "g3",
+   "date": "2002–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Enron's auditor Arthur Andersen was convicted in 2002 of obstruction of justice for shredding Enron documents under its retention policy, which effectively put the firm out of business. On May 31, 2005 the Supreme Court unanimously reversed (Arthur Andersen LLP v. United States), holding the jury instructions failed to require 'consciousness of wrongdoing.' The government did not retry the defunct firm.",
+   "response": "Andersen said it had followed its document policy and was destroyed before being vindicated.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2005/05/31/4673930/supreme-court-throws-out-arthur-andersen-conviction"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2005/05/decision-in-arthur-andersen-v-united-states"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "zmilligan",
+   "area": "biden",
+   "level": "courts",
+   "title": "Allen v. Milligan upholds Voting Rights Act Section 2 in Alabama",
+   "grade": "lw",
+   "date": "June 8, 2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In a 5–4 opinion by Chief Justice Roberts, joined by Justice Kavanaugh and the three liberal justices, the Supreme Court held Alabama's congressional map likely violated Section 2 of the Voting Rights Act and ordered a second district where Black voters (27% of the state) could elect a candidate of choice. It reaffirmed the 1986 Thornburg v. Gingles test and rejected Alabama's 'race-neutral benchmark.'",
+   "response": "Alabama argued Section 2 should not require race-based districting; Justice Thomas dissented on that ground.",
+   "sources": [
+    {
+     "name": "Supreme Court opinion",
+     "url": "https://www.supremecourt.gov/opinions/22pdf/599us1r33_08m1.pdf"
+    },
+    {
+     "name": "CRS Legal Sidebar",
+     "url": "https://www.everycrsreport.com/reports/LSB11002.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zalabama25",
+   "area": "biden",
+   "level": "state",
+   "state": "AL",
+   "title": "Alabama defies Milligan; court finds intentional discrimination",
+   "grade": "g2",
+   "date": "July 2023–May 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After Milligan, Alabama's Republican legislature passed a July 2023 map that again kept a single majority-Black district, raising the Black share in a second district only partly. A three-judge court rejected it and imposed a court-drawn map for 2024, under which Democrat Shomari Figures won the new 2nd District. In May 2025 the court ruled the 2023 map violated the Voting Rights Act and the Fourteenth Amendment as intentionally discriminatory.",
+   "response": "Alabama said it complied with traditional districting principles and appealed.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Alabama",
+     "url": "https://encyclopediaofalabama.org/article/allen-v-milligan/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zcallais",
+   "area": "courts",
+   "level": "courts",
+   "title": "Louisiana v. Callais narrows Voting Rights Act Section 2",
+   "grade": "lw",
+   "date": "April 29, 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "In a 6–3 ruling the Supreme Court struck down Louisiana's second majority-Black congressional district, holding that Section 2 did not require it and so could not justify the use of race, and set a new, more demanding framework for vote-dilution claims without formally striking Section 2. It was the third major narrowing of the Voting Rights Act under Chief Justice Roberts, after Shelby County (2013) and Brnovich (2021).",
+   "response": "Justice Kagan's dissent called it the 'now-completed demolition of the Voting Rights Act'; the majority said it was 'updating our interpretation.'",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-supreme-courts-callais-decision-sets-new-framework-for-racial-gerrymandering"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/justices-leave-little-of-voting-rights-act-left-after-new-ruling"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "courts"
+  },
+  {
+   "id": "ztxredist",
+   "area": "courts",
+   "level": "state",
+   "state": "TX",
+   "title": "Texas redraws House map mid-decade at Trump's urging",
+   "grade": "g4",
+   "date": "July–August 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "At President Trump's push to protect the narrow House majority, Texas Republicans redrew congressional lines in a summer 2025 special session to net up to five GOP seats, an unusual mid-decade redistricting. House Democrats left the state for about two weeks to deny a quorum; the map passed after they returned. Missouri, North Carolina and Ohio followed with Republican-favoring maps.",
+   "response": "Texas leaders said partisan line-drawing is lawful after Rucho; Democrats called it a power grab.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-texas-map-republicans"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2025/11/21/texas-redistricting-supreme-court-temporary-stay/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "courts"
+  },
+  {
+   "id": "ztxcourt",
+   "area": "courts",
+   "level": "courts",
+   "title": "Court finds Texas map racially gerrymandered; Supreme Court lets it stand for 2026",
+   "grade": "g4",
+   "date": "November–December 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "A three-judge federal panel led by Trump-appointed Judge Jeffrey Brown blocked the 2025 map, finding 'substantial evidence' Texas racially gerrymandered it, and ordered the 2021 map used. Justice Alito stayed the order in November and on December 4, 2025 the Supreme Court, over dissent, let Texas use the new map, faulting the panel for not presuming legislative good faith and for acting too close to the election.",
+   "response": "Texas said the map was drawn for partisan, not racial, reasons; dissenters said the trial court's findings deserved deference.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2025/12/supreme-court-allows-texas-to-use-redistricting-map-challenged-as-racially-discriminatory/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-texas-use-new-congressional-district-map-drawn-fa-rcna244696"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "courts"
+  },
+  {
+   "id": "zprop50",
+   "area": "courts",
+   "level": "state",
+   "state": "CA",
+   "title": "California voters pass Prop 50 to counter Texas map",
+   "grade": "dt",
+   "date": "November 4, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Backed by Gov. Gavin Newsom and Democrats, Proposition 50 temporarily replaced California's independent-commission congressional map with a legislature-drawn one designed to net Democrats up to five seats, offsetting Texas; the commission resumes after the 2030 election. Voters approved it in a November 2025 special election.",
+   "response": "Opponents led by Charles Munger Jr., who funded the commission's creation, called it gerrymandering that dismantles fair-election safeguards.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/04/nx-s1-5587742/election-results-california-proposition-50-redistricting"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/california-approves-new-democratic-backed-congressional-map"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "courts"
+  },
+  {
+   "id": "zfairshake",
+   "area": "biden",
+   "level": "business",
+   "title": "Crypto's Fairshake super PAC network raises about $170 million for 2024",
+   "grade": "dt",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Fairshake and affiliates Defend American Jobs and Protect Progress raised at least $169 million for 2024, mostly from Coinbase, Ripple and Andreessen Horowitz; Coinbase and Ripple alone accounted for nearly half of all corporate money in the 2024 election per Punchbowl. FEC data show the main committee spent about $177 million including transfers. It backed candidates of both parties and opposed industry critics.",
+   "response": "Fairshake says it supports pro-innovation candidates regardless of party.",
+   "sources": [
+    {
+     "name": "ProPublica Itemizer (FEC)",
+     "url": "https://projects.propublica.org/itemizer/committee/C00835959/2024"
+    },
+    {
+     "name": "Punchbowl News",
+     "url": "https://punchbowl.news/article/vault/crypto-campaign-finance-2024"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zfairbrown",
+   "area": "biden",
+   "level": "business",
+   "title": "Crypto PACs spend $40 million to defeat Sen. Sherrod Brown, $10 million against Katie Porter",
+   "grade": "dt",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Fairshake affiliate Defend American Jobs spent about $40 million backing Republican Bernie Moreno, who defeated Senate Banking Committee Chair Sherrod Brown (D-Ohio), a crypto-regulation proponent. Fairshake spent about $10 million against Rep. Katie Porter in California's Senate primary, which she lost. The races signaled to lawmakers in both parties the cost of opposing the industry.",
+   "response": "Fairshake said voters rejected anti-crypto candidates; Brown's allies cited outside money.",
+   "sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/08/22/2025/did-crypto-get-unlikely-help-becoming-a-campaign-kingmaker"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://coindesk.com/policy/2024/02/13/crypto-political-group-fairshake-targets-california-democrat-sen-katie-porter/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "zfair26",
+   "area": "crypto",
+   "level": "business",
+   "title": "Fairshake builds $193 million war chest for 2026 midterms",
+   "grade": "dt",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the 2024 election Fairshake reported $141 million on hand in July 2025 and more than $193 million by January 2026, including $25 million from Coinbase, $25 million from Ripple and $24 million from a16z in 2025. Since the 2024 election Congress passed a major stablecoin law, and federal crypto enforcement retreated under Trump.",
+   "response": "Fairshake says it will back pro-crypto candidates of both parties.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/01/28/crypto-coinbase-fairshake-pac"
+    },
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2025-07-15-crypto-focused-pac-fairshake-amasses-141-million-war-chest-ahead-of-2026-elections-362685"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "crypto"
+  },
+  {
+   "id": "zhatchosc",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Special Counsel finds 13 senior Trump officials violated the Hatch Act",
+   "grade": "g2",
+   "date": "2020–2021",
+   "year": 2021,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The Office of Special Counsel's November 2021 report found at least 13 senior Trump officials, including Secretary of State Mike Pompeo (who recorded an RNC speech on official travel in Jerusalem) and acting DHS Secretary Chad Wolf, violated the Hatch Act in 2020, describing 'a taxpayer-funded campaign apparatus.' It found no violation in hosting the convention at the White House and said its tools were 'inadequate to deter' senior officials, since only the president can discipline them.",
+   "response": "Pompeo's office said he spoke in a personal capacity; the administration had dismissed Hatch Act findings as partisan.",
+   "sources": [
+    {
+     "name": "OSC",
+     "url": "https://www.osc.gov/news/2021-11-09/osc-issues-hatch-act-report-documenting-violations-by-13-senior-trump-administration-officials-including-at-the-2020-republican-national-convention/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/watchdog-mike-pompeo-changed-state-department-rules-violated-hatch-act-n1283615"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
   }
  ],
  "links": [
@@ -16724,6 +17533,349 @@
    "to": "stakes",
    "type": "timing_or_shared_actors",
    "why": "The AIG and TARP equity stakes are the main precedents for federal ownership of private firms."
+  },
+  {
+   "id": "L560",
+   "from": "zattbreak",
+   "to": "zmsantitrust",
+   "type": "documented_sequence",
+   "why": "The AT&T breakup was the structural precedent DOJ invoked when Judge Jackson ordered Microsoft split, a remedy the D.C. Circuit vacated."
+  },
+  {
+   "id": "L561",
+   "from": "zmsantitrust",
+   "to": "zgoogsearch",
+   "type": "documented_sequence",
+   "why": "Judge Mehta relied heavily on the D.C. Circuit's Microsoft monopoly-maintenance framework to find Google liable."
+  },
+  {
+   "id": "L562",
+   "from": "zgoogsearch",
+   "to": "zgoogremedy",
+   "type": "documented_sequence",
+   "why": "The 2024 liability ruling led to the 2025 remedies decision."
+  },
+  {
+   "id": "L563",
+   "from": "zmsantitrust",
+   "to": "zgoogremedy",
+   "type": "documented_sequence",
+   "why": "As in Microsoft after 2001, the court chose conduct remedies over a breakup."
+  },
+  {
+   "id": "L564",
+   "from": "bsherman",
+   "to": "zattbreak",
+   "type": "documented_sequence",
+   "why": "The AT&T case was brought under Section 2 of the Sherman Act."
+  },
+  {
+   "id": "L565",
+   "from": "zinaugtech",
+   "to": "zgoogremedy",
+   "type": "timing_or_shared_actors",
+   "why": "Google gave $1 million to the inaugural fund while its search and ad-tech remedies were pending before courts and the new DOJ."
+  },
+  {
+   "id": "L566",
+   "from": "zinaugtech",
+   "to": "settle",
+   "type": "timing_or_shared_actors",
+   "why": "Several of the same companies (Meta, X) later paid settlements to Trump while seeking favor."
+  },
+  {
+   "id": "L567",
+   "from": "zinaugtech",
+   "to": "apple",
+   "type": "timing_or_shared_actors",
+   "why": "Apple's CEO gave to the inauguration and Apple later won tariff exemptions alongside gifts to Trump."
+  },
+  {
+   "id": "L568",
+   "from": "ztechlobby",
+   "to": "zinaugtech",
+   "type": "timing_or_shared_actors",
+   "why": "Record lobbying and inaugural gifts were parallel channels of tech influence in Washington."
+  },
+  {
+   "id": "L569",
+   "from": "zinaugtech",
+   "to": "ballroom",
+   "type": "timing_or_shared_actors",
+   "why": "Many of the same tech firms later funded Trump's White House ballroom."
+  },
+  {
+   "id": "L570",
+   "from": "zyatesmemo",
+   "to": "cprisons",
+   "type": "documented_sequence",
+   "why": "Sessions's rescission of the Yates memo reopened federal prison contracts to the companies that donated to Trump."
+  },
+  {
+   "id": "L571",
+   "from": "zyatesmemo",
+   "to": "zeo14006",
+   "type": "documented_sequence",
+   "why": "Biden's order revived the Yates phase-out policy for DOJ contracts."
+  },
+  {
+   "id": "L572",
+   "from": "zeo14006",
+   "to": "contractors",
+   "type": "documented_sequence",
+   "why": "By excluding ICE, the order left the immigration-detention business that expanded in 2025 intact."
+  },
+  {
+   "id": "L573",
+   "from": "cprisons",
+   "to": "zdelaney",
+   "type": "timing_or_shared_actors",
+   "why": "GEO, a Trump donor, won the first large ICE detention contract of the second term."
+  },
+  {
+   "id": "L574",
+   "from": "zdelaney",
+   "to": "zobbbadet",
+   "type": "documented_sequence",
+   "why": "GEO told investors it expected more contracts once reconciliation funding passed, which it did."
+  },
+  {
+   "id": "L575",
+   "from": "zobbbadet",
+   "to": "contractors",
+   "type": "proven_money_flow",
+   "why": "The $45 billion detention appropriation flows through ICE contracts to CoreCivic and GEO."
+  },
+  {
+   "id": "L576",
+   "from": "zobbbadet",
+   "to": "deaths",
+   "type": "timing_or_shared_actors",
+   "why": "Detention population expanded rapidly as ICE custody deaths reached a record."
+  },
+  {
+   "id": "L577",
+   "from": "psteel232",
+   "to": "zmfp",
+   "type": "documented_sequence",
+   "why": "Retaliation against Trump's 2018 tariffs prompted the $23 billion farm payments."
+  },
+  {
+   "id": "L578",
+   "from": "zmfp",
+   "to": "zfarmconc",
+   "type": "documented_sequence",
+   "why": "GAO and EWG found MFP payments skewed toward large farms and the South, deepening subsidy concentration."
+  },
+  {
+   "id": "L579",
+   "from": "zmfp",
+   "to": "zfarm2025",
+   "type": "documented_sequence",
+   "why": "The 2018–19 bailout was the template for the 2025 bridge payments using the same CCC authority."
+  },
+  {
+   "id": "L580",
+   "from": "tariffs",
+   "to": "zfarm2025",
+   "type": "documented_sequence",
+   "why": "China's retaliation against 2025 tariffs halted soybean purchases, prompting the bailout."
+  },
+  {
+   "id": "L581",
+   "from": "zbpplea",
+   "to": "zbpcivil",
+   "type": "documented_sequence",
+   "why": "The criminal plea was followed by the civil Clean Water Act settlement."
+  },
+  {
+   "id": "L582",
+   "from": "zubb",
+   "to": "zblankenship",
+   "type": "documented_sequence",
+   "why": "The disaster investigation led to the CEO's indictment and conviction."
+  },
+  {
+   "id": "L583",
+   "from": "zhca",
+   "to": "zrickscott",
+   "type": "documented_sequence",
+   "why": "The fraud investigation forced Scott's resignation as CEO."
+  },
+  {
+   "id": "L584",
+   "from": "bfca1986",
+   "to": "zhca",
+   "type": "documented_sequence",
+   "why": "Whistleblower suits under the revived False Claims Act drove much of the HCA recovery."
+  },
+  {
+   "id": "L585",
+   "from": "cenron",
+   "to": "zandersen",
+   "type": "documented_sequence",
+   "why": "Andersen's prosecution grew out of the Enron collapse."
+  },
+  {
+   "id": "L586",
+   "from": "zandersen",
+   "to": "cskilling",
+   "type": "timing_or_shared_actors",
+   "why": "Both Enron-era convictions were narrowed by the Supreme Court, showing limits of white-collar statutes."
+  },
+  {
+   "id": "L587",
+   "from": "g15th",
+   "to": "zmilligan",
+   "type": "documented_sequence",
+   "why": "The Voting Rights Act enforces the 15th Amendment's ban on racial voting discrimination."
+  },
+  {
+   "id": "L588",
+   "from": "fshelby",
+   "to": "zmilligan",
+   "type": "documented_sequence",
+   "why": "After Shelby County ended preclearance, Section 2 suits like Milligan became the main federal check on discriminatory maps."
+  },
+  {
+   "id": "L589",
+   "from": "zmilligan",
+   "to": "zalabama25",
+   "type": "documented_sequence",
+   "why": "Alabama's response to Milligan led to the 2025 intentional-discrimination ruling."
+  },
+  {
+   "id": "L590",
+   "from": "zmilligan",
+   "to": "zcallais",
+   "type": "documented_sequence",
+   "why": "Callais reworked the Section 2 framework Milligan had reaffirmed three years earlier."
+  },
+  {
+   "id": "L591",
+   "from": "fshelby",
+   "to": "zcallais",
+   "type": "documented_sequence",
+   "why": "Callais continued the Roberts Court's narrowing of the Voting Rights Act begun in Shelby County."
+  },
+  {
+   "id": "L592",
+   "from": "frucho",
+   "to": "ztxredist",
+   "type": "documented_sequence",
+   "why": "Rucho closed federal courts to partisan-gerrymandering claims, leaving Texas's openly partisan redraw challengeable only on racial grounds."
+  },
+  {
+   "id": "L593",
+   "from": "ztxredist",
+   "to": "ztxcourt",
+   "type": "documented_sequence",
+   "why": "The 2025 map prompted the racial-gerrymandering suit and the Supreme Court stay."
+  },
+  {
+   "id": "L594",
+   "from": "ztxredist",
+   "to": "zprop50",
+   "type": "documented_sequence",
+   "why": "California Democrats drafted Prop 50 explicitly to offset Texas's five-seat redraw."
+  },
+  {
+   "id": "L595",
+   "from": "zcallais",
+   "to": "ztxcourt",
+   "type": "timing_or_shared_actors",
+   "why": "Callais and the Texas stay together loosened limits on race-conscious and partisan maps before 2026."
+  },
+  {
+   "id": "L596",
+   "from": "ztxcourt",
+   "to": "elections",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Trump-era efforts to shape the 2026 midterm rules."
+  },
+  {
+   "id": "L597",
+   "from": "cspeechnow",
+   "to": "zfairshake",
+   "type": "documented_sequence",
+   "why": "SpeechNow allowed unlimited contributions to super PACs like Fairshake."
+  },
+  {
+   "id": "L598",
+   "from": "ccitizensu",
+   "to": "zfairshake",
+   "type": "documented_sequence",
+   "why": "Citizens United let corporations such as Coinbase and Ripple fund independent spending directly."
+  },
+  {
+   "id": "L599",
+   "from": "zfairshake",
+   "to": "zfairbrown",
+   "type": "proven_money_flow",
+   "why": "Fairshake network money funded the Ohio and California campaigns."
+  },
+  {
+   "id": "L600",
+   "from": "zfairshake",
+   "to": "fsuperpac24",
+   "type": "timing_or_shared_actors",
+   "why": "Fairshake ranked among the largest 2024 super PACs."
+  },
+  {
+   "id": "L601",
+   "from": "zfairshake",
+   "to": "zfair26",
+   "type": "documented_sequence",
+   "why": "The 2024 results set up a larger 2026 war chest."
+  },
+  {
+   "id": "L602",
+   "from": "zfair26",
+   "to": "wlf",
+   "type": "timing_or_shared_actors",
+   "why": "Crypto money expanded while the president's family built its own crypto business."
+  },
+  {
+   "id": "L603",
+   "from": "zfairshake",
+   "to": "czpardon",
+   "type": "timing_or_shared_actors",
+   "why": "The industry's political rise preceded pardons and enforcement retreat benefiting crypto figures."
+  },
+  {
+   "id": "L604",
+   "from": "zfair26",
+   "to": "sun",
+   "type": "timing_or_shared_actors",
+   "why": "Crypto enforcement cases, including Justin Sun's, were dropped as the industry's political spending grew."
+  },
+  {
+   "id": "L605",
+   "from": "nhatch",
+   "to": "zhatchosc",
+   "type": "documented_sequence",
+   "why": "The 2021 OSC findings applied the 1939 Hatch Act."
+  },
+  {
+   "id": "L606",
+   "from": "zhatchosc",
+   "to": "igs",
+   "type": "timing_or_shared_actors",
+   "why": "Weak enforcement of internal watchdog findings preceded the 2025 firing of inspectors general."
+  },
+  {
+   "id": "L607",
+   "from": "cmccutcheon",
+   "to": "zfairshake",
+   "type": "timing_or_shared_actors",
+   "why": "McCutcheon and SpeechNow together removed aggregate and super PAC contribution caps that shape 2024 crypto giving."
+  },
+  {
+   "id": "L608",
+   "from": "zblankenship",
+   "to": "cskilling",
+   "type": "timing_or_shared_actors",
+   "why": "Like the Enron cases, the Massey prosecution showed how rarely top executives face felony convictions for corporate harm."
   }
  ],
  "threads": [
