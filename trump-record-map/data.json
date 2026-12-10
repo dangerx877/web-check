@@ -18759,6 +18759,733 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern"
+  },
+  {
+   "id": "epmarra",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Judge Marra rules 2008 Epstein non-prosecution agreement violated Crime Victims' Rights Act",
+   "grade": "g2",
+   "date": "2019-02-21; remedies order 2019-09-16",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "U.S. District Judge Kenneth Marra (S.D. Fla.) ruled in a 33-page decision that federal prosecutors in Miami, then led by U.S. Attorney Alex Acosta, violated the Crime Victims' Rights Act by concealing the 2007-08 non-prosecution agreement from victims and sending them misleading letters. He did not void the agreement and said he was not ruling the decision not to prosecute was improper. In September 2019 he ruled the act allowed no damages and declined sanctions, finding the government acted in good faith in the litigation.",
+   "response": "The Justice Department argued it had no duty to confer before charges were filed; after Epstein's death it asked that the case be closed as moot.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/judge-rules-sex-abuse-victim-rights-were-violated-in-case-prosecuted-by-trump-official"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/judge-prosecutors-broke-law-deal-sex-offender-jeffrey-epstein-n974181"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2019/09/16/jeffrey-epsteins-victims-will-not-get-damages-from-federal-government.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epoigmcc",
+   "area": "biden",
+   "level": "executive",
+   "title": "DOJ Inspector General: MCC New York staff failures and falsified records preceded Epstein's 2019 suicide",
+   "grade": "g2",
+   "date": "2019-08-10 death; report 2023-06-27",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Epstein died in federal custody at the Metropolitan Correctional Center on Aug. 10, 2019, while awaiting trial; the New York City medical examiner ruled the death a suicide by hanging. Inspector General Michael Horowitz found Bureau of Prisons staff left him without a cellmate, failed to conduct required counts and rounds, falsified records, and relied on a largely broken camera system amid chronic understaffing. Horowitz said investigators found no evidence contradicting the FBI's determination that there was no criminality in how Epstein died.",
+   "response": "The Bureau of Prisons accepted the IG's recommendations. Some of Epstein's lawyers and family disputed the suicide ruling, but the medical examiner, FBI and IG findings stand.",
+   "sources": [
+    {
+     "name": "DOJ OIG report 23-085",
+     "url": "https://oig.justice.gov/sites/default/files/reports/23-085.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2023/06/27/1184380805/jeffrey-epstein-suicide-department"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epjpmvictims",
+   "area": "biden",
+   "level": "business",
+   "title": "JPMorgan pays $290 million to settle Epstein survivors' class action",
+   "grade": "g4",
+   "date": "2023-06-12",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "JPMorgan Chase, which banked Epstein from about 1998 to 2013, agreed to pay $290 million to settle a class action in Manhattan federal court alleging it knowingly benefited from and facilitated his sex trafficking. The settlement resolved claims without a trial or court finding of liability.",
+   "response": "JPMorgan did not admit liability and said it regretted any association with Epstein; CEO Jamie Dimon said in a deposition he did not recall knowing about Epstein's accounts before 2019.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/06/12/1181675580/epstein-jane-doe-1-290-million-settlement-jpmorgan-chase"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epjpmusvi",
+   "area": "biden",
+   "level": "business",
+   "title": "JPMorgan pays U.S. Virgin Islands $75 million to settle Epstein trafficking suit",
+   "grade": "g4",
+   "date": "2023-09-26",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "JPMorgan agreed to pay the U.S. Virgin Islands $75 million, less than half the $190 million sought, about a month before trial in a suit alleging the bank enabled Epstein's trafficking on the territory's islands. The money went to anti-trafficking charities, local law enforcement and survivors' mental-health funds, plus $20 million in fees. The territory had earlier recovered $105 million from Epstein's estate.",
+   "response": "JPMorgan admitted no wrongdoing and said it would not have continued doing business with Epstein had it known of his crimes.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/09/26/1201793085/jeffrey-epstein-jpmorgan-virgin-islands-sex-trafficking"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/09/26/jpmorgan-to-settle-jeffrey-epstein-suit-by-virgin-islands.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epdbnydfs",
+   "area": "trump1",
+   "level": "business",
+   "title": "New York regulator fines Deutsche Bank $150 million over Epstein accounts",
+   "grade": "g2",
+   "date": "2020-07-07",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The New York Department of Financial Services imposed a $150 million penalty under a consent order, its first enforcement action against a financial institution over dealings with Epstein (the order also covered Danske Bank Estonia and FBME correspondent relationships). DFS found Deutsche Bank onboarded Epstein in 2013 despite known risks and failed to scrutinize hundreds of transactions totaling millions of dollars, including payments to settle claims and to individuals.",
+   "response": "Deutsche Bank acknowledged its 'critical error' in onboarding Epstein and said it had invested in controls.",
+   "sources": [
+    {
+     "name": "NYDFS press release",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr202007071"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2020/07/07/jeffrey-epstein-case-deutsche-bank-fined-150-million-penalty-for-relationship.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epdbvictims",
+   "area": "biden",
+   "level": "business",
+   "title": "Deutsche Bank pays $75 million to settle Epstein survivors' class action",
+   "grade": "g4",
+   "date": "2023-05-18",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Deutsche Bank agreed to pay $75 million to settle a proposed class action in New York federal court alleging it facilitated Epstein's trafficking while he was a client from 2013 to 2018. Plaintiffs' lawyers said eligible claimants would receive at least $75,000 each.",
+   "response": "The bank did not admit wrongdoing and pointed to its 2020 statement acknowledging the error of taking Epstein on as a client.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/05/18/1176974676/deutsche-bank-settles-lawsuit-with-epstein-accusers-for-75-million"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/deutsche-bank-jeffrey-epstein-lawsuit-75-million-settlement"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epstaley",
+   "area": "claims",
+   "level": "business",
+   "title": "UK FCA bans ex-Barclays CEO Jes Staley over misleading account of Epstein relationship; tribunal upholds",
+   "grade": "g2",
+   "date": "2023-10 decision; Upper Tribunal 2025-06-26; final notice 2025-07-23",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Britain's Financial Conduct Authority found Staley, Epstein's main banker at JPMorgan before becoming Barclays CEO, recklessly approved a 2019 letter to the regulator that misleadingly described his relationship with Epstein as not close. The Upper Tribunal upheld his ban from senior financial-services roles in June 2025, citing 'overwhelming' evidence the two were close, but cut his fine from £1.8 million to about £1.1 million. The case is about misleading a regulator, not about involvement in Epstein's crimes.",
+   "response": "Staley said he never saw or knew of Epstein's crimes and regretted the relationship; he contested the FCA case and lost.",
+   "sources": [
+    {
+     "name": "FCA",
+     "url": "https://www.fca.org.uk/news/press-releases/upper-tribunal-upholds-jes-staley-ban"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/business/2025/06/26/jes-staley-fails-to-overturn-ban-over-jeffrey-epstein-links"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epleonblack",
+   "area": "biden",
+   "level": "business",
+   "title": "Leon Black's $158 million in payments to Epstein; leaves Apollo CEO post; Senate Finance inquiry",
+   "grade": "g4",
+   "date": "2012–2017 payments; 2021 exit; Senate probe 2022–2026",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A review commissioned by Apollo Global Management found co-founder Leon Black paid Epstein $158 million from 2012 to 2017 for tax and estate-planning advice, after Epstein's 2008 conviction; Black stepped down as Apollo CEO in March 2021. Senate Finance Committee Democrats under Ron Wyden, examining whether the payments were properly treated for tax purposes, said in 2025 staff found the total was about $170 million. Black paid the U.S. Virgin Islands $62.5 million in 2023 to release claims. He has not been charged with any crime.",
+   "response": "Black has said Epstein deceived him, that the payments were for legitimate professional advice, and that he committed no wrongdoing; Apollo's review found no wrongdoing by him in the matter.",
+   "sources": [
+    {
+     "name": "Senate Finance Committee",
+     "url": "https://www.finance.senate.gov/ranking-members-news/wyden-releases-new-information-on-financing-of-jeffrey-epsteins-operations-by-billionaire-leon-black-seeks-documents-from-trump-administration"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/billionaire-leon-black-defends-158m-paid-to-epstein-i-knew-jekyll-i-didnt-know-hyde"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epacosta",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Labor Secretary Alex Acosta resigns over 2008 Epstein non-prosecution deal",
+   "grade": "g4",
+   "date": "2019-07-12",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Acosta, who as U.S. Attorney in Miami approved the 2007-08 non-prosecution agreement under which Epstein pleaded guilty only to state prostitution charges and served about 13 months with work release, resigned as Labor Secretary days after Epstein's 2019 federal arrest. A federal judge had ruled in February 2019 that his office violated victims' rights law by concealing the deal. A 2020 DOJ Office of Professional Responsibility review found he exercised 'poor judgment' but did not commit professional misconduct.",
+   "response": "Acosta defended the deal as the best available given evidentiary problems and said it was not fair for Epstein to be the focus of the Labor Department; President Trump defended him and said others were also responsible.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/labor-secretary-acosta-resigns-amid-epstein-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epmaxwellconv",
+   "area": "claims",
+   "level": "courts",
+   "title": "Ghislaine Maxwell convicted of sex trafficking (2021); Supreme Court declines her appeal (2025)",
+   "grade": "g1",
+   "date": "2021-12-29 verdict; 2022-06 sentence; 2025-10-06 cert denied",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A Manhattan federal jury convicted Maxwell, Epstein's longtime associate, on five counts including sex trafficking of a minor for recruiting and grooming girls for Epstein from 1994 to 2004; she was sentenced to 20 years. The Second Circuit rejected her argument that Epstein's 2007 Florida non-prosecution agreement protected co-conspirators, and on Oct. 6, 2025 the Supreme Court denied review without noted dissent. She is the only person besides Epstein convicted in federal court in connection with his trafficking.",
+   "response": "Maxwell maintains her innocence; her lawyer said 'this fight isn't over' and her family said she would seek habeas relief.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/supreme-court-rejects-appeal-from-ghislaine-maxwell-former-girlfriend-of-jeffrey-epstein"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/10/06/supreme-court-ghislaine-maxwell-epstein"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epmemo",
+   "area": "claims",
+   "level": "executive",
+   "title": "DOJ/FBI memo: no Epstein 'client list,' no basis to charge others, no further release",
+   "grade": "g6",
+   "date": "2025-07-07",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "An unsigned two-page DOJ/FBI memo concluded investigators found no incriminating 'client list,' no credible evidence Epstein blackmailed prominent people, no evidence to predicate investigations of uncharged third parties, and that he died by suicide; it said further disclosure was not warranted. The memo contradicted Attorney General Pam Bondi's February 2025 statement that a client list was 'sitting on my desk' and officials' earlier promises of release, triggering a bipartisan backlash that led to the Transparency Act.",
+   "response": "Bondi said she had been referring to the Epstein case file generally; the White House defended the review. Critics in both parties said it contradicted earlier promises.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/07/07/jeffrey-epstein-suicide-client-list-trump-administration"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-client-list-died-by-suicide-justice-department-review/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epefta",
+   "area": "claims",
+   "level": "congress",
+   "title": "Epstein Files Transparency Act passes House 427–1 and Senate by unanimous consent; signed into law",
+   "grade": "lw",
+   "date": "2025-11-18 to 2025-11-19",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "After a discharge petition led by Reps. Thomas Massie (R) and Ro Khanna (D) overcame leadership resistance, the House passed the bill 427–1 (Rep. Clay Higgins, R-La., voting no) and the Senate passed it the same day by unanimous consent. President Trump, who had opposed the effort before reversing, signed it Nov. 19. It required DOJ to release its unclassified Epstein records within 30 days, with redactions to protect victims.",
+   "response": "Speaker Mike Johnson voted yes but raised concerns about victim privacy; Trump called the issue a 'Democrat hoax' while urging Republicans to vote for release.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/18/nx-s1-5611438/epstein-files-bill-house-vote"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2025/11/trump-signs-epstein-files-transparency-act-into-law/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-says-signed-epstein-files-bill"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epdojdump",
+   "area": "claims",
+   "level": "executive",
+   "title": "DOJ releases about 3 million pages of Epstein files; unredacted survivor names force takedowns",
+   "grade": "dt",
+   "date": "2025-12-19 first release; 2026-01-30 main release; Feb 2026 corrections",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After missing the Act's December 2025 deadline for a full release, Deputy AG Todd Blanche announced on Jan. 30, 2026 the release of roughly 3 million pages plus videos and images, while withholding millions more citing child sexual abuse material and victim privacy. Survivors' lawyers documented thousands of redaction failures affecting nearly 100 survivors; DOJ blamed technical and human error and removed several thousand documents. Mentions of people in the files are not, by themselves, evidence of any crime.",
+   "response": "Blanche said the department 'didn't protect' President Trump or anyone else and pledged to fix redaction errors.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://www.abcnews.com/US/doj-releasing-additional-material-epstein-files/story?id=129680518"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/06/nx-s1-5702692/latest-release-of-epstein-files-puts-spotlight-on-prominent-names"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epandrewsettle",
+   "area": "biden",
+   "level": "business",
+   "title": "Prince Andrew settles U.S. civil sexual-abuse suit (Giuffre v. Prince Andrew)",
+   "grade": "g4",
+   "date": "2022-02-15",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Weeks after Judge Lewis Kaplan refused to dismiss the suit in Manhattan federal court, Prince Andrew settled for an undisclosed sum and a 'substantial donation' to the plaintiff's victims'-rights charity. The settlement involved no admission of liability; he was never charged with any crime in the U.S. He had already given up royal duties in 2019 and military titles and patronages in January 2022.",
+   "response": "Andrew denied the allegations and admitted no wrongdoing; the joint statement said he 'never intended to malign' the plaintiff's character and acknowledged Epstein 'trafficked countless young girls.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/02/15/1080828750/prince-andrew-settlement-virginia-giuffre"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/prince-andrew-settles-sex-abuse-lawsuit-virginia-giuffre-rcna16308"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "epandrewtitles",
+   "area": "claims",
+   "level": "business",
+   "title": "UK: King Charles strips Andrew of 'Prince' and Duke of York titles over Epstein ties",
+   "grade": "g4",
+   "date": "2025-10-30 announcement; Letters Patent 2025-11-03; honours cancelled 2025-12-02",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Buckingham Palace said the King had begun removing his brother's style, titles and honours, and that he would be known as Andrew Mountbatten Windsor and leave Royal Lodge; Letters Patent removed the HRH style, the title of prince and the dukedom, and his Garter and Victorian Order honours were cancelled in December. The action, by the monarch rather than a court, followed renewed scrutiny of his Epstein relationship including published correspondence and a posthumous memoir by his accuser.",
+   "response": "Andrew has continued to deny the allegations against him; the palace said the censures were deemed necessary 'notwithstanding the fact that he continues to deny the allegations.'",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/andrew-windsor-officially-no-longer-a-prince-after-king-formally-strips-title-for-epstein-ties"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/10/30/king-charles-iii-strips-prince-andrew-of-titles-evicts-him-from-royal-home"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/world/580619/former-prince-andrew-mountbatten-windsor-stripped-of-remaining-titles"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epmandelson",
+   "area": "claims",
+   "level": "executive",
+   "title": "UK: Starmer fires Peter Mandelson as ambassador to the U.S. over Epstein emails",
+   "grade": "g4",
+   "date": "2025-09-11",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Britain withdrew Mandelson as ambassador in Washington a day after Prime Minister Keir Starmer voiced confidence in him, after emails surfaced in which Mandelson supported Epstein and suggested his 2008 conviction was wrongful and should be challenged. The Foreign Office said the relationship was 'materially different' from what was known at his appointment. Correspondence with Epstein is not evidence of any crime, and the firing was a government employment decision.",
+   "response": "Mandelson said he deeply regretted his association with Epstein and had believed his lies; opposition leader Kemi Badenoch said Starmer had failed a test of leadership.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/u-k-fires-ambassador-to-the-u-s-peter-mandelson-after-publication-of-supportive-emails-to-jeffrey-epstein"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/world/uk/2025/09/11/peter-mandelson-sacked-as-british-ambassador-to-us-over-jeffrey-epstein-links"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epsummers",
+   "area": "claims",
+   "level": "business",
+   "title": "Larry Summers steps back from public roles and OpenAI board after Epstein emails",
+   "grade": "nf",
+   "date": "2025-11-17 to 2025-11-19",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the House Oversight Committee released more than 20,000 emails from Epstein's estate showing friendly correspondence with former Treasury Secretary Larry Summers from at least 2017 to 2019, Summers said he would step back from public commitments, resigned from OpenAI's board, and ended a Center for American Progress fellowship while continuing to teach at Harvard. Emails with Epstein are not evidence of any crime, and he has not been accused of one. President Trump had just asked DOJ to investigate Epstein's ties to Summers, Bill Clinton and others.",
+   "response": "Summers said he was 'deeply ashamed' and called the association a 'major error in judgement.'",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/larry-summers-steps-down-from-public-commitments-after-emails-show-friendly-relationship-with-jeffrey-epstein"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/-deeply-ashamed-larry-summers-jeffrey-epstein-emails-rcna244526"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epgates",
+   "area": "claims",
+   "level": "business",
+   "title": "Bill Gates's meetings with Epstein after 2008 conviction; repeated apologies",
+   "grade": "nf",
+   "date": "2011–2014 meetings; statements 2021, 2023, 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Gates met Epstein multiple times beginning in 2011, after Epstein's sex-offense conviction, in discussions Epstein pitched as philanthropy. Meeting Epstein is not evidence of any crime, and Gates has not been accused of one by any prosecutor. In a February 2026 town hall after the DOJ file releases, he apologized to Gates Foundation staff for bringing foundation executives to meetings with Epstein.",
+   "response": "Gates called the meetings a 'huge mistake' (CNN, 2021) and said he was foolish to spend time with Epstein; the foundation said it made no payments to Epstein and never employed him.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2021-08-05/bill-gates-calls-dinners-with-jeffrey-epstein-a-huge-mistake"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/bill-gates-epstein-files-apology-gates-foundation-melinda-gates"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epwexner",
+   "area": "trump1",
+   "level": "business",
+   "title": "Les Wexner: Epstein's main client and patron; says Epstein misappropriated 'vast sums'",
+   "grade": "nf",
+   "date": "1980s–2007 relationship; 2019 letter; 2026 deposition",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "L Brands founder Les Wexner gave Epstein power of attorney over his finances and conveyed to him a Manhattan mansion; Wexner says he cut ties in 2007. In August 2019 he wrote that Epstein had 'misappropriated vast sums' from his family, some of which was recovered; a 2019 prosecution memo said his lawyers put the losses at several hundred million dollars. He has not been charged or accused of a crime; association is not evidence of one. He was deposed by the House Oversight Committee in February 2026.",
+   "response": "Wexner said he had no knowledge of Epstein's crimes, called him a 'world-class con man,' and told House investigators he was 'naive, foolish, and gullible' but had done nothing wrong.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2019-08-08/billionaire-wexner-says-epstein-misappropriated-vast-sums"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/18/les-wexner-duped-jeffrey-epstein-naive-foolish-gullible"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epnpa",
+   "area": "recent",
+   "level": "state",
+   "state": "FL",
+   "title": "Epstein pleads guilty to Florida state charges under federal non-prosecution agreement",
+   "grade": "g1",
+   "date": "2007-09 agreement; 2008-06-30 plea",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Under a non-prosecution agreement negotiated with the U.S. Attorney's Office in Miami, Epstein avoided federal charges and pleaded guilty in Palm Beach County to two state charges, including procuring a minor for prostitution; he registered as a sex offender and served about 13 months in county jail with extensive work release. The agreement also shielded unnamed potential co-conspirators and was kept from victims, which a federal judge later ruled violated the Crime Victims' Rights Act.",
+   "response": "Prosecutors, including then-U.S. Attorney Alex Acosta, said the deal ensured a conviction and sex-offender registration when a federal trial was uncertain.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/federal-prosecutors-secret-plea-deal-with-politically-connected-sex-abuser-broke-the-law-judge-says"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "epsdny",
+   "area": "trump1",
+   "level": "courts",
+   "title": "SDNY indicts Epstein for sex trafficking of minors; case dismissed after his death",
+   "grade": "g3",
+   "date": "2019-07-02 indictment; 2019-07-06 arrest; 2019-08-29 dismissal",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A Manhattan federal grand jury indicted Epstein on one count of sex trafficking of minors and one count of conspiracy, covering 2002 to 2005 in New York and Florida; he was arrested July 6 and denied bail. After his Aug. 10 death in custody, Judge Richard Berman dismissed the indictment on Aug. 29, 2019, after first letting accusers speak in court. Prosecutors said the dismissal did not end their investigation of possible co-conspirators, which led to Ghislaine Maxwell's 2020 arrest.",
+   "response": "Epstein pleaded not guilty and argued the 2007 non-prosecution agreement barred the charges.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/08/29/755528777/jeffrey-epsteins-criminal-case-closed-after-his-death-derailed-prosecution"
+    },
+    {
+     "name": "Indictment (DocumentCloud)",
+     "url": "https://assets.documentcloud.org/documents/6360972/USA-vs-Jeffrey-Epstein.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epbirthdaybook",
+   "area": "claims",
+   "level": "president",
+   "title": "WSJ reports Trump letter in Epstein's 2003 birthday book; House releases book; Trump denies authorship",
+   "grade": "nf",
+   "date": "2025-07-17 report; 2025-09-08 release",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The Wall Street Journal reported that a 2003 album compiled for Epstein's 50th birthday contained a letter bearing Trump's name and signature; Epstein's estate gave the book to the House Oversight Committee, whose members released it on Sept. 8, 2025. Trump and Epstein were social acquaintances in the 1990s and early 2000s before a falling-out. Donald Trump has never been charged with any Epstein-related crime, and appearing in the book or other Epstein records is not evidence of a crime.",
+   "response": "Trump denied writing the letter, called it 'a fake Wall Street Journal story,' and sued the paper for $10 billion; the White House said the signature was not his. Oversight Chairman James Comer accused Democrats of cherry-picking.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/09/08/nx-s1-5534397/trump-epstein-birthday-book"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/9/9/did-trump-draw-a-birthday-note-for-jeffrey-epstein-heres-what-we-know"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epclinton",
+   "area": "claims",
+   "level": "president",
+   "title": "Bill Clinton: Epstein travel; House Oversight contempt vote, then deposition",
+   "grade": "nf",
+   "date": "2002–2003 travel; 2026-01-21 contempt vote; 2026-02-27 deposition",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Clinton flew on Epstein's plane on foundation-related trips in the early 2000s. After he and Hillary Clinton missed January 2026 subpoenaed depositions, the House Oversight Committee voted with bipartisan support to recommend contempt; the Clintons then agreed to testify and the floor vote was postponed. In a closed-door deposition Feb. 27, 2026, he acknowledged knowing and traveling with Epstein and said he never visited Epstein's island. Bill Clinton has never been charged with any Epstein-related crime, and flight records or photographs are not evidence of a crime.",
+   "response": "Clinton testified, 'I saw nothing, and I did nothing wrong'; his office says he cut off contact with Epstein long before his 2019 arrest and knew nothing of his crimes. Hillary Clinton called the probe a 'fishing expedition' and said she did not recall meeting Epstein.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/02/nx-s1-5732871/bill-clinton-hillary-clinton-depositions-epstein-files"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/01/21/clinton-contempt-of-congress-house-gop"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/bill-clinton-epstein-house-oversight-committee-deposition"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "eptrumpprobe",
+   "area": "claims",
+   "level": "executive",
+   "title": "At Trump's request, Bondi assigns SDNY to investigate Epstein's ties to Clinton, Summers, Hoffman and JPMorgan",
+   "grade": "g5",
+   "date": "2025-11-14",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Days after House Oversight released Epstein-estate emails mentioning Trump, the president asked the Justice Department and FBI to investigate Epstein's 'involvement and relationship' with Bill Clinton, Larry Summers, Reid Hoffman and JPMorgan Chase; Attorney General Pam Bondi assigned it to Manhattan U.S. Attorney Jay Clayton. Trump named no crime, and none of those named had been accused of sex crimes. The move came months after the July 2025 memo said there was no basis to investigate uncharged third parties.",
+   "response": "Clinton's office said the emails showed he knew nothing of Epstein's conduct; JPMorgan said it regretted any association but did not help Epstein commit crimes; Hoffman called it political persecution.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-epstein-bondi-clinton-larry-summers-reid-hoffman-jpmorgan-chase-rcna243971"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/11/15/trump-epstein-department-of-justice-bondi-clinton-summers-jpmorgan/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epmit",
+   "area": "trump1",
+   "level": "business",
+   "title": "MIT review: Media Lab and a professor took $850,000 from Epstein, mostly after his conviction; Joi Ito resigns",
+   "grade": "g4",
+   "date": "2019-09 resignation; 2020-01-10 report",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A Goodwin Procter review commissioned by MIT found 10 Epstein gifts totaling $850,000 from 2002 to 2017, nine after his 2008 conviction, driven by Media Lab director Joi Ito and professor Seth Lloyd; three vice presidents knew of the post-conviction gifts. Ito resigned in September 2019 after reporting that the lab concealed Epstein's role. The report found MIT had no policy barring such gifts and that President L. Rafael Reif had no contemporaneous knowledge of them.",
+   "response": "MIT called its decisions 'significant mistakes of judgment'; Ito apologized; Lloyd was placed on paid leave.",
+   "sources": [
+    {
+     "name": "MIT News",
+     "url": "https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110"
+    },
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/news/2020/01/10/report-3-mit-vice-presidents-knew-of-jeffrey-epstein-donations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "epandrewarrest",
+   "area": "claims",
+   "level": "executive",
+   "title": "UK: Andrew Mountbatten-Windsor arrested on suspicion of misconduct in public office (trade envoy period)",
+   "grade": "g5",
+   "date": "2026-02-19; investigation ongoing",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Thames Valley Police arrested the former prince on suspicion of misconduct in public office, reportedly over allegations he passed confidential government information to Epstein while UK trade envoy (2001–2011), as disclosed in DOJ-released emails; he was released under investigation. As of June 2026 the Crown Prosecution Service was giving early investigative advice and the DPP said the inquiry could take over a year; no charge had been brought.",
+   "response": "Andrew has repeatedly denied wrongdoing; King Charles said 'the law must take its course.'",
+   "sources": [
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2026/02/andrew-mountbatten-windsor-arrested-for-misconduct-in-office-following-epstein-disclosures"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/world/uk/2026/02/19/live-updates-former-prince-andrew-mountbatten-windsor-news-arrest"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-the-charge-that-mandelson-and-former-prince-andrew-may-face"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "epmandelsonprobe",
+   "area": "claims",
+   "level": "executive",
+   "title": "UK: Met Police investigate Mandelson over alleged leaks to Epstein; he quits House of Lords",
+   "grade": "g5",
+   "date": "2026-02-03 investigation; 2026-02-06 searches; ongoing",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After DOJ-released files suggested Mandelson passed government information to Epstein during the 2008-10 financial crisis while a cabinet minister, and bank records showed three payments totaling $75,000 to accounts linked to him or his partner, the government referred the matter to the Metropolitan Police, which opened a misconduct-in-public-office investigation and searched two properties. Mandelson left the House of Lords and was later arrested and released under investigation. As of June 2026 the Crown Prosecution Service was giving early investigative advice and no charge had been brought.",
+   "response": "Starmer said he was 'appalled'; Gordon Brown called it 'a betrayal of not just one but two prime ministers.' Mandelson has not been charged.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/03/g-s1-108529/epstein-files-uk-peter-mandelson"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/uk-police-search-two-properties-linked-to-peter-mandelson-as-part-of-epstein-probe"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-the-charge-that-mandelson-and-former-prince-andrew-may-face"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
   }
  ],
  "links": [
@@ -24711,6 +25438,300 @@
    "to": "pbideninquiry",
    "type": "timing_or_shared_actors",
    "why": "The same House majority impeached Mayorkas and ran the impeachment inquiry into Biden."
+  },
+  {
+   "id": "L851",
+   "from": "epnpa",
+   "to": "epmarra",
+   "type": "documented_sequence",
+   "why": "Victims' challenge to the secret 2007-08 agreement produced Marra's ruling that it violated the Crime Victims' Rights Act."
+  },
+  {
+   "id": "L852",
+   "from": "epnpa",
+   "to": "epacosta",
+   "type": "documented_sequence",
+   "why": "Acosta's role approving the agreement as U.S. Attorney led to his 2019 resignation."
+  },
+  {
+   "id": "L853",
+   "from": "epmarra",
+   "to": "epacosta",
+   "type": "documented_sequence",
+   "why": "Marra's February 2019 ruling intensified scrutiny that ended with Acosta's resignation in July."
+  },
+  {
+   "id": "L854",
+   "from": "epnpa",
+   "to": "epsdny",
+   "type": "documented_sequence",
+   "why": "SDNY brought federal charges in 2019 despite the Florida agreement, arguing it bound only the Southern District of Florida."
+  },
+  {
+   "id": "L855",
+   "from": "epnpa",
+   "to": "epmaxwellconv",
+   "type": "documented_sequence",
+   "why": "Maxwell's appeal argued the agreement's co-conspirator clause protected her; the Second Circuit and Supreme Court let the conviction stand."
+  },
+  {
+   "id": "L856",
+   "from": "epsdny",
+   "to": "epacosta",
+   "type": "documented_sequence",
+   "why": "Epstein's July 2019 arrest revived scrutiny of the 2008 deal and Acosta resigned six days later."
+  },
+  {
+   "id": "L857",
+   "from": "epsdny",
+   "to": "epoigmcc",
+   "type": "documented_sequence",
+   "why": "Epstein died in MCC custody while awaiting trial on the SDNY charges, the subject of the IG's 2023 report."
+  },
+  {
+   "id": "L858",
+   "from": "epsdny",
+   "to": "epmaxwellconv",
+   "type": "documented_sequence",
+   "why": "Prosecutors continued the co-conspirator investigation after dismissal, leading to Maxwell's 2020 arrest and conviction."
+  },
+  {
+   "id": "L859",
+   "from": "epoigmcc",
+   "to": "epmemo",
+   "type": "documented_sequence",
+   "why": "The 2025 memo restated the suicide finding and cited jail video, consistent with the IG and medical examiner."
+  },
+  {
+   "id": "L860",
+   "from": "epmaxwellconv",
+   "to": "maxwell",
+   "type": "documented_sequence",
+   "why": "After the conviction was final, Deputy AG Blanche interviewed Maxwell and she was moved to a minimum-security camp."
+  },
+  {
+   "id": "L861",
+   "from": "epmemo",
+   "to": "epefta",
+   "type": "documented_sequence",
+   "why": "Bipartisan backlash to the 'no client list' memo drove the discharge petition that passed the Transparency Act."
+  },
+  {
+   "id": "L862",
+   "from": "epmemo",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "The memo is the turning point in DOJ's shifting handling of the files."
+  },
+  {
+   "id": "L863",
+   "from": "epefta",
+   "to": "epdojdump",
+   "type": "documented_sequence",
+   "why": "The Act required DOJ's releases; DOJ missed its December 2025 deadline and released about 3 million pages in January 2026."
+  },
+  {
+   "id": "L864",
+   "from": "epefta",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "The 2025 Act set the obligations DOJ's later handling was measured against, including the Act II follow-up."
+  },
+  {
+   "id": "L865",
+   "from": "epdojdump",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "The January 2026 release and redaction errors are part of DOJ's documented handling."
+  },
+  {
+   "id": "L866",
+   "from": "epdojdump",
+   "to": "epandrewarrest",
+   "type": "documented_sequence",
+   "why": "Emails in the DOJ releases prompted the UK misconduct-in-public-office investigation of Andrew."
+  },
+  {
+   "id": "L867",
+   "from": "epdojdump",
+   "to": "epmandelsonprobe",
+   "type": "documented_sequence",
+   "why": "DOJ-released emails and bank records prompted the Met Police investigation of Mandelson."
+  },
+  {
+   "id": "L868",
+   "from": "epdojdump",
+   "to": "epgates",
+   "type": "documented_sequence",
+   "why": "After the 2026 releases, Gates apologized to foundation staff for meeting Epstein."
+  },
+  {
+   "id": "L869",
+   "from": "epdojdump",
+   "to": "epwexner",
+   "type": "timing_or_shared_actors",
+   "why": "Wexner was deposed by House Oversight as the files were released in early 2026."
+  },
+  {
+   "id": "L870",
+   "from": "epbirthdaybook",
+   "to": "wsj",
+   "type": "documented_sequence",
+   "why": "Trump sued the Wall Street Journal for $10 billion over its birthday-book report."
+  },
+  {
+   "id": "L871",
+   "from": "epbirthdaybook",
+   "to": "epsteinT",
+   "type": "documented_sequence",
+   "why": "The birthday-book letter is part of the documented record on Trump personally; he denies writing it."
+  },
+  {
+   "id": "L872",
+   "from": "epbirthdaybook",
+   "to": "epmandelson",
+   "type": "documented_sequence",
+   "why": "Mandelson's entries surfaced after the House released the birthday book, leading to his firing."
+  },
+  {
+   "id": "L873",
+   "from": "epmandelson",
+   "to": "epmandelsonprobe",
+   "type": "documented_sequence",
+   "why": "After his 2025 dismissal, 2026 file releases led to a police investigation."
+  },
+  {
+   "id": "L874",
+   "from": "epandrewsettle",
+   "to": "epandrewtitles",
+   "type": "documented_sequence",
+   "why": "The 2022 settlement and continuing scrutiny led to the 2025 removal of his titles."
+  },
+  {
+   "id": "L875",
+   "from": "epandrewtitles",
+   "to": "epandrewarrest",
+   "type": "documented_sequence",
+   "why": "Four months after losing his titles, Andrew was arrested in a UK misconduct investigation."
+  },
+  {
+   "id": "L876",
+   "from": "epandrewarrest",
+   "to": "epmandelsonprobe",
+   "type": "timing_or_shared_actors",
+   "why": "Both UK investigations concern misconduct in public office and share CPS advice and timetables."
+  },
+  {
+   "id": "L877",
+   "from": "eptrumpprobe",
+   "to": "epsummers",
+   "type": "documented_sequence",
+   "why": "Summers stepped back days after Trump asked DOJ to investigate Epstein's ties to him."
+  },
+  {
+   "id": "L878",
+   "from": "eptrumpprobe",
+   "to": "epclinton",
+   "type": "timing_or_shared_actors",
+   "why": "Clinton was the first target named in Trump's requested probe, alongside the House subpoenas."
+  },
+  {
+   "id": "L879",
+   "from": "eptrumpprobe",
+   "to": "epjpmusvi",
+   "type": "timing_or_shared_actors",
+   "why": "Trump's requested probe named JPMorgan, which had already settled Epstein suits in 2023."
+  },
+  {
+   "id": "L880",
+   "from": "eptrumpprobe",
+   "to": "comeyjames",
+   "type": "timing_or_shared_actors",
+   "why": "Part of a pattern of the president asking DOJ to investigate political opponents."
+  },
+  {
+   "id": "L881",
+   "from": "eptrumpprobe",
+   "to": "epmemo",
+   "type": "timing_or_shared_actors",
+   "why": "The requested probe came months after DOJ said there was no basis to investigate uncharged third parties."
+  },
+  {
+   "id": "L882",
+   "from": "epclinton",
+   "to": "yclintoncontempt",
+   "type": "timing_or_shared_actors",
+   "why": "Second time Clinton faced contempt proceedings, this time in Congress."
+  },
+  {
+   "id": "L883",
+   "from": "epclinton",
+   "to": "epsteinT",
+   "type": "timing_or_shared_actors",
+   "why": "Both presidents' Epstein associations are documented; neither has been charged."
+  },
+  {
+   "id": "L884",
+   "from": "epstaley",
+   "to": "epjpmvictims",
+   "type": "documented_sequence",
+   "why": "Staley was JPMorgan's main Epstein relationship banker; the bank's suits drew on his correspondence."
+  },
+  {
+   "id": "L885",
+   "from": "epjpmvictims",
+   "to": "epjpmusvi",
+   "type": "timing_or_shared_actors",
+   "why": "Both 2023 JPMorgan settlements arose from the same accounts and discovery record."
+  },
+  {
+   "id": "L886",
+   "from": "epdbnydfs",
+   "to": "epdbvictims",
+   "type": "documented_sequence",
+   "why": "The 2020 regulator findings preceded and supported the 2023 class settlement."
+  },
+  {
+   "id": "L887",
+   "from": "epdbnydfs",
+   "to": "epjpmvictims",
+   "type": "timing_or_shared_actors",
+   "why": "Banks that held Epstein's accounts after 2008 faced regulator and civil penalties."
+  },
+  {
+   "id": "L888",
+   "from": "epleonblack",
+   "to": "epjpmusvi",
+   "type": "timing_or_shared_actors",
+   "why": "The U.S. Virgin Islands recovered from both Black ($62.5M) and JPMorgan ($75M)."
+  },
+  {
+   "id": "L889",
+   "from": "epleonblack",
+   "to": "epmit",
+   "type": "timing_or_shared_actors",
+   "why": "MIT's review checked whether Black's donations were made at Epstein's behest and found no evidence of it."
+  },
+  {
+   "id": "L890",
+   "from": "epgates",
+   "to": "epmit",
+   "type": "timing_or_shared_actors",
+   "why": "MIT's review checked whether Gates's donations were made at Epstein's behest and found no evidence of it."
+  },
+  {
+   "id": "L891",
+   "from": "epmaxwellconv",
+   "to": "epdojdump",
+   "type": "timing_or_shared_actors",
+   "why": "Maxwell remains the only person besides Epstein convicted; the file releases produced no new U.S. charges."
+  },
+  {
+   "id": "L892",
+   "from": "epdojdump",
+   "to": "blanche",
+   "type": "documented_sequence",
+   "why": "Deputy AG Blanche announced and oversaw the January 2026 release."
   }
  ],
  "threads": [

@@ -811,6 +811,94 @@
      "url": "https://news.bloomberglaw.com/litigation/federal-judges-got-over-500-threats-since-october-marshals-say"
     }
    ]
+  },
+  {
+   "id": "screferral",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judicial Conference declines to refer Justice Thomas to the Justice Department",
+   "grade": "nf",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In April 2023 Sen. Sheldon Whitehouse and Rep. Hank Johnson asked the Judicial Conference to refer Justice Thomas (appointed by Republican George H.W. Bush) to the Attorney General under the Ethics in Government Act, which allows referral of anyone who willfully fails to file required information. In letters released January 6, 2025, the Conference declined, saying it doubted its authority over Supreme Court justices, that Thomas's amended filings addressed several issues, and that a request for a special counsel made the matter moot. It said it would study a separate request regarding Justice Ketanji Brown Jackson's disclosures.",
+   "response": "Whitehouse said the judiciary was 'shirking its statutory duty'; Fix the Court called the reading contrary to the statute's plain text. Thomas made no public comment.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/judicial-body-will-not-refer-clarence-thomas-justice-department-ethics-rcna186059"
+    },
+    {
+     "name": "Sen. Whitehouse: 2023 referral request",
+     "url": "https://www.whitehouse.senate.gov/news/release/whitehouse-and-johnson-request-referral-of-justice-thomas-to-attorney-general"
+    }
+   ]
+  },
+  {
+   "id": "sckozinski",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Ninth Circuit Judge Alex Kozinski retires amid sexual-misconduct accusations",
+   "grade": "g5",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In December 2017 at least 15 women, including former clerks, accused Judge Alex Kozinski of the Ninth Circuit (appointed by Republican Ronald Reagan) of sexual comments, showing pornography and inappropriate touching over decades. A misconduct complaint was transferred to the Second Circuit, which closed it when he retired immediately on December 18, 2017, ending its jurisdiction. Chief Justice Roberts then created a judiciary working group on workplace misconduct, which led to revised conduct rules in 2019.",
+   "response": "Kozinski apologized for making clerks feel uncomfortable but said he had a broad sense of humor and could not be an effective judge while fighting the allegations.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/federal-judge-alex-kozinski-steps-down-after-accusations-of-sexual-misconduct"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/12/18/571677955/federal-judge-retires-in-the-wake-of-sexual-harassment-allegations"
+    }
+   ]
+  },
+  {
+   "id": "sckindred",
+   "area": "biden",
+   "level": "courts",
+   "title": "Ninth Circuit council finds Judge Joshua Kindred harassed a clerk and lied; he resigns",
+   "grade": "g2",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "U.S. District Judge Joshua Kindred of Alaska (appointed by Republican Donald Trump) resigned in July 2023 after an investigation. The Judicial Council of the Ninth Circuit found he created a hostile work environment, had a sexualized relationship with a former clerk, and was dishonest with investigators; it publicly reprimanded him and asked him to resign. The council referred the matter to the Judicial Conference for possible impeachment, which became moot on resignation.",
+   "response": "Kindred's resignation letter gave no reason; he initially denied the encounters, according to the council.",
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/us-judge-resigned-after-sexualized-relationship-with-clerk"
+    }
+   ]
+  },
+  {
+   "id": "scdugan",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Milwaukee Judge Hannah Dugan convicted of obstructing ICE arrest",
+   "grade": "g1",
+   "date": "2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Milwaukee County Circuit Judge Hannah Dugan, a state judge elected on a nonpartisan ballot (no appointing president), was arrested by the FBI in April 2025 and charged with helping an undocumented immigrant leave her courtroom through a back door to evade ICE agents. On December 18, 2025, a federal jury convicted her of felony obstruction and acquitted her of concealing an individual. A federal judge upheld the conviction in June 2026.",
+   "response": "Dugan's lawyers argued judicial immunity and that the prosecution was pushed by top administration officials; supporters called it an attempt to intimidate judges. Administration officials said no one is above the law.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/12/18/nx-s1-5648584/judge-hannah-dugan-guilty-obstruction-ice"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://pbs.org/newshour/politics/judge-upholds-the-conviction-of-former-wisconsin-judge-hannah-dugan-for-helping-immigrant-evade-ice"
+    }
+   ]
   }
  ],
  "links": []

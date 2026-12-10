@@ -321,6 +321,236 @@
      "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
     }
    ]
+  },
+  {
+   "id": "semarshall",
+   "area": "founding",
+   "level": "congress",
+   "title": "Sen. Humphrey Marshall (F-KY): Senate declines to act on fraud and perjury charges",
+   "grade": "g3",
+   "date": "1796",
+   "year": 1796,
+   "president": "George Washington",
+   "party": "Federalist",
+   "finding": "Kentucky's legislature forwarded charges that Marshall had committed fraud and perjury before his election. The Senate dismissed the matter in 1796, holding that it would not try charges for conduct before membership that were not backed by an indictment.",
+   "response": "Marshall asked the Senate to investigate in order to clear his name.",
+   "sources": [
+    {
+     "name": "Cornell LII: Senate treatment of prior misconduct",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-5/clause-2/senate-treatment-of-prior-misconduct"
+    },
+    {
+     "name": "Senate.gov: Expulsion cases",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ]
+  },
+  {
+   "id": "sejsmith",
+   "area": "founding",
+   "level": "congress",
+   "title": "Sen. John Smith (DR-OH) indicted in Burr conspiracy; expulsion fails by one vote",
+   "grade": "g3",
+   "date": "1807–1808",
+   "year": 1808,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "Smith was indicted as an accomplice of Aaron Burr, but the charges were dropped after Burr's acquittal. On April 9, 1808, the Senate voted 19–10 to expel him, one vote short of two-thirds; he resigned at the Ohio legislature's request on April 25, 1808. The case established that the Senate may expel without a criminal conviction.",
+   "response": "Smith denied any knowledge of treasonable designs and said he had dealt with Burr only on business.",
+   "sources": [
+    {
+     "name": "Senate.gov: John Smith expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/Smith_expulsion.htm"
+    },
+    {
+     "name": "Senate Historical Office: John Smith Resigns Under Fire",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090814035118/http://senate.gov/artandhistory/history/minute/John_Smith_Resigns_Under_Fire.htm"
+    }
+   ]
+  },
+  {
+   "id": "sepickering",
+   "area": "founding",
+   "level": "congress",
+   "title": "Sen. Timothy Pickering (F-MA) censured, the first Senate censure",
+   "grade": "g2",
+   "date": "January 2, 1811",
+   "year": 1811,
+   "president": "James Madison",
+   "party": "Federalist",
+   "finding": "Pickering read aloud in open session confidential documents about the West Florida dispute before the Senate had lifted their secrecy. The Senate censured him 20–7 on January 2, 1811, calling it a palpable violation of its rules.",
+   "response": "Pickering argued the documents had effectively been made public already.",
+   "sources": [
+    {
+     "name": "Senate.gov: Timothy Pickering censure case",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/010_TimothyPickering.htm"
+    },
+    {
+     "name": "Senate.gov: Censure cases",
+     "url": "https://www.senate.gov/about/powers-procedures/censure.htm"
+    }
+   ]
+  },
+  {
+   "id": "setappan",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Sen. Benjamin Tappan (D-OH) censured for leaking Texas annexation treaty",
+   "grade": "g2",
+   "date": "May 10, 1844",
+   "year": 1844,
+   "president": "John Tyler",
+   "party": "Democratic",
+   "finding": "Tappan gave a New York newspaper a copy of President Tyler's confidential treaty message on Texas annexation while the Senate was considering it in secret. The Senate censured him by a 38–7 vote (Riddick's gives 35–7) in May 1844.",
+   "response": "Tappan apologized; the Senate then adopted a resolution that no further punishment would be imposed.",
+   "sources": [
+    {
+     "name": "Senate.gov: Benjamin Tappan censure case",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/018BenjaminTappan.htm"
+    },
+    {
+     "name": "Riddick's Senate Procedure: Censure",
+     "url": "https://riddick.gpo.gov/documents/Censure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sepowell",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. Lazarus Powell (D-KY) survives Civil War expulsion attempt",
+   "grade": "g3",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Powell, a former Kentucky governor who had favored neutrality, was accused of disloyalty for sympathizing with secession. In 1862 the Senate rejected the expulsion resolution, finding no evidence of disloyal acts.",
+   "response": "Powell said he was loyal to the Union and had only opposed coercion of the South.",
+   "sources": [
+    {
+     "name": "Senate.gov: Lazarus Powell expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/042LazarusPowell_expulsion.htm"
+    },
+    {
+     "name": "Senate.gov: Expulsion cases",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ]
+  },
+  {
+   "id": "sestark",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. Benjamin Stark (D-OR) seated despite disloyalty charges",
+   "grade": "g3",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Stark, appointed to fill the seat of Sen. Edward Baker, who was killed in battle, was accused of secessionist sympathies on the basis of ex parte affidavits. A committee found him disloyal, but the Senate seated him in 1862 and rejected a resolution to expel him.",
+   "response": "Stark denied disloyalty and challenged the affidavits as one-sided.",
+   "sources": [
+    {
+     "name": "Hinds' Precedents (Senate exclusion and expulsion cases)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V1/html/GPO-HPREC-HINDS-V1-15.htm"
+    },
+    {
+     "name": "Senate.gov: Expulsion cases",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ]
+  },
+  {
+   "id": "sesimmons",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. James F. Simmons (R-RI) resigns facing expulsion over war-contract fees",
+   "grade": "g2",
+   "date": "July–September 1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "Simmons accepted fees, reported as $20,000 in promissory notes, for helping private parties get Union war contracts for rifles. The Judiciary Committee called his conduct 'entirely inexcusable' on July 14, 1862; he resigned on September 5, 1862, before the Senate could vote on expulsion.",
+   "response": "Simmons maintained that he had done nothing that was then illegal.",
+   "sources": [
+    {
+     "name": "Senate.gov: James Simmons expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/043JamesSimmons_expulsion.htm"
+    },
+    {
+     "name": "Senate.gov: Expulsion cases",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ]
+  },
+  {
+   "id": "sepatterson",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. James W. Patterson (R-NH): committee urges expulsion over Crédit Mobilier stock",
+   "grade": "g2",
+   "date": "1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "A Senate select committee found that Patterson had taken Crédit Mobilier stock from Rep. Oakes Ames and testified falsely about it, and it recommended his expulsion in 1873. His term ended in March 1873 before the Senate voted.",
+   "response": "Patterson denied knowing the stock came from Crédit Mobilier and called the report unjust.",
+   "sources": [
+    {
+     "name": "Senate.gov: James Patterson expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/064JamesPatterson_expulsion.htm"
+    },
+    {
+     "name": "Senate.gov: Expulsion cases",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ]
+  },
+  {
+   "id": "secaldwell",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. Alexander Caldwell (R-KS) resigns before expulsion vote over bought election",
+   "grade": "g2",
+   "date": "February–March 1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "A Senate committee reported on February 17, 1873, that Caldwell had won his seat by bribing Kansas legislators. He resigned on March 24, 1873, before the Senate voted on expulsion.",
+   "response": "Caldwell said he had paid only for legitimate campaign expenses.",
+   "sources": [
+    {
+     "name": "Senate.gov: Pomeroy and Caldwell case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/061Pomeroy_Caldwell.htm"
+    },
+    {
+     "name": "Kansas Historical Society: Alexander Caldwell",
+     "url": "https://www.kansashistory.gov/kansapedia/alexander-caldwell/17030"
+    }
+   ]
+  },
+  {
+   "id": "sepomeroy",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Sen. Samuel Pomeroy (R-KS) accused of buying a legislator's vote; Senate takes no action",
+   "grade": "g3",
+   "date": "1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Kansas state senator A. M. York told the legislature that Pomeroy had paid him $7,000 for his vote, and Pomeroy lost re-election. The Senate investigated, but it took no action and his term ended.",
+   "response": "Pomeroy said the money was a sting set up by his opponents.",
+   "sources": [
+    {
+     "name": "Senate.gov: Pomeroy and Caldwell case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/061Pomeroy_Caldwell.htm"
+    },
+    {
+     "name": "Senate.gov: Kansas timeline",
+     "url": "https://www.senate.gov/states/KS/timeline.htm"
+    }
+   ]
   }
  ],
  "links": []
