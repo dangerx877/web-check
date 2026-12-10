@@ -591,6 +591,198 @@
      "url": "https://www.axios.com/2021/02/26/khashoggi-report"
     }
    ]
+  },
+  {
+   "id": "fopifaffinity",
+   "area": "biden",
+   "level": "business",
+   "title": "Saudi wealth fund puts $2 billion into Kushner's Affinity Partners over its own panel's objections",
+   "grade": "g4",
+   "date": "2021–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Six months after leaving his White House post, Jared Kushner's new firm Affinity Partners received about $2 billion from Saudi Arabia's Public Investment Fund. Its screening panel had flagged the management's inexperience, an 'excessive' fee and 'public relations risks', but the board chaired by Crown Prince Mohammed bin Salman overruled it, the New York Times reported in 2022. Kushner had been the administration's main contact with the crown prince.",
+   "response": "Affinity said it went through rigorous screening and that Kushner's ties reflect his diplomatic experience; the Saudi fund declined to comment on its process.",
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://theweek.com/jared-kushner/1012391/jared-kushners-firm-got-2-billion-from-saudi-wealth-fund-run-by-crown-prince"
+    },
+    {
+     "name": "The Real Deal",
+     "url": "https://therealdeal.com/2022/04/11/jared-kushner-raised-2b-from-saudi-prince-mbs/"
+    }
+   ]
+  },
+  {
+   "id": "fosaudihotel",
+   "area": "trump1",
+   "level": "business",
+   "title": "Saudi-paid lobbyists book about 500 room-nights at Trump's Washington hotel",
+   "grade": "g4",
+   "date": "2016–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Lobbyists working for Saudi Arabia booked roughly 500 room-nights at the Trump International Hotel in Washington from December 2016 to February 2017, spending about $270,000 to house U.S. veterans flown in to lobby against the 9/11 victims' law (JASTA), the Washington Post reported from FARA filings. Many veterans said they were not told the trips were Saudi-funded.",
+   "response": "The Trump Organization said it donates profits from foreign-government patronage to the Treasury; the lobbying firm said it chose the hotel for location and price.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2018/12/05/saudi-lobbyists-trump-dc-hotel-booked/"
+    },
+    {
+     "name": "Center for American Progress",
+     "url": "https://www.americanprogress.org/article/trumps-conflicts-interest-saudi-arabia/"
+    }
+   ]
+  },
+  {
+   "id": "fochinatm",
+   "area": "trump1",
+   "level": "business",
+   "title": "China grants Trump preliminary approval for 38 trademarks after he takes office",
+   "grade": "g4",
+   "date": "February–March 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March 2017 China's trademark office gave preliminary approval to 38 trademarks for Trump-linked businesses, filed in April 2016, after awarding him a long-contested 'Trump' construction mark in February. Critics said foreign-government grants of valuable rights could violate the Emoluments Clause; no court ruled on the trademarks.",
+   "response": "The Trump Organization said the filings were defensive, to block squatters and counterfeiters, not to start businesses in China.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2017/04/27/525749738/questions-linger-about-trumps-foreign-business-ties-and-the-emoluments-clause"
+    },
+    {
+     "name": "Center for American Progress",
+     "url": "https://www.americanprogress.org/article/trumps-conflicts-interest-china/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2017/04/30/trump-conflicts-of-interest/"
+    }
+   ]
+  },
+  {
+   "id": "fogarcialuna",
+   "area": "biden",
+   "level": "executive",
+   "title": "Mexico's former security chief Genaro García Luna convicted of taking cartel bribes, gets 38 years",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Genaro García Luna, Mexico's secretary of public security from 2006 to 2012 and a close U.S. counternarcotics partner, was convicted in Brooklyn in February 2023 of taking millions in bribes from the Sinaloa cartel. On October 16, 2024 he was sentenced to more than 38 years and fined $2 million; the court found he tried to bribe inmates to give false testimony.",
+   "response": "García Luna maintained his innocence. Former President Felipe Calderón said he knew nothing of the bribes.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/ex-mexican-secretary-public-security-genaro-garcia-luna-sentenced-over-38-years"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/world/mexico-ex-drug-czar-sentenced-cartel-bribes-rcna175877"
+    }
+   ]
+  },
+  {
+   "id": "fojoh",
+   "area": "biden",
+   "level": "executive",
+   "title": "Former Honduran President Juan Orlando Hernández convicted of drug trafficking, sentenced to 45 years",
+   "grade": "g1",
+   "date": "2022–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Juan Orlando Hernández, president of Honduras from 2014 to 2022 and a U.S. security partner, was extradited in 2022 and convicted in Manhattan in March 2024 of conspiring to import tons of cocaine, with prosecutors saying he took cartel bribes to protect traffickers. He was sentenced to 45 years.",
+   "response": "Hernández maintained he was framed by traffickers he had extradited.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/02/nx-s1-5628382/trump-pardons-honduran-ex-president-juan-orlando-hernandez"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/files/2025-12-04_IN12621_bdcd30580b318ab4295f75eaea1804be522fb8cc.html"
+    }
+   ]
+  },
+  {
+   "id": "fojohpardon",
+   "area": "biden",
+   "level": "president",
+   "title": "Trump pardons ex-Honduran President Hernández days after backing his party's candidate",
+   "grade": "g4",
+   "date": "November–December 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On November 28, 2025, as Honduras voted, Trump announced a 'full and complete pardon' for Hernández while endorsing Nasry Asfura of Hernández's National Party; he granted it December 1 and Hernández left prison that day, about 18 months into a 45-year sentence. Analysts tied the pardon to efforts to sway the Honduran election, and it cut against the administration's stated anti-cartel campaign.",
+   "response": "Trump said Hernández had been treated very harshly and unfairly. Sen. Catherine Cortez Masto (D) said he had helped the Sinaloa cartel; Honduras's attorney general said his office would pursue justice.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/02/nx-s1-5628382/trump-pardons-honduran-ex-president-juan-orlando-hernandez"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/12/2/juan-orlando-hernandez-freed-after-trumps-full-and-complete-pardon"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12621/IN12621.3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fonadine",
+   "area": "biden",
+   "level": "business",
+   "title": "Nadine Menendez convicted in Egypt-linked gold-bar bribery scheme, gets 54 months",
+   "grade": "g1",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Nadine Menendez, wife of former Sen. Bob Menendez, was convicted in April 2025 of bribery, acting as a foreign-agent conspirator for Egypt, and obstruction, for brokering cash, gold and a car from businessmen seeking the senator's help, including for Egypt's government. On September 11, 2025, Judge Sidney Stein sentenced her to 54 months, below prosecutors' request, citing her breast cancer in delaying her surrender.",
+   "response": "Her defense blamed her husband and said she would appeal.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/nadine-menendez-sentenced-54-months-prison-bribery-foreign-agent-and-obstruction"
+    },
+    {
+     "name": "New Jersey Monitor",
+     "url": "https://newjerseymonitor.com/2025/09/11/ex-senators-wife-gets-4-5-years-in-prison-for-global-bribery-scheme/"
+    }
+   ]
+  },
+  {
+   "id": "fohana",
+   "area": "biden",
+   "level": "business",
+   "title": "Egyptian-American businessman Wael Hana and developer Fred Daibes sentenced for bribing Menendez",
+   "grade": "g1",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Wael Hana, whose company IS EG Halal won an Egyptian government monopoly on halal certification of U.S. food exports, and New Jersey developer Fred Daibes were convicted with Sen. Bob Menendez in July 2024. In January 2025 Hana got about eight years and a $1.3 million fine, and Daibes seven years and a $1.75 million fine. Prosecutors said Hana served as a conduit between Menendez and Egyptian officials.",
+   "response": "Both men denied bribery and appealed.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/former-us-senator-robert-menendez-sentenced-11-years-prison-bribery-foreign-agent-and"
+    },
+    {
+     "name": "The Real Deal",
+     "url": "https://therealdeal.com/new-york/tristate/2025/01/29/new-jersey-developer-tied-to-menendez-scandal-sentenced"
+    }
+   ]
   }
  ],
  "links": []
