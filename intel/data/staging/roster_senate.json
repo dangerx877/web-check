@@ -1050,7 +1050,7 @@
    "president": "George H. W. Bush",
    "party": "Republican",
    "finding": "The Senate Ethics Committee found in August 1992 that Hatfield had failed to disclose gifts, including from the president of the University of South Carolina, whose school later received federal funds he supported, and called his conduct improper. It issued a rebuke but did not recommend censure.",
-   "response": "Hatfield accepted the committee's report and apologized.",
+   "response": "Hatfield accepted the committee's report without dispute.",
    "sources": [
     {
      "name": "Christianity Today: Ethics Panel Rebukes Hatfield",
@@ -1253,7 +1253,7 @@
    "president": "Donald Trump",
    "party": "Democratic",
    "finding": "After Kelly, a retired Navy captain, joined other Democratic lawmakers in a video telling troops they may refuse unlawful orders, Defense Secretary Pete Hegseth issued a letter of censure on January 5, 2026, and began proceedings to reduce his retired rank and pay. On February 12, 2026, Judge Richard Leon temporarily blocked any adverse action, finding the Pentagon had 'trampled on Senator Kelly's First Amendment freedoms.'",
-   "response": "Hegseth called the video seditious and vowed an immediate appeal; Kelly said the case might not be over.",
+   "response": "President Trump called the video seditious and Hegseth vowed an immediate appeal; Kelly said the case might not be over.",
    "sources": [
     {
      "name": "NPR: Mark Kelly lawsuit against Hegseth",
@@ -1266,5 +1266,300 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "semason",
+   "to": "hblount",
+   "type": "s",
+   "why": "The 1861 mass expulsion relied on the Blount precedent that the Senate may expel for disloyal conduct without a criminal trial."
+  },
+  {
+   "from": "sebreckinridge",
+   "to": "semason",
+   "type": "t",
+   "why": "Breckinridge was expelled five months after the ten Southern senators, on the same charge of supporting the Confederacy."
+  },
+  {
+   "from": "sesebastian",
+   "to": "semason",
+   "type": "t",
+   "why": "Sebastian was expelled in the same July 1861 vote; only his expulsion was later rescinded."
+  },
+  {
+   "from": "sewjohnson",
+   "to": "sepolk",
+   "type": "t",
+   "why": "The two Missouri senators were expelled together on January 10, 1862."
+  },
+  {
+   "from": "sebright",
+   "to": "sepowell",
+   "type": "s",
+   "why": "After Bright's expulsion over a letter, senators weighing Powell's case demanded proof of disloyal acts rather than sympathies, and he kept his seat."
+  },
+  {
+   "from": "sestark",
+   "to": "sepowell",
+   "type": "t",
+   "why": "Stark and Powell were both 1862 Democrats accused of disloyalty whom the Senate declined to expel."
+  },
+  {
+   "from": "sejsmith",
+   "to": "hburr",
+   "type": "s",
+   "why": "Smith's indictment and expulsion case grew directly out of Aaron Burr's alleged western conspiracy."
+  },
+  {
+   "from": "sejsmith",
+   "to": "hblount",
+   "type": "s",
+   "why": "The Smith case extended the Blount precedent, asserting the Senate could expel without an indictment or conviction."
+  },
+  {
+   "from": "semarshall",
+   "to": "sejsmith",
+   "type": "s",
+   "why": "The Senate declined to try Marshall without an indictment in 1796, then reversed that position in Smith's 1808 case."
+  },
+  {
+   "from": "sepickering",
+   "to": "setappan",
+   "type": "s",
+   "why": "Both censures punished senators for disclosing confidential executive documents, setting the Senate's secrecy precedent."
+  },
+  {
+   "from": "setappan",
+   "to": "hcensure",
+   "type": "t",
+   "why": "Tappan's censure came a decade after the Senate's 1834 censure of President Jackson, under the same Senate censure power."
+  },
+  {
+   "from": "sesimmons",
+   "to": "gwarprofit",
+   "type": "t",
+   "why": "Simmons's fee for brokering arms contracts was part of the Civil War procurement abuses."
+  },
+  {
+   "from": "sepatterson",
+   "to": "gcreditmob",
+   "type": "s",
+   "why": "The committee recommending Patterson's expulsion was formed to investigate Crédit Mobilier stock given to members of Congress."
+  },
+  {
+   "from": "sepatterson",
+   "to": "ccreditmob",
+   "type": "t",
+   "why": "Patterson's case ran alongside the 1873 House censures of Reps. Oakes Ames and James Brooks."
+  },
+  {
+   "from": "secaldwell",
+   "to": "sepomeroy",
+   "type": "t",
+   "why": "Both Kansas senators faced 1873 bribery-of-legislators investigations in the same Senate inquiry."
+  },
+  {
+   "from": "secaldwell",
+   "to": "g17th",
+   "type": "a",
+   "why": "Cases of senators buying legislators' votes, like Caldwell's, were cited in the push for direct election of senators."
+  },
+  {
+   "from": "seclark",
+   "to": "g17th",
+   "type": "s",
+   "why": "Clark's bought election in Montana became a leading argument for the 17th Amendment."
+  },
+  {
+   "from": "seclark",
+   "to": "glorimer",
+   "type": "t",
+   "why": "Clark and Lorimer were the two great legislative-bribery seat cases before the 17th Amendment."
+  },
+  {
+   "from": "sedorsey",
+   "to": "gstarroute",
+   "type": "s",
+   "why": "Dorsey was the leading defendant in the Star Route mail-contract prosecutions."
+  },
+  {
+   "from": "sequay",
+   "to": "g17th",
+   "type": "t",
+   "why": "Quay's arrest helped cause the 1899 deadlock that left a Pennsylvania seat empty, the kind of legislative breakdown the 17th Amendment ended."
+  },
+  {
+   "from": "setillman",
+   "to": "semclaurin",
+   "type": "s",
+   "why": "The two South Carolina senators were censured together for the same fight."
+  },
+  {
+   "from": "sedietrich",
+   "to": "sejhmitchell",
+   "type": "t",
+   "why": "Dietrich and Mitchell were among the senators indicted during Theodore Roosevelt's 1903–1905 public-land and postal fraud prosecutions."
+  },
+  {
+   "from": "sejhmitchell",
+   "to": "seburton",
+   "type": "t",
+   "why": "Mitchell and Burton were convicted in 1905–1906, the first senators convicted while in office."
+  },
+  {
+   "from": "seburton",
+   "to": "cbribery201",
+   "type": "s",
+   "why": "Burton was convicted under the law barring members from taking pay in matters before federal agencies, a predecessor of today's federal bribery and conflict statutes."
+  },
+  {
+   "from": "senewberry",
+   "to": "gpublicity",
+   "type": "s",
+   "why": "Newberry was prosecuted under the spending limits added by the 1910–1911 Publicity Act amendments."
+  },
+  {
+   "from": "senewberry",
+   "to": "gfcpa1925",
+   "type": "s",
+   "why": "The Supreme Court's reversal in Newberry left primaries unregulated and shaped the 1925 Federal Corrupt Practices Act."
+  },
+  {
+   "from": "sewheeler",
+   "to": "gteapot",
+   "type": "a",
+   "why": "Wheeler's indictment came while he was investigating Attorney General Daugherty during the Teapot Dome era; he said it was retaliation."
+  },
+  {
+   "from": "sefsmith",
+   "to": "gfcpa1925",
+   "type": "t",
+   "why": "Smith and Vare's 1926 campaign spending cases came right after the 1925 Federal Corrupt Practices Act and exposed its limits."
+  },
+  {
+   "from": "sevare",
+   "to": "sefsmith",
+   "type": "t",
+   "why": "The Senate weighed the Vare and Smith 1926 spending cases together and seated neither."
+  },
+  {
+   "from": "selanger",
+   "to": "selafollette",
+   "type": "t",
+   "why": "The Senate cleared both men of expulsion charges and paid their legal costs."
+  },
+  {
+   "from": "sebilbo",
+   "to": "ntrumancomm",
+   "type": "s",
+   "why": "The war-investigating committee that reported on Bilbo's contractor gifts was the successor to the Truman Committee."
+  },
+  {
+   "from": "sedodd",
+   "to": "wsenethics",
+   "type": "s",
+   "why": "Dodd was the first case of the Senate ethics committee created after the Bobby Baker scandal."
+  },
+  {
+   "from": "sedodd",
+   "to": "nmccensure",
+   "type": "t",
+   "why": "Dodd's 1967 censure was the Senate's first since McCarthy in 1954."
+  },
+  {
+   "from": "setalmadge",
+   "to": "sedodd",
+   "type": "s",
+   "why": "The 1968 Senate conduct and disclosure rules adopted after Dodd's case were the basis for charges against Talmadge."
+  },
+  {
+   "from": "sebrewster",
+   "to": "cbribery201",
+   "type": "s",
+   "why": "Brewster was convicted under the federal gratuity provision of 18 U.S.C. 201."
+  },
+  {
+   "from": "sebrewster",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Brewster's case was an early test of the bribery-versus-gratuity distinction the Supreme Court revisited in Snyder."
+  },
+  {
+   "from": "segurney",
+   "to": "wnixonimpeach",
+   "type": "t",
+   "why": "Gurney was Nixon's chief defender on the Senate Watergate Committee in the months before his own indictment."
+  },
+  {
+   "from": "sewilliams",
+   "to": "cabscam",
+   "type": "s",
+   "why": "Williams was the only senator convicted in Abscam and resigned as the Senate debated his expulsion."
+  },
+  {
+   "from": "sewilliams",
+   "to": "wabscam",
+   "type": "s",
+   "why": "Williams's expulsion case followed his Abscam bribery conviction."
+  },
+  {
+   "from": "sedurenberger95",
+   "to": "xdurenberger",
+   "type": "s",
+   "why": "The 1995 guilty plea was the criminal outcome of the condo-reimbursement conduct for which the Senate denounced him in 1990."
+  },
+  {
+   "from": "sehatfield",
+   "to": "ckeating5",
+   "type": "t",
+   "why": "Hatfield's 1992 rebuke followed the Keating Five reprimands as the Ethics Committee stepped up gift and favor cases."
+  },
+  {
+   "from": "setorricelli",
+   "to": "semenendez15",
+   "type": "t",
+   "why": "Both New Jersey Democrats were formally admonished for accepting gifts from benefactors they helped."
+  },
+  {
+   "from": "sedomenici",
+   "to": "pusattys",
+   "type": "s",
+   "why": "Domenici's call to David Iglesias was part of the 2006 U.S. attorney firings controversy."
+  },
+  {
+   "from": "seburris",
+   "to": "cblago",
+   "type": "s",
+   "why": "Burris was appointed by Gov. Blagojevich, whose attempt to sell the same seat led to his impeachment and conviction."
+  },
+  {
+   "from": "seensign",
+   "to": "xcraig",
+   "type": "t",
+   "why": "Ensign and Craig were Republican senators hit by sex scandals in 2007–2009 that ended their Senate careers."
+  },
+  {
+   "from": "seedwards",
+   "to": "cfeca",
+   "type": "s",
+   "why": "Edwards was charged under federal campaign contribution limits created by the Federal Election Campaign Act."
+  },
+  {
+   "from": "semenendez15",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "The judge cited McDonnell v. United States in acquitting Menendez on some counts, which led prosecutors to drop the case."
+  },
+  {
+   "from": "semenendez15",
+   "to": "cmenendez",
+   "type": "s",
+   "why": "After the first case collapsed, Menendez was indicted again in 2023 and convicted in 2024."
+  },
+  {
+   "from": "sekelly",
+   "to": "iran",
+   "type": "t",
+   "why": "The 'illegal orders' video and Kelly's censure came amid disputes over military actions without congressional authorization."
+  }
+ ]
 }

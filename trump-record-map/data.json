@@ -16691,7 +16691,7 @@
    "level": "state",
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "snmandel",
@@ -22908,6 +22908,1128 @@
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/politics/congress/former-pennsylvania-democratic-congressman-charged-bribery-ballot-stuffing-n1234704"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "foxyz",
+   "area": "founding",
+   "level": "executive",
+   "title": "XYZ Affair: French agents demand a bribe from U.S. envoys",
+   "grade": "g4",
+   "date": "1797–1798",
+   "year": 1798,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "Agents of French Foreign Minister Talleyrand, labeled X, Y and Z by Adams, told U.S. envoys Pinckney, Marshall and Gerry that talks required a $250,000 payment to Talleyrand and a $10 million loan to France. The envoys refused. Adams released the dispatches in 1798, setting off the undeclared Quasi-War with France.",
+   "response": "Jefferson and the Republicans believed Adams and the Federalists overreacted to the dispatches; France denied official sanction of the demands.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/event/XYZ-Affair"
+    },
+    {
+     "name": "Office of the Historian",
+     "url": "https://history.state.gov/milestones/1784-1800/xyz"
+    },
+    {
+     "name": "Monticello",
+     "url": "https://www.monticello.org/encyclopedia/xyz-affair"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "foriady",
+   "area": "recent",
+   "level": "business",
+   "title": "Lippo Group's James Riady pleads guilty, pays record $8.6 million fine for foreign-funded donations",
+   "grade": "g1",
+   "date": "January 2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Indonesian Lippo Group executive James Riady pleaded guilty to a felony conspiracy for reimbursing U.S. campaign donors with foreign corporate funds, including contributions tied to Bill Clinton's 1992 campaign. He agreed to a record $8.6 million criminal fine, two years' probation and 400 hours of community service. Former Lippo executive John Huang was a central figure in the 1996 Democratic fundraising probe.",
+   "response": "Riady accepted the plea; the Lippo Group did not contest the charge.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archive/opa/pr/2001/January/017crm.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/clinton-donor-pleads-guilty"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fotongsun",
+   "area": "recent",
+   "level": "business",
+   "title": "Koreagate figure Tongsun Park convicted as an unregistered agent of Saddam Hussein's Iraq",
+   "grade": "g1",
+   "date": "2006–2007",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "South Korean businessman Tongsun Park, central to the 1970s Koreagate influence scandal, was convicted by a federal jury in July 2006 of conspiracy, money laundering and acting as an unregistered agent of Iraq while Baghdad sought influence over the UN Oil-for-Food program. He was sentenced to five years in prison in February 2007.",
+   "response": "Park maintained he was a legitimate businessman and lobbyist and denied knowingly acting for Iraq.",
+   "sources": [
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/07/federal-jury-convicts-ex-lobbyist-in/"
+    },
+    {
+     "name": "New York Sun",
+     "url": "https://www.nysun.com/article/national-south-korean-businessman-park-is-sentenced-in-oil"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fosiemens",
+   "area": "recent",
+   "level": "business",
+   "title": "Siemens pleads guilty, pays $800 million in then-record FCPA case",
+   "grade": "g1",
+   "date": "December 2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "German conglomerate Siemens AG pleaded guilty to FCPA books-and-records and internal-controls violations after paying bribes worldwide; three subsidiaries also pleaded guilty. It paid a $450 million criminal fine and $350 million in SEC disgorgement, the largest FCPA penalty to that date, and more than $1.6 billion including German penalties.",
+   "response": "Siemens cooperated, replaced top management and rebuilt its compliance program.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archive/opa/documents/siemens.pdf"
+    },
+    {
+     "name": "Ropes & Gray",
+     "url": "https://www.ropesgray.com/en/newsroom/alerts/2008/12/siemens-agrees-to-pay-the-largest-fcpa-penalty-ever-imposed"
+    },
+    {
+     "name": "Stanford FCPA Clearinghouse",
+     "url": "https://fcpa.stanford.edu/enforcement-action.html?id=194"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "foalstom",
+   "area": "recent",
+   "level": "business",
+   "title": "France's Alstom pleads guilty, pays $772 million for bribes abroad",
+   "grade": "g1",
+   "date": "December 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Alstom S.A. pleaded guilty to FCPA books-and-records and internal-controls charges and paid a $772.29 million criminal fine, then the largest FCPA criminal penalty. Prosecutors said it paid more than $75 million in bribes to win about $4 billion in projects in Indonesia, Egypt, Saudi Arabia, the Bahamas and elsewhere. Two U.S. subsidiaries entered deferred prosecution agreements; several executives were charged.",
+   "response": "Alstom accepted responsibility. Former executive Frédéric Pierucci later argued the U.S. used the case as leverage as GE acquired Alstom's power business, a claim U.S. officials did not accept.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/alstom-pleads-guilty-and-agrees-pay-772-million-criminal-penalty-resolve-foreign-bribery"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2014/12/22/alstom-to-pay-record-772-million-to-settle-bribery-charges/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "foodebrecht",
+   "area": "recent",
+   "level": "business",
+   "title": "Brazil's Odebrecht and Braskem plead guilty, pay at least $3.5 billion worldwide",
+   "grade": "g1",
+   "date": "December 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Brazilian builder Odebrecht and petrochemical affiliate Braskem pleaded guilty in Brooklyn to conspiring to violate the FCPA, in a scheme that grew out of Brazil's Car Wash probe and ran for more than a decade across many countries. The combined U.S., Brazilian and Swiss penalties were at least $3.5 billion, then the largest foreign-bribery resolution. Braskem's U.S. criminal penalty was $632 million.",
+   "response": "Odebrecht publicly apologized in Brazil and said it could pay only about $2.6 billion, which the court accepted.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/odebrecht-and-braskem-plead-guilty-and-agree-pay-least-35-billion-global-penalties-resolve"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/12/21/506297795/justice-department-announces-largest-corporate-bribery-penalty-ever"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "foembraer",
+   "area": "recent",
+   "level": "business",
+   "title": "Brazilian planemaker Embraer pays $205 million over bribes in three countries",
+   "grade": "g2",
+   "date": "October 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Embraer S.A. entered a deferred prosecution agreement with a $107 million penalty and paid more than $98 million in SEC disgorgement and interest. The SEC said it made more than $83 million in profits from bribes paid through agents to officials in the Dominican Republic, Saudi Arabia and Mozambique.",
+   "response": "Embraer cooperated and agreed to an independent compliance monitor.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/embraer-agrees-pay-more-107-million-resolve-foreign-corrupt-practices-act-charges"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2016-224"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fotelia",
+   "area": "trump1",
+   "level": "business",
+   "title": "Sweden's Telia pays $965 million over bribes to Uzbek president's daughter's circle",
+   "grade": "g1",
+   "date": "September 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Telia Company AB entered a deferred prosecution agreement and its Uzbek subsidiary Coscom pleaded guilty to FCPA conspiracy over bribes tied to Gulnara Karimova, daughter of Uzbekistan's president. Telia agreed to more than $965 million in U.S. and Dutch penalties, including a DOJ criminal fine over $508 million and $457 million in SEC disgorgement.",
+   "response": "Telia accepted responsibility and said it had overhauled its management and compliance.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/telia-company-ab-and-its-uzbek-subsidiary-enter-global-foreign-bribery-resolution-more-965"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2017-171"
+    },
+    {
+     "name": "OCCRP",
+     "url": "https://www.occrp.org/en/daily/7032-telia-to-pay-us-965-million-to-resolve-karimova-bribery-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fopetrobras",
+   "area": "trump1",
+   "level": "business",
+   "title": "Brazil's state oil company Petrobras pays $853 million in U.S. bribery case",
+   "grade": "g2",
+   "date": "September 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Petrobras, Brazil's state-controlled oil company, entered a non-prosecution agreement and agreed to an $853.2 million criminal penalty, 80 percent of it credited to Brazil. DOJ said executives facilitated bribes to Brazilian politicians and parties, and that one executive directed payments to stop a parliamentary inquiry. A related SEC settlement brought combined amounts to about $1.8 billion.",
+   "response": "Petrobras said it had been a victim of the Car Wash scheme while accepting responsibility for its executives' acts; it received cooperation credit and no monitor.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/petr-leo-brasileiro-sa-petrobras-agrees-pay-more-850-million-fcpa-violations"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2018-215"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "foericsson",
+   "area": "biden",
+   "level": "business",
+   "title": "Ericsson pays over $1 billion for bribery, then pleads guilty for breaching its deal",
+   "grade": "g1",
+   "date": "2019–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Swedish telecom firm Ericsson entered a 2019 deferred prosecution agreement and paid more than $1 billion to DOJ and the SEC over bribery in Djibouti, China, Vietnam, Indonesia and Kuwait. In March 2023 it pleaded guilty and paid an additional $206.7 million after DOJ found it breached the agreement, including by failing to disclose misconduct tied to its Iraq business.",
+   "response": "Ericsson accepted the breach finding and said it was strengthening compliance.",
+   "sources": [
+    {
+     "name": "Justice Department (2019)",
+     "url": "https://www.justice.gov/opa/pr/ericsson-agrees-pay-over-1-billion-resolve-fcpa-case"
+    },
+    {
+     "name": "Justice Department (2023)",
+     "url": "https://www.justice.gov/usao-sdny/pr/ericsson-plead-guilty-and-pay-over-206-million-following-breach-2019-fcpa-deferred"
+    },
+    {
+     "name": "ICIJ",
+     "url": "https://www.icij.org/investigations/ericsson-list/ericsson-agrees-to-206m-plea-bargain-with-us-in-bribery-case/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "foairbus",
+   "area": "trump1",
+   "level": "business",
+   "title": "Airbus pays $3.9 billion to U.S., France and U.K. over bribes and export filings",
+   "grade": "g2",
+   "date": "January 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "European aircraft maker Airbus SE entered a U.S. deferred prosecution agreement for conspiracy to violate the FCPA and arms-export (ITAR) rules, part of a global resolution of more than $3.9 billion, then the largest foreign-bribery resolution. The U.S. share was about $527 million; DOJ said Airbus falsely reported commissions to agents for more than five years to obtain military export licenses.",
+   "response": "Airbus accepted the settlements and said it had transformed its compliance practices.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/airbus-agrees-pay-over-39-billion-global-penalties-resolve-foreign-bribery-and-itar-case"
+    },
+    {
+     "name": "Ropes & Gray",
+     "url": "https://www.ropesgray.com/en/newsroom/alerts/2020/01/Four-Years-and-Almost-4-Billion-Airbus-Corruption-Investigations-End-with-Sky-High-Fine"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "foglencore",
+   "area": "biden",
+   "level": "business",
+   "title": "Swiss commodity giant Glencore pleads guilty to bribery and market manipulation",
+   "grade": "g1",
+   "date": "May 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Glencore International A.G. and Glencore Ltd. pleaded guilty and agreed to pay over $1.1 billion to U.S. authorities to resolve foreign-bribery charges (payments to officials in several African and Latin American countries) and oil-market manipulation. Parallel U.K. and Brazilian cases added to the total.",
+   "response": "Glencore said the conduct reflected past practices and that it had strengthened its ethics and compliance program.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/gallery/glencore-entered-guilty-pleas-foreign-bribery-and-market-manipulation-schemes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fogoldman",
+   "area": "trump1",
+   "level": "business",
+   "title": "Goldman Sachs pays $2.9 billion over Malaysia's 1MDB fund; Malaysian unit pleads guilty",
+   "grade": "g1",
+   "date": "October 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Goldman Sachs paid more than $2.9 billion in a coordinated U.S. and foreign resolution over bond deals for Malaysia's 1MDB state fund, from which more than $2.7 billion was misappropriated; its Malaysian subsidiary pleaded guilty to FCPA conspiracy and the parent entered a deferred prosecution agreement. Bankers bribed Malaysian and Abu Dhabi officials with help from financier Jho Low.",
+   "response": "Goldman acknowledged the misconduct of former employees; its CEO had apologized to the people of Malaysia in 2018.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-investment-banker-sentenced-27b-bribery-and-money-laundering-scheme"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/ex-goldman-sachs-banker-sentenced-to-10-years-in-prison-in-1mdb-fraud"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fong",
+   "area": "biden",
+   "level": "business",
+   "title": "Goldman bankers Roger Ng and Tim Leissner sentenced in 1MDB scheme",
+   "grade": "g1",
+   "date": "2022–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Former Goldman managing director Roger Ng was convicted by a jury in 2022 and sentenced in March 2023 to 10 years for bribery and money laundering in the 1MDB scheme. His boss Tim Leissner pleaded guilty in 2018, testified against Ng, and was sentenced in May 2025 to two years.",
+   "response": "Ng argued he was a scapegoat for Leissner and Goldman; the judge said 'the only explanation for your conduct is greed.'",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/former-goldman-sachs-managing-director-sentenced-10-years-prison-his-role-massive"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/03/10/ex-goldman-banker-ng-sentenced-to-10-years-prison-1mdb-corruption-case.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/ex-goldman-sachs-banker-gets-2-years-prison-1mdb-malaysia-rcna209899?rand=26684"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fojholow",
+   "area": "trump1",
+   "level": "business",
+   "title": "Malaysian financier Jho Low charged in 1MDB theft; U.S. recovers about $1.4 billion",
+   "grade": "g5",
+   "date": "2018–2024",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Low Taek Jho (Jho Low) was charged with conspiring to launder billions embezzled from 1MDB and to violate the FCPA and remains a fugitive. In 2019 he and his family agreed to forfeit more than $700 million in assets in the U.S., U.K. and Switzerland, and DOJ says it has recovered or helped return about $1.4 billion to Malaysia. Some of his money was funneled into the 2012 U.S. election through Pras Michel.",
+   "response": "Low denies wrongdoing; the 2019 forfeiture settlement contained no admission of guilt.",
+   "sources": [
+    {
+     "name": "Justice Department (2019)",
+     "url": "https://www.justice.gov/opa/pr/united-states-reaches-settlement-recover-more-700-million-assets-allegedly-traceable"
+    },
+    {
+     "name": "Justice Department (2024)",
+     "url": "https://www.justice.gov/opa/pr/justice-department-recover-over-100-million-additional-funds-linked-1mdb-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/10/31/775065470/u-s-recovers-more-than-700-million-in-malaysian-slush-fund-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fozarrab",
+   "area": "trump1",
+   "level": "business",
+   "title": "Turkish gold trader Reza Zarrab pleads guilty; Halkbank executive Hakan Atilla convicted",
+   "grade": "g1",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Gold trader Reza Zarrab pleaded guilty in October 2017 to helping Iran evade U.S. sanctions and testified that Turkish officials were bribed to facilitate the scheme. On January 3, 2018, a Manhattan jury convicted Halkbank deputy general manager Mehmet Hakan Atilla on five of six counts, including bank fraud and conspiracy.",
+   "response": "Turkey's government called the verdict a 'scandalous' interference in its internal affairs and said the case was a plot against Turkey.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/turkish-banker-convicted-conspiring-evade-us-sanctions-against-iran-and-other-offenses"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2018/01/04/575609816/scandalous-decision-how-a-turkish-bankers-conviction-in-u-s-is-roiling-ankara"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fohalkbank",
+   "area": "trump1",
+   "level": "business",
+   "title": "Turkey's state-owned Halkbank indicted for helping Iran evade sanctions; courts reject immunity",
+   "grade": "g5",
+   "date": "2019–2025",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In October 2019 prosecutors in Manhattan charged Halkbank with fraud, money laundering and sanctions conspiracy for moving billions in Iranian oil revenue. The Supreme Court held in April 2023 that the Foreign Sovereign Immunities Act does not bar the prosecution; the Second Circuit rejected common-law immunity in October 2024, and the Supreme Court declined review in October 2025.",
+   "response": "Halkbank pleaded not guilty and argued that as a state-owned bank it was immune; Turkey called the case politically motivated.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/04/19/supreme-court-says-turkey-owned-bank-can-be-prosecuted-for-iran-sanctions-violations.html"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supct/cert/21-1450"
+    },
+    {
+     "name": "ABA Banking Journal",
+     "url": "https://bankingjournal.aba.com/2025/11/u-s-supreme-court-declines-to-review-second-circuit-ruling-on-foreign-sovereign-immunity/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fohalkbolton",
+   "area": "trump1",
+   "level": "president",
+   "title": "Bolton: Trump told Erdogan he would 'take care of' the Halkbank case",
+   "grade": "g5",
+   "date": "2018–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In his June 2020 memoir, former national security adviser John Bolton wrote that after Turkish President Erdogan sent a memo insisting Halkbank was innocent, Trump told Erdogan he would take care of things, saying the Southern District prosecutors were not his people. Sen. Ron Wyden called the account damning and sought more information. No court or inspector general examined the claim.",
+   "response": "Turkey's communications director called Bolton's account one-sided and manipulative; Trump disputed Bolton's book generally. The indictment went forward in 2019.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2020-06-18/bolton-book-shows-trump-eager-to-help-autocrats-in-u-s-courts"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://al-monitor.com/originals/2020/06/bolton-trump-halkbank-erdogan-drop-charges-schiff-wyden.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fohalkdpa",
+   "area": "biden",
+   "level": "executive",
+   "title": "Justice Department agrees to end Halkbank prosecution with no fine or admission",
+   "grade": "g3",
+   "date": "March 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March 2026 DOJ and Halkbank agreed to a deferred prosecution agreement under which the bank hires a compliance reviewer and avoids certain Iran-linked transactions, pays no fine, admits no wrongdoing, and the parties later seek dismissal. Prosecutors cited foreign-policy considerations, including Turkey's help with the Israel-Hamas ceasefire. Reports said Turkish officials had floated a roughly $100 million resolution at a September 2025 Erdogan-Trump meeting; Judge Richard Berman's approval was required.",
+   "response": "DOJ said the deal served U.S. foreign-policy interests; critics said it rewarded political pressure after courts had rejected every immunity argument.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/3/10/us-to-end-prosecution-of-turkiyes-halkbank-over-alleged-business-with-iran"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/doj-says-deal-reached-to-end-case-against-turkeys-halkbank"
+    },
+    {
+     "name": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/halkbank-doj-aml-iran-sanctions-turkey-agreement-case-dismiss/814330/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "fokian",
+   "area": "biden",
+   "level": "business",
+   "title": "Flynn partner Bijan Kian's Turkey agent conviction vacated; case dropped",
+   "grade": "g3",
+   "date": "2018–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Bijan Kian (Rafiekian), Michael Flynn's business partner, was convicted in July 2019 of acting as an unregistered agent of Turkey in a lobbying campaign against cleric Fethullah Gulen, paid through Turkish businessman Ekim Alptekin's company. The trial judge vacated the verdict; the Fourth Circuit reinstated it in 2021, then upheld a new-trial order in 2023, and DOJ dismissed the case in September 2023. Flynn admitted false FARA filings about the Turkey work in his own plea.",
+   "response": "Kian maintained he acted for a private client, not Turkey's government; Alptekin denied directing the work for Ankara.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/fourth-circuit-upholds-jury-conviction-foreign-agent-prosecution"
+    },
+    {
+     "name": "Justia (4th Cir. 2021)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/19-4803/19-4803-2021-03-18.html"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2023/sep/11/justice-dept-drops-case-against-bijan-rafiekian-fo/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "foira",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Mueller indicts Russia's Internet Research Agency and 13 Russians; GRU officers charged for 2016 hacks",
+   "grade": "g3",
+   "date": "2018–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In February 2018 special counsel Robert Mueller charged the St. Petersburg troll farm Internet Research Agency, two Concord companies and 13 Russians with defrauding the U.S. by impersonating Americans online to influence the 2016 election; in July 2018 he charged 12 GRU military-intelligence officers with hacking Democratic Party and Clinton campaign emails. In March 2020 DOJ dropped the case against Concord, the only defendant to appear, citing risks to sensitive evidence; the individual defendants remain charged and at large.",
+   "response": "Russia denied interfering; Concord called the case baseless. Trump at times disputed the intelligence findings.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/03/17/817215010/citing-security-feds-drop-case-against-russians-linked-to-election-interference"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/why-did-justice-department-drop-its-prosecution-2-firms-linked-n1161886"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fossci",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Bipartisan Senate Intelligence report: Manafort shared campaign data with a Russian intelligence officer",
+   "grade": "dt",
+   "date": "August 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Volume 5 of the Republican-led Senate Intelligence Committee's report found Russia interfered in 2016 to help Trump, called Manafort's deputy Konstantin Kilimnik a Russian intelligence officer, and said Manafort's sharing of internal polling and strategy with him was a 'grave counterintelligence threat.' The committee could not determine why the data was shared or where it went, and noted information suggesting Kilimnik may have been connected to the GRU hack-and-leak operation.",
+   "response": "Acting chair Marco Rubio said the committee found no evidence that Trump or his campaign colluded with the Russian government; Kilimnik denied being an intelligence officer.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/08/18/903512647/senate-report-former-trump-aide-paul-manafort-shared-campaign-info-with-russia"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/08/18/senate-intelligence-russia-interference"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-a-senate-panels-inquiry-into-2016-uncovered-about-trump-campaigns-russia-links"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fokilimnik",
+   "area": "biden",
+   "level": "executive",
+   "title": "Treasury sanctions Kilimnik, saying he gave Trump campaign polling data to Russian intelligence",
+   "grade": "g2",
+   "date": "April 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On April 15, 2021, Treasury sanctioned Konstantin Kilimnik as a 'known Russian Intelligence Services agent,' stating he provided Russian intelligence with sensitive information on polling and campaign strategy and tried to interfere in the 2020 election. He had been indicted with Manafort in 2018 on witness-tampering charges and remains in Russia.",
+   "response": "Kilimnik has denied working for Russian intelligence.",
+   "sources": [
+    {
+     "name": "Treasury OFAC",
+     "url": "https://ofac.treasury.gov/recent-actions/20210415"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/?p=260144"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fokhashoggi",
+   "area": "biden",
+   "level": "executive",
+   "title": "U.S. intelligence: Saudi crown prince approved Khashoggi operation; no sanctions on him",
+   "grade": "g2",
+   "date": "2018–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A declassified ODNI assessment released February 26, 2021 concluded that Crown Prince Mohammed bin Salman approved the operation to 'capture or kill' Washington Post columnist Jamal Khashoggi, killed in Saudi Arabia's Istanbul consulate in October 2018. The Trump administration had resisted releasing it. Biden imposed visa restrictions on 76 Saudis but did not sanction the crown prince.",
+   "response": "Saudi Arabia 'completely rejects' the assessment. Trump said in 2018 'maybe he did and maybe he didn't'; rights groups criticized Biden for not sanctioning the crown prince.",
+   "sources": [
+    {
+     "name": "ODNI",
+     "url": "https://www.dni.gov/files/ODNI/documents/assessments/Assessment-Saudi-Gov-Role-in-JK-Death-20210226v2.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/02/25/971215788/biden-administration-poised-to-release-report-on-killing-of-jamal-khashoggi"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2021/02/26/khashoggi-report"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fopifaffinity",
+   "area": "biden",
+   "level": "business",
+   "title": "Saudi wealth fund puts $2 billion into Kushner's Affinity Partners over its own panel's objections",
+   "grade": "g4",
+   "date": "2021–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Six months after leaving his White House post, Jared Kushner's new firm Affinity Partners received about $2 billion from Saudi Arabia's Public Investment Fund. Its screening panel had flagged the management's inexperience, an 'excessive' fee and 'public relations risks', but the board chaired by Crown Prince Mohammed bin Salman overruled it, the New York Times reported in 2022. Kushner had been the administration's main contact with the crown prince.",
+   "response": "Affinity said it went through rigorous screening and that Kushner's ties reflect his diplomatic experience; the Saudi fund declined to comment on its process.",
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://theweek.com/jared-kushner/1012391/jared-kushners-firm-got-2-billion-from-saudi-wealth-fund-run-by-crown-prince"
+    },
+    {
+     "name": "The Real Deal",
+     "url": "https://therealdeal.com/2022/04/11/jared-kushner-raised-2b-from-saudi-prince-mbs/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fosaudihotel",
+   "area": "trump1",
+   "level": "business",
+   "title": "Saudi-paid lobbyists book about 500 room-nights at Trump's Washington hotel",
+   "grade": "g4",
+   "date": "2016–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Lobbyists working for Saudi Arabia booked roughly 500 room-nights at the Trump International Hotel in Washington from December 2016 to February 2017, spending about $270,000 to house U.S. veterans flown in to lobby against the 9/11 victims' law (JASTA), the Washington Post reported from FARA filings. Many veterans said they were not told the trips were Saudi-funded.",
+   "response": "The Trump Organization said it donates profits from foreign-government patronage to the Treasury; the lobbying firm said it chose the hotel for location and price.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2018/12/05/saudi-lobbyists-trump-dc-hotel-booked/"
+    },
+    {
+     "name": "Center for American Progress",
+     "url": "https://www.americanprogress.org/article/trumps-conflicts-interest-saudi-arabia/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fochinatm",
+   "area": "trump1",
+   "level": "business",
+   "title": "China grants Trump preliminary approval for 38 trademarks after he takes office",
+   "grade": "g4",
+   "date": "February–March 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March 2017 China's trademark office gave preliminary approval to 38 trademarks for Trump-linked businesses, filed in April 2016, after awarding him a long-contested 'Trump' construction mark in February. Critics said foreign-government grants of valuable rights could violate the Emoluments Clause; no court ruled on the trademarks.",
+   "response": "The Trump Organization said the filings were defensive, to block squatters and counterfeiters, not to start businesses in China.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2017/04/27/525749738/questions-linger-about-trumps-foreign-business-ties-and-the-emoluments-clause"
+    },
+    {
+     "name": "Center for American Progress",
+     "url": "https://www.americanprogress.org/article/trumps-conflicts-interest-china/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2017/04/30/trump-conflicts-of-interest/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fogarcialuna",
+   "area": "biden",
+   "level": "executive",
+   "title": "Mexico's former security chief Genaro García Luna convicted of taking cartel bribes, gets 38 years",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Genaro García Luna, Mexico's secretary of public security from 2006 to 2012 and a close U.S. counternarcotics partner, was convicted in Brooklyn in February 2023 of taking millions in bribes from the Sinaloa cartel. On October 16, 2024 he was sentenced to more than 38 years and fined $2 million; the court found he tried to bribe inmates to give false testimony.",
+   "response": "García Luna maintained his innocence. Former President Felipe Calderón said he knew nothing of the bribes.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/ex-mexican-secretary-public-security-genaro-garcia-luna-sentenced-over-38-years"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/world/mexico-ex-drug-czar-sentenced-cartel-bribes-rcna175877"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fojoh",
+   "area": "biden",
+   "level": "executive",
+   "title": "Former Honduran President Juan Orlando Hernández convicted of drug trafficking, sentenced to 45 years",
+   "grade": "g1",
+   "date": "2022–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Juan Orlando Hernández, president of Honduras from 2014 to 2022 and a U.S. security partner, was extradited in 2022 and convicted in Manhattan in March 2024 of conspiring to import tons of cocaine, with prosecutors saying he took cartel bribes to protect traffickers. He was sentenced to 45 years.",
+   "response": "Hernández maintained he was framed by traffickers he had extradited.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/02/nx-s1-5628382/trump-pardons-honduran-ex-president-juan-orlando-hernandez"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/files/2025-12-04_IN12621_bdcd30580b318ab4295f75eaea1804be522fb8cc.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fojohpardon",
+   "area": "biden",
+   "level": "president",
+   "title": "Trump pardons ex-Honduran President Hernández days after backing his party's candidate",
+   "grade": "g4",
+   "date": "November–December 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On November 28, 2025, as Honduras voted, Trump announced a 'full and complete pardon' for Hernández while endorsing Nasry Asfura of Hernández's National Party; he granted it December 1 and Hernández left prison that day, about 18 months into a 45-year sentence. Analysts tied the pardon to efforts to sway the Honduran election, and it cut against the administration's stated anti-cartel campaign.",
+   "response": "Trump said Hernández had been treated very harshly and unfairly. Sen. Catherine Cortez Masto (D) said he had helped the Sinaloa cartel; Honduras's attorney general said his office would pursue justice.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/02/nx-s1-5628382/trump-pardons-honduran-ex-president-juan-orlando-hernandez"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/12/2/juan-orlando-hernandez-freed-after-trumps-full-and-complete-pardon"
+    },
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12621/IN12621.3.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "fonadine",
+   "area": "biden",
+   "level": "business",
+   "title": "Nadine Menendez convicted in Egypt-linked gold-bar bribery scheme, gets 54 months",
+   "grade": "g1",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Nadine Menendez, wife of former Sen. Bob Menendez, was convicted in April 2025 of bribery, acting as a foreign-agent conspirator for Egypt, and obstruction, for brokering cash, gold and a car from businessmen seeking the senator's help, including for Egypt's government. On September 11, 2025, Judge Sidney Stein sentenced her to 54 months, below prosecutors' request, citing her breast cancer in delaying her surrender.",
+   "response": "Her defense blamed her husband and said she would appeal.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/nadine-menendez-sentenced-54-months-prison-bribery-foreign-agent-and-obstruction"
+    },
+    {
+     "name": "New Jersey Monitor",
+     "url": "https://newjerseymonitor.com/2025/09/11/ex-senators-wife-gets-4-5-years-in-prison-for-global-bribery-scheme/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "fohana",
+   "area": "biden",
+   "level": "business",
+   "title": "Egyptian-American businessman Wael Hana and developer Fred Daibes sentenced for bribing Menendez",
+   "grade": "g1",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Wael Hana, whose company IS EG Halal won an Egyptian government monopoly on halal certification of U.S. food exports, and New Jersey developer Fred Daibes were convicted with Sen. Bob Menendez in July 2024. In January 2025 Hana got about eight years and a $1.3 million fine, and Daibes seven years and a $1.75 million fine. Prosecutors said Hana served as a conduit between Menendez and Egyptian officials.",
+   "response": "Both men denied bribery and appealed.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/former-us-senator-robert-menendez-sentenced-11-years-prison-bribery-foreign-agent-and"
+    },
+    {
+     "name": "The Real Deal",
+     "url": "https://therealdeal.com/new-york/tristate/2025/01/29/new-jersey-developer-tied-to-menendez-scandal-sentenced"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "foparnas",
+   "area": "biden",
+   "level": "business",
+   "title": "Giuliani associates Parnas and Fruman convicted over donations including a Russian businessman's money",
+   "grade": "g1",
+   "date": "2019–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lev Parnas was convicted in October 2021 of campaign-finance crimes, including routing foreign money from Russian businessman Andrey Muraviev (about $100,000 used for political contributions) to U.S. candidates and hiding the source of a $325,000 donation to the pro-Trump America First Action super PAC; he was sentenced to 20 months. Igor Fruman pleaded guilty to soliciting a foreign national's contribution and got 366 days. Both had helped Rudy Giuliani seek Ukrainian investigations of the Bidens.",
+   "response": "Parnas's defense said Muraviev's money was a business investment; Parnas later cooperated with House impeachment investigators.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/10/22/1048523571/lev-parnas-rudy-giuliani-campaign-finance-convicted"
+    },
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/lev-parnas-sentenced-20-months-prison-campaign-finance-wire-fraud-and-false-statements"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2021/9/10/former-giuliani-associate-igor-fruman-guilty-in-campaign-charge"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fosmirnov",
+   "area": "biden",
+   "level": "business",
+   "title": "FBI informant Alexander Smirnov gets six years for fabricating Biden-Burisma bribe claim",
+   "grade": "g1",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Alexander Smirnov, a longtime FBI informant, falsely claimed that Burisma executives paid Joe and Hunter Biden $5 million each; House Republicans cited the claim in their impeachment push. Special Counsel David Weiss charged him in 2024; prosecutors said he had reported contacts with Russian intelligence officials. He pleaded guilty to lying to the FBI and tax evasion and was sentenced on January 8, 2025, to six years.",
+   "response": "Smirnov admitted the claim was false. Some House Republicans said the case did not resolve other questions about the Bidens' foreign business.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/joe-biden/alexander-smirnov-ex-fbi-informant-joe-biden-hunter-six-years-rcna186918"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/01/09/ex-fbi-informant-ukraine-bribery-story-biden-son-hunter-6-years-prison/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fotenet",
+   "area": "biden",
+   "level": "executive",
+   "title": "Two RT employees charged with secretly funding U.S. influencer company with nearly $10 million",
+   "grade": "g5",
+   "date": "September 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "DOJ charged RT employees Kostiantyn Kalashnikov and Elena Afanasyeva with FARA and money-laundering conspiracies for covertly paying nearly $10 million to a Tennessee content company, identified in reporting as Tenet Media, that paid prominent right-wing commentators. Treasury sanctioned RT leaders and DOJ seized Russian 'Doppelganger' domains the same week. The defendants are in Moscow and at large.",
+   "response": "Commentators paid by Tenet said they were unaware of Russian funding and called themselves victims; RT mocked the charges. Tenet shut down.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/two-rt-employees-indicted-covertly-funding-and-directing-us-company-published-thousands"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/russia-tenet-media-right-wing-influencers-justice-department"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://lawfaremedia.org/article/the-u.s.-government's-busy-week-combating-russian-operatives"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "foiranhack",
+   "area": "biden",
+   "level": "executive",
+   "title": "Three Iranians indicted for hacking the Trump campaign and leaking its documents",
+   "grade": "g5",
+   "date": "September 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "DOJ indicted Iranian nationals Masoud Jalili, Seyyed Ali Aghamiri and Yasar Balaghi, alleged to work for Iran's Revolutionary Guard, for spear-phishing Trump campaign associates, stealing internal documents and offering them to reporters and to people tied to the Biden campaign, who did not respond. The defendants are in Iran.",
+   "response": "Iran denied involvement in hacking U.S. campaigns.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/investigations/us-garland-indicts-three-iranians-trump-campaign-hack-rcna173001"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "foolson",
+   "area": "biden",
+   "level": "executive",
+   "title": "Ex-ambassador Richard Olson pleads guilty over secret help to Qatar's lobbying",
+   "grade": "g1",
+   "date": "2022–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Richard Olson, former U.S. ambassador to the UAE and Pakistan, pleaded guilty in June 2022 to two misdemeanors, including violating the one-year post-employment ban by helping Qatar influence U.S. policy in 2017 while working for donor Imaad Zuberi, and failing to report a gift. He was sentenced to probation and a fine. Retired Gen. John Allen, who worked on the same Qatar effort, was investigated but not charged.",
+   "response": "Olson said he did not know the rules applied and asked why Allen was not charged; Allen denied acting as a Qatari agent and left the Brookings presidency.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-dc/pr/former-ambassador-and-us-special-representative-afghanistan-and-pakistan-violating"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/former-us-ambassador-richard-olson-pleads-guilty-illegal-foreign-lobbying"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/04/27/richard-olson-qatar-illegal-foreign-lobbying"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fofcpapause",
+   "area": "biden",
+   "level": "president",
+   "title": "Trump orders a pause in Foreign Corrupt Practices Act enforcement",
+   "grade": "g4",
+   "date": "February 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Executive Order 14209 (February 10, 2025) directed the attorney general to halt new FCPA investigations and actions for 180 days, review existing cases, and issue new guidelines; future cases require the attorney general's specific authorization. The order said enforcement harmed U.S. competitiveness. DOJ issued narrower guidelines in June 2025 and several pending cases were later dropped.",
+   "response": "The White House said the law had been 'stretched beyond proper bounds' and disadvantaged U.S. firms; anti-corruption groups said it signaled tolerance for bribery abroad.",
+   "sources": [
+    {
+     "name": "White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-ec"
+    },
+    {
+     "name": "Harvard Law Forum on Corporate Governance",
+     "url": "https://corpgov.law.harvard.edu/2025/02/24/takeaways-from-the-pause-on-foreign-corrupt-practices-act-enforcement/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "foadani",
+   "area": "biden",
+   "level": "business",
+   "title": "India's Gautam Adani indicted over $250 million bribe plan; DOJ later moves to drop the case",
+   "grade": "g3",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In November 2024 Brooklyn prosecutors charged billionaire Gautam Adani and others with a plan to pay Indian officials more than $250 million in bribes for solar contracts while misleading U.S. investors. In May 2026 DOJ moved to dismiss with prejudice, days after the SEC announced civil settlements of $6 million (Gautam) and $12 million (Sagar Adani) without admission; the New York Times reported his lawyer had offered a $10 billion U.S. investment. Judge Nicholas Garaufis ordered DOJ to explain; as of July 2026 he had not ruled.",
+   "response": "The Adani Group called the charges baseless. DOJ said the case was legally flawed and diplomatically counterproductive and denied the investment offer influenced it.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/billionaire-chairman-conglomerate-and-seven-other-senior-business-executives-indicted"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/justice-department-defends-move-to-drop-adani-criminal-charges"
+    },
+    {
+     "name": "Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/news/nation-world/justice-department-drop-case-gautam-adani-india-bribes-us-investment-mccotter-20260705.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "fohuawei",
+   "area": "trump1",
+   "level": "business",
+   "title": "Huawei indicted for Iran sanctions fraud, trade-secret theft and racketeering",
+   "grade": "g5",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In January 2019 DOJ charged Huawei with bank fraud tied to concealing its Iran business through Hong Kong shell company Skycom, and separately with stealing T-Mobile trade secrets; a 2020 superseding indictment added racketeering conspiracy. CFO Meng Wanzhou was arrested in Canada in December 2018 at U.S. request.",
+   "response": "Huawei pleaded not guilty and called the charges politically motivated; China called them an attempt to suppress Chinese companies.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2021/9/24/huawei-cfo-meng-wanzhou-strikes-deal-with-us-prosecutors"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fomeng",
+   "area": "biden",
+   "level": "business",
+   "title": "Huawei CFO Meng Wanzhou admits misleading a bank, goes home under deferred prosecution",
+   "grade": "g3",
+   "date": "September 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Meng entered a deferred prosecution agreement admitting she misled HSBC about Huawei's Iran business, and DOJ withdrew its extradition request; she flew to China on September 24, 2021, the same day China released two detained Canadians, Michael Kovrig and Michael Spavor. Her charges were later dismissed under the agreement; the case against Huawei continued.",
+   "response": "Meng thanked China's leadership; critics called the outcome hostage diplomacy, which China denied.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/huawei-cfo-wanzhou-meng-admits-misleading-global-financial-institution"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2021/09/24/huawei-executive-resolves-criminal-charges-with-u-s/"
     }
    ],
    "subject": "us-presidency",
@@ -30055,6 +31177,391 @@
    "to": "xtraficant",
    "type": "timing_or_shared_actors",
    "why": "Janklow resigned to avoid the ethics inquiry and expulsion that Traficant had faced a year earlier."
+  },
+  {
+   "id": "L1021",
+   "from": "foxyz",
+   "to": "hemolclause",
+   "type": "timing_or_shared_actors",
+   "why": "The XYZ demands came a decade after the framers barred officials from taking foreign presents, the same fear of foreign money."
+  },
+  {
+   "id": "L1022",
+   "from": "foxyz",
+   "to": "jet",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve a foreign government offering something of value to U.S. leaders; in 1798 the envoys refused, in 2025 the jet was accepted."
+  },
+  {
+   "id": "L1023",
+   "from": "foriady",
+   "to": "pjohnnychung",
+   "type": "documented_sequence",
+   "why": "Riady's plea closed out the foreign-money investigations that began with the 1996 Democratic fundraising scandal."
+  },
+  {
+   "id": "L1024",
+   "from": "foriady",
+   "to": "fhuang",
+   "type": "timing_or_shared_actors",
+   "why": "John Huang was a former Lippo executive and Riady associate."
+  },
+  {
+   "id": "L1025",
+   "from": "fotongsun",
+   "to": "kkoreagate",
+   "type": "timing_or_shared_actors",
+   "why": "Tongsun Park was the central figure of Koreagate before his Iraq conviction three decades later."
+  },
+  {
+   "id": "L1026",
+   "from": "fotongsun",
+   "to": "cfara",
+   "type": "documented_sequence",
+   "why": "Park was convicted of acting as an unregistered foreign agent, a charge rooted in the 1938 FARA."
+  },
+  {
+   "id": "L1027",
+   "from": "wlockheed",
+   "to": "fosiemens",
+   "type": "documented_sequence",
+   "why": "Lockheed-era bribery led to the FCPA, which produced the record Siemens penalty."
+  },
+  {
+   "id": "L1028",
+   "from": "fosiemens",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Siemens was prosecuted under the FCPA's accounting provisions."
+  },
+  {
+   "id": "L1029",
+   "from": "foalstom",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Alstom pleaded guilty to FCPA violations."
+  },
+  {
+   "id": "L1030",
+   "from": "foodebrecht",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Odebrecht and Braskem pleaded guilty to FCPA conspiracy."
+  },
+  {
+   "id": "L1031",
+   "from": "fopetrobras",
+   "to": "foodebrecht",
+   "type": "documented_sequence",
+   "why": "Both cases came out of Brazil's Car Wash investigation of Petrobras contracts."
+  },
+  {
+   "id": "L1032",
+   "from": "foembraer",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Embraer's deferred prosecution agreement resolved FCPA charges."
+  },
+  {
+   "id": "L1033",
+   "from": "fotelia",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Telia and its subsidiary resolved FCPA bribery charges."
+  },
+  {
+   "id": "L1034",
+   "from": "foairbus",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Airbus's U.S. agreement charged conspiracy to violate the FCPA."
+  },
+  {
+   "id": "L1035",
+   "from": "foericsson",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Ericsson's DPA and later guilty plea were under the FCPA."
+  },
+  {
+   "id": "L1036",
+   "from": "foglencore",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Glencore pleaded guilty to FCPA bribery charges."
+  },
+  {
+   "id": "L1037",
+   "from": "fogoldman",
+   "to": "fojholow",
+   "type": "timing_or_shared_actors",
+   "why": "Jho Low arranged the 1MDB bond deals and bribes with Goldman bankers."
+  },
+  {
+   "id": "L1038",
+   "from": "fong",
+   "to": "fogoldman",
+   "type": "documented_sequence",
+   "why": "Ng's and Leissner's prosecutions grew out of the same 1MDB investigation that led to Goldman's resolution."
+  },
+  {
+   "id": "L1039",
+   "from": "fojholow",
+   "to": "fmichel",
+   "type": "proven_money_flow",
+   "why": "Jho Low's money was funneled through Pras Michel into the 2012 U.S. election."
+  },
+  {
+   "id": "L1040",
+   "from": "fogoldman",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Goldman's Malaysian unit pleaded guilty to FCPA conspiracy."
+  },
+  {
+   "id": "L1041",
+   "from": "fozarrab",
+   "to": "fohalkbank",
+   "type": "documented_sequence",
+   "why": "Zarrab's testimony and Atilla's conviction laid the evidence for the 2019 Halkbank indictment."
+  },
+  {
+   "id": "L1042",
+   "from": "fohalkbank",
+   "to": "fohalkbolton",
+   "type": "timing_or_shared_actors",
+   "why": "Bolton's account describes Erdogan lobbying Trump about the Halkbank case."
+  },
+  {
+   "id": "L1043",
+   "from": "fohalkbolton",
+   "to": "fohalkdpa",
+   "type": "alleged_causation",
+   "why": "Critics tie the 2026 no-fine deal to Erdogan's long lobbying of Trump; DOJ cited foreign-policy reasons."
+  },
+  {
+   "id": "L1044",
+   "from": "fohalkbank",
+   "to": "fohalkdpa",
+   "type": "documented_sequence",
+   "why": "After losing every immunity appeal, the bank secured a deferred prosecution agreement."
+  },
+  {
+   "id": "L1045",
+   "from": "fokian",
+   "to": "pflynn",
+   "type": "timing_or_shared_actors",
+   "why": "Kian ran Flynn Intel Group with Flynn, whose plea admitted false FARA filings on the Turkey work."
+  },
+  {
+   "id": "L1046",
+   "from": "fokian",
+   "to": "cfara",
+   "type": "timing_or_shared_actors",
+   "why": "The Turkey lobbying case tested foreign-agent law and the line between FARA and §951."
+  },
+  {
+   "id": "L1047",
+   "from": "foira",
+   "to": "pmueller",
+   "type": "documented_sequence",
+   "why": "The IRA and GRU indictments were the core interference findings of the Mueller report."
+  },
+  {
+   "id": "L1048",
+   "from": "fossci",
+   "to": "pmanafort",
+   "type": "documented_sequence",
+   "why": "The Senate report detailed Manafort's dealings with Kilimnik during the campaign."
+  },
+  {
+   "id": "L1049",
+   "from": "fokilimnik",
+   "to": "pmanafort",
+   "type": "documented_sequence",
+   "why": "Treasury said Kilimnik passed the polling data Manafort gave him to Russian intelligence."
+  },
+  {
+   "id": "L1050",
+   "from": "fossci",
+   "to": "fokilimnik",
+   "type": "documented_sequence",
+   "why": "Treasury's 2021 sanction confirmed the committee's view of Kilimnik."
+  },
+  {
+   "id": "L1051",
+   "from": "fossci",
+   "to": "pmuellerpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Manafort was pardoned after the committee called his contacts a grave counterintelligence threat."
+  },
+  {
+   "id": "L1052",
+   "from": "fokhashoggi",
+   "to": "fopifaffinity",
+   "type": "timing_or_shared_actors",
+   "why": "The PIF board that overruled its panel on Kushner's fund is chaired by the crown prince the ODNI tied to Khashoggi's killing."
+  },
+  {
+   "id": "L1053",
+   "from": "fopifaffinity",
+   "to": "kushner",
+   "type": "documented_sequence",
+   "why": "The 2021 Saudi investment is the foundation of Affinity, whose Gulf ties continue in the 2026 record."
+  },
+  {
+   "id": "L1054",
+   "from": "fosaudihotel",
+   "to": "ptrumpforeign",
+   "type": "documented_sequence",
+   "why": "The Saudi bookings are among the foreign-government payments to Trump businesses tallied by House Oversight."
+  },
+  {
+   "id": "L1055",
+   "from": "fosaudihotel",
+   "to": "pemolsuits",
+   "type": "timing_or_shared_actors",
+   "why": "Foreign-government hotel spending was at the heart of the emoluments suits later dismissed as moot."
+  },
+  {
+   "id": "L1056",
+   "from": "fochinatm",
+   "to": "hemolclause",
+   "type": "timing_or_shared_actors",
+   "why": "Critics argued that trademark grants from a foreign government were emoluments."
+  },
+  {
+   "id": "L1057",
+   "from": "fochinatm",
+   "to": "emol",
+   "type": "timing_or_shared_actors",
+   "why": "Foreign-government benefits to Trump businesses resurfaced in the 2026 emoluments lawsuit."
+  },
+  {
+   "id": "L1058",
+   "from": "fogarcialuna",
+   "to": "fojoh",
+   "type": "timing_or_shared_actors",
+   "why": "Both were U.S.-backed Latin American security leaders convicted in New York of taking cartel bribes."
+  },
+  {
+   "id": "L1059",
+   "from": "fojoh",
+   "to": "fojohpardon",
+   "type": "documented_sequence",
+   "why": "Trump pardoned Hernández 18 months into his 45-year sentence."
+  },
+  {
+   "id": "L1060",
+   "from": "fojohpardon",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "The Hernández grant is part of the second-term clemency pattern."
+  },
+  {
+   "id": "L1061",
+   "from": "fonadine",
+   "to": "fmenendez",
+   "type": "documented_sequence",
+   "why": "Nadine Menendez was tried separately for the same Egypt-linked bribery scheme."
+  },
+  {
+   "id": "L1062",
+   "from": "fohana",
+   "to": "fmenendez",
+   "type": "documented_sequence",
+   "why": "Hana and Daibes were convicted alongside Menendez as the bribe payers."
+  },
+  {
+   "id": "L1063",
+   "from": "fohana",
+   "to": "fonadine",
+   "type": "timing_or_shared_actors",
+   "why": "Hana and Daibes's payments went through Nadine Menendez."
+  },
+  {
+   "id": "L1064",
+   "from": "foparnas",
+   "to": "pimpeach1",
+   "type": "timing_or_shared_actors",
+   "why": "Parnas and Fruman helped Giuliani's Ukraine campaign at the center of the first impeachment."
+  },
+  {
+   "id": "L1065",
+   "from": "foparnas",
+   "to": "pbidenfamily",
+   "type": "timing_or_shared_actors",
+   "why": "Parnas and Fruman sought Ukrainian investigations of the Bidens."
+  },
+  {
+   "id": "L1066",
+   "from": "fosmirnov",
+   "to": "pbidenfamily",
+   "type": "documented_sequence",
+   "why": "Smirnov's fabricated bribe claim was the most serious allegation about the Bidens' Burisma ties."
+  },
+  {
+   "id": "L1067",
+   "from": "fosmirnov",
+   "to": "pbideninquiry",
+   "type": "documented_sequence",
+   "why": "Smirnov's indictment undercut the House impeachment inquiry, which ended without articles."
+  },
+  {
+   "id": "L1068",
+   "from": "fotenet",
+   "to": "cfara",
+   "type": "documented_sequence",
+   "why": "The RT employees were charged with conspiring to violate FARA."
+  },
+  {
+   "id": "L1069",
+   "from": "foiranhack",
+   "to": "foira",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases charge foreign intelligence services with hack-and-leak operations against a U.S. campaign."
+  },
+  {
+   "id": "L1070",
+   "from": "foolson",
+   "to": "jet",
+   "type": "timing_or_shared_actors",
+   "why": "Qatar's U.S. influence efforts, from Olson's 2017 work to the 2025 jet."
+  },
+  {
+   "id": "L1071",
+   "from": "foolson",
+   "to": "fbroidy",
+   "type": "timing_or_shared_actors",
+   "why": "Olson's Qatar work and Broidy's anti-Qatar work for UAE interests were rival sides of the 2017 Gulf lobbying fight."
+  },
+  {
+   "id": "L1072",
+   "from": "fofcpapause",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "The order suspended enforcement of the 1977 FCPA."
+  },
+  {
+   "id": "L1073",
+   "from": "fofcpapause",
+   "to": "foadani",
+   "type": "alleged_causation",
+   "why": "Critics link DOJ's move to drop the Adani FCPA case to the 2025 enforcement pause."
+  },
+  {
+   "id": "L1074",
+   "from": "fomeng",
+   "to": "fohuawei",
+   "type": "documented_sequence",
+   "why": "Meng's deal resolved her part of the Huawei Iran indictment."
+  },
+  {
+   "id": "L1075",
+   "from": "fohalkdpa",
+   "to": "fofcpapause",
+   "type": "timing_or_shared_actors",
+   "why": "Both reflect a 2025–2026 DOJ retreat from prosecuting foreign corporations."
   }
  ],
  "threads": [
