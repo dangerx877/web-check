@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corruption Since 1776</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a sober record across 250 years, same standard for every party.
+   IDEA: a surveyor's long section: time runs left to right, six strata (presidents, officials, Congress, states, business, laws).
+   PICTURE: full-width timeline with arcs tying each era's laws and scandals to later ones.
+   COLOUR and TYPE: survey map card; party colours only where party is the point. Overpass.
+   LAYOUT: timeline with a side panel, then party tally, the long threads, then era-by-era entries. */
+:root{color-scheme:light dark;
+--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#13262f);--ink:light-dark(#13242e,#e6eef0);
+--mute:light-dark(#4b5d66,#9fb3bb);--brown:light-dark(#a8551b,#e09a62);--mag:light-dark(#d6127e,#ff5cae);--line:light-dark(#d8d6c4,#28495a);
+--dem:light-dark(#2456a6,#7aa7f0);--rep:light-dark(#c2272d,#ff7a7f);--oth:light-dark(#7a6a3a,#d2bd7c);--both:light-dark(#4b5d66,#9fb3bb);
+--g1:light-dark(#6d0a29,#ff7896);--g2:light-dark(#d6127e,#ff5cae);--g3:light-dark(#a8551b,#e7a06a);--g4:light-dark(#2a6c8e,#7cc4e4);
+--g5:light-dark(#76858c,#a8b8bf);--g6:light-dark(#d98a00,#ffc24d);--dt:light-dark(#0f7d6e,#55d1bd);--wn:light-dark(#3c4a52,#cfd8dc);--nf:light-dark(#b4b9ad,#5d7380);
+--im:light-dark(#5b2a86,#c29bf0);--ac:light-dark(#2e7d32,#7fd483);--lw:light-dark(#13242e,#e6eef0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 14px;text-wrap:balance;max-width:26ch}
+h2{font-size:30px;line-height:1.1;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 4px;line-height:1.25}
+p{max-width:72ch;margin:0 0 12px}
+.mute{color:var(--mute)}a{color:var(--mag)}
+.top{background:var(--sea)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;margin-top:20px}
+.scroll{overflow-x:auto}
+.fig{position:relative;min-height:640px;min-width:740px;background:var(--land);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.panel{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:640px;overflow:auto}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.ctl label,.ctl button{display:flex;gap:6px;align-items:center;font:14px Overpass,sans-serif;border:1px solid var(--line);border-radius:16px;padding:4px 10px;min-height:36px;cursor:pointer;background:none;color:var(--ink)}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--land)}
+input[type=search]{width:100%;font:16px Overpass,sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--land);color:var(--ink)}
+input:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.key{list-style:none;padding:0;margin:0 0 8px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.key li{display:flex;gap:6px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;color:#fff;white-space:nowrap}
+.badge.l{color:#13242e}
+#detail{border-top:1px solid var(--line);margin-top:8px;padding-top:10px}
+.links{list-style:none;padding:0;margin:6px 0 0}.links li{margin:0 0 8px;font-size:14px}
+button.jump{font:600 14px Overpass,sans-serif;background:none;border:0;padding:4px 0;color:var(--mag);cursor:pointer;text-align:left;min-height:32px}
+.src{font-size:14px}.src a{margin-right:12px;display:inline-block}
+nav.bar{display:flex;gap:18px;white-space:nowrap;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
+@media(min-width:900px){nav.bar{position:sticky;top:0;background:var(--land);z-index:2}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.era{border-top:2px solid var(--brown);padding-top:16px;margin-top:36px}
+.it{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
+.it p{margin:4px 0}.conn{font-size:14px;color:var(--mute)}
+svg text{font-family:Overpass,sans-serif}
+svg .lane{font-weight:800;font-size:13px;fill:var(--brown)}
+svg .yr{font-size:12px;fill:var(--mute)}
+svg circle.n{cursor:pointer;stroke:var(--land);stroke-width:1}
+svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
+@media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}.panel{max-height:none}}
+@media(max-width:600px){.it{grid-template-columns:minmax(0,1fr);gap:4px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;font-weight:600}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<h1>From 1776 to now: every party's record, and the laws that tie the eras together</h1>
+<p>Presidents, officials, Congress, states and businesses from both parties, graded on the same evidence scale. The arcs show documented links: a scandal that produced a law, a law later tested, a precedent reused. Proximity on this chart is not evidence of wrongdoing. <a href="index.html">The 2025–26 connection map</a> holds the detailed second-term record.</p>
+<div class="grid">
+ <div class="scroll"><div class="fig"><svg id="tl" role="img" aria-label="Timeline of graded items from 1776 to 2026 with connecting arcs"></svg></div></div>
+ <aside class="panel">
+  <div class="ctl" role="group" aria-label="Colour by"><button id="cParty" aria-pressed="true">Colour by party</button><button id="cGrade" aria-pressed="false">Colour by evidence</button></div>
+  <ul class="key" id="key"></ul>
+  <div class="ctl" id="parties" role="group" aria-label="Show parties"></div>
+  <input type="search" id="q" placeholder="Search: Watergate, Illinois, Halliburton..." aria-label="Search the timeline">
+  <div id="detail"><p class="mute">Loading the record…</p></div>
+ </aside>
+</div>
+</div></header>
+<nav class="bar" id="nav"><a href="index.html">2025–26 map</a><a href="#tally">Party tally</a><a href="#threads">Long threads</a></nav>
+<main>
+<section class="band" id="tally"><div class="wrap">
+<h2>Party tally: what the record holds, not a final score</h2>
+<p>Counts of items in this register by party and grade. They reflect what has been researched so far, and one item can cover many people. The second Trump term is researched in far more detail than earlier eras, so compare grades within eras rather than raw totals.</p>
+<div class="scroll"><table id="tallyT"></table></div>
+</div></section>
+<section class="band" id="threads" style="padding-top:0"><div class="wrap">
+<h2>Long threads: links that span 20 years or more</h2>
+<p>These are the documented ties across eras: the scandal that produced a law, and the later case that tested it.</p>
+<table class="stack"><thead><tr><th>From</th><th>To</th><th>Link</th><th>Why</th></tr></thead><tbody id="longT"></tbody></table>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap" id="eras"></div></section>
+</main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PC={Democratic:'dem',Republican:'rep',Both:'both'};
+const pk=p=>PC[p]||'oth';
+const PN={dem:'Democratic',rep:'Republican',oth:'Other or none',both:'Laws and rulings (both)'};
+const LT={proven_money_flow:['Money',''],documented_sequence:['Sequence',''],timing_or_shared_actors:['Timing','6 4'],alleged_causation:['Alleged','2 4']};
+const LN=['president','executive','congress','state','business','courts'];
+const ERA=[['founding',1776,1828],['antebellum',1829,1860],['civilwar',1861,1877],['gilded',1878,1932],['newdeal',1933,1960],['watergate',1961,1980],['modern',1981,2000],['recent',2001,2016],['trump1',2017,2021],['biden',2021,2024],['trump2',2025,2026]];
+const BX=[1776,1860,1932,1980,2000,2016,2027],BF=[0,.12,.26,.44,.58,.74,1];
+const xf=y=>{for(let i=1;i<BX.length;i++)if(y<=BX[i])return BF[i-1]+(BF[i]-BF[i-1])*(y-BX[i-1])/(BX[i]-BX[i-1]);return 1};
+let R,byId={},adj={},mode='party',sel=null,q='',showP={dem:true,rep:true,oth:true,both:true};
+const svg=document.getElementById('tl'),det=document.getElementById('detail');
+const fillOf=i=>mode==='party'?`var(--${pk(i.party)})`:`var(--${i.grade})`;
+const badge=g=>`<span class="badge${['g6','nf','lw'].includes(g)?' l':''}" style="background:var(--${g})${g==='lw'?';color:var(--land)':''}">${esc(R.grades[g]||g)}</span>`;
+const srcs=s=>(s||[]).map(x=>`<a href="${esc(x.url)}">${esc(x.name)}</a>`).join('');
+const eraOf=i=>i.era&&ERA.find(e=>e[0]===i.era)?i.era:(ERA.find(e=>i.year>=e[1]&&i.year<=e[2])||ERA[ERA.length-1])[0];
+function key(){document.getElementById('key').innerHTML=mode==='party'?Object.entries(PN).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${v}</li>`).join(''):Object.entries(R.grades).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${esc(v)}</li>`).join('')}
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const L=110,P=16,top=34,lh=(H-top-20)/LN.length,X=y=>L+xf(y)*(W-L-P);
+ const qs=q.toLowerCase(),hit=i=>!qs||(i.title+' '+i.finding+' '+(i.president||'')+' '+(i.state||'')).toLowerCase().includes(qs);
+ let h='';
+ [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
+ LN.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc((R.levels||{})[l]||l)}</text>`});
+ const vis=R.items.filter(i=>showP[pk(i.party)]);const buckets={};
+ vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,LN.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,off=((n-1)%2?1:-1)*Math.ceil((n-1)/2)*step;let yy=top+k*lh+lh/2+off;const lim=lh/2-6;yy=Math.max(top+k*lh+6,Math.min(top+(k+1)*lh-6,yy));if(Math.abs(off)>lim)i._x=X(i.year)+((n%3)-1)*4;else i._x=X(i.year);i._y=yy});
+ const lit=new Set();if(sel){lit.add(sel);(adj[sel]||[]).forEach(l=>{lit.add(l.from);lit.add(l.to)})}
+ R.links.forEach(l=>{const a=byId[l.from],b=byId[l.to];if(!a||!b||a._y==null||b._y==null||!showP[pk(a.party)]||!showP[pk(b.party)])return;
+  const span=Math.abs(a.year-b.year),act=sel&&(l.from===sel||l.to===sel);const mx=(a._x+b._x)/2,my=Math.min(a._y,b._y)-Math.min(120,Math.abs(a._x-b._x)*0.25);
+  const op=sel?(act?.95:.05):(span>=20?.4:.12);
+  h+=`<path d="M${a._x},${a._y} Q${mx},${my} ${b._x},${b._y}" fill="none" style="stroke:var(--${l.type==='proven_money_flow'?'mag':l.type==='alleged_causation'?'g5':'brown'})" stroke-width="${act?2.4:1.2}" stroke-dasharray="${LT[l.type][1]}" opacity="${op}"/>`});
+ vis.forEach(i=>{if(i._y==null)return;const dim=(sel&&!lit.has(i.id))||(qs&&!hit(i));h+=`<circle class="n" data-id="${esc(i.id)}" tabindex="0" role="button" aria-label="${esc(i.title)}" cx="${i._x}" cy="${i._y}" r="${sel===i.id?7:4}" style="fill:${fillOf(i)}" opacity="${dim?.18:1}"><title>${esc(i.year+': '+i.title)}</title></circle>`});
+ if(sel&&byId[sel]._y!=null){const s=byId[sel],right=s._x>W*.6;h+=`<text x="${s._x+(right?-10:10)}" y="${s._y-10}" text-anchor="${right?'end':'start'}" style="font-weight:800;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:4px">${esc(s.title)}</text>`}
+ svg.innerHTML=h}
+function show(id){sel=id;const i=byId[id];if(!i)return;
+ det.innerHTML=`${badge(i.grade)} <span class="badge" style="background:var(--${pk(i.party)})">${esc(i.party||'')}</span><h3 style="margin-top:8px">${esc(i.title)}</h3><div class="mute" style="font-size:14px">${esc(i.date)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(i.state):''}</div><p style="font-size:15px">${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[id]||[]).length?`<h3 style="font-size:16px">Connections (${adj[id].length})</h3><ul class="links">${adj[id].map(l=>{const o=l.from===id?l.to:l.from;return `<li><b>${LT[l.type][0]}:</b> <button class="jump" data-go="${esc(o)}">${esc(byId[o]?.title||o)}</button> <span class="mute">(${esc(byId[o]?.year||'')})</span><br><span class="mute">${esc(l.why)}</span></li>`}).join('')}</ul>`:''}<p><a href="#i-${esc(id)}">Full entry</a></p>`;draw()}
+function tables(){
+ const gs=Object.keys(R.grades),cols=['dem','rep','oth','both'];const cnt={};R.items.forEach(i=>{const k=i.grade+'|'+pk(i.party);cnt[k]=(cnt[k]||0)+1});
+ document.getElementById('tallyT').innerHTML=`<thead><tr><th>Grade</th>${cols.map(c=>`<th class="n">${PN[c]}</th>`).join('')}</tr></thead><tbody>${gs.map(g=>`<tr><td>${esc(R.grades[g])}</td>${cols.map(c=>`<td class="n">${cnt[g+'|'+c]||''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ const long=R.links.filter(l=>byId[l.from]&&byId[l.to]&&Math.abs(byId[l.from].year-byId[l.to].year)>=20).sort((a,b)=>Math.min(byId[a.from].year,byId[a.to].year)-Math.min(byId[b.from].year,byId[b.to].year));
+ document.getElementById('longT').innerHTML=long.map(l=>`<tr><td><button class="jump" data-go="${esc(l.from)}">${esc(byId[l.from].title)}</button> (${byId[l.from].year})</td><td><button class="jump" data-go="${esc(l.to)}">${esc(byId[l.to].title)}</button> (${byId[l.to].year})</td><td>${LT[l.type][0]}</td><td>${esc(l.why)}</td></tr>`).join('')||'<tr><td colspan="4">No cross-era links yet.</td></tr>';
+ const lab=Object.assign({trump2:'2025–2026: Trump second term'},R.eras||{});
+ document.getElementById('eras').innerHTML=ERA.map(([e])=>{const its=R.items.filter(i=>eraOf(i)===e).sort((a,b)=>a.year-b.year);if(!its.length)return '';
+  return `<section class="era" id="e-${e}"><h2>${esc(lab[e]||e)} <span class="mute" style="font-size:18px">(${its.length})</span></h2>${its.map(i=>`<div class="it" id="i-${esc(i.id)}"><div>${badge(i.grade)}<div class="mute" style="font-size:14px;margin-top:4px">${esc(i.year)} · ${esc(i.party)}${i.state?' · '+esc(i.state):''}</div></div><div><h3>${esc(i.title)}</h3><p>${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[i.id]||[]).length?`<p class="conn">Connects to: ${adj[i.id].map(l=>{const o=l.from===i.id?l.to:l.from;return `<a href="#i-${esc(o)}">${esc(byId[o]?.title||o)}</a>`}).join('; ')}</p>`:''}</div></div>`).join('')}</section>`}).join('');
+ document.getElementById('nav').innerHTML+=ERA.filter(([e])=>document.getElementById('e-'+e)).map(([e,a])=>`<a href="#e-${e}">${a}</a>`).join('')}
+fetch('data.json').then(r=>r.json()).then(d=>{R=d;R.items.forEach(i=>{byId[i.id]=i;adj[i.id]=[];if(!i.party)i.party='None';if(!i.level)i.level='president'});
+ R.links.forEach(l=>{if(adj[l.from])adj[l.from].push(l);if(adj[l.to])adj[l.to].push(l)});
+ document.getElementById('parties').innerHTML=Object.entries(PN).map(([k,v])=>`<label><input type="checkbox" data-p="${k}" checked><span class="dot" style="background:var(--${k})"></span>${v}</label>`).join('');
+ key();tables();det.innerHTML='<p class="mute">Select any dot to read the finding, the response and its links across eras. Arcs spanning 20 years or more are drawn stronger.</p>';
+ new ResizeObserver(draw).observe(svg);draw();
+}).catch(()=>{det.textContent='The data file could not be loaded.'});
+svg.addEventListener('click',e=>{const c=e.target.closest('circle.n');if(c)show(c.dataset.id)});
+svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(c.dataset.id)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){show(b.dataset.go);document.querySelector('.fig').scrollIntoView({block:'center'})}});
+document.getElementById('parties').addEventListener('change',e=>{const p=e.target.dataset.p;if(p){showP[p]=e.target.checked;draw()}});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim();draw()});
+const setMode=m=>{mode=m;document.getElementById('cParty').setAttribute('aria-pressed',m==='party');document.getElementById('cGrade').setAttribute('aria-pressed',m==='grade');key();draw()};
+document.getElementById('cParty').onclick=()=>setMode('party');document.getElementById('cGrade').onclick=()=>setMode('grade');
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+</body>
+</html>

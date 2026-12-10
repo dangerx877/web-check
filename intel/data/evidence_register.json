@@ -9,7 +9,10 @@
   "g6": "Rated false by fact-checkers",
   "dt": "Documented data or harm",
   "wn": "Administration won in court",
-  "nf": "No charge or finding"
+  "nf": "No charge or finding",
+  "im": "Impeachment",
+  "ac": "Documented accomplishment or reform",
+  "lw": "Law, constitutional rule or court precedent"
  },
  "areas": {
   "courts": "Courts and crimes",
@@ -41,7 +44,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2024,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "taxfraud",
@@ -59,7 +67,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2022,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "civfraud",
@@ -77,7 +90,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2024,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "carroll",
@@ -95,7 +113,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "foundation",
@@ -113,7 +136,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2019,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "tu",
@@ -131,7 +159,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2016,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "docs",
@@ -149,7 +182,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "j6",
@@ -167,7 +205,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "georgia",
@@ -185,7 +228,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump-legal",
+   "level": "president"
   },
   {
    "id": "tahnoon",
@@ -203,7 +251,12 @@
    ],
    "hub": true,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "wlf",
@@ -229,7 +282,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "chips",
@@ -251,7 +309,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "mgx",
@@ -269,7 +332,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "occ",
@@ -287,7 +355,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "earnings",
@@ -309,7 +382,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "memecoin",
@@ -327,7 +405,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "sun",
@@ -345,7 +428,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "licensing",
@@ -367,7 +455,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "jet",
@@ -389,7 +482,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "kushner",
@@ -411,7 +509,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "emol",
@@ -429,7 +532,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "ballroom",
@@ -451,7 +559,12 @@
    ],
    "hub": true,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "settle",
@@ -473,7 +586,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "library",
@@ -491,7 +609,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "paramount",
@@ -513,7 +636,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "kimmel",
@@ -531,7 +659,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "nvidia",
@@ -553,7 +686,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "apple",
@@ -571,7 +709,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "stakes",
@@ -589,7 +732,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "tariffs",
@@ -611,7 +759,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "lawfirms",
@@ -629,7 +782,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "univ",
@@ -651,7 +809,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
   },
   {
    "id": "blanche",
@@ -673,7 +836,12 @@
    ],
    "hub": true,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "j6pardons",
@@ -691,7 +859,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "donorpardons",
@@ -713,7 +886,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "czpardon",
@@ -735,7 +913,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "pardonstats",
@@ -753,7 +936,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "restitution",
@@ -771,7 +959,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "adams",
@@ -789,7 +982,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "comeyjames",
@@ -811,7 +1009,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "comey8647",
@@ -829,7 +1032,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "pulte",
@@ -847,7 +1055,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "cook",
@@ -865,7 +1078,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "bolton",
@@ -883,7 +1101,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "ftca",
@@ -905,7 +1128,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "carrolldoj",
@@ -923,7 +1151,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "igs",
@@ -945,7 +1178,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "iran",
@@ -967,7 +1205,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "boats",
@@ -989,7 +1232,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "venezuela",
@@ -1011,7 +1259,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "yemen",
@@ -1029,7 +1282,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "greenland",
@@ -1047,7 +1305,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "impound",
@@ -1065,7 +1328,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "rifs",
@@ -1083,7 +1351,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "usaid",
@@ -1101,7 +1374,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "deaths",
@@ -1123,7 +1401,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "contractors",
@@ -1145,7 +1428,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "citizens",
@@ -1163,7 +1451,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "perdomo",
@@ -1181,7 +1474,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "minneapolis",
@@ -1203,7 +1501,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "chicago",
@@ -1221,7 +1524,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "guard",
@@ -1243,7 +1551,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "aea",
@@ -1261,7 +1574,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "abrego",
@@ -1279,7 +1597,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "thirdcountry",
@@ -1297,7 +1620,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "birthright",
@@ -1315,7 +1643,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "aaup",
@@ -1333,7 +1666,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "tps",
@@ -1351,7 +1689,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "elections",
@@ -1369,7 +1712,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "gas",
@@ -1391,7 +1739,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "eightwars",
@@ -1409,7 +1762,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "obliterated",
@@ -1427,7 +1785,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "hormuz",
@@ -1445,7 +1808,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "econ",
@@ -1463,7 +1831,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "bls",
@@ -1481,7 +1854,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "gdp",
@@ -1499,7 +1877,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "dccrime",
@@ -1517,7 +1900,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "stolen",
@@ -1535,7 +1923,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "epsteinT",
@@ -1557,7 +1950,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "epsteinDOJ",
@@ -1579,7 +1977,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "wsj",
@@ -1597,7 +2000,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
   },
   {
    "id": "bondi",
@@ -1615,7 +2023,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
   },
   {
    "id": "maxwell",
@@ -1633,7 +2046,12 @@
    ],
    "hub": false,
    "subject": "donald-trump",
-   "as_of": "2026-12-06"
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
   }
  ],
  "links": [
@@ -2177,5 +2595,25 @@
     "dccrime"
    ]
   }
- ]
+ ],
+ "eras": {
+  "founding": "1776–1828: Founding",
+  "antebellum": "1829–1860: Antebellum",
+  "civilwar": "1861–1877: Civil War and Reconstruction",
+  "gilded": "1878–1932: Gilded Age to Depression",
+  "newdeal": "1933–1960: New Deal and postwar",
+  "watergate": "1961–1980: Vietnam and Watergate",
+  "modern": "1981–2000: Reagan to Clinton",
+  "recent": "2001–2016: Bush and Obama",
+  "trump1": "2017–2021: Trump first term",
+  "biden": "2021–2025: Biden"
+ },
+ "levels": {
+  "president": "Presidents",
+  "executive": "Officials and agencies",
+  "congress": "Congress",
+  "state": "States and cities",
+  "business": "Business",
+  "courts": "Laws and courts"
+ }
 }

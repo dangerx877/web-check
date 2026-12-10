@@ -1,0 +1,60 @@
+# Research spec for history agents (read fully before starting)
+
+You add records to a graded evidence register about U.S. presidential administrations, both parties, since 1776. Output is JSON, not prose.
+
+## Output file
+
+Write exactly one JSON file at the path your task gives you:
+
+```json
+{"items": [ ... ], "links": [ ... ]}
+```
+
+### Item
+
+```json
+{"id":"teapotdome","area":"gilded","level":"executive","title":"Teapot Dome bribery","grade":"g1","date":"1921–1929","year":1922,
+ "president":"Warren G. Harding","party":"Republican",
+ "finding":"2–4 plain sentences: what happened, who, amounts, outcome. Neutral wording.",
+ "response":"What the subject or administration said, or 'None found.'",
+ "sources":[{"name":"Senate.gov","url":"https://..."}]}
+```
+
+- `id`: short, lowercase letters and digits only, unique, not one of the existing ids listed in your task.
+- `area` (era): `founding` (1776–1828), `antebellum` (1829–1860), `civilwar` (1861–1877), `gilded` (1878–1932), `newdeal` (1933–1960), `watergate` (1961–1980), `modern` (1981–2000), `recent` (2001–2016), `trump1` (2017–2021), `biden` (2021–2025).
+- `level`: `president` (the president personally or the White House), `executive` (officials and agencies), `congress`, `state` (governors, legislators, mayors, machines), `courts`, or `business` (companies and executives).
+- `state`: two-letter state code when `level` is `state` (else omit).
+- `party`: Federalist, Democratic-Republican, Democratic, Whig, Republican, Independent, None, or "Both" for laws/rulings.
+- `grade`, one of:
+  - `g1` criminal conviction or guilty plea (of the official or associate named in the title)
+  - `g2` court or official body (GAO, Senate censure, court) ruled against them or found the act unlawful
+  - `g3` charged, then dropped or acquitted
+  - `g4` documented conflict or misconduct, legality disputed or never adjudicated
+  - `g5` allegation or investigation without finding
+  - `g6` claim rated false by fact-checkers or contradicted by the official record
+  - `dt` documented data or harm (deaths, numbers) where legality is not the question
+  - `wn` administration won in court
+  - `nf` investigated, no charge or finding
+  - `im` impeachment (say the House vote and Senate outcome in the finding)
+  - `ac` documented accomplishment or reform (positive record)
+  - `lw` law, constitutional provision or court ruling that later eras depend on
+- `sources`: 1–3 https sources, prefer primary or authoritative (senate.gov, house.gov history, archives.gov, loc.gov, supreme.justia.com, oyez.org, millercenter.org, britannica.com, encyclopedias, major outlets, academic). Never invent a URL; only use URLs you saw in search results.
+
+### Link
+
+```json
+{"from":"watergate","to":"igact","type":"s","why":"One sentence: why A connects to B."}
+```
+
+- `type`: `m` proven money flow, `s` documented sequence (the record shows A led to B, e.g. a scandal prompted a law, a law was used later), `t` timing or shared actors only, `a` alleged causation.
+- `from` / `to` may be your ids or the existing ids listed in your task (the 2025–2026 Trump record). Linking your eras to the existing record is the point: show how laws and precedents from your era are used or tested today.
+
+## Standards
+
+- Same evidence standard for every party. Do not balance artificially; record what the evidence shows.
+- Include accomplishments (`ac`) and the laws that grew out of scandals (`lw`), not only misconduct.
+- Separate convictions of officials from the president personally; title says who.
+- Presence in a document or association is not wrongdoing. No conspiracy theories. Add opposing views in `response`.
+- Aim for 40–55 items and 35–60 links. Validate the JSON parses before finishing (`python3 -c "import json;json.load(open(PATH))"`).
+- **Save as you go.** Write the file after every 10 items (valid JSON each time), so an interruption never loses work. If the file already exists when you start, load it and continue from it rather than starting over.
+- Return a short summary (under 150 words): counts, notable items, gaps. Do not return the JSON in your reply.

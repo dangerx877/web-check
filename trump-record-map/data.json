@@ -1,0 +1,2619 @@
+{
+ "schema": 1,
+ "grades": {
+  "g1": "Criminal conviction",
+  "g2": "Court or GAO ruled against him or found the act unlawful",
+  "g3": "Charged, then dropped",
+  "g4": "Documented conflict, legality disputed",
+  "g5": "Allegation or under investigation",
+  "g6": "Rated false by fact-checkers",
+  "dt": "Documented data or harm",
+  "wn": "Administration won in court",
+  "nf": "No charge or finding",
+  "im": "Impeachment",
+  "ac": "Documented accomplishment or reform",
+  "lw": "Law, constitutional rule or court precedent"
+ },
+ "areas": {
+  "courts": "Courts and crimes",
+  "crypto": "Crypto and Gulf money",
+  "corp": "Companies and the ballroom",
+  "justice": "Justice, pardons, retribution",
+  "war": "War and the Constitution",
+  "ice": "ICE, immigration, rights",
+  "claims": "False claims and Epstein"
+ },
+ "items": [
+  {
+   "id": "hush",
+   "area": "courts",
+   "title": "Hush-money felony conviction",
+   "grade": "g1",
+   "date": "May 2024",
+   "finding": "34 counts of falsifying business records; unconditional discharge Jan 2025. Appeal argued Nov 5, 2026; a Nov 2026 Second Circuit ruling reopened a route to federal court.",
+   "response": "Trump says prosecutors misused the law and immunized evidence was admitted.",
+   "sources": [
+    {
+     "name": "ABC",
+     "url": "https://abcnews.com/US/judges-hear-trumps-appeal-2024-criminal-hush-money/story?id=137859786"
+    },
+    {
+     "name": "AP/US News",
+     "url": "https://www.usnews.com/news/best-states/new-york/articles/2026-11-23/federal-appeals-court-gives-president-donald-trump-a-path-to-erasing-hush-money-conviction"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2024,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "taxfraud",
+   "area": "courts",
+   "title": "Trump Organization tax fraud",
+   "grade": "g1",
+   "date": "2022",
+   "finding": "Two Trump entities convicted on 17 counts, about $1.6M fine; CFO Weisselberg pleaded guilty. Trump was not charged.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Trump_Organization#Legal_issues"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2022,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "civfraud",
+   "area": "courts",
+   "title": "New York civil fraud",
+   "grade": "g2",
+   "date": "2024–2026",
+   "finding": "Trump, his sons and company liable for inflating asset values. The ~$500M penalty was voided Aug 2025 but liability upheld; both sides now before the Court of Appeals.",
+   "response": "Trump filed a 119-page brief seeking dismissal of what remains.",
+   "sources": [
+    {
+     "name": "Crain's",
+     "url": "https://www.crainsnewyork.com/politics-policy/cny-trump-appeals-civil-fraud-ruling-20260409/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2024,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "carroll",
+   "area": "courts",
+   "title": "E. Jean Carroll verdicts",
+   "grade": "g2",
+   "date": "2023–2026",
+   "finding": "$5M (sexual abuse, defamation; Supreme Court declined review ~June 2026) and $83.3M (petitions by Trump and DOJ pending).",
+   "response": "Trump and DOJ argue immunity and Westfall Act substitution.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/28/trump-asks-supreme-court-to-toss-83point3m-defamation-award-to-e-jean-carroll.html"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "foundation",
+   "area": "courts",
+   "title": "Trump Foundation misuse",
+   "grade": "g2",
+   "date": "2019",
+   "finding": "Ordered to pay $2M for misusing charity funds, including for the 2016 campaign; foundation dissolved.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Donald_J._Trump_Foundation"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2019,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "tu",
+   "area": "courts",
+   "title": "Trump University settlement",
+   "grade": "g4",
+   "date": "2016",
+   "finding": "$25M settlement of fraud suits, no admission of liability.",
+   "response": "No admission.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trump_University"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2016,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "docs",
+   "area": "courts",
+   "title": "Classified documents case",
+   "grade": "g3",
+   "date": "2023–2024",
+   "finding": "40 counts dismissed by Judge Cannon (July 2024) on the special counsel's appointment; appeal dropped after the election.",
+   "response": "Trump says he could keep the papers.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(classified_documents_case)"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "j6",
+   "area": "courts",
+   "title": "January 6 federal case",
+   "grade": "g3",
+   "date": "2023–2024",
+   "finding": "Dismissed Nov 2024 under DOJ's sitting-president policy. Special Counsel Smith reported the evidence would have sufficed to convict.",
+   "response": "Trump calls it election interference.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(2020_election_obstruction_case)"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2023,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "georgia",
+   "area": "courts",
+   "title": "Georgia election racketeering case",
+   "grade": "g3",
+   "date": "Nov 2025",
+   "finding": "Dismissed Nov 26, 2025 after DA Willis was disqualified. Co-defendants Chesebro, Powell and Ellis had pleaded guilty.",
+   "response": "Trump called it a witch hunt.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump-legal",
+   "level": "president"
+  },
+  {
+   "id": "tahnoon",
+   "area": "crypto",
+   "title": "Hub: Sheikh Tahnoon bin Zayed",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "The UAE's national security adviser. He backs Aryam (49% of World Liberty), chairs G42 (chip approvals) and MGX ($2B paid in the family stablecoin). One foreign official sits on every side of the UAE thread.",
+   "response": "World Liberty says the deal is unrelated to chips and Trump was not involved.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931"
+    }
+   ],
+   "hub": true,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "wlf",
+   "area": "crypto",
+   "title": "World Liberty Financial: secret UAE stake",
+   "grade": "g4",
+   "date": "Jan 16, 2025",
+   "finding": "Aryam Investment 1 bought 49% for $500M four days before the inauguration; $187M of the first $250M went to Trump-family entities and $31M+ to entities of envoy Steve Witkoff's family. Two G42 executives took board seats. Undisclosed until the WSJ reported it in Feb 2026. Forbes called it a \"sweetheart deal\".",
+   "response": "Asked if foreign investors were buying influence, Trump said \"I don't know.\" WLF denies any link to policy.",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/kylemullins/2026/02/02/why-the-trump-uae-crypto-deal-made-no-financial-sense-for-the-emiratis/"
+    },
+    {
+     "name": "IBTimes",
+     "url": "https://www.ibtimes.co.uk/trump-foreign-investors-influence-crypto-company-1830957"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "chips",
+   "area": "crypto",
+   "title": "UAE / G42 AI-chip approvals",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "May 2025 US–UAE AI framework (about a fifth for G42); Nov 2025 approval for 35,000 Blackwell-equivalent chips; July 10, 2026 license-free access for G42 and Core42 for 270 days.",
+   "response": "The rule cites strategy, not WLF. Sen. Warren calls it a \"corrupt deal\".",
+   "sources": [
+    {
+     "name": "Al-Monitor/Reuters",
+     "url": "https://www.al-monitor.com/originals/2026/07/us-makes-it-easier-export-nvidia-ai-chips-and-military-equipment-uae"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://www.analyticsinsight.net/news/elizabeth-warren-calls-uae-chip-export-rule-corrupt-over-crypto-ties"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "mgx",
+   "area": "crypto",
+   "title": "MGX pays $2B into Binance in USD1",
+   "grade": "g4",
+   "date": "2025",
+   "finding": "A Tahnoon-chaired fund settled its Binance investment in World Liberty's USD1 stablecoin, enlarging its float and reserve income.",
+   "response": "Binance: MGX chose USD1 independently; Zhao: \"simply a payment rail\".",
+   "sources": [
+    {
+     "name": "Yahoo/Decrypt",
+     "url": "https://finance.yahoo.com/news/binance-ceo-denies-promoting-trump-134005440.html"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "occ",
+   "area": "crypto",
+   "title": "Federal bank charter for World Liberty",
+   "grade": "g4",
+   "date": "Aug 14, 2026",
+   "finding": "The OCC granted preliminary conditional approval for a national trust charter to the firm co-owned by the president's family and a foreign official.",
+   "response": "OCC: reviewed under established procedures; conflict objections are not grounds to deny.",
+   "sources": [
+    {
+     "name": "American Banker",
+     "url": "https://www.americanbanker.com/news/trump-linked-crypto-firm-gets-occ-nod-for-trust-bank-charter"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "earnings",
+   "area": "crypto",
+   "title": "Crypto income: $1.2–2.3 billion",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Trump's own disclosure: at least $1.2–1.4B in 2025 crypto income. Reuters: about $2.3B to the family, with outside investors losing about $2.25B. Partisan House Democrats: at least $436M from foreign interests.",
+   "response": "Trump Org: a \"sign of strength\"; White House warns of \"sham investigations\".",
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/crypto/trumps-1-4-billion-haul-makes-him-biggest-us-crypto-moneymaker"
+    },
+    {
+     "name": "CryptoSlate/Reuters",
+     "url": "https://cryptoslate.com/trump-familys-2-3b-crypto-windfall-matched-by-2-25b-in-investor-losses-reuters-finds/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "memecoin",
+   "area": "crypto",
+   "title": "$TRUMP memecoin dinner",
+   "grade": "g4",
+   "date": "May 22, 2025",
+   "finding": "The top 220 holders dined with Trump; Bloomberg found 19 of the top 25 wallets almost certainly foreign. The memecoin business earned $636M in 2025 while the coin fell about 97%.",
+   "response": "No specific response retrieved.",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/graphics/2025-trump-memecoin-foreign-crypto-traders"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "sun",
+   "area": "crypto",
+   "title": "Justin Sun: $75M in, SEC case out",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Sun bought $75M of WLF tokens; the SEC paused his fraud case in Feb 2025 and dismissed it with prejudice on Mar 5, 2026 for a $10M penalty. The SEC also dropped many unrelated crypto cases.",
+   "response": "SEC: no comment; House Democrats allege \"pay-to-play\".",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-03-05/sec-ends-case-against-crypto-billionaire-justin-sun"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "licensing",
+   "area": "crypto",
+   "title": "Gulf licensing and the Qatar golf project",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Foreign licensing income $59.5M in 2025, up 71%, over 60% from the Gulf (Dar Global $25.8M, Damac $11.3M). A ~$700M Trump golf project on land in state-owned Qatari Diar's development launched Nov 2026.",
+   "response": "Trump Org: no deals with foreign governments; critics point to state-linked firms.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/08/10/trump-foreign-real-estate-licensing-income-gulf-deals.html"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/new-trump-golf-course-55-billion-beachside-project-announced-qatar-2066482"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "jet",
+   "area": "crypto",
+   "title": "Qatar’s $400M jet",
+   "grade": "g4",
+   "date": "May 2025",
+   "finding": "A Boeing 747-8 from Qatar accepted in May 2025, destined for Trump's library. On Nov 6, 2026 DOJ withheld the memo that cleared it, citing privilege. Many experts see an Emoluments Clause problem.",
+   "response": "White House: withholding is standard; DOJ cites privilege.",
+   "sources": [
+    {
+     "name": "Freedom of the Press",
+     "url": "https://freedom.press/the-classifieds/doj-refuses-to-release-qatari-jet-memo/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/05/15/trump-qatar-jet-foreign-emoluments-clause"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "kushner",
+   "area": "crypto",
+   "title": "Kushner’s Affinity and the Iran envoy role",
+   "grade": "g4",
+   "date": "2026",
+   "finding": "Affinity holds $2B from Saudi Arabia's PIF and $1.5B+ from UAE and Qatar-linked investors; Kushner attended fund meetings while serving as Iran-war envoy, prompting a Wyden/Garcia probe.",
+   "response": "Kushner sued Simon & Schuster (Dec 3, 2026) over a book alleging a \"slush fund\", calling it fiction.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/03/16/jared-kushner-affinity-partners"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "emol",
+   "area": "crypto",
+   "title": "Emoluments lawsuit over UAE payments",
+   "grade": "g5",
+   "date": "Oct 22, 2026",
+   "finding": "A federal suit in Washington targets the UAE/WLF payments. No court has yet ruled that Trump violated either Emoluments Clause.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Complaint",
+     "url": "https://fm.cnbc.com/applications/cnbc.com/resources/editorialfiles/2026/10/22/Emoluments_Lawsuit_102226.pdf"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "ballroom",
+   "area": "corp",
+   "title": "Hub: the White House ballroom",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "About $330M in gifts (Washington Post): $25M each from Apple, Nvidia and the Adelson foundation; $10M each from Lockheed, Microsoft and Palantir; $22M from Google via the YouTube settlement; $5M each from Meta and Amazon. Donors include firms with contracts or regulatory matters, and a pardon recipient's family. No statutory disclosure.",
+   "response": "White House: \"a wide array of great American companies and generous individuals\"; no comment on individual gifts.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/investigations/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/10/16/nx-s1-6003821/investigation-details-who-donated-to-the-white-house-ballroom-project"
+    }
+   ],
+   "hub": true,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "settle",
+   "area": "corp",
+   "title": "Media settlements: about $90M",
+   "grade": "g4",
+   "date": "2024–2025",
+   "finding": "ABC $15M (+$1M fees), Meta $25M, X ~$10M, Paramount $16M, YouTube $24.5M. $56.5M went to the library foundation; $22M of YouTube's money went to the ballroom by court filing.",
+   "response": "No admissions; companies deny links to regulatory matters.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/03/11/congressional-democrats-trump-library/"
+    },
+    {
+     "name": "PBS/AP",
+     "url": "https://www.pbs.org/newshour/nation/youtube-to-pay-24-5-million-to-settle-lawsuit-over-trumps-account-suspension-after-jan-6-attack"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "library",
+   "area": "corp",
+   "title": "Library fund accounting",
+   "grade": "g5",
+   "date": "2026",
+   "finding": "Democrats say up to $21.5M is \"missing or spent without explanation\"; a Dec 2026 filing lists Trump himself as a $53M donor (pass-through unclear).",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/trump-library-democratic-congress/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "paramount",
+   "area": "corp",
+   "title": "Paramount settlement, then FCC merger approval",
+   "grade": "g4",
+   "date": "July 2025",
+   "finding": "Paramount paid $16M while its Skydance merger awaited the FCC; approval came weeks later, 2–1, with a CBS News ombudsman condition. Bari Weiss became CBS News chief.",
+   "response": "Companies deny a link; FCC chair Carr praised the new CBS.",
+   "sources": [
+    {
+     "name": "Washingtonian",
+     "url": "https://washingtonian.com/2026/07/30/how-brendan-carr-became-magas-media-watchdog/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/07/02/trump-paramount-cbs-harris-interview-lawsuit-settlement"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "kimmel",
+   "area": "corp",
+   "title": "FCC pressure and the Kimmel suspension",
+   "grade": "g5",
+   "date": "Sept 2025",
+   "finding": "Jimmy Kimmel's show was suspended after FCC chair Carr's threats, then restored.",
+   "response": "Carr: no regrets.",
+   "sources": [
+    {
+     "name": "Washingtonian",
+     "url": "https://washingtonian.com/2026/07/30/how-brendan-carr-became-magas-media-watchdog/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "nvidia",
+   "area": "corp",
+   "title": "Nvidia: Trump set the export cut personally",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "China export licenses conditioned on paying the government 15% of revenue, later 25%. Jensen Huang testified: \"President Trump started at 50 percent… when he decided 25 percent, I accepted.\" About 879,000 chips approved for China. Lawfare calls it an unconstitutional export tax; no court has ruled.",
+   "response": "Nvidia and AMD say they follow export law.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/trump-s-illegal-ai-chip-export-controls--and-who-can-challenge-them"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "apple",
+   "area": "corp",
+   "title": "Apple: gifts alongside exemptions",
+   "grade": "g4",
+   "date": "2025",
+   "finding": "$1M to the inauguration; electronics tariff exemption after Tim Cook lobbied (Apr 2025); a gold-based plaque and $600B pledge, then a chip-tariff exemption (Aug 2025); $25M to the ballroom.",
+   "response": "White House denies specific favors.",
+   "sources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2025/04/17/tim-cook-trump-apple-tariff-exemption/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "stakes",
+   "area": "corp",
+   "title": "Government stakes in private companies",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Intel ~9.9%, MP Materials ~15%, Lithium Americas 5%, Trilogy Metals ~10%, US Steel golden share. The government sets rules for firms it now owns.",
+   "response": "Framed as industrial policy.",
+   "sources": [
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/trump-administration-stakes-companies-nvidia-investment/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "tariffs",
+   "area": "corp",
+   "title": "IEEPA tariffs struck down",
+   "grade": "g2",
+   "date": "Feb 20, 2026",
+   "finding": "The Supreme Court ruled 6–3 that IEEPA authorizes no tariffs. About $130.9B in refunds certified by Nov 24, 2026. Exemptions granted under that authority fell with it.",
+   "response": "Replaced with Section 122, 301 and 232 tariffs.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs/"
+    },
+    {
+     "name": "Stinson",
+     "url": "https://www.stinson.com/newsroom-publications-supreme-court-invalidates-ieepa-tariffs-recent-developments-accelerate-refund-process"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "lawfirms",
+   "area": "corp",
+   "title": "Law-firm executive orders",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "All four firms that sued won rulings that the orders are unconstitutional; the D.C. Circuit appeal is pending. Nine firms that settled pledged about $940M in pro bono work.",
+   "response": "DOJ appealing.",
+   "sources": [
+    {
+     "name": "Minnesota Lawyer",
+     "url": "https://minnlawyer.com/2026/05/14/d-c-circuit-questions-trumps-executive-orders-punishing-major-law-firms/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "univ",
+   "area": "corp",
+   "title": "Universities: Harvard wins, others pay",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Harvard won its funding case (Sept 2025; appeal pending). Columbia paid $221M, Cornell $30M plus $30M, Brown $50M to restore funding.",
+   "response": "Government appealed Harvard.",
+   "sources": [
+    {
+     "name": "Harvard Crimson",
+     "url": "https://www.thecrimson.com/article/2026/10/6/harvard-funding-first-circuit-appeal/"
+    },
+    {
+     "name": "PBS/AP",
+     "url": "https://www.pbs.org/newshour/politics/columbia-university-makes-deal-with-trump-administration-agrees-to-pay-more-than-220-million-to-restore-federal-"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "business"
+  },
+  {
+   "id": "blanche",
+   "area": "justice",
+   "title": "Hub: Trump’s former lawyers run DOJ",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Todd Blanche, Trump's criminal defense lawyer, became Deputy and then acting Attorney General. He and other former Trump lawyers decide Trump's $230M claim, the Carroll petition and the Epstein releases, and Blanche interviewed Maxwell.",
+   "response": "Blanche denies redacting Trump's name from Epstein files.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/18/nx-s1-5702503/trump-government-lawsuits-pay-himself-billions"
+    },
+    {
+     "name": "ABC",
+     "url": "https://abcnews.com/Politics/top-doj-official-denies-effort-redact-mentions-president/story?id=128574448"
+    }
+   ],
+   "hub": true,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "j6pardons",
+   "area": "justice",
+   "title": "January 6 and fake-elector pardons",
+   "grade": "g4",
+   "date": "2025",
+   "finding": "About 1,500 Jan 6 grants on day one; Nov 2025 pardons of Giuliani, Meadows, Eastman and about 77 people tied to the fake electors.",
+   "response": "White House frames them as correcting a \"weaponized\" DOJ.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pardon_of_January_6_United_States_Capitol_attack_defendants"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "donorpardons",
+   "area": "justice",
+   "title": "Donor-linked pardons",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Julio Herrera Velutini pardoned Jan 2026 while charged with bribery; his daughter had given $3.5M to a Trump super PAC and $2.5M to the ballroom. Also Milton, Walczak, Kidan. Quid pro quo is alleged, not proven.",
+   "response": "White House cites legal review.",
+   "sources": [
+    {
+     "name": "Campaign Legal Center",
+     "url": "https://campaignlegal.org/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/alisondurkee/2026/05/07/democrats-investigate-whether-trumps-pardons-were-pay-to-play-here-are-the-big-time-donors-and-business-allies-hes-sprung-free/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "czpardon",
+   "area": "justice",
+   "title": "Binance founder Changpeng Zhao pardoned",
+   "grade": "g4",
+   "date": "Oct 2025",
+   "finding": "Pardoned months after Binance-linked activity boosted World Liberty. Zhao had pleaded guilty to anti-money-laundering failures.",
+   "response": "Trump: \"I don't know who he is.\" WLF: no role in clemency.",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/politics/trump-pardons-binance-founder-changpeng-zhao"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/11/addressing-trumps-claims-about-the-pardon-of-binance-founder/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "pardonstats",
+   "area": "justice",
+   "title": "How clemency is granted",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "Reuters: 96% of grants did not meet DOJ guidelines; 290 advocates behind 197 grants. CBS: about 70% bypassed the Pardon Attorney. 63 more grants on Dec 3, 2026.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Campaign Legal Center",
+     "url": "https://campaignlegal.org/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "restitution",
+   "area": "justice",
+   "title": "$1.7B in restitution erased (partisan estimate)",
+   "grade": "g5",
+   "date": "Aug 2026",
+   "finding": "House Judiciary Democrats' \"Pardons, Inc.\" report: about $1.7B in restitution, fines and forfeitures wiped out, including Trevor Milton's $661M.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Report PDF",
+     "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-hjc-dems-staff-report-pardons-inc.pdf"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "adams",
+   "area": "justice",
+   "title": "Eric Adams corruption case dropped",
+   "grade": "g3",
+   "date": "2025",
+   "finding": "DOJ dropped the case without judging its merits; SDNY's acting U.S. attorney resigned. Judge Ho dismissed it with prejudice, writing the deal \"smacks of a bargain\" of dismissal for immigration cooperation.",
+   "response": "DOJ cited immigration cooperation and the mayoral race.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/04/02/eric-adams-case-dismissed-judge"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "comeyjames",
+   "area": "justice",
+   "title": "Comey and Letitia James indictments",
+   "grade": "g2",
+   "date": "Nov 2025",
+   "finding": "After Trump publicly demanded prosecutions, his hand-picked U.S. attorney indicted both; a judge dismissed the cases because her appointment was unlawful. Two grand juries refused to re-indict James. Fourth Circuit pending.",
+   "response": "DOJ appealed.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2025/11/24/politics/james-comey-letitia-james-indictments-dismissed"
+    },
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/justice-department-appealing-james-comey-letitia-james-dismissals/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "comey8647",
+   "area": "justice",
+   "title": "Comey re-indicted over \"86 47\" post",
+   "grade": "g5",
+   "date": "Apr 2026",
+   "finding": "Two felony threat counts in North Carolina over a seashell photo; vindictive-prosecution and surveillance motions pending.",
+   "response": "DOJ pursuing.",
+   "sources": [
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/comey-appears-court-after-his-indictment-for-allegedly-threatening-trump/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "pulte",
+   "area": "justice",
+   "title": "One official’s referrals: James, Schiff, Cook",
+   "grade": "g5",
+   "date": "2025–2026",
+   "finding": "FHFA director Bill Pulte generated mortgage-fraud referrals against James, Sen. Schiff and Fed Governor Cook. The Schiff probe stalled for lack of evidence; DOJ is reviewing Pulte's and Ed Martin's conduct.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2025/11/20/politics/justice-department-adam-schiff-ed-martin-bill-pulte-christine-bish"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "cook",
+   "area": "justice",
+   "title": "Firing of Fed Governor Lisa Cook blocked",
+   "grade": "g2",
+   "date": "June 29, 2026",
+   "finding": "The Supreme Court let Cook stay 5–4 while she sues. The same day it allowed the FTC's Slaughter to be fired.",
+   "response": "Administration cited mortgage-fraud allegations; Cook denies them.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "bolton",
+   "area": "justice",
+   "title": "John Bolton conviction (counterexample)",
+   "grade": "g1",
+   "date": "Dec 4, 2026",
+   "finding": "Bolton pleaded guilty to mishandling classified information and was sentenced to six months. The probe began under Biden: not every case against a critic is baseless.",
+   "response": "Trump celebrated on Truth Social.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "ftca",
+   "area": "justice",
+   "title": "Trump’s $230M claim against his own DOJ",
+   "grade": "g4",
+   "date": "2024–2026",
+   "finding": "Claims over the Russia probe and Mar-a-Lago search, to be decided by his former defense lawyers and paid from the Judgment Fund. No settlement confirmed.",
+   "response": "Trump: \"I'm the one who has to settle it.\"",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/18/nx-s1-5702503/trump-government-lawsuits-pay-himself-billions"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/10/21/trump-justice-department-payment-investigations"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "carrolldoj",
+   "area": "justice",
+   "title": "DOJ asks Supreme Court to cancel Carroll verdict",
+   "grade": "g4",
+   "date": "July 2026",
+   "finding": "Government lawyers filed their own petition to erase a private judgment against Trump.",
+   "response": "DOJ: Westfall Act substitution.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/28/trump-asks-supreme-court-to-toss-83point3m-defamation-award-to-e-jean-carroll.html"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "igs",
+   "area": "justice",
+   "title": "Inspectors general fired",
+   "grade": "g2",
+   "date": "Jan 2025",
+   "finding": "About 17 watchdogs fired without required notice; Judge Reyes ruled it unlawful (Sept 2025) but did not reinstate them. OMB withheld the IG council's funds for about six weeks; a House GOP bill would abolish it.",
+   "response": "OMB cited \"partisan\" IG conduct.",
+   "sources": [
+    {
+     "name": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/agency-oversight/2025/09/trump-unlawfully-fired-17-agency-igs-judge-finds-but-wont-reinstate-them/"
+    },
+    {
+     "name": "GovExec",
+     "url": "https://www.govexec.com/oversight/2025/11/trump-administration-resumes-funding-inspectors-general-hub-after-previously-blocking-it/409615/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "iran",
+   "area": "war",
+   "title": "Iran war without congressional authorization",
+   "grade": "g4",
+   "date": "Feb 28, 2026–",
+   "finding": "\"Operation Epic Fury\" began with no declaration or authorization; $48.3B cost and at least 23 U.S. troops killed; over 3,000 killed in Iran. At the 60-day mark Trump told Congress hostilities had \"terminated\"; fighting resumed. One war-powers resolution passed both chambers (June 2026); the White House said it had \"no significance\".",
+   "response": "Trump says no authorization is needed.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/05/01/trump-rejects-iran-peace-deal.html"
+    },
+    {
+     "name": "NBC",
+     "url": "https://www.nbcnews.com/politics/congress/senate-rebukes-trump-approving-house-passed-iran-war-powers-resolution-rcna351445"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "boats",
+   "area": "war",
+   "title": "Boat strikes and the killing of survivors",
+   "grade": "g5",
+   "date": "Sept 2025–",
+   "finding": "At least 73 strikes, 246–249 killed. On Sept 2, 2025 a follow-up strike killed two survivors clinging to wreckage. Experts told AP that killing shipwrecked survivors is a crime even under the administration's theory. Congressional inquiries opened.",
+   "response": "Administration: lawful strikes in an armed conflict; Hegseth denies a \"kill everybody\" order.",
+   "sources": [
+    {
+     "name": "PBS/AP",
+     "url": "https://www.pbs.org/newshour/politics/what-the-law-says-about-killing-survivors-of-a-boat-strike-according-to-experts"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2025/11/28/politics/us-military-second-strike-caribbean"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "venezuela",
+   "area": "war",
+   "title": "Venezuela strike and Maduro capture",
+   "grade": "g4",
+   "date": "Jan 3, 2026",
+   "finding": "U.S. forces struck Venezuela and captured Maduro without Congress or UN authorization; a 50-million-barrel oil deal followed within weeks.",
+   "response": "Bondi: a law-enforcement action executing an indictment.",
+   "sources": [
+    {
+     "name": "CRS",
+     "url": "https://www.congress.gov/crs-product/IN12618"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/01/exploring-the-legality-questions-about-venezuela-military-strike/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "yemen",
+   "area": "war",
+   "title": "Yemen strikes",
+   "grade": "dt",
+   "date": "Mar–May 2025",
+   "finding": "Over 1,000 targets and over $1B; the Pentagon acknowledged 153 civilian deaths.",
+   "response": "Pentagon disclosure to Congress.",
+   "sources": [
+    {
+     "name": "NBC",
+     "url": "https://www.nbcnews.com/politics/national-security/trump-operation-houthis-cost-1-billion-rcna205333"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "greenland",
+   "area": "war",
+   "title": "Greenland coercion",
+   "grade": "g4",
+   "date": "Jan 2026",
+   "finding": "Force and tariffs threatened against an ally; dropped Jan 21; a defense deal followed in September.",
+   "response": "Trump ruled out force \"but says he'll remember\".",
+   "sources": [
+    {
+     "name": "OPB",
+     "url": "https://www.opb.org/article/2026/01/14/trump-says-anything-less-than-having-greenland-in-u-s-hands-is-unacceptable"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "impound",
+   "area": "war",
+   "title": "Withholding money Congress approved",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "The Government Accountability Office (Congress's auditor, not a court) found on Sept 29, 2026 that a second \"pocket rescission\" broke the Impoundment Control Act, after earlier violations (counts range from 8 to 12).",
+   "response": "OMB says GAO is wrong; Sen. Collins agreed it is illegal.",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "rifs",
+   "area": "war",
+   "title": "Shutdown layoffs blocked",
+   "grade": "g2",
+   "date": "Oct 2025",
+   "finding": "Judge Illston blocked shutdown layoffs as likely illegal; hundreds reversed.",
+   "response": "Administration appealed.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/10/28/nx-s1-5585083/government-shutdown-trump-rif-layoffs"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "usaid",
+   "area": "war",
+   "title": "USAID dismantling",
+   "grade": "g2",
+   "date": "Mar 2025",
+   "finding": "Judge Chuang found the DOGE dismantling of USAID likely unconstitutional.",
+   "response": "Appealed.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/03/18/nx-s1-5332274/judge-ruling-usaid-shutdown"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "deaths",
+   "area": "ice",
+   "title": "Record deaths in ICE custody",
+   "grade": "dt",
+   "date": "FY2026",
+   "finding": "36 deaths on ICE's own list (37 per Bloomberg Law), the most on record. Detention reached ~66,000; population up 77% while deaths more than tripled.",
+   "response": "DHS: \"NO spike in deaths.\"",
+   "sources": [
+    {
+     "name": "MPI",
+     "url": "https://www.migrationpolicy.org/journal/policy-beat/ice-mandatory-detention-deaths"
+    },
+    {
+     "name": "PHR/HRW",
+     "url": "https://phr.org/wp-content/uploads/2026/06/PHR-HRW-Report-US-Deaths-ICE-detention-2026.pdf"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "contractors",
+   "area": "ice",
+   "title": "Private jailers’ money loop",
+   "grade": "g4",
+   "date": "2025–2026",
+   "finding": "GEO and CoreCivic: $1.4B combined quarterly revenue; DHS bought four CoreCivic facilities for $1.6B; a GEO subsidiary gave $4.4M to MAGA Inc., which an expert called a loophole around the contractor-contribution ban.",
+   "response": "CoreCivic: to \"educate policymakers\"; GEO did not respond.",
+   "sources": [
+    {
+     "name": "Scripps",
+     "url": "https://www.scrippsnews.com/investigations/ice-inc/major-ice-contractors-shower-republican-candidates-with-campaign-cash"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/08/08/nx-s1-5923881/geo-group-corecivic-immigration-detention"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "citizens",
+   "area": "ice",
+   "title": "519 U.S. citizens held",
+   "grade": "dt",
+   "date": "Jan 2025–Oct 2026",
+   "finding": "ProPublica: at least 519 citizens detained by immigration agents; about 300 accused of impeding officers, 63 detained while recording, about a dozen deported, mostly children.",
+   "response": "DHS: \"We don't arrest US citizens for immigration enforcement.\"",
+   "sources": [
+    {
+     "name": "ProPublica",
+     "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "perdomo",
+   "area": "ice",
+   "title": "Supreme Court allows appearance-based stops",
+   "grade": "wn",
+   "date": "Sept 8, 2025",
+   "finding": "Emergency stay (6–3) in Noem v. Vasquez Perdomo let agents stop people based partly on apparent ethnicity, language and job.",
+   "response": "Kavanaugh: ethnicity can be a \"relevant factor\".",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/cases/case-files/noem-v-perdomo/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "minneapolis",
+   "area": "ice",
+   "title": "Minneapolis: two citizens killed",
+   "grade": "g5",
+   "date": "2026",
+   "finding": "During Operation Metro Surge, federal agents killed U.S. citizens Renée Good and Alex Pretti. DOJ opened a civil-rights probe of Pretti's death; Minnesota says evidence sharing stopped again in October.",
+   "response": "Noem fired as DHS Secretary Mar 5, 2026.",
+   "sources": [
+    {
+     "name": "PBS/AP",
+     "url": "https://www.pbs.org/newshour/nation/trump-administration-stopped-sharing-evidence-in-good-and-pretti-killings-minnesota-officials-say"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/05/nx-s1-5667546/kristi-noem-homeland-security-firedTranscript"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "chicago",
+   "area": "ice",
+   "title": "Chicago use-of-force injunction vacated",
+   "grade": "wn",
+   "date": "2025–2026",
+   "finding": "Judge Ellis found Border Patrol commander Bovino \"not credible\" and limited force on protesters; the Seventh Circuit vacated the injunction.",
+   "response": "Administration appealed and won.",
+   "sources": [
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/chicago/news/judge-sara-ellis-injunction-ruling-midway-blitz-gregory-bovino"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "guard",
+   "area": "ice",
+   "title": "National Guard deployments ruled unlawful",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Supreme Court blocked the Illinois federalization (Dec 23, 2025); Judge Breyer found LA Posse Comitatus violations; the Ninth Circuit held the LA federalization exceeded authority (Oct 23, 2026).",
+   "response": "Administration keeps the Insurrection Act option.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2025/12/supreme-court-rejects-trumps-effort-to-deploy-national-guard-in-illinois/"
+    },
+    {
+     "name": "9th Cir.",
+     "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/23/25-3727.pdf"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "aea",
+   "area": "ice",
+   "title": "Alien Enemies Act and CECOT flights",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "The Supreme Court required notice and due process; a Fifth Circuit panel found the invocation unlawful before the full court mooted it. The D.C. Circuit ended Judge Boasberg's contempt probe 2–1.",
+   "response": "Administration cited national-security deliberations.",
+   "sources": [
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/judge-ordered-to-end-contempt-probe-over-deportation-flights/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "abrego",
+   "area": "ice",
+   "title": "Abrego Garcia",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Wrongly deported to CECOT; returned and prosecuted; charges dismissed in May 2026 as vindictive. Left for Spain Nov 24, 2026.",
+   "response": "Government appealing the dismissal.",
+   "sources": [
+    {
+     "name": "OPB/AP",
+     "url": "https://www.opb.org/article/2026/11/24/kilmar-abrego-garcia-who-fought-his-mistaken-deportation-is-leaving-the-us-voluntarily-for-spain/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "thirdcountry",
+   "area": "ice",
+   "title": "Deportations to third countries",
+   "grade": "g2",
+   "date": "2026",
+   "finding": "A district court and the First Circuit found the policy unlawful; the Supreme Court stayed that ruling. An Eswatini court found deportees were denied lawyers.",
+   "response": "Administration won a stay.",
+   "sources": [
+    {
+     "name": "American Prospect",
+     "url": "https://prospect.org/2026/09/19/appeals-court-smacks-down-trump-third-country-removal-ice/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "birthright",
+   "area": "ice",
+   "title": "Birthright citizenship order struck down",
+   "grade": "g2",
+   "date": "June 30, 2026",
+   "finding": "The Supreme Court held the order unconstitutional in Trump v. Barbara (vote count reported inconsistently). It never took effect.",
+   "response": "Trump said he would seek a rehearing.",
+   "sources": [
+    {
+     "name": "Justia",
+     "url": "https://supreme.justia.com/cases/federal/us/609/25-365/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "aaup",
+   "area": "ice",
+   "title": "Deporting scholars for speech",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Judge Young (a Reagan appointee) ruled the ideological-deportation policy violated the First Amendment and set it aside; on appeal.",
+   "response": "Appealed.",
+   "sources": [
+    {
+     "name": "AAUP",
+     "url": "https://www.aaup.org/news/court-rules-aaup-v-rubio-trump-admin-violated-first-amendment"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "tps",
+   "area": "ice",
+   "title": "TPS terminations upheld",
+   "grade": "wn",
+   "date": "June 2026",
+   "finding": "The Supreme Court held terminations largely unreviewable (Haiti, Syria; about 330,000+ people).",
+   "response": "—",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://scotusblog.com/2026/06/supreme-court-allows-trump-administration-to-end-removal-protections-for-syrian-and-haitian-nati"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "elections",
+   "area": "ice",
+   "title": "Elections orders blocked",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Proof-of-citizenship requirement permanently barred; a March 2026 order (national voter list, DHS SAVE checks) partly blocked.",
+   "response": "White House: rulings \"would not be the last word\".",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/status-trumps-2025-anti-voting-executive-order"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "gas",
+   "area": "claims",
+   "title": "Gas at \"$1.85\"",
+   "grade": "g6",
+   "date": "Nov 2026",
+   "finding": "Pre-war average $2.98; peak $4.50 in May 2026; $3.69 in November, still 56 cents above inauguration day. PolitiFact: the Iran war is the main cause of the spike.",
+   "response": "Trump frames the November retreat as success.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.yahoo.com/news/politics/articles/fact-focus-look-false-misleading-223712970.html"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://politifact.com/factchecks/2026/nov/11/social-media/gas-prices-election-trump-iran-war/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "eightwars",
+   "area": "claims",
+   "title": "\"Ended eight wars\"",
+   "grade": "g6",
+   "date": "2025–2026",
+   "finding": "The count grew from six to eight; it includes disputes that were never wars and one war still going. Fact-checkers credit his role in the Israel–Iran and Thailand–Cambodia ceasefires.",
+   "response": "Trump cites the list in his Nobel push.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2025/10/17/politics/fact-check-trump-president-end-war"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "obliterated",
+   "area": "claims",
+   "title": "Iran nuclear program \"obliterated\"",
+   "grade": "g6",
+   "date": "June 2025",
+   "finding": "A preliminary DIA assessment found a setback of months; the 2026 war was fought over a program said to be destroyed.",
+   "response": "White House: DIA report \"flat-out wrong\".",
+   "sources": [
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/news/trump-iran-strikes-set-back-nuclear-program-by-months-intel-assessment/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "hormuz",
+   "area": "claims",
+   "title": "\"Eradicated\" and \"we control Hormuz\"",
+   "grade": "g6",
+   "date": "2026",
+   "finding": "CNN found spring claims that Iran's military was \"entirely eradicated\" and the U.S. controlled Hormuz fell apart.",
+   "response": "White House: \"President Trump Was Right\".",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://edition.cnn.com/2026/07/23/politics/trump-claims-iran-war-fact-check"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "econ",
+   "area": "claims",
+   "title": "Tariffs and investment claims",
+   "grade": "g6",
+   "date": "2025–2026",
+   "finding": "Foreign countries do not pay the tariffs; the $17–18T investment figure is unsourced (the White House page showed $9.6T); NY Fed: tariffs added 2.9 points to goods inflation.",
+   "response": "White House declined to source $18T.",
+   "sources": [
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/12/factchecking-trumps-economic-speech/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "bls",
+   "area": "claims",
+   "title": "\"Rigged\" jobs data and the BLS firing",
+   "grade": "g6",
+   "date": "Aug 2025",
+   "finding": "No evidence of manipulation; the claim justified firing the BLS commissioner.",
+   "response": "Trump: \"I think her numbers were wrong.\"",
+   "sources": [
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/08/no-evidence-for-trumps-claims-of-rigged-or-phony-job-numbers/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "gdp",
+   "area": "claims",
+   "title": "\"Fake\" GDP figures",
+   "grade": "g6",
+   "date": "Dec 2026",
+   "finding": "No evidence offered; Trump wants an investigation.",
+   "response": "—",
+   "sources": [
+    {
+     "name": "FactCheck.org",
+     "url": "https://factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "dccrime",
+   "area": "claims",
+   "title": "DC \"no crime at all\"",
+   "grade": "g6",
+   "date": "2025–2026",
+   "finding": "The \"87%\" figure was carjackings only; crime fell but less than claimed. The claims justified the August 2025 Guard deployment.",
+   "response": "White House cites 88–92% drops (WaPo: overstated).",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2025/09/03/politics/fact-check-trump-washington-dc-crime"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "stolen",
+   "area": "claims",
+   "title": "2020 \"stolen\"",
+   "grade": "g6",
+   "date": "ongoing",
+   "finding": "60+ lost lawsuits; his own attorney general found no widespread fraud.",
+   "response": "Trump repeats the claim.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://api.politifact.com/article/2024/oct/26/fact-checking-donald-trumps-claims-about-the-2020"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "epsteinT",
+   "area": "claims",
+   "title": "Epstein: Trump personally",
+   "grade": "nf",
+   "date": "2003–2026",
+   "finding": "No charge, no court or DOJ finding of wrongdoing. Documented: the friendship, a 2003 birthday-book letter bearing his name (which he denies writing), and more jet flights than previously known. DOJ says some file contents are \"untrue and sensationalist\" about him.",
+   "response": "White House: \"Democrat Epstein Hoax\"; \"it's not his signature\".",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://politifact.com/article/2025/sep/09/epstein-letter-trump-signature-congress/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/12/23/nx-s1-5653302/more-epstein-files-released-trump-mentioned"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "epsteinDOJ",
+   "area": "claims",
+   "title": "Epstein files: DOJ’s shifting handling",
+   "grade": "g5",
+   "date": "2025–2026",
+   "finding": "Bondi: list \"on my desk\" (Feb 2025) then \"no client list\" (July 2025). The Transparency Act deadline was missed and redaction errors admitted; about 2.5M pages withheld. Act II passed 419–4 and unanimously in Dec 2026; Trump undecided.",
+   "response": "DOJ calls Act II \"deeply flawed\".",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062451/bill-to-force-the-release-of-more-files-related-to-jeffrey-epstein-goes-to-trump"
+    },
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "wsj",
+   "area": "claims",
+   "title": "$10B suit against the Wall Street Journal",
+   "grade": "g2",
+   "date": "2025–2026",
+   "finding": "Trump's suit over the birthday-letter story was dismissed twice; Judge Gayles found he came \"nowhere close\" to showing actual malice (with or without prejudice is disputed).",
+   "response": "Spokesperson: Trump will \"continue to press forward\".",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/31/trump-murdoch-wsj-epstein-defamation-lawsuit-dismissed.html"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "president"
+  },
+  {
+   "id": "bondi",
+   "area": "claims",
+   "title": "Bondi subpoenaed, then fired",
+   "grade": "g4",
+   "date": "Mar–Apr 2026",
+   "finding": "House Oversight subpoenaed AG Bondi on Mar 4, 2026; Trump fired her on Apr 2 and Blanche became acting AG. The reason for the firing is not established.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/The-Epstein-Files-A-Timeline/2026-Contempt-more-documents-campaign-ads"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2026,
+   "era": "trump2",
+   "level": "executive"
+  },
+  {
+   "id": "maxwell",
+   "area": "claims",
+   "title": "Maxwell interview and prison move",
+   "grade": "g5",
+   "date": "July–Aug 2025",
+   "finding": "Blanche interviewed Ghislaine Maxwell, who called Trump \"very kind\"; she was moved to a minimum-security camp about a week later. Victims' lawyer alleges a clemency bid.",
+   "response": "None retrieved.",
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://time.com/7311830/epstein-blanche-interview-trump-transcript/"
+    }
+   ],
+   "hub": false,
+   "subject": "donald-trump",
+   "as_of": "2026-12-06",
+   "president": "Donald Trump",
+   "party": "Republican",
+   "year": 2025,
+   "era": "trump2",
+   "level": "executive"
+  }
+ ],
+ "links": [
+  {
+   "id": "L001",
+   "from": "tahnoon",
+   "to": "wlf",
+   "type": "proven_money_flow",
+   "why": "Aryam, his vehicle, paid $500M for 49%; $187M went to Trump-family entities."
+  },
+  {
+   "id": "L002",
+   "from": "tahnoon",
+   "to": "chips",
+   "type": "timing_or_shared_actors",
+   "why": "He chairs G42, which won chip approvals after the stake. Causation alleged by Warren, denied by WLF."
+  },
+  {
+   "id": "L003",
+   "from": "tahnoon",
+   "to": "mgx",
+   "type": "documented_sequence",
+   "why": "He chairs MGX."
+  },
+  {
+   "id": "L004",
+   "from": "mgx",
+   "to": "wlf",
+   "type": "proven_money_flow",
+   "why": "The $2B settled in USD1 enlarged World Liberty’s float and reserve income."
+  },
+  {
+   "id": "L005",
+   "from": "mgx",
+   "to": "czpardon",
+   "type": "alleged_causation",
+   "why": "Binance’s deal benefited WLF before Zhao’s pardon. Denied by Trump, Zhao and WLF."
+  },
+  {
+   "id": "L006",
+   "from": "wlf",
+   "to": "occ",
+   "type": "documented_sequence",
+   "why": "A federal regulator granted a charter to the president’s family firm."
+  },
+  {
+   "id": "L007",
+   "from": "sun",
+   "to": "wlf",
+   "type": "proven_money_flow",
+   "why": "Sun bought $75M of WLF tokens; his SEC case was later dropped (causation alleged)."
+  },
+  {
+   "id": "L008",
+   "from": "memecoin",
+   "to": "earnings",
+   "type": "proven_money_flow",
+   "why": "Token purchases bought ranked access; $636M in royalties."
+  },
+  {
+   "id": "L009",
+   "from": "wlf",
+   "to": "earnings",
+   "type": "proven_money_flow",
+   "why": "World Liberty is a main source of the family’s crypto income."
+  },
+  {
+   "id": "L010",
+   "from": "licensing",
+   "to": "iran",
+   "type": "timing_or_shared_actors",
+   "why": "States paying Trump businesses shaped war decisions; Gulf leaders persuaded him to hold off strikes in May 2026."
+  },
+  {
+   "id": "L011",
+   "from": "jet",
+   "to": "iran",
+   "type": "timing_or_shared_actors",
+   "why": "Qatar, the jet’s donor, is a key mediator in the war."
+  },
+  {
+   "id": "L012",
+   "from": "kushner",
+   "to": "iran",
+   "type": "timing_or_shared_actors",
+   "why": "Gulf money flowed into Kushner’s fund while he served as Iran-war envoy; policy influence alleged."
+  },
+  {
+   "id": "L013",
+   "from": "bondi",
+   "to": "jet",
+   "type": "timing_or_shared_actors",
+   "why": "Bondi, a former registered agent for Qatar, wrote the memo clearing the jet; it is now withheld."
+  },
+  {
+   "id": "L014",
+   "from": "wlf",
+   "to": "emol",
+   "type": "alleged_causation",
+   "why": "The UAE payments are the basis of the pending emoluments suit."
+  },
+  {
+   "id": "L015",
+   "from": "jet",
+   "to": "emol",
+   "type": "alleged_causation",
+   "why": "Experts argue the jet raises the same constitutional problem."
+  },
+  {
+   "id": "L016",
+   "from": "settle",
+   "to": "ballroom",
+   "type": "proven_money_flow",
+   "why": "YouTube’s settlement sent $22M to the ballroom by court filing."
+  },
+  {
+   "id": "L017",
+   "from": "settle",
+   "to": "library",
+   "type": "proven_money_flow",
+   "why": "$56.5M from ABC, Meta and Paramount went to the library fund."
+  },
+  {
+   "id": "L018",
+   "from": "paramount",
+   "to": "settle",
+   "type": "documented_sequence",
+   "why": "Paramount’s $16M was part of the settlements; FCC approval of its merger followed within weeks."
+  },
+  {
+   "id": "L019",
+   "from": "paramount",
+   "to": "kimmel",
+   "type": "timing_or_shared_actors",
+   "why": "The same FCC chair pressured both broadcasters."
+  },
+  {
+   "id": "L020",
+   "from": "donorpardons",
+   "to": "ballroom",
+   "type": "proven_money_flow",
+   "why": "Herrera Velutini’s daughter gave $2.5M to the ballroom before his pardon (causation alleged)."
+  },
+  {
+   "id": "L021",
+   "from": "nvidia",
+   "to": "ballroom",
+   "type": "timing_or_shared_actors",
+   "why": "Nvidia gave $25M while Trump personally set its export cut."
+  },
+  {
+   "id": "L022",
+   "from": "apple",
+   "to": "ballroom",
+   "type": "timing_or_shared_actors",
+   "why": "Apple gave $25M after repeated tariff exemptions."
+  },
+  {
+   "id": "L023",
+   "from": "apple",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "Some exemptions were granted under the IEEPA authority the Supreme Court struck down."
+  },
+  {
+   "id": "L024",
+   "from": "chips",
+   "to": "nvidia",
+   "type": "timing_or_shared_actors",
+   "why": "The same export-control power approves Gulf and China chip sales."
+  },
+  {
+   "id": "L025",
+   "from": "stakes",
+   "to": "tariffs",
+   "type": "timing_or_shared_actors",
+   "why": "The government sets trade rules for firms it now owns, such as Intel."
+  },
+  {
+   "id": "L026",
+   "from": "civfraud",
+   "to": "comeyjames",
+   "type": "documented_sequence",
+   "why": "James won the fraud case against Trump; after his public demand she was indicted by his hand-picked prosecutor. Retaliatory motive alleged, not ruled on."
+  },
+  {
+   "id": "L027",
+   "from": "pulte",
+   "to": "comeyjames",
+   "type": "documented_sequence",
+   "why": "Pulte’s referral started the James case."
+  },
+  {
+   "id": "L028",
+   "from": "pulte",
+   "to": "cook",
+   "type": "documented_sequence",
+   "why": "Pulte’s referral was the basis for trying to fire Cook; the Supreme Court blocked it."
+  },
+  {
+   "id": "L029",
+   "from": "comeyjames",
+   "to": "comey8647",
+   "type": "documented_sequence",
+   "why": "After the first case was dismissed, Comey was indicted again in another state."
+  },
+  {
+   "id": "L030",
+   "from": "docs",
+   "to": "ftca",
+   "type": "documented_sequence",
+   "why": "The Mar-a-Lago search is one basis of Trump’s $230M claim."
+  },
+  {
+   "id": "L031",
+   "from": "ftca",
+   "to": "blanche",
+   "type": "timing_or_shared_actors",
+   "why": "His former defense lawyers would approve paying him."
+  },
+  {
+   "id": "L032",
+   "from": "carroll",
+   "to": "carrolldoj",
+   "type": "documented_sequence",
+   "why": "Government lawyers joined the fight to erase a private judgment against him."
+  },
+  {
+   "id": "L033",
+   "from": "carrolldoj",
+   "to": "blanche",
+   "type": "timing_or_shared_actors",
+   "why": "The petition was filed by a DOJ led by his former lawyers."
+  },
+  {
+   "id": "L034",
+   "from": "j6",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "Defendants and allies from his own case were pardoned."
+  },
+  {
+   "id": "L035",
+   "from": "georgia",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "Co-defendants Giuliani, Meadows and Eastman were pardoned."
+  },
+  {
+   "id": "L036",
+   "from": "adams",
+   "to": "citizens",
+   "type": "alleged_causation",
+   "why": "Judge Ho: the dismissal \"smacks of a bargain\" for cooperation with immigration enforcement."
+  },
+  {
+   "id": "L037",
+   "from": "donorpardons",
+   "to": "restitution",
+   "type": "alleged_causation",
+   "why": "Pardons wiped out court-ordered payments to victims (partisan estimate)."
+  },
+  {
+   "id": "L038",
+   "from": "czpardon",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Part of a clemency process that mostly bypassed DOJ guidelines."
+  },
+  {
+   "id": "L039",
+   "from": "igs",
+   "to": "pardonstats",
+   "type": "alleged_causation",
+   "why": "Fewer watchdogs to scrutinize clemency, contracts and donors (critics’ inference)."
+  },
+  {
+   "id": "L040",
+   "from": "igs",
+   "to": "ballroom",
+   "type": "alleged_causation",
+   "why": "No inspector general or statutory disclosure covers the ballroom fund (critics’ inference)."
+  },
+  {
+   "id": "L041",
+   "from": "bolton",
+   "to": "comeyjames",
+   "type": "timing_or_shared_actors",
+   "why": "Critics prosecuted at the same time; Bolton’s case began under Biden and ended in a guilty plea."
+  },
+  {
+   "id": "L042",
+   "from": "obliterated",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "A war over a program claimed destroyed."
+  },
+  {
+   "id": "L043",
+   "from": "hormuz",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "War claims contradicted by events."
+  },
+  {
+   "id": "L044",
+   "from": "eightwars",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "The \"peacemaker\" count overlaps a new war."
+  },
+  {
+   "id": "L045",
+   "from": "iran",
+   "to": "gas",
+   "type": "documented_sequence",
+   "why": "PolitiFact: the war is the main cause of the price spike behind the false \"$1.85\" claim."
+  },
+  {
+   "id": "L046",
+   "from": "boats",
+   "to": "venezuela",
+   "type": "documented_sequence",
+   "why": "The same \"narco-terrorist\" armed-conflict theory led to the Maduro operation and an oil deal (oil motive alleged)."
+  },
+  {
+   "id": "L047",
+   "from": "iran",
+   "to": "impound",
+   "type": "alleged_causation",
+   "why": "War costs and tariff refunds strain a budget the executive reshapes (inference)."
+  },
+  {
+   "id": "L048",
+   "from": "tariffs",
+   "to": "impound",
+   "type": "alleged_causation",
+   "why": "Executive claims over taxing and spending powers, both found unlawful."
+  },
+  {
+   "id": "L049",
+   "from": "tariffs",
+   "to": "greenland",
+   "type": "documented_sequence",
+   "why": "Tariff threats used for territorial aims against an ally."
+  },
+  {
+   "id": "L050",
+   "from": "econ",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "\"Foreigners pay\" claims about tariffs that were later struck down."
+  },
+  {
+   "id": "L051",
+   "from": "bls",
+   "to": "gdp",
+   "type": "documented_sequence",
+   "why": "Same template: discredit unfavourable data, then its producer."
+  },
+  {
+   "id": "L052",
+   "from": "bls",
+   "to": "stolen",
+   "type": "documented_sequence",
+   "why": "Same template applied to elections."
+  },
+  {
+   "id": "L053",
+   "from": "dccrime",
+   "to": "guard",
+   "type": "documented_sequence",
+   "why": "Exaggerated crime claims justified deployments that courts later curbed."
+  },
+  {
+   "id": "L054",
+   "from": "contractors",
+   "to": "deaths",
+   "type": "documented_sequence",
+   "why": "Detention expansion: population up 77%, deaths more than tripled."
+  },
+  {
+   "id": "L055",
+   "from": "perdomo",
+   "to": "citizens",
+   "type": "documented_sequence",
+   "why": "Court-approved appearance-based stops produce citizen detentions."
+  },
+  {
+   "id": "L056",
+   "from": "minneapolis",
+   "to": "guard",
+   "type": "timing_or_shared_actors",
+   "why": "Federal force deployed into cities over local objections."
+  },
+  {
+   "id": "L057",
+   "from": "aea",
+   "to": "abrego",
+   "type": "documented_sequence",
+   "why": "The CECOT flights that wrongly removed Abrego Garcia."
+  },
+  {
+   "id": "L058",
+   "from": "abrego",
+   "to": "thirdcountry",
+   "type": "documented_sequence",
+   "why": "One case runs through removal, vindictive prosecution and departure."
+  },
+  {
+   "id": "L059",
+   "from": "elections",
+   "to": "stolen",
+   "type": "timing_or_shared_actors",
+   "why": "Elections orders rest on the false stolen-election narrative."
+  },
+  {
+   "id": "L060",
+   "from": "epsteinT",
+   "to": "wsj",
+   "type": "documented_sequence",
+   "why": "The birthday-letter story led to a $10B suit, dismissed twice."
+  },
+  {
+   "id": "L061",
+   "from": "epsteinDOJ",
+   "to": "bondi",
+   "type": "timing_or_shared_actors",
+   "why": "Bondi was subpoenaed over the files and fired a month later; reason not established."
+  },
+  {
+   "id": "L062",
+   "from": "blanche",
+   "to": "maxwell",
+   "type": "timing_or_shared_actors",
+   "why": "Trump’s former lawyer interviewed Maxwell; she was moved days later. Clemency motive alleged."
+  },
+  {
+   "id": "L063",
+   "from": "blanche",
+   "to": "epsteinDOJ",
+   "type": "timing_or_shared_actors",
+   "why": "The same former defense lawyer controls the Epstein releases."
+  },
+  {
+   "id": "L064",
+   "from": "bondi",
+   "to": "blanche",
+   "type": "documented_sequence",
+   "why": "Bondi’s firing made Blanche acting Attorney General."
+  }
+ ],
+ "threads": [
+  {
+   "title": "The UAE money machine",
+   "summary": "One UAE official funds the family firm, pays $2B through its coin, and gets chip approvals; a federal charter and a pardon follow.",
+   "items": [
+    "tahnoon",
+    "wlf",
+    "mgx",
+    "chips",
+    "occ",
+    "czpardon",
+    "earnings",
+    "emol"
+   ]
+  },
+  {
+   "title": "The ballroom collection plate",
+   "summary": "Settlement money, a pardon recipient’s family and companies with business before the government fund a private project with no disclosure rules.",
+   "items": [
+    "ballroom",
+    "settle",
+    "library",
+    "nvidia",
+    "apple",
+    "donorpardons",
+    "paramount"
+   ]
+  },
+  {
+   "title": "Trump’s lawyers decide Trump’s cases",
+   "summary": "Former defense lawyers run DOJ: his $230M claim, his Carroll appeal, Maxwell, the Epstein files and Bondi’s replacement.",
+   "items": [
+    "blanche",
+    "ftca",
+    "carrolldoj",
+    "maxwell",
+    "epsteinDOJ",
+    "bondi",
+    "carroll"
+   ]
+  },
+  {
+   "title": "Retribution against critics",
+   "summary": "A fraud judgment, public demands, one official’s referrals and a prosecutor ruled unlawfully appointed.",
+   "items": [
+    "civfraud",
+    "comeyjames",
+    "pulte",
+    "cook",
+    "comey8647",
+    "bolton"
+   ]
+  },
+  {
+   "title": "Gulf business and the Iran war",
+   "summary": "Gulf states paying Trump businesses shape a war fought over a program called \"obliterated\", which pushed gas to $4.50.",
+   "items": [
+    "licensing",
+    "jet",
+    "kushner",
+    "iran",
+    "obliterated",
+    "hormuz",
+    "gas",
+    "eightwars"
+   ]
+  },
+  {
+   "title": "From boats to Venezuela to CECOT",
+   "summary": "An armed-conflict theory moves from boat strikes to a capture abroad, and wartime law moves into deportations.",
+   "items": [
+    "boats",
+    "venezuela",
+    "aea",
+    "abrego",
+    "thirdcountry"
+   ]
+  },
+  {
+   "title": "The detention money loop",
+   "summary": "Detention grows, contractors profit and donate, deaths rise, and citizens are swept up.",
+   "items": [
+    "contractors",
+    "deaths",
+    "citizens",
+    "perdomo",
+    "minneapolis",
+    "guard",
+    "dccrime"
+   ]
+  }
+ ],
+ "eras": {
+  "founding": "1776–1828: Founding",
+  "antebellum": "1829–1860: Antebellum",
+  "civilwar": "1861–1877: Civil War and Reconstruction",
+  "gilded": "1878–1932: Gilded Age to Depression",
+  "newdeal": "1933–1960: New Deal and postwar",
+  "watergate": "1961–1980: Vietnam and Watergate",
+  "modern": "1981–2000: Reagan to Clinton",
+  "recent": "2001–2016: Bush and Obama",
+  "trump1": "2017–2021: Trump first term",
+  "biden": "2021–2025: Biden"
+ },
+ "levels": {
+  "president": "Presidents",
+  "executive": "Officials and agencies",
+  "congress": "Congress",
+  "state": "States and cities",
+  "business": "Business",
+  "courts": "Laws and courts"
+ }
+}

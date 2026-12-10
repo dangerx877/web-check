@@ -1,0 +1,298 @@
+{
+ "items": [
+  {
+   "id": "piracontra",
+   "area": "modern",
+   "level": "executive",
+   "title": "Iran-Contra: officials convicted for arms sales and Contra diversion",
+   "grade": "g1",
+   "date": "1985–1993",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan administration officials secretly sold arms to Iran and diverted proceeds to the Nicaraguan Contras despite the Boland Amendment ban. Independent Counsel Lawrence Walsh charged 14 people and obtained 11 convictions or guilty pleas, including national security adviser Robert McFarlane and Assistant Secretary Elliott Abrams; Oliver North's and John Poindexter's convictions were reversed on appeal over immunized testimony. Walsh's 1993 final report found no credible evidence Reagan violated a criminal statute but said he set the stage for crimes by others.",
+   "response": "Reagan said in March 1987 that the arms-for-hostages policy had happened despite his intentions and accepted responsibility; officials argued the program was foreign-policy discretion.",
+   "sources": [
+    {
+     "name": "Walsh Final Report, Summary of Prosecutions (FAS)",
+     "url": "https://irp.fas.org/offdocs/walsh/summpros.htm"
+    },
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/43291"
+    }
+   ]
+  },
+  {
+   "id": "pircpardons",
+   "area": "modern",
+   "level": "president",
+   "title": "Bush pardons Weinberger and five other Iran-Contra figures",
+   "grade": "g4",
+   "date": "December 24, 1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "On Christmas Eve 1992 President Bush pardoned former Defense Secretary Caspar Weinberger 12 days before his trial on perjury and false-statement charges, plus McFarlane, Abrams, Clair George, Alan Fiers and Duane Clarridge. Walsh said the pardons completed the Iran-Contra cover-up and noted Bush could have been a witness at Weinberger's trial; Bush had not produced his own diaries to investigators until December 1992. Pardons are lawful and unreviewable, so legality was never at issue.",
+   "response": "Bush called the prosecutions 'the criminalization of policy differences' and said the men acted out of patriotism.",
+   "sources": [
+    {
+     "name": "UCSB American Presidency Project, Proclamation 6518",
+     "url": "https://www.presidency.ucsb.edu/documents/proclamation-6518-grant-executive-clemency"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/12/06/674079779/george-h-w-bushs-mixed-legacy-in-a-reagan-era-scandal"
+    }
+   ]
+  },
+  {
+   "id": "phudscandal",
+   "area": "modern",
+   "level": "executive",
+   "title": "HUD influence-peddling scandal under Secretary Samuel Pierce",
+   "grade": "g1",
+   "date": "1981–1998",
+   "year": 1989,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Political appointees at the Department of Housing and Urban Development steered housing subsidies to developers who hired well-connected Republican consultants. Independent counsel Arlin Adams (later Larry Thompson) obtained 16 convictions of former officials and businessmen, including Pierce aide Deborah Gore Dean, and about $2 million in fines. Pierce was not charged but in 1995 acknowledged his conduct contributed to the corruption.",
+   "response": "Pierce invoked the Fifth Amendment before Congress in 1989; in 1995 he admitted he 'helped create an environment' for abuse.",
+   "sources": [
+    {
+     "name": "Deseret News (1995)",
+     "url": "https://www.deseret.com/1995/1/11/19152703/ex-hud-chief-admits-conduct-contributed-to-80s-scandal/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/1993/0217/17031.html"
+    }
+   ]
+  },
+  {
+   "id": "psandl",
+   "area": "modern",
+   "level": "business",
+   "title": "Savings and loan collapse and taxpayer bailout",
+   "grade": "dt",
+   "date": "1986–1995",
+   "year": 1989,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "After 1980 and 1982 deregulation of thrifts, more than 1,000 savings and loans failed; the federal cost of resolving them is estimated at about $124 billion of a total of about $160 billion. Charles Keating's Lincoln Savings and Loan alone cost roughly $2–3.4 billion when it collapsed in 1989. Keating was convicted in state and federal court (later overturned; he pleaded guilty to four federal fraud counts in 1999).",
+   "response": "Deregulation backers blamed lax supervision and deposit insurance moral hazard; critics blamed the 1982 Garn-St Germain Act.",
+   "sources": [
+    {
+     "name": "FDIC",
+     "url": "https://www.fdic.gov/publications/charles-keating-and-lincoln-savings-and-loan"
+    },
+    {
+     "name": "Britannica, Charles Keating",
+     "url": "https://www.britannica.com/biography/Charles-Keating"
+    }
+   ]
+  },
+  {
+   "id": "pkeating5",
+   "area": "modern",
+   "level": "congress",
+   "title": "Keating Five senators rebuked for intervening with thrift regulators",
+   "grade": "g2",
+   "date": "1987–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "Senators Alan Cranston, Dennis DeConcini, Donald Riegle, John Glenn (Democrats) and John McCain (Republican), who received about $1.3 million in contributions tied to Charles Keating, met regulators in 1987 about Lincoln Savings. In 1991 the Senate Ethics Committee found Cranston, DeConcini and Riegle substantially and improperly interfered, reprimanded Cranston, and said Glenn and McCain exercised poor judgment.",
+   "response": "The senators said they were providing routine constituent service; McCain later called it the worst mistake of his life.",
+   "sources": [
+    {
+     "name": "TIME archive",
+     "url": "https://time.com/archive/6904639/the-keating-five/"
+    },
+    {
+     "name": "Christian Science Monitor (1991)",
+     "url": "https://csmonitor.com/1991/0304/ekeat.html"
+    }
+   ]
+  },
+  {
+   "id": "pwedtech",
+   "area": "modern",
+   "level": "executive",
+   "title": "Wedtech defense contracting bribery; Meese resigns",
+   "grade": "g1",
+   "date": "1982–1989",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "Bronx contractor Wedtech fraudulently obtained no-bid Army and Navy contracts under a minority set-aside program by paying officials and lobbyists. Democratic Rep. Mario Biaggi and Rep. Robert Garcia were convicted (Garcia's later reversed), along with company executives; former Reagan aide Lyn Nofziger's 1988 illegal-lobbying conviction was reversed on appeal. Attorney General Edwin Meese, who had helped the company earlier and invested with a Wedtech consultant, was not charged but resigned in 1988 after the independent counsel report.",
+   "response": "Meese said the independent counsel's report 'vindicated' him because it brought no charges.",
+   "sources": [
+    {
+     "name": "Wikipedia, Wedtech scandal",
+     "url": "https://en.wikipedia.org/wiki/Wedtech_scandal"
+    }
+   ]
+  },
+  {
+   "id": "pgulfauth",
+   "area": "modern",
+   "level": "president",
+   "title": "Bush seeks and wins congressional authorization for Gulf War",
+   "grade": "ac",
+   "date": "January 12–14, 1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Before attacking Iraqi forces in Kuwait, President Bush asked Congress for authorization; the Senate approved 52–47 and the House 250–183 on January 12, 1991. It was the first direct congressional preapproval of major combat since the 1964 Gulf of Tonkin Resolution, and it sits in contrast to later unilateral strikes (Libya 2011, Syria 2017–2018, Iran 2025).",
+   "response": "Bush said he believed he did not legally need Congress's permission but welcomed its support.",
+   "sources": [
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/Historical-Highlights/1951-2000/House-passage-of-the-1991-resolution-authorizing-the-use-of-force-against-Iraq/"
+    },
+    {
+     "name": "House roll call 7 (1991)",
+     "url": "https://clerk.house.gov/evs/1991/roll007"
+    }
+   ]
+  },
+  {
+   "id": "pwhitewater",
+   "area": "modern",
+   "level": "president",
+   "title": "Whitewater independent counsel: McDougals convicted, Clintons not charged",
+   "grade": "nf",
+   "date": "1994–2002",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Independent counsels Kenneth Starr and Robert Ray investigated the Clintons' Arkansas land venture and Madison Guaranty Savings and Loan. Jim and Susan McDougal and Arkansas Gov. Jim Guy Tucker were convicted in 1996. Ray's 2000 statement and 2002 final report found insufficient evidence that either Bill or Hillary Clinton knowingly took part in criminal conduct, after a roughly $52 million investigation.",
+   "response": "The Clintons said the probe was a politically motivated, years-long investigation that found nothing.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/clintons-cleared-on-whitewater"
+    },
+    {
+     "name": "ABC News, Ray statement",
+     "url": "https://abcnews.go.com/Politics/story?id=122886"
+    }
+   ]
+  },
+  {
+   "id": "pclintonimp",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton impeached over Lewinsky testimony; acquitted",
+   "grade": "im",
+   "date": "December 1998–February 1999",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "On December 19, 1998 the House impeached Clinton for perjury before a grand jury (228–206) and obstruction of justice (221–212) related to his relationship with intern Monica Lewinsky; two other articles failed. On February 12, 1999 the Senate acquitted him, 45–55 on perjury and 50–50 on obstruction, far short of 67. A federal judge later held him in civil contempt for false Jones deposition testimony, and he surrendered his Arkansas law license for five years in a 2001 agreement.",
+   "response": "Clinton apologized for the relationship and misleading the public but argued the conduct was private and not an impeachable offense.",
+   "sources": [
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/the-presidency/impeachment/clinton-impeachment-and-its-fallout"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/president-bill-clinton-and-impeachable-offenses"
+    }
+   ]
+  },
+  {
+   "id": "pmarcrich",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton's last-day pardon of fugitive Marc Rich amid ex-wife's donations",
+   "grade": "g4",
+   "date": "January 20, 2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Clinton pardoned commodities trader Marc Rich, a fugitive indicted in 1983 for tax evasion and trading with Iran, without a full Justice Department review. Rich's ex-wife Denise Rich had given about $450,000 to the Clinton library and more than $1 million to Democratic causes; she invoked the Fifth Amendment before Congress. A 2002 House Government Reform report ('Justice Undone') criticized the clemency process; a federal investigation produced no charges.",
+   "response": "Clinton said the pardon was granted on the merits, citing legal arguments and support from Israeli officials; committee Democrats called the report partisan innuendo.",
+   "sources": [
+    {
+     "name": "House Report 107-454 (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-107hrpt454/html/CRPT-107hrpt454-vol1.htm"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/Politics/story?id=121846"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "pircpardons",
+   "to": "piracontra",
+   "type": "s",
+   "why": "The pardons ended the remaining Iran-Contra prosecutions, including Weinberger's pending trial."
+  },
+  {
+   "from": "pircpardons",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "Pardoning figures in an investigation touching the president is a precedent cited in modern clemency debates."
+  },
+  {
+   "from": "pircpardons",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Both are mass pardons of people tied to the pardoning president's own political conduct, framed as ending 'political' prosecutions."
+  },
+  {
+   "from": "psandl",
+   "to": "pkeating5",
+   "type": "s",
+   "why": "The Lincoln Savings failure prompted the senators' intervention and the ethics inquiry."
+  },
+  {
+   "from": "pkeating5",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Both involve officials acting for large donors; precedent for donor-access scrutiny."
+  },
+  {
+   "from": "pgulfauth",
+   "to": "iran",
+   "type": "s",
+   "why": "The 1991 authorization is the benchmark against which unauthorized strikes such as Iran 2025 are compared."
+  },
+  {
+   "from": "pgulfauth",
+   "to": "venezuela",
+   "type": "s",
+   "why": "Congressional preapproval precedent contrasts with unilateral operations against Venezuela."
+  },
+  {
+   "from": "pmarcrich",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "The Rich pardon is a standard precedent for donor-linked clemency."
+  },
+  {
+   "from": "pmarcrich",
+   "to": "donorpardons",
+   "type": "s",
+   "why": "Rich is the canonical earlier case of a pardon following donations, cited in 2025 donor-pardon debates."
+  },
+  {
+   "from": "pmarcrich",
+   "to": "czpardon",
+   "type": "t",
+   "why": "Both pardoned wealthy financiers with large business interests outside regular DOJ review."
+  },
+  {
+   "from": "pwhitewater",
+   "to": "pclintonimp",
+   "type": "s",
+   "why": "Starr's Whitewater mandate was expanded to the Lewinsky matter, producing the impeachment referral."
+  }
+ ]
+}

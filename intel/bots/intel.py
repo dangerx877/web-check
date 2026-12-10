@@ -7,6 +7,7 @@ Commands:
   links      check source URLs politely (1 request/second, cached for 7 days) -> data/link_status.json
   export     write items.csv, links.csv and graph.graphml to data/exports/
   path A B   shortest documented route between two items, with the reason for each hop
+  merge FILE add a staging file ({"items":[...],"links":[...]}) after checking it; nothing is written if it fails
 """
 import csv, json, sys, time, urllib.request, urllib.error
 from collections import Counter, deque
@@ -148,6 +149,39 @@ def path(reg, a, b):
     return hops[::-1]
 
 
+SHORT = {"m": "proven_money_flow", "s": "documented_sequence", "t": "timing_or_shared_actors", "a": "alleged_causation"}
+ITEM_KEYS = {"id", "area", "title", "grade", "date", "year", "president", "party", "finding", "response", "sources"}
+
+
+def merge(reg, path_):
+    new = json.loads(Path(path_).read_text())
+    for e, label in reg.get("eras", {}).items():
+        reg["areas"].setdefault(e, label)
+    have = {i["id"] for i in reg["items"]}
+    problems, items = [], []
+    for i in new["items"]:
+        miss = ITEM_KEYS - i.keys()
+        if miss:
+            problems.append(f"{i.get('id')}: missing {sorted(miss)}")
+            continue
+        if i["id"] in have:
+            problems.append(f"{i['id']}: id already used")
+        i.setdefault("subject", "us-presidency")
+        i.setdefault("hub", False)
+        i["era"] = i["area"]
+        items.append(i)
+        have.add(i["id"])
+    n0 = len(reg["links"])
+    links = [{"id": f"L{n0 + k + 1:03d}", "from": l["from"], "to": l["to"],
+              "type": SHORT.get(l["type"], l["type"]), "why": l["why"]} for k, l in enumerate(new["links"])]
+    trial = dict(reg, items=reg["items"] + items, links=reg["links"] + links)
+    errs = problems + validate(trial)
+    if errs:
+        return errs
+    REG.write_text(json.dumps(trial, indent=1, ensure_ascii=False))
+    return [f"merged {len(items)} items and {len(links)} links"]
+
+
 def main(argv):
     reg = load()
     cmd = argv[1] if len(argv) > 1 else "validate"
@@ -162,6 +196,10 @@ def main(argv):
         print(f"{n} URLs checked; {len(bad)} need attention")
         for u, s in sorted(bad.items()):
             print(f"  {s}  {u}")
+    elif cmd == "merge" and len(argv) == 3:
+        out = merge(reg, argv[2])
+        print("\n".join(out))
+        return 0 if out[0].startswith("merged") else 1
     elif cmd == "export":
         print("wrote", export(reg))
     elif cmd == "path" and len(argv) == 4:
