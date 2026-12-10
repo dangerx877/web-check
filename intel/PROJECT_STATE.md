@@ -93,3 +93,10 @@ Each agent covers:
 - one or two defining scandals per state;
 - city machines and the buying of state legislatures before 1913.
 Each agent gets a cap of 25–30 searches and its own scratch folder. Before merging, run the dedupe script; it is in this session's scratchpad, so recreate it if that is gone.
+- Also next week: an Elon Musk/DOGE agent (prefix mu). Topics:
+  - 2024 America PAC spending and the $1M voter giveaway suit;
+  - DOGE's legal status and the court rulings against it;
+  - SpaceX, Starlink and Tesla federal contracts versus the agencies he cut (SEC, NLRB, FAA, NHTSA);
+  - the 2018 SEC settlement and the 2025 SEC suit;
+  - the 2025 split with Trump.
+  Link to the existing usaid item.
