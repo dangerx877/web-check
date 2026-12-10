@@ -814,7 +814,7 @@
   },
   {
    "id": "screferral",
-   "area": "trump2",
+   "area": "biden",
    "level": "courts",
    "title": "Judicial Conference declines to refer Justice Thomas to the Justice Department",
    "grade": "nf",
@@ -868,7 +868,7 @@
    "year": 2023,
    "president": "Joe Biden",
    "party": "Republican",
-   "finding": "U.S. District Judge Joshua Kindred of Alaska (appointed by Republican Donald Trump) resigned in July 2023 after an investigation. The Judicial Council of the Ninth Circuit found he created a hostile work environment, had a sexualized relationship with a former clerk, and was dishonest with investigators; it publicly reprimanded him and asked him to resign. The council referred the matter to the Judicial Conference for possible impeachment, which became moot on resignation.",
+   "finding": "U.S. District Judge Joshua Kindred of Alaska (appointed by Republican Donald Trump) resigned in July 2023 after an investigation. The Judicial Council of the Ninth Circuit found he created a hostile work environment, had a sexualized relationship with a former clerk, and was dishonest with investigators; it publicly reprimanded him and asked him to resign.",
    "response": "Kindred's resignation letter gave no reason; he initially denied the encounters, according to the council.",
    "sources": [
     {
@@ -901,5 +901,276 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "scfortas",
+   "to": "schaynsworth",
+   "type": "s",
+   "why": "Fortas's resignation opened the seat for which Nixon nominated Haynsworth, whose own financial conflicts were then scrutinized."
+  },
+  {
+   "from": "schaynsworth",
+   "to": "sccarswell",
+   "type": "s",
+   "why": "After Haynsworth was rejected, Nixon nominated Carswell for the same seat."
+  },
+  {
+   "from": "sccarswell",
+   "to": "scdouglas",
+   "type": "t",
+   "why": "Ford launched the Douglas impeachment drive in April 1970, days after the Senate rejected Carswell."
+  },
+  {
+   "from": "scfortas",
+   "to": "scdouglas",
+   "type": "t",
+   "why": "Both justices drew fire for paid foundation posts tied to financiers (Wolfson, Parvin)."
+  },
+  {
+   "from": "hchase",
+   "to": "scdouglas",
+   "type": "t",
+   "why": "Chase's 1805 acquittal set the norm that justices are not removed for judicial or political views, the norm Ford's 'whatever a majority considers' theory challenged."
+  },
+  {
+   "from": "hchase",
+   "to": "scroberts25",
+   "type": "t",
+   "why": "Roberts's 2025 statement that impeachment is not a response to rulings restates the norm set by Chase's acquittal."
+  },
+  {
+   "from": "himpclause",
+   "to": "scritter",
+   "type": "s",
+   "why": "Ritter was removed under the Constitution's impeachment clause on a catch-all misbehavior article."
+  },
+  {
+   "from": "scritter",
+   "to": "scwalternixon",
+   "type": "t",
+   "why": "Ritter's failed back-pay suit and Nixon v. United States both established that courts do not review Senate impeachment judgments."
+  },
+  {
+   "from": "scclaiborne",
+   "to": "scwalternixon",
+   "type": "s",
+   "why": "The Senate's Rule XI trial committee first used for Claiborne was the procedure Walter Nixon challenged and the Supreme Court declined to review."
+  },
+  {
+   "from": "schastings",
+   "to": "scwalternixon",
+   "type": "s",
+   "why": "Hastings's court challenge to his Rule XI conviction was mooted by the Supreme Court's ruling in Nixon v. United States."
+  },
+  {
+   "from": "scwalternixon",
+   "to": "scporteous",
+   "type": "s",
+   "why": "The Senate again tried Porteous by Rule XI committee, a procedure Nixon v. United States left unreviewable."
+  },
+  {
+   "from": "sckent",
+   "to": "scporteous",
+   "type": "t",
+   "why": "The same House Judiciary impeachment task force handled Kent (2009) and Porteous (2010)."
+  },
+  {
+   "from": "weiga",
+   "to": "scthomascrow",
+   "type": "s",
+   "why": "The 1978 act's financial-disclosure rules are the requirement Thomas's unreported gifts and travel are measured against."
+  },
+  {
+   "from": "weiga",
+   "to": "screferral",
+   "type": "s",
+   "why": "Senators invoked the 1978 act's provision for referring willful non-filers to the Attorney General."
+  },
+  {
+   "from": "scfortas",
+   "to": "weiga",
+   "type": "t",
+   "why": "Fortas's undisclosed foundation income preceded the first judicial disclosure rules and the 1978 statutory requirement."
+  },
+  {
+   "from": "scthomascrow",
+   "to": "sccode2023",
+   "type": "s",
+   "why": "The Court adopted its code after months of reporting on Thomas's undisclosed gifts."
+  },
+  {
+   "from": "scalitoalaska",
+   "to": "sccode2023",
+   "type": "s",
+   "why": "Alito's undisclosed trip was among the reports that preceded the code."
+  },
+  {
+   "from": "scthomascrow",
+   "to": "scsjcreport",
+   "type": "s",
+   "why": "The Judiciary Committee's investigation followed ProPublica's Crow reports and obtained Crow's travel records."
+  },
+  {
+   "from": "scthomasrv",
+   "to": "scsjcreport",
+   "type": "s",
+   "why": "The Welters loan findings fed the committee's report on Thomas's gifts."
+  },
+  {
+   "from": "scthomascrow",
+   "to": "scthomasamend",
+   "type": "s",
+   "why": "Thomas amended his filings to list Crow-paid trips first reported by ProPublica."
+  },
+  {
+   "from": "scthomasreal",
+   "to": "scthomasamend",
+   "type": "s",
+   "why": "Thomas's August 2023 filing added the 2014 property sale to Crow."
+  },
+  {
+   "from": "scsjcreport",
+   "to": "screferral",
+   "type": "t",
+   "why": "Both the report and the referral request sought accountability for Thomas's omissions; the Conference declined days after the report."
+  },
+  {
+   "from": "scginni",
+   "to": "sctrumpvus",
+   "type": "s",
+   "why": "Thomas sat on the immunity case despite recusal calls over his wife's post-election activity."
+  },
+  {
+   "from": "scaliflags",
+   "to": "sctrumpvus",
+   "type": "s",
+   "why": "Alito refused recusal and joined the immunity majority weeks later."
+  },
+  {
+   "from": "j6",
+   "to": "sctrumpvus",
+   "type": "s",
+   "why": "The immunity ruling sent the January 6 federal case back to the trial court and delayed it past the 2024 election."
+  },
+  {
+   "from": "sctrumpvus",
+   "to": "sccannon",
+   "type": "s",
+   "why": "Cannon's dismissal two weeks later cited Justice Thomas's immunity concurrence questioning the special counsel's appointment."
+  },
+  {
+   "from": "docs",
+   "to": "sccannon",
+   "type": "s",
+   "why": "Cannon dismissed the classified documents prosecution."
+  },
+  {
+   "from": "wusvnixon",
+   "to": "sccannon",
+   "type": "s",
+   "why": "Cannon discounted United States v. Nixon's recognition of a special prosecutor's authority, which other courts treated as binding."
+  },
+  {
+   "from": "sctrumpvus",
+   "to": "wnixonfitz",
+   "type": "s",
+   "why": "The immunity ruling extended Nixon v. Fitzgerald's civil immunity for official acts to criminal prosecution."
+  },
+  {
+   "from": "scginsburg",
+   "to": "scaliflags",
+   "type": "t",
+   "why": "Both episodes raised whether justices' partisan signals require recusal; neither justice stepped aside from related cases."
+  },
+  {
+   "from": "scscalia",
+   "to": "ycheneytf",
+   "type": "s",
+   "why": "Scalia refused to recuse and joined the ruling for Cheney in the energy task force records case."
+  },
+  {
+   "from": "scleoginni",
+   "to": "fmarble",
+   "type": "t",
+   "why": "Leo, who routed the payments to Ginni Thomas, later received the $1.6 billion Seid gift for his network."
+  },
+  {
+   "from": "scalitoalaska",
+   "to": "fmarble",
+   "type": "t",
+   "why": "Leo helped organize Alito's Alaska trip and later controlled the Marble Freedom Trust."
+  },
+  {
+   "from": "scleoginni",
+   "to": "scginni",
+   "type": "t",
+   "why": "Both concern Ginni Thomas's paid and political activity and questions of her husband's impartiality."
+  },
+  {
+   "from": "aea",
+   "to": "scroberts25",
+   "type": "s",
+   "why": "Boasberg's order halting Alien Enemies Act flights prompted Trump's call to impeach him."
+  },
+  {
+   "from": "scroberts25",
+   "to": "scthreats25",
+   "type": "a",
+   "why": "Judges and the chief justice linked attacks by officials to the rise in threats; the administration disputes this."
+  },
+  {
+   "from": "scanderl",
+   "to": "scthreats25",
+   "type": "s",
+   "why": "2025 pizza deliveries sent in Daniel Anderl's name invoked the killing that produced the 2022 privacy law."
+  },
+  {
+   "from": "scwsjstocks",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "Lower-court recusal failures and Supreme Court gift reports together drove 2021–2023 ethics reforms."
+  },
+  {
+   "from": "scmanton",
+   "to": "ckerner",
+   "type": "t",
+   "why": "Manton and Otto Kerner were both federal appeals judges convicted in corruption-related prosecutions."
+  },
+  {
+   "from": "scsotobooks",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "The AP report on book sales came months before the code, which permits justices' writing but bars use of office for private gain."
+  },
+  {
+   "from": "sckozinski",
+   "to": "sckindred",
+   "type": "t",
+   "why": "The 2019 misconduct rules adopted after Kozinski's departure framed the Ninth Circuit's findings against Kindred."
+  },
+  {
+   "from": "scdugan",
+   "to": "scthreats25",
+   "type": "t",
+   "why": "Dugan's arrest and prosecution came amid the 2025 conflict between the administration and judges."
+  },
+  {
+   "from": "scgorsuch",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "The Gorsuch sale report was part of the 2023 disclosure controversies preceding the code."
+  },
+  {
+   "from": "sccode2023",
+   "to": "screferral",
+   "type": "t",
+   "why": "Without an enforcement mechanism in the code, the 1978 act's referral process was the remaining avenue critics tried."
+  },
+  {
+   "from": "scporteous",
+   "to": "scroberts25",
+   "type": "t",
+   "why": "Modern judicial removals, through Porteous in 2010, rested on corruption or crimes, not on how judges ruled."
+  }
+ ]
 }
