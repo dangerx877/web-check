@@ -50,3 +50,14 @@ Then take the next task from `RESEARCH_QUEUE.json`, add items and links to the r
   - Party money: Thurmond 1994, Hatch Act, Allen v. Milligan, 2025 Texas/California maps.
   - Industries: tech, private prisons, farm subsidies, AT&T breakup.
 - Agent lesson: parallel agents must not share helper scripts in the scratchpad (one overwrote another's add.py).
+
+## Round 3 (not run)
+Seven agents were started on 2026-12-10 and stopped by the account usage limit before saving anything. To rerun them, use the same staging files and id prefixes:
+- trump_before_office (t): Trump 1973–2016
+- states_ne_mw (sn) and states_s_w (sw): state corruption
+- presidents_1981_2025 (y)
+- congress_1981_2026 (x)
+- gaps_1776_1980 (k)
+- industries_money_2 (z)
+
+Each agent gets a cap of 25 web searches and its own scratch folder. The id and title list is in data/existing_ids.txt and data/existing_titles.txt.

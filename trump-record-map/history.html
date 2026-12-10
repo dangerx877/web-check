@@ -75,6 +75,7 @@ svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
  <div class="scroll"><div class="fig"><svg id="tl" role="img" aria-label="Timeline of graded items from 1776 to 2026 with connecting arcs"></svg></div></div>
  <aside class="panel">
   <div class="ctl" role="group" aria-label="Colour by"><button id="cParty" aria-pressed="true">Colour by party</button><button id="cGrade" aria-pressed="false">Colour by evidence</button></div>
+  <div class="ctl" role="group" aria-label="Filter"><button id="wOnly" aria-pressed="false">Wrongdoing only</button></div>
   <ul class="key" id="key"></ul>
   <div class="ctl" id="parties" role="group" aria-label="Show parties"></div>
   <input type="search" id="q" placeholder="Search: Watergate, Illinois, Halliburton..." aria-label="Search the timeline">
@@ -121,7 +122,7 @@ function draw(){
  let h='';
  [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
  LN.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials'}[l]||(R.levels||{})[l]||l)}</text>`});
- const vis=R.items.filter(i=>showP[pk(i.party)]);const buckets={};
+ const vis=R.items.filter(i=>showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade)));const buckets={};
  vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,LN.indexOf(i.level));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
  const lit=new Set();if(sel){lit.add(sel);(adj[sel]||[]).forEach(l=>{lit.add(l.from);lit.add(l.to)})}
  R.links.forEach(l=>{const a=byId[l.from],b=byId[l.to];if(!a||!b||a._y==null||b._y==null||!showP[pk(a.party)]||!showP[pk(b.party)])return;
@@ -153,6 +154,7 @@ svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){show(b.dataset.go);document.querySelector('.fig').scrollIntoView({block:'center'})}});
 document.getElementById('parties').addEventListener('change',e=>{const p=e.target.dataset.p;if(p){showP[p]=e.target.checked;draw()}});
 document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim();draw()});
+let wOnly=false;const NEUTRAL=new Set(['lw','ac','wn','nf']);document.getElementById('wOnly').onclick=e=>{wOnly=!wOnly;e.currentTarget.setAttribute('aria-pressed',wOnly);draw()};
 const setMode=m=>{mode=m;document.getElementById('cParty').setAttribute('aria-pressed',m==='party');document.getElementById('cGrade').setAttribute('aria-pressed',m==='grade');key();draw()};
 document.getElementById('cParty').onclick=()=>setMode('party');document.getElementById('cGrade').onclick=()=>setMode('grade');
 new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
