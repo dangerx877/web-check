@@ -128,3 +128,17 @@ Also pending: the 50 states (5 agents).
   - gov_contracting (gc)
   - states_r1–r5 (s1–s5): the 50 states, each case tied to the federal government
 - To save usage, run them in two waves of 4–6 agents.
+
+## Status after round 7 (2026-12-10): all planned research merged
+- Register: 1,240 items, 1,522 links. All 50 states now have items.
+- Merged files:
+  - musk (30)
+  - tech_network (25)
+  - corp_industry_2 (20)
+  - gov_contracting (25)
+  - states_r1–r5: 18, 20, 20, 16 and 21 items
+- Weak spots, from agent reports:
+  - States: the Midwest set leans Republican (16 R to 4 D); Duvall and Waltz details are from memory. UT, AZ, AK, WV, SC, WI, MN, PA, RI and NJ got no new items.
+  - Musk: the FAA/Starlink and NHTSA details are unsourced, and the Supreme Court FOIA order is from memory.
+  - Gov. contracting: no deportation-flight items.
+- Remaining ideas: the gaps above, a link checker run from a network that allows news and court hosts, and source verification for single-source items.

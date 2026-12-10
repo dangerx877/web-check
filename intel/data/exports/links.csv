@@ -1239,3 +1239,285 @@ L1237,cfbofa,ccountrywide,documented_sequence,The settlement covered Countrywide
 L1238,cfbofa,bjpm13,timing_or_shared_actors,Both were record DOJ mortgage-securities settlements in 2013–2014 with no individuals charged.
 L1239,cfmozilo,ccountrywide,documented_sequence,"Mozilo ran Countrywide, the lender at the center of the 2008 mortgage settlements."
 L1240,cftheranos,cfmilkenpardon,timing_or_shared_actors,"Both are high-profile white-collar convictions; Holmes, unlike Milken, has not received clemency."
+L1241,s3lindberg,cmcdonnellv,documented_sequence,The Fourth Circuit vacated Lindberg's 2020 conviction on 'official act' instructions shaped by McDonnell v. United States.
+L1242,s3hayes,s3lindberg,documented_sequence,Hayes was the party conduit in Lindberg's bribery scheme and pleaded guilty in the same investigation.
+L1243,s3hayes,pardonstats,documented_sequence,Hayes's January 2021 pardon is part of Trump's first-term clemency record.
+L1244,s3lindberg,donorpardons,timing_or_shared_actors,"Lindberg, a major political donor, hired Trump-linked lobbyists in 2025 to seek clemency."
+L1245,s3cannon,cskilling,documented_sequence,Cannon pleaded to honest-services fraud in the bribe-and-kickback core Skilling left intact.
+L1246,s3jimblack,cskilling,timing_or_shared_actors,Black's 2007 federal case came three years before Skilling narrowed honest-services fraud to bribes and kickbacks.
+L1247,s3campbell,chobbsact,timing_or_shared_actors,"The Campbell RICO case relied on federal bribery theories including extortion under color of official right, but the jury convicted only on tax counts."
+L1248,s3bickers,pardonstats,timing_or_shared_actors,Bickers's 2026 clemency request was denied through the federal pardon process.
+L1249,s3bickers,s3campbell,timing_or_shared_actors,"Both are federal probes of Atlanta City Hall contracting, two decades apart."
+L1250,s3phipps,chobbsact,documented_sequence,Phipps's extortion pleas were federal charges for taking money from vendors seeking state contracts.
+L1251,s3oxendine,s3lindberg,timing_or_shared_actors,"Two Southeastern state insurance-regulator scandals, one bribe attempt on a commissioner and one commissioner's own federal fraud plea."
+L1252,s3hamilton,cmcdonnellv,documented_sequence,Hamilton sought new relief from the Fourth Circuit after McDonnell narrowed 'official act'.
+L1253,s3hamilton,chobbsact,documented_sequence,"Hamilton was convicted of extortion under color of official right, the Hobbs Act theory."
+L1254,s3hamilton,csnyder,timing_or_shared_actors,His federal-program bribery count under 18 U.S.C. 666 is the statute later narrowed in Snyder.
+L1255,s3kelsey,pardonstats,documented_sequence,Kelsey's March 2025 pardon is part of Trump's second-term clemency record.
+L1256,s3kelsey,donorpardons,timing_or_shared_actors,Kelsey's pardon came after advocacy by Republican allies and without a public DOJ rationale.
+L1257,s3robinsmith,ccasada,documented_sequence,"Smith pleaded guilty and testified in the case that convicted Speaker Casada, later pardoned by Trump."
+L1258,s3robinsmith,cskilling,documented_sequence,Smith's plea was to honest-services wire fraud in the kickback form Skilling preserved.
+L1259,s3baker,s3bevinpardons,documented_sequence,"Federal prosecutors retried Baker after Bevin's state pardon, which cannot reach federal crimes."
+L1260,s3baker,kpardonclause,timing_or_shared_actors,The case shows the divide between state clemency and the federal pardon power.
+L1261,s3maddox,cgillum,documented_sequence,The same FBI Tallahassee probe produced the Maddox plea and the later Gillum campaign-fund case.
+L1262,s3burnette,s3maddox,proven_money_flow,Burnette paid Maddox; Maddox's cooperation was central to Burnette's conviction.
+L1263,s3burnette,cskilling,documented_sequence,Burnette's honest-services counts rested on the bribery core Skilling preserved.
+L1264,s3hopefl,kmedicare,proven_money_flow,"The $10M came from a settlement over Medicaid billing, a joint federal-state program, and the state repaid the federal share."
+L1265,s3causey,s3lindberg,documented_sequence,Causey's report and recordings produced the Lindberg indictments.
+L1266,s3causey,pardonstats,timing_or_shared_actors,Causey's 2025 letter opposed a pending pardon request to Trump.
+L1267,s3holdenpardon,s3holden,documented_sequence,The 2011 resolution sought to undo Holden's 1871 removal.
+L1268,s3easley,s3jimblack,timing_or_shared_actors,Both scandals hit North Carolina's Democratic leadership in the same decade.
+L1269,s3phipps,s3jimblack,timing_or_shared_actors,Phipps and Black were the two top North Carolina Democrats convicted federally in the 2000s.
+L1270,musec2018,musectwitter,timing_or_shared_actors,Both SEC cases concern Musk's market-moving disclosures about companies he was buying or taking private.
+L1271,musectwitter,sun,timing_or_shared_actors,"The SEC kept pursuing Musk under Trump while dropping its case against Trump business partner Justin Sun, a contrast in enforcement."
+L1272,mutornetta,mutesla878,documented_sequence,"After the Chancery ruling voided his pay, Tesla reincorporated in Texas and approved an even larger package."
+L1273,muamericapac,mumillion,documented_sequence,"America PAC, funded by Musk, ran the $1 million petition giveaway."
+L1274,muamericapac,murbgpac,timing_or_shared_actors,Both were Musk-funded 2024 super PAC efforts for Trump.
+L1275,muamericapac,fsuperpac24,timing_or_shared_actors,America PAC was among the largest super PACs of 2024.
+L1276,muamericapac,fmagainc,timing_or_shared_actors,America PAC and MAGA Inc. were the two main pro-Trump super PACs of 2024.
+L1277,muamericapac,mudogeeo,alleged_causation,Critics argue Musk's $290 million in support preceded his appointment to run DOGE; no quid pro quo has been found.
+L1278,muamericapac,muwisconsin,documented_sequence,"After the 2024 cycle Musk used the same America PAC tactics, including $1 million checks, in Wisconsin."
+L1279,mudogeeo,musge,documented_sequence,The DOGE order set up the structure in which Musk served as a special government employee.
+L1280,mudogeeo,usaid,documented_sequence,DOGE teams led the dismantling of USAID.
+L1281,musge,muchuang,documented_sequence,Musk's unconfirmed role was the basis of the Appointments Clause ruling.
+L1282,musge,pcanning,timing_or_shared_actors,"Like Noel Canning, the DOGE cases test constitutional limits on how officials gain authority without Senate confirmation."
+L1283,muchuang,usaid,documented_sequence,Chuang's ruling addressed DOGE's role in closing USAID.
+L1284,muchuang,mufourth,documented_sequence,The Fourth Circuit stayed Chuang's injunction.
+L1285,muchuang,kapprops,documented_sequence,Chuang held that closing an agency Congress created likely usurped Congress's spending and legislative powers.
+L1286,muhollander,muscotusssa,documented_sequence,The Supreme Court stayed Hollander's Social Security data order.
+L1287,muhollander,nsocsec,timing_or_shared_actors,The data at issue are records built under the Social Security Act of 1935.
+L1288,mu150,muhollander,timing_or_shared_actors,DOGE's claims of massive Social Security fraud were the stated reason for demanding SSA data the court found unjustified.
+L1289,mufoia,muscotusfoia,documented_sequence,The Supreme Court narrowed discovery in CREW's FOIA case against DOGE.
+L1290,mureceipts,mugao,documented_sequence,GAO's audit confirmed the overstatements reporters first found on the DOGE website.
+L1291,mureceipts,musavings,timing_or_shared_actors,Both document the gap between DOGE's savings claims and verifiable figures.
+L1292,musavings,impound,timing_or_shared_actors,DOGE cancellations of appropriated grants and contracts overlap with the administration's withholding of money Congress approved.
+L1293,mucontracts38b,musge,alleged_causation,Critics argue Musk's SGE role let a major federal contractor direct cuts at agencies that pay his companies.
+L1294,mucontracts38b,mufeud,documented_sequence,Trump's threat to cancel Musk's contracts rested on the federal money documented in the Post analysis.
+L1295,muliability,munlrb,timing_or_shared_actors,The NLRB data episode is one of the regulator conflicts the Senate report cites.
+L1296,muliability,igs,timing_or_shared_actors,The firing of inspectors general removed internal watchdogs at agencies with open matters involving Musk's companies.
+L1297,muliability,muwarren130,timing_or_shared_actors,Both Democratic reports catalog alleged Musk conflicts during his DOGE tenure.
+L1298,muliability,rifs,timing_or_shared_actors,DOGE-driven staff cuts at regulators are part of the broader federal layoff record.
+L1299,mudepart,mubbb,documented_sequence,Musk's criticism of the budget bill came as he left government and preceded the feud.
+L1300,mubbb,mufeud,documented_sequence,Musk's attack on the bill escalated into the June 5 public feud.
+L1301,mufeud,muepstein,documented_sequence,The Epstein post came during the same June 5 exchange.
+L1302,muepstein,epsteinT,timing_or_shared_actors,Musk's claim fed the political dispute over Trump's ties to Epstein.
+L1303,muepstein,epsteinDOJ,timing_or_shared_actors,Musk's post intensified pressure on DOJ's handling of the Epstein files.
+L1304,mubbb,muamparty,documented_sequence,Musk announced the America Party the day after the bill became law.
+L1305,mudepart,mudisband,documented_sequence,DOGE dissolved as a central body within six months of Musk's exit.
+L1306,mudogeeo,mudisband,documented_sequence,DOGE ended before the July 2026 expiration set in the founding order.
+L1307,musge,wigact,timing_or_shared_actors,"With inspectors general removed and Musk's disclosures not public, oversight of DOGE fell largely to courts and FOIA."
+L1308,s4lottery,s4antilottery,documented_sequence,"The Louisiana Lottery's national mail business and political influence prompted Harrison to request, and Congress to pass, the 1890 Anti-Lottery Act."
+L1309,s4warmoth,swlong,timing_or_shared_actors,Both are Louisiana governors impeached by the state House whose Senate trials never reached a verdict.
+L1310,s4ferguson,swpaxton,documented_sequence,Ferguson's 1917 removal was the precedent Texas lawmakers and reporters cited when the House impeached Paxton in 2023.
+L1311,s4walton,s4hall,timing_or_shared_actors,"Two Oklahoma Democratic governors removed or convicted for abuse of office, fifty years apart."
+L1312,s4hall,chobbsact,documented_sequence,Hall was convicted under the Hobbs Act's extortion 'under color of official right' provision.
+L1313,s4hall,swokscam,timing_or_shared_actors,Oklahoma's federal corruption prosecutions of the 1970s preceded the FBI's county-commissioner (OKSCAM) probe.
+L1314,s4brilab,wabscam,timing_or_shared_actors,Brilab and Abscam were parallel FBI undercover bribery stings of 1979–1980 under the Carter Justice Department.
+L1315,s4brilab,swsharpstown,timing_or_shared_actors,A second Texas House Speaker faced federal charges within a decade of the Sharpstown conviction of Speaker Mutscher.
+L1316,s4tucker,pwhitewater,documented_sequence,"Tucker's conviction came from Independent Counsel Starr's expanded Whitewater investigation, tried with the McDougals."
+L1317,s4langford,csiegelman,timing_or_shared_actors,Overlapping Alabama federal corruption prosecutions of Democratic officials in the 2000s.
+L1318,s4langford,csnyder,timing_or_shared_actors,Langford's and similar local bribery convictions rest on federal bribery statutes the Supreme Court later narrowed for gratuities in Snyder.
+L1319,s4donhill,csnyder,timing_or_shared_actors,"Hill was convicted under 18 U.S.C. 666 (bribery concerning programs receiving federal funds), the statute Snyder later limited to bribes, not gratuities."
+L1320,s4broussard,csnyder,timing_or_shared_actors,"Broussard pleaded to theft and bribery concerning programs receiving federal funds, the section 666 framework later narrowed in Snyder."
+L1321,s4broussard,swnagin,timing_or_shared_actors,Two New Orleans-area chief executives in office during Katrina were later convicted of federal bribery.
+L1322,s4noah,swnagin,timing_or_shared_actors,NOAH was a Nagin-era city housing program; its director's federal case preceded Nagin's own conviction.
+L1323,s4walker,swmswelfare,timing_or_shared_actors,"Both cases involve Mississippi agency heads diverting federal grant money (coastal grants, then TANF) and were exposed by the state auditor working with federal prosecutors."
+L1324,s4walker,swnancynew,timing_or_shared_actors,A pattern of federal funds routed through Mississippi agencies to insiders' property and nonprofits.
+L1325,s4robinson,cskilling,timing_or_shared_actors,Robinson and his bribers were convicted of honest-services wire fraud of the bribe-and-kickback kind that Skilling left standing.
+L1326,s4robinson,chubbard,timing_or_shared_actors,"Concurrent Alabama legislative corruption cases, one state (Hubbard) and one federal (Robinson)."
+L1327,s4hutchinson,swjonwoods,timing_or_shared_actors,Two Arkansas Republican state senators sentenced in overlapping federal probes of payments to legislators.
+L1328,s4hutchinson,csnyder,timing_or_shared_actors,"Hutchinson's Missouri plea was to federal program bribery under section 666, the statute Snyder later narrowed."
+L1329,s4lumumba,cmcdonnellv,documented_sequence,"Lumumba's defense argued he took no 'official act', the standard McDonnell v. United States set for federal bribery."
+L1330,s4lumumba,csnyder,timing_or_shared_actors,"The Jackson case was charged after Snyder narrowed section 666, and prosecutors framed it as quid pro quo bribery."
+L1331,s4lumumba,swmswelfare,timing_or_shared_actors,"Successive federal corruption cases in Jackson, Mississippi, the seat of the TANF scandal."
+L1332,civwdiesel,cifcadiesel,documented_sequence,"The Volkswagen case pushed EPA to screen diesel software for defeat devices, which exposed FCA's EcoDiesel cheating in 2017."
+L1333,cifcadiesel,cicummins,timing_or_shared_actors,Both cases involve diesel engines in Ram trucks sold by Chrysler/Stellantis and the same EPA defeat-device enforcement push.
+L1334,civwdiesel,cihino,documented_sequence,Hino's plea is part of the post-Volkswagen wave of criminal emissions-fraud cases against engine makers.
+L1335,citoyota,cihino,timing_or_shared_actors,Hino is a Toyota subsidiary; Toyota previously paid a $1.2 billion criminal penalty in the unintended-acceleration case.
+L1336,gsherman,cipilgrims,documented_sequence,The chicken price-fixing charge was brought under Section 1 of the Sherman Act.
+L1337,cipilgrims,cibroilercivil,timing_or_shared_actors,The criminal plea and the civil buyer suits concern the same alleged broiler price-fixing conspiracy.
+L1338,cicambridge,cifb5b,documented_sequence,The FTC opened the Facebook investigation that produced the $5 billion penalty after the Cambridge Analytica revelations.
+L1339,cifb5b,ztechlobby,timing_or_shared_actors,Meta's record lobbying spending followed its run of federal privacy and antitrust cases.
+L1340,kprivacy,ciequifax,timing_or_shared_actors,"The 1974 Privacy Act covers only federal agencies, leaving private data brokers like Equifax to FTC enforcement and case-by-case settlements."
+L1341,ciequifax,ciubersullivan,timing_or_shared_actors,Both 2016–2017 breach cases fed the push to hold companies and executives liable for hiding or mishandling breaches.
+L1342,ciamazonprime,cifb5b,timing_or_shared_actors,Both are record FTC consumer-protection penalties resolved by settlements without admissions.
+L1343,zmsantitrust,ciamazonftc,documented_sequence,The FTC's Amazon case relies on the Microsoft monopoly-maintenance precedent under Sherman Act Section 2.
+L1344,zgoogsearch,cimetaftc,timing_or_shared_actors,"The government won its Google search monopoly case but lost against Meta, showing the limits of the Big Tech antitrust push."
+L1345,zmsantitrust,cimetaftc,documented_sequence,Both sides argued the Microsoft monopoly-maintenance standard in the Meta trial.
+L1346,ciamazonftc,ciamazonprime,timing_or_shared_actors,The FTC brought both cases against Amazon in 2023; the Prime deceptive-enrollment case settled first.
+L1347,ciraytheon,fofcpapause,timing_or_shared_actors,Raytheon's FCPA resolution came months before the 2025 order pausing FCPA enforcement.
+L1348,cfatleonard,ciraytheon,timing_or_shared_actors,Both are major cases of defense-procurement corruption and overbilling at the Pentagon.
+L1349,cpurdue,ciwalmartopioid,documented_sequence,"After suing manufacturers and distributors, opioid enforcement moved down the chain to pharmacies like Walmart."
+L1350,cfdistrib,ciwalmart31,documented_sequence,The $26 billion distributor deal was the template for the 2022 pharmacy-chain settlements.
+L1351,ciwalmart31,ciwalmartopioid,timing_or_shared_actors,The state and local settlement left the federal Controlled Substances Act suit pending until 2026.
+L1352,zbpplea,citransocean,timing_or_shared_actors,BP's record plea and Transocean's plea resolved federal criminal liability for the same Deepwater Horizon disaster.
+L1353,civaldez,citransocean,timing_or_shared_actors,"Both are landmark oil-spill prosecutions under the Clean Water Act, two decades apart."
+L1354,cichiquita,cichiquitaverdict,documented_sequence,The 2007 plea admitted the AUC payments that victims' families later used to win the 2024 civil verdict.
+L1355,gpurefood,cipeanutcorp,documented_sequence,Parnell was convicted of introducing adulterated food under the federal food-safety law descended from the 1906 Pure Food and Drug Act.
+L1356,cimetawithin,cimetaftc,timing_or_shared_actors,Both FTC challenges to Meta acquisitions ended in court losses for the agency.
+L1357,cifb5b,cimetaftc,timing_or_shared_actors,The FTC pursued both the privacy order and the monopoly case against the same company.
+L1358,s1nhjam,s1nhtobin,documented_sequence,Guilty pleas by Raymond and McGee led prosecutors to the RNC official who connected them.
+L1359,s1vtrandall,cbuckley,documented_sequence,Randall applied and reaffirmed Buckley v. Valeo's ban on spending limits to a state law.
+L1360,s1vtrandall,wbuckley,documented_sequence,The Court struck Vermont's caps relying on Buckley's spending-limit holding.
+L1361,s1vtrandall,ccitizensu,timing_or_shared_actors,Randall was an early step in the Roberts Court's loosening of campaign-finance limits completed in Citizens United.
+L1362,s1deaddicks,g17th,documented_sequence,Delaware's years-long vacancy from the Addicks deadlock was cited in the case for direct election of senators.
+L1363,s1nybruno,cskilling,documented_sequence,Bruno's honest-services convictions were vacated because Skilling limited the statute to bribes and kickbacks.
+L1364,s1nybruno,cmcnally,documented_sequence,Bruno was charged under the honest-services statute Congress wrote after McNally.
+L1365,s1nybenjamin,cpercoco,timing_or_shared_actors,Both are SDNY prosecutions of New York officials in which appellate courts weighed how far federal fraud and bribery laws reach.
+L1366,s1nybenjamin,ccuomo,timing_or_shared_actors,Benjamin was Gov. Hochul's lieutenant governor after Cuomo's resignation.
+L1367,s1nysulzer,ctweed,timing_or_shared_actors,Sulzer's removal was engineered by the same Tammany Hall organization that Tweed once ran.
+L1368,s1nyseabury,s1nywalker,documented_sequence,Seabury's findings produced the charges Roosevelt heard against Walker.
+L1369,s1nywalker,s1nyodwyer,timing_or_shared_actors,Both NYC mayors left office under corruption probes without being charged.
+L1370,s1nyodwyer,nkefauver,timing_or_shared_actors,O'Dwyer's record in office was examined during the Senate's Kefauver crime hearings of 1950–51.
+L1371,s1nyodwyer,adams,timing_or_shared_actors,"Reporting on the Adams case compared him with Walker and O'Dwyer, earlier mayors who resigned under probes."
+L1372,s1mdanderson,wagnew,documented_sequence,The Baltimore County kickback investigation that convicted Anderson uncovered Agnew's bribes and forced his resignation.
+L1373,s1mdanderson,snmandel,timing_or_shared_actors,The same Maryland federal office pursued Gov. Mandel's mail-fraud case in the same period.
+L1374,s1ctrowlandpardon,crowland,documented_sequence,The pardon covers Rowland's two federal corruption convictions.
+L1375,s1ctrowlandpardon,xgrimm,timing_or_shared_actors,Rowland and ex-Rep. Grimm were pardoned in the same May 2025 batch.
+L1376,s1ctrowlandpardon,pardonstats,timing_or_shared_actors,Rowland's pardon is part of the second-term clemency record.
+L1377,s1macorreia,chobbsact,documented_sequence,Correia's extortion convictions rest on the Hobbs Act's 'under color of official right' theory.
+L1378,nkefauver,s5nvgaming,documented_sequence,Fear of federal action after the Kefauver hearings pushed Nevada to create its Gaming Control Board in 1955.
+L1379,s5nvgaming,s5blackbook,documented_sequence,The Black Book was issued under the licensing system the 1955 and 1959 laws created.
+L1380,s5gsting,chobbsact,documented_sequence,"The Clark County commissioners were convicted of extortion under color of official right, the Hobbs Act theory."
+L1381,s5shrimpscam,wabscam,timing_or_shared_actors,Shrimpscam copied the FBI's Abscam method of a sham business offering legislators money.
+L1382,s5shrimpscam,s5nolan,documented_sequence,Nolan's guilty plea arose from the Shrimpscam sting.
+L1383,s5nolan,pardonstats,timing_or_shared_actors,Nolan's 2019 pardon is an early example of Trump clemency for convicted officials.
+L1384,s5nolan,ccasada,timing_or_shared_actors,Both are state legislative leaders convicted federally and pardoned by Trump.
+L1385,s5puter,sejhmitchell,documented_sequence,Puter's cooperation after his conviction supplied evidence used against Sen. John H. Mitchell.
+L1386,s5puter,hahermann,timing_or_shared_actors,Puter's ring and Rep. Hermann were targets of the same federal land-fraud prosecutions.
+L1387,s5puter,s5mays,documented_sequence,Puter's conviction opened the Heney prosecutions that later reached Mays and Hall.
+L1388,s5mays,hawilliamson,timing_or_shared_actors,Mays and Rep. Williamson were prosecuted in the same Heney land-fraud campaign.
+L1389,s5mays,kpardonclause,timing_or_shared_actors,Taft used the federal pardon power to free Oregon land-fraud convicts.
+L1390,s5puter,s5ruef,timing_or_shared_actors,Prosecutor Francis J. Heney moved from the Oregon land frauds to the San Francisco graft case with Roosevelt's backing.
+L1391,s5ruef,s5schmitz,documented_sequence,Ruef's guilty plea and testimony led to Mayor Schmitz's conviction.
+L1392,s5borah,sejhmitchell,timing_or_shared_actors,Both arose from Roosevelt-era federal prosecutions of timber and homestead fraud on western public land.
+L1393,s5warren,s5borah,timing_or_shared_actors,Both western Republicans faced Roosevelt-era federal public-land cases.
+L1394,s5warren,gteapot,timing_or_shared_actors,Both concern private use of federal land in Wyoming by politically connected interests.
+L1395,seclark,s5mtcpa,documented_sequence,Clark's bribery of the 1899 legislature was a main grievance behind Montana's 1912 Corrupt Practices Act.
+L1396,s5mtcpa,g17th,timing_or_shared_actors,Montana's 1912 law and the 17th Amendment both responded to legislatures bought by copper and rail money.
+L1397,s5mtcpa,s5atp,documented_sequence,The 1912 law was the statute struck down in American Tradition Partnership v. Bullock.
+L1398,ccitizensu,s5atp,documented_sequence,The Supreme Court reversed Montana solely on the authority of Citizens United.
+L1399,s5peters,kpardonclause,documented_sequence,"The Pardon Clause reaches only offenses against the United States, so it cannot undo Peters' state conviction."
+L1400,s5peters,j6pardons,timing_or_shared_actors,Trump's Peters pardon extends his clemency for 2020-election defendants.
+L1401,s5peters,elections,timing_or_shared_actors,Peters' case and the blocked elections orders are part of the same 2025 election-administration dispute.
+L1402,s5englishcullen,cskilling,documented_sequence,"They pleaded to honest-services wire fraud, the bribe-and-kickback core left after Skilling."
+L1403,s5vigil,chobbsact,documented_sequence,Vigil was convicted of attempted extortion under the Hobbs Act.
+L1404,s5montoyanm,s5vigil,documented_sequence,Montoya's guilty plea and testimony were central to Vigil's prosecution.
+L1405,s5sidhu,swhuizar,timing_or_shared_actors,Both are federal cases against Southern California city officials over development deals.
+L1406,s5kitzhaber,cmcdonnellv,timing_or_shared_actors,"Federal prosecutors closed the Kitzhaber probe without charges in 2017, the year after McDonnell narrowed what counts as an 'official act'."
+L1407,gwarprofit,gcvanwyck,documented_sequence,Union procurement frauds prompted the House to create the Van Wyck contracts committee.
+L1408,gcvanwyck,gccameron,documented_sequence,The committee's report led to the House censure of Cameron.
+L1409,gcvanwyck,gfca1863,documented_sequence,The committee's findings of contractor fraud fed the push for the 1863 False Claims Act.
+L1410,gccameron,sesimmons,timing_or_shared_actors,Both are 1862 Civil War contract scandals involving Republican officials.
+L1411,gcspareparts,gcpackard,documented_sequence,The spare-parts scandals led Reagan to appoint the Packard Commission.
+L1412,gcspareparts,bfca1986,documented_sequence,Defense overpricing scandals drove Congress to strengthen the False Claims Act in 1986.
+L1413,gcpackard,gcgoldwater,documented_sequence,Packard Commission recommendations were enacted through Goldwater–Nichols.
+L1414,gcpackard,billwind,timing_or_shared_actors,Ill Wind bribery cases surfaced two years after the commission said fraud was not the main problem.
+L1415,piraqwmd,gcsigir,timing_or_shared_actors,The 2003 invasion launched the reconstruction program SIGIR later audited.
+L1416,gcsigir,gchilla,documented_sequence,SIGIR investigators uncovered the Hilla bribery scheme.
+L1417,gchilla,gchillaarmy,proven_money_flow,Bloom's bribes flowed to the Army officers convicted alongside Stein.
+L1418,gcsigir,phalliburton,timing_or_shared_actors,Halliburton/KBR's Iraq contracts were among those SIGIR and auditors questioned.
+L1419,gcsigir,ckbr,timing_or_shared_actors,KBR billing disputes were part of the same Iraq reconstruction oversight.
+L1420,gccuster,bfca1986,documented_sequence,The Custer Battles suit used the qui tam provisions revived in 1986.
+L1421,gccuster,gfca1863,documented_sequence,The Fourth Circuit applied the Civil War-era False Claims Act to Iraq-era contracting.
+L1422,gccockerham,cfatleonard,timing_or_shared_actors,Both are wartime military contracting-officer bribery schemes.
+L1423,wigact,gcsigir,documented_sequence,SIGIR was a special inspector general built on the 1978 IG model.
+L1424,pafghan,gcsigar,timing_or_shared_actors,SIGAR's final accounting covers the reconstruction that ended with the 2021 withdrawal.
+L1425,gcsigir,gcsigar,documented_sequence,"SIGAR was modeled on SIGIR, the Iraq reconstruction inspector general."
+L1426,igs,gcsigar,timing_or_shared_actors,SIGAR closed in 2026 amid the 2025 firing and shrinking of inspectors general.
+L1427,gckatrinanobid,gckatrinahousing,timing_or_shared_actors,Both are post-Katrina FEMA contract failures found by auditors.
+L1428,phalliburton,gckatrinanobid,timing_or_shared_actors,"KBR, Halliburton's unit, also received Katrina-era rebuilding work as no-bid contracting drew scrutiny after Iraq."
+L1429,pigfire2020,gcppp,documented_sequence,Trump removed Glenn Fine as chair of the pandemic spending watchdog in April 2020 as PPP money flowed.
+L1430,gcppp,snfof,timing_or_shared_actors,Feeding Our Future exploited the same relaxed pandemic-era controls in a federal nutrition program.
+L1431,gcppp,bfca1986,documented_sequence,DOJ has used the False Claims Act to recover improper PPP loans.
+L1432,ccunningham,gcearmarkdisc,documented_sequence,Cunningham's sale of defense earmarks prompted the 2007 disclosure rules.
+L1433,cabramoff,gcearmarkdisc,documented_sequence,The Abramoff scandal drove the 2007 ethics and earmark rules.
+L1434,gcearmarkdisc,gcearmarkban,documented_sequence,Disclosure was followed by an outright moratorium after the 2010 election.
+L1435,gcearmarkban,gcearmarkreturn,documented_sequence,The decade-long moratorium was ended by the 2021 Community Project Funding rules.
+L1436,bdruyun,gcgaorevolving,documented_sequence,Druyun's job deal with Boeing helped prompt congressional demands for revolving-door data and GAO's review.
+L1437,gcgaorevolving,gcpogobrass,documented_sequence,POGO built on GAO's 2006 counts as the latest official revolving-door data.
+L1438,gcpogobrass,frevolving,timing_or_shared_actors,Both document the revolving door into influence work.
+L1439,bprocint,gcgaorevolving,documented_sequence,GAO assessed how post-employment rules dating to the 1988 Procurement Integrity Act worked in practice.
+L1440,gcgaorevolving,gcndaa847,timing_or_shared_actors,GAO reviewed the new 2008 post-employment rule in the same report.
+L1441,bfca1986,gcbooz,documented_sequence,Feinberg's suit used the qui tam provisions revived in 1986.
+L1442,gcgaorevolving,gcbooz,timing_or_shared_actors,Booz Allen was one of seven firms employing most former DOD officials in GAO's count.
+L1443,bfca1986,gcfca2025,documented_sequence,The 1986 amendments underpin the $85 billion in recoveries and the record qui tam filings.
+L1444,gfca1863,gcfca2025,documented_sequence,The Civil War law is the statute that produced the 2025 record.
+L1445,zobbbadet,gccampeast,proven_money_flow,The 2025 budget law's detention money funds camps like Camp East Montana.
+L1446,gccampeast,contractors,timing_or_shared_actors,The Fort Bliss award is part of the 2025–2026 detention contracting surge.
+L1447,gccampeast,deaths,timing_or_shared_actors,Camp East Montana's conditions drew scrutiny amid record deaths in ICE custody.
+L1448,gccampeast,zdelaney,timing_or_shared_actors,Both are large 2025 detention contracts awarded with limited competition.
+L1449,gckatrinanobid,gccampeast,timing_or_shared_actors,Emergency no-bid awards to untested firms echo Katrina-era contracting.
+L1450,gcfisher,pborderwall,timing_or_shared_actors,Fisher's contract was funded during the border-wall push whose fund transfers the Ninth Circuit ruled unlawful.
+L1451,gcfisher,tcbannonwall,timing_or_shared_actors,Fisher built a private wall segment for Bannon's 'We Build the Wall' group.
+L1452,s2mccray,kpardonclause,documented_sequence,Hoover used the federal pardon power to clear a governor convicted in federal court.
+L1453,s2langer,nhatch,timing_or_shared_actors,Langer's 1934 case over shaking down federally paid relief workers preceded the 1939 Hatch Act ban on coercing relief workers' political contributions.
+L1454,s2langer,nhatch1940,timing_or_shared_actors,The 1940 extension of the Hatch Act to state employees paid with federal funds addressed the kind of state shakedown charged in North Dakota.
+L1455,s2sorenson,pardonstats,documented_sequence,Benton's 2020 pardon was granted outside the usual Justice Department process with political backing.
+L1456,s2sorenson,cfeca,documented_sequence,The case was prosecuted as causing false reports to the FEC under federal campaign finance law.
+L1457,s2portage,csnyder,documented_sequence,Snyder's own appeal produced the 2024 Supreme Court ruling that §666 does not reach gratuities.
+L1458,s2portage,cmcdonnellv,timing_or_shared_actors,Snyder continued the run of Supreme Court decisions narrowing federal corruption statutes after McDonnell.
+L1459,s2sittenfeld,donorpardons,timing_or_shared_actors,Sittenfeld's pardon is one of the 2025 clemency grants for politically connected defendants.
+L1460,s2sittenfeld,chobbsact,documented_sequence,The extortion count was brought under the Hobbs Act's 'under color of official right' clause.
+L1461,s2sittenfeld,xtrump2025members,timing_or_shared_actors,Part of the same 2025 pattern of Trump clemency for convicted officeholders.
+L1462,s2stenger,cskilling,documented_sequence,Stenger pleaded to honest-services fraud in the bribery-and-kickback form Skilling preserved.
+L1463,s2stlalder,cmcdonnellv,timing_or_shared_actors,Prosecutors framed the case around specific official acts (incentive votes) as McDonnell requires.
+L1464,s2edjackson,s2mccray,documented_sequence,The bribe Jackson was tried for was offered to Gov. McCray on behalf of the Klan.
+L1465,s2duvall,s2edjackson,timing_or_shared_actors,Both cases came from D.C. Stephenson's 1927 disclosures about Klan political deals.
+L1466,s2greitens,ccitizensu,timing_or_shared_actors,The unresolved A New Missouri question involved undisclosed nonprofit political spending of the kind that grew after Citizens United.
+L1467,s2greitens,fdarkmoney24,timing_or_shared_actors,Greitens' dark-money nonprofit is a state example of the anonymous spending trend measured nationally.
+L1468,s2rjohnson,csnyder,timing_or_shared_actors,"Prosecutors charged a quid-pro-quo bribe rather than a gratuity, the line the Supreme Court drew in Snyder."
+L1469,s2burke,cmadigan,timing_or_shared_actors,"Burke and Madigan, the two longest-serving Chicago Democratic powers, were convicted in parallel federal cases."
+L1470,s2burke,csnyder,timing_or_shared_actors,"Burke was convicted of federal program bribery under §666, the statute Snyder narrowed months later."
+L1471,s2burke,fdaley,timing_or_shared_actors,Burke rose inside the Daley-era Chicago machine.
+L1472,s2lensmall,glorimer,timing_or_shared_actors,Small was a leader of the Lorimer Republican faction whose legislative bribery voided Lorimer's Senate seat.
+L1473,s2hodge,cryan,timing_or_shared_actors,Hodge and Ryan are bookend cases of Illinois Republican statewide officials imprisoned for corruption.
+L1474,s2pdouglas,s2butler,timing_or_shared_actors,Douglas was the next Nebraska state official impeached after Gov. Butler in 1871.
+L1475,s2kssenate,g17th,documented_sequence,Legislative bribery in Senate elections like the Kansas cases drove the push for the 17th Amendment.
+L1476,s2kssenate,glorimer,timing_or_shared_actors,Lorimer's 1912 case repeated the Kansas pattern of buying a Senate seat from a legislature.
+L1477,s2waltz,cfeca,documented_sequence,Waltz was charged with violating federal campaign contribution limits created by FECA.
+L1478,s2waltz,s2eberhart,documented_sequence,Both cases came from the same federal investigation of Spectacle Entertainment's political dealings.
+L1479,s2eberhart,cskilling,documented_sequence,The honest-services count relied on the bribe-for-official-action theory Skilling preserved.
+L1480,s2eberhart,cpercoco,timing_or_shared_actors,Eberhart's plea came weeks after Percoco and Ciminelli further narrowed federal fraud theories.
+L1481,s2stenger,s2stlalder,timing_or_shared_actors,Successive federal corruption cases in St. Louis County and City government.
+L1482,tnthielvance,tnthielmasters,timing_or_shared_actors,Thiel funded both 2022 Senate protégés through super PACs in the same cycle.
+L1483,tnthielvance,tnpalantirice,timing_or_shared_actors,"Thiel, Vance's chief patron, co-founded Palantir, which won expanded ICE work once Vance became vice president."
+L1484,tnpalantirice,zobbbadet,timing_or_shared_actors,ICE's 2025 budget expansion enlarged the deportation apparatus that Palantir's ImmigrationOS serves.
+L1485,tnpalantirice,tnpalantirarmy,timing_or_shared_actors,Both contracts reflect Palantir's rapid growth in federal awards in 2025.
+L1486,tnpalantirarmy,ballroom,timing_or_shared_actors,"Palantir, a major federal contractor, gave $10 million toward Trump's ballroom."
+L1487,tna16zendorse,zfairshake,timing_or_shared_actors,a16z was a lead funder of the Fairshake crypto PAC network in the same 2024 cycle in which its founders backed Trump.
+L1488,tna16zendorse,tnleadingfuture,documented_sequence,"After backing Trump on crypto and AI, a16z built an AI super PAC on the Fairshake model."
+L1489,tnleadingfuture,zfairshake,documented_sequence,Leading the Future copied Fairshake's structure and strategist.
+L1490,tnleadingfuture,tnlfbores,documented_sequence,Bores was the network's first announced target.
+L1491,tnleadingfuture,tnaieo,timing_or_shared_actors,The PAC and the order share the goal of stopping state AI regulation.
+L1492,tnsacksczar,tnaieo,documented_sequence,Sacks announced and championed the preemption order.
+L1493,tnaimoratorium,tnaieo,documented_sequence,"After the Senate struck the legislative moratorium 99–1, the White House sought the same result by executive order."
+L1494,tnsacksczar,wlf,timing_or_shared_actors,Sacks shaped crypto policy while the president's family profited from World Liberty Financial.
+L1495,tnsacksczar,chips,timing_or_shared_actors,As AI czar Sacks championed the AI-chip export deals with the UAE.
+L1496,tnpafaca,tntiktoknonenf,documented_sequence,The administration declined to enforce the law the Supreme Court had just upheld.
+L1497,tntiktoknonenf,tntiktokjv,documented_sequence,Repeated enforcement pauses kept TikTok running until the joint-venture deal closed.
+L1498,tntiktokjv,mgx,timing_or_shared_actors,"MGX, the Tahnoon-chaired fund that put $2 billion into Binance in World Liberty's USD1, took a 15% TikTok stake."
+L1499,tntiktokjv,tahnoon,timing_or_shared_actors,Sheikh Tahnoon's MGX became a TikTok U.S. owner with Trump's approval.
+L1500,tntiktokjv,tnellisonmedia,documented_sequence,Oracle's stake and security role in TikTok became part of the Ellison media holdings.
+L1501,paramount,tnellisonmedia,documented_sequence,FCC approval of Skydance–Paramount gave the Ellisons CBS.
+L1502,tnellisonmedia,tnwbd,documented_sequence,Paramount Skydance used Ellison financing to take over Warner Bros. Discovery.
+L1503,tnrice,tnwbd,timing_or_shared_actors,Trump's pressure on Netflix came days before Netflix withdrew its Warner Bros. bid.
+L1504,paramount,tncolbert,timing_or_shared_actors,Colbert was cancelled days after mocking the Paramount settlement while the merger awaited FCC approval.
+L1505,tncolbert,kimmel,timing_or_shared_actors,Both late-night hosts critical of Trump were taken off or slated off air amid regulatory pressure on their networks.
+L1506,tnabcsettle,settle,documented_sequence,ABC's payment was the first of the media and platform settlements.
+L1507,tnmetasettle,settle,documented_sequence,Meta's $25 million is part of the roughly $90 million settlement total.
+L1508,tnxsettle,settle,documented_sequence,X's payment is part of the settlement total.
+L1509,tnytsettle,settle,documented_sequence,YouTube's payment is part of the settlement total.
+L1510,tnabcsettle,library,proven_money_flow,ABC's $15 million went to the presidential library foundation.
+L1511,tnmetasettle,library,proven_money_flow,$22 million of Meta's payment went to the library foundation.
+L1512,tnytsettle,ballroom,proven_money_flow,$22 million of YouTube's payment was earmarked by filing for the White House ballroom.
+L1513,tnytsettle,zgoogremedy,timing_or_shared_actors,Google settled while awaiting federal antitrust remedies.
+L1514,tnmetasettle,zinaugtech,timing_or_shared_actors,Meta gave $1 million to the inauguration weeks before settling.
+L1515,tnmelania,zinaugtech,timing_or_shared_actors,Amazon gave $1 million to the inauguration before its $40 million film purchase.
+L1516,tnmetasettle,tnytsettle,timing_or_shared_actors,Both platforms settled near-identical 2021 suspension suits that had been widely viewed as weak.
+L1517,tntmtg2025,tctmtginsider,timing_or_shared_actors,The SPAC merger that took Trump Media public was the subject of the insider-trading convictions.
+L1518,tntmtgbtc,tntmtg2025,documented_sequence,Falling crypto prices on the bitcoin treasury drove most of the 2025 loss.
+L1519,tntmtgbtc,earnings,timing_or_shared_actors,Trump Media's crypto treasury is one of several family crypto exposures.
+L1520,tntmtgbtc,memecoin,timing_or_shared_actors,Both tie the president's personal finances to crypto markets his policies affect.
+L1521,tntmtg2025,tntmtgtae,documented_sequence,After mounting losses the company sought a new business through the fusion merger.
+L1522,tnthielvance,tna16zendorse,timing_or_shared_actors,Both show Silicon Valley investors financing the 2024 Trump–Vance ticket's rise.
