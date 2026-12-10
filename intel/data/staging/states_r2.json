@@ -1,0 +1,450 @@
+{
+ "items": [
+  {
+   "id": "s2mccray",
+   "area": "gilded",
+   "level": "state",
+   "state": "IN",
+   "title": "Indiana Gov. Warren McCray (R) convicted of federal mail fraud, resigns; Hoover pardons him",
+   "grade": "g1",
+   "date": "1924–1930",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "Facing personal financial collapse, Gov. Warren McCray was prosecuted in federal court for mail fraud tied to his debts and loans, convicted in 1924, and resigned that April. He served about three years in federal prison before parole in 1927. President Herbert Hoover granted him a full pardon in 1930.",
+   "response": "McCray said he had meant to repay his creditors and that his troubles came from the farm depression; his supporters sought clemency on those grounds.",
+   "sources": [
+    {
+     "name": "National Governors Association",
+     "url": "https://www.nga.org/governor/warren-t-mccray"
+    },
+    {
+     "name": "Indiana Historical Bureau marker",
+     "url": "https://www.in.gov/history/markers/4454.htm"
+    }
+   ]
+  },
+  {
+   "id": "s2langer",
+   "area": "newdeal",
+   "level": "state",
+   "state": "ND",
+   "title": "North Dakota Gov. William Langer convicted over kickbacks from federally paid relief workers; removed, later acquitted",
+   "grade": "g3",
+   "date": "1934–1935",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Highway department employees paid through New Deal relief programs were pressed to contribute to Langer's political newspaper; U.S. Attorney P.W. Lanier charged a conspiracy to defraud the federal government, and Langer and five others were convicted in 1934. Relief administrator Harry Hopkins stripped Langer of authority over federal relief, and the North Dakota Supreme Court removed him from office in July 1934. After appeals and repeated trials he was acquitted in 1935; he was elected governor again in 1936 and later survived a 1942 Senate expulsion attempt.",
+   "response": "Langer (Nonpartisan League Republican) called the case a political frame-up by opponents and federal officials.",
+   "sources": [
+    {
+     "name": "State Historical Society of North Dakota",
+     "url": "https://history.nd.gov/exhibits/governors/governors17.html"
+    },
+    {
+     "name": "U.S. Senate: William Langer expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/123WilliamLanger_expulsion.htm"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6753492/corruption-cash-collecting-governor"
+    }
+   ]
+  },
+  {
+   "id": "s2butler",
+   "area": "civilwar",
+   "level": "state",
+   "state": "NE",
+   "title": "Nebraska Gov. David Butler (R) impeached and removed over school-land funds from the federal government",
+   "grade": "im",
+   "date": "1871",
+   "year": 1871,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Omaha Bee publisher Edward Rosewater pressed Butler to account for school-land money Nebraska collected from the federal government. The House impeached him on eleven articles in 1871; the Senate, voting article by article, convicted him only on the first, misuse of about $16,000 of the school fund, and he was removed on June 2, 1871, the first U.S. governor removed by impeachment. The record was later expunged and he returned to the state Senate in 1882.",
+   "response": "Butler said the money was a loan he intended to repay; he later acknowledged borrowing it.",
+   "sources": [
+    {
+     "name": "History Nebraska",
+     "url": "https://history.nebraska.gov/blog/impeachment-nebraskas-first-governor-david-butler"
+    },
+    {
+     "name": "National Governors Association",
+     "url": "https://www.nga.org/governor/david-butler/"
+    }
+   ]
+  },
+  {
+   "id": "s2sorenson",
+   "area": "recent",
+   "level": "state",
+   "state": "IA",
+   "title": "Iowa state Sen. Kent Sorenson (R) pleads guilty over secret Ron Paul campaign payments; aide Jesse Benton later pardoned by Trump",
+   "grade": "g1",
+   "date": "2011–2020",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Sorenson, Michele Bachmann's Iowa chairman, switched to Ron Paul days before the 2012 caucuses in exchange for about $73,000 in concealed payments routed through vendors. In 2014 he pleaded guilty in federal court in Des Moines to causing false reports to the FEC and obstruction, and resigned. Paul campaign chairman Jesse Benton and manager John Tate were convicted in 2016; President Trump pardoned Benton on December 23, 2020.",
+   "response": "Benton and Tate denied wrongdoing and called the payments legitimate campaign work; Sen. Rand Paul backed Benton's pardon.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/itsallpolitics/2014/08/27/343790758/after-a-73-000-payout-campaign-manager-confronts-a-higher-price"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2016/may/5/ron-paul-staffers-jesse-benton-john-tate-dimitrios/"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2014/08/27/gop-caucuses-case?from=hp"
+    }
+   ]
+  },
+  {
+   "id": "s2portage",
+   "area": "trump1",
+   "level": "state",
+   "state": "IN",
+   "title": "Portage, Indiana Mayor James Snyder (R) convicted of taking $13,000 from truck dealer; Supreme Court voids the §666 count",
+   "grade": "g1",
+   "date": "2016–2024",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Snyder was indicted by federal prosecutors after the city awarded about $1.1 million in garbage-truck contracts to a dealership whose owners then paid him $13,000. A jury convicted him of accepting the payment under the federal-funds bribery statute (18 U.S.C. 666) and of obstructing the IRS. In June 2024 the Supreme Court ruled 6–3 that §666 covers bribes, not after-the-fact gratuities, and reversed that count; the tax conviction stood.",
+   "response": "Snyder said the $13,000 was payment for consulting work; the dissent warned the ruling leaves gaps in federal corruption law.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/supreme-court-overturns-ex-mayors-bribery-conviction-making-it-harder-to-prosecute-public-corruption-law"
+    },
+    {
+     "name": "Indianapolis Business Journal",
+     "url": "https://www.ibj.com/articles/supreme-court-overturns-former-indiana-mayors-bribery"
+    }
+   ]
+  },
+  {
+   "id": "s2sittenfeld",
+   "area": "biden",
+   "level": "state",
+   "state": "OH",
+   "title": "Cincinnati councilman P.G. Sittenfeld (D) convicted of bribery over PAC donations; Trump pardons him",
+   "grade": "g1",
+   "date": "2018–2025",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "An FBI sting caught Sittenfeld accepting $40,000 in checks to his political action committee from undercover agents posing as developers seeking his help on a project. A federal jury convicted him in 2022 on two of six counts (bribery and attempted extortion under color of official right), and the Sixth Circuit upheld the conviction in 2025 while expressing doubts. President Trump granted a full pardon in May 2025.",
+   "response": "Sittenfeld said the conversations involved lawful campaign contributions and kept seeking Supreme Court review after the pardon; former U.S. Attorney Kenneth Parker said the pardon undermined his office's work.",
+   "sources": [
+    {
+     "name": "Princeton Alumni Weekly",
+     "url": "https://paw.princeton.edu/article/pg-sittenfeld-07-pardoned-president-donald-trump"
+    },
+    {
+     "name": "Justice Department pardon warrant",
+     "url": "https://www.justice.gov/pardon/media/1402061/dl"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/trump-pardons-erased-prosecutions-second-term"
+    }
+   ]
+  },
+  {
+   "id": "s2stenger",
+   "area": "trump1",
+   "level": "state",
+   "state": "MO",
+   "title": "St. Louis County Executive Steve Stenger (D) pleads guilty to federal pay-to-play bribery",
+   "grade": "g1",
+   "date": "2015–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Stenger steered county contracts and favors to donor John Rallo in exchange for campaign contributions. He pleaded guilty in May 2019 to bribery, mail fraud and theft of honest services, and was sentenced in August 2019 to 46 months in federal prison and a $250,000 fine. His former chief of staff also went to prison.",
+   "response": "Stenger resigned and apologized in court.",
+   "sources": [
+    {
+     "name": "St. Louis Public Radio",
+     "url": "https://www.stlpr.org/post/stenger-pleads-guilty-sentencing-august-former-st-louis-county-executive"
+    },
+    {
+     "name": "St. Louis Public Radio",
+     "url": "https://www.stlpr.org/post/stenger-gets-nearly-4-years-prison-corruption-scheme"
+    }
+   ]
+  },
+  {
+   "id": "s2stlalder",
+   "area": "biden",
+   "level": "state",
+   "state": "MO",
+   "title": "St. Louis Board of Aldermen President Lewis Reed (D) and two aldermen imprisoned for developer bribes",
+   "grade": "g1",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Reed, then president of the Board of Aldermen, and Aldermen John Collins-Muhammad and Jeffrey Boyd pleaded guilty in federal court in August 2022 to taking cash, cars and other gifts for helping a developer obtain tax incentives. In December 2022 Reed and Collins-Muhammad were sentenced to 45 months and Boyd to 36 months.",
+   "response": "All three resigned and pleaded guilty.",
+   "sources": [
+    {
+     "name": "St. Louis Public Radio",
+     "url": "https://www.stlpr.org/government-politics-issues/2022-12-06/former-st-louis-aldermen-sentenced-in-corruption-scheme"
+    },
+    {
+     "name": "Riverfront Times",
+     "url": "https://riverfronttimes.com/news/3-former-st-louis-aldermen-sentenced-on-federal-bribery-charges-39032132"
+    }
+   ]
+  },
+  {
+   "id": "s2gearup",
+   "area": "recent",
+   "level": "state",
+   "state": "SD",
+   "title": "South Dakota GEAR UP scandal: federal college-prep grant diverted at Mid-Central cooperative",
+   "grade": "g4",
+   "date": "2010–2018",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "In September 2015, hours after the state told Mid-Central Educational Cooperative it was losing its $4.3 million federal GEAR UP contract, business manager Scott Westerhuis killed his wife, their four children and himself. The state attorney general said the couple had diverted about $1 million or more of the federal education grant meant for Native American students. Three others were charged in 2016: former director Dan Guericke pleaded guilty to falsifying evidence, while Stephanie Hubers and consultant Stacy Phelps were acquitted. A 2017 federal review found the cooperative's nonprofits overcharged Native schools.",
+   "response": "The Daugaard administration (Republican) said the state acted when it found accounting failures; critics faulted state oversight of the federal grant.",
+   "sources": [
+    {
+     "name": "SDPB",
+     "url": "https://sdpb.org/education/2016-03-16/mid-central-gear-up-leaders-charged"
+    },
+    {
+     "name": "SDPB",
+     "url": "https://www.sdpb.org/politics/2017-12-14/feds-find-mid-central-non-profits-overcharged-native-schools"
+    },
+    {
+     "name": "Fox News (AP)",
+     "url": "https://www.foxnews.com/us/couple-who-died-stole-grant-money-3-others-charged"
+    }
+   ]
+  },
+  {
+   "id": "s2duvall",
+   "area": "gilded",
+   "level": "state",
+   "state": "IN",
+   "title": "Indianapolis Mayor John Duvall (R) convicted under Indiana corrupt practices law in Klan-era scandal",
+   "grade": "g1",
+   "date": "1925–1927",
+   "year": 1927,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "After imprisoned Ku Klux Klan leader D.C. Stephenson began releasing records of his political deals, a Marion County grand jury in 1927 indicted Mayor John Duvall for corrupt campaigning in the 1925 election, including written promises of appointments in exchange for Klan support. He was convicted under Indiana's corrupt practices act and ousted in October 1927. The same revelations led to charges against Gov. Ed Jackson.",
+   "response": "Duvall denied making improper promises.",
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,723284-1,00.html"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6818977/the-states-jurys-work/"
+    }
+   ]
+  },
+  {
+   "id": "s2edjackson",
+   "area": "gilded",
+   "level": "state",
+   "state": "IN",
+   "title": "Indiana Gov. Ed Jackson (R) tried for offering a Klan-backed bribe to Gov. McCray; freed by statute of limitations",
+   "grade": "g3",
+   "date": "1923–1928",
+   "year": 1928,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "Jackson, elected in 1924 with Ku Klux Klan support, was indicted in 1927 on charges that in 1923, as secretary of state, he had offered Gov. Warren McCray $10,000 on behalf of Klan leader D.C. Stephenson to appoint a Klan-favored prosecutor. At his 1928 trial the jury found the facts against him but he went free because the statute of limitations had run. He finished his term and never held office again.",
+   "response": "Jackson denied the bribe offer and never resigned.",
+   "sources": [
+    {
+     "name": "Indiana Governors' Portraits, State of Indiana",
+     "url": "https://secure.in.gov/governorhistory/2347.htm"
+    },
+    {
+     "name": "National Governors Association",
+     "url": "https://www.nga.org/governor/edward-l-jackson"
+    },
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,723284-1,00.html"
+    }
+   ]
+  },
+  {
+   "id": "s2greitens",
+   "area": "trump1",
+   "level": "state",
+   "state": "MO",
+   "title": "Missouri Gov. Eric Greitens (R) resigns in deal as felony charges are dropped",
+   "grade": "g3",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Greitens was indicted in St. Louis in February 2018 for felony invasion of privacy over a 2015 affair and later for computer tampering over using a veterans charity's donor list for his campaign. The privacy charge was dropped on the day trial was set to begin; a Missouri House committee report found the woman's account credible and the donor-list allegations supported, and Attorney General Josh Hawley (R) urged him to resign. He resigned effective June 1, 2018, in a deal under which the tampering charge was dropped; a special prosecutor declined to refile. Questions about coordination with the dark-money nonprofit A New Missouri were left unresolved when the House inquiry ended.",
+   "response": "Greitens denied breaking any laws and called the case a 'political witch hunt.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2018/05/30/615506851/one-charge-dropped-against-missouri-gov-eric-greitens-as-he-resigns-from-office"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Investigations_of_Missouri_Governor_Eric_Greitens,_2018"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/prosecutor-to-drop-felony-charge-against-missouri-gov-eric-greitens"
+    }
+   ]
+  },
+  {
+   "id": "s2rjohnson",
+   "area": "biden",
+   "level": "state",
+   "state": "MI",
+   "title": "Former Michigan House Speaker Rick Johnson (R) gets 55 months for bribes as state marijuana licensing chair",
+   "grade": "g1",
+   "date": "2017–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Johnson, House speaker from 2001 to 2004, later chaired the Michigan Medical Marijuana Licensing Board, where he accepted about $110,000 in cash and other benefits, including private flights and paid sex work, from license applicants and lobbyists. He pleaded guilty to federal bribery in 2023 and was sentenced in Grand Rapids to 55 months, a $50,000 fine and $110,200 forfeiture. Three businessmen and lobbyists who paid him were also imprisoned.",
+   "response": "Johnson told the judge: 'I am a corrupt politician.'",
+   "sources": [
+    {
+     "name": "U.S. Attorney, W.D. Michigan",
+     "url": "https://www.justice.gov/usao-wdmi/pr/2023_0928_Rick_Johnson_Sentencing"
+    },
+    {
+     "name": "Bridge Michigan",
+     "url": "https://www.bridgemi.com/michigan-government/former-michigan-marijuana-chair-sentenced-55-months-bribery"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "s2mccray",
+   "to": "kpardonclause",
+   "type": "s",
+   "why": "Hoover used the federal pardon power to clear a governor convicted in federal court."
+  },
+  {
+   "from": "s2langer",
+   "to": "nhatch",
+   "type": "t",
+   "why": "Langer's 1934 case over shaking down federally paid relief workers preceded the 1939 Hatch Act ban on coercing relief workers' political contributions."
+  },
+  {
+   "from": "s2langer",
+   "to": "nhatch1940",
+   "type": "t",
+   "why": "The 1940 extension of the Hatch Act to state employees paid with federal funds addressed the kind of state shakedown charged in North Dakota."
+  },
+  {
+   "from": "s2sorenson",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "Benton's 2020 pardon was granted outside the usual Justice Department process with political backing."
+  },
+  {
+   "from": "s2sorenson",
+   "to": "cfeca",
+   "type": "s",
+   "why": "The case was prosecuted as causing false reports to the FEC under federal campaign finance law."
+  },
+  {
+   "from": "s2portage",
+   "to": "csnyder",
+   "type": "s",
+   "why": "Snyder's own appeal produced the 2024 Supreme Court ruling that §666 does not reach gratuities."
+  },
+  {
+   "from": "s2portage",
+   "to": "cmcdonnellv",
+   "type": "t",
+   "why": "Snyder continued the run of Supreme Court decisions narrowing federal corruption statutes after McDonnell."
+  },
+  {
+   "from": "s2sittenfeld",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Sittenfeld's pardon is one of the 2025 clemency grants for politically connected defendants."
+  },
+  {
+   "from": "s2sittenfeld",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "The extortion count was brought under the Hobbs Act's 'under color of official right' clause."
+  },
+  {
+   "from": "s2sittenfeld",
+   "to": "xtrump2025members",
+   "type": "t",
+   "why": "Part of the same 2025 pattern of Trump clemency for convicted officeholders."
+  },
+  {
+   "from": "s2stenger",
+   "to": "cskilling",
+   "type": "s",
+   "why": "Stenger pleaded to honest-services fraud in the bribery-and-kickback form Skilling preserved."
+  },
+  {
+   "from": "s2stlalder",
+   "to": "cmcdonnellv",
+   "type": "t",
+   "why": "Prosecutors framed the case around specific official acts (incentive votes) as McDonnell requires."
+  },
+  {
+   "from": "s2gearup",
+   "to": "wigact",
+   "type": "t",
+   "why": "Federal Education Department review of the misused GEAR UP grant followed the inspector-general and audit oversight model."
+  },
+  {
+   "from": "s2edjackson",
+   "to": "s2mccray",
+   "type": "s",
+   "why": "The bribe Jackson was tried for was offered to Gov. McCray on behalf of the Klan."
+  },
+  {
+   "from": "s2duvall",
+   "to": "s2edjackson",
+   "type": "t",
+   "why": "Both cases came from D.C. Stephenson's 1927 disclosures about Klan political deals."
+  },
+  {
+   "from": "s2greitens",
+   "to": "ccitizensu",
+   "type": "t",
+   "why": "The unresolved A New Missouri question involved undisclosed nonprofit political spending of the kind that grew after Citizens United."
+  },
+  {
+   "from": "s2greitens",
+   "to": "fdarkmoney24",
+   "type": "t",
+   "why": "Greitens' dark-money nonprofit is a state example of the anonymous spending trend measured nationally."
+  },
+  {
+   "from": "s2rjohnson",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Prosecutors charged a quid-pro-quo bribe rather than a gratuity, the line the Supreme Court drew in Snyder."
+  }
+ ]
+}

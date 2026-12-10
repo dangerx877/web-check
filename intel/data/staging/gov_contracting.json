@@ -1,0 +1,350 @@
+{
+ "items": [
+  {
+   "id": "gcvanwyck",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "House Select Committee on Government Contracts (Van Wyck Committee) exposes Union war-contract fraud",
+   "grade": "ac",
+   "date": "1861–1862",
+   "year": 1861,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "At the urging of Rep. Charles Van Wyck (R-NY), the House created a seven-member select committee in 1861 to investigate Union army and navy purchasing. Its final report ran to about 1,100 pages and documented overpriced and defective supplies, favoritism and unsupervised contracts. It criticized War Secretary Simon Cameron, Navy Secretary Gideon Welles and Gen. John C. Frémont.",
+   "response": "Cameron's defenders said the War Department had to arm a mass army within weeks and could not follow normal procedures.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/United_States_House_Select_Committee_on_Government_Contracts"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://www.americanheritage.com/lincolns-corrupt-war-department"
+    }
+   ]
+  },
+  {
+   "id": "gccameron",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "House censures former War Secretary Simon Cameron over war contracts",
+   "grade": "g2",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "On April 30, 1862 the House censured Simon Cameron, Lincoln's first War Secretary, for conduct 'highly injurious to the public service,' including entrusting public money to associate Alexander Cummings and giving contracts without supervision. Cameron had left the War Department in January 1862 to become minister to Russia. Investigators did not find that he personally profited from the contracts.",
+   "response": "Lincoln told Congress on May 26, 1862 that he and the other department heads were 'equally responsible' with Cameron for the emergency purchases.",
+   "sources": [
+    {
+     "name": "House Divided (Dickinson College)",
+     "url": "https://hd.housedivided.dickinson.edu/node/32740"
+    },
+    {
+     "name": "Mr. Lincoln's White House",
+     "url": "https://www.mrlincolnswhitehouse.org/residents-visitors/cabinet-vice-presidents/cabinet-vice-presidents-simon-cameron-1799-1889"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/031Simon_Cameron.htm"
+    }
+   ]
+  },
+  {
+   "id": "gcspareparts",
+   "area": "modern",
+   "level": "executive",
+   "title": "Pentagon spare-parts scandal: $435 hammer and $600 toilet-seat cover",
+   "grade": "dt",
+   "date": "1983–1985",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In the mid-1980s the Project on Military Procurement (later POGO) and congressional investigators publicized Pentagon purchases such as a $435 hammer and a roughly $600 toilet-seat cover for P-3 aircraft. The cases became symbols of defense waste during the Reagan buildup. Later analyses note some prices reflected accounting allocations of overhead and whole assemblies rather than simple overcharging.",
+   "response": "Defense officials and later analysts (Heritage, CSIS) argued the prices reflected overhead allocation and that structural procurement problems mattered more than fraud.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/defense/report/defense-spending-fraud-waste-and-abuse-hype-reality-and-real-solutions"
+    },
+    {
+     "name": "CSIS Defense360",
+     "url": "https://defense360.csis.org/the-mistake-that-decapitated-pentagon-innovation/"
+    }
+   ]
+  },
+  {
+   "id": "gcpackard",
+   "area": "modern",
+   "level": "executive",
+   "title": "Packard Commission on defense management finds 'no rational system' of procurement",
+   "grade": "ac",
+   "date": "1985–1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan appointed the Blue Ribbon Commission on Defense Management, chaired by David Packard, in 1985 after the spare-parts scandals. Its interim (February 1986) and final (June 1986) reports said there was 'no rational system' for defense procurement and that the main cost problems were structural rather than fraud. Many recommendations, including a top acquisition official, were enacted in the Goldwater–Nichols Act and related laws.",
+   "response": "Critics said the commission underplayed fraud; it was followed two years later by the Ill Wind bribery prosecutions.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Packard_Commission"
+    },
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/node/14876"
+    },
+    {
+     "name": "CIA FOIA reading room",
+     "url": "https://www.cia.gov/readingroom/print/2012450"
+    }
+   ]
+  },
+  {
+   "id": "gcgoldwater",
+   "area": "modern",
+   "level": "congress",
+   "title": "Goldwater–Nichols Act reorganizes the Pentagon, adopting Packard Commission ideas",
+   "grade": "lw",
+   "date": "1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The Goldwater–Nichols Department of Defense Reorganization Act of 1986 strengthened the chairman of the Joint Chiefs and joint commands, and with companion legislation carried out several Packard Commission recommendations, including an Under Secretary of Defense for Acquisition. It remains the basic framework for Pentagon organization.",
+   "response": "Passed by large bipartisan margins over initial Pentagon resistance.",
+   "sources": [
+    {
+     "name": "Wikipedia (Packard Commission)",
+     "url": "https://en.wikipedia.org/wiki/Packard_Commission"
+    }
+   ]
+  },
+  {
+   "id": "gccuster",
+   "area": "recent",
+   "level": "business",
+   "title": "Custer Battles: jury finds Iraq security contractor defrauded the government; appeals court revives case",
+   "grade": "g2",
+   "date": "2004–2009",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Whistleblowers sued Custer Battles LLC under the False Claims Act over inflated invoices for Coalition Provisional Authority work in Iraq, including using sham shell companies to mark up costs. In 2006 a jury found the company liable, but the trial judge set the verdict aside, reasoning that CPA payments from Iraqi funds were not claims on the United States. In 2009 the Fourth Circuit reversed, holding the Act reaches a claim if any part was paid with U.S. funds, and ordered a new trial.",
+   "response": "The company denied fraud and argued the CPA was not a U.S. government entity.",
+   "sources": [
+    {
+     "name": "Justia (4th Cir. 2009)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/07-1220/071220.p-2011-03-15.html"
+    },
+    {
+     "name": "Crowell & Moring",
+     "url": "https://www.crowell.com/en/insights/client-alerts/fourth-circuit-rules-in-custer-battles"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Custer_Battles"
+    }
+   ]
+  },
+  {
+   "id": "gchilla",
+   "area": "recent",
+   "level": "executive",
+   "title": "CPA comptroller Robert Stein and contractor Philip Bloom imprisoned in Hilla reconstruction bribery ring",
+   "grade": "g1",
+   "date": "2003–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Robert Stein, a Coalition Provisional Authority comptroller in Hilla (Al-Hillah), Iraq, and contractor Philip Bloom rigged bids so that more than 20 reconstruction contracts went to Bloom's companies in exchange for cash, cars and other kickbacks. Stein was sentenced in 2007 to nine years for conspiracy, bribery, money laundering and weapons charges; Bloom got 46 months and forfeited $3.6 million. SIGIR investigators uncovered the scheme.",
+   "response": "Both pleaded guilty.",
+   "sources": [
+    {
+     "name": "FBI Washington Field Office (2009)",
+     "url": "https://www.fbi.gov/washingtondc/press-releases/2009/wfo060409.htm"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/paperchase/2007/06/former-us-army-reserve-officer.php"
+    }
+   ]
+  },
+  {
+   "id": "gchillaarmy",
+   "area": "recent",
+   "level": "executive",
+   "title": "Army officers Whiteford, Wheeler and Harrison convicted in Hilla CPA bribery scheme",
+   "grade": "g1",
+   "date": "2003–2010",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Several U.S. Army reserve officers who worked with the CPA South Central Region were convicted for taking cash and goods from contractor Philip Bloom. Lt. Col. Michael Wheeler was sentenced in 2010; Col. Curtis Whiteford received five years and Lt. Col. Debra Harrison 30 months. SIGIR called the Wheeler sentencing the culmination of its investigation into the scheme.",
+   "response": "Defendants pleaded guilty or were convicted at trial.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-us-army-officer-sentenced-five-years-prison-role-bribery-conspiracy-al-hillah-iraq"
+    },
+    {
+     "name": "FBI Washington Field Office",
+     "url": "https://www.fbi.gov/washingtondc/press-releases/2009/wfo060409.htm"
+    }
+   ]
+  },
+  {
+   "id": "gccockerham",
+   "area": "recent",
+   "level": "executive",
+   "title": "Army Maj. John Cockerham, wife and relatives sentenced in Kuwait contract bribery",
+   "grade": "g1",
+   "date": "2004–2009",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Army contracting officer John Cockerham took millions of dollars in bribes from contractors seeking military supply contracts in Kuwait and Iraq and had relatives hide the money. In 2009 he received a lengthy prison sentence; his wife and other relatives were also sentenced for money laundering. It was among the largest of dozens of wartime contracting-officer bribery cases.",
+   "response": "Cockerham pleaded guilty.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/army-officer-wife-and-relatives-sentenced-bribery-and-money-laundering-scheme-related-dod"
+    },
+    {
+     "name": "FBI San Antonio",
+     "url": "https://www.fbi.gov/sanantonio/press-releases/2009/sa120209.htm"
+    }
+   ]
+  },
+  {
+   "id": "gcsigir",
+   "area": "recent",
+   "level": "executive",
+   "title": "SIGIR final report: at least $8 billion of $60 billion Iraq reconstruction wasted",
+   "grade": "dt",
+   "date": "2004–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "The Special Inspector General for Iraq Reconstruction, created in 2004, reviewed about $60 billion in U.S. rebuilding funds over nine years. Its March 2013 report 'Learning From Iraq' found at least $8 billion wasted, after some 220 audits and 170 inspections that produced 139 contractor debarments. Billions more in Iraqi funds handled by the Coalition Provisional Authority could not be fully accounted for.",
+   "response": "Inspector General Stuart Bowen recommended delaying large reconstruction spending until security is established and scaling back initial projects.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/iraq-reconstruction"
+    },
+    {
+     "name": "POGO",
+     "url": "https://www.pogo.org/analysis/sigir-releases-its-final-report"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/World/Middle-East/2013/0306/How-more-than-8-billion-in-US-taxpayers-money-went-to-waste-in-Iraq"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "gwarprofit",
+   "to": "gcvanwyck",
+   "type": "s",
+   "why": "Union procurement frauds prompted the House to create the Van Wyck contracts committee."
+  },
+  {
+   "from": "gcvanwyck",
+   "to": "gccameron",
+   "type": "s",
+   "why": "The committee's report led to the House censure of Cameron."
+  },
+  {
+   "from": "gcvanwyck",
+   "to": "gfca1863",
+   "type": "s",
+   "why": "The committee's findings of contractor fraud fed the push for the 1863 False Claims Act."
+  },
+  {
+   "from": "gccameron",
+   "to": "sesimmons",
+   "type": "t",
+   "why": "Both are 1862 Civil War contract scandals involving Republican officials."
+  },
+  {
+   "from": "gcspareparts",
+   "to": "gcpackard",
+   "type": "s",
+   "why": "The spare-parts scandals led Reagan to appoint the Packard Commission."
+  },
+  {
+   "from": "gcspareparts",
+   "to": "bfca1986",
+   "type": "s",
+   "why": "Defense overpricing scandals drove Congress to strengthen the False Claims Act in 1986."
+  },
+  {
+   "from": "gcpackard",
+   "to": "gcgoldwater",
+   "type": "s",
+   "why": "Packard Commission recommendations were enacted through Goldwater–Nichols."
+  },
+  {
+   "from": "gcpackard",
+   "to": "billwind",
+   "type": "t",
+   "why": "Ill Wind bribery cases surfaced two years after the commission said fraud was not the main problem."
+  },
+  {
+   "from": "piraqwmd",
+   "to": "gcsigir",
+   "type": "t",
+   "why": "The 2003 invasion launched the reconstruction program SIGIR later audited."
+  },
+  {
+   "from": "gcsigir",
+   "to": "gchilla",
+   "type": "s",
+   "why": "SIGIR investigators uncovered the Hilla bribery scheme."
+  },
+  {
+   "from": "gchilla",
+   "to": "gchillaarmy",
+   "type": "m",
+   "why": "Bloom's bribes flowed to the Army officers convicted alongside Stein."
+  },
+  {
+   "from": "gcsigir",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Halliburton/KBR's Iraq contracts were among those SIGIR and auditors questioned."
+  },
+  {
+   "from": "gcsigir",
+   "to": "ckbr",
+   "type": "t",
+   "why": "KBR billing disputes were part of the same Iraq reconstruction oversight."
+  },
+  {
+   "from": "gccuster",
+   "to": "bfca1986",
+   "type": "s",
+   "why": "The Custer Battles suit used the qui tam provisions revived in 1986."
+  },
+  {
+   "from": "gccuster",
+   "to": "gfca1863",
+   "type": "s",
+   "why": "The Fourth Circuit applied the Civil War-era False Claims Act to Iraq-era contracting."
+  },
+  {
+   "from": "gccockerham",
+   "to": "cfatleonard",
+   "type": "t",
+   "why": "Both are wartime military contracting-officer bribery schemes."
+  },
+  {
+   "from": "wigact",
+   "to": "gcsigir",
+   "type": "s",
+   "why": "SIGIR was a special inspector general built on the 1978 IG model."
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "items": [
+  {
+   "id": "s4warmoth",
+   "area": "civilwar",
+   "level": "state",
+   "state": "LA",
+   "title": "Gov. Henry Clay Warmoth (R) impeached by Louisiana House amid disputed 1872 election; never tried",
+   "grade": "im",
+   "date": "1868–1872",
+   "year": 1872,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Reconstruction governor Henry Clay Warmoth broke with the Grant-backed Republican faction and allied with Democrats behind John McEnery against Grant's candidate William Pitt Kellogg in the contested 1872 election. In December 1872 the Louisiana House impeached him (reported vote 58–6), suspending him from office; Lt. Gov. P.B.S. Pinchback became the nation's first Black governor. Warmoth was never tried and the charges lapsed when his term ended. The charges centered on election manipulation and factional fighting rather than a proven bribery case.",
+   "response": "Warmoth called the impeachment a partisan maneuver by the Grant-aligned 'Custom House' Republicans.",
+   "sources": [
+    {
+     "name": "Louisiana Secretary of State",
+     "url": "https://www.sos.la.gov/HistoricalResources/AboutLouisiana/LouisianaGovernors1861-1877/Pages/HenryClayWarmoth.aspx"
+    },
+    {
+     "name": "64 Parishes",
+     "url": "https://64parishes.org/entry/henry-clay-warmoth"
+    }
+   ]
+  },
+  {
+   "id": "s4lottery",
+   "area": "gilded",
+   "level": "state",
+   "state": "LA",
+   "title": "Louisiana Lottery Company buys political protection, wins charter-extension fight in 1890 legislature",
+   "grade": "g4",
+   "date": "1868–1893",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "None",
+   "finding": "Chartered in 1868 during Reconstruction, the Louisiana State Lottery Company held a state monopoly and sold tickets nationwide by mail. It was widely reported to have bought legislators and officials; in 1890, after the anti-lottery governor got a bill revoking the charter through, its lobbyists pushed a charter extension and constitutional amendment through the legislature. The bribery claims were never adjudicated in court. The company's national mail business prompted federal action the same year.",
+   "response": "The company argued it funded charities and state institutions such as Charity Hospital in exchange for its monopoly.",
+   "sources": [
+    {
+     "name": "64 Parishes",
+     "url": "https://64parishes.org/entry/louisiana-lottery"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/born-iniquity"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://battlefields.org/learn/articles/louisiana-state-lottery"
+    }
+   ]
+  },
+  {
+   "id": "s4antilottery",
+   "area": "gilded",
+   "level": "state",
+   "state": "LA",
+   "title": "Federal Anti-Lottery Act of 1890 bars Louisiana Lottery from the mails; upheld in In re Rapier",
+   "grade": "lw",
+   "date": "1890–1892",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "Both",
+   "finding": "At President Benjamin Harrison's request, Congress passed the Anti-Lottery Act on September 19, 1890, barring lottery tickets, advertisements and payments from the U.S. mail, with fines up to $500 and a year in prison. In In re Rapier (1892) the Supreme Court upheld the law against a challenge brought over Louisiana Lottery advertising. Cut off from the mail, the company let its charter expire in 1893 and moved to Honduras. The case established federal postal power as a tool against state-sanctioned corruption.",
+   "response": "Lottery defenders argued the law infringed freedom of the press; the Supreme Court rejected that argument.",
+   "sources": [
+    {
+     "name": "Harrison message to Congress (UCSB Presidency Project)",
+     "url": "https://www.presidency.ucsb.edu/documents/message-congress-requesting-legislation-empowering-the-post-office-department-purge-mails"
+    },
+    {
+     "name": "Smithsonian National Postal Museum",
+     "url": "https://postalmuseum.si.edu/research-article/all-bets-are-off/the-tipping-point"
+    },
+    {
+     "name": "Free Speech Center: In re Rapier",
+     "url": "https://firstamendment.mtsu.edu/article/in-re-rapier/"
+    }
+   ]
+  },
+  {
+   "id": "s4ferguson",
+   "area": "gilded",
+   "level": "state",
+   "state": "TX",
+   "title": "Gov. James 'Pa' Ferguson (D) impeached and removed; barred from Texas office",
+   "grade": "im",
+   "date": "1915–1917",
+   "year": 1917,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "After Ferguson vetoed University of Texas appropriations to force out faculty he disliked, a Travis County grand jury indicted him for misapplying public funds and embezzlement. On August 24, 1917 the Texas House adopted 21 articles of impeachment; the Senate convicted him on 10, including misuse of state funds and accepting $156,500 from an undisclosed source. He resigned a day before judgment, but the Senate's judgment barring him from state office was sustained. He then ran his wife, Miriam 'Ma' Ferguson, who won the governorship in 1924.",
+   "response": "Ferguson said he resigned before conviction so the judgment was void, and never identified the source of the $156,500 loan.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2014/07/02/texas-first-impeachment/"
+    },
+    {
+     "name": "Texas State Library and Archives",
+     "url": "https://www.tsl.texas.gov/governors/personality/pferguson-anti-1.html"
+    },
+    {
+     "name": "Texas Standard",
+     "url": "https://texasstandard.org/stories/that-time-texas-impeached-its-governor/"
+    }
+   ]
+  },
+  {
+   "id": "s4walton",
+   "area": "gilded",
+   "level": "state",
+   "state": "OK",
+   "title": "Gov. Jack Walton (D) impeached and removed after statewide martial law against the Klan and grand jury",
+   "grade": "im",
+   "date": "1923",
+   "year": 1923,
+   "president": "Warren G. Harding",
+   "party": "Democratic",
+   "finding": "Walton put Okmulgee and Tulsa counties under martial law against Ku Klux Klan violence in mid-1923, then on September 15 declared statewide martial law as a grand jury was set to investigate his own misuse of office, and used the National Guard to block the legislature from meeting. The Oklahoma House impeached him and on November 19, 1923 the Senate convicted him on 11 charges including illegal collection of campaign funds, padding the payroll, and abuse of the pardon power. He was removed from office.",
+   "response": "Walton said he was being removed by the Klan for fighting it; historians note both his anti-Klan stand and documented abuses of office.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Oklahoma History and Culture",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=WA014"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/oklahoma-imposes-martial-law-response-kkk-violence"
+    }
+   ]
+  },
+  {
+   "id": "s4hall",
+   "area": "watergate",
+   "level": "state",
+   "state": "OK",
+   "title": "Ex-Gov. David Hall (D) convicted under federal Hobbs Act and Travel Act days after leaving office",
+   "grade": "g1",
+   "date": "1971–1975",
+   "year": 1975,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "Three days after his term ended in January 1975, a federal grand jury in Oklahoma City indicted David Hall on extortion and bribery counts under the Hobbs Act and Travel Act. Prosecutors showed he tried to steer a $10 million state retirement-fund investment to a friend's company in exchange for a payoff, in a scheme also involving Secretary of State John Rogers. Convicted in March 1975, he was sentenced to three years and served about 18 months in federal prison. He was the first Oklahoma governor convicted for acts in office.",
+   "response": "Hall maintained his innocence and said he was entrapped by an informant working with the FBI.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Oklahoma History and Culture",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=HA007"
+    },
+    {
+     "name": "KGOU",
+     "url": "https://www.kgou.org/post/former-oklahoma-gov-david-hall-convicted-bribery-and-extortion-dies-85"
+    }
+   ]
+  },
+  {
+   "id": "s4brilab",
+   "area": "watergate",
+   "level": "state",
+   "state": "TX",
+   "title": "FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted",
+   "grade": "g3",
+   "date": "1979–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Brilab ('bribery-labor') was an FBI undercover operation run under the Carter Justice Department, in which agents posing as insurance men offered payoffs for state employee-insurance contracts. Texas House Speaker Billy Clayton accepted $5,000 in cash, which he kept but never spent; he and two co-defendants were cleared in October 1980. In Louisiana the same sting produced a 1981 federal RICO conspiracy conviction of reputed mob boss Carlos Marcello and former state commissioner Charles Roemer II.",
+   "response": "Clayton said he had intended to return the money and was never influenced; he remained Speaker.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1980/1024/102426.html"
+    },
+    {
+     "name": "Reporting Texas",
+     "url": "https://www.reportingtexas.com/?p=23123"
+    },
+    {
+     "name": "U.S. v. Marcello (Leagle)",
+     "url": "https://leagle.com/decision/19811094508fsupp5861969"
+    }
+   ]
+  },
+  {
+   "id": "s4tucker",
+   "area": "modern",
+   "level": "state",
+   "state": "AR",
+   "title": "Gov. Jim Guy Tucker (D) convicted in Whitewater fraud trial; resigns",
+   "grade": "g1",
+   "date": "1985–1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Independent counsel Kenneth Starr, after winning court approval to broaden the Whitewater probe, tried Arkansas Gov. Jim Guy Tucker alongside Clinton's former partners James and Susan McDougal. On May 28, 1996 a federal jury convicted Tucker of mail fraud and conspiracy over a $150,000 loan obtained through David Hale's SBA-backed lending company. He resigned in July 1996 and was succeeded by Lt. Gov. Mike Huckabee (R). President Clinton was not charged.",
+   "response": "Tucker maintained his innocence and called the case politically driven by the independent counsel.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2010/05/27/127219755/flashback-friday-on-this-day-in-1996-ark-gov-tucker-guilty-will-resign"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/whitewater-probe-is-finally-over/"
+    },
+    {
+     "name": "Encyclopedia of Arkansas",
+     "url": "https://encyclopediaofarkansas.net/?p=14765"
+    }
+   ]
+  },
+  {
+   "id": "s4langford",
+   "area": "recent",
+   "level": "state",
+   "state": "AL",
+   "title": "Birmingham Mayor Larry Langford (D) convicted of taking bribes on Jefferson County sewer bond deals",
+   "grade": "g1",
+   "date": "2002–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "As Jefferson County Commission president, Langford steered bond and swap business on the county's multibillion-dollar sewer debt to investment banker Bill Blount, whose firm earned about $7 million in fees, while Blount gave Langford roughly $236,000 in cash, clothes and jewelry. A federal jury convicted him on 60 counts of bribery, fraud, money laundering and tax charges in October 2009, removing him as mayor; he got 15 years in March 2010. The debt deals pushed the county toward what became the largest municipal bankruptcy in U.S. history in 2011.",
+   "response": "Langford said the gifts were from a longtime friend and not bribes; the 11th Circuit upheld the conviction in 2011.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Ala. (archive)",
+     "url": "https://www.justice.gov/archive/usao/aln/News/March%202010/MARCH%205,%202010%20FEDERAL%20JUDGE%20SENTENCES%20FORMER%20BIRMINGHAM%20MAYOR%20AND%20FORMER%20JEFFERSON%20COUNTY%20COMMISSION%20PRESIDENT%20TO%2015%20YEARS%20FOR%20BRIBERY%20SCHEME.htm"
+    },
+    {
+     "name": "The Bond Buyer",
+     "url": "https://www.bondbuyer.com/news/langford-convicted-on-60-counts"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna35727690"
+    }
+   ]
+  },
+  {
+   "id": "s4donhill",
+   "area": "recent",
+   "level": "state",
+   "state": "TX",
+   "title": "Dallas Mayor Pro Tem Don Hill (D) convicted of extorting affordable-housing developers; 18 years",
+   "grade": "g1",
+   "date": "2004–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In the largest public-corruption case in Dallas history, a federal jury in October 2009 convicted former Mayor Pro Tem Don Hill and four others of bribery and extortion, including conspiracy to commit bribery concerning a local government receiving federal benefits (18 U.S.C. 666). Developer Brian Potashnik funneled payments to Hill and associates so his low-income housing projects would clear the City Council. Judge Barbara Lynn sentenced Hill to 18 years in February 2010; his wife got nine. He was released early in 2017 with terminal cancer.",
+   "response": "Hill denied the charges and said payments were legitimate consulting fees.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Tex. (archive)",
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel10/DCC_hill_farrington_lee_sen_pr.html"
+    },
+    {
+     "name": "FBI Dallas",
+     "url": "https://www.fbi.gov/dallas/press-releases/2009/dl100509.htm"
+    },
+    {
+     "name": "WFAA",
+     "url": "https://wfaa.com/article/news/former-dallas-mayor-pro-tem-don-hill-sentenced-to-18-years/287-411216894"
+    }
+   ]
+  },
+  {
+   "id": "s4broussard",
+   "area": "recent",
+   "level": "state",
+   "state": "LA",
+   "title": "Jefferson Parish President Aaron Broussard pleads guilty to bribery and theft from federally funded parish",
+   "grade": "g1",
+   "date": "2003–2013",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Broussard, two-term president of Louisiana's Jefferson Parish (including during Hurricane Katrina), pleaded guilty in September 2012 to conspiracy to commit bribery and wire fraud and theft concerning programs receiving federal funds. He took about $1,500 a month from contractor William Mack in return for steering parish telecommunications work, and kept his ex-wife Karen Parker in a no-show parish job. In February 2013 he was sentenced to 46 months. Parker and former parish attorney Tom Wilkinson pleaded to misprision of a felony.",
+   "response": "Broussard apologized at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Attorney E.D. La.",
+     "url": "https://www.justice.gov/usao-edla/pr/former-jefferson-parish-president-aaron-f-broussard-and-others-sentenced-corruption"
+    },
+    {
+     "name": "U.S. Attorney E.D. La. plea (archive)",
+     "url": "https://www.justice.gov/archive/usao/lae/news/2012/2012_09_25_aaron_broussard_plea.html"
+    },
+    {
+     "name": "WWNO",
+     "url": "https://www.wwno.org/latest-news/2012-09-25/broussard-pleads-guilty-in-corruption-case"
+    }
+   ]
+  },
+  {
+   "id": "s4walker",
+   "area": "recent",
+   "level": "state",
+   "state": "MS",
+   "title": "Mississippi Marine Resources director Bill Walker gets 5 years for misusing federal coastal grants",
+   "grade": "g1",
+   "date": "2002–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Bill Walker led the Mississippi Department of Marine Resources from 2002 until he was fired in January 2013 after state and federal audits. He pleaded guilty to conspiracy to commit federal program fraud, admitting he and others steered about $210,000 in federal money granted through the agency, including Interior Department Coastal Impact Assistance Program funds, to buy property owned by his son. He was sentenced to 60 months in June 2014; seven other agency figures were also sentenced in a joint federal-state probe.",
+   "response": "Walker accepted responsibility at his plea; the state auditor kept pursuing over $350,000 in civil demands.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. Miss.",
+     "url": "https://www.justice.gov/usao-sdms/pr/former-executive-director-mississippi-department-marine-resources-sentenced-60-months"
+    },
+    {
+     "name": "Interior OIG investigative summary",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/InvestigativeSummary_CIAPMississippi.pdf"
+    },
+    {
+     "name": "Mississippi State Auditor",
+     "url": "https://www.osa.ms.gov/news/auditor-pickering-releases-statement-walker-sentencing"
+    }
+   ]
+  },
+  {
+   "id": "s4noah",
+   "area": "recent",
+   "level": "state",
+   "state": "LA",
+   "title": "New Orleans housing agency (NOAH) director Stacey Jackson gets 5 years for kickbacks from federal home-repair money",
+   "grade": "g1",
+   "date": "2005–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Stacey Jackson ran New Orleans Affordable Homeownership, a city-affiliated nonprofit that spent federal grant money on home remediation in the Ray Nagin era after Hurricane Katrina. She pleaded guilty to conspiracy to steal government funds and solicit kickbacks from contractors on a federally funded program, including having contractor Earl Myers renovate her own properties with NOAH funds and giving false documents to the grand jury. She was sentenced to five years in 2014; contractors Richard Hall and others were also convicted. HUD's Inspector General took part in the case.",
+   "response": "Jackson initially called the probe a political attack; she later pleaded guilty.",
+   "sources": [
+    {
+     "name": "U.S. Attorney E.D. La.",
+     "url": "https://www.justice.gov/usao-edla/pr/former-executive-director-noah-stacey-jackson-sentenced-five-years-prison"
+    },
+    {
+     "name": "HUD OIG",
+     "url": "https://www.hudoig.gov/newsroom/press-release/former-executive-director-noah-stacey-jackson-pleads-guilty-conspiracy-steal"
+    }
+   ]
+  },
+  {
+   "id": "s4robinson",
+   "area": "trump1",
+   "level": "state",
+   "state": "AL",
+   "title": "Alabama Rep. Oliver Robinson (D) took bribes to fight EPA Superfund cleanup; coal executive and Balch lawyer convicted",
+   "grade": "g1",
+   "date": "2014–2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Drummond Company executive David Roberson and Balch & Bingham partner Joel Gilbert paid about $360,000 through the Oliver Robinson Foundation to have Robinson, whose district bordered the North Birmingham 35th Avenue Superfund site, persuade residents and state agencies to oppose EPA's plan to expand the site and add it to the National Priorities List. Robinson pleaded guilty in 2017 to bribery, honest-services wire fraud and tax evasion and got 33 months. A federal jury convicted Gilbert and Roberson in July 2018; Gilbert got five years, and the 11th Circuit affirmed.",
+   "response": "Gilbert and Roberson said they were paying for legitimate community outreach and lawful advocacy.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Ala. (verdict)",
+     "url": "https://www.justice.gov/usao-ndal/pr/federal-jury-convicts-lawyer-and-coal-company-executive-bribing-state-legislator"
+    },
+    {
+     "name": "U.S. Attorney N.D. Ala. (Robinson sentence)",
+     "url": "https://www.justice.gov/usao-ndal/pr/former-state-legislator-sentenced-33-months-prison-accepting-bribes"
+    },
+    {
+     "name": "Sierra Club",
+     "url": "https://www.sierraclub.org/sierra/birmingham-superfund-scandal-leads-prison-time-for-coal-lobbyist-lawyer-drummond"
+    }
+   ]
+  },
+  {
+   "id": "s4hutchinson",
+   "area": "trump1",
+   "level": "state",
+   "state": "AR",
+   "title": "Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare",
+   "grade": "g1",
+   "date": "2014–2023",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Preferred Family Healthcare, a Missouri nonprofit funded largely by Medicaid, paid state Sen. Jeremy Hutchinson more than $350,000 in retainers from 2014 to 2017 while he held up agency budgets and drafted and voted on legislation benefiting it. He pleaded guilty in 2019 in Arkansas (bribery, tax fraud) and Missouri (conspiracy to commit federal program bribery) and was sentenced in 2023 to a combined eight years. The charity paid over $8 million under a non-prosecution agreement; its former executives were sentenced in 2024.",
+   "response": "Hutchinson, nephew of Gov. Asa Hutchinson, accepted responsibility at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (Missouri sentence)",
+     "url": "https://www.justice.gov/opa/pr/former-arkansas-state-senator-sentenced-role-bribery-scheme"
+    },
+    {
+     "name": "U.S. Department of Justice (Arkansas sentence)",
+     "url": "https://www.justice.gov/opa/pr/former-arkansas-state-senator-sentenced-bribery-and-tax-fraud"
+    },
+    {
+     "name": "Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2023/apr/26/former-state-senator-jeremy-hutchinson-sentenced/"
+    }
+   ]
+  },
+  {
+   "id": "s4lumumba",
+   "area": "trump2",
+   "level": "state",
+   "state": "MS",
+   "title": "Jackson Mayor Chokwe Antar Lumumba (D) and Hinds DA Jody Owens plead guilty in FBI bribery sting",
+   "grade": "g1",
+   "date": "2023–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "A federal grand jury indicted Jackson Mayor Chokwe Antar Lumumba, Hinds County District Attorney Jody Owens and City Councilman Aaron Banks over payments from FBI agents posing as developers seeking a downtown hotel project. Lumumba argued he took no 'official act', the standard set by McDonnell v. United States. Owens pleaded guilty and resigned; on July 6, 2026, a week before trial, Lumumba pleaded guilty to conspiracy to commit bribery, wire fraud and money laundering and Banks to bribery conspiracy. Lumumba was later sentenced to more than three years and forfeited $50,000.",
+   "response": "Lumumba maintained his innocence for nearly two years before pleading; at the plea he said 'I accept the facts that he read.'",
+   "sources": [
+    {
+     "name": "Mississippi Today",
+     "url": "https://mississippitoday.org/2026/07/06/ex-mayor-lumumba-plea-corruption-fbi/"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/US/wireStory/former-mayor-mississippis-capital-city-pleads-guilty-bribery-134554599"
+    },
+    {
+     "name": "Mississippi Free Press",
+     "url": "https://www.mississippifreepress.org/jackson-mayor-councilman-and-hinds-county-da-set-to-go-on-trial-for-bribery-case-in-july-2026/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "s4lottery",
+   "to": "s4antilottery",
+   "type": "s",
+   "why": "The Louisiana Lottery's national mail business and political influence prompted Harrison to request, and Congress to pass, the 1890 Anti-Lottery Act."
+  },
+  {
+   "from": "s4warmoth",
+   "to": "swlong",
+   "type": "t",
+   "why": "Both are Louisiana governors impeached by the state House whose Senate trials never reached a verdict."
+  },
+  {
+   "from": "s4ferguson",
+   "to": "swpaxton",
+   "type": "s",
+   "why": "Ferguson's 1917 removal was the precedent Texas lawmakers and reporters cited when the House impeached Paxton in 2023."
+  },
+  {
+   "from": "s4walton",
+   "to": "s4hall",
+   "type": "t",
+   "why": "Two Oklahoma Democratic governors removed or convicted for abuse of office, fifty years apart."
+  },
+  {
+   "from": "s4hall",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "Hall was convicted under the Hobbs Act's extortion 'under color of official right' provision."
+  },
+  {
+   "from": "s4hall",
+   "to": "swokscam",
+   "type": "t",
+   "why": "Oklahoma's federal corruption prosecutions of the 1970s preceded the FBI's county-commissioner (OKSCAM) probe."
+  },
+  {
+   "from": "s4brilab",
+   "to": "wabscam",
+   "type": "t",
+   "why": "Brilab and Abscam were parallel FBI undercover bribery stings of 1979–1980 under the Carter Justice Department."
+  },
+  {
+   "from": "s4brilab",
+   "to": "swsharpstown",
+   "type": "t",
+   "why": "A second Texas House Speaker faced federal charges within a decade of the Sharpstown conviction of Speaker Mutscher."
+  },
+  {
+   "from": "s4tucker",
+   "to": "pwhitewater",
+   "type": "s",
+   "why": "Tucker's conviction came from Independent Counsel Starr's expanded Whitewater investigation, tried with the McDougals."
+  },
+  {
+   "from": "s4langford",
+   "to": "csiegelman",
+   "type": "t",
+   "why": "Overlapping Alabama federal corruption prosecutions of Democratic officials in the 2000s."
+  },
+  {
+   "from": "s4langford",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Langford's and similar local bribery convictions rest on federal bribery statutes the Supreme Court later narrowed for gratuities in Snyder."
+  },
+  {
+   "from": "s4donhill",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Hill was convicted under 18 U.S.C. 666 (bribery concerning programs receiving federal funds), the statute Snyder later limited to bribes, not gratuities."
+  },
+  {
+   "from": "s4broussard",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Broussard pleaded to theft and bribery concerning programs receiving federal funds, the section 666 framework later narrowed in Snyder."
+  },
+  {
+   "from": "s4broussard",
+   "to": "swnagin",
+   "type": "t",
+   "why": "Two New Orleans-area chief executives in office during Katrina were later convicted of federal bribery."
+  },
+  {
+   "from": "s4noah",
+   "to": "swnagin",
+   "type": "t",
+   "why": "NOAH was a Nagin-era city housing program; its director's federal case preceded Nagin's own conviction."
+  },
+  {
+   "from": "s4walker",
+   "to": "swmswelfare",
+   "type": "t",
+   "why": "Both cases involve Mississippi agency heads diverting federal grant money (coastal grants, then TANF) and were exposed by the state auditor working with federal prosecutors."
+  },
+  {
+   "from": "s4walker",
+   "to": "swnancynew",
+   "type": "t",
+   "why": "A pattern of federal funds routed through Mississippi agencies to insiders' property and nonprofits."
+  },
+  {
+   "from": "s4robinson",
+   "to": "cskilling",
+   "type": "t",
+   "why": "Robinson and his bribers were convicted of honest-services wire fraud of the bribe-and-kickback kind that Skilling left standing."
+  },
+  {
+   "from": "s4robinson",
+   "to": "chubbard",
+   "type": "t",
+   "why": "Concurrent Alabama legislative corruption cases, one state (Hubbard) and one federal (Robinson)."
+  },
+  {
+   "from": "s4hutchinson",
+   "to": "swjonwoods",
+   "type": "t",
+   "why": "Two Arkansas Republican state senators sentenced in overlapping federal probes of payments to legislators."
+  },
+  {
+   "from": "s4hutchinson",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Hutchinson's Missouri plea was to federal program bribery under section 666, the statute Snyder later narrowed."
+  },
+  {
+   "from": "s4lumumba",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "Lumumba's defense argued he took no 'official act', the standard McDonnell v. United States set for federal bribery."
+  },
+  {
+   "from": "s4lumumba",
+   "to": "csnyder",
+   "type": "t",
+   "why": "The Jackson case was charged after Snyder narrowed section 666, and prosecutors framed it as quid pro quo bribery."
+  },
+  {
+   "from": "s4lumumba",
+   "to": "swmswelfare",
+   "type": "t",
+   "why": "Successive federal corruption cases in Jackson, Mississippi, the seat of the TANF scandal."
+  }
+ ]
+}

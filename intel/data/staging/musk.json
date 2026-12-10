@@ -1,0 +1,972 @@
+{
+ "items": [
+  {
+   "id": "musec2018",
+   "area": "trump1",
+   "level": "business",
+   "title": "Musk's 'funding secured' tweet: SEC fraud charge settled for $20 million and loss of Tesla chairmanship",
+   "grade": "g2",
+   "date": "2018-08-07 to 2018-09-29",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On Aug. 7, 2018, Musk tweeted that he had 'funding secured' to take Tesla private at $420 a share. The SEC charged that the statement was false and misleading because he had not discussed deal terms, including price, with any financing partner. Musk and Tesla each agreed to pay a $20 million penalty; Musk had to step down as chairman for three years and Tesla added two independent directors. A federal court entered the consent judgment.",
+   "response": "Settled without admitting or denying the allegations; Musk remained CEO and later called the settlement coerced and the SEC hostile to him.",
+   "sources": [
+    {
+     "name": "SEC press release 2018-226",
+     "url": "https://www.sec.gov/news/press-release/2018-226"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/09/29/653014733/elon-musk-settles-with-sec-agrees-to-step-down-as-tesla-chairman"
+    }
+   ]
+  },
+  {
+   "id": "musectwitter",
+   "area": "trump2",
+   "level": "business",
+   "title": "SEC sues Musk over late disclosure of his Twitter stake; judge refuses to dismiss",
+   "grade": "g5",
+   "date": "2025-01-14 to 2026-02-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On Jan. 14, 2025, in the last week of Chair Gary Gensler's tenure, the SEC sued Musk in federal court in Washington, alleging he filed his 5% Twitter ownership report 11 days late in 2022 and bought more than $500 million in shares at artificially low prices, saving at least $150 million at other shareholders' expense. The SEC continued the case under Trump. Judge Sparkle Sooknanan refused to move it to Texas in October 2025 and denied Musk's motion to dismiss on Feb. 3, 2026; the case moved to discovery with no finding yet.",
+   "response": "Musk's lawyer called the suit a 'sham'; Musk argued the delay was inadvertent and the case was selective enforcement in retaliation for his criticism of the SEC. The judge rejected the First Amendment argument.",
+   "sources": [
+    {
+     "name": "SEC litigation release",
+     "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26219"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/01/14/nx-s1-5260229/sec-sues-elon-musk-twitter-stock-x"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/regulation-legal-compliance/legal-judge-rejects-musks-bid-to-dismiss-sec-twitter-disclosure-case/265141"
+    }
+   ]
+  },
+  {
+   "id": "mutornetta",
+   "area": "biden",
+   "level": "courts",
+   "title": "Delaware court voids Musk's $56 billion Tesla pay; state Supreme Court restores it but leaves $1 in damages",
+   "grade": "g2",
+   "date": "2024-01-30 to 2025-12-19",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In Tornetta v. Musk, Delaware Chancellor Kathaleen McCormick ruled in January 2024 that Tesla's board breached its fiduciary duties in approving Musk's 2018 option grant and rescinded it. On Dec. 19, 2025, the Delaware Supreme Court held rescission an improper remedy because it left Musk unpaid for six years of work, reinstated the package (then worth about $139 billion), awarded nominal damages of $1, and cut plaintiffs' lawyers' fee from $345 million to about $54.5 million. Justices had varying views on the breach finding itself.",
+   "response": "Musk attacked the Chancery ruling and Tesla reincorporated in Texas; after the reversal, Tesla shareholders had already approved a new 2025 package that could be worth up to $878 billion.",
+   "sources": [
+    {
+     "name": "Harvard Law corporate governance forum",
+     "url": "https://corpgov.law.harvard.edu/?p=178988"
+    },
+    {
+     "name": "Skadden",
+     "url": "https://www.skadden.com/insights/publications/2025/12/delaware-supreme-court-restores-musks-2018-pay-package"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    }
+   ]
+  },
+  {
+   "id": "muamericapac",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk spends about $290 million on the 2024 election, mostly through America PAC",
+   "grade": "dt",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Year-end FEC filings showed Musk spent more than $290 million in the 2024 cycle (a Washington Post analysis put it at least $288 million), making him the largest individual political donor of the election. He gave about $239 million to America PAC, his super PAC that ran the Trump campaign's swing-state get-out-the-vote operation, plus about $20.5 million to RBG PAC and money to other Republican efforts.",
+   "response": "Musk said he backed Trump to protect free speech and cut government spending and debt.",
+   "sources": [
+    {
+     "name": "CNN via KRDO",
+     "url": "https://krdo.com/news/2025/02/01/elon-musk-spent-more-than-290-million-on-the-2024-election-year-end-fec-filings-show/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elon-musk-277-million-trump-republican-candidates-donations/"
+    }
+   ]
+  },
+  {
+   "id": "mumillion",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk's $1 million-a-day petition giveaway to swing-state voters challenged as an illegal lottery",
+   "grade": "g5",
+   "date": "2024-10-19 to 2024-11-04",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "America PAC gave $1 million a day to registered voters in swing states who signed its petition supporting the First and Second Amendments, about $17 million in total. Philadelphia DA Larry Krasner sued to stop it as an illegal lottery; Judge Angelo Foglietta denied an injunction on Nov. 4, 2024, later writing that Krasner offered only speculation. A separate class action by participants alleging they were misled was later reported settled.",
+   "response": "America PAC's lawyers told the court winners were chosen as paid spokespeople, not at random; Musk called the giveaway lawful and said it raised awareness of the Constitution.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2024-election/musks-america-pac-can-keep-writing-checks-voters-judge-says-rcna178713"
+    },
+    {
+     "name": "CBS Philadelphia",
+     "url": "https://www.cbsnews.com/amp/philadelphia/news/trump-elon-musk-larry-krasner-philadelphia"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musk-settles-suit-over-1-million-giveaway-to-2024-voters"
+    }
+   ]
+  },
+  {
+   "id": "murbgpac",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk-funded 'RBG PAC' tells voters Trump would not sign a national abortion ban",
+   "grade": "dt",
+   "date": "2024-10 to 2024-11",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "FEC filings showed Musk put about $20.5 million into RBG PAC, which invoked the late Justice Ruth Bader Ginsburg's name in late-campaign ads aimed at persuading voters that Trump would refuse to sign a federal abortion ban. Ginsburg's family had no role in it.",
+   "response": "None found from Musk on the specific ads.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elon-musk-277-million-trump-republican-candidates-donations/"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://spokesman.com/stories/2025/feb/01/elon-musk-donated-288-million-in-2024-election-fin"
+    }
+   ]
+  },
+  {
+   "id": "mudogeeo",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Trump's first-day order renames U.S. Digital Service as the U.S. DOGE Service",
+   "grade": "dt",
+   "date": "2025-01-20",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "An executive order signed Jan. 20, 2025, repurposed the U.S. Digital Service as the U.S. DOGE Service inside the Executive Office of the President and created a temporary organization set to end July 4, 2026. Its stated mission was narrow, modernizing federal technology and software, but DOGE teams were installed in agencies and drove grant and contract cancellations, layoffs and data-access demands.",
+   "response": "The White House said DOGE would root out waste, fraud and abuse; it later told courts Musk was an adviser who did not run DOGE.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/13/nx-s1-5293124/special-government-employee-trump-musk-doge"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2025/02/25/elon-musk-who-supposedly-is-running-doge-is-not-officially-in-charge-of-anything"
+    }
+   ]
+  },
+  {
+   "id": "musge",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk serves as an unpaid 'special government employee' with no public financial disclosure",
+   "grade": "g4",
+   "date": "2025-01 to 2025-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The White House said Musk was a senior adviser serving as a special government employee, a 1962 status that allows up to 130 days of work a year and does not require a public financial disclosure report. Ethics experts said this let the owner of companies holding billions in federal contracts direct cuts across agencies with lighter ethics scrutiny. In court filings the administration said Musk was not the DOGE administrator and had no formal authority.",
+   "response": "Press Secretary Karoline Leavitt said Musk complied with all applicable laws and would recuse himself from conflicts; Trump said Musk would not be involved where there was a conflict.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/13/nx-s1-5293124/special-government-employee-trump-musk-doge"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/white-house-says-elon-musk-serving-special-government-employee-rcna190520"
+    },
+    {
+     "name": "E&E News",
+     "url": "https://www.eenews.net/articles/what-musks-special-doge-employment-status-means/"
+    }
+   ]
+  },
+  {
+   "id": "muchuang",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Chuang: Musk's role in shuttering USAID likely violated the Appointments Clause",
+   "grade": "g2",
+   "date": "2025-03-18",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In Does 1-26 v. Musk, U.S. District Judge Theodore Chuang of Maryland found Musk likely exercised the power of an officer of the United States without Senate confirmation, violating the Appointments Clause, and that DOGE's dismantling of USAID likely usurped Congress's power over agencies it created. He barred further USAID closure actions without approval of a USAID official and ordered restored system access. It was the first ruling that Musk was likely acting unconstitutionally.",
+   "response": "The administration said Musk was only an adviser with no formal authority and appealed; the White House called the ruling judicial overreach.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-finds-doges-usaid-shutdown-likely-unconstitutional"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/doges-usaid-dismantling-likely-violates-the-constitution-judge-rules"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/03/18/elon-musks-doge-leadership-likely-violates-constitutions-appointments-clause-judge-says"
+    }
+   ]
+  },
+  {
+   "id": "mufourth",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Fourth Circuit stays the USAID ruling against Musk and DOGE",
+   "grade": "wn",
+   "date": "2025-03-28",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Fourth Circuit panel stayed Judge Chuang's injunction pending appeal on March 28, 2025. Judge A. Marvin Quattlebaum, joined by Judge Paul Niemeyer, wrote that 'unconventional does not necessarily equal unconstitutional,' and two of three judges found Musk was likely acting constitutionally. The appeal was later held in abeyance in June 2025.",
+   "response": "The plaintiffs said the panel ignored Musk's public statements of control over DOGE.",
+   "sources": [
+    {
+     "name": "Clearinghouse: Does 1-26 v. Musk",
+     "url": "https://clearinghouse.net/case/46119"
+    },
+    {
+     "name": "Techdirt",
+     "url": "https://www.techdirt.com/2025/03/31/an-unfortunate-update-doge-dodges-an-injunction/"
+    }
+   ]
+  },
+  {
+   "id": "muhollander",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Hollander blocks DOGE's broad access to Social Security records as a 'fishing expedition'",
+   "grade": "g2",
+   "date": "2025-03-20 to 2025-04-30",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In AFSCME v. Social Security Administration, U.S. District Judge Ellen Lipton Hollander of Maryland found DOGE's demand for unredacted SSA data, including Social Security numbers, earnings, bank and medical information, amounted to a 'fishing expedition' based on 'little more than suspicion' of fraud. She limited the team to anonymized data after training and background checks and ordered deletion of personal data already obtained. The full Fourth Circuit declined to lift her order, 9–6.",
+   "response": "The administration said DOGE needed the data to find fraud and improper payments and appealed to the Supreme Court.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-allows-doge-team-to-access-social-security-systems"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/06/06/supreme-court-doge-team-access-social-security-systems-data-musk/"
+    }
+   ]
+  },
+  {
+   "id": "muscotusssa",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Supreme Court lets DOGE into Social Security data while the case proceeds",
+   "grade": "wn",
+   "date": "2025-06-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On an emergency application, the Supreme Court stayed Judge Hollander's order on June 6, 2025, allowing the SSA DOGE team access to agency records while litigation continues. The unsigned order gave little reasoning; Justices Sotomayor, Kagan and Jackson dissented, Jackson warning of the privacy risk to millions of Americans.",
+   "response": "The White House called it a victory for common sense and for rooting out waste and fraud.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-allows-doge-team-to-access-social-security-systems"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/6/6/us-supreme-court-grants-doge-access-to-sensitive-social-security-data"
+    }
+   ]
+  },
+  {
+   "id": "mufoia",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Cooper: DOGE is likely an agency subject to the Freedom of Information Act",
+   "grade": "g2",
+   "date": "2025-03-10",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Ruling for Citizens for Responsibility and Ethics in Washington, U.S. District Judge Christopher Cooper found DOGE likely exercises substantial independent authority, making it an agency subject to FOIA rather than a presidential advisory body, and noted its 'unusual secrecy.' He ordered expedited processing of CREW's requests and preservation of records but did not order immediate production.",
+   "response": "A White House official said the judge misunderstood how DOGE works and predicted reversal.",
+   "sources": [
+    {
+     "name": "CREW",
+     "url": "https://www.citizensforethics.org/news/press-releases/judge-rules-doge-likely-subject-to-foia-must-give-crew-documents/"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2025/03/11/doge-isnt-exempt-from-foia-requests-judge-rules/"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/oversight/2025/03/judge-orders-doge-comply-foia-requests/403660/?oref=ge-next-story"
+    }
+   ]
+  },
+  {
+   "id": "muscotusfoia",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Supreme Court narrows discovery into DOGE in the FOIA case",
+   "grade": "wn",
+   "date": "2025-06-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The same day as the Social Security order, the Supreme Court granted the administration's request to limit court-ordered discovery into DOGE's structure and Musk's role in CREW's FOIA suit, telling the appeals court to narrow it in light of separation-of-powers concerns. The underlying question of whether DOGE is subject to FOIA was left for the lower courts.",
+   "response": "The administration argued discovery into the president's advisers intruded on executive privilege; Justices Sotomayor, Kagan and Jackson would have denied it.",
+   "sources": [
+    {
+     "name": "Yahoo/Washington Post",
+     "url": "https://www.yahoo.com/news/supreme-court-hands-doge-big-204726488.html"
+    }
+   ]
+  },
+  {
+   "id": "mureceipts",
+   "area": "trump2",
+   "level": "executive",
+   "title": "DOGE's 'wall of receipts' overstates savings; an $8 million contract listed as $8 billion",
+   "grade": "g6",
+   "date": "2025-02 to 2025-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DOGE's public savings website was found by multiple news outlets to double-, triple- and quadruple-count items, list contracts already ended, and inflate values; a contract DOGE listed at $8 billion was worth about $8 million. NPR's matching against federal contract data found verifiable savings of roughly $2.3 billion at a time DOGE claimed tens of billions, and Politico found at least 14 repeated items worth $325 million.",
+   "response": "Musk said DOGE would make mistakes and fix them quickly, and DOGE revised entries; supporters said total savings still ran into the billions.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/doge-wall-of-receipts-shows-errors-tallying-billions-in-savings"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/03/01/nx-s1-5313853/doge-savings-receipts-musk-trump"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/a-look-at-the-misleading-and-incorrect-claims-on-doges-wall-of-receipts"
+    }
+   ]
+  },
+  {
+   "id": "mugao",
+   "area": "trump2",
+   "level": "executive",
+   "title": "GAO audit: DOGE savings website overstated savings and lacked support",
+   "grade": "g6",
+   "date": "2026-08",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Government Accountability Office review of DOGE's 'wall of receipts' (GAO-26-108615), covering about $110 billion in claimed savings, found estimates for contracts, grants and leases that were incorrect or unsupported, and that the site did not disclose data-quality limits. For example, 108 of 264 leases listed as DOGE terminations were already being terminated before DOGE existed. GAO also noted DOGE had begun posting claims without identifying details that would allow checking.",
+   "response": "The U.S. DOGE Service did not provide comments on the report.",
+   "sources": [
+    {
+     "name": "GAO-26-108615",
+     "url": "https://www.gao.gov/products/GAO-26-108615"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/management/2026/08/doge-took-credit-savings-never-happened-watchdog-finds/415270/?oref=ge-next-story"
+    }
+   ]
+  },
+  {
+   "id": "mu150",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk: 150-year-olds and 'tens of millions' of dead people on Social Security rolls",
+   "grade": "g6",
+   "date": "2025-02",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In February 2025 Musk posted that Social Security records showed people aged 150 and older, and he and Trump suggested tens of millions of dead people were collecting benefits. Fact-checkers and SSA's own acting commissioner found the records he cited came from the Social Security number database, not the benefit rolls, and that missing birth dates produce default ages; as of December 2024 only about 89,000 people aged 99 or older received benefits. Improper payments are real (about $71.8 billion from 2015–2022) but are mostly overpayments to living people.",
+   "response": "Musk said the data showed fraud and that DOGE was cleaning up records; the White House said SSA would mark records of people over 120 as deceased.",
+   "sources": [
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/02/trump-musk-exaggerate-scale-of-improper-social-security-payments-to-the-dead/"
+    },
+    {
+     "name": "Boston College Center for Retirement Research",
+     "url": "https://crr.bc.edu/150-year-olds-arent-getting-social-security-heres-a-better-task-for-doge/"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/new-social-security-chief-contradicts-claims-millions-dead-people-are-getting-payouts/15933337/"
+    }
+   ]
+  },
+  {
+   "id": "musavings",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk promised up to $2 trillion in cuts; DOGE claimed under $200 billion, largely unverified",
+   "grade": "dt",
+   "date": "2024-10 to 2025-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "During the 2024 campaign Musk said DOGE could cut at least $2 trillion from the federal budget, later lowering the target to $1 trillion and then $150 billion. By June 2025 DOGE claimed about $180 billion in savings, a figure analysts could not reconcile with spending data; total federal outlays continued to rise in 2025.",
+   "response": "Musk said DOGE had saved taxpayers billions and blamed Congress for not codifying cuts; he called the target revisions realistic adjustments.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/6/6/has-doge-really-saved-the-us-government-180bn"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/03/13/doge-saved-federal-government-115-billion-experts-doubt-figures-elon-musk/"
+    },
+    {
+     "name": "AOL/Business Insider",
+     "url": "https://www.aol.com/news/elon-musk-doge-promised-2-201718416.html"
+    }
+   ]
+  },
+  {
+   "id": "mucontracts38b",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk companies got at least $38 billion in federal money as DOGE targeted the agencies that pay and regulate them",
+   "grade": "g4",
+   "date": "2025-02",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Washington Post analysis found Musk's companies received at least $38 billion in government contracts, loans, subsidies and tax credits over two decades, two-thirds of it promised in the prior five years, with 52 active contracts at seven agencies (including NASA, the Defense Department and GSA) worth another $11.8 billion. DOGE sought staff, budget or contract cuts at all seven agencies, while Musk's SpaceX remained NASA's and the Pentagon's key launch provider.",
+   "response": "The White House said Musk would comply with all ethics rules and recuse from conflicts; Musk said his companies won contracts on merit and cost.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/02/26/elon-musk-companies-billion-government-funding-tesla-spacex-doge/"
+    },
+    {
+     "name": "NZ Herald/Washington Post",
+     "url": "https://www.nzherald.co.nz/business/elon-musks-business-empire-is-built-on-us38-billion-in-government-funding/KN2MGEP65VA2XIIBBGE5UU7GKM"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2025/04/03/doge-pentagon-budget-spacex-government-contracts-musk/"
+    }
+   ]
+  },
+  {
+   "id": "muliability",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Senate Democrats: Musk companies faced $2.37 billion in federal liability as DOGE cut their regulators",
+   "grade": "g5",
+   "date": "2025-04",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A staff report by Democrats on the Senate Permanent Subcommittee on Investigations identified 65 actual or potential actions by 11 agencies against Musk's companies, with at least $2.37 billion in potential penalties when Trump took office, $1.89 billion of it involving Tesla. Agencies named include the FAA (SpaceX launches), NHTSA (Tesla Autopilot and recalls), the SEC and the NLRB, several of which faced DOGE-driven staff cuts. The report is a minority document without subpoena power or a formal finding.",
+   "response": "Musk and the White House rejected conflict claims; Republicans called the report a partisan attack.",
+   "sources": [
+    {
+     "name": "HSGAC/PSI minority report",
+     "url": "https://www.hsgac.senate.gov/wp-content/uploads/DOGE_REPORT_FINAL_7_ExecSummary-1.pdf"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2025/04/28/musk_doge_help_companies/"
+    }
+   ]
+  },
+  {
+   "id": "muwarren130",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Warren report: 130 days of Musk conflicts of interest",
+   "grade": "g5",
+   "date": "2025-06-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Sen. Elizabeth Warren's office released a report cataloging more than 100 instances in which it said Musk used his DOGE role to benefit Tesla, SpaceX, xAI and his other firms, including cuts at agencies investigating them and government business for Starlink. It is a partisan minority report with no formal finding.",
+   "response": "Musk dismissed Warren's criticism; the White House said he followed all conflict rules.",
+   "sources": [
+    {
+     "name": "Warren report (PDF)",
+     "url": "https://www.warren.senate.gov/imo/media/doc/130_days_of_elon_musk_report.pdf"
+    },
+    {
+     "name": "Yahoo/Fortune",
+     "url": "https://www.yahoo.com/news/elon-musk-abused-doge-gig-142605180.html"
+    }
+   ]
+  },
+  {
+   "id": "munlrb",
+   "area": "trump2",
+   "level": "executive",
+   "title": "NLRB whistleblower: DOGE accounts pulled 10+ gigabytes of case data from the agency suing SpaceX",
+   "grade": "g5",
+   "date": "2025-03 to 2025-04",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "NLRB IT staffer Daniel Berulis said in a sworn disclosure to Congress that DOGE staff received sweeping system access, logging was disabled, and more than 10 gigabytes of case data left the network, followed minutes later by blocked login attempts from a Russian IP address. The NLRB had pending cases against SpaceX, which was arguing the board's structure is unconstitutional. No finding of misuse has been made public.",
+   "response": "The NLRB told NPR it did not authorize DOGE access; the White House later indicated DOGE had accessed NLRB data and denied wrongdoing.",
+   "sources": [
+    {
+     "name": "NPR via MPR News",
+     "url": "https://www.mprnews.org/story/2025/04/15/npr-doge-nlrb-elon-musk-spacex-security"
+    },
+    {
+     "name": "NPR takeaways",
+     "url": "https://www.npr.org/2025/04/15/nx-s1-5355895/doge-musk-nlrb-takeaways-security"
+    }
+   ]
+  },
+  {
+   "id": "muwisconsin",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk spends over $20 million on Wisconsin Supreme Court race; his candidate loses",
+   "grade": "dt",
+   "date": "2025-04-01",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "While serving as a special government employee, Musk and his groups spent more than $21 million (some estimates over $25 million) backing conservative Brad Schimel for the Wisconsin Supreme Court, including $1 million checks handed to voters at a rally. Liberal Susan Crawford won by about 10 points, preserving the court's liberal majority.",
+   "response": "Musk framed the race as crucial to control of the U.S. House through redistricting; after the loss he said he expected to spend much less on politics.",
+   "sources": [
+    {
+     "name": "WHYY/NPR",
+     "url": "https://whyy.org/articles/elon-musk-leaving-washington-dc-doge-trump/"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/world/us/2025/04/03/elon-musk-denies-his-role-in-trump-administration-is-coming-to-premature-end"
+    }
+   ]
+  },
+  {
+   "id": "mudepart",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk leaves government after his special-employee term runs out and he criticizes Trump's budget bill",
+   "grade": "dt",
+   "date": "2025-05-28 to 2025-05-30",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Musk announced on X on May 28, 2025, that his time as a special government employee was ending, a day after criticizing the 'One Big Beautiful Bill' for undermining DOGE's work. Trump hosted him for a send-off in the Oval Office on May 30. His exit came amid falling Tesla sales and protests at Tesla showrooms.",
+   "response": "Musk said DOGE would 'only grow stronger over time' and become a way of life in government; Trump said Musk was 'not really leaving.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/05/30/nx-s1-5415641/musk-leaves-doge-what-comes-next"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/elon-musk-leaving-trump-administration-after-efforts-to-slash-federal-budget-through-doge"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/elon-musk-leaves-trump-white-house-rcna209636"
+    }
+   ]
+  },
+  {
+   "id": "mubbb",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk calls Trump's budget bill a 'disgusting abomination'",
+   "grade": "dt",
+   "date": "2025-06-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After leaving government, Musk attacked the One Big Beautiful Bill Act on June 3, 2025, as a 'disgusting abomination' that would add trillions to the national debt and urged voters to pressure Congress to kill it. The bill also ended electric-vehicle tax credits that benefited Tesla. Trump signed it on July 4, 2025.",
+   "response": "Trump said Musk was upset about losing the EV mandate; Musk said his objection was the deficit.",
+   "sources": [
+    {
+     "name": "Yahoo/Reuters factbox",
+     "url": "https://www.yahoo.com/news/factbox-disgusting-abomination-crazy-trump-201521259.html"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/05/elon-musk-america-party-trump-feud-debt-tax-cuts-big-beautiful-bill/"
+    }
+   ]
+  },
+  {
+   "id": "mufeud",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump threatens to cancel Musk's federal contracts; Musk threatens to pull SpaceX's Dragon",
+   "grade": "g4",
+   "date": "2025-06-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "As their feud escalated on June 5, 2025, Trump wrote that 'the easiest way to save money in our Budget' was to terminate Musk's government subsidies and contracts. Musk replied that SpaceX would begin decommissioning its Dragon spacecraft, NASA's only U.S. vehicle for carrying astronauts to the International Space Station, then reversed hours later. Tesla shares fell about 14% that day. No contracts were cancelled.",
+   "response": "Musk later said some of his posts 'went too far'; Trump said he was 'very disappointed' in Musk.",
+   "sources": [
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/elon-musks-says-spacex-could-begin-decommissioning-its-dragon-spacecraft-after-trump-threat-to-cancel-contracts"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/6/5/tesla-shares-slide-as-ceo-musk-and-president-trump-have-a-public-face-off"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/the-trump-musk-fight-could-have-huge-consequences-for-u-s-space-programs/"
+    }
+   ]
+  },
+  {
+   "id": "muepstein",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk posts that Trump 'is in the Epstein files' and that is why they were not released",
+   "grade": "g5",
+   "date": "2025-06-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "During the June 2025 feud, Musk posted without evidence that Trump was in the Epstein files and that this was 'the real reason they have not been made public.' He later deleted the post. Subsequent document releases showed Trump's name in Epstein-related records, but presence in the files is not evidence of wrongdoing and no finding against Trump resulted.",
+   "response": "The White House called it 'an unfortunate episode' from Musk, who was unhappy with the bill; Trump said he had 'nothing to do with' Epstein's crimes.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/texas/news/trump-german-chancellor-merz-meeting-white-house-today-2025-06-05"
+    },
+    {
+     "name": "Yahoo feud timeline",
+     "url": "https://www.yahoo.com/news/trump-musk-feud-timeline-epstein-084454853.html"
+    }
+   ]
+  },
+  {
+   "id": "muamparty",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk announces the 'America Party,' then backs away",
+   "grade": "dt",
+   "date": "2025-07-05 to 2025-09",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On July 5, 2025, after the budget bill became law, Musk declared 'Today, the America Party is formed,' promising to target a few House and Senate seats. Within three months reports said he had quietly set the plan aside and was focusing on his companies.",
+   "response": "Trump called the idea 'ridiculous' and said Musk had gone 'completely off the rails'; Musk said the two-party system was a 'uniparty' that bankrupts the country.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/06/g-s1-76292/musk-political-party-america"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/05/elon-musk-america-party-trump-feud-debt-tax-cuts-big-beautiful-bill/"
+    },
+    {
+     "name": "KOMO/Sinclair",
+     "url": "https://komonews.com/news/nation-world/elon-musk-backs-away-third-party-plans-after-rift-trump-tesla-space-x-president-jd-vance-make-america-great-again-national-guard-midterms"
+    }
+   ]
+  },
+  {
+   "id": "mudisband",
+   "area": "trump2",
+   "level": "executive",
+   "title": "DOGE 'doesn't exist' eight months before its charter ends",
+   "grade": "dt",
+   "date": "2025-11-23",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "OPM Director Scott Kupor told Reuters in November 2025 that DOGE no longer existed as a centralized entity, with its functions absorbed by OPM and other agencies, eight months before its July 2026 expiration. Many former DOGE staff took regular federal posts; the government-wide hiring freeze was also ended.",
+   "response": "The White House said DOGE's mission continued inside agencies; critics noted more than 100 former DOGE staff remained embedded in government.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/7336327/doge-disbanded-elon-musk/"
+    },
+    {
+     "name": "The Daily Record/Reuters",
+     "url": "https://thedailyrecord.com/2025/11/24/trump-doge-disbanded-federal-agencies/"
+    }
+   ]
+  },
+  {
+   "id": "mutesla878",
+   "area": "trump2",
+   "level": "business",
+   "title": "Tesla shareholders approve a Musk pay plan worth up to $878 billion after reincorporating in Texas",
+   "grade": "dt",
+   "date": "2025-11",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the Delaware Chancery ruling, Tesla moved its incorporation to Texas, citing the court's interference with shareholder votes on Musk's pay. In November 2025 shareholders approved a new performance award that could be worth about $878 billion if market-value and operating targets are met, the largest pay package in corporate history.",
+   "response": "Tesla's board said the package was needed to retain Musk; proxy advisers ISS and Glass Lewis had recommended against it.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/rcna250165"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "musec2018",
+   "to": "musectwitter",
+   "type": "t",
+   "why": "Both SEC cases concern Musk's market-moving disclosures about companies he was buying or taking private."
+  },
+  {
+   "from": "musectwitter",
+   "to": "sun",
+   "type": "t",
+   "why": "The SEC kept pursuing Musk under Trump while dropping its case against Trump business partner Justin Sun, a contrast in enforcement."
+  },
+  {
+   "from": "mutornetta",
+   "to": "mutesla878",
+   "type": "s",
+   "why": "After the Chancery ruling voided his pay, Tesla reincorporated in Texas and approved an even larger package."
+  },
+  {
+   "from": "muamericapac",
+   "to": "mumillion",
+   "type": "s",
+   "why": "America PAC, funded by Musk, ran the $1 million petition giveaway."
+  },
+  {
+   "from": "muamericapac",
+   "to": "murbgpac",
+   "type": "t",
+   "why": "Both were Musk-funded 2024 super PAC efforts for Trump."
+  },
+  {
+   "from": "muamericapac",
+   "to": "fsuperpac24",
+   "type": "t",
+   "why": "America PAC was among the largest super PACs of 2024."
+  },
+  {
+   "from": "muamericapac",
+   "to": "fmagainc",
+   "type": "t",
+   "why": "America PAC and MAGA Inc. were the two main pro-Trump super PACs of 2024."
+  },
+  {
+   "from": "muamericapac",
+   "to": "mudogeeo",
+   "type": "a",
+   "why": "Critics argue Musk's $290 million in support preceded his appointment to run DOGE; no quid pro quo has been found."
+  },
+  {
+   "from": "muamericapac",
+   "to": "muwisconsin",
+   "type": "s",
+   "why": "After the 2024 cycle Musk used the same America PAC tactics, including $1 million checks, in Wisconsin."
+  },
+  {
+   "from": "mudogeeo",
+   "to": "musge",
+   "type": "s",
+   "why": "The DOGE order set up the structure in which Musk served as a special government employee."
+  },
+  {
+   "from": "mudogeeo",
+   "to": "usaid",
+   "type": "s",
+   "why": "DOGE teams led the dismantling of USAID."
+  },
+  {
+   "from": "musge",
+   "to": "muchuang",
+   "type": "s",
+   "why": "Musk's unconfirmed role was the basis of the Appointments Clause ruling."
+  },
+  {
+   "from": "musge",
+   "to": "pcanning",
+   "type": "t",
+   "why": "Like Noel Canning, the DOGE cases test constitutional limits on how officials gain authority without Senate confirmation."
+  },
+  {
+   "from": "muchuang",
+   "to": "usaid",
+   "type": "s",
+   "why": "Chuang's ruling addressed DOGE's role in closing USAID."
+  },
+  {
+   "from": "muchuang",
+   "to": "mufourth",
+   "type": "s",
+   "why": "The Fourth Circuit stayed Chuang's injunction."
+  },
+  {
+   "from": "muchuang",
+   "to": "kapprops",
+   "type": "s",
+   "why": "Chuang held that closing an agency Congress created likely usurped Congress's spending and legislative powers."
+  },
+  {
+   "from": "muhollander",
+   "to": "muscotusssa",
+   "type": "s",
+   "why": "The Supreme Court stayed Hollander's Social Security data order."
+  },
+  {
+   "from": "muhollander",
+   "to": "nsocsec",
+   "type": "t",
+   "why": "The data at issue are records built under the Social Security Act of 1935."
+  },
+  {
+   "from": "mu150",
+   "to": "muhollander",
+   "type": "t",
+   "why": "DOGE's claims of massive Social Security fraud were the stated reason for demanding SSA data the court found unjustified."
+  },
+  {
+   "from": "mufoia",
+   "to": "muscotusfoia",
+   "type": "s",
+   "why": "The Supreme Court narrowed discovery in CREW's FOIA case against DOGE."
+  },
+  {
+   "from": "mureceipts",
+   "to": "mugao",
+   "type": "s",
+   "why": "GAO's audit confirmed the overstatements reporters first found on the DOGE website."
+  },
+  {
+   "from": "mureceipts",
+   "to": "musavings",
+   "type": "t",
+   "why": "Both document the gap between DOGE's savings claims and verifiable figures."
+  },
+  {
+   "from": "musavings",
+   "to": "impound",
+   "type": "t",
+   "why": "DOGE cancellations of appropriated grants and contracts overlap with the administration's withholding of money Congress approved."
+  },
+  {
+   "from": "mucontracts38b",
+   "to": "musge",
+   "type": "a",
+   "why": "Critics argue Musk's SGE role let a major federal contractor direct cuts at agencies that pay his companies."
+  },
+  {
+   "from": "mucontracts38b",
+   "to": "mufeud",
+   "type": "s",
+   "why": "Trump's threat to cancel Musk's contracts rested on the federal money documented in the Post analysis."
+  },
+  {
+   "from": "muliability",
+   "to": "munlrb",
+   "type": "t",
+   "why": "The NLRB data episode is one of the regulator conflicts the Senate report cites."
+  },
+  {
+   "from": "muliability",
+   "to": "igs",
+   "type": "t",
+   "why": "The firing of inspectors general removed internal watchdogs at agencies with open matters involving Musk's companies."
+  },
+  {
+   "from": "muliability",
+   "to": "muwarren130",
+   "type": "t",
+   "why": "Both Democratic reports catalog alleged Musk conflicts during his DOGE tenure."
+  },
+  {
+   "from": "muliability",
+   "to": "rifs",
+   "type": "t",
+   "why": "DOGE-driven staff cuts at regulators are part of the broader federal layoff record."
+  },
+  {
+   "from": "mudepart",
+   "to": "mubbb",
+   "type": "s",
+   "why": "Musk's criticism of the budget bill came as he left government and preceded the feud."
+  },
+  {
+   "from": "mubbb",
+   "to": "mufeud",
+   "type": "s",
+   "why": "Musk's attack on the bill escalated into the June 5 public feud."
+  },
+  {
+   "from": "mufeud",
+   "to": "muepstein",
+   "type": "s",
+   "why": "The Epstein post came during the same June 5 exchange."
+  },
+  {
+   "from": "muepstein",
+   "to": "epsteinT",
+   "type": "t",
+   "why": "Musk's claim fed the political dispute over Trump's ties to Epstein."
+  },
+  {
+   "from": "muepstein",
+   "to": "epsteinDOJ",
+   "type": "t",
+   "why": "Musk's post intensified pressure on DOJ's handling of the Epstein files."
+  },
+  {
+   "from": "mubbb",
+   "to": "muamparty",
+   "type": "s",
+   "why": "Musk announced the America Party the day after the bill became law."
+  },
+  {
+   "from": "mudepart",
+   "to": "mudisband",
+   "type": "s",
+   "why": "DOGE dissolved as a central body within six months of Musk's exit."
+  },
+  {
+   "from": "mudogeeo",
+   "to": "mudisband",
+   "type": "s",
+   "why": "DOGE ended before the July 2026 expiration set in the founding order."
+  },
+  {
+   "from": "musge",
+   "to": "wigact",
+   "type": "t",
+   "why": "With inspectors general removed and Musk's disclosures not public, oversight of DOGE fell largely to courts and FOIA."
+  }
+ ]
+}

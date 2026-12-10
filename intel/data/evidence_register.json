@@ -27915,6 +27915,562 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
+  },
+  {
+   "id": "s3easley",
+   "area": "recent",
+   "level": "state",
+   "state": "NC",
+   "title": "Ex-Gov. Mike Easley (D) enters Alford plea to campaign-finance felony; federal probe dropped",
+   "grade": "g1",
+   "date": "2009–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After a joint state-federal investigation into flights, a discounted coastal lot and his wife's university job, former North Carolina Gov. Mike Easley entered an Alford plea in November 2010 to one felony count of filing a false campaign report over an unreported helicopter flight. He paid a $1,000 fine with no prison or probation. As part of the deal, U.S. Attorney George Holding ended the federal investigation into Easley's affairs.",
+   "response": "Easley maintained his innocence through the Alford plea; his law license was suspended and later reinstated by the State Bar.",
+   "sources": [
+    {
+     "name": "WFAE",
+     "url": "https://www.wfae.org/local-news/2010-11-23/easley-gets-1-000-fine-in-plea-deal"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2010/11/24/Former-NC-gov-in-felony-conviction/21341290621572/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3jimblack",
+   "area": "recent",
+   "level": "state",
+   "state": "NC",
+   "title": "N.C. House Speaker Jim Black (D) pleads guilty to federal gratuity charge over chiropractors' cash",
+   "grade": "g1",
+   "date": "2006–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Former North Carolina House Speaker Jim Black pleaded guilty in federal court in February 2007 to accepting an illegal gratuity, admitting he took more than $25,000 in cash from chiropractors while backing legislation they favored. U.S. District Judge Terrence Boyle sentenced him to 63 months in prison and a $50,000 fine. Black also pleaded guilty to state obstruction (fined $1 million) and to bribery for paying Rep. Michael Decker to switch parties and keep Black in the speakership.",
+   "response": "Black apologized at sentencing; his lawyers later sought a commutation.",
+   "sources": [
+    {
+     "name": "U.S. Attorney EDNC (archive)",
+     "url": "https://justice.gov/archive/usao/nce/press/2007/2007-Jul-11_3.html"
+    },
+    {
+     "name": "WRAL",
+     "url": "https://www.wral.com/news/local/politics/story/1652349/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3lindberg",
+   "area": "trump1",
+   "level": "state",
+   "state": "NC",
+   "title": "Donor Greg Lindberg convicted of trying to bribe N.C. Insurance Commissioner Mike Causey (R)",
+   "grade": "g1",
+   "date": "2018–2024",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Insurance magnate Greg Lindberg, one of North Carolina's largest political donors, offered up to $2 million in campaign support to Commissioner Mike Causey in exchange for removing a deputy who oversaw his companies. Causey reported it to the FBI and wore a wire; Lindberg and consultant John Gray were indicted in 2019 and convicted in 2020. The Fourth Circuit vacated the convictions in 2022 over jury instructions on 'official act' after McDonnell, but a Charlotte jury convicted both again in May 2024. Lindberg separately pleaded guilty to fraud and money laundering involving insurers' funds and in 2025 hired Trump-linked lobbyists to seek a pardon, which Causey opposed in a December 2025 letter.",
+   "response": "Lindberg's lawyers argued he was set up by Causey and that donations were legal; Causey urged Trump not to pardon him.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/chairman-multinational-investment-company-and-company-consultant-convicted-bribery-scheme"
+    },
+    {
+     "name": "Justia (4th Cir. 2022)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/20-4470/20-4470-2022-06-29.html"
+    },
+    {
+     "name": "NC Newsline",
+     "url": "https://ncnewsline.com/2025/12/24/nc-insurance-commissioner-urges-trump-not-to-pardon-convicted-felon-greg-lindberg/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s3hayes",
+   "area": "trump1",
+   "level": "state",
+   "state": "NC",
+   "title": "N.C. GOP chair Robin Hayes pleads guilty to lying to FBI in Lindberg case; Trump pardons him",
+   "grade": "g1",
+   "date": "2019–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Former U.S. Rep. Robin Hayes, then chairman of the North Carolina Republican Party, was recorded agreeing to funnel part of Lindberg's money to Commissioner Causey through the party. He pleaded guilty in 2019 to lying to the FBI and received one year's probation and a $9,000 fine. Trump pardoned him on January 20, 2021, his last day in office; the White House said Sen. Thom Tillis and other members of the state delegation strongly supported it.",
+   "response": "Hayes cooperated with prosecutors; the White House cited his record of public service and delegation support.",
+   "sources": [
+    {
+     "name": "WFAE",
+     "url": "https://www.wfae.org/politics/2021-01-20/trump-pardons-former-nc-gop-party-chair-robin-hayes-along-with-monroe-businessman-carl-andrew-boggs"
+    },
+    {
+     "name": "InsuranceNewsNet",
+     "url": "https://insurancenewsnet.com/innarticle/trump-pardons-ex-gop-leader-at-center-of-greg-lindberg-bribe-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s3cannon",
+   "area": "recent",
+   "level": "state",
+   "state": "NC",
+   "title": "Charlotte Mayor Patrick Cannon (D) takes FBI sting bribes, pleads guilty",
+   "grade": "g1",
+   "date": "2010–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Charlotte Mayor Patrick Cannon was arrested in March 2014, months into his term, after accepting more than $50,000 in cash, airline tickets and use of a luxury apartment from undercover FBI agents posing as developers, including $20,000 in the mayor's office. He resigned, pleaded guilty in June 2014 to honest-services wire fraud, and was sentenced to 44 months in federal prison plus restitution and a $10,000 fine.",
+   "response": "Cannon apologized and said he had let down the city.",
+   "sources": [
+    {
+     "name": "U.S. Attorney WDNC",
+     "url": "https://justice.gov/usao-wdnc/pr/former-charlotte-mayor-patrick-d-cannon-sentenced-44-months-prison"
+    },
+    {
+     "name": "WFAE",
+     "url": "https://www.wfae.org/politics/2014-10-14/patrick-cannon-sentenced-to-44-months-in-federal-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3phipps",
+   "area": "recent",
+   "level": "state",
+   "state": "NC",
+   "title": "N.C. Agriculture Commissioner Meg Scott Phipps (D) pleads guilty to federal extortion over state-fair contracts",
+   "grade": "g1",
+   "date": "2001–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Meg Scott Phipps, elected North Carolina Agriculture Commissioner in 2000, resigned in 2003 and pleaded guilty in federal court to two counts of extortion, two counts of mail fraud and conspiracy for taking campaign money from carnival vendors seeking state-fair midway contracts. She was sentenced to 48 months in prison and a $25,000 fine. A Wake County jury separately convicted her of perjury and obstruction, with a concurrent state sentence.",
+   "response": "Phipps apologized and accepted responsibility at her federal plea.",
+   "sources": [
+    {
+     "name": "WRAL",
+     "url": "https://www.wral.com/news/local/story/109254/"
+    },
+    {
+     "name": "WRAL",
+     "url": "https://www.wral.com/story/news/local/politics/story/1268435/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3holden",
+   "area": "civilwar",
+   "level": "state",
+   "state": "NC",
+   "title": "Gov. William Woods Holden (R) impeached and removed after using militia against the Klan",
+   "grade": "im",
+   "date": "1870–1871",
+   "year": 1871,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Reconstruction Gov. William W. Holden used the Shoffner Act to declare Alamance and Caswell counties in insurrection in 1870 and sent militia under Col. George Kirk, arresting about 102 suspected Klansmen after the murders of Wyatt Outlaw and Sen. John Stephens. After Democrats won the 1870 legislature, the House impeached him on eight articles and the state Senate convicted and removed him on March 22, 1871, the first U.S. governor removed by impeachment. The Klan violence he fought was a central example cited as Congress passed the federal Ku Klux Klan Act in April 1871.",
+   "response": "Holden called the charges partisan; in 2011 the N.C. Senate voted to pardon him posthumously.",
+   "sources": [
+    {
+     "name": "NCpedia",
+     "url": "https://ncpedia.org/node/356"
+    },
+    {
+     "name": "NCpedia: Kirk-Holden War",
+     "url": "https://www.ncpedia.org/node/7960"
+    },
+    {
+     "name": "N.C. DNCR",
+     "url": "https://www.dncr.nc.gov/blog/2016/01/30/gov-holdens-impeachment-trial-began"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "s3campbell",
+   "area": "recent",
+   "level": "state",
+   "state": "GA",
+   "title": "Ex-Atlanta Mayor Bill Campbell (D) acquitted of racketeering, convicted of federal tax evasion",
+   "grade": "g1",
+   "date": "1994–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "A federal corruption probe of Atlanta City Hall in the 1990s led to about a dozen convictions of city officials and contractors and a 2004 RICO indictment of former Mayor Bill Campbell. In March 2006 a federal jury acquitted him of racketeering and bribery but convicted him of evading taxes on 1997–1999 income. Judge Richard Story sentenced him to 30 months, stating at sentencing that he believed Campbell had taken bribes and obstructed justice despite the acquittal.",
+   "response": "Campbell called the sentence 'an abomination' and the probe racially motivated, and said he would appeal.",
+   "sources": [
+    {
+     "name": "U.S. Attorney NDGA (archive)",
+     "url": "https://www.justice.gov/archive/usao/gan/press/2006/06-13-06.pdf"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna13306392"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/06/former-atlanta-mayor-sentenced-to-over/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3bickers",
+   "area": "biden",
+   "level": "state",
+   "state": "GA",
+   "title": "Atlanta City Hall pay-to-play: Mayor Kasim Reed (D) aide Mitzi Bickers convicted of bribery",
+   "grade": "g1",
+   "date": "2010–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal investigation of Atlanta contracting under Mayor Kasim Reed produced guilty pleas from contractors and city officials beginning in 2017. Mitzi Bickers, a Reed campaign operative later named city director of human services, was convicted in March 2022 of taking millions in bribes to steer city contracts and sentenced to 14 years (later cut to 12 after four wire-fraud counts were vacated) and over $2 million in restitution. Reed was never charged. In 2026 Trump denied her clemency request.",
+   "response": "Reed denied wrongdoing; Bickers maintained her innocence and appealed.",
+   "sources": [
+    {
+     "name": "U.S. Attorney NDGA",
+     "url": "https://www.justice.gov/usao-ndga/pr/former-city-atlanta-employee-mitzi-bickers-sentenced-14-years-federal-prison"
+    },
+    {
+     "name": "AJC",
+     "url": "https://www.ajc.com/news/2025/06/mitzi-bickers-prison-sentence-reduced-in-atlanta-bribery-scandal"
+    },
+    {
+     "name": "AJC",
+     "url": "https://www.ajc.com/news/2026/07/trump-denies-mitzi-bickers-clemency-bid-in-atlanta-bribery-case/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s3oxendine",
+   "area": "biden",
+   "level": "state",
+   "state": "GA",
+   "title": "Ex-Georgia Insurance Commissioner John Oxendine (R) pleads guilty to federal health-care fraud",
+   "grade": "g1",
+   "date": "2017–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "John Oxendine, Georgia's elected insurance commissioner from 1995 to 2011, pleaded guilty in March 2024 to conspiracy to commit health-care fraud for a kickback scheme with a Texas laboratory that billed insurers more than $3 million for unnecessary tests ordered by an ENT practice. He was sentenced in July 2024 to 3.5 years in federal prison, $760,175 in restitution and a $25,000 fine. Prosecutors said he coached the physician to lie to federal agents.",
+   "response": "Oxendine initially denied involvement to the AJC; at sentencing his lawyers cited his public service and supporters' letters.",
+   "sources": [
+    {
+     "name": "U.S. Attorney NDGA",
+     "url": "https://www.justice.gov/usao-ndga/pr/former-georgia-insurance-commissioner-sentenced-prison"
+    },
+    {
+     "name": "HHS-OIG",
+     "url": "https://oig.hhs.gov/fraud/enforcement/former-georgia-insurance-commissioner-sentenced-to-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s3hamilton",
+   "area": "recent",
+   "level": "state",
+   "state": "VA",
+   "title": "Virginia Del. Phil Hamilton (R) convicted of federal bribery for ODU job tied to $500,000 earmark",
+   "grade": "g1",
+   "date": "2007–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Delegate Phil Hamilton of Newport News secured $500,000 in state funding for an Old Dominion University teacher-training center in exchange for a paid job running it. A federal jury in Richmond convicted him in May 2011 of federal-program bribery and extortion under color of official right, and he was sentenced to 114 months. Prosecutors said he was the first elected Virginia legislator convicted of public corruption. The Fourth Circuit upheld the convictions; after McDonnell v. United States (2016) he sought new relief.",
+   "response": "Hamilton maintained the job and the funding were unrelated.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/former-member-virginia-house-delegates-convicted-bribery-and-extortion"
+    },
+    {
+     "name": "U.S. Attorney EDVA (archive)",
+     "url": "https://www.justice.gov/archive/usao/vae/news/2011/08/20110812hamiltonnr.html"
+    },
+    {
+     "name": "Virginia Lawyers Weekly",
+     "url": "https://valawyersweekly.com/2016/08/17/hamilton-seeks-relief-after-mcdonnell-ruling/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s3kelsey",
+   "area": "trump2",
+   "level": "state",
+   "state": "TN",
+   "title": "Tennessee Sen. Brian Kelsey (R) pleads guilty in campaign-finance scheme; Trump pardons him two weeks into sentence",
+   "grade": "g1",
+   "date": "2016–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "State Sen. Brian Kelsey pleaded guilty in November 2022 to federal charges of illegally moving money from his state Senate campaign account, through a Nashville club and a national group, into his failed 2016 congressional race and filing false reports. A judge refused to let him withdraw the plea and sentenced him to 21 months. He reported to prison in February 2025 and Trump pardoned him in March 2025 without a public explanation.",
+   "response": "Kelsey called himself innocent and said 'God used Donald Trump to save me'; the Campaign Legal Center, which filed the original complaint, called the pardon contempt for accountability.",
+   "sources": [
+    {
+     "name": "Fortune/AP",
+     "url": "https://fortune.com/2025/03/12/brian-kelsey-trump-pardon-tennessee-campaign-finance-plea/"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/trump-pardons-erased-prosecutions-second-term"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "s3robinsmith",
+   "area": "trump2",
+   "level": "state",
+   "state": "TN",
+   "title": "Tennessee Rep. Robin Smith (R) pleads guilty in Casada mailer kickback scheme; spared prison after Trump pardons others",
+   "grade": "g1",
+   "date": "2019–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Rep. Robin Smith pleaded guilty in 2022 to federal honest-services wire fraud and cooperated against former Speaker Glen Casada and aide Cade Cothren over Phoenix Solutions, a sham vendor that took state-funded constituent-mail business. After Casada and Cothren were convicted in 2025 and then pardoned by Trump, a federal judge spared Smith prison time.",
+   "response": "Smith apologized and testified for the government.",
+   "sources": [
+    {
+     "name": "Yahoo News/Tennessee Lookout",
+     "url": "https://www.yahoo.com/news/articles/judge-spares-tennessee-lawmaker-prison-205402405.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "s3bevinpardons",
+   "area": "trump1",
+   "level": "state",
+   "state": "KY",
+   "title": "Gov. Matt Bevin (R) issues hundreds of last-month pardons, including donor-linked killer; FBI probe",
+   "grade": "g5",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After losing re-election in 2019, Kentucky Gov. Matt Bevin issued several hundred pardons and commutations, including a pardon for Patrick Baker, convicted in state court in a 2014 home-invasion killing, whose family had held a 2018 fundraiser raising $21,500 to retire Bevin's campaign debt. Federal prosecutors disclosed in 2020 that the FBI was investigating whether the pardon was granted for money. No charges against Bevin have been reported.",
+   "response": "Bevin denied that donations played any role and said he believed Baker's case was flawed.",
+   "sources": [
+    {
+     "name": "AJC/AP",
+     "url": "https://www.ajc.com/news/nation-world/feds-arrest-convicted-killer-pardoned-by-former-republican-gov-matt-bevin/XON6ACEVM5DEHGLS4JYGM5HOQM"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/rcna12693"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s3baker",
+   "area": "biden",
+   "level": "state",
+   "state": "KY",
+   "title": "Bevin-pardoned Patrick Baker convicted in federal court of the same killing",
+   "grade": "g1",
+   "date": "2020–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Because a governor's pardon covers only state offenses, federal prosecutors charged Patrick Baker in 2020 with murder during a drug-trafficking robbery for the same 2014 slaying. A federal jury in London, Kentucky, convicted him in August 2021 and Judge Claria Horn Boom sentenced him to 42 years, with credit for state time. The Sixth Circuit rejected a double-jeopardy challenge, while noting it was 'troubled by the timing' of the prosecution after the pardon.",
+   "response": "Baker argued the federal case was retaliation for the pardon.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/rcna12693"
+    },
+    {
+     "name": "WJLA",
+     "url": "https://wjla.com/news/nation-world/murderer-pardoned-by-kentucky-governor-convicted-of-same-crime-in-federal-court"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s3maddox",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Tallahassee Commissioner Scott Maddox (D) pleads guilty in FBI City Hall bribery probe",
+   "grade": "g1",
+   "date": "2015–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Scott Maddox, a former Tallahassee mayor, city commissioner and Florida Democratic Party chair, and aide Paige Carter-Smith pleaded guilty in 2019 to federal bribery-related charges for payoffs from city vendors and undercover FBI agents, in a probe that began in 2015 and also reached Mayor Andrew Gillum's circle. Maddox was sentenced in 2021 to five years in federal prison and Carter-Smith to two years.",
+   "response": "Maddox cooperated and testified against developer J.T. Burnette.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/former-tallahassee-city-commissioner-and-business-partner-sentenced-years-long-bribery-scheme"
+    },
+    {
+     "name": "WFSU",
+     "url": "https://news.wfsu.org/wfsu-local-news/2021-09-09/maddox-sentenced-to-five-years-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s3burnette",
+   "area": "biden",
+   "level": "state",
+   "state": "FL",
+   "title": "Tallahassee developer J.T. Burnette convicted of bribing city officials",
+   "grade": "g1",
+   "date": "2015–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Developer and hotelier John Thomas 'J.T.' Burnette was convicted at trial in 2021 of federal charges including extortion conspiracy and honest-services fraud for paying Commissioner Scott Maddox to influence city decisions, after courting undercover FBI agents posing as developers. He was sentenced to 36 months and a $1.25 million fine.",
+   "response": "Burnette's lawyers argued he was entrapped and that payments were lawful consulting.",
+   "sources": [
+    {
+     "name": "U.S. Attorney NDFL",
+     "url": "https://www.justice.gov/usao-ndfl/pr/john-thomas-burnette-sentenced-36-months-federal-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s3hopefl",
+   "area": "trump2",
+   "level": "state",
+   "state": "FL",
+   "title": "Hope Florida: grand jury finds DeSantis (R) administration misappropriated $10M from Medicaid settlement; no charges",
+   "grade": "g4",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In a $67 million 2024 settlement with Medicaid contractor Centene over overbilling, $10 million was directed to the Hope Florida Foundation, linked to First Lady Casey DeSantis, which granted it to two 501(c)(4) groups that funded the 2024 campaign against the marijuana amendment. A Tallahassee grand jury reported in August 2026 that the money was misappropriated to circumvent state appropriation laws but recommended no charges, citing insufficient evidence of who decided. The state also confirmed it sent $10 million to the federal government as the federal Medicaid share.",
+   "response": "Gov. DeSantis called the inquiry a politically motivated smear; the administration said the $10 million was not part of the settlement's state recovery.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/grand-jury-report-hope-florida/"
+    },
+    {
+     "name": "WLRN",
+     "url": "https://www.wlrn.org/light/government-politics/2026-02-24/desantis-administration-confirms-it-reimbursed-feds-for-10m-hope-florida-payment"
+    },
+    {
+     "name": "Rep. Castor letter (house.gov)",
+     "url": "https://castor.house.gov/UploadedFiles/2026.8.31_Hope_Florida_Letter_2.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "s3causey",
+   "area": "trump1",
+   "level": "state",
+   "state": "NC",
+   "title": "N.C. Insurance Commissioner Mike Causey (R) reports bribe offer and wears FBI wire",
+   "grade": "ac",
+   "date": "2018–2025",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Commissioner Mike Causey reported Greg Lindberg's offer of campaign money to the FBI in 2018 and recorded meetings for agents, producing the 2019 indictments; he was not charged. In December 2025 he wrote to President Trump urging him not to pardon Lindberg, saying the conduct was not technical or victimless.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "NC Dept. of Insurance",
+     "url": "https://www.ncdoi.gov/news/press-releases/2025/12/23/commissioner-causey-urges-president-trump-not-pardon-greg-lindberg"
+    },
+    {
+     "name": "WFAE",
+     "url": "https://www.wfae.org/crime-justice/2024-05-16/insurance-exec-greg-lindberg-found-guilty-again-of-trying-to-bribe-state-official"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s3holdenpardon",
+   "area": "recent",
+   "level": "state",
+   "state": "NC",
+   "title": "N.C. Senate votes posthumous pardon for impeached Reconstruction Gov. Holden",
+   "grade": "ac",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In 2011 the North Carolina Senate passed a joint resolution to pardon William W. Holden of the 1871 impeachment judgment, with sponsors of both parties describing his removal as partisan retaliation for his use of militia against the Ku Klux Klan.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/united-states-governor-impeached-for-cracking-down-kkk"
+    },
+    {
+     "name": "NCpedia",
+     "url": "https://ncpedia.org/holden-william-woods-research"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
   }
  ],
  "links": [
@@ -36597,6 +37153,209 @@
    "to": "cfmilkenpardon",
    "type": "timing_or_shared_actors",
    "why": "Both are high-profile white-collar convictions; Holmes, unlike Milken, has not received clemency."
+  },
+  {
+   "id": "L1241",
+   "from": "s3lindberg",
+   "to": "cmcdonnellv",
+   "type": "documented_sequence",
+   "why": "The Fourth Circuit vacated Lindberg's 2020 conviction on 'official act' instructions shaped by McDonnell v. United States."
+  },
+  {
+   "id": "L1242",
+   "from": "s3hayes",
+   "to": "s3lindberg",
+   "type": "documented_sequence",
+   "why": "Hayes was the party conduit in Lindberg's bribery scheme and pleaded guilty in the same investigation."
+  },
+  {
+   "id": "L1243",
+   "from": "s3hayes",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Hayes's January 2021 pardon is part of Trump's first-term clemency record."
+  },
+  {
+   "id": "L1244",
+   "from": "s3lindberg",
+   "to": "donorpardons",
+   "type": "timing_or_shared_actors",
+   "why": "Lindberg, a major political donor, hired Trump-linked lobbyists in 2025 to seek clemency."
+  },
+  {
+   "id": "L1245",
+   "from": "s3cannon",
+   "to": "cskilling",
+   "type": "documented_sequence",
+   "why": "Cannon pleaded to honest-services fraud in the bribe-and-kickback core Skilling left intact."
+  },
+  {
+   "id": "L1246",
+   "from": "s3jimblack",
+   "to": "cskilling",
+   "type": "timing_or_shared_actors",
+   "why": "Black's 2007 federal case came three years before Skilling narrowed honest-services fraud to bribes and kickbacks."
+  },
+  {
+   "id": "L1247",
+   "from": "s3campbell",
+   "to": "chobbsact",
+   "type": "timing_or_shared_actors",
+   "why": "The Campbell RICO case relied on federal bribery theories including extortion under color of official right, but the jury convicted only on tax counts."
+  },
+  {
+   "id": "L1248",
+   "from": "s3bickers",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Bickers's 2026 clemency request was denied through the federal pardon process."
+  },
+  {
+   "id": "L1249",
+   "from": "s3bickers",
+   "to": "s3campbell",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal probes of Atlanta City Hall contracting, two decades apart."
+  },
+  {
+   "id": "L1250",
+   "from": "s3phipps",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Phipps's extortion pleas were federal charges for taking money from vendors seeking state contracts."
+  },
+  {
+   "id": "L1251",
+   "from": "s3oxendine",
+   "to": "s3lindberg",
+   "type": "timing_or_shared_actors",
+   "why": "Two Southeastern state insurance-regulator scandals, one bribe attempt on a commissioner and one commissioner's own federal fraud plea."
+  },
+  {
+   "id": "L1252",
+   "from": "s3hamilton",
+   "to": "cmcdonnellv",
+   "type": "documented_sequence",
+   "why": "Hamilton sought new relief from the Fourth Circuit after McDonnell narrowed 'official act'."
+  },
+  {
+   "id": "L1253",
+   "from": "s3hamilton",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Hamilton was convicted of extortion under color of official right, the Hobbs Act theory."
+  },
+  {
+   "id": "L1254",
+   "from": "s3hamilton",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "His federal-program bribery count under 18 U.S.C. 666 is the statute later narrowed in Snyder."
+  },
+  {
+   "id": "L1255",
+   "from": "s3kelsey",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Kelsey's March 2025 pardon is part of Trump's second-term clemency record."
+  },
+  {
+   "id": "L1256",
+   "from": "s3kelsey",
+   "to": "donorpardons",
+   "type": "timing_or_shared_actors",
+   "why": "Kelsey's pardon came after advocacy by Republican allies and without a public DOJ rationale."
+  },
+  {
+   "id": "L1257",
+   "from": "s3robinsmith",
+   "to": "ccasada",
+   "type": "documented_sequence",
+   "why": "Smith pleaded guilty and testified in the case that convicted Speaker Casada, later pardoned by Trump."
+  },
+  {
+   "id": "L1258",
+   "from": "s3robinsmith",
+   "to": "cskilling",
+   "type": "documented_sequence",
+   "why": "Smith's plea was to honest-services wire fraud in the kickback form Skilling preserved."
+  },
+  {
+   "id": "L1259",
+   "from": "s3baker",
+   "to": "s3bevinpardons",
+   "type": "documented_sequence",
+   "why": "Federal prosecutors retried Baker after Bevin's state pardon, which cannot reach federal crimes."
+  },
+  {
+   "id": "L1260",
+   "from": "s3baker",
+   "to": "kpardonclause",
+   "type": "timing_or_shared_actors",
+   "why": "The case shows the divide between state clemency and the federal pardon power."
+  },
+  {
+   "id": "L1261",
+   "from": "s3maddox",
+   "to": "cgillum",
+   "type": "documented_sequence",
+   "why": "The same FBI Tallahassee probe produced the Maddox plea and the later Gillum campaign-fund case."
+  },
+  {
+   "id": "L1262",
+   "from": "s3burnette",
+   "to": "s3maddox",
+   "type": "proven_money_flow",
+   "why": "Burnette paid Maddox; Maddox's cooperation was central to Burnette's conviction."
+  },
+  {
+   "id": "L1263",
+   "from": "s3burnette",
+   "to": "cskilling",
+   "type": "documented_sequence",
+   "why": "Burnette's honest-services counts rested on the bribery core Skilling preserved."
+  },
+  {
+   "id": "L1264",
+   "from": "s3hopefl",
+   "to": "kmedicare",
+   "type": "proven_money_flow",
+   "why": "The $10M came from a settlement over Medicaid billing, a joint federal-state program, and the state repaid the federal share."
+  },
+  {
+   "id": "L1265",
+   "from": "s3causey",
+   "to": "s3lindberg",
+   "type": "documented_sequence",
+   "why": "Causey's report and recordings produced the Lindberg indictments."
+  },
+  {
+   "id": "L1266",
+   "from": "s3causey",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Causey's 2025 letter opposed a pending pardon request to Trump."
+  },
+  {
+   "id": "L1267",
+   "from": "s3holdenpardon",
+   "to": "s3holden",
+   "type": "documented_sequence",
+   "why": "The 2011 resolution sought to undo Holden's 1871 removal."
+  },
+  {
+   "id": "L1268",
+   "from": "s3easley",
+   "to": "s3jimblack",
+   "type": "timing_or_shared_actors",
+   "why": "Both scandals hit North Carolina's Democratic leadership in the same decade."
+  },
+  {
+   "id": "L1269",
+   "from": "s3phipps",
+   "to": "s3jimblack",
+   "type": "timing_or_shared_actors",
+   "why": "Phipps and Black were the two top North Carolina Democrats convicted federally in the 2000s."
   }
  ],
  "threads": [

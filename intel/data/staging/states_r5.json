@@ -1,0 +1,389 @@
+{
+ "items": [
+  {
+   "id": "s5kitzhaber",
+   "area": "recent",
+   "level": "state",
+   "state": "OR",
+   "title": "Oregon Gov. John Kitzhaber (D) resigns over fiancée's paid consulting; ethics panel fines him $20,000",
+   "grade": "g2",
+   "date": "2014–2018",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Kitzhaber resigned in February 2015, weeks into a fourth term, after reports that his fiancée Cylvia Hayes, an informal policy adviser, was paid by groups with business before his administration. The U.S. Attorney's office in Oregon ran a federal grand jury investigation; in 2017 it announced no federal charges would be brought, and no state charges were filed. The Oregon Government Ethics Commission found 10 ethics violations, and in 2018 he accepted a $20,000 civil penalty after the commission rejected a proposed $1,000 settlement.",
+   "response": "Kitzhaber said he had broken no law and resigned because he had become a liability; he called the investigation's conclusion a vindication.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, District of Oregon",
+     "url": "https://www.justice.gov/usao-or/pr/statement-regarding-closure-investigation-former-oregon-governor-john-kitzhaber-and-first"
+    },
+    {
+     "name": "OPB",
+     "url": "https://www.opb.org/news/article/oregon-governor-john-kitzhaber-ethic-penalty/"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Resignation_of_Oregon_Governor_John_Kitzhaber"
+    }
+   ]
+  },
+  {
+   "id": "s5morley",
+   "area": "newdeal",
+   "level": "state",
+   "state": "CO",
+   "title": "Klan-backed Colorado Gov. Clarence Morley (R) later convicted of federal mail fraud",
+   "grade": "g1",
+   "date": "1925–1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Morley was elected governor in 1924 on a Ku Klux Klan-backed ticket and served 1925–1927; historians describe him consulting Colorado's Klan leader before political decisions. After leaving office he ran a stock brokerage in Indianapolis, was arrested in 1935 and convicted in federal court on mail-fraud counts, and served time at the federal penitentiary in Leavenworth on a five-year sentence.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Colorado Virtual Library",
+     "url": "https://coloradovirtuallibrary.org/?p=62173"
+    },
+    {
+     "name": "National Governors Association",
+     "url": "https://www.nga.org/governor/clarence-morley/"
+    }
+   ]
+  },
+  {
+   "id": "s5gsting",
+   "area": "recent",
+   "level": "state",
+   "state": "NV",
+   "title": "Operation G-Sting: Clark County commissioners convicted of taking strip-club bribes",
+   "grade": "g1",
+   "date": "2003–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "An FBI investigation found strip-club owner Michael Galardi paid Clark County (Las Vegas) commissioners to influence zoning and regulation of his clubs. Former commissioners Dario Herrera (D) and Mary Kincaid-Chauncey (D) were convicted in federal court in 2006 of conspiracy, wire fraud and extortion; Herrera got 50 months. Former commissioner Lance Malone (R), the bagman, pleaded guilty to racketeering, and former commissioner Erin Kenny (D) pleaded guilty and cooperated.",
+   "response": "Herrera and Kincaid-Chauncey maintained their innocence and appealed.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ex-vegas-pols-convicted-in-g-sting"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_G-Sting"
+    },
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://m.lasvegassun.com/news/2006/aug/22/editorial-a-g-sting-day-of-reckoning/"
+    }
+   ]
+  },
+  {
+   "id": "s5nvgaming",
+   "area": "newdeal",
+   "level": "state",
+   "state": "NV",
+   "title": "Nevada creates Gaming Control Board (1955) and Gaming Commission (1959) under threat of federal action",
+   "grade": "ac",
+   "date": "1955–1959",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Both",
+   "finding": "After the Kefauver Committee's televised hearings exposed organized crime's hold on casinos, fear of a federal gambling prohibition pushed the Nevada Legislature to create the State Gaming Control Board in 1955 as an investigative and enforcement arm. The 1959 Gaming Control Act created the Nevada Gaming Commission as the final authority on casino licensing. The system became the model for state gaming regulation.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Nevada Gaming Control Board",
+     "url": "https://gaming.nv.gov/about-us/"
+    },
+    {
+     "name": "Mob Museum",
+     "url": "https://themobmuseum.org/blog/sixty-years-ago-nevada-entered-the-modern-era-of-gambling-regulation/"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/lasvegas-kefauver"
+    }
+   ]
+  },
+  {
+   "id": "s5blackbook",
+   "area": "newdeal",
+   "level": "state",
+   "state": "NV",
+   "title": "Nevada 'Black Book' bars named mobsters from casinos",
+   "grade": "ac",
+   "date": "1960",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Both",
+   "finding": "In June 1960 Nevada regulators made official a 'List of Excluded Persons,' known as the Black Book, banning named organized-crime figures from entering licensed casinos. It extended the licensing system built after the Kefauver hearings and remains in use.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Mob Museum",
+     "url": "https://themobmuseum.org/blog/sixty-years-ago-nevada-entered-the-modern-era-of-gambling-regulation/"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/lasvegas-kefauver"
+    }
+   ]
+  },
+  {
+   "id": "s5shrimpscam",
+   "area": "modern",
+   "level": "state",
+   "state": "CA",
+   "title": "'Shrimpscam' FBI sting convicts California legislators of both parties",
+   "grade": "g1",
+   "date": "1986–1994",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "In the BRISPEC operation (1986–1988) the FBI set up a sham shrimp-processing company in West Sacramento seeking a special bill and offered legislators money. Convictions followed in federal court, including Sen. Joseph Montoya (D), Sen. Frank Hill (R) and Assemblyman Pat Nolan (R), plus lobbyists and legislative aides. Assemblywoman Gwen Moore, whose office was raided, was not charged.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/BRISPEC_sting_operation"
+    }
+   ]
+  },
+  {
+   "id": "s5nolan",
+   "area": "modern",
+   "level": "state",
+   "state": "CA",
+   "title": "Assembly Republican leader Pat Nolan (R) pleads guilty in Shrimpscam; Trump pardons him in 2019",
+   "grade": "g1",
+   "date": "1993–2019",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Nolan, a former Assembly Republican leader, pleaded guilty to a federal racketeering charge arising from the FBI's Shrimpscam sting and served a prison term. He later became a prison-reform advocate. President Trump granted him a full pardon on May 15, 2019.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/BRISPEC_sting_operation"
+    }
+   ]
+  },
+  {
+   "id": "s5kelley",
+   "area": "trump1",
+   "level": "state",
+   "state": "WA",
+   "title": "Washington State Auditor Troy Kelley (D) convicted in federal court",
+   "grade": "g1",
+   "date": "2015–2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Kelley was indicted while in office over money he kept from his earlier real-estate escrow business. A first trial in 2016 ended in a partial acquittal and hung jury; a second federal jury in December 2017 convicted him of possessing stolen funds, making false declarations and filing false tax returns. In June 2018 he was sentenced to a year and a day in prison; prosecutors had sought 87 months.",
+   "response": "Kelley maintained his innocence and said he would appeal.",
+   "sources": [
+    {
+     "name": "Northwest News Network",
+     "url": "https://www.nwnewsnetwork.org/crime-law-and-justice/2018-06-29/former-state-auditor-sentenced-to-one-year-and-one-day-in-prison"
+    },
+    {
+     "name": "KOMO News",
+     "url": "https://komonews.com/news/local/former-state-auditor-troy-kelley-sentenced-to-year-in-prison"
+    }
+   ]
+  },
+  {
+   "id": "s5puter",
+   "area": "gilded",
+   "level": "state",
+   "state": "OR",
+   "title": "Oregon land-fraud ringleader Stephen Puter convicted; Roosevelt pardons him after he testifies",
+   "grade": "g1",
+   "date": "1904–1907",
+   "year": 1904,
+   "president": "Theodore Roosevelt",
+   "party": "None",
+   "finding": "Puter, a timber-land speculator, was convicted in federal court in December 1904 of defrauding the government of public land through fake homestead claims, the first case won by special prosecutor Francis J. Heney. He turned informant and his evidence fed the prosecutions of Oregon's congressional delegation. Roosevelt pardoned him on December 31, 1907, on Heney's recommendation, after about 17–18 months of a two-year sentence.",
+   "response": "Puter wrote 'Looters of the Public Domain' (1907) describing the fraud and the officials involved.",
+   "sources": [
+    {
+     "name": "Oregon Encyclopedia",
+     "url": "https://www.oregonencyclopedia.org/articles/puter_stephen_1857_/"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stephen_A._Douglas_Puter"
+    },
+    {
+     "name": "BLM (Looters of the Public Domain)",
+     "url": "https://www.az.blm.gov/surveys/Library/1907%20Looters%20of%20the%20Public%20Domain.pdf"
+    }
+   ]
+  },
+  {
+   "id": "s5mays",
+   "area": "gilded",
+   "level": "state",
+   "state": "OR",
+   "title": "Oregon land-fraud trials: State Sen. Franklin Mays and U.S. Attorney John Hall convicted; Taft pardons them",
+   "grade": "g1",
+   "date": "1904–1910",
+   "year": 1905,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "The federal land-fraud prosecutions led by Francis J. Heney from 1904 to 1910 reached Oregon's political leadership: besides Sen. John H. Mitchell and Reps. Williamson and Hermann, State Sen. Franklin P. Mays and former U.S. Attorney John Hall were among those convicted. President Taft later pardoned Hall and Mays, which Roosevelt alleged was part of a political deal in the 1912 nomination fight.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Oregon Encyclopedia",
+     "url": "https://oregonencyclopedia.org/articles/oregon_land_fraud_trials_1904_1910_"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oregon_land_fraud_scandal"
+    }
+   ]
+  },
+  {
+   "id": "s5mtcpa",
+   "area": "gilded",
+   "level": "state",
+   "state": "MT",
+   "title": "Montana voters pass 1912 Corrupt Practices Act banning corporate election spending after Copper King bribery",
+   "grade": "ac",
+   "date": "1912",
+   "year": 1912,
+   "president": "William Howard Taft",
+   "party": "Both",
+   "finding": "Reacting to the 'War of the Copper Kings,' including William A. Clark's bribery of legislators for a U.S. Senate seat in 1899 and Anaconda Copper's dominance of state politics, Montana voters adopted by initiative in 1912 a ban on corporate spending to support or oppose candidates. The law stood for a century until the U.S. Supreme Court struck it down in 2012.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "ACS Expert Forum",
+     "url": "https://www.acslaw.org/expertforum/the-populist-bipartisan-history-of-the-now-invalidated-montana-anti-corruption-law"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/american-tradition-partnership-v-bullock/"
+    }
+   ]
+  },
+  {
+   "id": "s5atp",
+   "area": "recent",
+   "level": "state",
+   "state": "MT",
+   "title": "American Tradition Partnership v. Bullock: Supreme Court voids Montana's century-old corporate spending ban",
+   "grade": "lw",
+   "date": "2011–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The Montana Supreme Court upheld the 1912 law 5–2 in 2011, citing the state's history of corporate corruption by the Copper Kings. On June 25, 2012, the U.S. Supreme Court summarily reversed 5–4 without argument (567 U.S. 516), holding the ruling conflicted with Citizens United. Justice Breyer's dissent said Montana's experience cast grave doubt on the claim that independent expenditures do not corrupt.",
+   "response": "Montana Attorney General Steve Bullock (D) defended the law; the challengers said Citizens United settled the question.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/cases/case-files/american-tradition-partnership-inc-v-bullock"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://brennancenter.org/our-work/court-cases/american-tradition-partnership-v-bullock"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://law.cornell.edu/supremecourt/text/11-1179"
+    }
+   ]
+  },
+  {
+   "id": "s5peters",
+   "area": "biden",
+   "level": "state",
+   "state": "CO",
+   "title": "Mesa County Clerk Tina Peters (R) imprisoned for election-system breach; Trump's federal 'pardon' cannot reach state conviction",
+   "grade": "g1",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Peters, an elected Colorado county clerk, was convicted in state court in 2024 over a scheme to give an outsider access to county voting equipment after the 2020 election and sentenced to nine years. On December 11, 2025, President Trump announced a pardon for her. Because the presidential pardon power covers only federal offenses, Colorado's secretary of state and attorney general said it had no legal effect, and only Gov. Jared Polis (D) could grant state clemency.",
+   "response": "Trump said Peters 'simply wanted to make sure that our elections were fair'; Secretary of State Jena Griswold called the pardon invalid.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-pardons-tina-peters-but-charged-in-state-court"
+    },
+    {
+     "name": "Colorado Secretary of State",
+     "url": "https://coloradosos.gov/pubs/newsRoom/pressReleases/2025/PR20251211Statement.html"
+    },
+    {
+     "name": "Colorado Public Radio",
+     "url": "https://www.cpr.org/2025/12/11/tina-peters-trump-social-media-pardon/"
+    }
+   ]
+  },
+  {
+   "id": "s5englishcullen",
+   "area": "biden",
+   "level": "state",
+   "state": "HI",
+   "title": "Hawaii Senate Majority Leader Kalani English (D) and Rep. Ty Cullen (D) plead guilty to federal bribery",
+   "grade": "g1",
+   "date": "2015–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Both pleaded guilty in February 2022 to honest-services wire fraud for taking cash and casino chips from wastewater contractor Milton Choy to influence cesspool and wastewater legislation. English took $18,305 and was sentenced to 40 months; Cullen took more than $25,000 in cash plus $22,000 in poker chips and got two years, reduced for cooperating with the FBI.",
+   "response": "Both apologized in court.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, District of Hawaii",
+     "url": "https://www.justice.gov/usao-hi/pr/former-hawaii-state-legislators-plead-guilty-honest-services-wire-fraud"
+    },
+    {
+     "name": "Hawaii News Now",
+     "url": "https://www.hawaiinewsnow.com/2022/07/06/former-senate-majority-leader-center-bribery-scandal-sentenced-40-months-prison/?outputType=amp"
+    },
+    {
+     "name": "Civil Beat",
+     "url": "https://civilbeat.org/2023/04/ex-hawaii-lawmaker-gets-2-years-in-prison-for-taking-bribes/"
+    }
+   ]
+  },
+  {
+   "id": "s5vigil",
+   "area": "recent",
+   "level": "state",
+   "state": "NM",
+   "title": "New Mexico Treasurer Robert Vigil (D) convicted of federal attempted extortion",
+   "grade": "g1",
+   "date": "2005–2008",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Federal prosecutors charged that Vigil and his predecessor demanded kickbacks from financial advisers for steering state investment business. After a mistrial, a jury in 2006 convicted Vigil on one count of attempted extortion and acquitted him on 23 others; he was sentenced to 37 months and the Tenth Circuit upheld the conviction.",
+   "response": "Vigil denied wrongdoing and resigned under impeachment pressure.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna15077192"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Robert_E._Vigil"
+    },
+    {
+     "name": "CFO",
+     "url": "https://www.cfo.com/news/exnew-mexico-treasurer-sentenced-to-prison/673866/"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
