@@ -1001,12 +1001,6 @@
    "why": "Bingham's censure arose from lobbyist access during the writing of the Smoot-Hawley tariff."
   },
   {
-   "from": "ksmoot",
-   "to": "tariffs",
-   "type": "t",
-   "why": "Smoot-Hawley is the standard historical comparison for broad across-the-board tariff increases."
-  },
-  {
    "from": "nfara",
    "to": "kbillycarter",
    "type": "s",

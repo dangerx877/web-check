@@ -5162,7 +5162,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "cmadigan",
@@ -5189,7 +5189,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "chubbard",
@@ -5510,7 +5510,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "cstdoil",
@@ -5820,7 +5820,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "cfirstenergy",
@@ -13407,7 +13407,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "zcallais",
@@ -15230,6 +15230,2703 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "xwright",
+   "area": "modern",
+   "level": "congress",
+   "title": "Speaker Jim Wright (D) resigns over ethics charges",
+   "grade": "g4",
+   "date": "1988–1989",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "After a complaint led by Rep. Newt Gingrich, the House ethics committee in April 1989 charged Speaker Jim Wright of Texas with 69 violations of House rules, centered on bulk sales of his book 'Reflections of a Public Man' to evade outside-income limits and about $145,000 in improper gifts. Wright resigned as Speaker and from the House on May 31, 1989, before the committee ruled, becoming the first Speaker to resign over an ethics scandal.",
+   "response": "Wright denied breaking House rules and called for an end to 'mindless cannibalism'; in 2014 he said he 'may have made a gross misjudgment' in leaving.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2005/02/25/1989-wrights-resignation-rocks-house/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2009/02/on_this_day_in_1989_house_ethi.html"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/biography/James-C-Wright-Jr"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xrostenkowski",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Dan Rostenkowski (D) pleads guilty in House Post Office scandal; Clinton pardons him",
+   "grade": "g1",
+   "date": "1992–2000",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The House Post Office investigation found staff let members convert stamp vouchers and official funds to cash. Ways and Means Chairman Dan Rostenkowski of Illinois was indicted in 1994 on 17 counts, lost his seat that fall, and in 1996 pleaded guilty to two counts of mail fraud; he served about 15 months in prison and paid a $100,000 fine. President Clinton pardoned him in December 2000.",
+   "response": "Rostenkowski accepted the plea; Clinton said he 'had done a lot for his country and had more than paid for his mistakes.'",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Congressional_Post_Office_scandal"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2000/12/22/1115940/rostenkowski-pardon"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/1996/apr/10/rostys-fall-from-power-is-complete-ex-lawmaker"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xgingrich",
+   "area": "modern",
+   "level": "congress",
+   "title": "Speaker Newt Gingrich (R) reprimanded and assessed $300,000",
+   "grade": "g2",
+   "date": "1996–1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "The House ethics committee found Speaker Gingrich used tax-exempt organizations to fund a politically linked college course without proper legal advice and gave the committee inaccurate information. On January 21, 1997, the House voted 395–28 (H.Res. 31) to reprimand him and assess $300,000 for the cost of the investigation, the first time the House disciplined a sitting Speaker for ethical wrongdoing.",
+   "response": "Gingrich admitted the violations as part of the agreement; he later said the IRS cleared the course's tax status, which FactCheck.org said did not address the committee's findings.",
+   "sources": [
+    {
+     "name": "Clerk of the House, Roll Call 8",
+     "url": "https://clerk.house.gov/evs/1997/roll008"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2011/12/08/143333594/revisiting-newt-gingrichs-1997-ethics-investigation"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://factcheck.org/2011/12/newts-erroneous-ethics-alibi"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xtraficant",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. James Traficant (D-OH) convicted of bribery and expelled 420–1",
+   "grade": "g1",
+   "date": "2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Ohio Rep. James Traficant was convicted in April 2002 on 10 federal counts including bribery, racketeering and tax evasion for taking kickbacks from staff and favors from businessmen. The House expelled him 420–1 on July 24, 2002, the first expulsion since Abscam's Michael Myers in 1980; he was sentenced to eight years in prison.",
+   "response": "Traficant represented himself at trial and called the case a government vendetta.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/the-vote-to-expel-rep-james-traficant"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/traficant-wins-a-place-in-history"
+    },
+    {
+     "name": "Congressional Record",
+     "url": "https://www.govinfo.gov/link/crec/148/H/5374"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xoce2008",
+   "area": "recent",
+   "level": "congress",
+   "title": "House creates the Office of Congressional Ethics (2008)",
+   "grade": "ac",
+   "date": "2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "After the Abramoff, Cunningham and Ney cases, the House adopted H.Res. 895 on March 11, 2008, creating the Office of Congressional Ethics, the first independent body with outside board members to review allegations against House members and refer cases to the Ethics Committee. It has been reauthorized each Congress; the 119th Congress rules package renamed it the Office of Congressional Conduct.",
+   "response": "Supporters called it a step toward independent enforcement; critics in both parties said it lacked subpoena power or that it exposed members to unproven public referrals.",
+   "sources": [
+    {
+     "name": "Congress.gov, H.Res. 895",
+     "url": "https://www.congress.gov/110/bills/hres895/BILLS-110hres895eh.pdf"
+    },
+    {
+     "name": "CRS R40760",
+     "url": "https://www.everycrsreport.com/files/2023-03-31_R40760_a81bbde5ebf1e56929b94ca6270ef412f6b414df.html"
+    },
+    {
+     "name": "Office of Congressional Conduct",
+     "url": "https://conduct.house.gov/about"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xstevens",
+   "area": "recent",
+   "level": "congress",
+   "title": "Sen. Ted Stevens (R-AK) conviction voided for prosecutorial misconduct",
+   "grade": "g3",
+   "date": "2008–2009",
+   "year": 2008,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "A jury convicted Alaska Sen. Ted Stevens in October 2008 of seven counts of false statements for failing to report gifts, including home renovations from oil-services firm VECO, on Senate disclosure forms; he lost re-election days later. In April 2009 Attorney General Eric Holder moved to drop the case after prosecutors were found to have withheld exculpatory evidence, and Judge Emmet Sullivan vacated the conviction and ordered an inquiry into six prosecutors.",
+   "response": "Stevens maintained his innocence; critics noted the dismissal rested on prosecutors' conduct, not a finding that Stevens was innocent.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2009/04/07/102837118/judge-tosses-stevens-verdict-orders-inquiry"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trial_of_Ted_Stevens"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xjacksonjr",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Jesse Jackson Jr. (D-IL) pleads guilty to spending $750,000 in campaign funds",
+   "grade": "g1",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Illinois Rep. Jesse Jackson Jr. resigned in November 2012 and pleaded guilty to conspiracy to defraud his campaign of about $750,000, spent on items including a gold-plated Rolex and fur capes. In August 2013 he was sentenced to 30 months in prison and ordered to repay the money; his wife Sandi Jackson received one year on a related tax charge.",
+   "response": "Jackson apologized and said 'I misled the American people'; he cited bipolar disorder in seeking leniency.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D.C.",
+     "url": "https://www.justice.gov/usao-dc/pr/former-congressman-jesse-l-jackson-jr-sentenced"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2013/08/14/212055227/jesse-jackson-jr-sentenced-to-30-months-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xrenzi",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Rick Renzi (R-AZ) convicted of extortion in land swap; Trump pardons him",
+   "grade": "g1",
+   "date": "2008–2021",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Arizona Rep. Rick Renzi was convicted in 2013 of extortion, bribery, insurance fraud, money laundering and racketeering for pressing mining companies to buy a business associate's land as the price of his support for a federal land exchange, and for using insurance-client money in his campaign. He was sentenced to three years and released in 2017. President Trump granted him a full pardon on January 20, 2021.",
+   "response": "Renzi called himself wrongfully imprisoned; Rep. Paul Gosar, who lobbied for the pardon, said prosecutors fabricated evidence, though appeals courts upheld the conviction.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-congressman-richard-g-renzi-convicted-extortion-and-bribery-illegal-federal-land-swap"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2013/10/28/ex-rep-renzi-sentenced-to-3-years-in-prison/"
+    },
+    {
+     "name": "Cronkite News",
+     "url": "https://cronkitenews.azpbs.org/2021/01/20/trump-pardons-former-rep-rick-renzi-for-fraud-extortion-convictions/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xstuddscrane",
+   "area": "modern",
+   "level": "congress",
+   "title": "Reps. Gerry Studds (D) and Dan Crane (R) censured over sexual relationships with House pages",
+   "grade": "g2",
+   "date": "1983",
+   "year": 1983,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The House ethics committee found that Rep. Dan Crane (R-IL) had a sexual relationship with a 17-year-old female page in 1980 and Rep. Gerry Studds (D-MA) with a 17-year-old male page in 1973. The committee recommended reprimands, but on July 20, 1983 the House voted instead to censure both (Studds 420–3, H.Res. 265). Crane lost re-election in 1984; Studds was re-elected six more times.",
+   "response": "Crane apologized; Studds acknowledged the relationship, called it a mutual private matter and said it was 'a very serious error in judgment.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2009/07/on_this_day_in_1983_reps_crane.html"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gerry_Studds"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xfrank",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Barney Frank (D-MA) reprimanded over favors for former aide",
+   "grade": "g2",
+   "date": "1989–1990",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "After reports that Steve Gobie, a man Frank had paid for sex and then hired as a personal aide, ran a prostitution service from Frank's apartment, the ethics committee found Frank used his office to fix 33 parking tickets and wrote a misleading memo to Gobie's probation officers. The House reprimanded him 408–18 on July 26, 1990 (H.Res. 440), rejecting a censure motion.",
+   "response": "Frank acknowledged poor judgment, said he had not known of the prostitution activity, and was re-elected through 2010.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/1989/0905/abarn.html"
+    },
+    {
+     "name": "Wikipedia, list of representatives disciplined",
+     "url": "https://en.wikipedia.org/wiki/List_of_United_States_representatives_expelled,_censured,_or_reprimanded"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xdurenberger",
+   "area": "modern",
+   "level": "congress",
+   "title": "Sen. David Durenberger (R-MN) denounced by the Senate",
+   "grade": "g2",
+   "date": "1990–1995",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "The Senate Ethics Committee unanimously found that Durenberger 'abused his United States Senate office and misused United States Senate funds,' including a book-promotion deal used to evade honoraria limits and Senate reimbursements for staying in a condominium he effectively owned. The Senate voted 96–0 on July 25, 1990 to denounce him. In 1995, after leaving office, he pleaded guilty to misdemeanor charges over the housing reimbursements.",
+   "response": "Durenberger asked to be reprimanded rather than denounced and apologized on the Senate floor.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/141DavidDurenberger.htm"
+    },
+    {
+     "name": "Wikipedia, senators expelled or censured",
+     "url": "https://en.wikipedia.com/wiki/List_of_United_States_senators_expelled_or_censured"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xpackwood",
+   "area": "modern",
+   "level": "congress",
+   "title": "Sen. Bob Packwood (R-OR) resigns after Ethics Committee recommends expulsion",
+   "grade": "g2",
+   "date": "1992–1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "After 1992 reports that he made unwanted sexual advances to many women, the Senate Ethics Committee investigated for nearly three years and concluded he had sexually harassed at least 17 women, altered his diaries to mislead investigators, and sought jobs for his ex-wife from people with business before him. On September 6, 1995 the committee unanimously recommended expulsion; Packwood announced his resignation the next day, effective October 1.",
+   "response": "Packwood apologized for his conduct while disputing parts of the record; he was not charged with a crime.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2017/11/27/566096392/when-bob-packwood-was-nearly-expelled-from-the-senate-for-sexual-misconduct"
+    },
+    {
+     "name": "Senate Report 104-137",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-104srpt137/html/CRPT-104srpt137.htm"
+    },
+    {
+     "name": "Senate.gov, expulsion",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xreynolds",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Mel Reynolds (D-IL) convicted of sexual assault and later fraud; Clinton commutes",
+   "grade": "g1",
+   "date": "1995–2001",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Illinois Rep. Mel Reynolds was convicted in August 1995 of sexual assault and related charges involving a 16-year-old campaign volunteer and resigned October 1, 1995. In 1997 he was convicted on 16 federal counts of bank fraud and lying to the FEC. After he served his state sentence, President Clinton commuted his federal sentence on January 20, 2001, moving him to a halfway house.",
+   "response": "Reynolds denied the sexual-assault charges; Rev. Jesse Jackson and Rep. Bobby Rush urged the commutation.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mel_Reynolds"
+    },
+    {
+     "name": "Fox News, congressmen convicted",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    },
+    {
+     "name": "Wikipedia, Clinton pardon controversy",
+     "url": "https://Www.Wikipedia.org/wiki/Bill_Clinton_pardon_controversy"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xcraig",
+   "area": "recent",
+   "level": "congress",
+   "title": "Sen. Larry Craig (R-ID) pleads guilty to disorderly conduct in airport sting",
+   "grade": "g1",
+   "date": "2007–2008",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Idaho Sen. Larry Craig was arrested in June 2007 in an undercover sting at the Minneapolis–St. Paul airport and in August pleaded guilty to misdemeanor disorderly conduct, paying $575. After the plea became public, Republican leaders requested a Senate ethics inquiry; Craig announced he would resign, then served out his term. Courts denied his bid to withdraw the plea and he ended the effort in 2009.",
+   "response": "Craig said 'I am not gay' and that he pleaded guilty only to make the matter go away.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Larry_Craig_scandal"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://www.rollcall.com/2009/01/08/craig-ends-effort-to-retract-guilty-plea/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/Politics/story?id=3546350"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xgrimm",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Michael Grimm (R-NY) pleads guilty to tax fraud; Trump pardons him in 2025",
+   "grade": "g1",
+   "date": "2014–2025",
+   "year": 2014,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Staten Island Rep. Michael Grimm pleaded guilty in December 2014 to a felony tax-fraud count for under-reporting wages and receipts at Healthalicious, a restaurant he co-owned before Congress. He resigned in January 2015 and served about seven to eight months in prison. President Trump granted him a full pardon in May 2025.",
+   "response": "Grimm accepted responsibility at his plea; he later called the prosecution politically driven.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-pardons-former-rep-michael-grimm"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2025/05/29/trump-pardon-michael-grimm-tax-fraud/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xfattah",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Chaka Fattah (D-PA) convicted of racketeering, sentenced to 10 years",
+   "grade": "g1",
+   "date": "2015–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Philadelphia Rep. Chaka Fattah was convicted in June 2016 of racketeering conspiracy, bribery, money laundering and fraud, including using federal grant and charitable funds to repay an illegal $1 million loan to his failed 2007 mayoral campaign. He resigned and in December 2016 was sentenced to 10 years; after appeals he was resentenced to the same term.",
+   "response": "Fattah maintained his innocence and appealed; some counts were vacated after McDonnell v. United States, but his sentence was reimposed.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-congressman-chaka-fattah-sentenced-10-years-prison-participating-racketeering"
+    },
+    {
+     "name": "U.S. Attorney, E.D. Pa.",
+     "url": "https://www.justice.gov/usao-edpa/pr/former-us-congressman-chaka-fattah-sr-resentenced-10-years-incarceration-corruption"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xcbrown",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. Corrine Brown (D-FL) convicted in sham-charity fraud; verdict vacated, then guilty plea",
+   "grade": "g1",
+   "date": "2016–2022",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "A Jacksonville jury convicted Rep. Corrine Brown in 2017 on 18 fraud and tax counts tied to One Door for Education, a purported scholarship charity that raised about $800,000 but gave out little in scholarships. The full Eleventh Circuit ordered a new trial in 2021 because the judge had dismissed a juror who said the Holy Spirit told him she was not guilty. Before retrial, Brown pleaded guilty in 2022 to a single tax-related felony and was sentenced to time served.",
+   "response": "Brown blamed her chief of staff Ronnie Simmons, who pleaded guilty and testified against her.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, M.D. Fla.",
+     "url": "https://www.justice.gov/usao-mdfl/pr/appeals-court-upholds-former-congresswoman-corrine-brown-s-convictions"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2018/03/09/corrine-brown-appeals-conviction-citing-jurors-visit-from-holy-spirit/"
+    },
+    {
+     "name": "BET",
+     "url": "https://www.bet.com/article/9r0fgz/ex-florida-congresswoman-s-conviction-overturned"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "xstockman",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. Steve Stockman (R-TX) convicted of charity fraud; Trump commutes 10-year term",
+   "grade": "g1",
+   "date": "2017–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Former Texas Rep. Steve Stockman was convicted in April 2018 of 23 felonies, including mail and wire fraud and money laundering, for diverting about $775,000 or more in donations from conservative philanthropists meant for charity and voter education to personal and campaign use. He was sentenced to 10 years. President Trump commuted the remaining sentence in December 2020, leaving supervised release and over $1 million in restitution in place.",
+   "response": "Stockman called the case a political prosecution; the White House cited his age and health and support from members of Congress.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2020/12/22/donald-trump-commute-prison-steve-stockman-texas-congressman/"
+    },
+    {
+     "name": "CBS Texas",
+     "url": "https://www.cbsnews.com/amp/texas/news/president-trump-commutes-prison-term-texas-congressman-steve-stockman-misused-charitable-donations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "xschock",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. Aaron Schock (R-IL) indicted over expenses; charges dropped under deferred prosecution",
+   "grade": "g3",
+   "date": "2015–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Illinois Rep. Aaron Schock resigned in 2015 after reports he billed taxpayers and his campaign for mileage, travel and a 'Downton Abbey'-style office redecoration, and was indicted in 2016 on more than 20 counts of fraud and false statements. In March 2019 prosecutors agreed to a deferred prosecution: Schock repaid $68,000 to his campaign and $42,000 to the IRS and his campaign committee pleaded guilty to a misdemeanor reporting violation. The charges were dismissed in September 2019.",
+   "response": "Schock maintained the problems were bookkeeping errors and that he did not intend to break the law.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2019/09/04/ex-rep-aaron-schock-off-the-hook-after-concluding-deal-with-feds-over-fund-misuse/"
+    },
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2019/03/06/feds-drop-charges-against-former-congressman-schock"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "xdec2020clemency",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Trump pardons ex-Reps. Chris Collins and Duncan Hunter and commutes Steve Stockman",
+   "grade": "g4",
+   "date": "December 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On December 22, 2020, President Trump pardoned former Reps. Chris Collins (R-NY), serving 26 months for insider-trading-related crimes, and Duncan Hunter (R-CA), sentenced to 11 months for misusing campaign funds and not yet in prison, and commuted Steve Stockman's 10-year sentence, among 15 pardons and 5 commutations that day. Collins and Hunter had been the first two House members to endorse Trump in 2016.",
+   "response": "The White House cited supporters in Congress and, for Hunter, his military service; critics said the grants rewarded political allies.",
+   "sources": [
+    {
+     "name": "CBS Austin (AP)",
+     "url": "https://cbsaustin.com/news/nation-world/trump-issues-15-pardons-including-former-reps-duncan-hunter-and-chris-collins"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2020/12/22/donald-trump-commute-prison-steve-stockman-texas-congressman/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "xcovidtrades",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Senators' stock sales after early COVID-19 briefings (Burr, Loeffler, Inhofe, Feinstein)",
+   "grade": "nf",
+   "date": "2020–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "In February 2020, after early briefings on the coronavirus, Sen. Richard Burr (R-NC) sold between $630,000 and $1.7 million in stock in 33 trades, and trades by or for Sens. Kelly Loeffler (R-GA), Jim Inhofe (R-OK) and Dianne Feinstein (D-CA) also drew scrutiny. The Justice Department closed the Loeffler, Inhofe and Feinstein inquiries in May 2020 and Burr's in January 2021 without charges; the SEC separately examined trades by Burr's brother-in-law.",
+   "response": "All denied wrongdoing: Loeffler and Inhofe said advisers managed their trades, Feinstein's office said her husband made the sales, and Burr said he relied on public news reports.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/05/26/862692569/justice-department-closes-investigations-of-3-senators-burr-inquiry-continues"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/doj-closes-insider-trading-investigation-into-richard-burr"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://EN.wikipedia.com/wiki/2020_congressional_insider_trading_scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "xgosar",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Paul Gosar (R-AZ) censured over violent anime video",
+   "grade": "g2",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Rep. Paul Gosar posted an edited anime video showing his character killing Rep. Alexandria Ocasio-Cortez and attacking President Biden. On November 17, 2021, the House voted 223–207 to censure him and remove him from his committee assignments, the first censure in over a decade; two Republicans joined all Democrats.",
+   "response": "Gosar said the video was a symbolic depiction of an immigration policy fight and that he did not espouse violence.",
+   "sources": [
+    {
+     "name": "Congressional Record",
+     "url": "https://govinfo.gov/link/crec/167/h/6336"
+    },
+    {
+     "name": "The Hill via Yahoo",
+     "url": "https://www.yahoo.com/news/censured-house-180847518.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xschiffcensure",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Adam Schiff (D-CA) censured over Russia-investigation statements",
+   "grade": "g2",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On June 21, 2023, the Republican-majority House voted 213–209 along party lines to censure Rep. Adam Schiff, the former Intelligence Committee chairman, for statements about possible Trump-Russia collusion that the resolution called misleading. It was a political censure without an Ethics Committee investigation or finding.",
+   "response": "Schiff called the censure a partisan attack and said it was a 'badge of honor'; Democrats noted no ethics finding preceded it.",
+   "sources": [
+    {
+     "name": "Congressional Record",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-21/html/CREC-2023-06-21-pt1-PgH3013.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/texas/news/what-does-censure-mean-congress"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xtlaib",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Rashida Tlaib (D-MI) censured over October 7 statements",
+   "grade": "g2",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On November 7, 2023, the House voted 234–188 (H.Res. 829) to censure Rep. Rashida Tlaib, the only Palestinian-American member, for 'promoting false narratives' about the October 7 Hamas attack on Israel and calling for the elimination of Israel, citing her use of the phrase 'from the river to the sea.' Twenty-two Democrats joined most Republicans.",
+   "response": "Tlaib said her criticism was of the Israeli government, not Jewish people, and that the phrase was 'an aspirational call for freedom.'",
+   "sources": [
+    {
+     "name": "Clerk of the House, Roll Call 559",
+     "url": "https://clerk.house.gov/Votes/2023559?Page=2&Title=tlaib"
+    },
+    {
+     "name": "Congressional Record",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2023-11-07/html/CREC-2023-11-07-pt1-PgH5494.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xjaykim",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Jay Kim (R-CA) pleads guilty to illegal campaign contributions",
+   "grade": "g1",
+   "date": "1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "California Rep. Jay Kim, the first Korean-American member of Congress, pleaded guilty in August 1997 to accepting more than $250,000 in illegal corporate and foreign contributions to his 1992 campaign. He was sentenced to two months of home detention and probation and lost his 1998 primary.",
+   "response": "Kim said the violations reflected his inexperience with campaign-finance law.",
+   "sources": [
+    {
+     "name": "Fox News, congressmen convicted",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xcooley",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Wes Cooley (R-OR) convicted of lying about military service",
+   "grade": "g1",
+   "date": "1996–1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Oregon Rep. Wes Cooley was convicted in 1997 of falsely claiming Korean War service in the state's official voters' pamphlet. He had dropped his 1996 re-election bid as the claims unraveled and was sentenced to probation and a fine.",
+   "response": "Cooley maintained he had served in Korea on classified duty; the Army found no record.",
+   "sources": [
+    {
+     "name": "Fox News, congressmen convicted",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xballance",
+   "area": "recent",
+   "level": "congress",
+   "title": "Rep. Frank Ballance (D-NC) pleads guilty in charity-fund diversion",
+   "grade": "g1",
+   "date": "2004–2005",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "North Carolina Rep. Frank Ballance resigned in June 2004 and in November pleaded guilty to conspiracy to commit mail fraud and money laundering for steering state grants to a youth foundation he controlled and diverting money to family and associates. He was sentenced in 2005 to four years in prison.",
+   "response": "Ballance cited his health in resigning and accepted responsibility at his plea.",
+   "sources": [
+    {
+     "name": "Fox News, congressmen convicted",
+     "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "xclintonmembers",
+   "area": "modern",
+   "level": "congress",
+   "title": "Clinton grants clemency to ex-Reps. Dan Rostenkowski (D) and Mel Reynolds (D)",
+   "grade": "g4",
+   "date": "December 2000–January 2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In his final weeks, President Clinton pardoned former Ways and Means Chairman Dan Rostenkowski (mail-fraud plea, 1996) and commuted the federal fraud sentence of former Rep. Mel Reynolds, both Illinois Democrats, as part of a wave of late clemency that also included Marc Rich. Reynolds had already served his state sexual-assault sentence.",
+   "response": "Clinton said Rostenkowski had 'more than paid for his mistakes'; former President Carter and others criticized the late-term grants as 'disgraceful.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2000/12/22/1115940/rostenkowski-pardon"
+    },
+    {
+     "name": "Wikipedia, Clinton pardon controversy",
+     "url": "https://Www.Wikipedia.org/wiki/Bill_Clinton_pardon_controversy"
+    },
+    {
+     "name": "inkl (Chicago Sun-Times)",
+     "url": "https://www.inkl.com/news/before-trump-spared-blago-clinton-went-to-bat-for-rosty-and-reynolds"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "xfortenberry",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Jeff Fortenberry (R-NE) convicted of lying to FBI; reversed on venue, case dropped",
+   "grade": "g3",
+   "date": "2021–2025",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Nebraska Rep. Jeff Fortenberry was convicted in March 2022 in Los Angeles of lying to federal agents about $30,000 in illegal contributions from a Nigerian-born billionaire funneled through straw donors at a 2016 fundraiser; he resigned. In December 2023 the Ninth Circuit reversed because the statements were made in Nebraska and Washington, not California. Prosecutors re-indicted him in Washington, but on January 29, 2025 the Trump Justice Department moved to dismiss with prejudice.",
+   "response": "Fortenberry said the case 'never should have been brought'; President Trump called it a 'Witch Hunt.'",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeff-fortenberry-conviction-thrown-out-appeals-court-lying-to-fbi"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2025/01/29/justice-department-drops-case-against-ex-rep-jeff-fortenberry/"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/ninth-circuit-overturns-conviction-of-ex-congressman-fortenberry/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xbowman",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Jamaal Bowman (D-NY) pleads guilty to pulling fire alarm; censured",
+   "grade": "g2",
+   "date": "2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Rep. Jamaal Bowman pulled a fire alarm in the Cannon House Office Building on September 30, 2023, as the House prepared to vote on a stopgap spending bill. He pleaded guilty in D.C. Superior Court to a misdemeanor false-alarm charge, paid a $1,000 fine and received a deferred sentence under which the charge would be dropped. The House censured him on December 7, 2023.",
+   "response": "Bowman said he pulled the alarm by mistake while trying to open a door and called the censure a Republican distraction.",
+   "sources": [
+    {
+     "name": "Congressional Record",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2023-12-06/html/CREC-2023-12-06-pt1-PgH6189.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/al-green-censure-house-vote-trump-speech"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xgaetz",
+   "area": "biden",
+   "level": "congress",
+   "title": "House Ethics finds ex-Rep. Matt Gaetz (R-FL) paid for sex, including with a 17-year-old",
+   "grade": "g2",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "On December 23, 2024, after Gaetz resigned and withdrew as attorney general nominee, the House Ethics Committee released a report finding 'substantial evidence' that he regularly paid women for sex, had sex with a 17-year-old in 2017, used illicit drugs, accepted improper gifts and obstructed the inquiry, conduct the committee said violated House rules and some state laws. The Justice Department had closed its sex-trafficking investigation in 2023 without charges.",
+   "response": "Gaetz denied any sex with a minor, objected that he could not rebut the report as a former member, and noted DOJ brought no charges.",
+   "sources": [
+    {
+     "name": "House Ethics Committee report",
+     "url": "https://ethics.house.gov:443/wp-content/uploads/2024/12/Committee-Report.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/23/nx-s1-5233060/matt-gaetz-ethics-report-release"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/4-key-findings-from-the-house-ethics-report-on-matt-gaetz-misconduct-allegations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "xgreen",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Al Green (D-TX) censured for interrupting Trump's address",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Rep. Al Green stood and shouted at President Trump during his March 4, 2025 address to Congress and was removed from the chamber. On March 6 the House voted 224–198 to censure him, with 10 Democrats joining Republicans; it was reported as the 28th censure in House history.",
+   "response": "Green said he would accept the punishment to protest proposed Medicaid cuts.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/al-green-censure-house-vote-trump-speech"
+    },
+    {
+     "name": "Clerk of the House, Roll Call 62",
+     "url": "https://clerk.house.gov/evs/2025/roll062"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "xmciver",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. LaMonica McIver (D-NJ) indicted over clash at ICE detention center",
+   "grade": "g5",
+   "date": "2025–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Federal prosecutors charged Rep. LaMonica McIver with assaulting and interfering with immigration officers during a May 2025 scuffle outside the Delaney Hall detention center in Newark, during a congressional oversight visit when Newark Mayor Ras Baraka was arrested. She pleaded not guilty in June 2025; the judge declined to dismiss two of three counts, adjourned the November 2025 trial, and as of March 2026 her appeal on legislative-immunity grounds was pending.",
+   "response": "McIver called the charges political intimidation of oversight; DHS said she assaulted officers.",
+   "sources": [
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/lamonica-mciver-pleads-not-guilty-immigration-center-visit"
+    },
+    {
+     "name": "New Jersey Globe",
+     "url": "https://newjerseyglobe.com/judiciary/mciver-trial-pushed-back-as-judge-mulls-whether-to-toss-charges/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "xtrump2025members",
+   "area": "biden",
+   "level": "congress",
+   "title": "Trump clemency and dropped cases for former members of Congress (2025)",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "In 2025 the Trump administration ended several cases against former members: the Justice Department moved in January to dismiss the Fortenberry retrial with prejudice, Trump pardoned ex-Rep. Michael Grimm (R) in May, commuted George Santos's (R) sentence in October and pardoned Rep. Henry Cuellar (D) before trial in December. Grimm was pardoned in the same round as former Connecticut Gov. John Rowland.",
+   "response": "The White House described the cases as overreach or 'witch hunts'; critics said clemency was weakening public-corruption enforcement.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2025/05/29/trump-pardon-michael-grimm-tax-fraud/"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2025/01/29/justice-department-drops-case-against-ex-rep-jeff-fortenberry/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "sncianci",
+   "area": "recent",
+   "title": "Providence Mayor Buddy Cianci convicted in 'Plunder Dome' racketeering conspiracy",
+   "grade": "g1",
+   "date": "1998–2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Independent",
+   "state": "RI",
+   "finding": "An FBI probe dubbed Operation Plunder Dome found bribes paid for city jobs, contracts and tax breaks at Providence City Hall. In June 2002 a federal jury convicted Mayor Vincent 'Buddy' Cianci Jr. of one count of racketeering conspiracy while acquitting him on 11 other counts; he was sentenced to 5 years 4 months and the First Circuit upheld the conviction. It was his second forced exit: he had resigned in 1984 after pleading no contest to assaulting a man.",
+   "response": "Cianci maintained his innocence and appealed; the conviction was upheld 2–1.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/2002/06/24/RI-Mayor-Cianci-guilty-in-split-verdict/UPI-56341024944978/"
+    },
+    {
+     "name": "UPI (sentencing)",
+     "url": "https://www.upi.com/Top_News/2002/09/06/RI-mayor-sentenced-for-corruption/UPI-59811031332578/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2002/06/25/1145567/mayor-cianci"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snfox",
+   "area": "recent",
+   "title": "Rhode Island House Speaker Gordon Fox (D) pleads guilty to bribery and fraud",
+   "grade": "g1",
+   "date": "2008–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "RI",
+   "finding": "Fox admitted taking a $52,500 bribe while vice chairman of the Providence Board of Licenses to help a bar owner get a liquor license, and using campaign donations for personal expenses from 2008 to 2014. He resigned as speaker after a 2014 FBI raid, pleaded guilty in March 2015 to bribery, wire fraud and filing a false tax return, and was sentenced to three years in federal prison.",
+   "response": "Fox apologized in court and accepted responsibility.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D.R.I.",
+     "url": "https://www.justice.gov/usao-ri/pr/former-house-speaker-gordon-fox-sentenced-3-years-federal-prison"
+    },
+    {
+     "name": "CBS Boston",
+     "url": "https://cbsnews.com/amp/boston/news/ex-rhode-island-speaker-fox-pleads-guilty-to-federal-charges"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snflaherty",
+   "area": "modern",
+   "title": "Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion",
+   "grade": "g1",
+   "date": "1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "Speaker Charles Flaherty resigned in 1996 and pleaded guilty to federal income-tax evasion; he also admitted state ethics violations involving gifts from lobbyists. He did not serve prison time. He was the first of three consecutive Massachusetts speakers to plead guilty or be convicted of federal crimes.",
+   "response": "Flaherty admitted the tax charge as part of a plea agreement.",
+   "sources": [
+    {
+     "name": "Bangor Daily News (AP)",
+     "url": "https://www.bangordailynews.com/2011/07/04/news/convictions-of-3-mass-speakers-show-lure-of-power/"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "snfinneran",
+   "area": "recent",
+   "title": "Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony",
+   "grade": "g1",
+   "date": "2002–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "A federal court found the 2001 Massachusetts House redistricting plan diluted Black and minority voting strength, and Speaker Finneran testified he had no role in drawing it. Indicted in 2005 for perjury and obstruction, he pleaded guilty in January 2007 to one count of obstruction of justice and received probation and a fine.",
+   "response": "Finneran acknowledged his testimony was false in a plea agreement; he had left the House in 2004 to lead a biotech trade group.",
+   "sources": [
+    {
+     "name": "Bangor Daily News (AP)",
+     "url": "https://www.bangordailynews.com/2011/07/04/news/convictions-of-3-mass-speakers-show-lure-of-power/"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Finneran"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "sndimasi",
+   "area": "recent",
+   "title": "Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks",
+   "grade": "g1",
+   "date": "2006–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "A federal jury in June 2011 convicted former Speaker Salvatore DiMasi on seven of nine counts for steering two state contracts worth $17.5 million to software firm Cognos in exchange for payments routed through his law associate. He was sentenced to eight years in prison; an associate, Richard McDonough, was also convicted and another, Richard Vitale, acquitted.",
+   "response": "DiMasi denied wrongdoing at trial and said payments to his associate were legitimate legal fees.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Mass.",
+     "url": "https://www.justice.gov/archive/usao/ma/news/2011/June/DimasiVerdictPR.html"
+    },
+    {
+     "name": "U.S. Attorney, D. Mass. (sentencing)",
+     "url": "https://justice.gov/archive/usao/ma/news/2011/September/DimasiSentencingPR.html"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snkidscash",
+   "area": "recent",
+   "title": "Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks",
+   "grade": "g1",
+   "date": "2003–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "Luzerne County judges Mark Ciavarella and Michael Conahan took about $2.8 million from the developer and builder of for-profit juvenile detention centers while Ciavarella sent thousands of children there, often without lawyers. Conahan pleaded guilty to racketeering conspiracy in 2010; Ciavarella was convicted at trial and sentenced in 2011 to 28 years. The Pennsylvania Supreme Court vacated thousands of juvenile adjudications he had entered from 2003 to 2008.",
+   "response": "Ciavarella denied sentencing children for money but admitted taking undisclosed payments he called finder's fees.",
+   "sources": [
+    {
+     "name": "FBI Philadelphia",
+     "url": "https://www.fbi.gov/philadelphia/press-releases/2011/former-pennsylvania-county-president-judge-and-juvenile-judge-mark-ciavarella-sentenced-to-28-years-in-prison/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2009/10/pennsylvania-court-overturns-thousands/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna33539621"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "sncoingate",
+   "area": "recent",
+   "title": "Ohio 'Coingate': GOP fundraiser Tom Noe convicted of stealing from state rare-coin fund",
+   "grade": "g1",
+   "date": "1998–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "The Ohio Bureau of Workers' Compensation gave coin dealer and Republican fundraiser Tom Noe $50 million in 1998 and 2001 to invest in rare coins. A state jury convicted him in November 2006 of theft, corrupt activity, money laundering and forgery; he was sentenced to 18 years and ordered to repay $13.7 million. Separately, he was convicted federally of illegally funneling about $45,000 to the 2004 Bush campaign.",
+   "response": "Noe's defense said the bureau permitted his handling of the money and that the fund earned a profit.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gop-fundraiser-gets-18-years-in-prison/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/11/ohio-gop-fundraiser-sentenced-to-18/?edition=US"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Coingate_scandal"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snkilpatrick",
+   "area": "recent",
+   "title": "Detroit Mayor Kwame Kilpatrick (D) convicted of racketeering; 28 years, commuted by Trump",
+   "grade": "g1",
+   "date": "2002–2021",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "MI",
+   "finding": "After resigning in 2008 and pleading guilty to state obstruction charges in a perjury-and-texts scandal, Kilpatrick was convicted in federal court in 2013 of racketeering conspiracy, extortion, fraud and tax crimes for steering city contracts to contractor Bobby Ferguson and shaking down others. Judge Nancy Edmunds imposed 28 years. Trump commuted the sentence on January 20, 2021, after about seven years; the conviction and restitution stand.",
+   "response": "Kilpatrick apologized at sentencing; Trump's U.S. Attorney in Detroit, Matthew Schneider, called him 'a notorious and unrepentant criminal' after the commutation.",
+   "sources": [
+    {
+     "name": "Michigan Public",
+     "url": "https://michiganpublic.org/news/2021-01-20/trump-commutes-sentence-of-former-detroit-mayor-kwame-kilpatrick"
+    },
+    {
+     "name": "CBS Detroit",
+     "url": "https://www.cbsnews.com/detroit/news/donald-trump-commutes-sentence-of-ex-detroit-mayor-kwame-kilpatrick"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snaddonizio",
+   "area": "watergate",
+   "title": "Newark Mayor Hugh Addonizio (D) convicted of extortion conspiracy",
+   "grade": "g1",
+   "date": "1962–1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "state": "NJ",
+   "finding": "Indicted in December 1969 with city officials and alleged organized-crime figures, Addonizio was convicted by a federal jury in July 1970 on one conspiracy count and 63 extortion counts for a scheme that skimmed kickbacks from city contractors. He was sentenced to ten years and fined $25,000, and served about half the term. He lost the 1970 mayoral race to Kenneth Gibson during the trial.",
+   "response": "Addonizio denied the charges and appealed unsuccessfully.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hugh_J._Addonizio"
+    },
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/magazine/article/0,9171,941775,00.html"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "snbidrig",
+   "area": "recent",
+   "title": "Operation Bid Rig: 44 arrested in New Jersey, including three mayors",
+   "grade": "g1",
+   "date": "2002–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "state": "NJ",
+   "finding": "A years-long FBI and IRS sting culminated on July 23, 2009 in the arrest of 44 people, including the mayors of Hoboken, Secaucus and Ridgefield, Jersey City's deputy mayor, state legislators and five rabbis accused of money laundering. Hoboken Mayor Peter Cammarano (D), in office three weeks, pleaded guilty to extortion for taking $25,000 in bribes and got 24 months. Most defendants pleaded guilty or were convicted; some were acquitted after entrapment defenses.",
+   "response": "Defendants including several officials argued entrapment by a cooperating developer-witness; some juries agreed.",
+   "sources": [
+    {
+     "name": "FBI Newark",
+     "url": "https://www.fbi.gov/newark/press-releases/2009/nk072309.htm"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2009/07/23/106918289/3-n-j-mayors-arrested-in-major-corruption-probe"
+    },
+    {
+     "name": "Hoboken Patch",
+     "url": "https://patch.com/new-jersey/hoboken/cammarano-sentenced-to-24-months"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snsharpejames",
+   "area": "recent",
+   "title": "Newark Mayor Sharpe James (D) convicted over discounted city land sales",
+   "grade": "g1",
+   "date": "2001–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "NJ",
+   "finding": "A federal jury in April 2008 convicted the five-term mayor, who was also a sitting state senator during the conduct, of fraud and conspiracy for steering steeply discounted city lots to his companion Tamika Riley, who resold them for more than $430,000 profit. He was sentenced in July 2008 to 27 months and a $100,000 fine; prosecutors had sought far more.",
+   "response": "James apologized at sentencing but maintained he had not intended to defraud the city; the judge found the city lost no money.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D.N.J.",
+     "url": "https://www.justice.gov/sites/default/files/usao-nj/legacy/2013/11/29/jame0729%20rel.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ex-newark-mayor-gets-27-months-for-scandal"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snganim",
+   "area": "recent",
+   "title": "Bridgeport Mayor Joseph Ganim (D) convicted of racketeering; re-elected after prison",
+   "grade": "g1",
+   "date": "1991–2015",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "state": "CT",
+   "finding": "Ganim was convicted in 2003 on 16 federal counts including racketeering, extortion and bribery for taking cash, clothes and home renovations from contractors seeking city work. He resigned and was sentenced to nine years, serving about seven. Bridgeport voters returned him to office in 2015 and re-elected him in 2019.",
+   "response": "Ganim later apologized and asked voters for a second chance.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mayor-convicted-of-corruption-elected-again-in-connecticut"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2015/11/04/bridgeport-mayor-prison/"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snhevesi",
+   "area": "recent",
+   "title": "New York Comptroller Alan Hevesi (D) pleads guilty in pension-fund pay-to-play",
+   "grade": "g1",
+   "date": "2003–2011",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "NY",
+   "finding": "An investigation by Attorney General Andrew Cuomo found that placement agents linked to Hevesi's political consultant Hank Morris collected fees from firms seeking investments from the $125 billion state pension fund. Hevesi pleaded guilty in October 2010 to a felony of receiving a reward for official misconduct, admitting he steered $250 million to a private equity fund whose principal gave him nearly $1 million in benefits. He was sentenced to one to four years.",
+   "response": "Hevesi apologized in court.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/former-ny-comptroller-gets-jail-time-for-fraud"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2010-10-07/ex-new-york-comptroller-hevesi-to-plead-guilty-of-corruption-in-fund-probe"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snpvb",
+   "area": "modern",
+   "title": "New York Parking Violations Bureau scandal: Bronx boss Stanley Friedman convicted",
+   "grade": "g1",
+   "date": "1985–1987",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "state": "NY",
+   "finding": "Officials took bribes from collection agencies holding city contracts, and Bronx Democratic leader Stanley Friedman, Queens Borough President Donald Manes and others held stakes in Citisource, which won a handheld-ticket-computer contract. Manes died by suicide in March 1986. Friedman was convicted on federal racketeering charges in a case prosecuted by U.S. Attorney Rudolph Giuliani and sentenced to 12 years, serving about four.",
+   "response": "Friedman denied the charges; Mayor Ed Koch said he had been unaware of the corruption.",
+   "sources": [
+    {
+     "name": "Wikipedia (Friedman)",
+     "url": "https://en.wikipedia.org/wiki/Stanley_M._Friedman"
+    },
+    {
+     "name": "Wikipedia (Manes)",
+     "url": "https://en.wikipedia.org/wiki/Donald_Manes"
+    },
+    {
+     "name": "Riverdale Press",
+     "url": "https://riverdalepress.com/stories/guilty-scandal-brings-down-stanley-friedman,36568"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "sndiprete",
+   "area": "modern",
+   "title": "Former Rhode Island Gov. Edward DiPrete (R) pleads guilty to bribery and racketeering",
+   "grade": "g1",
+   "date": "1985–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "state": "RI",
+   "finding": "DiPrete, governor from 1985 to 1991, pleaded guilty on December 11, 1998 to 18 counts of bribery, extortion and racketeering, admitting he took about $250,000 in exchange for state contracts. He served a year in the state prison's work-release program, the first former Rhode Island governor to be jailed.",
+   "response": "DiPrete said he pleaded guilty to spare his family and keep his son, a co-defendant, out of jail.",
+   "sources": [
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/news/2025/07/09/former-rhode-island-governor-edward-diprete-obituary"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "snpugh",
+   "area": "trump1",
+   "title": "Baltimore Mayor Catherine Pugh (D) sentenced to 3 years in 'Healthy Holly' book fraud",
+   "grade": "g1",
+   "date": "2011–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "state": "MD",
+   "finding": "Pugh sold bulk orders of her self-published 'Healthy Holly' children's books to the University of Maryland Medical System, where she sat on the board, and to firms doing business with the city, collecting about $800,000, double-selling and never delivering many books. She resigned in May 2019, pleaded guilty to conspiracy and tax charges, and was sentenced in February 2020 to three years in prison.",
+   "response": "Pugh apologized to Baltimore residents at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Md.",
+     "url": "https://www.justice.gov/usao-md/pr/former-baltimore-mayor-catherine-pugh-sentenced-three-years-federal-prison-fraud"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/02/27/809929622/ex-baltimore-mayor-to-be-sentenced-for-healthy-holly-children-s-book-scheme"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "sncaucus",
+   "area": "recent",
+   "title": "Wisconsin legislative caucus scandal: leaders of both parties charged; five lawmakers convicted",
+   "grade": "g1",
+   "date": "2001–2010",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "WI",
+   "finding": "A Wisconsin State Journal investigation found the partisan caucus offices of both chambers had state-paid staff doing campaign work. In 2002 Dane County prosecutors charged Senate Majority Leader Chuck Chvala (D), Assembly Speaker Scott Jensen (R) and others with felonies; Chvala pleaded guilty in 2005 and served jail time, and five lawmakers in all were convicted. Jensen's 2006 felony conviction was overturned on appeal and later resolved without a felony.",
+   "response": "Both leaders denied wrongdoing at first and called the caucus practices long-standing in both parties.",
+   "sources": [
+    {
+     "name": "Stateline (Pew)",
+     "url": "https://stateline.org/2002/10/18/wisconsin-corruption-charges-a-political-bombshell"
+    },
+    {
+     "name": "Badger Herald",
+     "url": "https://badgerherald.com/news/2005/03/28/legislators-to-go-to/"
+    },
+    {
+     "name": "WPR",
+     "url": "https://wpr.org/caucus-scandal-shedding-light-dark-chapter"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "sngab",
+   "area": "recent",
+   "title": "Wisconsin creates nonpartisan Government Accountability Board after caucus scandal",
+   "grade": "lw",
+   "date": "2007–2015",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "WI",
+   "finding": "2007 Wisconsin Act 1, passed in a January 2007 special session with bipartisan support, merged the Elections Board and Ethics Board into a Government Accountability Board run by retired judges, with its own investigators. A Republican legislature dissolved it in 2015, replacing it with separate partisan-appointed Elections and Ethics Commissions after the board took part in a campaign-finance investigation of Gov. Scott Walker's allies.",
+   "response": "Republicans said the board had become partisan; Democrats and good-government groups called the dissolution retaliation.",
+   "sources": [
+    {
+     "name": "Wisconsin Legislature (2007 Act 1)",
+     "url": "https://docs.legis.wisconsin.gov/2007/related/acts/1.pdf"
+    },
+    {
+     "name": "Legislative Fiscal Bureau",
+     "url": "https://docs.legis.wisconsin.gov/misc/lfb/bill_summaries/2007_09/0002_sb_1_ab_1_creation_of_a_government_accountability_board_1_19_07.pdf"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snfof",
+   "area": "biden",
+   "title": "Minnesota 'Feeding Our Future' $250M child-nutrition fraud: leader Aimee Bock convicted",
+   "grade": "g1",
+   "date": "2020–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "state": "MN",
+   "finding": "Feeding Our Future, a nonprofit sponsor of federally funded child meal sites administered by the Minnesota Department of Education, fraudulently claimed and disbursed more than $240 million during the pandemic, with about $18 million in kickbacks. A federal jury convicted founder Aimee Bock in March 2025 of wire fraud and federal-programs bribery; she was sentenced in May 2026 to about 41.5 years. Prosecutors charged 78 people, with more than 60 convicted or pleading guilty.",
+   "response": "Bock told the court 'I failed the public.' State officials said the education department had tried to halt payments but was sued by the group; critics said state oversight was inadequate.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Minn.",
+     "url": "https://www.justice.gov/usao-mn/pr/federal-jury-finds-feeding-our-future-mastermind-and-co-defendant-guilty-250-million"
+    },
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/opa/pr/feeding-our-future-ringleader-sentenced-500-months"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2025/03/19/feeding-our-future-head-aimee-bock-convicted-on-all-fraud-charges"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "snmandel",
+   "area": "watergate",
+   "title": "Maryland Gov. Marvin Mandel (D) convicted of mail fraud; vacated after McNally",
+   "grade": "g3",
+   "date": "1977–1988",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "state": "MD",
+   "finding": "Mandel and five co-defendants were convicted in 1977 of mail fraud and racketeering over secret benefits from friends who owned Marlboro Race Track while he pushed legislation raising its racing days. He served 19 months before President Reagan commuted his sentence in 1981. After the Supreme Court's 1987 McNally ruling that mail fraud did not cover 'honest services,' a federal judge vacated the conviction, affirmed by the Fourth Circuit in 1988.",
+   "response": "Mandel always maintained his innocence.",
+   "sources": [
+    {
+     "name": "Justia (672 F. Supp. 864)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/672/864/2091366/"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/law/law-magazines/marvin-mandel-trial-1977"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/colorful-former-maryland-gov-marvin-mandel-dies-95-n418596"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "sndimora",
+   "area": "recent",
+   "title": "Cuyahoga County Commissioner Jimmy Dimora (D) gets 28 years in county corruption probe",
+   "grade": "g1",
+   "date": "2008–2022",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "OH",
+   "finding": "A federal probe of Cuyahoga County (Cleveland) government produced dozens of convictions. Commissioner and county Democratic chair Jimmy Dimora was convicted in 2012 of racketeering, bribery, Hobbs Act conspiracy and tax crimes for trading official favors for meals, trips, home work and cash, and sentenced to 28 years. County Auditor Frank Russo pleaded guilty, cooperated and received 14 years. In 2022 a judge threw out two counts and cut Dimora's sentence by five years.",
+   "response": "Dimora argued the gifts were friendship and not linked to official acts.",
+   "sources": [
+    {
+     "name": "FBI Cleveland",
+     "url": "https://www.fbi.gov/cleveland/press-releases/2012/former-cuyahoa-county-commissioner-sentenced-to-28-years-in-prison-for-racketeering-other-crimes"
+    },
+    {
+     "name": "Ideastream",
+     "url": "https://www.ideastream.org/news/government-politics/2022-06-08/federal-judge-cuts-5-years-from-jimmy-dimoras-prison-sentence-moving-release-date-to-2031"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "sncurley",
+   "area": "newdeal",
+   "title": "Boston Mayor James Michael Curley (D) jailed for mail fraud while in office; Truman commutes and pardons",
+   "grade": "g1",
+   "date": "1947–1950",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "state": "MA",
+   "finding": "Curley, a four-time Boston mayor and former governor, was convicted in 1946–47 of mail fraud in a wartime scheme to obtain defense contracts through a sham firm and sentenced to 6 to 18 months. He served five months, keeping his mayoral office, before Truman commuted the sentence in November 1947; Truman granted a full pardon in 1950. Curley lost re-election in 1949.",
+   "response": "Curley maintained he was innocent; Truman's commutation drew heavy public mail now held at the Truman Library.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://britannica.com/print/article/146980"
+    },
+    {
+     "name": "Truman Library",
+     "url": "https://www.trumanlibrary.gov/education/trivia/pardon-list"
+    },
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/magazine/article/0,9171,934111,00.html"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "snfumo",
+   "area": "recent",
+   "title": "Pennsylvania state Sen. Vince Fumo (D) convicted on all 137 counts",
+   "grade": "g1",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "A federal jury in March 2009 convicted Fumo, a powerful Philadelphia Democrat, of fraud, conspiracy, tax and obstruction counts for using Senate staff, a nonprofit and a maritime museum to serve his personal and political needs, defrauding them of more than $3.5 million, and destroying email evidence. He was sentenced to 55 months, later increased to 61 on resentencing.",
+   "response": "Fumo argued the staff work was customary and that he did not intend to defraud.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/2009/03/16/Fumo-convicted-on-all-137-counts/27301237257043/"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/guilty-former-state-senator-vince-fumo-convicted"
+    },
+    {
+     "name": "CBS Philadelphia",
+     "url": "https://www.cbsnews.com/philadelphia/news/ex-pa-state-senator-re-sentenced-to-61-months"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "sntaft",
+   "area": "recent",
+   "title": "Ohio Gov. Bob Taft (R) becomes first Ohio governor convicted of a crime (ethics misdemeanors)",
+   "grade": "g1",
+   "date": "2005–2006",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "As the Coingate scandal unfolded, Taft disclosed unreported golf outings, including with coin dealer Tom Noe. In August 2005 he pleaded no contest to four misdemeanor counts of failing to report gifts, was found guilty and fined $4,000. The Ohio Supreme Court later publicly reprimanded him, and four former aides pleaded no contest to similar charges.",
+   "response": "Taft apologized, said the omissions were not intentional, and refused to resign.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/no-contest-plea-for-ohio-gov"
+    },
+    {
+     "name": "Toledo Blade",
+     "url": "https://www.toledoblade.com/State/2005/08/19/Taft-declared-guilty.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna16369076"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snhhexpel",
+   "area": "biden",
+   "title": "Ohio House expels ex-Speaker Larry Householder (R) over HB6 bribery charges",
+   "grade": "g2",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "On June 16, 2021 the Republican-controlled Ohio House voted 75–21, just over the two-thirds needed, to expel Householder under its disorderly-conduct power while his federal racketeering case over the FirstEnergy-funded House Bill 6 nuclear bailout was pending. It was the first Ohio House expulsion since 1857 and the first of a speaker. He had been re-elected in November 2020 despite the indictment.",
+   "response": "Householder said he was innocent and that the charges did not amount to disorderly conduct; Gov. Mike DeWine said the vote should be respected.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/06/16/1007392550/lawmakers-have-expelled-a-former-ohio-house-speaker-over-his-bribery-indictment"
+    },
+    {
+     "name": "Statehouse News Bureau",
+     "url": "https://www.statenews.org/government-politics/2021-06-16/larry-householder-becomes-first-ohio-rep-expelled-since-1857"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "snoriemelvin",
+   "area": "recent",
+   "title": "Pennsylvania Supreme Court Justice Joan Orie Melvin (R) convicted of using state staff for campaigns",
+   "grade": "g1",
+   "date": "2003–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "state": "PA",
+   "finding": "A Pittsburgh jury in February 2013 convicted Justice Orie Melvin on six of seven counts, including theft of services and conspiracy, for using her Superior Court staff and her sister's state Senate staff to work on her 2003 and 2009 Supreme Court campaigns. She resigned and was sentenced to house arrest, probation and an order to write apology notes; the Superior Court upheld the conviction.",
+   "response": "Orie Melvin maintained her innocence and called the prosecution politically motivated.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Pennsylvania_Supreme_Court_justice_found_guilty_on_six_counts_of_corruption"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/state_supreme_court_justice_and_sister_are_convicted_in_political_corruptio"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2013/05/09/Public-humiliation-added-to-justices-sentence/UPI-22421368127211/"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snlarsen",
+   "area": "modern",
+   "title": "Pennsylvania Supreme Court Justice Rolf Larsen impeached and removed",
+   "grade": "im",
+   "date": "1993–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "state": "PA",
+   "finding": "Larsen was convicted in 1994 of conspiracy for obtaining prescription antidepressants in his employees' names, and a sentencing judge ordered him removed. The Pennsylvania House then impeached him on articles that also cited improper communications about pending cases; the state Senate convicted him on one article in October 1994 and removed him, the only Pennsylvania Supreme Court justice removed by the Senate.",
+   "response": "Larsen said he was targeted for exposing misconduct by fellow justices; he later won a ruling that he could collect a pension.",
+   "sources": [
+    {
+     "name": "TribLive",
+     "url": "https://archive.triblive.com/news/rolf-larsen-impeached-pa-supreme-court-justice-dies-at-79-2"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "snkane",
+   "area": "recent",
+   "title": "Pennsylvania Attorney General Kathleen Kane (D) convicted of perjury over grand jury leak",
+   "grade": "g1",
+   "date": "2014–2018",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "A Montgomery County jury in August 2016 convicted Kane on all nine counts, including two felony perjury counts, obstruction and official oppression, for leaking secret grand jury material to embarrass a former prosecutor and then lying about it under oath. She resigned the next day and was sentenced to 10 to 23 months in jail; the state Supreme Court declined her appeal in 2018.",
+   "response": "Kane said she made honest mistakes, did nothing wrong, and was targeted after exposing pornographic emails among state officials.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/08/16/490244814/embattled-pennsylvania-attorney-general-resigns-after-perjury-conviction"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2016/08/pennsylvania-ag-resigns-following-perjury-conviction"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snmaethics",
+   "area": "recent",
+   "title": "Massachusetts 2009 ethics and lobbying reform after Speaker DiMasi's indictment",
+   "grade": "lw",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "state": "MA",
+   "finding": "After DiMasi's resignation and indictment and other State House scandals, the Legislature passed and Gov. Deval Patrick signed a 2009 law that strengthened the State Ethics Commission's enforcement powers, raised penalties, banned most lobbyist gifts to officials, and tightened lobbyist registration and disclosure.",
+   "response": "Supporters said the law was overdue; critics said it left legislative records exempt from public-records law.",
+   "sources": [
+    {
+     "name": "WAMC",
+     "url": "https://www.wamc.org/top-stories/2011-06-17/ethics-lobby-reforms-preceded-dimasi-verdict"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "snctcfra",
+   "area": "recent",
+   "title": "Connecticut 2005 reform: public financing and state-contractor donation ban after Rowland",
+   "grade": "lw",
+   "date": "2005–2010",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "CT",
+   "finding": "After Gov. John Rowland's 2004 resignation and guilty plea, the Legislature passed and Gov. M. Jodi Rell signed Public Act 05-5 in December 2005, creating the voluntary Citizens' Election Program of full public financing for state candidates and banning contributions from state contractors and lobbyists. Federal courts upheld the public financing system and the contractor ban, but the Second Circuit struck down the lobbyist ban and the 'trigger' provisions for extra funds.",
+   "response": "Opponents argued the bans violated free-speech rights; courts agreed in part.",
+   "sources": [
+    {
+     "name": "Connecticut General Assembly (PA 05-5)",
+     "url": "https://www.cga.ct.gov/2005/ACT/PA/2005PA-00005-R00SB-02103SS3-PA.htm"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/connecticuts-landmark-pay-play-law"
+    },
+    {
+     "name": "CT SEEC",
+     "url": "https://seec.ct.gov/Portal/data/Publications/Reports/2010_citizens_election_program_report_final.pdf"
+    }
+   ],
+   "level": "state",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "kpardonclause",
+   "area": "founding",
+   "level": "courts",
+   "title": "Pardon Clause gives the President power to pardon federal offenses except impeachment",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "Both",
+   "finding": "Article II, Section 2 gives the President 'Power to grant Reprieves and Pardons for Offences against the United States, except in Cases of Impeachment.' The power covers only federal crimes and is not subject to review by Congress or the courts. Every later clemency fight, from Washington's Whiskey Rebellion pardons to the 2025 January 6 pardons, rests on this clause.",
+   "response": "Hamilton defended a broad, unshared power in Federalist No. 74; critics at the convention warned it could shield the President's own associates.",
+   "sources": [
+    {
+     "name": "Cornell LII, Constitution Annotated: Overview of Pardon Power",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-2/clause-1/overview-of-the-pardon-power"
+    },
+    {
+     "name": "Justia: Pardons and Reprieves",
+     "url": "https://law.justia.com/constitution/us/article-2/14-pardons-and-reprieves.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "kapprops",
+   "area": "founding",
+   "level": "courts",
+   "title": "Appropriations Clause: no money from the Treasury without a law",
+   "grade": "lw",
+   "date": "1787",
+   "year": 1787,
+   "president": "None",
+   "party": "Both",
+   "finding": "Article I, Section 9, Clause 7 says 'No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law.' It gives Congress the power of the purse and is the constitutional basis for the Antideficiency Act, the Impoundment Control Act and GAO's appropriations-law rulings. It is the clause at issue whenever a President spends money Congress did not provide or withholds money it did.",
+   "response": "Presidents of both parties have argued for discretion over timing and use of funds; GAO and CRS treat the clause as a limit on executive spending.",
+   "sources": [
+    {
+     "name": "CRS: Congress's Power Over Appropriations (R46417)",
+     "url": "https://sgp.fas.org/crs/misc/R46417.pdf"
+    },
+    {
+     "name": "GAO: Appropriations law resources",
+     "url": "https://www.gao.gov/legal/appropriations-law/resources"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "kgarland",
+   "area": "civilwar",
+   "level": "courts",
+   "title": "Ex parte Garland: pardon power 'unlimited' except impeachment, and can come before conviction",
+   "grade": "lw",
+   "date": "1866–1867",
+   "year": 1866,
+   "president": "Andrew Johnson",
+   "party": "Both",
+   "finding": "Former Confederate senator Augustus Garland, pardoned by President Andrew Johnson in 1865, challenged a federal test oath that barred him from practicing before federal courts. The Supreme Court ruled 5–4 that the oath could not be applied to him and described the pardon power as unlimited except in impeachment cases, reaching offenses 'either before legal proceedings are taken, or during their pendency, or after conviction.' The case is the main precedent for pre-emptive pardons and for the rule that Congress cannot limit a pardon's effect.",
+   "response": "The four dissenters argued Congress could set qualifications to practice law regardless of a pardon.",
+   "sources": [
+    {
+     "name": "Justia: Ex parte Garland, 71 U.S. 333",
+     "url": "https://supreme.justia.com/cases/federal/us/71/333/case.html"
+    },
+    {
+     "name": "Cornell LII: Legal Effect of a Pardon",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/legal-effect-of-a-pardon"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "kantidefic",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Antideficiency Act bars agencies from spending beyond or ahead of appropriations",
+   "grade": "lw",
+   "date": "1870–1906",
+   "year": 1870,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "Congress first barred agencies in 1870 from spending more than their appropriations, after departments spent their full appropriation early and then sought deficiency funds; amendments in 1905–1906 added apportionment and penalties. The Act, now 31 U.S.C. 1341 and following, prohibits obligating or spending funds in advance of or in excess of an appropriation and accepting voluntary services, with administrative and criminal sanctions. It is why agencies shut down during funding lapses, and GAO reports violations to Congress.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "GAO: Appropriations law resources",
+     "url": "https://www.gao.gov/legal/appropriations-law/resources"
+    },
+    {
+     "name": "CRS: Congress's Power Over Appropriations (R46417)",
+     "url": "https://sgp.fas.org/crs/misc/R46417.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "kamistad",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Amistad: Supreme Court frees captive Africans over Van Buren administration's appeal",
+   "grade": "g2",
+   "date": "1839–1841",
+   "year": 1841,
+   "president": "Martin Van Buren",
+   "party": "Democratic",
+   "finding": "In 1839 Africans held illegally as slaves on the Spanish schooner La Amistad seized the ship; it was taken into custody off Long Island. The Van Buren administration sought to return them to Spanish authorities in Cuba and appealed lower-court rulings in their favor. On March 9, 1841 the Supreme Court ruled 7–1 in United States v. The Amistad that they had been illegally enslaved and were free; former President John Quincy Adams argued their case and accused Van Buren of abusing executive power.",
+   "response": "The administration argued treaty obligations to Spain required returning the ship and its 'cargo'.",
+   "sources": [
+    {
+     "name": "Library of Congress: U.S. Reports, 40 U.S. 518",
+     "url": "https://www.loc.gov/item/usrep040518"
+    },
+    {
+     "name": "National Archives at Boston: Amistad warrant",
+     "url": "https://www.archives.gov/boston/featured-documents/amistad-warrant.html"
+    },
+    {
+     "name": "DocsTeach: Opinion of the Supreme Court in U.S. v. the Amistad",
+     "url": "https://docsteach.org/documents/document/amistad-opinion"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "kchinexcl",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Chinese Exclusion Act of 1882, first federal law to bar an ethnic group",
+   "grade": "lw",
+   "date": "1882–1943",
+   "year": 1882,
+   "president": "Chester A. Arthur",
+   "party": "Both",
+   "finding": "Signed by President Chester Arthur on May 6, 1882, the Act suspended immigration of Chinese laborers for ten years and required Chinese residents who left to obtain certificates to re-enter. It was extended by the Geary Act of 1892, made permanent in 1902 and repealed only in 1943. Litigation it produced, including United States v. Wong Kim Ark (1898), still shapes immigration and birthright-citizenship law.",
+   "response": "Supporters cited labor competition on the West Coast; the 1943 repeal came during the wartime alliance with China.",
+   "sources": [
+    {
+     "name": "National Archives: Chinese Exclusion Act (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+    },
+    {
+     "name": "Office of the Historian: Chinese Exclusion Act (1882)",
+     "url": "https://history.state.gov/tags/chinese-exclusion-act-1882"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "kplessy",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Plessy v. Ferguson upholds state-mandated racial segregation",
+   "grade": "lw",
+   "date": "1896",
+   "year": 1896,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "Homer Plessy deliberately sat in a whites-only car to challenge Louisiana's 1890 Separate Car Act. On May 18, 1896 the Supreme Court ruled 7–1 that segregated accommodations did not violate the 14th Amendment if equal, giving constitutional cover to Jim Crow laws. Justice John Marshall Harlan dissented that 'Our Constitution is color-blind.' Brown v. Board of Education rejected the doctrine for public schools in 1954.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Britannica: Plessy v. Ferguson",
+     "url": "https://www.britannica.com/event/Plessy-v-Ferguson-1896"
+    },
+    {
+     "name": "Cornell LII Wex: Plessy v. Ferguson (1896)",
+     "url": "https://www.law.cornell.edu/wex/plessy_v_ferguson_(1896)"
+    },
+    {
+     "name": "National Park Service: The Road to Separate but Equal",
+     "url": "https://www.nps.gov/articles/000/the-road-to-separate-but-equal.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "kbrown",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Brown v. Board of Education strikes down school segregation",
+   "grade": "lw",
+   "date": "1954–1955",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "Both",
+   "finding": "On May 17, 1954 a unanimous Supreme Court, in an opinion by Chief Justice Earl Warren, held that separating children in public schools by race was unconstitutional and that 'separate but equal' had no place in education. A 1955 follow-up ruling (Brown II) ordered desegregation 'with all deliberate speed.' Massive resistance followed in Southern states, leading to federal enforcement such as the 1957 Little Rock deployment.",
+   "response": "Southern members of Congress issued the 1956 'Southern Manifesto' opposing the decision.",
+   "sources": [
+    {
+     "name": "National Archives: Brown v. Board of Education (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+    },
+    {
+     "name": "National Park Service: 1954 Brown v. Board of Education",
+     "url": "https://www.nps.gov/articles/brown-v-board-of-education.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "ktwea",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Trading with the Enemy Act of 1917 gives the President wartime economic powers",
+   "grade": "lw",
+   "date": "1917",
+   "year": 1917,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Enacted October 6, 1917 after the U.S. entered World War I, the Act let the President regulate or prohibit trade and financial transactions with enemy nations. Section 5(b) was later stretched to peacetime emergencies, including FDR's 1933 bank holiday and Nixon's 1971 import surcharge. In 1977 Congress limited it to wartime and moved peacetime emergency powers into IEEPA.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "CRS: The International Emergency Economic Powers Act (IN11129)",
+     "url": "https://www.everycrsreport.com/reports/IN11129.html"
+    },
+    {
+     "name": "Cambridge: The Secret Life of Statutes: A Century of the Trading with the Enemy Act",
+     "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/77DD7CF528D3190CFC8CF8FF6DDAACB0/S2515045618000123a.pdf/the-secret-life-of-statutes-a-century-of-the-trading-with-the-enemy-act.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "knixonsurcharge",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon's 10% emergency import surcharge, upheld under the Trading with the Enemy Act in Yoshida",
+   "grade": "wn",
+   "date": "1971–1975",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On August 15, 1971 Nixon declared a national emergency (Proclamation 4074) and imposed a 10% surcharge on most imports during a monetary crisis; it ended in December 1971 with the Smithsonian Agreement. Importers sued, and in 1975 the appeals court in Yoshida International v. United States upheld the surcharge as authorized by Section 5(b) of the Trading with the Enemy Act. The ruling was the main precedent the Trump administration cited for its 2025 IEEPA tariffs.",
+   "response": "The administration's public justification cited tariff laws; Nixon reportedly disliked invoking 'trading with the enemy' against allies such as Japan.",
+   "sources": [
+    {
+     "name": "PIIE: How unprecedented are Trump's emergency tariffs?",
+     "url": "https://www.piie.com/blogs/realtime-economics/2025/how-unprecedented-are-trumps-emergency-tariffs"
+    },
+    {
+     "name": "CRS: Legal Authority for the President to Impose Tariffs Under IEEPA (LSB11281)",
+     "url": "https://www.everycrsreport.com/reports/LSB11281.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kieepa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "International Emergency Economic Powers Act of 1977 restricts and replaces peacetime TWEA powers",
+   "grade": "lw",
+   "date": "1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Signed by President Carter on December 28, 1977, IEEPA was meant to clarify and restrict presidential emergency economic powers after decades of open-ended use of the Trading with the Enemy Act. It lets the President block transactions and freeze assets to deal with an 'unusual and extraordinary threat' from abroad after declaring a national emergency, and it became the basis of most U.S. sanctions programs. It was not used to impose tariffs until Trump's 2025 tariffs, which courts later struck down.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "farmdoc daily: Legislative History of the International Emergency Economic Powers Act",
+     "url": "https://farmdocdaily.illinois.edu/2025/11/legislative-history-of-the-international-emergency-economic-powers-act.html"
+    },
+    {
+     "name": "CRS: The International Emergency Economic Powers Act (IN11129)",
+     "url": "https://www.everycrsreport.com/reports/IN11129.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "ksmoot",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Smoot-Hawley Tariff: industry lobbying drives record duty increases",
+   "grade": "dt",
+   "date": "1929–1930",
+   "year": 1930,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "The House Ways and Means Committee under Willis Hawley held 43 days of hearings in 1929 and heard from about 1,100 witnesses, mostly industries seeking protection; the Senate Finance Committee under Reed Smoot then added more increases through vote trading. Hoover signed the Tariff Act on June 17, 1930, raising duties on thousands of goods. Trading partners retaliated, and in 1934 Congress delegated tariff bargaining to the President through the Reciprocal Trade Agreements Act.",
+   "response": "Hoover defended the bill as protecting farmers and workers; economists debate how much it deepened the Depression.",
+   "sources": [
+    {
+     "name": "Senate.gov: Senate Passes Smoot-Hawley Tariff",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_Smoot_Hawley_Tariff.htm"
+    },
+    {
+     "name": "NBER: Irwin chapter on Smoot-Hawley",
+     "url": "https://www.nber.org/chapters/c13858.pdf"
+    },
+    {
+     "name": "Irwin and Soderbery: Optimal Tariffs and Trade Policy Formation",
+     "url": "https://economics.princeton.edu/wp-content/uploads/2021/10/Irwin_Soderbery_political.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "kbingham",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Senate censures Sen. Hiram Bingham (R-CT) for putting a manufacturers' lobbyist on the payroll during tariff writing",
+   "grade": "g2",
+   "date": "1929",
+   "year": 1929,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "While the Finance Committee drafted the 1929–30 tariff bill, Bingham placed Charles Eyanson of the Connecticut Manufacturers' Association on the Senate payroll and brought him into closed committee sessions, while the association continued to pay him. A lobbying investigation condemned the arrangement. On November 4, 1929 the Senate voted 54–22 to censure Bingham; he lost re-election in 1932.",
+   "response": "Bingham said he needed an expert on tariff schedules and that Eyanson's help was proper.",
+   "sources": [
+    {
+     "name": "Senate.gov: Censure of Hiram Bingham",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/112HiramBingham.htm"
+    },
+    {
+     "name": "Senate.gov: Featured Bio, Hiram Bingham",
+     "url": "https://www.senate.gov/senators/FeaturedBios/Featured_Bio_Bingham.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "kbudgetact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Budget and Accounting Act of 1921 creates the executive budget and the GAO",
+   "grade": "lw",
+   "date": "1921",
+   "year": 1921,
+   "president": "Warren G. Harding",
+   "party": "Both",
+   "finding": "Before 1921 there was no unified federal budget. The Act, signed by Harding, required the President to submit an annual budget, created the Bureau of the Budget (later OMB) and created the General Accounting Office (now Government Accountability Office) under a Comptroller General as an independent auditor of federal spending. GAO's legal rulings on appropriations later found impoundments, including the 2019 Ukraine aid hold, unlawful.",
+   "response": "Wilson vetoed a 1920 version over the Comptroller General's removal protections; Harding signed a revised bill.",
+   "sources": [
+    {
+     "name": "GAO: History",
+     "url": "https://www.gao.gov/about/what-gao-does/history"
+    },
+    {
+     "name": "GovInfo: Statute, 42 Stat. 20",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-42/pdf/STATUTE-42-Pg20.pdf"
+    },
+    {
+     "name": "Brookings: Brookings' role in 1921 budget reform",
+     "url": "https://www.brookings.edu/blog/brookings-now/2016/10/12/brookings-role-in-1921-budget-reform/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "khuac",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "House Un-American Activities Committee; Hollywood Ten jailed for contempt and blacklisted",
+   "grade": "dt",
+   "date": "1938–1975",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "The Dies Committee, formed in 1938, became the permanent House Un-American Activities Committee in 1945. In October 1947 it subpoenaed screenwriters, directors and producers; ten refused to answer questions on Communist Party membership, were cited for contempt and served 6 to 12 months in prison. Studios began a formal blacklist on November 25, 1947. Historians note little evidence tied the Ten to subversive acts; the House abolished the committee's successor in 1975.",
+   "response": "Committee members said they were exposing Communist infiltration; the Ten called the hearings unconstitutional.",
+   "sources": [
+    {
+     "name": "Britannica: Hollywood Ten",
+     "url": "https://www.britannica.com/topic/Hollywood-Ten"
+    },
+    {
+     "name": "History.com: Hollywood Ten",
+     "url": "https://www.history.com/articles/hollywood-ten"
+    },
+    {
+     "name": "Time: HUAC Hollywood hearings",
+     "url": "https://time.com/3513597/huac-hollywood-hearings"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "kparnell",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "HUAC chairman Rep. J. Parnell Thomas (R-NJ) convicted of payroll fraud",
+   "grade": "g1",
+   "date": "1948–1950",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "Republican",
+   "finding": "After columnist Drew Pearson reported in 1948 that Thomas put people on his House payroll who kicked back their salaries to him, he was indicted. He pleaded no contest in late 1949, was sentenced to 6 to 18 months and a $10,000 fine, and resigned on January 2, 1950. He served about nine months at Danbury prison, where two of the Hollywood Ten he had cited for contempt were also held.",
+   "response": "Thomas called the charges politically motivated before entering his plea.",
+   "sources": [
+    {
+     "name": "EBSCO: Columnist Drew Pearson Exposes Congressman's Corruption",
+     "url": "https://www.ebsco.com/research-starters/history/columnist-drew-pearson-exposes-congressmans-corruption"
+    },
+    {
+     "name": "Time: Investigations: Accuser Accused",
+     "url": "https://time.com/archive/6607140/investigations-accuser-accused/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "kmay",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Rep. Andrew J. May (D-KY), House Military Affairs chairman, convicted of taking bribes from war contractors",
+   "grade": "g1",
+   "date": "1946–1952",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "A Senate war-investigating committee found in 1946 that May, chairman of the House Military Affairs Committee, had pressed the Army on behalf of the Garsson brothers' munitions combine, which won tens of millions of dollars in wartime contracts. In July 1947 a federal jury convicted May and Murray and Henry Garsson of bribery and conspiracy to defraud the United States; payments to May totaled about $53,000. He served about nine months in prison, and Truman pardoned him in 1952.",
+   "response": "May maintained the payments were for his lumber company and not for official acts.",
+   "sources": [
+    {
+     "name": "Time: Sequel No. 2",
+     "url": "https://time.com/archive/6615640/sequel-no-2"
+    },
+    {
+     "name": "Wikipedia: Murray Garsson",
+     "url": "https://en.wikipedia.org/wiki/Murray_Garsson"
+    },
+    {
+     "name": "Wikipedia: List of American federal politicians convicted of crimes",
+     "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "kleche",
+   "area": "newdeal",
+   "level": "state",
+   "title": "Louisiana 'Hayride' scandals: Gov. Richard Leche (D) resigns and is convicted",
+   "grade": "g1",
+   "date": "1939–1940",
+   "year": 1940,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In 1939 federal prosecutors indicted Gov. Richard Leche, Louisiana State University president James Monroe Smith and other heirs of the Huey Long machine in what became known as the 'Louisiana Scandals.' Leche resigned on June 26, 1939, and in 1940 was convicted of mail fraud over kickbacks on state truck purchases and sentenced to ten years, the first Louisiana governor imprisoned. Smith fled to Canada, was returned and imprisoned for misusing university funds. Leche was paroled in 1945 and pardoned by Truman in 1953.",
+   "response": "Leche cited ill health when he resigned.",
+   "sources": [
+    {
+     "name": "64 Parishes: Richard W. Leche",
+     "url": "https://64parishes.org/entry/richard-w-leche/"
+    },
+    {
+     "name": "Louisiana Secretary of State: Richard W. Leche",
+     "url": "https://www.sos.la.gov/HistoricalResources/AboutLouisiana/LouisianaGovernors1877-Present/Pages/RichardWLeche.aspx"
+    },
+    {
+     "name": "National Governors Association: Richard Webster Leche",
+     "url": "https://www.nga.org/governor/richard-webster-leche"
+    }
+   ],
+   "state": "LA",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "krfc",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Reconstruction Finance Corporation 'favoritism and influence' scandal",
+   "grade": "g4",
+   "date": "1950–1951",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "A Senate Banking subcommittee led by J. William Fulbright reported in February 1951 that the independence and integrity of the Reconstruction Finance Corporation had been impaired by outside influence on its loans, naming people close to the White House. A White House stenographer received a mink coat linked to a lawyer who arranged RFC loans; the coat became a symbol of the 'mess in Washington.' Truman had to reconsider his renominations of the RFC board, and Congress replaced the board with a single administrator later in 1951.",
+   "response": "Truman publicly dismissed the interim report and said the senators were trying to dictate appointments.",
+   "sources": [
+    {
+     "name": "Truman Library: President's News Conference, February 8, 1951",
+     "url": "https://www.trumanlibrary.gov/library/public-papers/33/presidents-news-conference"
+    },
+    {
+     "name": "Time: National Affairs: The First Mink",
+     "url": "https://time.com/archive/6886641/national-affairs-the-first-mink"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "kcra64",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Civil Rights Act of 1964 bans segregation in public accommodations and job discrimination",
+   "grade": "ac",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Signed by Johnson on July 2, 1964 after a record Senate filibuster was broken by cloture, the Act outlawed discrimination in public accommodations, barred employment discrimination (Title VII), created the Equal Employment Opportunity Commission and barred discrimination in federally funded programs. It was the most sweeping civil rights law since Reconstruction but left voting barriers largely unaddressed.",
+   "response": "Most Southern Democrats opposed it; a larger share of Republicans than Democrats voted for it in both chambers.",
+   "sources": [
+    {
+     "name": "Library of Congress: The Civil Rights Act of 1964 (exhibit epilogue)",
+     "url": "https://loc.gov/exhibits/civil-rights-act/epilogue.html"
+    },
+    {
+     "name": "House history: Civil Rights (archived)",
+     "url": "https://webarchive.library.unt.edu/web/20170118214717/http://history.house.gov/Exhibitions-and-Publications/Civil-Rights/Civil-Rights"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kvra65",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Voting Rights Act of 1965 bans discriminatory voting practices and requires federal preclearance",
+   "grade": "lw",
+   "date": "1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After 'Bloody Sunday' in Selma, Congress passed and Johnson signed the Voting Rights Act on August 6, 1965. It banned literacy tests and other discriminatory practices, let federal examiners register voters, and under Section 5 required jurisdictions with a history of discrimination to get federal approval before changing voting rules, using the Section 4(b) coverage formula. In Shelby County v. Holder (2013) the Supreme Court struck down that formula, ending preclearance; Section 2 suits remain.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Park Service: Voting Rights Act of 1965",
+     "url": "https://www.nps.gov/articles/votingrightsact.htm"
+    },
+    {
+     "name": "Britannica: Voting Rights Act",
+     "url": "https://britannica.com:443/event/Voting-Rights-Act"
+    },
+    {
+     "name": "Reagan Library: The Dawn of the Voting Rights Act",
+     "url": "https://www.reaganlibrary.gov/dawn-voting-rights-act-voting-rights-act-1965"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kmedicare",
+   "area": "watergate",
+   "level": "president",
+   "title": "Johnson signs Medicare and Medicaid into law",
+   "grade": "ac",
+   "date": "1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "On July 30, 1965, at the Truman Library in Independence, Missouri, Johnson signed the Social Security Amendments creating Medicare health insurance for people 65 and older and Medicaid for low-income people; Harry Truman, who had proposed national health insurance 20 years earlier, received the first Medicare card. About 19 million older Americans enrolled when Medicare began in July 1966.",
+   "response": "The American Medical Association had campaigned against it as 'socialized medicine.'",
+   "sources": [
+    {
+     "name": "National Archives: Medicare and Medicaid Act (Milestone Documents)",
+     "url": "https://www.archives.gov/milestone-documents/medicare-and-medicaid-act"
+    },
+    {
+     "name": "Senate.gov: Medicare Signed Into Law",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Medicare_Signed_Into_Law.htm"
+    },
+    {
+     "name": "CMS: Tracing the History of CMS Programs",
+     "url": "https://WWW.CMS.GOV/about-cms/agency-information/history/downloads/bushsignmma2003.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kfoia66",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Freedom of Information Act of 1966 creates a public right to federal records",
+   "grade": "ac",
+   "date": "1966",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After a decade-long push led by Rep. John Moss (D-CA), Congress passed the Freedom of Information Act, which Johnson signed on July 4, 1966, despite agency opposition. It gave any person a right to request federal agency records, subject to exemptions, and to sue when denied. Weak deadlines and broad exemptions led to its 1974 strengthening.",
+   "response": "Johnson signed it reluctantly after agencies objected.",
+   "sources": [
+    {
+     "name": "National Security Archive: FOIA Legislative History",
+     "url": "https://nsarchive.gwu.edu/foia/foia-legislative-history"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kfoia74",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congress overrides Ford's veto to strengthen FOIA",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "After Watergate, Congress passed amendments setting response deadlines, allowing judges to review classified records in camera, and awarding attorney fees. Ford vetoed the bill on October 17, 1974, on advice that court review of classification was unconstitutional; the House overrode 371–31 on November 20 and the Senate 65–27 on November 21. The amendments are the basis for most modern FOIA litigation over executive records.",
+   "response": "Ford said the bill would harm national security and intelligence sources; declassified records show Rumsfeld, Cheney and Antonin Scalia urged the veto.",
+   "sources": [
+    {
+     "name": "House History: Historical Highlight, FOIA veto override",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/35741"
+    },
+    {
+     "name": "National Archives FOIA blog: 1974 FOIA Amendments Mark Golden Anniversary",
+     "url": "https://foia.blogs.archives.gov/2024/11/21/1974-foia-amendments-mark-golden-anniversary"
+    },
+    {
+     "name": "National Security Archive: Ford veto documents",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB142/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kprivacy",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Privacy Act of 1974 limits federal agencies' collection and sharing of personal records",
+   "grade": "lw",
+   "date": "1974–1975",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "Passed in response to illegal surveillance exposed in Watergate and FBI COINTELPRO, and to growing computerized government files, the Act was signed by Ford on December 31, 1974 and took effect September 27, 1975. It bars agencies from disclosing records about individuals without consent except under listed exceptions, requires public notice of record systems, and gives people the right to see and correct their files. The Justice Department calls it a difficult statute to apply because of imprecise language and limited legislative history.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Justice Department OPCL: Overview of the Privacy Act, Introduction",
+     "url": "https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction"
+    },
+    {
+     "name": "Justice Department OPCL: Legislative History",
+     "url": "https://www.justice.gov/archives/opcl/legislative-history"
+    },
+    {
+     "name": "IAPP: Watergate and the Privacy Act of 1974",
+     "url": "https://iapp.org/news/a/a-view-from-dc-watergate-and-the-privacy-act-of-1974"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "knixongsa",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Nixon v. Administrator of General Services upholds federal seizure of Nixon's papers and tapes",
+   "grade": "lw",
+   "date": "1974–1977",
+   "year": 1977,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After resigning, Nixon signed an agreement with the General Services Administration giving him control of his papers and tapes, including the right to destroy recordings. Congress voided it with the Presidential Recordings and Materials Preservation Act of December 1974, placing the materials in federal custody. On June 28, 1977 the Supreme Court ruled 7–2 that the law did not violate separation of powers, executive privilege or Nixon's privacy.",
+   "response": "Nixon argued the Act was an unconstitutional bill of attainder aimed at him personally.",
+   "sources": [
+    {
+     "name": "Library of Congress: U.S. Reports, 433 U.S. 425",
+     "url": "https://www.loc.gov/item/usrep433425"
+    },
+    {
+     "name": "First Amendment Encyclopedia: Nixon v. Administrator of General Services",
+     "url": "https://firstamendment.mtsu.edu/article/nixon-v-administrator-of-general-services-1977/"
+    },
+    {
+     "name": "National Archives Prologue: More Than Watergate: The PRMPA",
+     "url": "https://prologue.blogs.archives.gov/2024/12/19/more-than-watergate-the-prmpa"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kpra",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Presidential Records Act of 1978 makes presidential records public property",
+   "grade": "lw",
+   "date": "1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "Enacted in response to the fight over Nixon's papers, the Act established that the official records of Presidents and Vice Presidents belong to the public, not the officeholder, and pass to the National Archives at the end of an administration. It applies to records created on or after January 20, 1981, starting with Reagan. Its custody rules were central to the 2022–2024 classified-documents investigations of both Trump and Biden.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "National Archives: Presidential Records Act of 1978",
+     "url": "https://www.archives.gov/presidential-libraries/laws/1978-act.html"
+    },
+    {
+     "name": "Reagan Library: Presidential Records Act",
+     "url": "https://reaganlibrary.gov/presidential-records-act"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kfbiterm",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Congress limits FBI directors to a single ten-year term after Hoover's 48 years",
+   "grade": "lw",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "J. Edgar Hoover led the Bureau from 1924 until his death in 1972, a tenure that later inquiries into COINTELPRO showed had escaped close oversight. After Senate-passed bills died in 1974 and 1975, Congress in October 1976 (Public Law 94-503, sponsored by Sen. Robert Byrd) limited directors to one ten-year term, non-renewable so a director would have no incentive to curry favor with the President. The Senate report said it did not limit the President's power to remove a director.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "CRS: FBI Director: Appointment and Tenure (R41850)",
+     "url": "https://www.everycrsreport.com/reports/R41850.html"
+    },
+    {
+     "name": "Lawfare: Why did Congress set a ten-year term for the FBI director?",
+     "url": "https://www.lawfaremedia.org/article/why-did-congress-set-ten-year-term-fbi-director"
+    },
+    {
+     "name": "Senate Report 112-23",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-112srpt23/html/CRPT-112srpt23.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "klance",
+   "area": "watergate",
+   "level": "executive",
+   "title": "OMB Director Bert Lance resigns over banking practices; later acquitted",
+   "grade": "g3",
+   "date": "1977–1980",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Bert Lance, Carter's budget director and a Georgia banker, came under federal and Senate scrutiny in 1977 over large overdrafts and loans at banks he had run, including Calhoun First National Bank. He resigned on September 21, 1977. Indicted on bank-fraud charges, he was acquitted of nine counts in April 1980 after a 16-week trial; the jury deadlocked on three and prosecutors dropped them.",
+   "response": "Carter defended Lance at first, saying 'Bert, I'm proud of you'; Lance said the practices were common among rural bankers.",
+   "sources": [
+    {
+     "name": "New Georgia Encyclopedia: Bert Lance",
+     "url": "https://www.georgiaencyclopedia.org/articles/government-politics/bert-lance-1931-2013"
+    },
+    {
+     "name": "NBC News: Bert Lance, OMB director under Jimmy Carter, dies at 82",
+     "url": "https://www.nbcnews.com/news/us-news/bert-lance-omb-director-under-jimmy-carter-dies-82-flna6C10930964"
+    },
+    {
+     "name": "American Presidency Project: Carter news conference on Lance",
+     "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-124"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kbillycarter",
+   "area": "watergate",
+   "level": "president",
+   "title": "President's brother Billy Carter registers as an agent of Libya after $220,000 payment",
+   "grade": "g4",
+   "date": "1979–1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Billy Carter, the President's brother, took trips to Libya and received $220,000 from the Libyan government, which he called a loan. He registered under the Foreign Agents Registration Act in July 1980 only after the Justice Department sued; earlier letters urging him to register were ignored. A Senate Judiciary subcommittee reported in October 1980 that he and the White House showed poor judgment but found no crime, and that the Attorney General had not acted improperly in telling the President his brother needed to register.",
+   "response": "The White House said the report confirmed there was no interference in the Justice Department investigation.",
+   "sources": [
+    {
+     "name": "Senate Report 96-1015: Inquiry into the Matter of Billy Carter and Libya",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/961015.pdf"
+    },
+    {
+     "name": "American Presidency Project: White House statement on the final report",
+     "url": "https://www.presidency.ucsb.edu/documents/billy-carters-activities-with-the-libyan-government-white-house-statement-the-final-report"
+    },
+    {
+     "name": "Christian Science Monitor: Senate Billygate panel: 'poor judgment, no crime'",
+     "url": "https://csmonitor.com/1980/1003/100319.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kkoreagate",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Koreagate: former Rep. Richard Hanna (D-CA) pleads guilty in South Korean influence scheme",
+   "grade": "g1",
+   "date": "1976–1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Investigations found that Korean businessman Tongsun Park, working with South Korean intelligence, gave cash and gifts to members of Congress to keep U.S. troops and aid flowing to Seoul. Park received immunity and testified in 1978, naming about 31 current and former members. Former Rep. Richard Hanna pleaded guilty to conspiracy to defraud the government and served about a year in prison; in October 1978 the House reprimanded Reps. Edward Roybal, John McFall and Charles Wilson (all D-CA).",
+   "response": "South Korea denied directing the scheme; reprimanded members said they had broken no law.",
+   "sources": [
+    {
+     "name": "EBSCO: U.S. Congress Members Are Implicated in Koreagate Scandal",
+     "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
+    },
+    {
+     "name": "Time: A House probe's meager results",
+     "url": "https://content.time.com/time/magazine/article/0,9171,946849,00.html"
+    },
+    {
+     "name": "Wikipedia: Koreagate",
+     "url": "https://en.wikipedia.org/wiki/Koreagate"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "kpassman",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Former Rep. Otto Passman (D-LA) acquitted in Koreagate bribery case",
+   "grade": "g3",
+   "date": "1978–1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Passman, long-time chairman of the House foreign aid appropriations subcommittee, was indicted in 1978 on charges of taking payments from Tongsun Park in connection with U.S. rice sales to South Korea. His trial was moved to his home district in Monroe, Louisiana, where a jury acquitted him in 1979. He and Hanna were the only members of Congress indicted in the scandal.",
+   "response": "Passman denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Wikipedia: Koreagate",
+     "url": "https://en.wikipedia.org/wiki/Koreagate"
+    },
+    {
+     "name": "EBSCO: U.S. Congress Members Are Implicated in Koreagate Scandal",
+     "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "khumphrey",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Humphrey's Executor v. United States limits the President's power to fire independent commissioners",
+   "grade": "lw",
+   "date": "1933–1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Roosevelt removed Federal Trade Commissioner William Humphrey in 1933 over policy differences, though the FTC Act allowed removal only for inefficiency, neglect of duty or malfeasance. On May 27, 1935 the Supreme Court ruled 9–0 that Congress could restrict removal of members of independent, quasi-legislative agencies, narrowing Myers v. United States (1926). The ruling underpinned for-cause protections at the FTC, NLRB, Federal Reserve and other agencies until Trump's 2025 firings put it before the Supreme Court in Trump v. Slaughter.",
+   "response": "Roosevelt argued the President must be able to remove officials who do not share his policies.",
+   "sources": [
+    {
+     "name": "Justia: Humphrey's Executor v. United States, 295 U.S. 602",
+     "url": "https://supreme.justia.com/us/295/602"
+    },
+    {
+     "name": "Cornell LII Wex: Humphrey's Executor",
+     "url": "https://www.law.cornell.edu/wex/Humphreys_Executor"
+    },
+    {
+     "name": "Library of Congress: U.S. Reports, 295 U.S. 602",
+     "url": "https://www.loc.gov/resource/usrep.usrep295602"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
   }
  ],
  "links": [
@@ -20006,6 +22703,846 @@
    "to": "swmswelfare",
    "type": "proven_money_flow",
    "why": "New's nonprofit was the main conduit through which Davis's agency moved TANF money to favored projects."
+  },
+  {
+   "id": "L683",
+   "from": "xwright",
+   "to": "xgingrich",
+   "type": "timing_or_shared_actors",
+   "why": "Gingrich filed the complaint that toppled Speaker Wright in 1989; in 1997 he became the first Speaker reprimanded by the House."
+  },
+  {
+   "id": "L684",
+   "from": "chousebank",
+   "to": "xrostenkowski",
+   "type": "timing_or_shared_actors",
+   "why": "The House bank and House Post Office scandals broke together in 1992 and fed the same wave of anti-incumbent anger."
+  },
+  {
+   "id": "L685",
+   "from": "xrostenkowski",
+   "to": "xclintonmembers",
+   "type": "documented_sequence",
+   "why": "Rostenkowski's 1996 mail-fraud plea was erased by Clinton's December 2000 pardon."
+  },
+  {
+   "id": "L686",
+   "from": "xreynolds",
+   "to": "xclintonmembers",
+   "type": "documented_sequence",
+   "why": "Clinton commuted Reynolds's federal fraud sentence on January 20, 2001."
+  },
+  {
+   "id": "L687",
+   "from": "xclintonmembers",
+   "to": "pmarcrich",
+   "type": "timing_or_shared_actors",
+   "why": "Both were part of Clinton's late-term clemency wave."
+  },
+  {
+   "id": "L688",
+   "from": "ccunningham",
+   "to": "xoce2008",
+   "type": "documented_sequence",
+   "why": "The Cunningham bribery case was among the scandals cited in creating an independent House ethics office."
+  },
+  {
+   "id": "L689",
+   "from": "cabramoff",
+   "to": "xoce2008",
+   "type": "documented_sequence",
+   "why": "The Abramoff and Ney convictions prompted the 2007–2008 ethics task force that produced H.Res. 895."
+  },
+  {
+   "id": "L690",
+   "from": "chloga",
+   "to": "xoce2008",
+   "type": "timing_or_shared_actors",
+   "why": "Both were Democratic ethics reforms adopted by the 110th Congress after the 2006 elections."
+  },
+  {
+   "id": "L691",
+   "from": "xoce2008",
+   "to": "crangel",
+   "type": "timing_or_shared_actors",
+   "why": "Rangel's case was one of the first major House ethics cases after the independent office was created."
+  },
+  {
+   "id": "L692",
+   "from": "xcovidtrades",
+   "to": "cstockact",
+   "type": "documented_sequence",
+   "why": "The 2020 senators' trades were investigated under the STOCK Act's insider-trading duty."
+  },
+  {
+   "id": "L693",
+   "from": "xcovidtrades",
+   "to": "cstocktrade",
+   "type": "documented_sequence",
+   "why": "The 2020 trades became the leading example cited in bills to ban members from trading stocks."
+  },
+  {
+   "id": "L694",
+   "from": "xcovidtrades",
+   "to": "ccollins",
+   "type": "timing_or_shared_actors",
+   "why": "Collins's 2019 plea was the first insider-trading conviction of a sitting member; the 2020 probes ended without charges."
+  },
+  {
+   "id": "L695",
+   "from": "ccollins",
+   "to": "xdec2020clemency",
+   "type": "documented_sequence",
+   "why": "Trump pardoned Collins in December 2020 while he was serving 26 months."
+  },
+  {
+   "id": "L696",
+   "from": "chunter",
+   "to": "xdec2020clemency",
+   "type": "documented_sequence",
+   "why": "Trump pardoned Hunter in December 2020 before he reported to prison."
+  },
+  {
+   "id": "L697",
+   "from": "xstockman",
+   "to": "xdec2020clemency",
+   "type": "documented_sequence",
+   "why": "Trump commuted Stockman's 10-year sentence the same day."
+  },
+  {
+   "id": "L698",
+   "from": "xdec2020clemency",
+   "to": "pmuellerpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Both were part of the December 2020 post-election clemency wave."
+  },
+  {
+   "id": "L699",
+   "from": "xrenzi",
+   "to": "xdec2020clemency",
+   "type": "timing_or_shared_actors",
+   "why": "Renzi's January 20, 2021 pardon followed the December 2020 grants to Republican ex-members."
+  },
+  {
+   "id": "L700",
+   "from": "xgrimm",
+   "to": "xtrump2025members",
+   "type": "documented_sequence",
+   "why": "Grimm's May 2025 pardon is one of the 2025 grants to ex-members."
+  },
+  {
+   "id": "L701",
+   "from": "xfortenberry",
+   "to": "xtrump2025members",
+   "type": "documented_sequence",
+   "why": "DOJ's January 2025 dismissal ended the Fortenberry retrial."
+  },
+  {
+   "id": "L702",
+   "from": "csantos",
+   "to": "xtrump2025members",
+   "type": "documented_sequence",
+   "why": "Trump commuted Santos's 87-month sentence in October 2025."
+  },
+  {
+   "id": "L703",
+   "from": "ccuellar",
+   "to": "xtrump2025members",
+   "type": "documented_sequence",
+   "why": "Trump pardoned Cuellar, a Democrat, before trial in December 2025."
+  },
+  {
+   "id": "L704",
+   "from": "xtrump2025members",
+   "to": "donorpardons",
+   "type": "timing_or_shared_actors",
+   "why": "The ex-member grants are part of the same 2025 clemency pattern."
+  },
+  {
+   "id": "L705",
+   "from": "xtrump2025members",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Ex-members' clemency is part of the larger 2025 pattern of how clemency was granted."
+  },
+  {
+   "id": "L706",
+   "from": "xfortenberry",
+   "to": "adams",
+   "type": "timing_or_shared_actors",
+   "why": "Both politicians' cases were dropped by the new Justice Department leadership in early 2025."
+  },
+  {
+   "id": "L707",
+   "from": "xfattah",
+   "to": "cmcdonnellv",
+   "type": "documented_sequence",
+   "why": "After McDonnell narrowed 'official act,' some of Fattah's bribery counts were vacated, but he was resentenced to 10 years."
+  },
+  {
+   "id": "L708",
+   "from": "cabscam",
+   "to": "xtraficant",
+   "type": "timing_or_shared_actors",
+   "why": "Traficant's 2002 expulsion was the first since Abscam's Michael Myers in 1980."
+  },
+  {
+   "id": "L709",
+   "from": "xtraficant",
+   "to": "csantos",
+   "type": "timing_or_shared_actors",
+   "why": "Santos's 2023 expulsion was the next after Traficant and the first without a criminal conviction."
+  },
+  {
+   "id": "L710",
+   "from": "xgosar",
+   "to": "xschiffcensure",
+   "type": "timing_or_shared_actors",
+   "why": "The 2021 Gosar censure opened a run of partisan censures, with Republicans censuring Schiff in 2023."
+  },
+  {
+   "id": "L711",
+   "from": "xschiffcensure",
+   "to": "xtlaib",
+   "type": "timing_or_shared_actors",
+   "why": "Tlaib and Bowman were censured in the same year, the most censures in one year in decades."
+  },
+  {
+   "id": "L712",
+   "from": "xbowman",
+   "to": "xgreen",
+   "type": "timing_or_shared_actors",
+   "why": "Green's 2025 censure continued the run of censures of members after 2021."
+  },
+  {
+   "id": "L713",
+   "from": "xmciver",
+   "to": "contractors",
+   "type": "timing_or_shared_actors",
+   "why": "The clash took place at Delaney Hall, a privately run ICE detention center."
+  },
+  {
+   "id": "L714",
+   "from": "xmciver",
+   "to": "comeyjames",
+   "type": "alleged_causation",
+   "why": "Democrats cite McIver's case, like the Comey and James indictments, as prosecution of administration critics; DOJ denies political motive."
+  },
+  {
+   "id": "L715",
+   "from": "xdurenberger",
+   "to": "ckeating5",
+   "type": "timing_or_shared_actors",
+   "why": "The Senate Ethics Committee handled the Durenberger denunciation and the Keating Five inquiry in the same period."
+  },
+  {
+   "id": "L716",
+   "from": "xstevens",
+   "to": "cabramoff",
+   "type": "timing_or_shared_actors",
+   "why": "Both arose from mid-2000s federal corruption probes of gifts to members; Stevens's case collapsed over withheld evidence."
+  },
+  {
+   "id": "L717",
+   "from": "snmandel",
+   "to": "cmcnally",
+   "type": "documented_sequence",
+   "why": "A federal judge vacated Mandel's mail-fraud conviction in 1987 because McNally held the statute did not cover honest-services theories."
+  },
+  {
+   "id": "L718",
+   "from": "snkilpatrick",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Kilpatrick's convictions included extortion of city contractors under color of official right, the Hobbs Act theory."
+  },
+  {
+   "id": "L719",
+   "from": "sndimora",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Dimora was convicted of Hobbs Act conspiracy for trading official favors for gifts."
+  },
+  {
+   "id": "L720",
+   "from": "sndimora",
+   "to": "cmcdonnellv",
+   "type": "documented_sequence",
+   "why": "In 2022 a judge vacated two Dimora counts and cut five years from his sentence, applying McDonnell's narrower 'official act' definition."
+  },
+  {
+   "id": "L721",
+   "from": "snkilpatrick",
+   "to": "cblago",
+   "type": "timing_or_shared_actors",
+   "why": "Both big-city/state Democratic corruption convicts received Trump clemency (Kilpatrick in 2021, Blagojevich in 2020 and 2025)."
+  },
+  {
+   "id": "L722",
+   "from": "snkilpatrick",
+   "to": "donorpardons",
+   "type": "timing_or_shared_actors",
+   "why": "Kilpatrick's commutation is part of the record of politically connected clemency for corruption convicts."
+  },
+  {
+   "id": "L723",
+   "from": "sndimasi",
+   "to": "cskilling",
+   "type": "documented_sequence",
+   "why": "DiMasi's 2011 honest-services fraud conviction rested on the kickback theory that Skilling preserved."
+  },
+  {
+   "id": "L724",
+   "from": "sndimasi",
+   "to": "snmaethics",
+   "type": "documented_sequence",
+   "why": "DiMasi's resignation and indictment prompted the 2009 Massachusetts ethics and lobbying law."
+  },
+  {
+   "id": "L725",
+   "from": "snflaherty",
+   "to": "snfinneran",
+   "type": "timing_or_shared_actors",
+   "why": "Consecutive Massachusetts House speakers both resigned and pleaded guilty to federal crimes."
+  },
+  {
+   "id": "L726",
+   "from": "snfinneran",
+   "to": "sndimasi",
+   "type": "timing_or_shared_actors",
+   "why": "DiMasi succeeded Finneran and became the third consecutive speaker convicted."
+  },
+  {
+   "id": "L727",
+   "from": "sncoingate",
+   "to": "sntaft",
+   "type": "documented_sequence",
+   "why": "The Coingate investigation of Tom Noe led Taft to disclose unreported golf outings with Noe, producing his ethics conviction."
+  },
+  {
+   "id": "L728",
+   "from": "sncoingate",
+   "to": "chouseholder",
+   "type": "timing_or_shared_actors",
+   "why": "Both Ohio Republican pay-to-play scandals involved donors receiving state money or legislation."
+  },
+  {
+   "id": "L729",
+   "from": "sntaft",
+   "to": "chouseholder",
+   "type": "timing_or_shared_actors",
+   "why": "Ohio's two major 21st-century Republican scandals: a governor's ethics conviction and a speaker's bribery conviction."
+  },
+  {
+   "id": "L730",
+   "from": "chouseholder",
+   "to": "snhhexpel",
+   "type": "documented_sequence",
+   "why": "Householder's federal HB6 indictment led the Ohio House to expel him."
+  },
+  {
+   "id": "L731",
+   "from": "cfirstenergy",
+   "to": "snhhexpel",
+   "type": "proven_money_flow",
+   "why": "FirstEnergy's roughly $60 million routed through Householder's Generation Now fund was the money at the center of his expulsion."
+  },
+  {
+   "id": "L732",
+   "from": "sncaucus",
+   "to": "sngab",
+   "type": "documented_sequence",
+   "why": "The caucus scandal led Wisconsin to create the nonpartisan Government Accountability Board in 2007."
+  },
+  {
+   "id": "L733",
+   "from": "sncaucus",
+   "to": "cbonusgate",
+   "type": "timing_or_shared_actors",
+   "why": "Both scandals involved legislative caucus staff paid with public money to do campaign work."
+  },
+  {
+   "id": "L734",
+   "from": "snfumo",
+   "to": "cbonusgate",
+   "type": "timing_or_shared_actors",
+   "why": "Fumo's misuse of Senate staff for political work paralleled Pennsylvania's Bonusgate prosecutions in the same years."
+  },
+  {
+   "id": "L735",
+   "from": "snoriemelvin",
+   "to": "cbonusgate",
+   "type": "timing_or_shared_actors",
+   "why": "Orie Melvin was convicted of the same pattern, using state-paid staff for campaigns, prosecuted in the Bonusgate era."
+  },
+  {
+   "id": "L736",
+   "from": "snlarsen",
+   "to": "snoriemelvin",
+   "type": "timing_or_shared_actors",
+   "why": "Larsen and Orie Melvin are the only sitting Pennsylvania Supreme Court justices convicted of crimes."
+  },
+  {
+   "id": "L737",
+   "from": "crowland",
+   "to": "snctcfra",
+   "type": "documented_sequence",
+   "why": "Rowland's resignation and guilty plea drove passage of Connecticut's 2005 public-financing and contractor-ban law."
+  },
+  {
+   "id": "L738",
+   "from": "snganim",
+   "to": "snctcfra",
+   "type": "timing_or_shared_actors",
+   "why": "Ganim's 2003 conviction was among the Connecticut scandals cited in the push for the 2005 reform."
+  },
+  {
+   "id": "L739",
+   "from": "snctcfra",
+   "to": "cbuckley",
+   "type": "documented_sequence",
+   "why": "Connecticut designed its program as voluntary public financing with contribution bans, the model Buckley v. Valeo permits."
+  },
+  {
+   "id": "L740",
+   "from": "snctcfra",
+   "to": "ccitizensu",
+   "type": "timing_or_shared_actors",
+   "why": "Connecticut's public financing remained a state-level counterweight as Citizens United expanded independent spending."
+  },
+  {
+   "id": "L741",
+   "from": "snbidrig",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Cammarano and other Bid Rig officials pleaded guilty to Hobbs Act extortion conspiracy."
+  },
+  {
+   "id": "L742",
+   "from": "snsharpejames",
+   "to": "snaddonizio",
+   "type": "timing_or_shared_actors",
+   "why": "Two Newark mayors convicted of federal corruption crimes four decades apart."
+  },
+  {
+   "id": "L743",
+   "from": "snpvb",
+   "to": "ctweed",
+   "type": "timing_or_shared_actors",
+   "why": "Machine-era New York City corruption: party bosses profiting from city contracts a century apart."
+  },
+  {
+   "id": "L744",
+   "from": "sncurley",
+   "to": "fhague",
+   "type": "timing_or_shared_actors",
+   "why": "Curley in Boston and Hague in Jersey City ran contemporary Democratic urban machines that drew federal prosecution or scrutiny."
+  },
+  {
+   "id": "L745",
+   "from": "sncurley",
+   "to": "fpendergast",
+   "type": "timing_or_shared_actors",
+   "why": "Curley and Pendergast, both Democratic city bosses, were federally convicted within a decade of each other; Truman, a Pendergast protégé, granted Curley clemency."
+  },
+  {
+   "id": "L746",
+   "from": "sndiprete",
+   "to": "sncianci",
+   "type": "timing_or_shared_actors",
+   "why": "Rhode Island's governor and Providence's mayor were both convicted of bribery-related crimes within four years."
+  },
+  {
+   "id": "L747",
+   "from": "sncianci",
+   "to": "snfox",
+   "type": "timing_or_shared_actors",
+   "why": "Providence licensing corruption reappeared when Speaker Fox, a city licensing board official, took a liquor-license bribe."
+  },
+  {
+   "id": "L748",
+   "from": "snhevesi",
+   "to": "csilver",
+   "type": "timing_or_shared_actors",
+   "why": "Albany pay-to-play cases: the state comptroller and Assembly speaker were both convicted."
+  },
+  {
+   "id": "L749",
+   "from": "snfof",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "Bock was convicted of federal-programs bribery under 18 U.S.C. 666, the statute Snyder narrowed to exclude gratuities."
+  },
+  {
+   "id": "L750",
+   "from": "snfof",
+   "to": "minneapolis",
+   "type": "alleged_causation",
+   "why": "The administration cited Minnesota benefit-fraud cases including Feeding Our Future when justifying its 2025–2026 Minneapolis enforcement surge."
+  },
+  {
+   "id": "L751",
+   "from": "snmandel",
+   "to": "wagnew",
+   "type": "timing_or_shared_actors",
+   "why": "Two Maryland governors convicted in the 1970s; Agnew's bribery case also dated from his time in Maryland office."
+  },
+  {
+   "id": "L752",
+   "from": "snkidscash",
+   "to": "snoriemelvin",
+   "type": "timing_or_shared_actors",
+   "why": "Pennsylvania judicial corruption cases that led to calls for judicial ethics and selection reform."
+  },
+  {
+   "id": "L753",
+   "from": "hwhiskeypardon",
+   "to": "kpardonclause",
+   "type": "documented_sequence",
+   "why": "Washington's Whiskey Rebellion amnesty was the first use of the Pardon Clause."
+  },
+  {
+   "id": "L754",
+   "from": "kpardonclause",
+   "to": "kgarland",
+   "type": "documented_sequence",
+   "why": "Ex parte Garland interpreted the clause as unlimited except for impeachment."
+  },
+  {
+   "id": "L755",
+   "from": "kgarland",
+   "to": "wnixonpardon",
+   "type": "documented_sequence",
+   "why": "Ford's pardon of Nixon before any charge relied on Garland's holding that a pardon can precede conviction."
+  },
+  {
+   "id": "L756",
+   "from": "kgarland",
+   "to": "ppreemptive",
+   "type": "documented_sequence",
+   "why": "Biden's preemptive pardons rely on the same Garland principle that pardons may come before charges."
+  },
+  {
+   "id": "L757",
+   "from": "kpardonclause",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "The January 6 pardons were issued under the Pardon Clause, which Congress cannot limit."
+  },
+  {
+   "id": "L758",
+   "from": "kpardonclause",
+   "to": "donorpardons",
+   "type": "documented_sequence",
+   "why": "Donor-linked pardons test the clause's lack of any check other than impeachment and elections."
+  },
+  {
+   "id": "L759",
+   "from": "kpardonclause",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Clemency statistics measure how presidents use the power the clause created."
+  },
+  {
+   "id": "L760",
+   "from": "kapprops",
+   "to": "kantidefic",
+   "type": "documented_sequence",
+   "why": "The Antideficiency Act enforces the Appropriations Clause against agency overspending."
+  },
+  {
+   "id": "L761",
+   "from": "kapprops",
+   "to": "himpound1803",
+   "type": "documented_sequence",
+   "why": "Jefferson's deferral of gunboat funds is cited as the first test of who controls appropriated money."
+  },
+  {
+   "id": "L762",
+   "from": "kapprops",
+   "to": "impound",
+   "type": "documented_sequence",
+   "why": "Withholding money Congress approved raises the same Appropriations Clause question."
+  },
+  {
+   "id": "L763",
+   "from": "kapprops",
+   "to": "kbudgetact",
+   "type": "documented_sequence",
+   "why": "The 1921 Act built the budget and audit machinery that enforces Congress's power of the purse."
+  },
+  {
+   "id": "L764",
+   "from": "kantidefic",
+   "to": "rifs",
+   "type": "documented_sequence",
+   "why": "Shutdowns, and the layoffs attempted during them, flow from the Antideficiency Act's bar on spending during funding lapses."
+  },
+  {
+   "id": "L765",
+   "from": "kbudgetact",
+   "to": "wica",
+   "type": "documented_sequence",
+   "why": "The 1974 Impoundment Control Act gave the GAO created in 1921 a role in policing withheld funds."
+  },
+  {
+   "id": "L766",
+   "from": "kbudgetact",
+   "to": "pukrainehold",
+   "type": "documented_sequence",
+   "why": "GAO, created by the 1921 Act, ruled the Ukraine aid hold unlawful."
+  },
+  {
+   "id": "L767",
+   "from": "kbudgetact",
+   "to": "impound",
+   "type": "documented_sequence",
+   "why": "GAO's impoundment rulings on 2025–2026 withholdings rest on authority from the 1921 Act."
+  },
+  {
+   "id": "L768",
+   "from": "kchinexcl",
+   "to": "gwongkimark",
+   "type": "documented_sequence",
+   "why": "Wong Kim Ark, a U.S.-born son of Chinese immigrants, was denied re-entry under the exclusion laws, producing the birthright ruling."
+  },
+  {
+   "id": "L769",
+   "from": "kplessy",
+   "to": "kbrown",
+   "type": "documented_sequence",
+   "why": "Brown rejected Plessy's 'separate but equal' doctrine for public schools."
+  },
+  {
+   "id": "L770",
+   "from": "kbrown",
+   "to": "nlittlerock",
+   "type": "documented_sequence",
+   "why": "Eisenhower sent troops to Little Rock to enforce desegregation ordered under Brown."
+  },
+  {
+   "id": "L771",
+   "from": "kbrown",
+   "to": "nfaubus",
+   "type": "documented_sequence",
+   "why": "Faubus defied court orders implementing Brown."
+  },
+  {
+   "id": "L772",
+   "from": "kbrown",
+   "to": "kcra64",
+   "type": "documented_sequence",
+   "why": "Resistance to Brown led Congress to add enforcement tools, including school desegregation suits, in the 1964 Act."
+  },
+  {
+   "id": "L773",
+   "from": "kcra64",
+   "to": "kvra65",
+   "type": "documented_sequence",
+   "why": "The 1964 Act left voting barriers largely unaddressed, leading to the Voting Rights Act a year later."
+  },
+  {
+   "id": "L774",
+   "from": "g15th",
+   "to": "kvra65",
+   "type": "documented_sequence",
+   "why": "The VRA enforced the 15th Amendment's ban on racial discrimination in voting."
+  },
+  {
+   "id": "L775",
+   "from": "kvra65",
+   "to": "fshelby",
+   "type": "documented_sequence",
+   "why": "Shelby County v. Holder struck down the VRA's Section 4(b) coverage formula, ending preclearance."
+  },
+  {
+   "id": "L776",
+   "from": "ktwea",
+   "to": "knixonsurcharge",
+   "type": "documented_sequence",
+   "why": "Yoshida upheld Nixon's surcharge under Section 5(b) of the Trading with the Enemy Act."
+  },
+  {
+   "id": "L777",
+   "from": "ktwea",
+   "to": "kieepa",
+   "type": "documented_sequence",
+   "why": "IEEPA was written to restrict and replace peacetime use of TWEA powers."
+  },
+  {
+   "id": "L778",
+   "from": "knixonsurcharge",
+   "to": "kieepa",
+   "type": "documented_sequence",
+   "why": "Congress's reaction to open-ended emergency uses of TWEA, including the 1971 surcharge, shaped IEEPA."
+  },
+  {
+   "id": "L779",
+   "from": "kieepa",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "Trump's 2025 tariffs were the first use of IEEPA to impose tariffs; courts struck them down."
+  },
+  {
+   "id": "L780",
+   "from": "knixonsurcharge",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "The Trump administration cited Yoshida as precedent for emergency tariffs under IEEPA."
+  },
+  {
+   "id": "L781",
+   "from": "ksmoot",
+   "to": "kbingham",
+   "type": "timing_or_shared_actors",
+   "why": "Bingham's censure arose from lobbyist access during the writing of the Smoot-Hawley tariff."
+  },
+  {
+   "id": "L782",
+   "from": "nfara",
+   "to": "kbillycarter",
+   "type": "documented_sequence",
+   "why": "Billy Carter was required to register as Libya's agent under the 1938 Foreign Agents Registration Act."
+  },
+  {
+   "id": "L783",
+   "from": "khuac",
+   "to": "kparnell",
+   "type": "timing_or_shared_actors",
+   "why": "Thomas chaired HUAC during the 1947 Hollywood hearings before his own conviction."
+  },
+  {
+   "id": "L784",
+   "from": "khuac",
+   "to": "nmccensure",
+   "type": "timing_or_shared_actors",
+   "why": "HUAC and McCarthy's Senate hearings were parallel anti-Communist investigations of the same period."
+  },
+  {
+   "id": "L785",
+   "from": "ntrumancomm",
+   "to": "kmay",
+   "type": "documented_sequence",
+   "why": "The Senate war-investigating committee founded by Truman exposed May's dealings with the Garsson contractors."
+  },
+  {
+   "id": "L786",
+   "from": "kleche",
+   "to": "fpendergast",
+   "type": "timing_or_shared_actors",
+   "why": "Both Democratic machines were brought down by federal prosecutions in 1939 under FDR's Justice Department."
+  },
+  {
+   "id": "L787",
+   "from": "krfc",
+   "to": "nbirscandal",
+   "type": "timing_or_shared_actors",
+   "why": "The RFC and tax-bureau scandals together formed the 1951 'mess in Washington' issue against Truman."
+  },
+  {
+   "id": "L788",
+   "from": "krfc",
+   "to": "nfivepct",
+   "type": "timing_or_shared_actors",
+   "why": "Both involved influence-peddlers with White House ties selling access to federal decisions."
+  },
+  {
+   "id": "L789",
+   "from": "kmedicare",
+   "to": "nsocsec",
+   "type": "documented_sequence",
+   "why": "Medicare and Medicaid were enacted as amendments to the Social Security Act of 1935."
+  },
+  {
+   "id": "L790",
+   "from": "kmedicare",
+   "to": "bpartd",
+   "type": "documented_sequence",
+   "why": "Medicare Part D in 2003 added drug coverage to the program created in 1965."
+  },
+  {
+   "id": "L791",
+   "from": "kfoia66",
+   "to": "kfoia74",
+   "type": "documented_sequence",
+   "why": "Weaknesses of the 1966 law led to the 1974 amendments."
+  },
+  {
+   "id": "L792",
+   "from": "wcointelpro",
+   "to": "kprivacy",
+   "type": "documented_sequence",
+   "why": "DOJ cites illegal surveillance such as COINTELPRO and Watergate as the reason for the Privacy Act."
+  },
+  {
+   "id": "L793",
+   "from": "wenemies",
+   "to": "kprivacy",
+   "type": "documented_sequence",
+   "why": "Nixon-era use of government files against opponents prompted limits on agency record sharing."
+  },
+  {
+   "id": "L794",
+   "from": "wnixonimpeach",
+   "to": "knixongsa",
+   "type": "documented_sequence",
+   "why": "After Nixon resigned, Congress seized his papers and tapes, which the Court upheld."
+  },
+  {
+   "id": "L795",
+   "from": "knixongsa",
+   "to": "kpra",
+   "type": "documented_sequence",
+   "why": "The fight over Nixon's materials led Congress to make all presidential records public property."
+  },
+  {
+   "id": "L796",
+   "from": "kpra",
+   "to": "docs",
+   "type": "documented_sequence",
+   "why": "Trump's classified documents case turned on records that belonged to the government under the PRA."
+  },
+  {
+   "id": "L797",
+   "from": "kpra",
+   "to": "pbidendocs",
+   "type": "documented_sequence",
+   "why": "The Hur investigation of Biden's retained documents also arose from records rules dating to the PRA era."
+  },
+  {
+   "id": "L798",
+   "from": "wcointelpro",
+   "to": "kfbiterm",
+   "type": "documented_sequence",
+   "why": "Revelations about Hoover's FBI prompted the ten-year limit on directors."
+  },
+  {
+   "id": "L799",
+   "from": "kkoreagate",
+   "to": "kpassman",
+   "type": "documented_sequence",
+   "why": "Passman was the second member indicted in the Koreagate investigation."
+  },
+  {
+   "id": "L800",
+   "from": "klance",
+   "to": "weiga",
+   "type": "alleged_causation",
+   "why": "The Lance affair is often cited among the pressures behind the financial-disclosure rules in the 1978 Ethics in Government Act."
+  },
+  {
+   "id": "L801",
+   "from": "gmyers",
+   "to": "khumphrey",
+   "type": "documented_sequence",
+   "why": "Humphrey's Executor narrowed Myers' broad presidential removal power."
+  },
+  {
+   "id": "L802",
+   "from": "khumphrey",
+   "to": "cook",
+   "type": "documented_sequence",
+   "why": "The attempted firing of Fed Governor Lisa Cook tested the for-cause removal protections Humphrey's Executor upheld."
   }
  ],
  "threads": [
