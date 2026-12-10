@@ -1,483 +1,702 @@
-hfranklinbox	1785	congress	Congress weighs Franklin's diamond portrait from Louis XVI
-hemolclause	1787	courts	Foreign Emoluments Clause written into the Constitution
-hdomemol	1787	courts	Domestic Emoluments Clause fixes the President's pay
-himpclause	1787	courts	Impeachment clause and its first uses (1789–1860)
-hbillofrights	1791	congress	Bill of Rights ratified
-hfirstparties	1792	congress	First parties form: Federalists and Democratic-Republicans
-hwhiskeypardon	1795	president	Washington issues first pardons and amnesty to Whiskey rebels
-hyazoo	1795	state	Yazoo land fraud: Georgia legislators bribed
-hblount	1797	congress	Senator William Blount impeached and expelled over plot
-hwarclause	1798	courts	Declare War Clause and the Quasi-War precedent
-halienenemies	1798	congress	Alien Enemies Act of 1798, still in force
-hsedition	1798	executive	Sedition Act prosecutions of opposition editors
-hlyon	1798	congress	Rep. Matthew Lyon convicted under the Sedition Act
-hmarbury	1803	courts	Marbury v. Madison establishes judicial review
-himpound1803	1803	president	Jefferson defers gunboat money, cited as first impoundment
-hlouisiana	1803	president	Louisiana Purchase
-hlewisclark	1803	president	Lewis and Clark expedition funded by Congress
-hbarreme	1804	courts	Little v. Barreme: Adams order exceeded what Congress authorized
-hchase	1805	courts	Justice Samuel Chase impeached, acquitted
-hinsurrection	1807	congress	Insurrection Act of 1807
-hburr	1807	executive	Former Vice President Aaron Burr tried for treason, acquitted
-hfletcher	1810	courts	Fletcher v. Peck voids Georgia's repeal of Yazoo sale
-hwar1812	1812	congress	Congress declares war on Britain, first formal declaration
-hmcculloch	1819	courts	McCulloch v. Maryland upholds national bank, implied powers
-herie	1825	state	Erie Canal built with state borrowing
-hcorruptbargain	1825	president	'Corrupt bargain' charge over 1824 election
-hdemparty	1828	congress	Democratic Party organized around Jackson
-hspoils	1829	president	Spoils system: Jackson's 'rotation in office'
-fspoils	1829	president	Jackson's 'rotation in office' launches the federal spoils system
-hbankwar	1832	president	Jackson vetoes Bank recharter and removes federal deposits
-htariff1828	1832	congress	'Tariff of Abominations,' nullification and the Force Bill
-hworcester	1832	courts	Worcester v. Georgia rules for Cherokee; ruling not enforced
-hcensure	1834	congress	Senate censures President Jackson; later expunged
-hwhigparty	1834	congress	Whig Party organized against 'King Andrew'
-hgagrule	1836	congress	House 'gag rule' blocks antislavery petitions
-hswartwout	1838	executive	New York customs collector Swartwout's $1.2 million shortfall
-hindianremoval	1838	congress	Indian Removal Act and the Trail of Tears
-htyler	1843	congress	House rejects first move to impeach a president (Tyler)
-hspot	1847	congress	Lincoln's 'spot resolutions' challenge Polk
-hmexwar	1848	president	Polk's Mexican War: House says it was begun unconstitutionally
-hgalphin	1850	executive	Galphin affair: War Secretary collects on his own client's claim
-hfugitive	1850	congress	Fugitive Slave Act of 1850
-hkansasneb	1854	congress	Kansas-Nebraska Act repeals the Missouri Compromise line
-hgopparty	1854	congress	Republican Party founded against slavery's spread
-hgardiner	1854	business	George Gardiner's fake Mexican mine claim paid by Treasury
-hsumner	1856	congress	Rep. Preston Brooks canes Sen. Charles Sumner; fined $300
-hdredscott	1857	courts	Dred Scott v. Sandford: Black Americans not citizens
-hbuchscott	1857	president	President-elect Buchanan lobbies a justice in Dred Scott
-hcovode	1860	congress	Covode Committee documents Buchanan-era corruption
-hfloyd	1860	executive	Indian trust bonds taken; War Secretary Floyd indicted
-gmerryman	1861	president	Lincoln suspends habeas corpus; Taney rules it unlawful (Ex parte Merryman)
-gwarprofit	1861	business	Civil War procurement fraud by Union contractors
-ghomestead	1862	congress	Homestead Act of 1862
-bpacrr	1862	congress	Pacific Railway Acts grant land and bonds to railroads
-ghabeasact	1863	congress	Habeas Corpus Suspension Act of 1863
-gfca1863	1863	congress	False Claims Act of 1863 ('Lincoln Law') against war profiteers
-bfca1863	1863	congress	False Claims Act ('Lincoln Law') against war-contractor fraud
-g13th	1865	congress	13th Amendment abolishes slavery
-gmilligan	1866	courts	Ex parte Milligan: no military trials of civilians where courts are open
-gajimpeach	1868	president	Impeachment of President Andrew Johnson
-g14th	1868	congress	14th Amendment: birthright citizenship, due process, equal protection
-gblackfri	1869	business	Black Friday 1869: Gould and Fisk try to corner gold through Grant's in-law
-g15th	1870	congress	15th Amendment bars racial discrimination in voting
-gcreditmob	1872	congress	Crédit Mobilier: railroad stock for members of Congress
-gyellowstone	1872	congress	Yellowstone becomes the first national park
-ccreditmob	1873	congress	Crédit Mobilier: Reps. Oakes Ames (R) and James Brooks (D) censured
-ctweed	1873	state	Boss Tweed and the Tammany Hall ring (D) convicted
-gtweed	1873	state	Boss Tweed and the Tammany Ring loot New York City
-ftweed	1873	state	Tammany boss William M. Tweed convicted of corruption
-gwhiskey	1875	executive	Whiskey Ring: Treasury officials and distillers steal excise taxes
-gbabcock	1876	president	Grant testifies for indicted secretary Orville Babcock
-gbelknap	1876	executive	War Secretary William Belknap impeached over trading-post kickbacks
-gcomp1877	1877	congress	Disputed 1876 election, Electoral Commission and Compromise of 1877
-gmcdpardon	1877	president	Grant pardons convicted Whiskey Ring leader John McDonald
-gposse	1878	congress	Posse Comitatus Act of 1878
-ggarfield	1881	president	Garfield assassinated by a disappointed office-seeker
-gstarroute	1882	executive	Star Route mail-contract frauds; officials acquitted
-gpendleton	1883	congress	Pendleton Civil Service Reform Act of 1883
-fpendleton	1883	congress	Pendleton Civil Service Act creates merit hiring after Garfield's assassination
-geca1887	1887	congress	Electoral Count Act of 1887
-gica	1887	congress	Interstate Commerce Act of 1887 creates first federal regulatory agency
-bicc	1887	congress	Interstate Commerce Act creates first federal regulator of an industry
-gsherman	1890	congress	Sherman Antitrust Act of 1890
-bsherman	1890	congress	Sherman Antitrust Act
-gpullman	1894	president	Cleveland sends troops into Pullman Strike over governor's objection; In re Debs
-bdebs	1895	courts	Pullman strike: federal injunction and troops; In re Debs upheld
-fhanna	1896	business	Mark Hanna raises about $3.5 million from corporations and banks for McKinley
-gwongkimark	1898	courts	United States v. Wong Kim Ark confirms birthright citizenship
-fquay	1899	state	Pennsylvania Republican boss Matthew Quay acquitted over state-fund deposits
-fpenrose	1904	state	Boies Penrose runs the Pennsylvania Republican machine
-bnorsec	1904	courts	Northern Securities v. United States breaks up Morgan-Hill railroad trust
-gpurefood	1906	congress	Pure Food and Drug Act and Meat Inspection Act of 1906
-gantiquities	1906	president	Antiquities Act of 1906 and Roosevelt's national monuments
-bhepburn	1906	congress	Elkins and Hepburn Acts let regulators set railroad rates
-ctillman	1907	congress	Tillman Act bans corporate contributions
-gtillman	1907	congress	Tillman Act of 1907 bans corporate contributions
-bpanic1907	1907	business	Panic of 1907: J.P. Morgan and the Treasury rescue banks
-gpublicity	1910	congress	Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits
-cstdoil	1911	business	Standard Oil broken up under the Sherman Act
-gstdoil	1911	business	Supreme Court orders Standard Oil broken up
-glorimer	1912	state	Senate voids William Lorimer's seat over legislative bribery
-g16th	1913	congress	16th Amendment authorizes federal income tax
-g17th	1913	congress	17th Amendment: direct election of senators after legislatures were bought
-gfedres	1913	congress	Federal Reserve Act of 1913
-bpujo	1913	congress	Pujo Committee documents a Wall Street 'money trust'
-bfedact	1913	congress	Federal Reserve Act creates a public lender of last resort
-gnpsact	1916	congress	National Park Service Organic Act of 1916
-gsedition	1918	president	Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech
-gdebs	1919	executive	Eugene Debs imprisoned for antiwar speech; Harding commutes
-g19th	1920	congress	19th Amendment: women's suffrage
-gpalmer	1920	executive	Palmer Raids: mass arrests and deportations of suspected radicals
-cfcpa1925	1925	congress	Federal Corrupt Practices Act of 1925
-gforbes	1925	executive	Veterans Bureau director Charles Forbes convicted of defrauding the government
-gfcpa1925	1925	congress	Federal Corrupt Practices Act of 1925
-gmyers	1926	courts	Myers v. United States: president may fire executive officers without Senate consent
-boildeplete	1926	congress	Oil depletion allowance: 27.5% tax deduction for oil and gas
-gdoheny	1927	business	Oilmen Doheny and Sinclair acquitted of bribery; Sinclair jailed for contempt
-gohiogang	1927	executive	Ohio Gang: AG Harry Daugherty tried twice, hung juries; Alien Property Custodian Thomas Miller convicted
-gmcgrain	1927	courts	McGrain v. Daugherty upholds Congress's power to compel testimony
-cteapotoil	1929	business	Teapot Dome oilmen: Sinclair jailed for contempt, Doheny acquitted
-gteapot	1929	executive	Teapot Dome: Interior Secretary Albert Fall convicted of bribery
-gbonus	1932	president	Hoover orders Army to clear the Bonus Army; MacArthur exceeds orders
-bnorris	1932	congress	Norris–La Guardia Act curbs federal strike injunctions
-bpecora	1933	congress	Pecora investigation exposes Wall Street practices
-bmitchell	1933	business	National City Bank chief Charles Mitchell resigns; acquitted of tax evasion
-bglass	1933	congress	Banking Act of 1933 (Glass-Steagall) separates commercial and investment banking
-bfdic	1933	congress	Federal deposit insurance created (FDIC)
-bsecact	1934	congress	Securities Act 1933 and Exchange Act 1934 create federal securities regulation and the SEC
-bnye	1934	congress	Nye Committee investigates 'merchants of death' munitions industry
-nsocsec	1935	congress	Social Security Act of 1935
-ncourtpack	1937	president	FDR court-packing plan defeated
-nhelvering	1937	courts	Supreme Court upholds Social Security after court-packing fight
-fhague	1937	state	Jersey City mayor Frank Hague's 3 percent salary kickbacks
-cfara	1938	congress	Foreign Agents Registration Act
-nfara	1938	congress	Foreign Agents Registration Act of 1938
-nhatch	1939	congress	Hatch Act of 1939 bars coercion of federal workers
-fpendergast	1939	state	Kansas City Democratic boss Tom Pendergast pleads guilty to tax evasion
-nhatch1940	1940	congress	Hatch Act extended to state and local employees
-nalienww2	1941	president	Alien Enemies Act used against German, Italian and Japanese nationals
-ntrumancomm	1941	congress	Truman Committee exposes war-contract waste and profiteering
-btruman	1941	congress	Truman Committee polices wartime defense contractors
-nincarceration	1942	president	Executive Order 9066 and incarceration of Japanese Americans
-nfaraww2	1942	executive	Justice Department prosecutes Axis propaganda agents under FARA
-bwwii	1942	business	World War II production concentrates contracts in large corporations
-nkorematsu	1944	courts	Korematsu v. United States upholds exclusion of Japanese Americans
-ngibill	1944	congress	GI Bill of Rights (Servicemen's Readjustment Act)
-chobbsact	1946	congress	Hobbs Act extortion 'under color of official right'
-nmarshall	1948	president	Marshall Plan rebuilds Western Europe
-nludecke	1948	courts	Ludecke v. Watkins upholds postwar Alien Enemies Act detention
-npsi	1948	congress	Senate makes the Truman Committee permanent as the Permanent Subcommittee on Investigations
-nfivepct	1949	executive	"Five percenters" influence-peddling and Gen. Harry Vaughan
-nnato	1949	president	North Atlantic Treaty creates NATO
-nbirscandal	1951	executive	Bureau of Internal Revenue corruption purge and reorganization
-nkefauver	1951	congress	Kefauver Committee televised organized-crime hearings
-n22nd	1951	congress	22nd Amendment limits presidents to two terms
-nyoungstown	1952	courts	Youngstown v. Sawyer strikes down Truman steel seizure
-nmcgrath	1952	executive	Attorney General McGrath fires corruption investigator, then is fired
-nirsreorg	1952	president	Truman reorganizes the tax bureau under civil service
-niran53	1953	executive	CIA-backed coup overthrows Iran's Prime Minister Mossadegh
-nmccensure	1954	congress	Senate censures Sen. Joseph McCarthy
-nguat54	1954	executive	CIA Operation PBSUCCESS ousts Guatemala's President Árbenz
-narmymcc	1954	congress	Army-McCarthy hearings
-nunitedfruit	1954	business	United Fruit Company lobbying for the Guatemala coup
-fdaley	1955	state	Richard J. Daley's Chicago machine controls 35,000+ patronage jobs
-nconnelly	1956	executive	Truman aide Matthew Connelly and DOJ tax chief T. Lamar Caudle convicted
-nhighways	1956	congress	Federal-Aid Highway Act creates the Interstate System
-nlittlerock	1957	president	Eisenhower sends troops to enforce Little Rock desegregation
-nfaubus	1957	state	Gov. Orval Faubus defies federal desegregation orders
-nadams	1958	executive	Chief of Staff Sherman Adams resigns over Goldfine gifts
-ngoldfine	1958	business	Industrialist Bernard Goldfine held in contempt and convicted of tax evasion
-nmic	1961	president	Eisenhower warns of the military-industrial complex
-bmic	1961	president	Eisenhower warns of the 'military-industrial complex'
-cbribery201	1962	congress	Federal bribery and gratuity statute (18 U.S.C. 201)
-wbobbybaker	1963	congress	Senate aide Bobby Baker resigns, later convicted of tax evasion and fraud
-wtonkin	1964	congress	Gulf of Tonkin Resolution authorizes Vietnam escalation on a disputed attack
-wsenethics	1964	congress	Senate creates its ethics committee after the Bobby Baker case
-wcointelpro	1968	executive	FBI COINTELPRO targets civil rights leaders, antiwar and political groups
-fsouthern	1968	president	Republican 'Southern strategy' and the 1964–1994 realignment; RNC chair apologizes in 2005
-wtonkinrepeal	1970	congress	Senate repeals the Gulf of Tonkin Resolution
-wpentagonpapers	1971	courts	Pentagon Papers: Supreme Court rejects Nixon's bid to stop publication (NYT v. United States)
-blockloan	1971	congress	Lockheed bailout: Emergency Loan Guarantee Act passes Senate 49–48
-citt	1972	business	ITT affair: convention pledge and antitrust settlement
-wtuskegee	1972	executive	Public Health Service's Tuskegee syphilis study exposed and ended
-wcleanwater	1972	congress	Clean Water Act of 1972 enacted over Nixon's veto
-fshakman	1972	courts	Shakman decrees bar political hiring and firing in Chicago
-ckerner	1973	state	Former Gov. Otto Kerner (D) convicted over racetrack stock
-wenemies	1973	president	Nixon enemies list and attempts to use the IRS against opponents
-wagnew	1973	executive	Vice President Agnew pleads no contest to tax evasion and resigns
-wwarpowers	1973	congress	War Powers Resolution enacted over Nixon's veto
-wbreakin	1973	executive	Watergate burglars and Nixon campaign aides Liddy and Hunt convicted
-w25th	1973	congress	25th Amendment first used: Ford appointed vice president after Agnew resigns
-fcorp72	1973	business	Corporations convicted of illegal gifts to Nixon's 1972 campaign
-cfeca	1974	congress	Federal Election Campaign Act 1971 and 1974 amendments create the FEC
-wusvnixon	1974	courts	United States v. Nixon: unanimous Court orders release of the tapes
-wnixonimpeach	1974	president	House Judiciary Committee approves three impeachment articles; Nixon resigns
-witt	1974	executive	ITT antitrust settlement and Republican convention pledge
-wmilkfund	1974	business	Dairy co-op contributions and the 1971 milk price support increase
-wnixonpardon	1974	president	Ford grants Nixon a full pardon (Proclamation 4311)
-wica	1974	congress	Congressional Budget and Impoundment Control Act of 1974
-wfeca	1974	congress	Federal Election Campaign Act 1971 and 1974 amendments create the FEC
-wkleindienst	1974	executive	Attorney General Kleindienst pleads guilty to misleading Senate on ITT
-fsteinbrenner	1974	business	George Steinbrenner pleads guilty over illegal Nixon contributions; Reagan pardons him
-fkalmbach	1974	executive	Nixon fund-raiser Herbert Kalmbach pleads guilty, including an ambassadorship-for-$100,000 deal
-fmilkfund	1974	business	Milk cooperative AMPI pleads guilty after $2 million pledge and price-support increase
-fvesco	1974	executive	Mitchell and Stans acquitted over Vesco's secret $200,000 cash gift
-wwatergateaides	1975	executive	Watergate cover-up: Mitchell, Haldeman and Ehrlichman convicted
-wtrainnyc	1975	courts	Train v. City of New York: Nixon could not impound Clean Water Act funds
-wassassplots	1975	executive	Church Committee finds CIA plotted to kill foreign leaders
-wconnally	1975	executive	Former Treasury Secretary John Connally acquitted in milk fund bribery case
-boilrepeal	1975	congress	Tax Reduction Act of 1975 ends depletion allowance for major oil companies
-cbuckley	1976	courts	Buckley v. Valeo: money as speech, corruption as the only rationale
-clockheed	1976	business	Lockheed foreign bribery scandal
-wchurch	1976	congress	Church Committee documents CIA, FBI, IRS and NSA abuses
-wpike	1976	congress	House Pike Committee probe of intelligence agencies; report suppressed by House vote
-wbuckley	1976	courts	Buckley v. Valeo upholds contribution limits, strikes spending limits
-wssci	1976	congress	Senate and House create permanent intelligence oversight committees
-wlockheed	1976	business	Lockheed admits paying foreign officials to win aircraft sales
-cfcpa	1977	congress	Foreign Corrupt Practices Act
-wmkultra	1977	executive	CIA MKUltra drug and behavior experiments, many without consent
-wfcpa	1977	congress	Foreign Corrupt Practices Act of 1977
-weiga	1978	congress	Ethics in Government Act of 1978: independent counsel and financial disclosure
-wigact	1978	congress	Inspector General Act of 1978 creates independent agency watchdogs
-wfisa	1978	congress	Foreign Intelligence Surveillance Act of 1978 requires warrants for domestic national-security wiretaps
-bchrysler	1979	congress	Chrysler Loan Guarantee Act; loans repaid early
-cabscam	1980	congress	Abscam: six House members and Sen. Harrison Williams convicted
-wabscam	1980	congress	Abscam sting: a senator and six House members convicted of bribery
-bstaggers	1980	congress	Staggers Rail Act deregulates railroads; ICC abolished 1995
-preaganigs	1981	president	Reagan removes all 15 inspectors general on taking office
-fmargiotta	1981	state	Nassau County Republican boss Joseph Margiotta convicted in insurance kickbacks
-wnixonfitz	1982	courts	Nixon v. Fitzgerald: presidents absolutely immune from civil damages for official acts
-wharlow	1982	courts	Harlow v. Fitzgerald: presidential aides get only qualified immunity
-bfca1986	1986	congress	1986 False Claims Act amendments revive whistleblower suits
-piracontra	1987	executive	Iran-Contra: officials convicted for arms sales and Contra diversion
-cmcnally	1987	courts	McNally v. United States and the honest-services statute (18 U.S.C. 1346)
-cwalker	1987	state	Former Gov. Dan Walker (D) pleads guilty to bank fraud
-pwedtech	1988	executive	Wedtech defense contracting bribery; Meese resigns
-pmorrison	1988	courts	Morrison v. Olson upholds independent counsel law (statute lapses 1999)
-billwind	1988	executive	Operation Ill Wind: Pentagon officials convicted of selling contract information
-bprocint	1988	congress	Procurement Integrity Act of 1988
-phudscandal	1989	executive	HUD influence-peddling scandal under Secretary Samuel Pierce
-psandl	1989	business	Savings and loan collapse and taxpayer bailout
-frutan	1990	courts	Rutan v. Republican Party of Illinois bars patronage hiring and promotion
-pkeating5	1991	congress	Keating Five senators rebuked for intervening with thrift regulators
-pgulfauth	1991	president	Bush seeks and wins congressional authorization for Gulf War
-ckeating5	1991	congress	Keating Five: Senate Ethics reprimands Alan Cranston (D)
-bunisys	1991	business	Unisys pleads guilty in Ill Wind and pays up to $190M
-pircpardons	1992	president	Bush pardons Weinberger and five other Iran-Contra figures
-chousebank	1992	congress	House banking scandal
-cboptrot	1993	state	Operation Boptrot: Kentucky legislators convicted
-clda	1995	congress	Lobbying Disclosure Act of 1995
-ffireman	1996	business	Dole fund-raiser Simon Fireman pleads guilty to conduit contributions
-csymington	1997	state	Gov. Fife Symington (R) convicted, reversed, pardoned
-fcoffees	1997	president	White House coffees and Lincoln Bedroom stays for DNC donors
-frncnpf	1997	congress	RNC's National Policy Forum and the Hong Kong-collateralized loan
-pclintonimp	1998	president	Clinton impeached over Lewinsky testimony; acquitted
-pjohnnychung	1998	business	1996 Democratic fundraising scandal: Johnny Chung, John Huang and others plead guilty
-bltcm	1998	business	New York Fed brokers $3.6B private rescue of hedge fund LTCM
-pglba	1999	congress	Gramm-Leach-Bliley Act repeals Glass-Steagall bank separation
-fhuang	1999	executive	DNC fund-raiser John Huang pleads guilty in 1996 foreign-money probe
-ftrie	1999	business	Clinton friend Charlie Trie pleads guilty to campaign-finance felonies
-pwhitewater	2000	president	Whitewater independent counsel: McDougals convicted, Clintons not charged
-cedwards	2000	state	Ex-Gov. Edwin Edwards (D) convicted of casino-license extortion
-fsoftmoney	2000	congress	Party soft money grows elevenfold to $495 million by 2000
-pmarcrich	2001	president	Clinton's last-day pardon of fugitive Marc Rich amid ex-wife's donations
-ptorturememo	2002	executive	OLC 'torture memos' authorizing waterboarding; DOJ ethics review
-cbcra	2002	congress	McCain-Feingold (Bipartisan Campaign Reform Act) bans party soft money
-candersen	2002	business	Arthur Andersen conviction overturned after firm collapsed
-piraqwmd	2003	president	Bush administration prewar Iraq claims not substantiated by intelligence
-fmcconnell	2003	courts	McConnell v. FEC upholds the McCain-Feingold soft-money ban
-bpartd	2003	congress	Medicare Part D bars government from negotiating drug prices
-phalliburton	2004	business	Halliburton/KBR Iraq contracts: auditors question billions
-crowland	2004	state	Gov. John Rowland (R) resigns, convicted twice
-bdruyun	2004	executive	Air Force acquisition chief Darleen Druyun convicted in Boeing job deal
-btauzin	2004	congress	Rep. Billy Tauzin writes Medicare drug law, then leads PhRMA
-pnsawiretap	2005	executive	Warrantless NSA wiretapping outside FISA; later legalized
-ccunningham	2005	congress	Rep. Duke Cunningham (R) pleads guilty to $2.4M in bribes
-cworldcom	2005	business	WorldCom CEO Bernard Ebbers convicted of $11B fraud
-ckbr	2005	business	Halliburton/KBR Iraq contract billing disputes and settlements
-pabramoff	2006	business	Abramoff lobbying scandal: lobbyist, congressman and Interior deputy convicted
-cabramoff	2006	congress	Jack Abramoff scandal: Rep. Bob Ney (R) convicted
-cryan	2006	state	Gov. George Ryan (R) convicted in 'licenses for bribes' probe
-csiegelman	2006	state	Ex-Gov. Don Siegelman (D) and HealthSouth CEO Scrushy convicted
-cenron	2006	business	Enron executives Lay and Skilling convicted
-fsorich	2006	state	Daley patronage chief Robert Sorich convicted of rigging city hiring
-bsears	2006	business	Boeing CFO Michael Sears jailed; Boeing pays $615M
-plibby	2007	executive	Cheney aide Scooter Libby convicted in CIA leak case; Bush commutes, Trump pardons
-chloga	2007	congress	Honest Leadership and Open Government Act of 2007
-pusattys	2008	executive	Firing of nine U.S. attorneys found partly partisan by DOJ inspector general
-ptarp	2008	congress	TARP bank bailout (Emergency Economic Stabilization Act of 2008)
-baig	2008	business	Federal Reserve rescues AIG for 79.9% stake
-cjefferson	2009	congress	Rep. William Jefferson (D) 'freezer cash' bribery conviction
-csansom	2009	state	Florida Speaker Ray Sansom (R) charged; case dropped
-bpfizer	2009	business	Pfizer pays $2.3B, subsidiary pleads guilty over Bextra marketing
-paca	2010	congress	Affordable Care Act enacted; individual mandate upheld as a tax
-cskilling	2010	courts	Skilling v. United States limits honest-services fraud to bribes and kickbacks
-ccitizensu	2010	courts	Citizens United v. FEC lifts limits on corporate and union independent spending
-cspeechnow	2010	courts	SpeechNow.org v. FEC creates super PACs
-cdelay	2010	state	Tom DeLay (R) money-laundering conviction overturned
-crangel	2010	congress	Rep. Charles Rangel (D) censured
-bdoddfrank	2010	congress	Dodd-Frank Act after the 2008 crisis
-psolyndra	2011	business	Solyndra $535 million loan guarantee default
-plibya	2011	president	Libya air campaign continued past War Powers 60-day limit
-cblago	2011	state	Gov. Rod Blagojevich (D) impeached, convicted; commuted 2020, pardoned 2025
-pfastfurious	2012	executive	ATF 'Fast and Furious' gunwalking operation; Holder held in contempt
-cstockact	2012	congress	STOCK Act applies insider-trading law to Congress
-cbonusgate	2012	state	Pennsylvania 'Bonusgate' and 'Computergate' convictions
-bhsbc	2012	business	HSBC deferred prosecution over cartel money laundering
-pirstaxex	2013	executive	IRS used political keywords to screen tax-exempt applications
-fshelby	2013	courts	Shelby County v. Holder strikes the Voting Rights Act preclearance formula
-bjpm13	2013	business	JPMorgan pays record $13B over mortgage securities
-pciatorture	2014	executive	Senate report: CIA interrogation program brutal, ineffective and misrepresented
-pcanning	2014	courts	Supreme Court voids Obama recess appointments (NLRB v. Noel Canning)
-cmccutcheon	2014	courts	McCutcheon v. FEC strikes aggregate contribution limits
-cmcdonnellva	2014	state	Gov. Bob McDonnell (R) convicted on gifts; vacated by Supreme Court
-ccountrywide	2014	business	Countrywide, TARP and the 2008 bank settlements
-pclintonfdn	2015	business	Clinton Foundation foreign donations while Clinton was secretary of state
-cfatleonard	2015	business	'Fat Leonard' Navy bribery scandal
-tu	2016	president	Trump University settlement
-pdrones	2016	executive	Drone strikes outside war zones: civilian toll disputed
-pdapa	2016	courts	Obama's DAPA deportation-relief program blocked (United States v. Texas)
-pclintonemail	2016	executive	Hillary Clinton private email server: 'extremely careless,' no charges
-cmcdonnellv	2016	courts	McDonnell v. United States narrows 'official act'
-chubbard	2016	state	Alabama Speaker Mike Hubbard (R) convicted under ethics law
-cbridgegate	2016	state	Bridgegate: Christie (R) aides convicted, then reversed
-pflynn	2017	executive	National security adviser Michael Flynn pleads guilty to lying to FBI; pardoned
-ptcja	2017	congress	Tax Cuts and Jobs Act of 2017
-cprisons	2017	business	Private prisons (CoreCivic, GEO) donations and government contracts
-pmanafort	2018	executive	Campaign chairman Paul Manafort convicted of fraud; pardoned
-pcohen	2018	executive	Trump lawyer Michael Cohen pleads guilty to campaign finance crimes 'at the direction of' Trump
-pgatespapa	2018	executive	Rick Gates and George Papadopoulos plead guilty in Mueller probe
-pfamsep	2018	executive	'Zero tolerance' family separations at the southern border
-ptravelban	2018	courts	Third travel ban upheld (Trump v. Hawaii) after earlier versions blocked
-pfirststep	2018	congress	First Step Act federal sentencing and prison reform
-psteel232	2018	president	Section 232 'national security' tariffs on steel and aluminum
-csilver	2018	state	NY Assembly Speaker Sheldon Silver (D) convicted twice
-cskelos	2018	state	NY Senate Majority Leader Dean Skelos (R) convicted twice
-fcrossroads	2018	courts	Courts void FEC rule that let Crossroads GPS hide donors
-begrrcpa	2018	congress	2018 bank-rule rollback; Fed later ties it to Silicon Valley Bank failure
-foundation	2019	president	Trump Foundation misuse
-pmueller	2019	president	Mueller report: Russian interference, no conspiracy charge, obstruction left open
-pstone	2019	executive	Roger Stone convicted of lying to Congress and witness tampering; commuted, then pardoned
-pimpeach1	2019	president	First Trump impeachment (Ukraine); acquitted with Romney voting to convict
-ptrumpfdn	2019	president	Trump ordered to pay $2 million for misusing Trump Foundation
-pcensusq	2019	courts	Census citizenship question blocked as pretextual (Department of Commerce v. New York)
-ccollins	2019	congress	Rep. Chris Collins (R) insider trading guilty plea
-chunter	2019	congress	Rep. Duncan Hunter (R) campaign-funds guilty plea
-frevolving	2019	congress	Revolving door: most departing lawmakers with outside jobs go into influence work
-fpodesta	2019	business	Podesta Group and Weber probed over Manafort's Ukraine lobbying; no charges
-frucho	2019	courts	Rucho v. Common Cause: federal courts cannot police partisan gerrymanders
-pmuellerpardon	2020	president	Trump pardons Russia-probe defendants Manafort, Stone, Flynn and Papadopoulos
-pukrainehold	2020	executive	GAO: Ukraine military aid hold violated Impoundment Control Act
-pdacarescind	2020	courts	DACA rescission struck down (DHS v. Regents)
-pwarpspeed	2020	executive	Operation Warp Speed accelerates COVID-19 vaccines
-psoleimani	2020	president	Soleimani strike; Congress passes Iran war powers limit, Trump vetoes
-pbidenfamily	2020	business	Hunter Biden's Burisma and China business ties
-pborderwall	2020	courts	Border wall emergency fund transfers ruled unlawful by Ninth Circuit
-pigfire2020	2020	president	Trump removes five inspectors general in 2020
-ckellyv	2020	courts	Kelly v. United States (Bridgegate) reverses fraud convictions
-cpurdue	2020	business	Purdue Pharma pleads guilty; Sackler opioid settlement
-ccomed	2020	business	ComEd pays $200M, admits jobs-for-favor scheme with Madigan allies
-fmajforward	2020	congress	Majority Forward: Senate Democrats' dark-money arm funds their super PAC
-fsixteen30	2020	business	Sixteen Thirty Fund spends $410 million in 2020
-fbroidy	2020	business	Ex-RNC finance official Elliott Broidy pleads guilty to foreign-agent conspiracy; pardoned
-bwells	2020	business	Wells Fargo pays $3B over millions of fake accounts
-pimpeach2	2021	president	Second Trump impeachment (incitement of insurrection); acquitted 57–43
-pemolsuits	2021	courts	Emoluments suits over Trump hotels dismissed as moot
-pevictions	2021	courts	CDC eviction moratorium extension struck down
-pafghan	2021	executive	Afghanistan withdrawal and Abbey Gate bombing
-pinfralaw	2021	congress	Bipartisan Infrastructure Investment and Jobs Act
-ccuomo	2021	state	Gov. Andrew Cuomo (D) resigns after attorney general report
-cfirstenergy	2021	business	FirstEnergy admits $60M bribery scheme in deferred prosecution
-taxfraud	2022	president	Trump Organization tax fraud
-poshamandate	2022	courts	OSHA vaccine-or-test mandate for large employers blocked
-pira	2022	congress	Inflation Reduction Act: climate, drug pricing and tax law
-pchipsact	2022	congress	CHIPS and Science Act subsidizes U.S. semiconductor manufacturing
-fmarble	2022	business	$1.6 billion gift to Leonard Leo's Marble Freedom Trust
-carroll	2023	president	E. Jean Carroll verdicts
-docs	2023	president	Classified documents case
-j6	2023	president	January 6 federal case
-pstudentloans	2023	courts	Biden student loan forgiveness struck down (Biden v. Nebraska)
-cpercoco	2023	courts	Percoco and Ciminelli v. United States (Buffalo Billion cases)
-chouseholder	2023	state	Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery
-cgillum	2023	state	Andrew Gillum (D) acquitted; fraud counts dismissed
-fafp	2023	business	Koch network's Americans for Prosperity Action backs Haley against Trump
-fmichel	2023	business	Pras Michel convicted of funneling Jho Low's money into Obama's 2012 campaign
-hush	2024	president	Hush-money felony conviction
-civfraud	2024	president	New York civil fraud
-phunterconv	2024	business	Hunter Biden convicted on gun charges and pleads guilty to tax evasion
-phunterpardon	2024	president	Biden pardons son Hunter despite promising not to
-pbidendocs	2024	president	Hur report: Biden willfully retained classified documents, no charges
-pbideninquiry	2024	congress	House impeachment inquiry into Biden ends without articles
-ptrumpforeign	2024	business	Foreign governments paid at least $7.8 million to Trump businesses during first term
-csnyder	2024	courts	Snyder v. United States: §666 does not cover gratuities
-cqpqtrend	2024	courts	How the rulings raised the bar for proving a quid pro quo
-csantos	2024	congress	Rep. George Santos (R) expelled, convicted, sentence commuted
-cmenendez	2024	congress	Sen. Bob Menendez (D) convicted in gold-bar bribery case
-ccuellar	2024	congress	Rep. Henry Cuellar (D) indicted; pardoned by Trump before trial
-fsuperpac24	2024	business	Largest 2024 super PACs on each side
-fdarkmoney24	2024	business	Dark money hits a record $1.9 billion in 2024 federal races
-fmagainc	2024	business	MAGA Inc. becomes the largest super PAC of 2024
-factblue	2024	business	ActBlue and WinRed process billions in small-dollar money
-flobby24	2024	business	Federal lobbying hits a record $4.4 billion in 2024
-fmenendez	2024	congress	Sen. Bob Menendez convicted of bribery and acting as an agent of Egypt
-georgia	2025	president	Georgia election racketeering case
-wlf	2025	president	World Liberty Financial: secret UAE stake
-mgx	2025	business	MGX pays $2B into Binance in USD1
-memecoin	2025	president	$TRUMP memecoin dinner
-jet	2025	president	Qatar’s $400M jet
-settle	2025	business	Media settlements: about $90M
-paramount	2025	business	Paramount settlement, then FCC merger approval
-kimmel	2025	business	FCC pressure and the Kimmel suspension
-apple	2025	business	Apple: gifts alongside exemptions
-j6pardons	2025	executive	January 6 and fake-elector pardons
-czpardon	2025	executive	Binance founder Changpeng Zhao pardoned
-adams	2025	executive	Eric Adams corruption case dropped
-comeyjames	2025	executive	Comey and Letitia James indictments
-igs	2025	executive	Inspectors general fired
-boats	2025	executive	Boat strikes and the killing of survivors
-yemen	2025	executive	Yemen strikes
-rifs	2025	executive	Shutdown layoffs blocked
-usaid	2025	executive	USAID dismantling
-perdomo	2025	executive	Supreme Court allows appearance-based stops
-obliterated	2025	president	Iran nuclear program "obliterated"
-bls	2025	president	"Rigged" jobs data and the BLS firing
-maxwell	2025	executive	Maxwell interview and prison move
-ppreemptive	2025	president	Biden's preemptive pardons for Fauci, Milley, January 6 committee and family
-ccasada	2025	state	Tennessee Speaker Glen Casada (R) convicted; pardoned by Trump
-cmadigan	2025	state	Illinois Speaker Michael Madigan (D) convicted in ComEd bribery
-cstocktrade	2025	congress	Congressional stock trading controversy and ban bills
-cboeing	2025	business	Boeing 737 MAX fraud case: plea rejected, charge dropped
-tahnoon	2026	president	Hub: Sheikh Tahnoon bin Zayed
-chips	2026	president	UAE / G42 AI-chip approvals
-occ	2026	president	Federal bank charter for World Liberty
-earnings	2026	president	Crypto income: $1.2–2.3 billion
-sun	2026	president	Justin Sun: $75M in, SEC case out
-licensing	2026	president	Gulf licensing and the Qatar golf project
-kushner	2026	president	Kushner’s Affinity and the Iran envoy role
-emol	2026	president	Emoluments lawsuit over UAE payments
-ballroom	2026	business	Hub: the White House ballroom
-library	2026	business	Library fund accounting
-nvidia	2026	business	Nvidia: Trump set the export cut personally
-stakes	2026	business	Government stakes in private companies
-tariffs	2026	business	IEEPA tariffs struck down
-lawfirms	2026	business	Law-firm executive orders
-univ	2026	business	Universities: Harvard wins, others pay
-blanche	2026	executive	Hub: Trump’s former lawyers run DOJ
-donorpardons	2026	executive	Donor-linked pardons
-pardonstats	2026	executive	How clemency is granted
-restitution	2026	executive	$1.7B in restitution erased (partisan estimate)
-comey8647	2026	executive	Comey re-indicted over "86 47" post
-pulte	2026	executive	One official’s referrals: James, Schiff, Cook
-cook	2026	executive	Firing of Fed Governor Lisa Cook blocked
-bolton	2026	executive	John Bolton conviction (counterexample)
-ftca	2026	executive	Trump’s $230M claim against his own DOJ
-carrolldoj	2026	executive	DOJ asks Supreme Court to cancel Carroll verdict
-iran	2026	executive	Iran war without congressional authorization
-venezuela	2026	executive	Venezuela strike and Maduro capture
-greenland	2026	executive	Greenland coercion
-impound	2026	executive	Withholding money Congress approved
-deaths	2026	executive	Record deaths in ICE custody
-contractors	2026	executive	Private jailers’ money loop
-citizens	2026	executive	519 U.S. citizens held
-minneapolis	2026	executive	Minneapolis: two citizens killed
-chicago	2026	executive	Chicago use-of-force injunction vacated
-guard	2026	executive	National Guard deployments ruled unlawful
-aea	2026	executive	Alien Enemies Act and CECOT flights
-abrego	2026	executive	Abrego Garcia
-thirdcountry	2026	executive	Deportations to third countries
-birthright	2026	executive	Birthright citizenship order struck down
-aaup	2026	executive	Deporting scholars for speech
-tps	2026	executive	TPS terminations upheld
-elections	2026	executive	Elections orders blocked
-gas	2026	president	Gas at "$1.85"
-eightwars	2026	president	"Ended eight wars"
-hormuz	2026	president	"Eradicated" and "we control Hormuz"
-econ	2026	president	Tariffs and investment claims
-gdp	2026	president	"Fake" GDP figures
-dccrime	2026	president	DC "no crime at all"
-stolen	2026	president	2020 "stolen"
-epsteinT	2026	president	Epstein: Trump personally
-epsteinDOJ	2026	executive	Epstein files: DOJ’s shifting handling
-wsj	2026	president	$10B suit against the Wall Street Journal
-bondi	2026	executive	Bondi subpoenaed, then fired
+hfranklinbox	1785	congress	None	Congress weighs Franklin's diamond portrait from Louis XVI
+hemolclause	1787	courts	None	Foreign Emoluments Clause written into the Constitution
+hdomemol	1787	courts	None	Domestic Emoluments Clause fixes the President's pay
+himpclause	1787	courts	None	Impeachment clause and its first uses (1789–1860)
+kpardonclause	1787	courts	Both	Pardon Clause gives the President power to pardon federal offenses except impeachment
+kapprops	1787	courts	Both	Appropriations Clause: no money from the Treasury without a law
+hbillofrights	1791	congress	Both	Bill of Rights ratified
+hfirstparties	1792	congress	Both	First parties form: Federalists and Democratic-Republicans
+hwhiskeypardon	1795	president	None	Washington issues first pardons and amnesty to Whiskey rebels
+hyazoo	1795	state	None	Yazoo land fraud: Georgia legislators bribed
+hblount	1797	congress	Democratic-Republican	Senator William Blount impeached and expelled over plot
+hwarclause	1798	courts	None	Declare War Clause and the Quasi-War precedent
+halienenemies	1798	congress	Federalist	Alien Enemies Act of 1798, still in force
+hsedition	1798	executive	Federalist	Sedition Act prosecutions of opposition editors
+hlyon	1798	congress	Democratic-Republican	Rep. Matthew Lyon convicted under the Sedition Act
+hmarbury	1803	courts	Both	Marbury v. Madison establishes judicial review
+himpound1803	1803	president	Democratic-Republican	Jefferson defers gunboat money, cited as first impoundment
+hlouisiana	1803	president	Democratic-Republican	Louisiana Purchase
+hlewisclark	1803	president	Democratic-Republican	Lewis and Clark expedition funded by Congress
+hbarreme	1804	courts	Federalist	Little v. Barreme: Adams order exceeded what Congress authorized
+hchase	1805	courts	Federalist	Justice Samuel Chase impeached, acquitted
+hinsurrection	1807	congress	Democratic-Republican	Insurrection Act of 1807
+hburr	1807	executive	Democratic-Republican	Former Vice President Aaron Burr tried for treason, acquitted
+hfletcher	1810	courts	Both	Fletcher v. Peck voids Georgia's repeal of Yazoo sale
+hwar1812	1812	congress	Democratic-Republican	Congress declares war on Britain, first formal declaration
+hmcculloch	1819	courts	Both	McCulloch v. Maryland upholds national bank, implied powers
+herie	1825	state	None	Erie Canal built with state borrowing
+hcorruptbargain	1825	president	Democratic-Republican	'Corrupt bargain' charge over 1824 election
+hdemparty	1828	congress	Democratic	Democratic Party organized around Jackson
+hspoils	1829	president	Democratic	Spoils system: Jackson's 'rotation in office'
+fspoils	1829	president	Democratic	Jackson's 'rotation in office' launches the federal spoils system
+hbankwar	1832	president	Democratic	Jackson vetoes Bank recharter and removes federal deposits
+htariff1828	1832	congress	Both	'Tariff of Abominations,' nullification and the Force Bill
+hworcester	1832	courts	Democratic	Worcester v. Georgia rules for Cherokee; ruling not enforced
+hcensure	1834	congress	Democratic	Senate censures President Jackson; later expunged
+hwhigparty	1834	congress	Whig	Whig Party organized against 'King Andrew'
+hgagrule	1836	congress	Both	House 'gag rule' blocks antislavery petitions
+hswartwout	1838	executive	Democratic	New York customs collector Swartwout's $1.2 million shortfall
+hindianremoval	1838	congress	Democratic	Indian Removal Act and the Trail of Tears
+kamistad	1841	courts	Democratic	Amistad: Supreme Court frees captive Africans over Van Buren administration's appeal
+htyler	1843	congress	Whig	House rejects first move to impeach a president (Tyler)
+hspot	1847	congress	Whig	Lincoln's 'spot resolutions' challenge Polk
+hmexwar	1848	president	Democratic	Polk's Mexican War: House says it was begun unconstitutionally
+hgalphin	1850	executive	Whig	Galphin affair: War Secretary collects on his own client's claim
+hfugitive	1850	congress	Both	Fugitive Slave Act of 1850
+hkansasneb	1854	congress	Democratic	Kansas-Nebraska Act repeals the Missouri Compromise line
+hgopparty	1854	congress	Republican	Republican Party founded against slavery's spread
+hgardiner	1854	business	None	George Gardiner's fake Mexican mine claim paid by Treasury
+hsumner	1856	congress	Democratic	Rep. Preston Brooks canes Sen. Charles Sumner; fined $300
+hdredscott	1857	courts	Both	Dred Scott v. Sandford: Black Americans not citizens
+hbuchscott	1857	president	Democratic	President-elect Buchanan lobbies a justice in Dred Scott
+hcovode	1860	congress	Democratic	Covode Committee documents Buchanan-era corruption
+hfloyd	1860	executive	Democratic	Indian trust bonds taken; War Secretary Floyd indicted
+gmerryman	1861	president	Republican	Lincoln suspends habeas corpus; Taney rules it unlawful (Ex parte Merryman)
+gwarprofit	1861	business	None	Civil War procurement fraud by Union contractors
+ghomestead	1862	congress	Republican	Homestead Act of 1862
+bpacrr	1862	congress	Both	Pacific Railway Acts grant land and bonds to railroads
+ghabeasact	1863	congress	Both	Habeas Corpus Suspension Act of 1863
+gfca1863	1863	congress	Both	False Claims Act of 1863 ('Lincoln Law') against war profiteers
+bfca1863	1863	congress	Both	False Claims Act ('Lincoln Law') against war-contractor fraud
+g13th	1865	congress	Both	13th Amendment abolishes slavery
+gmilligan	1866	courts	Both	Ex parte Milligan: no military trials of civilians where courts are open
+kgarland	1866	courts	Both	Ex parte Garland: pardon power 'unlimited' except impeachment, and can come before conviction
+gajimpeach	1868	president	Democratic	Impeachment of President Andrew Johnson
+g14th	1868	congress	Both	14th Amendment: birthright citizenship, due process, equal protection
+gblackfri	1869	business	None	Black Friday 1869: Gould and Fisk try to corner gold through Grant's in-law
+g15th	1870	congress	Both	15th Amendment bars racial discrimination in voting
+kantidefic	1870	congress	Both	Antideficiency Act bars agencies from spending beyond or ahead of appropriations
+gcreditmob	1872	congress	Both	Crédit Mobilier: railroad stock for members of Congress
+gyellowstone	1872	congress	Both	Yellowstone becomes the first national park
+ccreditmob	1873	congress	Both	Crédit Mobilier: Reps. Oakes Ames (R) and James Brooks (D) censured
+ctweed	1873	state	Democratic	Boss Tweed and the Tammany Hall ring (D) convicted
+gtweed	1873	state	Democratic	Boss Tweed and the Tammany Ring loot New York City
+ftweed	1873	state	Democratic	Tammany boss William M. Tweed convicted of corruption
+gwhiskey	1875	executive	Republican	Whiskey Ring: Treasury officials and distillers steal excise taxes
+gbabcock	1876	president	Republican	Grant testifies for indicted secretary Orville Babcock
+gbelknap	1876	executive	Republican	War Secretary William Belknap impeached over trading-post kickbacks
+gcomp1877	1877	congress	Both	Disputed 1876 election, Electoral Commission and Compromise of 1877
+gmcdpardon	1877	president	Republican	Grant pardons convicted Whiskey Ring leader John McDonald
+gposse	1878	congress	Both	Posse Comitatus Act of 1878
+ggarfield	1881	president	Republican	Garfield assassinated by a disappointed office-seeker
+gstarroute	1882	executive	Republican	Star Route mail-contract frauds; officials acquitted
+kchinexcl	1882	congress	Both	Chinese Exclusion Act of 1882, first federal law to bar an ethnic group
+gpendleton	1883	congress	Both	Pendleton Civil Service Reform Act of 1883
+fpendleton	1883	congress	Both	Pendleton Civil Service Act creates merit hiring after Garfield's assassination
+geca1887	1887	congress	Both	Electoral Count Act of 1887
+gica	1887	congress	Both	Interstate Commerce Act of 1887 creates first federal regulatory agency
+bicc	1887	congress	Both	Interstate Commerce Act creates first federal regulator of an industry
+gsherman	1890	congress	Both	Sherman Antitrust Act of 1890
+bsherman	1890	congress	Both	Sherman Antitrust Act
+gpullman	1894	president	Democratic	Cleveland sends troops into Pullman Strike over governor's objection; In re Debs
+bdebs	1895	courts	Both	Pullman strike: federal injunction and troops; In re Debs upheld
+fhanna	1896	business	Republican	Mark Hanna raises about $3.5 million from corporations and banks for McKinley
+kplessy	1896	courts	Both	Plessy v. Ferguson upholds state-mandated racial segregation
+gwongkimark	1898	courts	Both	United States v. Wong Kim Ark confirms birthright citizenship
+fquay	1899	state	Republican	Pennsylvania Republican boss Matthew Quay acquitted over state-fund deposits
+fpenrose	1904	state	Republican	Boies Penrose runs the Pennsylvania Republican machine
+bnorsec	1904	courts	Both	Northern Securities v. United States breaks up Morgan-Hill railroad trust
+gpurefood	1906	congress	Both	Pure Food and Drug Act and Meat Inspection Act of 1906
+gantiquities	1906	president	Republican	Antiquities Act of 1906 and Roosevelt's national monuments
+bhepburn	1906	congress	Both	Elkins and Hepburn Acts let regulators set railroad rates
+ctillman	1907	congress	Both	Tillman Act bans corporate contributions
+gtillman	1907	congress	Both	Tillman Act of 1907 bans corporate contributions
+bpanic1907	1907	business	None	Panic of 1907: J.P. Morgan and the Treasury rescue banks
+gpublicity	1910	congress	Both	Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits
+cstdoil	1911	business	None	Standard Oil broken up under the Sherman Act
+gstdoil	1911	business	Both	Supreme Court orders Standard Oil broken up
+glorimer	1912	state	Republican	Senate voids William Lorimer's seat over legislative bribery
+g16th	1913	congress	Both	16th Amendment authorizes federal income tax
+g17th	1913	congress	Both	17th Amendment: direct election of senators after legislatures were bought
+gfedres	1913	congress	Both	Federal Reserve Act of 1913
+bpujo	1913	congress	Democratic	Pujo Committee documents a Wall Street 'money trust'
+bfedact	1913	congress	Democratic	Federal Reserve Act creates a public lender of last resort
+gnpsact	1916	congress	Both	National Park Service Organic Act of 1916
+ktwea	1917	congress	Both	Trading with the Enemy Act of 1917 gives the President wartime economic powers
+gsedition	1918	president	Democratic	Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech
+gdebs	1919	executive	Democratic	Eugene Debs imprisoned for antiwar speech; Harding commutes
+g19th	1920	congress	Both	19th Amendment: women's suffrage
+gpalmer	1920	executive	Democratic	Palmer Raids: mass arrests and deportations of suspected radicals
+kbudgetact	1921	congress	Both	Budget and Accounting Act of 1921 creates the executive budget and the GAO
+cfcpa1925	1925	congress	Both	Federal Corrupt Practices Act of 1925
+gforbes	1925	executive	Republican	Veterans Bureau director Charles Forbes convicted of defrauding the government
+gfcpa1925	1925	congress	Both	Federal Corrupt Practices Act of 1925
+gmyers	1926	courts	Both	Myers v. United States: president may fire executive officers without Senate consent
+boildeplete	1926	congress	Both	Oil depletion allowance: 27.5% tax deduction for oil and gas
+gdoheny	1927	business	None	Oilmen Doheny and Sinclair acquitted of bribery; Sinclair jailed for contempt
+gohiogang	1927	executive	Republican	Ohio Gang: AG Harry Daugherty tried twice, hung juries; Alien Property Custodian Thomas Miller convicted
+gmcgrain	1927	courts	Both	McGrain v. Daugherty upholds Congress's power to compel testimony
+cteapotoil	1929	business	None	Teapot Dome oilmen: Sinclair jailed for contempt, Doheny acquitted
+gteapot	1929	executive	Republican	Teapot Dome: Interior Secretary Albert Fall convicted of bribery
+swlong	1929	state	Democratic	Gov. Huey Long (D) impeached by Louisiana House; Senate trial ended by 'Round Robin'
+kbingham	1929	congress	Republican	Senate censures Sen. Hiram Bingham (R-CT) for putting a manufacturers' lobbyist on the payroll during tariff writing
+ksmoot	1930	congress	Republican	Smoot-Hawley Tariff: industry lobbying drives record duty increases
+gbonus	1932	president	Republican	Hoover orders Army to clear the Bonus Army; MacArthur exceeds orders
+bnorris	1932	congress	Both	Norris–La Guardia Act curbs federal strike injunctions
+bpecora	1933	congress	Both	Pecora investigation exposes Wall Street practices
+bmitchell	1933	business	None	National City Bank chief Charles Mitchell resigns; acquitted of tax evasion
+bglass	1933	congress	Both	Banking Act of 1933 (Glass-Steagall) separates commercial and investment banking
+bfdic	1933	congress	Both	Federal deposit insurance created (FDIC)
+bsecact	1934	congress	Both	Securities Act 1933 and Exchange Act 1934 create federal securities regulation and the SEC
+bnye	1934	congress	Republican	Nye Committee investigates 'merchants of death' munitions industry
+nsocsec	1935	congress	Democratic	Social Security Act of 1935
+khumphrey	1935	courts	Democratic	Humphrey's Executor v. United States limits the President's power to fire independent commissioners
+ncourtpack	1937	president	Democratic	FDR court-packing plan defeated
+nhelvering	1937	courts	Democratic	Supreme Court upholds Social Security after court-packing fight
+fhague	1937	state	Democratic	Jersey City mayor Frank Hague's 3 percent salary kickbacks
+cfara	1938	congress	Both	Foreign Agents Registration Act
+nfara	1938	congress	Both	Foreign Agents Registration Act of 1938
+nhatch	1939	congress	Both	Hatch Act of 1939 bars coercion of federal workers
+fpendergast	1939	state	Democratic	Kansas City Democratic boss Tom Pendergast pleads guilty to tax evasion
+nhatch1940	1940	congress	Both	Hatch Act extended to state and local employees
+swleche	1940	state	Democratic	'Louisiana Scandals' of 1939: Gov. Richard Leche (D) imprisoned
+kleche	1940	state	Democratic	Louisiana 'Hayride' scandals: Gov. Richard Leche (D) resigns and is convicted
+nalienww2	1941	president	Democratic	Alien Enemies Act used against German, Italian and Japanese nationals
+ntrumancomm	1941	congress	Democratic	Truman Committee exposes war-contract waste and profiteering
+btruman	1941	congress	Democratic	Truman Committee polices wartime defense contractors
+nincarceration	1942	president	Democratic	Executive Order 9066 and incarceration of Japanese Americans
+nfaraww2	1942	executive	Democratic	Justice Department prosecutes Axis propaganda agents under FARA
+bwwii	1942	business	None	World War II production concentrates contracts in large corporations
+nkorematsu	1944	courts	Both	Korematsu v. United States upholds exclusion of Japanese Americans
+ngibill	1944	congress	Both	GI Bill of Rights (Servicemen's Readjustment Act)
+chobbsact	1946	congress	Both	Hobbs Act extortion 'under color of official right'
+sncurley	1947	state	Democratic	Boston Mayor James Michael Curley (D) jailed for mail fraud while in office; Truman commutes and pardons
+khuac	1947	congress	Both	House Un-American Activities Committee; Hollywood Ten jailed for contempt and blacklisted
+kmay	1947	congress	Democratic	Rep. Andrew J. May (D-KY), House Military Affairs chairman, convicted of taking bribes from war contractors
+nmarshall	1948	president	Both	Marshall Plan rebuilds Western Europe
+nludecke	1948	courts	Democratic	Ludecke v. Watkins upholds postwar Alien Enemies Act detention
+npsi	1948	congress	Both	Senate makes the Truman Committee permanent as the Permanent Subcommittee on Investigations
+nfivepct	1949	executive	Democratic	"Five percenters" influence-peddling and Gen. Harry Vaughan
+nnato	1949	president	Both	North Atlantic Treaty creates NATO
+kparnell	1949	congress	Republican	HUAC chairman Rep. J. Parnell Thomas (R-NJ) convicted of payroll fraud
+nbirscandal	1951	executive	Democratic	Bureau of Internal Revenue corruption purge and reorganization
+nkefauver	1951	congress	Democratic	Kefauver Committee televised organized-crime hearings
+n22nd	1951	congress	Both	22nd Amendment limits presidents to two terms
+krfc	1951	executive	Democratic	Reconstruction Finance Corporation 'favoritism and influence' scandal
+nyoungstown	1952	courts	Democratic	Youngstown v. Sawyer strikes down Truman steel seizure
+nmcgrath	1952	executive	Democratic	Attorney General McGrath fires corruption investigator, then is fired
+nirsreorg	1952	president	Democratic	Truman reorganizes the tax bureau under civil service
+niran53	1953	executive	Republican	CIA-backed coup overthrows Iran's Prime Minister Mossadegh
+nmccensure	1954	congress	Republican	Senate censures Sen. Joseph McCarthy
+nguat54	1954	executive	Republican	CIA Operation PBSUCCESS ousts Guatemala's President Árbenz
+narmymcc	1954	congress	Republican	Army-McCarthy hearings
+nunitedfruit	1954	business	None	United Fruit Company lobbying for the Guatemala coup
+kbrown	1954	courts	Both	Brown v. Board of Education strikes down school segregation
+fdaley	1955	state	Democratic	Richard J. Daley's Chicago machine controls 35,000+ patronage jobs
+nconnelly	1956	executive	Democratic	Truman aide Matthew Connelly and DOJ tax chief T. Lamar Caudle convicted
+nhighways	1956	congress	Both	Federal-Aid Highway Act creates the Interstate System
+nlittlerock	1957	president	Republican	Eisenhower sends troops to enforce Little Rock desegregation
+nfaubus	1957	state	Democratic	Gov. Orval Faubus defies federal desegregation orders
+nadams	1958	executive	Republican	Chief of Staff Sherman Adams resigns over Goldfine gifts
+ngoldfine	1958	business	None	Industrialist Bernard Goldfine held in contempt and convicted of tax evasion
+nmic	1961	president	Republican	Eisenhower warns of the military-industrial complex
+bmic	1961	president	Republican	Eisenhower warns of the 'military-industrial complex'
+cbribery201	1962	congress	Both	Federal bribery and gratuity statute (18 U.S.C. 201)
+wbobbybaker	1963	congress	Democratic	Senate aide Bobby Baker resigns, later convicted of tax evasion and fraud
+wtonkin	1964	congress	Both	Gulf of Tonkin Resolution authorizes Vietnam escalation on a disputed attack
+wsenethics	1964	congress	Both	Senate creates its ethics committee after the Bobby Baker case
+kcra64	1964	congress	Both	Civil Rights Act of 1964 bans segregation in public accommodations and job discrimination
+kvra65	1965	congress	Both	Voting Rights Act of 1965 bans discriminatory voting practices and requires federal preclearance
+kmedicare	1965	president	Democratic	Johnson signs Medicare and Medicaid into law
+kfoia66	1966	congress	Both	Freedom of Information Act of 1966 creates a public right to federal records
+wcointelpro	1968	executive	Both	FBI COINTELPRO targets civil rights leaders, antiwar and political groups
+fsouthern	1968	president	Republican	Republican 'Southern strategy' and the 1964–1994 realignment; RNC chair apologizes in 2005
+wtonkinrepeal	1970	congress	Both	Senate repeals the Gulf of Tonkin Resolution
+snaddonizio	1970	state	Democratic	Newark Mayor Hugh Addonizio (D) convicted of extortion conspiracy
+wpentagonpapers	1971	courts	Republican	Pentagon Papers: Supreme Court rejects Nixon's bid to stop publication (NYT v. United States)
+blockloan	1971	congress	Both	Lockheed bailout: Emergency Loan Guarantee Act passes Senate 49–48
+knixonsurcharge	1971	president	Republican	Nixon's 10% emergency import surcharge, upheld under the Trading with the Enemy Act in Yoshida
+citt	1972	business	Republican	ITT affair: convention pledge and antitrust settlement
+wtuskegee	1972	executive	None	Public Health Service's Tuskegee syphilis study exposed and ended
+wcleanwater	1972	congress	Both	Clean Water Act of 1972 enacted over Nixon's veto
+fshakman	1972	courts	Both	Shakman decrees bar political hiring and firing in Chicago
+swsharpstown	1972	state	Democratic	Sharpstown stock-fraud scandal: Speaker Gus Mutscher (D) convicted
+ckerner	1973	state	Democratic	Former Gov. Otto Kerner (D) convicted over racetrack stock
+wenemies	1973	president	Republican	Nixon enemies list and attempts to use the IRS against opponents
+wagnew	1973	executive	Republican	Vice President Agnew pleads no contest to tax evasion and resigns
+wwarpowers	1973	congress	Both	War Powers Resolution enacted over Nixon's veto
+wbreakin	1973	executive	Republican	Watergate burglars and Nixon campaign aides Liddy and Hunt convicted
+w25th	1973	congress	Both	25th Amendment first used: Ford appointed vice president after Agnew resigns
+fcorp72	1973	business	Republican	Corporations convicted of illegal gifts to Nixon's 1972 campaign
+thousing73	1973	business	None	Justice Department sues Fred and Donald Trump for housing discrimination; 1975 consent decree
+tcohn	1973	business	None	Roy Cohn becomes Trump's lawyer and mentor; $100 million countersuit against DOJ thrown out
+swtxreform73	1973	state	Democratic	Texas 1973 ethics package: open records, open meetings, lobby and campaign disclosure
+cfeca	1974	congress	Both	Federal Election Campaign Act 1971 and 1974 amendments create the FEC
+wusvnixon	1974	courts	Both	United States v. Nixon: unanimous Court orders release of the tapes
+wnixonimpeach	1974	president	Republican	House Judiciary Committee approves three impeachment articles; Nixon resigns
+witt	1974	executive	Republican	ITT antitrust settlement and Republican convention pledge
+wmilkfund	1974	business	Republican	Dairy co-op contributions and the 1971 milk price support increase
+wnixonpardon	1974	president	Republican	Ford grants Nixon a full pardon (Proclamation 4311)
+wica	1974	congress	Both	Congressional Budget and Impoundment Control Act of 1974
+wfeca	1974	congress	Both	Federal Election Campaign Act 1971 and 1974 amendments create the FEC
+wkleindienst	1974	executive	Republican	Attorney General Kleindienst pleads guilty to misleading Senate on ITT
+fsteinbrenner	1974	business	Republican	George Steinbrenner pleads guilty over illegal Nixon contributions; Reagan pardons him
+fkalmbach	1974	executive	Republican	Nixon fund-raiser Herbert Kalmbach pleads guilty, including an ambassadorship-for-$100,000 deal
+fmilkfund	1974	business	Republican	Milk cooperative AMPI pleads guilty after $2 million pledge and price-support increase
+fvesco	1974	executive	Republican	Mitchell and Stans acquitted over Vesco's secret $200,000 cash gift
+swcaprop9	1974	state	Both	California Political Reform Act (Proposition 9, 1974) creates the Fair Political Practices Commission
+kfoia74	1974	congress	Both	Congress overrides Ford's veto to strengthen FOIA
+kprivacy	1974	congress	Both	Privacy Act of 1974 limits federal agencies' collection and sharing of personal records
+wwatergateaides	1975	executive	Republican	Watergate cover-up: Mitchell, Haldeman and Ehrlichman convicted
+wtrainnyc	1975	courts	Republican	Train v. City of New York: Nixon could not impound Clean Water Act funds
+wassassplots	1975	executive	Both	Church Committee finds CIA plotted to kill foreign leaders
+wconnally	1975	executive	Republican	Former Treasury Secretary John Connally acquitted in milk fund bribery case
+boilrepeal	1975	congress	Both	Tax Reduction Act of 1975 ends depletion allowance for major oil companies
+cbuckley	1976	courts	Both	Buckley v. Valeo: money as speech, corruption as the only rationale
+clockheed	1976	business	None	Lockheed foreign bribery scandal
+wchurch	1976	congress	Both	Church Committee documents CIA, FBI, IRS and NSA abuses
+wpike	1976	congress	Both	House Pike Committee probe of intelligence agencies; report suppressed by House vote
+wbuckley	1976	courts	Both	Buckley v. Valeo upholds contribution limits, strikes spending limits
+wssci	1976	congress	Both	Senate and House create permanent intelligence oversight committees
+wlockheed	1976	business	None	Lockheed admits paying foreign officials to win aircraft sales
+kfbiterm	1976	congress	Both	Congress limits FBI directors to a single ten-year term after Hoover's 48 years
+cfcpa	1977	congress	Both	Foreign Corrupt Practices Act
+wmkultra	1977	executive	None	CIA MKUltra drug and behavior experiments, many without consent
+wfcpa	1977	congress	Both	Foreign Corrupt Practices Act of 1977
+snmandel	1977	state	Democratic	Maryland Gov. Marvin Mandel (D) convicted of mail fraud; vacated after McNally
+kieepa	1977	congress	Both	International Emergency Economic Powers Act of 1977 restricts and replaces peacetime TWEA powers
+knixongsa	1977	courts	Republican	Nixon v. Administrator of General Services upholds federal seizure of Nixon's papers and tapes
+klance	1977	executive	Democratic	OMB Director Bert Lance resigns over banking practices; later acquitted
+weiga	1978	congress	Both	Ethics in Government Act of 1978: independent counsel and financial disclosure
+wigact	1978	congress	Both	Inspector General Act of 1978 creates independent agency watchdogs
+wfisa	1978	congress	Both	Foreign Intelligence Surveillance Act of 1978 requires warrants for domestic national-security wiretaps
+kpra	1978	congress	Both	Presidential Records Act of 1978 makes presidential records public property
+kkoreagate	1978	congress	Democratic	Koreagate: former Rep. Richard Hanna (D-CA) pleads guilty in South Korean influence scheme
+bchrysler	1979	congress	Both	Chrysler Loan Guarantee Act; loans repaid early
+swblanton	1979	state	Democratic	Gov. Ray Blanton (D) cash-for-clemency scandal; successor sworn in early
+kpassman	1979	congress	Democratic	Former Rep. Otto Passman (D-LA) acquitted in Koreagate bribery case
+cabscam	1980	congress	Both	Abscam: six House members and Sen. Harrison Williams convicted
+wabscam	1980	congress	Both	Abscam sting: a senator and six House members convicted of bribery
+bstaggers	1980	congress	Both	Staggers Rail Act deregulates railroads; ICC abolished 1995
+tpolish	1980	business	None	Trump Tower demolition used undocumented Polish workers; court finds Trump liable in Diduck pension suit
+kbillycarter	1980	president	Democratic	President's brother Billy Carter registers as an agent of Libya after $220,000 payment
+preaganigs	1981	president	Republican	Reagan removes all 15 inspectors general on taking office
+fmargiotta	1981	state	Republican	Nassau County Republican boss Joseph Margiotta convicted in insurance kickbacks
+swokscam	1981	state	Both	Oklahoma county commissioner kickback scandal (OKSCAM): about 230 convicted
+wnixonfitz	1982	courts	Both	Nixon v. Fitzgerald: presidents absolutely immune from civil damages for official acts
+wharlow	1982	courts	Both	Harlow v. Fitzgerald: presidential aides get only qualified immunity
+zattbreak	1982	courts	Both	AT&T consent decree breaks up the Bell System
+swokreform	1982	state	Both	Oklahoma county purchasing reforms after the commissioner scandal
+xstuddscrane	1983	congress	Both	Reps. Gerry Studds (D) and Dan Crane (R) censured over sexual relationships with House pages
+ylavelle	1983	executive	Republican	EPA Superfund scandal: Rita Lavelle convicted of perjury; Administrator Burford resigns
+bfca1986	1986	congress	Both	1986 False Claims Act amendments revive whistleblower suits
+tusfl	1986	business	None	USFL wins $1 against the NFL after Trump-backed antitrust suit
+swedwards85	1986	state	Democratic	Gov. Edwin Edwards (D) tried for hospital-permit racketeering: mistrial, then acquittal
+snpvb	1986	state	Democratic	New York Parking Violations Bureau scandal: Bronx boss Stanley Friedman convicted
+piracontra	1987	executive	Republican	Iran-Contra: officials convicted for arms sales and Contra diversion
+cmcnally	1987	courts	Both	McNally v. United States and the honest-services statute (18 U.S.C. 1346)
+cwalker	1987	state	Democratic	Former Gov. Dan Walker (D) pleads guilty to bank fraud
+ydeaver	1987	executive	Republican	Former deputy chief of staff Michael Deaver convicted of perjury over lobbying
+yreagandenial	1987	president	Republican	Reagan's 'we did not trade arms for hostages' denial contradicted by the record
+pwedtech	1988	executive	Both	Wedtech defense contracting bribery; Meese resigns
+pmorrison	1988	courts	Both	Morrison v. Olson upholds independent counsel law (statute lapses 1999)
+billwind	1988	executive	None	Operation Ill Wind: Pentagon officials convicted of selling contract information
+bprocint	1988	congress	Both	Procurement Integrity Act of 1988
+thsr88	1988	business	None	Trump pays $750,000 civil penalty over unreported Holiday and Bally stock buys
+swmecham	1988	state	Republican	Arizona Gov. Evan Mecham (R) impeached and removed
+phudscandal	1989	executive	Republican	HUD influence-peddling scandal under Secretary Samuel Pierce
+psandl	1989	business	Both	Savings and loan collapse and taxpayer bailout
+tcp5	1989	business	None	Trump's 1989 death-penalty ads in Central Park jogger case; still calls exonerated men guilty in 2016
+xwright	1989	congress	Democratic	Speaker Jim Wright (D) resigns over ethics charges
+frutan	1990	courts	Both	Rutan v. Republican Party of Illinois bars patronage hiring and promotion
+tcastlechips	1990	business	None	Fred Trump buys $3.35 million in Trump Castle chips; New Jersey fines casino
+swlosttrust	1990	state	Both	Operation Lost Trust: 27 South Carolina legislators and lobbyists convicted
+swarchmoore	1990	state	Republican	Ex-Gov. Arch Moore (R) pleads guilty to extortion and obstruction
+xfrank	1990	congress	Democratic	Rep. Barney Frank (D-MA) reprimanded over favors for former aide
+xdurenberger	1990	congress	Republican	Sen. David Durenberger (R-MN) denounced by the Senate
+pkeating5	1991	congress	Both	Keating Five senators rebuked for intervening with thrift regulators
+pgulfauth	1991	president	Republican	Bush seeks and wins congressional authorization for Gulf War
+ckeating5	1991	congress	Both	Keating Five: Senate Ethics reprimands Alan Cranston (D)
+bunisys	1991	business	None	Unisys pleads guilty in Ill Wind and pays up to $190M
+tplazadealers	1991	business	None	Trump Plaza fined $200,000 for removing Black and female dealers for a high roller
+ttaj91	1991	business	None	Trump Taj Mahal files for bankruptcy a year after opening
+swscethics91	1991	state	Both	South Carolina Ethics, Government Accountability and Campaign Reform Act of 1991
+swazscam	1991	state	Both	AzScam sting: seven Arizona legislators convicted for cash on camera
+ysununu	1991	president	Republican	Chief of staff John Sununu used military jets for personal and political trips
+pircpardons	1992	president	Republican	Bush pardons Weinberger and five other Iran-Contra figures
+chousebank	1992	congress	Both	House banking scandal
+tplazacastle92	1992	business	None	Trump Plaza and Trump Castle enter Chapter 11
+tfredtax	1992	business	None	NYT: Trump received $413 million from father, much through dubious tax schemes including All County Building Supply
+yiraqgate	1992	executive	Republican	Iraqgate: U.S.-backed credits and export licenses to Iraq before the Gulf War
+cboptrot	1993	state	Both	Operation Boptrot: Kentucky legislators convicted
+snlarsen	1994	state	None	Pennsylvania Supreme Court Justice Rolf Larsen impeached and removed
+clda	1995	congress	Both	Lobbying Disclosure Act of 1995
+t1995loss	1995	business	None	Trump declared a $916 million loss in 1995, possibly avoiding income tax for up to 18 years
+xpackwood	1995	congress	Republican	Sen. Bob Packwood (R-OR) resigns after Ethics Committee recommends expulsion
+xreynolds	1995	congress	Democratic	Rep. Mel Reynolds (D-IL) convicted of sexual assault and later fraud; Clinton commutes
+ypassport	1995	executive	Republican	State Department search of Clinton's passport file in 1992 campaign; no charges
+ffireman	1996	business	Republican	Dole fund-raiser Simon Fireman pleads guilty to conduit contributions
+xrostenkowski	1996	congress	Democratic	Rep. Dan Rostenkowski (D) pleads guilty in House Post Office scandal; Clinton pardons him
+snflaherty	1996	state	Democratic	Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion
+ywatt	1996	executive	Republican	Ex-Interior Secretary James Watt indicted in HUD probe, pleads guilty to misdemeanor
+csymington	1997	state	Republican	Gov. Fife Symington (R) convicted, reversed, pardoned
+fcoffees	1997	president	Democratic	White House coffees and Lincoln Bedroom stays for DNC donors
+frncnpf	1997	congress	Republican	RNC's National Policy Forum and the Hong Kong-collateralized loan
+zrickscott	1997	business	Republican	Columbia/HCA CEO Rick Scott ousted, never charged; later governor and senator
+xgingrich	1997	congress	Republican	Speaker Newt Gingrich (R) reprimanded and assessed $300,000
+xjaykim	1997	congress	Republican	Rep. Jay Kim (R-CA) pleads guilty to illegal campaign contributions
+xcooley	1997	congress	Republican	Rep. Wes Cooley (R-OR) convicted of lying about military service
+yclintonjones	1997	president	Democratic	Clinton v. Jones: sitting president can be sued for private conduct
+pclintonimp	1998	president	Democratic	Clinton impeached over Lewinsky testimony; acquitted
+pjohnnychung	1998	business	Democratic	1996 Democratic fundraising scandal: Johnny Chung, John Huang and others plead guilty
+bltcm	1998	business	None	New York Fed brokers $3.6B private rescue of hedge fund LTCM
+ttaj98	1998	business	None	FinCEN fines Trump Taj Mahal $477,700 for unfiled cash reports
+sndiprete	1998	state	Republican	Former Rhode Island Gov. Edward DiPrete (R) pleads guilty to bribery and racketeering
+yespy	1998	executive	Democratic	Agriculture Secretary Mike Espy acquitted of gift charges; aides and companies convicted
+pglba	1999	congress	Both	Gramm-Leach-Bliley Act repeals Glass-Steagall bank separation
+fhuang	1999	executive	Democratic	DNC fund-raiser John Huang pleads guilty in 1996 foreign-money probe
+ftrie	1999	business	Democratic	Clinton friend Charlie Trie pleads guilty to campaign-finance felonies
+yclintoncontempt	1999	president	Democratic	Judge Wright holds President Clinton in civil contempt; law license suspended
+ycisneros	1999	executive	Democratic	HUD Secretary Henry Cisneros pleads guilty to lying to FBI; Clinton pardons him
+yfaln	1999	president	Democratic	Clinton offers clemency to 16 FALN members; Congress condemns it 95–2 and 311–41
+pwhitewater	2000	president	Democratic	Whitewater independent counsel: McDougals convicted, Clintons not charged
+cedwards	2000	state	Democratic	Ex-Gov. Edwin Edwards (D) convicted of casino-license extortion
+fsoftmoney	2000	congress	Both	Party soft money grows elevenfold to $495 million by 2000
+tmohawk00	2000	business	None	Trump pays into $250,000 lobbying settlement over secret anti-Mohawk casino ads
+ytravelgate	2000	president	Democratic	Travelgate: counsel finds Hillary Clinton's account 'factually inaccurate,' declines prosecution
+yfilegate	2000	executive	Democratic	Filegate: White House security office obtained 900 FBI files; no senior involvement found
+pmarcrich	2001	president	Democratic	Clinton's last-day pardon of fugitive Marc Rich amid ex-wife's donations
+zmsantitrust	2001	courts	None	United States v. Microsoft: monopoly ruling upheld, breakup reversed
+xclintonmembers	2001	congress	Democratic	Clinton grants clemency to ex-Reps. Dan Rostenkowski (D) and Mel Reynolds (D)
+yrodham	2001	president	Democratic	First lady's brother Hugh Rodham paid about $400,000 to seek Clinton clemency grants; money returned
+ptorturememo	2002	executive	Republican	OLC 'torture memos' authorizing waterboarding; DOJ ethics review
+cbcra	2002	congress	Both	McCain-Feingold (Bipartisan Campaign Reform Act) bans party soft money
+candersen	2002	business	None	Arthur Andersen conviction overturned after firm collapsed
+tsec02	2002	business	None	SEC's first pro forma case: Trump Hotels issued misleading earnings release
+xtraficant	2002	congress	Democratic	Rep. James Traficant (D-OH) convicted of bribery and expelled 420–1
+sncianci	2002	state	Independent	Providence Mayor Buddy Cianci convicted in 'Plunder Dome' racketeering conspiracy
+sncaucus	2002	state	Both	Wisconsin legislative caucus scandal: leaders of both parties charged; five lawmakers convicted
+piraqwmd	2003	president	Republican	Bush administration prewar Iraq claims not substantiated by intelligence
+fmcconnell	2003	courts	Both	McConnell v. FEC upholds the McCain-Feingold soft-money ban
+bpartd	2003	congress	Republican	Medicare Part D bars government from negotiating drug prices
+zhca	2003	business	None	Columbia/HCA pleads guilty, pays record $1.7 billion in Medicare fraud
+snganim	2003	state	Democratic	Bridgeport Mayor Joseph Ganim (D) convicted of racketeering; re-elected after prison
+phalliburton	2004	business	Republican	Halliburton/KBR Iraq contracts: auditors question billions
+crowland	2004	state	Republican	Gov. John Rowland (R) resigns, convicted twice
+bdruyun	2004	executive	None	Air Force acquisition chief Darleen Druyun convicted in Boeing job deal
+btauzin	2004	congress	Republican	Rep. Billy Tauzin writes Medicare drug law, then leads PhRMA
+thotels04	2004	business	None	Trump Hotels & Casino Resorts files for bankruptcy
+xballance	2004	congress	Democratic	Rep. Frank Ballance (D-NC) pleads guilty in charity-fund diversion
+ycheneytf	2004	president	Republican	Cheney energy task force records: Supreme Court sides with vice president
+pnsawiretap	2005	executive	Republican	Warrantless NSA wiretapping outside FISA; later legalized
+ccunningham	2005	congress	Republican	Rep. Duke Cunningham (R) pleads guilty to $2.4M in bribes
+cworldcom	2005	business	None	WorldCom CEO Bernard Ebbers convicted of $11B fraud
+ckbr	2005	business	None	Halliburton/KBR Iraq contract billing disputes and settlements
+zandersen	2005	courts	None	Arthur Andersen's Enron obstruction conviction overturned
+sntaft	2005	state	Republican	Ohio Gov. Bob Taft (R) becomes first Ohio governor convicted of a crime (ethics misdemeanors)
+snctcfra	2005	state	Both	Connecticut 2005 reform: public financing and state-contractor donation ban after Rowland
+yabughraib	2005	executive	Republican	Abu Ghraib: soldiers court-martialed for detainee abuse; Graner gets 10 years
+pabramoff	2006	business	Republican	Abramoff lobbying scandal: lobbyist, congressman and Interior deputy convicted
+cabramoff	2006	congress	Republican	Jack Abramoff scandal: Rep. Bob Ney (R) convicted
+cryan	2006	state	Republican	Gov. George Ryan (R) convicted in 'licenses for bribes' probe
+csiegelman	2006	state	Democratic	Ex-Gov. Don Siegelman (D) and HealthSouth CEO Scrushy convicted
+cenron	2006	business	None	Enron executives Lay and Skilling convicted
+fsorich	2006	state	Democratic	Daley patronage chief Robert Sorich convicted of rigging city hiring
+bsears	2006	business	None	Boeing CFO Michael Sears jailed; Boeing pays $615M
+tmortgage	2006	business	None	Trump Mortgage launches at the peak of the housing bubble and collapses within 18 months
+sncoingate	2006	state	Republican	Ohio 'Coingate': GOP fundraiser Tom Noe convicted of stealing from state rare-coin fund
+plibby	2007	executive	Republican	Cheney aide Scooter Libby convicted in CIA leak case; Bush commutes, Trump pardons
+chloga	2007	congress	Both	Honest Leadership and Open Government Act of 2007
+swveco	2007	state	Republican	VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes
+xcraig	2007	congress	Republican	Sen. Larry Craig (R-ID) pleads guilty to disorderly conduct in airport sting
+snfinneran	2007	state	Democratic	Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony
+sngab	2007	state	Both	Wisconsin creates nonpartisan Government Accountability Board after caucus scandal
+ydoanhatch	2007	executive	Republican	Special Counsel finds GSA chief Lurita Doan violated Hatch Act at White House political briefing
+pusattys	2008	executive	Republican	Firing of nine U.S. attorneys found partly partisan by DOJ inspector general
+ptarp	2008	congress	Both	TARP bank bailout (Emergency Economic Stabilization Act of 2008)
+baig	2008	business	None	Federal Reserve rescues AIG for 79.9% stake
+swaragon	2008	state	Democratic	Ex-New Mexico Senate leader Manny Aragon (D) imprisoned over courthouse kickbacks
+swjindal08	2008	state	Republican	Louisiana 2008 ethics special session: financial disclosure and gift limits
+xoce2008	2008	congress	Both	House creates the Office of Congressional Ethics (2008)
+xstevens	2008	congress	Republican	Sen. Ted Stevens (R-AK) conviction voided for prosecutorial misconduct
+snsharpejames	2008	state	Democratic	Newark Mayor Sharpe James (D) convicted over discounted city land sales
+ymiers	2008	executive	Republican	Court rejects Bush claim that top aides are immune from congressional subpoena (Committee on the Judiciary v. Miers)
+cjefferson	2009	congress	Democratic	Rep. William Jefferson (D) 'freezer cash' bribery conviction
+csansom	2009	state	Republican	Florida Speaker Ray Sansom (R) charged; case dropped
+bpfizer	2009	business	None	Pfizer pays $2.3B, subsidiary pleads guilty over Bextra marketing
+tter09	2009	business	None	Trump Entertainment Resorts files for bankruptcy again; Trump resigns as chairman
+snbidrig	2009	state	Both	Operation Bid Rig: 44 arrested in New Jersey, including three mayors
+snfumo	2009	state	Democratic	Pennsylvania state Sen. Vince Fumo (D) convicted on all 137 counts
+snmaethics	2009	state	Both	Massachusetts 2009 ethics and lobbying reform after Speaker DiMasi's indictment
+yrncemail	2009	president	Republican	Bush White House staff used RNC email accounts; millions of emails missing from archives
+paca	2010	congress	Democratic	Affordable Care Act enacted; individual mandate upheld as a tax
+cskilling	2010	courts	Both	Skilling v. United States limits honest-services fraud to bribes and kickbacks
+ccitizensu	2010	courts	Both	Citizens United v. FEC lifts limits on corporate and union independent spending
+cspeechnow	2010	courts	Both	SpeechNow.org v. FEC creates super PACs
+cdelay	2010	state	Republican	Tom DeLay (R) money-laundering conviction overturned
+crangel	2010	congress	Democratic	Rep. Charles Rangel (D) censured
+bdoddfrank	2010	congress	Democratic	Dodd-Frank Act after the 2008 crisis
+swal2010	2010	state	Republican	Alabama 2010 ethics package bans PAC-to-PAC transfers
+snhevesi	2010	state	Democratic	New York Comptroller Alan Hevesi (D) pleads guilty in pension-fund pay-to-play
+psolyndra	2011	business	Democratic	Solyndra $535 million loan guarantee default
+plibya	2011	president	Democratic	Libya air campaign continued past War Powers 60-day limit
+cblago	2011	state	Democratic	Gov. Rod Blagojevich (D) impeached, convicted; commuted 2020, pardoned 2025
+zubb	2011	business	None	Upper Big Branch: MSHA finds 369 violations; Alpha pays $209 million
+tbirther	2011	business	None	Trump promotes false claim that Obama was not born in the U.S.
+sndimasi	2011	state	Democratic	Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks
+snkidscash	2011	state	Democratic	Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks
+pfastfurious	2012	executive	Democratic	ATF 'Fast and Furious' gunwalking operation; Holder held in contempt
+cstockact	2012	congress	Both	STOCK Act applies insider-trading law to Congress
+cbonusgate	2012	state	Both	Pennsylvania 'Bonusgate' and 'Computergate' convictions
+bhsbc	2012	business	None	HSBC deferred prosecution over cartel money laundering
+tsoho	2012	business	None	Trump SoHo: Manhattan DA declines to charge Ivanka Trump and Donald Trump Jr. over misleading sales claims
+sndimora	2012	state	Democratic	Cuyahoga County Commissioner Jimmy Dimora (D) gets 28 years in county corruption probe
+ygsaconf	2012	executive	Democratic	GSA's $823,000 Las Vegas conference: inspector general finds 'excessive and wasteful' spending
+pirstaxex	2013	executive	Democratic	IRS used political keywords to screen tax-exempt applications
+fshelby	2013	courts	Both	Shelby County v. Holder strikes the Voting Rights Act preclearance formula
+bjpm13	2013	business	None	JPMorgan pays record $13B over mortgage securities
+zbpplea	2013	business	None	BP pleads guilty to 11 manslaughter counts, pays record $4 billion
+tbondi	2013	business	None	Trump Foundation gives $25,000 to Florida AG Pam Bondi's group while her office weighed Trump University complaints
+ttunyag	2013	business	None	New York AG sues Trump University as an unlicensed 'bait-and-switch'
+xjacksonjr	2013	congress	Democratic	Rep. Jesse Jackson Jr. (D-IL) pleads guilty to spending $750,000 in campaign funds
+xrenzi	2013	congress	Republican	Rep. Rick Renzi (R-AZ) convicted of extortion in land swap; Trump pardons him
+snkilpatrick	2013	state	Democratic	Detroit Mayor Kwame Kilpatrick (D) convicted of racketeering; 28 years, commuted by Trump
+snoriemelvin	2013	state	Republican	Pennsylvania Supreme Court Justice Joan Orie Melvin (R) convicted of using state staff for campaigns
+pciatorture	2014	executive	Republican	Senate report: CIA interrogation program brutal, ineffective and misrepresented
+pcanning	2014	courts	Democratic	Supreme Court voids Obama recess appointments (NLRB v. Noel Canning)
+cmccutcheon	2014	courts	Both	McCutcheon v. FEC strikes aggregate contribution limits
+cmcdonnellva	2014	state	Republican	Gov. Bob McDonnell (R) convicted on gifts; vacated by Supreme Court
+ccountrywide	2014	business	None	Countrywide, TARP and the 2008 bank settlements
+swnagin	2014	state	Democratic	New Orleans Mayor Ray Nagin (D) convicted of bribery
+xgrimm	2014	congress	Republican	Rep. Michael Grimm (R-NY) pleads guilty to tax fraud; Trump pardons him in 2025
+yvawait	2014	executive	Democratic	VA wait-time scandal: hidden lists in Phoenix; Secretary Shinseki resigns
+ybergdahl	2014	executive	Democratic	GAO: Bergdahl-for-Taliban swap violated 30-day notice law and Antideficiency Act
+pclintonfdn	2015	business	Democratic	Clinton Foundation foreign donations while Clinton was secretary of state
+cfatleonard	2015	business	None	'Fat Leonard' Navy bribery scandal
+zbpcivil	2015	business	None	BP's $20.8 billion civil settlement with U.S. and five Gulf states
+zblankenship	2015	business	None	Massey CEO Don Blankenship convicted of mine-safety conspiracy
+ttaj15	2015	business	None	FinCEN fines Trump Taj Mahal $10 million for willful anti-money-laundering violations
+t911	2015	business	None	Trump claims 'thousands' in Jersey City cheered on 9/11
+tmoscow	2015	business	None	Trump Organization pursued a Trump Tower Moscow deal during the 2016 campaign
+snfox	2015	state	Democratic	Rhode Island House Speaker Gordon Fox (D) pleads guilty to bribery and fraud
+tu	2016	president	Republican	Trump University settlement
+pdrones	2016	executive	Democratic	Drone strikes outside war zones: civilian toll disputed
+pdapa	2016	courts	Democratic	Obama's DAPA deportation-relief program blocked (United States v. Texas)
+pclintonemail	2016	executive	Democratic	Hillary Clinton private email server: 'extremely careless,' no charges
+cmcdonnellv	2016	courts	Both	McDonnell v. United States narrows 'official act'
+chubbard	2016	state	Republican	Alabama Speaker Mike Hubbard (R) convicted under ethics law
+cbridgegate	2016	state	Republican	Bridgegate: Christie (R) aides convicted, then reversed
+zyatesmemo	2016	executive	Democratic	DOJ orders federal private-prison phase-out; Sessions reverses it
+tunpaid	2016	business	None	USA Today: Trump businesses faced at least 60 suits and 200+ liens from unpaid contractors and workers
+tbirther16	2016	business	None	Trump says Obama was born in the U.S. 'period' and falsely blames Clinton for birtherism
+tmcdougal	2016	business	None	National Enquirer publisher pays Karen McDougal $150,000 to bury affair story before the 2016 election
+tdaniels	2016	business	None	Michael Cohen pays Stormy Daniels $130,000 in October 2016 to stay silent
+tfdnselfdeal	2016	business	None	Trump Foundation admits on IRS filing that it engaged in self-dealing
+tfdnnotice	2016	business	None	New York AG orders Trump Foundation to stop fundraising in the state
+swyee	2016	state	Democratic	California Sen. Leland Yee (D) imprisoned for racketeering and arms-trafficking scheme
+swshurtleff	2016	state	Republican	Ex-Utah Attorney General Mark Shurtleff (R) charged; case dismissed
+xfattah	2016	congress	Democratic	Rep. Chaka Fattah (D-PA) convicted of racketeering, sentenced to 10 years
+snkane	2016	state	Democratic	Pennsylvania Attorney General Kathleen Kane (D) convicted of perjury over grand jury leak
+ycastrohatch	2016	executive	Democratic	Special Counsel finds HUD Secretary Castro and HHS Secretary Sebelius violated Hatch Act
+ybenghazi	2016	executive	Democratic	Benghazi: House Select Committee finds no new evidence of wrongdoing by Clinton
+pflynn	2017	executive	Republican	National security adviser Michael Flynn pleads guilty to lying to FBI; pardoned
+ptcja	2017	congress	Republican	Tax Cuts and Jobs Act of 2017
+cprisons	2017	business	None	Private prisons (CoreCivic, GEO) donations and government contracts
+swbentley	2017	state	Republican	Gov. Robert Bentley (R) resigns, pleads guilty to campaign-finance misdemeanors
+swswallow	2017	state	Republican	Utah Attorney General John Swallow (R) charged, acquitted
+xcbrown	2017	congress	Democratic	Rep. Corrine Brown (D-FL) convicted in sham-charity fraud; verdict vacated, then guilty plea
+pmanafort	2018	executive	Republican	Campaign chairman Paul Manafort convicted of fraud; pardoned
+pcohen	2018	executive	Republican	Trump lawyer Michael Cohen pleads guilty to campaign finance crimes 'at the direction of' Trump
+pgatespapa	2018	executive	Republican	Rick Gates and George Papadopoulos plead guilty in Mueller probe
+pfamsep	2018	executive	Republican	'Zero tolerance' family separations at the southern border
+ptravelban	2018	courts	Republican	Third travel ban upheld (Trump v. Hawaii) after earlier versions blocked
+pfirststep	2018	congress	Both	First Step Act federal sentencing and prison reform
+psteel232	2018	president	Republican	Section 232 'national security' tariffs on steel and aluminum
+csilver	2018	state	Democratic	NY Assembly Speaker Sheldon Silver (D) convicted twice
+cskelos	2018	state	Republican	NY Senate Majority Leader Dean Skelos (R) convicted twice
+fcrossroads	2018	courts	Both	Courts void FEC rule that let Crossroads GPS hide donors
+begrrcpa	2018	congress	Both	2018 bank-rule rollback; Fed later ties it to Silicon Valley Bank failure
+swjonwoods	2018	state	Republican	Arkansas Sen. Jon Woods (R) gets 18 years for kickbacks on state grant money
+xstockman	2018	congress	Republican	Rep. Steve Stockman (R-TX) convicted of charity fraud; Trump commutes 10-year term
+foundation	2019	president	Republican	Trump Foundation misuse
+pmueller	2019	president	Republican	Mueller report: Russian interference, no conspiracy charge, obstruction left open
+pstone	2019	executive	Republican	Roger Stone convicted of lying to Congress and witness tampering; commuted, then pardoned
+pimpeach1	2019	president	Republican	First Trump impeachment (Ukraine); acquitted with Romney voting to convict
+ptrumpfdn	2019	president	Republican	Trump ordered to pay $2 million for misusing Trump Foundation
+pcensusq	2019	courts	Republican	Census citizenship question blocked as pretextual (Department of Commerce v. New York)
+ccollins	2019	congress	Republican	Rep. Chris Collins (R) insider trading guilty plea
+chunter	2019	congress	Republican	Rep. Duncan Hunter (R) campaign-funds guilty plea
+frevolving	2019	congress	Both	Revolving door: most departing lawmakers with outside jobs go into influence work
+fpodesta	2019	business	Democratic	Podesta Group and Weber probed over Manafort's Ukraine lobbying; no charges
+frucho	2019	courts	Both	Rucho v. Common Cause: federal courts cannot police partisan gerrymanders
+zmfp	2019	executive	Republican	$23 billion trade-war farm bailout (Market Facilitation Program)
+swkealoha	2019	state	None	Honolulu police chief Louis Kealoha and prosecutor Katherine Kealoha convicted
+xschock	2019	congress	Republican	Rep. Aaron Schock (R-IL) indicted over expenses; charges dropped under deferred prosecution
+pmuellerpardon	2020	president	Republican	Trump pardons Russia-probe defendants Manafort, Stone, Flynn and Papadopoulos
+pukrainehold	2020	executive	Republican	GAO: Ukraine military aid hold violated Impoundment Control Act
+pdacarescind	2020	courts	Republican	DACA rescission struck down (DHS v. Regents)
+pwarpspeed	2020	executive	Republican	Operation Warp Speed accelerates COVID-19 vaccines
+psoleimani	2020	president	Republican	Soleimani strike; Congress passes Iran war powers limit, Trump vetoes
+pbidenfamily	2020	business	Democratic	Hunter Biden's Burisma and China business ties
+pborderwall	2020	courts	Republican	Border wall emergency fund transfers ruled unlawful by Ninth Circuit
+pigfire2020	2020	president	Republican	Trump removes five inspectors general in 2020
+ckellyv	2020	courts	Both	Kelly v. United States (Bridgegate) reverses fraud convictions
+cpurdue	2020	business	None	Purdue Pharma pleads guilty; Sackler opioid settlement
+ccomed	2020	business	None	ComEd pays $200M, admits jobs-for-favor scheme with Madigan allies
+fmajforward	2020	congress	Democratic	Majority Forward: Senate Democrats' dark-money arm funds their super PAC
+fsixteen30	2020	business	Democratic	Sixteen Thirty Fund spends $410 million in 2020
+fbroidy	2020	business	Republican	Ex-RNC finance official Elliott Broidy pleads guilty to foreign-agent conspiracy; pardoned
+bwells	2020	business	None	Wells Fargo pays $3B over millions of fake accounts
+xdec2020clemency	2020	congress	Republican	Trump pardons ex-Reps. Chris Collins and Duncan Hunter and commutes Steve Stockman
+xcovidtrades	2020	congress	Both	Senators' stock sales after early COVID-19 briefings (Burr, Loeffler, Inhofe, Feinstein)
+snpugh	2020	state	Democratic	Baltimore Mayor Catherine Pugh (D) sentenced to 3 years in 'Healthy Holly' book fraud
+pimpeach2	2021	president	Republican	Second Trump impeachment (incitement of insurrection); acquitted 57–43
+pemolsuits	2021	courts	Republican	Emoluments suits over Trump hotels dismissed as moot
+pevictions	2021	courts	Democratic	CDC eviction moratorium extension struck down
+pafghan	2021	executive	Democratic	Afghanistan withdrawal and Abbey Gate bombing
+pinfralaw	2021	congress	Both	Bipartisan Infrastructure Investment and Jobs Act
+ccuomo	2021	state	Democratic	Gov. Andrew Cuomo (D) resigns after attorney general report
+cfirstenergy	2021	business	None	FirstEnergy admits $60M bribery scheme in deferred prosecution
+zeo14006	2021	president	Democratic	Biden order ends DOJ private-prison contracts but spares ICE detention
+zhatchosc	2021	executive	Republican	Special Counsel finds 13 senior Trump officials violated the Hatch Act
+xgosar	2021	congress	Republican	Rep. Paul Gosar (R-AZ) censured over violent anime video
+snhhexpel	2021	state	Republican	Ohio House expels ex-Speaker Larry Householder (R) over HB6 bribery charges
+taxfraud	2022	president	Republican	Trump Organization tax fraud
+poshamandate	2022	courts	Democratic	OSHA vaccine-or-test mandate for large employers blocked
+pira	2022	congress	Democratic	Inflation Reduction Act: climate, drug pricing and tax law
+pchipsact	2022	congress	Both	CHIPS and Science Act subsidizes U.S. semiconductor manufacturing
+fmarble	2022	business	Republican	$1.6 billion gift to Leonard Leo's Marble Freedom Trust
+swmswelfare	2022	state	Republican	Mississippi welfare (TANF) scandal: ex-human services director John Davis pleads guilty
+swlatapes	2022	state	Democratic	Leaked LA council audio on redistricting; Council President Nury Martinez (D) resigns
+swnancynew	2022	state	None	Mississippi welfare scandal: nonprofit head Nancy New and son plead guilty
+xfortenberry	2022	congress	Republican	Rep. Jeff Fortenberry (R-NE) convicted of lying to FBI; reversed on venue, case dropped
+carroll	2023	president	Republican	E. Jean Carroll verdicts
+docs	2023	president	Republican	Classified documents case
+j6	2023	president	Republican	January 6 federal case
+pstudentloans	2023	courts	Democratic	Biden student loan forgiveness struck down (Biden v. Nebraska)
+cpercoco	2023	courts	Both	Percoco and Ciminelli v. United States (Buffalo Billion cases)
+chouseholder	2023	state	Republican	Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery
+cgillum	2023	state	Democratic	Andrew Gillum (D) acquitted; fraud counts dismissed
+fafp	2023	business	Republican	Koch network's Americans for Prosperity Action backs Haley against Trump
+fmichel	2023	business	None	Pras Michel convicted of funneling Jho Low's money into Obama's 2012 campaign
+zfarmconc	2023	congress	Both	Farm subsidies concentrate: top 10% get about 79% of payments
+zmilligan	2023	courts	Both	Allen v. Milligan upholds Voting Rights Act Section 2 in Alabama
+swpaxton	2023	state	Republican	Texas Attorney General Ken Paxton (R) impeached, acquitted by Senate
+xschiffcensure	2023	congress	Democratic	Rep. Adam Schiff (D-CA) censured over Russia-investigation statements
+xtlaib	2023	congress	Democratic	Rep. Rashida Tlaib (D-MI) censured over October 7 statements
+xbowman	2023	congress	Democratic	Rep. Jamaal Bowman (D-NY) pleads guilty to pulling fire alarm; censured
+ykjphatch	2023	executive	Democratic	Special Counsel: Biden press secretary Karine Jean-Pierre violated Hatch Act with 'MAGA' remarks
+hush	2024	president	Republican	Hush-money felony conviction
+civfraud	2024	president	Republican	New York civil fraud
+phunterconv	2024	business	Democratic	Hunter Biden convicted on gun charges and pleads guilty to tax evasion
+phunterpardon	2024	president	Democratic	Biden pardons son Hunter despite promising not to
+pbidendocs	2024	president	Democratic	Hur report: Biden willfully retained classified documents, no charges
+pbideninquiry	2024	congress	Democratic	House impeachment inquiry into Biden ends without articles
+ptrumpforeign	2024	business	Republican	Foreign governments paid at least $7.8 million to Trump businesses during first term
+csnyder	2024	courts	Both	Snyder v. United States: §666 does not cover gratuities
+cqpqtrend	2024	courts	Both	How the rulings raised the bar for proving a quid pro quo
+csantos	2024	congress	Republican	Rep. George Santos (R) expelled, convicted, sentence commuted
+cmenendez	2024	congress	Democratic	Sen. Bob Menendez (D) convicted in gold-bar bribery case
+ccuellar	2024	congress	Democratic	Rep. Henry Cuellar (D) indicted; pardoned by Trump before trial
+fsuperpac24	2024	business	Both	Largest 2024 super PACs on each side
+fdarkmoney24	2024	business	Both	Dark money hits a record $1.9 billion in 2024 federal races
+fmagainc	2024	business	Republican	MAGA Inc. becomes the largest super PAC of 2024
+factblue	2024	business	Both	ActBlue and WinRed process billions in small-dollar money
+flobby24	2024	business	None	Federal lobbying hits a record $4.4 billion in 2024
+fmenendez	2024	congress	Democratic	Sen. Bob Menendez convicted of bribery and acting as an agent of Egypt
+zgoogsearch	2024	courts	None	Google ruled an illegal search monopolist (United States v. Google)
+ztechlobby	2024	business	None	Big Tech lobbying hits records; Meta tops $24 million in 2024
+zfairshake	2024	business	None	Crypto's Fairshake super PAC network raises about $170 million for 2024
+zfairbrown	2024	business	None	Crypto PACs spend $40 million to defeat Sen. Sherrod Brown, $10 million against Katie Porter
+swhuizar	2024	state	Democratic	Los Angeles Councilman José Huizar (D) gets 13 years for developer shakedowns
+xgaetz	2024	congress	Republican	House Ethics finds ex-Rep. Matt Gaetz (R-FL) paid for sex, including with a 17-year-old
+ymayorkas	2024	executive	Democratic	Homeland Security Secretary Mayorkas impeached 214–213; Senate dismisses articles
+ycommute	2024	president	Democratic	Biden's record clemency of 1,500 includes 'kids for cash' judge Michael Conahan
+ymurthy	2024	executive	Democratic	Murthy v. Missouri: Supreme Court rejects challenge to Biden officials pressing platforms over misinformation
+georgia	2025	president	Republican	Georgia election racketeering case
+wlf	2025	president	Republican	World Liberty Financial: secret UAE stake
+mgx	2025	business	Republican	MGX pays $2B into Binance in USD1
+memecoin	2025	president	Republican	$TRUMP memecoin dinner
+jet	2025	president	Republican	Qatar’s $400M jet
+settle	2025	business	Republican	Media settlements: about $90M
+paramount	2025	business	Republican	Paramount settlement, then FCC merger approval
+kimmel	2025	business	Republican	FCC pressure and the Kimmel suspension
+apple	2025	business	Republican	Apple: gifts alongside exemptions
+j6pardons	2025	executive	Republican	January 6 and fake-elector pardons
+czpardon	2025	executive	Republican	Binance founder Changpeng Zhao pardoned
+adams	2025	executive	Republican	Eric Adams corruption case dropped
+comeyjames	2025	executive	Republican	Comey and Letitia James indictments
+igs	2025	executive	Republican	Inspectors general fired
+boats	2025	executive	Republican	Boat strikes and the killing of survivors
+yemen	2025	executive	Republican	Yemen strikes
+rifs	2025	executive	Republican	Shutdown layoffs blocked
+usaid	2025	executive	Republican	USAID dismantling
+perdomo	2025	executive	Republican	Supreme Court allows appearance-based stops
+obliterated	2025	president	Republican	Iran nuclear program "obliterated"
+bls	2025	president	Republican	"Rigged" jobs data and the BLS firing
+maxwell	2025	executive	Republican	Maxwell interview and prison move
+ppreemptive	2025	president	Democratic	Biden's preemptive pardons for Fauci, Milley, January 6 committee and family
+ccasada	2025	state	Republican	Tennessee Speaker Glen Casada (R) convicted; pardoned by Trump
+cmadigan	2025	state	Democratic	Illinois Speaker Michael Madigan (D) convicted in ComEd bribery
+cstocktrade	2025	congress	Both	Congressional stock trading controversy and ban bills
+cboeing	2025	business	None	Boeing 737 MAX fraud case: plea rejected, charge dropped
+zgoogremedy	2025	courts	None	Google search remedies: no Chrome sale, exclusive deals barred
+zgoogads	2025	courts	None	Google ruled an illegal ad-tech monopolist
+zinaugtech	2025	business	None	Tech firms and CEOs give $1 million each to Trump's 2025 inauguration
+zdelaney	2025	business	None	GEO Group wins $1 billion, 15-year ICE contract for Delaney Hall
+zobbbadet	2025	congress	Republican	2025 budget law gives ICE $45 billion for detention; private jailers gain
+zfarm2025	2025	executive	Republican	$12 billion 'bridge' payments to farmers hurt by 2025 tariffs
+zalabama25	2025	state	Republican	Alabama defies Milligan; court finds intentional discrimination
+ztxredist	2025	state	Republican	Texas redraws House map mid-decade at Trump's urging
+ztxcourt	2025	courts	Both	Court finds Texas map racially gerrymandered; Supreme Court lets it stand for 2026
+zprop50	2025	state	Democratic	California voters pass Prop 50 to counter Texas map
+xgreen	2025	congress	Democratic	Rep. Al Green (D-TX) censured for interrupting Trump's address
+xmciver	2025	congress	Democratic	Rep. LaMonica McIver (D-NJ) indicted over clash at ICE detention center
+xtrump2025members	2025	congress	Both	Trump clemency and dropped cases for former members of Congress (2025)
+snfof	2025	state	None	Minnesota 'Feeding Our Future' $250M child-nutrition fraud: leader Aimee Bock convicted
+yautopen	2025	president	Democratic	Autopen claims: House GOP report calls Biden pardons void; DOJ opens review
+tahnoon	2026	president	Republican	Hub: Sheikh Tahnoon bin Zayed
+chips	2026	president	Republican	UAE / G42 AI-chip approvals
+occ	2026	president	Republican	Federal bank charter for World Liberty
+earnings	2026	president	Republican	Crypto income: $1.2–2.3 billion
+sun	2026	president	Republican	Justin Sun: $75M in, SEC case out
+licensing	2026	president	Republican	Gulf licensing and the Qatar golf project
+kushner	2026	president	Republican	Kushner’s Affinity and the Iran envoy role
+emol	2026	president	Republican	Emoluments lawsuit over UAE payments
+ballroom	2026	business	Republican	Hub: the White House ballroom
+library	2026	business	Republican	Library fund accounting
+nvidia	2026	business	Republican	Nvidia: Trump set the export cut personally
+stakes	2026	business	Republican	Government stakes in private companies
+tariffs	2026	business	Republican	IEEPA tariffs struck down
+lawfirms	2026	business	Republican	Law-firm executive orders
+univ	2026	business	Republican	Universities: Harvard wins, others pay
+blanche	2026	executive	Republican	Hub: Trump’s former lawyers run DOJ
+donorpardons	2026	executive	Republican	Donor-linked pardons
+pardonstats	2026	executive	Republican	How clemency is granted
+restitution	2026	executive	Republican	$1.7B in restitution erased (partisan estimate)
+comey8647	2026	executive	Republican	Comey re-indicted over "86 47" post
+pulte	2026	executive	Republican	One official’s referrals: James, Schiff, Cook
+cook	2026	executive	Republican	Firing of Fed Governor Lisa Cook blocked
+bolton	2026	executive	Republican	John Bolton conviction (counterexample)
+ftca	2026	executive	Republican	Trump’s $230M claim against his own DOJ
+carrolldoj	2026	executive	Republican	DOJ asks Supreme Court to cancel Carroll verdict
+iran	2026	executive	Republican	Iran war without congressional authorization
+venezuela	2026	executive	Republican	Venezuela strike and Maduro capture
+greenland	2026	executive	Republican	Greenland coercion
+impound	2026	executive	Republican	Withholding money Congress approved
+deaths	2026	executive	Republican	Record deaths in ICE custody
+contractors	2026	executive	Republican	Private jailers’ money loop
+citizens	2026	executive	Republican	519 U.S. citizens held
+minneapolis	2026	executive	Republican	Minneapolis: two citizens killed
+chicago	2026	executive	Republican	Chicago use-of-force injunction vacated
+guard	2026	executive	Republican	National Guard deployments ruled unlawful
+aea	2026	executive	Republican	Alien Enemies Act and CECOT flights
+abrego	2026	executive	Republican	Abrego Garcia
+thirdcountry	2026	executive	Republican	Deportations to third countries
+birthright	2026	executive	Republican	Birthright citizenship order struck down
+aaup	2026	executive	Republican	Deporting scholars for speech
+tps	2026	executive	Republican	TPS terminations upheld
+elections	2026	executive	Republican	Elections orders blocked
+gas	2026	president	Republican	Gas at "$1.85"
+eightwars	2026	president	Republican	"Ended eight wars"
+hormuz	2026	president	Republican	"Eradicated" and "we control Hormuz"
+econ	2026	president	Republican	Tariffs and investment claims
+gdp	2026	president	Republican	"Fake" GDP figures
+dccrime	2026	president	Republican	DC "no crime at all"
+stolen	2026	president	Republican	2020 "stolen"
+epsteinT	2026	president	Republican	Epstein: Trump personally
+epsteinDOJ	2026	executive	Republican	Epstein files: DOJ’s shifting handling
+wsj	2026	president	Republican	$10B suit against the Wall Street Journal
+bondi	2026	executive	Republican	Bondi subpoenaed, then fired
+zcallais	2026	courts	Both	Louisiana v. Callais narrows Voting Rights Act Section 2
+zfair26	2026	business	None	Fairshake builds $193 million war chest for 2026 midterms
