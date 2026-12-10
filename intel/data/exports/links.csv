@@ -558,3 +558,294 @@ L556,bpfizer,cpurdue,timing_or_shared_actors,Both are federal pharmaceutical mis
 L557,bpfizer,pwarpspeed,timing_or_shared_actors,"Pfizer, a 2009 health-fraud defendant, became a lead vaccine supplier under Operation Warp Speed."
 L558,blockloan,stakes,timing_or_shared_actors,Past rescues used loan guarantees; the current administration instead takes equity stakes in companies such as Intel.
 L559,baig,stakes,timing_or_shared_actors,The AIG and TARP equity stakes are the main precedents for federal ownership of private firms.
+L560,zattbreak,zmsantitrust,documented_sequence,"The AT&T breakup was the structural precedent DOJ invoked when Judge Jackson ordered Microsoft split, a remedy the D.C. Circuit vacated."
+L561,zmsantitrust,zgoogsearch,documented_sequence,Judge Mehta relied heavily on the D.C. Circuit's Microsoft monopoly-maintenance framework to find Google liable.
+L562,zgoogsearch,zgoogremedy,documented_sequence,The 2024 liability ruling led to the 2025 remedies decision.
+L563,zmsantitrust,zgoogremedy,documented_sequence,"As in Microsoft after 2001, the court chose conduct remedies over a breakup."
+L564,bsherman,zattbreak,documented_sequence,The AT&T case was brought under Section 2 of the Sherman Act.
+L565,zinaugtech,zgoogremedy,timing_or_shared_actors,Google gave $1 million to the inaugural fund while its search and ad-tech remedies were pending before courts and the new DOJ.
+L566,zinaugtech,settle,timing_or_shared_actors,"Several of the same companies (Meta, X) later paid settlements to Trump while seeking favor."
+L567,zinaugtech,apple,timing_or_shared_actors,Apple's CEO gave to the inauguration and Apple later won tariff exemptions alongside gifts to Trump.
+L568,ztechlobby,zinaugtech,timing_or_shared_actors,Record lobbying and inaugural gifts were parallel channels of tech influence in Washington.
+L569,zinaugtech,ballroom,timing_or_shared_actors,Many of the same tech firms later funded Trump's White House ballroom.
+L570,zyatesmemo,cprisons,documented_sequence,Sessions's rescission of the Yates memo reopened federal prison contracts to the companies that donated to Trump.
+L571,zyatesmemo,zeo14006,documented_sequence,Biden's order revived the Yates phase-out policy for DOJ contracts.
+L572,zeo14006,contractors,documented_sequence,"By excluding ICE, the order left the immigration-detention business that expanded in 2025 intact."
+L573,cprisons,zdelaney,timing_or_shared_actors,"GEO, a Trump donor, won the first large ICE detention contract of the second term."
+L574,zdelaney,zobbbadet,documented_sequence,"GEO told investors it expected more contracts once reconciliation funding passed, which it did."
+L575,zobbbadet,contractors,proven_money_flow,The $45 billion detention appropriation flows through ICE contracts to CoreCivic and GEO.
+L576,zobbbadet,deaths,timing_or_shared_actors,Detention population expanded rapidly as ICE custody deaths reached a record.
+L577,psteel232,zmfp,documented_sequence,Retaliation against Trump's 2018 tariffs prompted the $23 billion farm payments.
+L578,zmfp,zfarmconc,documented_sequence,"GAO and EWG found MFP payments skewed toward large farms and the South, deepening subsidy concentration."
+L579,zmfp,zfarm2025,documented_sequence,The 2018–19 bailout was the template for the 2025 bridge payments using the same CCC authority.
+L580,tariffs,zfarm2025,documented_sequence,"China's retaliation against 2025 tariffs halted soybean purchases, prompting the bailout."
+L581,zbpplea,zbpcivil,documented_sequence,The criminal plea was followed by the civil Clean Water Act settlement.
+L582,zubb,zblankenship,documented_sequence,The disaster investigation led to the CEO's indictment and conviction.
+L583,zhca,zrickscott,documented_sequence,The fraud investigation forced Scott's resignation as CEO.
+L584,bfca1986,zhca,documented_sequence,Whistleblower suits under the revived False Claims Act drove much of the HCA recovery.
+L585,cenron,zandersen,documented_sequence,Andersen's prosecution grew out of the Enron collapse.
+L586,zandersen,cskilling,timing_or_shared_actors,"Both Enron-era convictions were narrowed by the Supreme Court, showing limits of white-collar statutes."
+L587,g15th,zmilligan,documented_sequence,The Voting Rights Act enforces the 15th Amendment's ban on racial voting discrimination.
+L588,fshelby,zmilligan,documented_sequence,"After Shelby County ended preclearance, Section 2 suits like Milligan became the main federal check on discriminatory maps."
+L589,zmilligan,zalabama25,documented_sequence,Alabama's response to Milligan led to the 2025 intentional-discrimination ruling.
+L590,zmilligan,zcallais,documented_sequence,Callais reworked the Section 2 framework Milligan had reaffirmed three years earlier.
+L591,fshelby,zcallais,documented_sequence,Callais continued the Roberts Court's narrowing of the Voting Rights Act begun in Shelby County.
+L592,frucho,ztxredist,documented_sequence,"Rucho closed federal courts to partisan-gerrymandering claims, leaving Texas's openly partisan redraw challengeable only on racial grounds."
+L593,ztxredist,ztxcourt,documented_sequence,The 2025 map prompted the racial-gerrymandering suit and the Supreme Court stay.
+L594,ztxredist,zprop50,documented_sequence,California Democrats drafted Prop 50 explicitly to offset Texas's five-seat redraw.
+L595,zcallais,ztxcourt,timing_or_shared_actors,Callais and the Texas stay together loosened limits on race-conscious and partisan maps before 2026.
+L596,ztxcourt,elections,timing_or_shared_actors,Both concern Trump-era efforts to shape the 2026 midterm rules.
+L597,cspeechnow,zfairshake,documented_sequence,SpeechNow allowed unlimited contributions to super PACs like Fairshake.
+L598,ccitizensu,zfairshake,documented_sequence,Citizens United let corporations such as Coinbase and Ripple fund independent spending directly.
+L599,zfairshake,zfairbrown,proven_money_flow,Fairshake network money funded the Ohio and California campaigns.
+L600,zfairshake,fsuperpac24,timing_or_shared_actors,Fairshake ranked among the largest 2024 super PACs.
+L601,zfairshake,zfair26,documented_sequence,The 2024 results set up a larger 2026 war chest.
+L602,zfair26,wlf,timing_or_shared_actors,Crypto money expanded while the president's family built its own crypto business.
+L603,zfairshake,czpardon,timing_or_shared_actors,The industry's political rise preceded pardons and enforcement retreat benefiting crypto figures.
+L604,zfair26,sun,timing_or_shared_actors,"Crypto enforcement cases, including Justin Sun's, were dropped as the industry's political spending grew."
+L605,nhatch,zhatchosc,documented_sequence,The 2021 OSC findings applied the 1939 Hatch Act.
+L606,zhatchosc,igs,timing_or_shared_actors,Weak enforcement of internal watchdog findings preceded the 2025 firing of inspectors general.
+L607,cmccutcheon,zfairshake,timing_or_shared_actors,McCutcheon and SpeechNow together removed aggregate and super PAC contribution caps that shape 2024 crypto giving.
+L608,zblankenship,cskilling,timing_or_shared_actors,"Like the Enron cases, the Massey prosecution showed how rarely top executives face felony convictions for corporate harm."
+L609,tcohn,thousing73,documented_sequence,Cohn was hired to defend the Trumps in the housing case and filed the dismissed $100 million countersuit.
+L610,tcohn,pcohen,timing_or_shared_actors,"Two of Trump's personal lawyers and fixers, Cohn and Michael Cohen, were later disbarred."
+L611,tcohn,blanche,timing_or_shared_actors,"Trump's search for a personally loyal lawyer, from Cohn onward, foreshadows his former defense lawyers running the Justice Department."
+L612,tplazadealers,thousing73,timing_or_shared_actors,A second official finding of race-based treatment of people at a Trump business.
+L613,tpolish,tunpaid,timing_or_shared_actors,Early instance of the pattern of workers suing Trump businesses over unpaid money.
+L614,tcp5,tbirther,timing_or_shared_actors,Both are public claims about named people that the official record contradicts and Trump did not retract.
+L615,tcastlechips,tplazacastle92,documented_sequence,"The father's chip purchase covered a Castle bond payment, but the Castle entered Chapter 11 fourteen months later."
+L616,ttaj91,tplazacastle92,timing_or_shared_actors,The second wave of casino bankruptcies followed the Taj filing within a year amid the same debt load.
+L617,tplazacastle92,thotels04,timing_or_shared_actors,"The casinos were later folded into the public Trump Hotels company, which itself went bankrupt."
+L618,thotels04,tter09,documented_sequence,"The 2004 reorganization created Trump Entertainment Resorts, which went bankrupt again in 2009."
+L619,ttaj98,ttaj15,documented_sequence,FinCEN cited the 1998 penalty as a prior violation when it imposed the 2015 fine.
+L620,tter09,ttaj15,timing_or_shared_actors,The violations occurred at the Taj under Trump Entertainment Resorts in the years after its 2009 reorganization.
+L621,tsec02,civfraud,timing_or_shared_actors,Misleading financial presentations to investors recur in the 2024 New York civil fraud judgment.
+L622,tsec02,thotels04,timing_or_shared_actors,The same public company that issued the misleading release went bankrupt two years later.
+L623,tmohawk00,pstone,timing_or_shared_actors,"Roger Stone, later convicted and pardoned, ran the undisclosed ad campaign with Trump."
+L624,ttaj15,czpardon,timing_or_shared_actors,A Trump casino admitted anti-money-laundering violations; as president Trump pardoned Binance's founder after his Bank Secrecy Act plea.
+L625,tfredtax,tcastlechips,proven_money_flow,Fred Trump's chip purchase was one of the father-to-son money transfers documented in casino records and the NYT investigation.
+L626,tfredtax,taxfraud,timing_or_shared_actors,Tax-avoidance schemes in the family business resurface in the 2022 Trump Organization tax-fraud conviction.
+L627,tfredtax,civfraud,timing_or_shared_actors,The NYT found undervalued property appraisals; the 2024 civil fraud case turned on inflated ones.
+L628,t1995loss,taxfraud,timing_or_shared_actors,Questions about Trump's taxes in 2016 preceded the 2022 conviction of his company for tax fraud.
+L629,tfredtax,t1995loss,timing_or_shared_actors,Both rest on leaked tax records and show how family wealth and losses shaped Trump's tax bills.
+L630,tsoho,civfraud,timing_or_shared_actors,Allegedly inflated sales figures at Trump SoHo prefigure the inflated asset values found in the civil fraud judgment.
+L631,tsoho,tmoscow,timing_or_shared_actors,"Bayrock's Felix Sater, Trump's SoHo partner, later brokered the Trump Tower Moscow talks."
+L632,tmortgage,memecoin,timing_or_shared_actors,Trump lending his brand to a financial product recurs with the $TRUMP memecoin.
+L633,tmortgage,wlf,timing_or_shared_actors,A branded financial venture again appears with World Liberty Financial.
+L634,tbirther,tbirther16,documented_sequence,Trump abandoned the claim he had promoted since 2011 only weeks before the 2016 election.
+L635,tbirther,stolen,timing_or_shared_actors,A long-running false claim about the legitimacy of a president precedes the false claim that the 2020 election was stolen.
+L636,t911,dccrime,timing_or_shared_actors,Unfounded claims about crime and public events recur in later false statements.
+L637,tmoscow,pmueller,documented_sequence,The Moscow talks were a central subject of the Mueller investigation.
+L638,tmoscow,pcohen,documented_sequence,Cohen pleaded guilty to lying to Congress about how long the Moscow talks lasted.
+L639,tmoscow,licensing,timing_or_shared_actors,Pursuing foreign name-licensing deals while seeking office recurs with Gulf licensing projects in the second term.
+L640,tmcdougal,hush,documented_sequence,The AMI catch-and-kill payment was part of the scheme presented at the 2024 hush-money trial.
+L641,tmcdougal,tdaniels,timing_or_shared_actors,Both payments suppressed stories about Trump in the final months of the 2016 campaign.
+L642,tdaniels,pcohen,documented_sequence,Cohen pleaded guilty to campaign finance crimes over the Daniels payment.
+L643,tdaniels,hush,documented_sequence,Falsified records of Trump's reimbursement of the Daniels payment were the basis of the 34 felony counts.
+L644,tbondi,ttunyag,alleged_causation,Critics alleged the donation influenced Florida's decision not to pursue Trump University; both parties deny it.
+L645,tbondi,foundation,documented_sequence,The illegal political gift was among the misuses cited in the New York case against the foundation.
+L646,tbondi,bondi,timing_or_shared_actors,The same Pam Bondi later served as Trump's attorney general.
+L647,tfdnselfdeal,ptrumpfdn,documented_sequence,The admitted self-dealing led to the 2018 suit and the 2019 $2 million judgment.
+L648,tfdnnotice,foundation,documented_sequence,The 2016 notice opened the New York attorney general's scrutiny that led to the foundation's dissolution.
+L649,ttunyag,tu,documented_sequence,The New York suit was one of three cases resolved by the $25 million Trump University settlement.
+L650,thousing73,civfraud,timing_or_shared_actors,The family real estate business faced its first federal suit in 1973; the same business was found liable for fraud in 2024.
+L651,swlong,swleche,documented_sequence,"After Long's 1935 assassination, Leche inherited leadership of the Long machine whose officials were jailed in the 1939 scandals."
+L652,swleche,fpendergast,timing_or_shared_actors,In 1939 federal prosecutors brought down both the Long-machine governor in Louisiana and the Pendergast machine in Kansas City.
+L653,swedwards85,cedwards,documented_sequence,"Acquitted in 1986 on hospital permits, Edwards was convicted in 2000 in the separate casino-license case."
+L654,swedwards85,swjindal08,timing_or_shared_actors,Jindal pitched the 2008 package as ending Louisiana's reputation built by cases like Edwards's.
+L655,swnagin,swjindal08,timing_or_shared_actors,Nagin's contractor bribes overlapped the years of Louisiana's post-Katrina ethics push.
+L656,swnagin,cskilling,documented_sequence,"Nagin's honest-services wire fraud counts rested on bribes, the category Skilling left within the statute."
+L657,swblanton,cmcnally,documented_sequence,Part of Blanton's 1981 mail-fraud conviction was later vacated because McNally voided intangible-rights mail fraud.
+L658,swblanton,pardonstats,timing_or_shared_actors,Blanton's sold clemency is the classic state precedent cited when clemency is linked to money or connections.
+L659,swblanton,ccasada,timing_or_shared_actors,"Both are Tennessee corruption cases; one involved selling clemency, the other ended with a presidential pardon."
+L660,swsharpstown,swtxreform73,documented_sequence,"The Sharpstown scandal and voter backlash produced the 1973 open-records, open-meetings and disclosure laws."
+L661,swtxreform73,weiga,timing_or_shared_actors,Texas's 1973 disclosure laws and the 1978 federal Ethics in Government Act were parallel post-scandal disclosure regimes.
+L662,swpaxton,stolen,timing_or_shared_actors,"Paxton led Texas's 2020 suit to overturn other states' results, and Trump publicly backed him during the 2023 impeachment."
+L663,swpaxton,swmecham,timing_or_shared_actors,"Rare impeachments of statewide Republican officials by Republican-led houses; Mecham was removed, Paxton acquitted."
+L664,swokscam,swokreform,documented_sequence,The convictions led directly to Oklahoma's county purchasing reforms.
+L665,swlosttrust,swscethics91,documented_sequence,The State Ethics Commission credits Operation Lost Trust as the impetus for the 1991 act.
+L666,swlosttrust,cboptrot,timing_or_shared_actors,Lost Trust and Kentucky's BOPTROT were parallel early-1990s FBI stings of state legislators.
+L667,swazscam,swlosttrust,timing_or_shared_actors,AzScam and Lost Trust (1990–91) both used informants posing as gambling interests to catch legislators taking cash.
+L668,swazscam,swmecham,timing_or_shared_actors,"AzScam came three years after Mecham's removal, deepening Arizona's governance crisis."
+L669,swmecham,csymington,timing_or_shared_actors,"Arizona's governor after Mecham's successor, Fife Symington, was also convicted and later pardoned."
+L670,swal2010,chubbard,documented_sequence,Speaker Hubbard was convicted in 2016 of violating the 2010 ethics law he had championed.
+L671,swbentley,chubbard,timing_or_shared_actors,Bentley's resignation and Speaker Hubbard's conviction came within a year of each other in Alabama.
+L672,swal2010,csiegelman,timing_or_shared_actors,The 2010 reforms followed years of Alabama corruption cases including Siegelman's.
+L673,swjonwoods,cskilling,documented_sequence,"Woods's honest-services counts rested on kickbacks, the category Skilling preserved."
+L674,swswallow,swshurtleff,documented_sequence,"The two attorneys general were charged together in 2014; Shurtleff's case was dropped, Swallow was acquitted."
+L675,swswallow,cqpqtrend,timing_or_shared_actors,Swallow's acquittal on gift-related bribery counts fits the trend of corruption cases failing on proof of a quid pro quo.
+L676,swhuizar,cqpqtrend,timing_or_shared_actors,"Huizar's guilty plea involved explicit cash-for-approvals, the kind of quid pro quo that survives the narrowed case law."
+L677,swlatapes,swhuizar,timing_or_shared_actors,The leaked tapes and the Huizar case hit the LA council in the same period and fueled the 2024 reform measures.
+L678,swyee,swhuizar,timing_or_shared_actors,Both were FBI undercover-driven California cases ending in racketeering pleas.
+L679,swlatapes,frucho,timing_or_shared_actors,"With federal courts out of partisan-map policing after Rucho, LA moved to an independent commission after the tapes exposed incumbent map-drawing."
+L680,swcaprop9,weiga,timing_or_shared_actors,California's 1974 law and the 1978 federal Ethics in Government Act were both post-Watergate disclosure regimes.
+L681,swscethics91,cboptrot,timing_or_shared_actors,South Carolina's 1991 act and Kentucky's post-BOPTROT ethics code both answered legislative stings.
+L682,swnancynew,swmswelfare,proven_money_flow,New's nonprofit was the main conduit through which Davis's agency moved TANF money to favored projects.
+L683,xwright,xgingrich,timing_or_shared_actors,Gingrich filed the complaint that toppled Speaker Wright in 1989; in 1997 he became the first Speaker reprimanded by the House.
+L684,chousebank,xrostenkowski,timing_or_shared_actors,The House bank and House Post Office scandals broke together in 1992 and fed the same wave of anti-incumbent anger.
+L685,xrostenkowski,xclintonmembers,documented_sequence,Rostenkowski's 1996 mail-fraud plea was erased by Clinton's December 2000 pardon.
+L686,xreynolds,xclintonmembers,documented_sequence,"Clinton commuted Reynolds's federal fraud sentence on January 20, 2001."
+L687,xclintonmembers,pmarcrich,timing_or_shared_actors,Both were part of Clinton's late-term clemency wave.
+L688,ccunningham,xoce2008,documented_sequence,The Cunningham bribery case was among the scandals cited in creating an independent House ethics office.
+L689,cabramoff,xoce2008,documented_sequence,The Abramoff and Ney convictions prompted the 2007–2008 ethics task force that produced H.Res. 895.
+L690,chloga,xoce2008,timing_or_shared_actors,Both were Democratic ethics reforms adopted by the 110th Congress after the 2006 elections.
+L691,xoce2008,crangel,timing_or_shared_actors,Rangel's case was one of the first major House ethics cases after the independent office was created.
+L692,xcovidtrades,cstockact,documented_sequence,The 2020 senators' trades were investigated under the STOCK Act's insider-trading duty.
+L693,xcovidtrades,cstocktrade,documented_sequence,The 2020 trades became the leading example cited in bills to ban members from trading stocks.
+L694,xcovidtrades,ccollins,timing_or_shared_actors,Collins's 2019 plea was the first insider-trading conviction of a sitting member; the 2020 probes ended without charges.
+L695,ccollins,xdec2020clemency,documented_sequence,Trump pardoned Collins in December 2020 while he was serving 26 months.
+L696,chunter,xdec2020clemency,documented_sequence,Trump pardoned Hunter in December 2020 before he reported to prison.
+L697,xstockman,xdec2020clemency,documented_sequence,Trump commuted Stockman's 10-year sentence the same day.
+L698,xdec2020clemency,pmuellerpardon,timing_or_shared_actors,Both were part of the December 2020 post-election clemency wave.
+L699,xrenzi,xdec2020clemency,timing_or_shared_actors,"Renzi's January 20, 2021 pardon followed the December 2020 grants to Republican ex-members."
+L700,xgrimm,xtrump2025members,documented_sequence,Grimm's May 2025 pardon is one of the 2025 grants to ex-members.
+L701,xfortenberry,xtrump2025members,documented_sequence,DOJ's January 2025 dismissal ended the Fortenberry retrial.
+L702,csantos,xtrump2025members,documented_sequence,Trump commuted Santos's 87-month sentence in October 2025.
+L703,ccuellar,xtrump2025members,documented_sequence,"Trump pardoned Cuellar, a Democrat, before trial in December 2025."
+L704,xtrump2025members,donorpardons,timing_or_shared_actors,The ex-member grants are part of the same 2025 clemency pattern.
+L705,xtrump2025members,pardonstats,timing_or_shared_actors,Ex-members' clemency is part of the larger 2025 pattern of how clemency was granted.
+L706,xfortenberry,adams,timing_or_shared_actors,Both politicians' cases were dropped by the new Justice Department leadership in early 2025.
+L707,xfattah,cmcdonnellv,documented_sequence,"After McDonnell narrowed 'official act,' some of Fattah's bribery counts were vacated, but he was resentenced to 10 years."
+L708,cabscam,xtraficant,timing_or_shared_actors,Traficant's 2002 expulsion was the first since Abscam's Michael Myers in 1980.
+L709,xtraficant,csantos,timing_or_shared_actors,Santos's 2023 expulsion was the next after Traficant and the first without a criminal conviction.
+L710,xgosar,xschiffcensure,timing_or_shared_actors,"The 2021 Gosar censure opened a run of partisan censures, with Republicans censuring Schiff in 2023."
+L711,xschiffcensure,xtlaib,timing_or_shared_actors,"Tlaib and Bowman were censured in the same year, the most censures in one year in decades."
+L712,xbowman,xgreen,timing_or_shared_actors,Green's 2025 censure continued the run of censures of members after 2021.
+L713,xmciver,contractors,timing_or_shared_actors,"The clash took place at Delaney Hall, a privately run ICE detention center."
+L714,xmciver,comeyjames,alleged_causation,"Democrats cite McIver's case, like the Comey and James indictments, as prosecution of administration critics; DOJ denies political motive."
+L715,xdurenberger,ckeating5,timing_or_shared_actors,The Senate Ethics Committee handled the Durenberger denunciation and the Keating Five inquiry in the same period.
+L716,xstevens,cabramoff,timing_or_shared_actors,Both arose from mid-2000s federal corruption probes of gifts to members; Stevens's case collapsed over withheld evidence.
+L717,snmandel,cmcnally,documented_sequence,A federal judge vacated Mandel's mail-fraud conviction in 1987 because McNally held the statute did not cover honest-services theories.
+L718,snkilpatrick,chobbsact,documented_sequence,"Kilpatrick's convictions included extortion of city contractors under color of official right, the Hobbs Act theory."
+L719,sndimora,chobbsact,documented_sequence,Dimora was convicted of Hobbs Act conspiracy for trading official favors for gifts.
+L720,sndimora,cmcdonnellv,documented_sequence,"In 2022 a judge vacated two Dimora counts and cut five years from his sentence, applying McDonnell's narrower 'official act' definition."
+L721,snkilpatrick,cblago,timing_or_shared_actors,"Both big-city/state Democratic corruption convicts received Trump clemency (Kilpatrick in 2021, Blagojevich in 2020 and 2025)."
+L722,snkilpatrick,donorpardons,timing_or_shared_actors,Kilpatrick's commutation is part of the record of politically connected clemency for corruption convicts.
+L723,sndimasi,cskilling,documented_sequence,DiMasi's 2011 honest-services fraud conviction rested on the kickback theory that Skilling preserved.
+L724,sndimasi,snmaethics,documented_sequence,DiMasi's resignation and indictment prompted the 2009 Massachusetts ethics and lobbying law.
+L725,snflaherty,snfinneran,timing_or_shared_actors,Consecutive Massachusetts House speakers both resigned and pleaded guilty to federal crimes.
+L726,snfinneran,sndimasi,timing_or_shared_actors,DiMasi succeeded Finneran and became the third consecutive speaker convicted.
+L727,sncoingate,sntaft,documented_sequence,"The Coingate investigation of Tom Noe led Taft to disclose unreported golf outings with Noe, producing his ethics conviction."
+L728,sncoingate,chouseholder,timing_or_shared_actors,Both Ohio Republican pay-to-play scandals involved donors receiving state money or legislation.
+L729,sntaft,chouseholder,timing_or_shared_actors,Ohio's two major 21st-century Republican scandals: a governor's ethics conviction and a speaker's bribery conviction.
+L730,chouseholder,snhhexpel,documented_sequence,Householder's federal HB6 indictment led the Ohio House to expel him.
+L731,cfirstenergy,snhhexpel,proven_money_flow,FirstEnergy's roughly $60 million routed through Householder's Generation Now fund was the money at the center of his expulsion.
+L732,sncaucus,sngab,documented_sequence,The caucus scandal led Wisconsin to create the nonpartisan Government Accountability Board in 2007.
+L733,sncaucus,cbonusgate,timing_or_shared_actors,Both scandals involved legislative caucus staff paid with public money to do campaign work.
+L734,snfumo,cbonusgate,timing_or_shared_actors,Fumo's misuse of Senate staff for political work paralleled Pennsylvania's Bonusgate prosecutions in the same years.
+L735,snoriemelvin,cbonusgate,timing_or_shared_actors,"Orie Melvin was convicted of the same pattern, using state-paid staff for campaigns, prosecuted in the Bonusgate era."
+L736,snlarsen,snoriemelvin,timing_or_shared_actors,Larsen and Orie Melvin are the only sitting Pennsylvania Supreme Court justices convicted of crimes.
+L737,crowland,snctcfra,documented_sequence,Rowland's resignation and guilty plea drove passage of Connecticut's 2005 public-financing and contractor-ban law.
+L738,snganim,snctcfra,timing_or_shared_actors,Ganim's 2003 conviction was among the Connecticut scandals cited in the push for the 2005 reform.
+L739,snctcfra,cbuckley,documented_sequence,"Connecticut designed its program as voluntary public financing with contribution bans, the model Buckley v. Valeo permits."
+L740,snctcfra,ccitizensu,timing_or_shared_actors,Connecticut's public financing remained a state-level counterweight as Citizens United expanded independent spending.
+L741,snbidrig,chobbsact,documented_sequence,Cammarano and other Bid Rig officials pleaded guilty to Hobbs Act extortion conspiracy.
+L742,snsharpejames,snaddonizio,timing_or_shared_actors,Two Newark mayors convicted of federal corruption crimes four decades apart.
+L743,snpvb,ctweed,timing_or_shared_actors,Machine-era New York City corruption: party bosses profiting from city contracts a century apart.
+L744,sncurley,fhague,timing_or_shared_actors,Curley in Boston and Hague in Jersey City ran contemporary Democratic urban machines that drew federal prosecution or scrutiny.
+L745,sncurley,fpendergast,timing_or_shared_actors,"Curley and Pendergast, both Democratic city bosses, were federally convicted within a decade of each other; Truman, a Pendergast protégé, granted Curley clemency."
+L746,sndiprete,sncianci,timing_or_shared_actors,Rhode Island's governor and Providence's mayor were both convicted of bribery-related crimes within four years.
+L747,sncianci,snfox,timing_or_shared_actors,"Providence licensing corruption reappeared when Speaker Fox, a city licensing board official, took a liquor-license bribe."
+L748,snhevesi,csilver,timing_or_shared_actors,Albany pay-to-play cases: the state comptroller and Assembly speaker were both convicted.
+L749,snfof,csnyder,timing_or_shared_actors,"Bock was convicted of federal-programs bribery under 18 U.S.C. 666, the statute Snyder narrowed to exclude gratuities."
+L750,snfof,minneapolis,alleged_causation,The administration cited Minnesota benefit-fraud cases including Feeding Our Future when justifying its 2025–2026 Minneapolis enforcement surge.
+L751,snmandel,wagnew,timing_or_shared_actors,Two Maryland governors convicted in the 1970s; Agnew's bribery case also dated from his time in Maryland office.
+L752,snkidscash,snoriemelvin,timing_or_shared_actors,Pennsylvania judicial corruption cases that led to calls for judicial ethics and selection reform.
+L753,hwhiskeypardon,kpardonclause,documented_sequence,Washington's Whiskey Rebellion amnesty was the first use of the Pardon Clause.
+L754,kpardonclause,kgarland,documented_sequence,Ex parte Garland interpreted the clause as unlimited except for impeachment.
+L755,kgarland,wnixonpardon,documented_sequence,Ford's pardon of Nixon before any charge relied on Garland's holding that a pardon can precede conviction.
+L756,kgarland,ppreemptive,documented_sequence,Biden's preemptive pardons rely on the same Garland principle that pardons may come before charges.
+L757,kpardonclause,j6pardons,documented_sequence,"The January 6 pardons were issued under the Pardon Clause, which Congress cannot limit."
+L758,kpardonclause,donorpardons,documented_sequence,Donor-linked pardons test the clause's lack of any check other than impeachment and elections.
+L759,kpardonclause,pardonstats,documented_sequence,Clemency statistics measure how presidents use the power the clause created.
+L760,kapprops,kantidefic,documented_sequence,The Antideficiency Act enforces the Appropriations Clause against agency overspending.
+L761,kapprops,himpound1803,documented_sequence,Jefferson's deferral of gunboat funds is cited as the first test of who controls appropriated money.
+L762,kapprops,impound,documented_sequence,Withholding money Congress approved raises the same Appropriations Clause question.
+L763,kapprops,kbudgetact,documented_sequence,The 1921 Act built the budget and audit machinery that enforces Congress's power of the purse.
+L764,kantidefic,rifs,documented_sequence,"Shutdowns, and the layoffs attempted during them, flow from the Antideficiency Act's bar on spending during funding lapses."
+L765,kbudgetact,wica,documented_sequence,The 1974 Impoundment Control Act gave the GAO created in 1921 a role in policing withheld funds.
+L766,kbudgetact,pukrainehold,documented_sequence,"GAO, created by the 1921 Act, ruled the Ukraine aid hold unlawful."
+L767,kbudgetact,impound,documented_sequence,GAO's impoundment rulings on 2025–2026 withholdings rest on authority from the 1921 Act.
+L768,kchinexcl,gwongkimark,documented_sequence,"Wong Kim Ark, a U.S.-born son of Chinese immigrants, was denied re-entry under the exclusion laws, producing the birthright ruling."
+L769,kplessy,kbrown,documented_sequence,Brown rejected Plessy's 'separate but equal' doctrine for public schools.
+L770,kbrown,nlittlerock,documented_sequence,Eisenhower sent troops to Little Rock to enforce desegregation ordered under Brown.
+L771,kbrown,nfaubus,documented_sequence,Faubus defied court orders implementing Brown.
+L772,kbrown,kcra64,documented_sequence,"Resistance to Brown led Congress to add enforcement tools, including school desegregation suits, in the 1964 Act."
+L773,kcra64,kvra65,documented_sequence,"The 1964 Act left voting barriers largely unaddressed, leading to the Voting Rights Act a year later."
+L774,g15th,kvra65,documented_sequence,The VRA enforced the 15th Amendment's ban on racial discrimination in voting.
+L775,kvra65,fshelby,documented_sequence,"Shelby County v. Holder struck down the VRA's Section 4(b) coverage formula, ending preclearance."
+L776,ktwea,knixonsurcharge,documented_sequence,Yoshida upheld Nixon's surcharge under Section 5(b) of the Trading with the Enemy Act.
+L777,ktwea,kieepa,documented_sequence,IEEPA was written to restrict and replace peacetime use of TWEA powers.
+L778,knixonsurcharge,kieepa,documented_sequence,"Congress's reaction to open-ended emergency uses of TWEA, including the 1971 surcharge, shaped IEEPA."
+L779,kieepa,tariffs,documented_sequence,Trump's 2025 tariffs were the first use of IEEPA to impose tariffs; courts struck them down.
+L780,knixonsurcharge,tariffs,documented_sequence,The Trump administration cited Yoshida as precedent for emergency tariffs under IEEPA.
+L781,ksmoot,kbingham,timing_or_shared_actors,Bingham's censure arose from lobbyist access during the writing of the Smoot-Hawley tariff.
+L782,nfara,kbillycarter,documented_sequence,Billy Carter was required to register as Libya's agent under the 1938 Foreign Agents Registration Act.
+L783,khuac,kparnell,timing_or_shared_actors,Thomas chaired HUAC during the 1947 Hollywood hearings before his own conviction.
+L784,khuac,nmccensure,timing_or_shared_actors,HUAC and McCarthy's Senate hearings were parallel anti-Communist investigations of the same period.
+L785,ntrumancomm,kmay,documented_sequence,The Senate war-investigating committee founded by Truman exposed May's dealings with the Garsson contractors.
+L786,kleche,fpendergast,timing_or_shared_actors,Both Democratic machines were brought down by federal prosecutions in 1939 under FDR's Justice Department.
+L787,krfc,nbirscandal,timing_or_shared_actors,The RFC and tax-bureau scandals together formed the 1951 'mess in Washington' issue against Truman.
+L788,krfc,nfivepct,timing_or_shared_actors,Both involved influence-peddlers with White House ties selling access to federal decisions.
+L789,kmedicare,nsocsec,documented_sequence,Medicare and Medicaid were enacted as amendments to the Social Security Act of 1935.
+L790,kmedicare,bpartd,documented_sequence,Medicare Part D in 2003 added drug coverage to the program created in 1965.
+L791,kfoia66,kfoia74,documented_sequence,Weaknesses of the 1966 law led to the 1974 amendments.
+L792,wcointelpro,kprivacy,documented_sequence,DOJ cites illegal surveillance such as COINTELPRO and Watergate as the reason for the Privacy Act.
+L793,wenemies,kprivacy,documented_sequence,Nixon-era use of government files against opponents prompted limits on agency record sharing.
+L794,wnixonimpeach,knixongsa,documented_sequence,"After Nixon resigned, Congress seized his papers and tapes, which the Court upheld."
+L795,knixongsa,kpra,documented_sequence,The fight over Nixon's materials led Congress to make all presidential records public property.
+L796,kpra,docs,documented_sequence,Trump's classified documents case turned on records that belonged to the government under the PRA.
+L797,kpra,pbidendocs,documented_sequence,The Hur investigation of Biden's retained documents also arose from records rules dating to the PRA era.
+L798,wcointelpro,kfbiterm,documented_sequence,Revelations about Hoover's FBI prompted the ten-year limit on directors.
+L799,kkoreagate,kpassman,documented_sequence,Passman was the second member indicted in the Koreagate investigation.
+L800,klance,weiga,alleged_causation,The Lance affair is often cited among the pressures behind the financial-disclosure rules in the 1978 Ethics in Government Act.
+L801,gmyers,khumphrey,documented_sequence,Humphrey's Executor narrowed Myers' broad presidential removal power.
+L802,khumphrey,cook,documented_sequence,The attempted firing of Fed Governor Lisa Cook tested the for-cause removal protections Humphrey's Executor upheld.
+L803,ydeaver,weiga,documented_sequence,"Deaver was prosecuted by an independent counsel appointed under the 1978 Ethics in Government Act, which also set the post-employment lobbying limits at issue."
+L804,ydeaver,pwedtech,timing_or_shared_actors,Deaver and Nofziger were the two senior Reagan aides prosecuted in 1987–88 for lobbying former colleagues after leaving the White House.
+L805,ywatt,phudscandal,documented_sequence,Watt was charged by the HUD independent counsel over his paid contacts with HUD officials during the Pierce-era subsidy scandal.
+L806,ylavelle,ymiers,timing_or_shared_actors,"Both arose from executive-privilege refusals to give Congress documents or testimony, leading to House contempt votes (Burford 1982, Miers and Bolten 2008)."
+L807,yreagandenial,piracontra,documented_sequence,Reagan withdrew his denial after the Tower Commission documented the arms-for-hostages trades at the core of Iran-Contra.
+L808,yreagandenial,pircpardons,timing_or_shared_actors,"The 1992 pardons ended prosecutions that could have tested what senior officials, including the president, knew."
+L809,yiraqgate,pgulfauth,timing_or_shared_actors,U.S. credits and dual-use exports to Iraq preceded the 1990 invasion of Kuwait and the Gulf War Bush asked Congress to authorize.
+L810,yiraqgate,piraqwmd,timing_or_shared_actors,U.S. policy toward Saddam Hussein links both eras; dual-use exports were later cited in debates over Iraqi weapons programs.
+L811,ypassport,yfilegate,timing_or_shared_actors,"Both involved political appointees obtaining government personal files on opponents, and both ended with independent counsels finding no crime by senior officials."
+L812,ypassport,weiga,documented_sequence,DiGenova was appointed under the independent counsel provisions of the Ethics in Government Act.
+L813,ytravelgate,pwhitewater,timing_or_shared_actors,"Independent counsel Robert Ray handled Travelgate, Filegate and Whitewater as one investigation, issuing reports in 2000."
+L814,yfilegate,pwhitewater,timing_or_shared_actors,Filegate was folded into the Whitewater independent counsel investigation.
+L815,yclintonjones,pclintonimp,documented_sequence,Clinton's deposition in the Jones suit about Monica Lewinsky became the basis for the perjury article of impeachment.
+L816,yclintonjones,wnixonfitz,documented_sequence,"The Court distinguished Nixon v. Fitzgerald, holding official-act immunity does not cover suits over private, pre-presidency conduct."
+L817,yclintonjones,carroll,documented_sequence,"Clinton v. Jones is the precedent that private suits over pre-office conduct may proceed against a president, as in E. Jean Carroll's suits against Trump."
+L818,yclintoncontempt,yclintonjones,documented_sequence,Judge Wright held Clinton in contempt for false testimony given in the Jones case she presided over.
+L819,yclintoncontempt,pclintonimp,timing_or_shared_actors,The contempt finding came two months after the Senate acquitted Clinton on the related perjury and obstruction articles.
+L820,yespy,pmorrison,timing_or_shared_actors,"Lengthy, costly probes such as Smaltz's Espy case fed bipartisan support for letting the independent counsel statute upheld in Morrison lapse in 1999."
+L821,ycisneros,pmarcrich,timing_or_shared_actors,"Cisneros was pardoned on January 20, 2001, in the same last-day batch as Marc Rich."
+L822,ycisneros,pmorrison,timing_or_shared_actors,Barrett's 11-year investigation continued under the independent counsel statute even after it lapsed for new cases.
+L823,yfaln,pmarcrich,timing_or_shared_actors,Both were Clinton clemency grants made over Justice Department or FBI objections and condemned by Congress.
+L824,yfaln,pardonstats,timing_or_shared_actors,Clemency granted against Justice Department advice is an earlier example of the bypassing of the normal pardon process documented in 2025–2026.
+L825,yrodham,pmarcrich,timing_or_shared_actors,Rodham's paid lobbying surfaced in the same congressional and press scrutiny of Clinton's last-day pardons as the Rich grant.
+L826,yrodham,donorpardons,timing_or_shared_actors,Both involve money flowing to people close to a president around clemency grants; quid pro quo was alleged in neither case proven.
+L827,ymiers,pusattys,documented_sequence,The subpoenas the White House resisted were issued in the congressional investigation of the U.S. attorney firings.
+L828,ymiers,pimpeach1,timing_or_shared_actors,"The absolute-immunity claim Judge Bates rejected was asserted again by the Trump White House to block testimony in the Ukraine inquiry, forming the basis for the obstruction-of-Congress article."
+L829,yrncemail,nhatch,documented_sequence,The White House said aides used RNC accounts so political work would not violate the Hatch Act.
+L830,yrncemail,pclintonemail,timing_or_shared_actors,"Both involved officials conducting government business on non-government email, raising federal records-retention questions."
+L831,yrncemail,docs,timing_or_shared_actors,Both tested how presidential records must be preserved and handed to the National Archives under the Presidential Records Act.
+L832,ydoanhatch,nhatch,documented_sequence,The Office of Special Counsel applied the Hatch Act to Doan's solicitation of political help from appointees.
+L833,ycastrohatch,nhatch,documented_sequence,OSC found Castro and Sebelius violated the Hatch Act's bar on partisan advocacy in an official capacity.
+L834,ykjphatch,nhatch,documented_sequence,OSC applied the Hatch Act to official White House press briefings.
+L835,ydoanhatch,ycastrohatch,timing_or_shared_actors,In both parties' administrations OSC found Cabinet-level Hatch Act violations and presidents declined to impose discipline.
+L836,ycastrohatch,ykjphatch,timing_or_shared_actors,"A later Democratic administration again had senior officials found in violation, with warnings but no penalties."
+L837,yabughraib,ptorturememo,timing_or_shared_actors,Abu Ghraib abuses came to light while OLC memos authorizing harsh interrogation were in force; investigators disputed how far the policies migrated to Iraq.
+L838,yabughraib,pciatorture,timing_or_shared_actors,"Both documented detainee abuse in the post-9/11 interrogation era, with prosecutions limited to low-level personnel."
+L839,ycheneytf,ymiers,timing_or_shared_actors,Both were Bush-era assertions of executive confidentiality against outside demands for information; Cheney's won and Miers's lost.
+L840,ygsaconf,igs,timing_or_shared_actors,An inspector general report forced the GSA chief out in 2012; by 2025 the inspectors general themselves were being fired.
+L841,yvawait,igs,timing_or_shared_actors,"The VA inspector general's findings drove a Cabinet resignation, illustrating the oversight role at stake in the 2025 IG removals."
+L842,ybergdahl,pukrainehold,timing_or_shared_actors,"GAO found executive-branch statutory violations in both cases (notice and Antideficiency Act in 2014, Impoundment Control Act in 2020), with no penalty."
+L843,ybergdahl,impound,timing_or_shared_actors,"GAO legal opinions, binding on no one, recur as the main check on executive spending violations in both parties' administrations."
+L844,ybenghazi,pclintonemail,documented_sequence,The Benghazi committee's document requests revealed Clinton's use of a private email server.
+L845,yautopen,ppreemptive,documented_sequence,The House report argued that Biden's autopen-signed preemptive pardons were void.
+L846,yautopen,phunterpardon,documented_sequence,"The report singled out family pardons, saying there was no contemporaneous record of the decision meeting."
+L847,yautopen,pbidendocs,timing_or_shared_actors,Hur's description of Biden's memory fueled the later claims of concealed cognitive decline.
+L848,ycommute,pardonstats,timing_or_shared_actors,Biden's mass commutations are part of the modern clemency record against which later grants are measured.
+L849,ycommute,phunterpardon,timing_or_shared_actors,"The record commutations came eleven days after Biden pardoned his son, adding to scrutiny of his clemency decisions."
+L850,ymayorkas,pbideninquiry,timing_or_shared_actors,The same House majority impeached Mayorkas and ran the impeachment inquiry into Biden.

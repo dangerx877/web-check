@@ -1,33 +1,6 @@
 {
  "items": [
   {
-   "id": "yhudconv",
-   "area": "modern",
-   "level": "executive",
-   "title": "HUD independent counsel wins 16 convictions, including Pierce aide Deborah Gore Dean",
-   "grade": "g1",
-   "date": "1990–1998",
-   "year": 1993,
-   "president": "Ronald Reagan",
-   "party": "Republican",
-   "finding": "Independent counsel Arlin Adams, later Larry Thompson, investigated influence-peddling in HUD housing subsidies awarded under Secretary Samuel Pierce. By January 1995 the office reported 16 convictions by trial or plea and more than $2 million in criminal fines. Pierce's executive assistant Deborah Gore Dean was convicted of perjury, concealment and related counts and sentenced to 21 months; an appeals court later threw out much of her conviction.",
-   "response": "Dean maintained she acted within HUD practice and appealed; Pierce was not charged and in 1995 acknowledged his management contributed to the abuses.",
-   "sources": [
-    {
-     "name": "Christian Science Monitor (1993)",
-     "url": "https://csmonitor.com/1993/0217/17031.html"
-    },
-    {
-     "name": "Deseret News (1995)",
-     "url": "https://www.deseret.com/1995/1/11/19152703/ex-hud-chief-admits-conduct-contributed-to-80s-scandal/"
-    },
-    {
-     "name": "Wikipedia: Deborah Gore Dean",
-     "url": "https://en.wikipedia.org/wiki/Deborah_Gore_Dean"
-    }
-   ]
-  },
-  {
    "id": "ywatt",
    "area": "modern",
    "level": "executive",
@@ -70,33 +43,6 @@
     {
      "name": "Harvard Crimson (1987)",
      "url": "https://www.thecrimson.com/article/1987/12/17/district-court-convicts-deaver-of-perjury/"
-    }
-   ]
-  },
-  {
-   "id": "ynofziger",
-   "area": "modern",
-   "level": "executive",
-   "title": "Ex-political director Lyn Nofziger convicted of illegal Wedtech lobbying; reversed on appeal",
-   "grade": "g3",
-   "date": "1988–1989",
-   "year": 1989,
-   "president": "Ronald Reagan",
-   "party": "Republican",
-   "finding": "Independent counsel James McKay charged former White House political director Lyn Nofziger with violating the Ethics in Government Act's one-year lobbying ban by contacting former colleagues for Wedtech and other clients. A jury convicted him in February 1988, but the D.C. Circuit reversed in June 1989, holding the government had not proved he knew his contacts were illegal.",
-   "response": "Nofziger said he had not knowingly broken the law; the Supreme Court declined to reinstate the conviction.",
-   "sources": [
-    {
-     "name": "Christian Science Monitor (1988)",
-     "url": "https://www.csmonitor.com/1988/0212/azig.html"
-    },
-    {
-     "name": "Deseret News (1989)",
-     "url": "https://www.deseret.com/1989/6/27/18813113/conviction-of-ex-white-house-aide-overturned/"
-    },
-    {
-     "name": "Reagan Library: Nofziger/Meese investigations",
-     "url": "https://reaganlibrary.gov/archives/topic-guide/nofziger-lyn-meese-edwin-investigations"
     }
    ]
   },
@@ -151,56 +97,6 @@
     {
      "name": "National Security Archive",
      "url": "https://nsarchive.gwu.edu/document/22310-09-reagan-speeches-november-13-1986-amp-march-4"
-    }
-   ]
-  },
-  {
-   "id": "ynorthvac",
-   "area": "modern",
-   "level": "executive",
-   "title": "Oliver North and John Poindexter Iran-Contra convictions vacated over immunized testimony",
-   "grade": "g3",
-   "date": "1990–1991",
-   "year": 1990,
-   "president": "Ronald Reagan",
-   "party": "Republican",
-   "finding": "National Security Council aide Oliver North was convicted in 1989 on three counts including obstructing Congress, and national security adviser John Poindexter in 1990 on five counts of lying to and obstructing Congress. The D.C. Circuit vacated North's convictions in July 1990 and reversed Poindexter's in November 1991 because trial witnesses may have been influenced by their immunized televised congressional testimony. Walsh dropped North's case in 1991.",
-   "response": "North and Poindexter said they acted with superiors' approval; Walsh said congressional immunity grants had made convictions nearly impossible to sustain.",
-   "sources": [
-    {
-     "name": "U.S. v. North, 910 F.2d 843 (Justia)",
-     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/910/843/463467/"
-    },
-    {
-     "name": "Walsh report: Summary of Prosecutions",
-     "url": "https://irp.fas.org/offdocs/walsh/summpros.htm"
-    },
-    {
-     "name": "Brown University: Iran-Contra legal aftermath",
-     "url": "https://webhelper.brown.edu/cheit/Understanding_the_Iran_Contra_Affair/thelegalaftermath.php"
-    }
-   ]
-  },
-  {
-   "id": "ywalshfinal",
-   "area": "modern",
-   "level": "president",
-   "title": "Walsh final report: Reagan 'set the stage' for Iran-Contra crimes; Bush withheld notes",
-   "grade": "g4",
-   "date": "1993",
-   "year": 1993,
-   "president": "Ronald Reagan",
-   "party": "Republican",
-   "finding": "Independent counsel Lawrence Walsh's August 1993 final report concluded that senior Reagan administration officials, including the president, knew of or approved the Iran arms sales, which violated arms-export and notification laws, and that Reagan's conduct 'set the stage' for crimes by others, though no credible evidence showed he knew of the Contra diversion. Walsh also criticized President George H. W. Bush for not producing his own notes from the period until late 1992 and called the December 1992 pardons part of a cover-up.",
-   "response": "Reagan and Bush rejected the conclusions; Bush said the pardons ended the 'criminalization of policy differences.'",
-   "sources": [
-    {
-     "name": "Walsh final report conclusions (NCSU)",
-     "url": "https://faculty.chass.ncsu.edu/slatta/hi453/PS/walsh93.htm"
-    },
-    {
-     "name": "Walsh report: Summary of Prosecutions",
-     "url": "https://irp.fas.org/offdocs/walsh/summpros.htm"
     }
    ]
   },
@@ -407,7 +303,7 @@
    "president": "Bill Clinton",
    "party": "Democratic",
    "finding": "Independent counsel David Barrett investigated whether HUD Secretary Henry Cisneros lied to FBI background investigators about payments to a former mistress, Linda Medlar. Indicted in December 1997 on 18 counts, Cisneros pleaded guilty in September 1999 to a single misdemeanor of lying to the FBI and paid a $10,000 fine. Clinton pardoned him on January 20, 2001; Barrett's investigation continued until 2006 and his final report alleged obstruction by Clinton-era Justice and IRS officials, which they denied.",
-   "response": "Cisneros apologized for misleading investigators; Democrats called the 11-year, $23 million investigation wasteful.",
+   "response": "Cisneros apologized for misleading investigators; Democrats called the 11-year investigation wasteful.",
    "sources": [
     {
      "name": "PBS Frontline: independent counsels chart",
@@ -533,7 +429,7 @@
    "year": 2005,
    "president": "George W. Bush",
    "party": "Republican",
-   "finding": "Photographs published in April 2004 showed U.S. military police abusing and humiliating Iraqi detainees at Abu Ghraib prison. Specialist Charles Graner, the alleged ringleader, was convicted by a military jury in January 2005 of conspiracy, assault and maltreatment and sentenced to 10 years; six others reached plea agreements or were convicted. No senior officers or civilian officials were prosecuted, though the prison's commanding general was demoted.",
+   "finding": "Photographs published in April 2004 showed U.S. military police abusing and humiliating Iraqi detainees at Abu Ghraib prison. Specialist Charles Graner, the alleged ringleader, was convicted by a military jury in January 2005 of conspiracy, assault and maltreatment and sentenced to 10 years; six others reached plea agreements or were convicted. No senior officers or civilian officials were prosecuted, though the general commanding the military police brigade was demoted to colonel.",
    "response": "The defense said guards followed orders from intelligence personnel; the administration called it the conduct of a few and said abuse was not policy.",
    "sources": [
     {
@@ -572,7 +468,569 @@
      "url": "https://nsarchive2.gwu.edu/news/20040624/index.htm"
     }
    ]
+  },
+  {
+   "id": "ygsaconf",
+   "area": "recent",
+   "level": "executive",
+   "title": "GSA's $823,000 Las Vegas conference: inspector general finds 'excessive and wasteful' spending",
+   "grade": "g2",
+   "date": "2010–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "An April 2012 GSA inspector general report found a 2010 Western Regions training conference for about 300 employees at the M Resort near Las Vegas cost more than $822,000, including a mind reader, commemorative coins and costly scouting trips, in violation of federal travel and procurement rules. Administrator Martha Johnson resigned, two senior officials were fired, and the regional commissioner who organized it, Jeff Neely, was referred to prosecutors.",
+   "response": "Johnson apologized and the Obama White House said it was 'outraged'; agencies later issued new conference-spending limits.",
+   "sources": [
+    {
+     "name": "NPR (2012)",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/04/03/149907359/what-happened-in-vegas-costs-federal-properties-manager-her-job"
+    },
+    {
+     "name": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/all-news/2012/04/gsa-head-johnson-resigns-two-other-officials-fired-in-wake-of-over-the-top-conference-spending"
+    },
+    {
+     "name": "GSA IG report (Senate HSGAC)",
+     "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/GSA%20IG%20Report%20on%20Reckless%20Spending.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yvawait",
+   "area": "recent",
+   "level": "executive",
+   "title": "VA wait-time scandal: hidden lists in Phoenix; Secretary Shinseki resigns",
+   "grade": "dt",
+   "date": "2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "A May 2014 VA inspector general interim report found about 1,700 veterans waiting for care at the Phoenix VA were kept off the official electronic wait list, and that new patients waited an average of 115 days for a first appointment versus the 24 days reported. It called inappropriate scheduling practices systemic across the VA. Secretary Eric Shinseki resigned on May 30, 2014; Congress passed the Veterans Access, Choice and Accountability Act that summer.",
+   "response": "Shinseki called the problems 'indefensible' and said he had been misled by staff; the IG had not established that delays caused the alleged 40 deaths.",
+   "sources": [
+    {
+     "name": "NPR (2014)",
+     "url": "https://www.npr.org/sections/thetwo-way/2014/05/30/317350806/calling-va-problems-indefensible-shinseki-will-fire-phoenix-leaders"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/shinseki-resigns-citing-systemic-failures-va-health-care-system"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/2797390/shinseki-va-resign/"
+    }
+   ]
+  },
+  {
+   "id": "ycastrohatch",
+   "area": "recent",
+   "level": "executive",
+   "title": "Special Counsel finds HUD Secretary Castro and HHS Secretary Sebelius violated Hatch Act",
+   "grade": "g2",
+   "date": "2012–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Office of Special Counsel found in 2012 that HHS Secretary Kathleen Sebelius violated the Hatch Act by urging Obama's reelection in an official-capacity speech, and in July 2016 that HUD Secretary Julián Castro violated it by advocating for Hillary Clinton during an official Yahoo News interview. OSC recommended no penalty for Sebelius, and the White House did not discipline Castro.",
+   "response": "Sebelius reclassified the trip as political and reimbursed costs; Castro acknowledged the error and said he had tried to separate his roles.",
+   "sources": [
+    {
+     "name": "OSC report on Julián Castro",
+     "url": "https://osc.gov/Documents/Hatch%20Act/Reports/Report%20of%20Prohibited%20Political%20Activity,%20Juli%C3%A1n%20Castro%20(HA-16-3113).pdf"
+    },
+    {
+     "name": "Government Executive (2016)",
+     "url": "https://www.govexec.com/oversight/2016/07/special-counsel-finds-hatch-act-violations-hud-chief-others/130024/"
+    },
+    {
+     "name": "Mediaite",
+     "url": "https://www.mediaite.com/media/news/two-obama-officials-violated-same-law-as-kellyanne-conway-heres-the-difference/"
+    }
+   ]
+  },
+  {
+   "id": "ybergdahl",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: Bergdahl-for-Taliban swap violated 30-day notice law and Antideficiency Act",
+   "grade": "g2",
+   "date": "2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In May 2014 the administration released five Taliban detainees from Guantánamo in exchange for Army Sgt. Bowe Bergdahl without the 30-day advance notice to Congress required by the 2014 defense authorization act. In August 2014 the Government Accountability Office concluded the Defense Department broke that law and, by spending $988,400 from an account that could not be used for that purpose, also violated the Antideficiency Act.",
+   "response": "The administration said exceptional circumstances and risk to Bergdahl's life justified skipping notice and argued the requirement was unconstitutional as applied; GAO did not assess that claim.",
+   "sources": [
+    {
+     "name": "NPR (2014)",
+     "url": "https://www.npr.org/2014/08/22/342335099/gao-bergdahl-exchange-violated-law"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2014/08/21/gao-pentagon-broke-law-in-bergdahl-case/"
+    }
+   ]
+  },
+  {
+   "id": "ybenghazi",
+   "area": "recent",
+   "level": "executive",
+   "title": "Benghazi: House Select Committee finds no new evidence of wrongdoing by Clinton",
+   "grade": "nf",
+   "date": "2012–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After the September 2012 attack in Benghazi, Libya, that killed Ambassador Chris Stevens and three other Americans, multiple congressional inquiries followed. The House Select Committee's 800-page final report in June 2016 criticized the military response and security decisions but found no new evidence of wrongdoing by Secretary of State Hillary Clinton. The inquiry did surface her use of a private email server.",
+   "response": "Committee Democrats called the report 'a conspiracy theory on steroids'; Clinton said it was 'time to move on.'",
+   "sources": [
+    {
+     "name": "Time (2016)",
+     "url": "https://time.com/4385206/hillary-clinton-benghazi-committee-report"
+    },
+    {
+     "name": "Star Tribune (AP)",
+     "url": "https://www.startribune.com/final-benghazi-report-no-smoking-gun-pointing-to-clinton/384659791/"
+    }
+   ]
+  },
+  {
+   "id": "yautopen",
+   "area": "biden",
+   "level": "president",
+   "title": "Autopen claims: House GOP report calls Biden pardons void; DOJ opens review",
+   "grade": "g5",
+   "date": "2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On October 28, 2025, the Republican-led House Oversight Committee released 'The Biden Autopen Presidency,' based on 14 interviews with aides, arguing that aides concealed Biden's cognitive decline and that some autopen-signed pardons and executive actions were 'void,' and asked the Justice Department to review them. Attorney General Pam Bondi said a review had begun. Presidents have used autopens since at least the 1950s, and the committee did not present concrete evidence that aides acted without Biden's authorization; no court has voided any Biden pardon.",
+   "response": "Biden said he made every clemency decision himself; committee Democrats called it a 'sham investigation.'",
+   "sources": [
+    {
+     "name": "House Oversight Committee",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-report-on-the-biden-autopen-presidency/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/biden-autopen-investigation-republicans-report-house-oversight"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/joe-biden/house-oversight-republicans-doj-probe-biden-illegitimate-autopen-rcna240214"
+    }
+   ]
+  },
+  {
+   "id": "ykjphatch",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel: Biden press secretary Karine Jean-Pierre violated Hatch Act with 'MAGA' remarks",
+   "grade": "g2",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In June 2023 the Office of Special Counsel found White House press secretary Karine Jean-Pierre violated the Hatch Act by attacking 'mega MAGA Republicans' from the podium before the 2022 midterms, and issued a warning. In late 2023 it found she and deputy Andrew Bates again acted contrary to the act, took no disciplinary action, and issued government-wide guidance treating 'MAGA' as a campaign slogan off-limits in official communications.",
+   "response": "Jean-Pierre said the White House counsel's office had cleared the remarks and called the finding 'retroactive.'",
+   "sources": [
+    {
+     "name": "NPR (2023)",
+     "url": "https://www.npr.org/2023/06/14/1182181752/karine-jean-pierre-white-house-hatch-act"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-ran-afoul-hatch-act-initial-warning-government-watchdog-sa-rcna127456"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2023/12/01/hatch-act-jean-pierre-maga-remarks"
+    }
+   ]
+  },
+  {
+   "id": "ymayorkas",
+   "area": "biden",
+   "level": "executive",
+   "title": "Homeland Security Secretary Mayorkas impeached 214–213; Senate dismisses articles",
+   "grade": "im",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On February 13, 2024, the House impeached Secretary Alejandro Mayorkas 214–213 on articles of 'willful and systemic refusal to comply with the law' on immigration and breach of public trust, the first Cabinet impeachment since 1876. On April 17, 2024, the Senate, without a trial, voted 51–48 and 51–49 along party lines that the articles were unconstitutional because they did not allege high crimes and misdemeanors.",
+   "response": "Mayorkas and Democrats called it a policy dispute; Speaker Mike Johnson said there should have been a full trial.",
+   "sources": [
+    {
+     "name": "NPR (2024)",
+     "url": "https://npr.org/2024/04/17/1245377914/senate-articles-impeachment-mayorkas-vote"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2024/04/us-senate-dismisses-impeachment-of-homeland-security-secretary-alejandro-mayorkas/"
+    }
+   ]
+  },
+  {
+   "id": "ycommute",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's record clemency of 1,500 includes 'kids for cash' judge Michael Conahan",
+   "grade": "g4",
+   "date": "Dec 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On December 12, 2024, Biden commuted the sentences of nearly 1,500 people, mostly those moved to home confinement during COVID-19, and pardoned 39, the largest single-day clemency in modern history. The list included former Pennsylvania judge Michael Conahan, sentenced to 17.5 years for taking kickbacks in the 'kids for cash' juvenile-detention scheme, drawing condemnation from victims' families and Pennsylvania officials of both parties. Later in December he commuted 37 of 40 federal death sentences.",
+   "response": "The White House said recipients had shown successful rehabilitation; critics said vetting was inadequate.",
+   "sources": [
+    {
+     "name": "NPR (2024)",
+     "url": "https://www.npr.org/2024/12/12/nx-s1-5226683/biden-commutations-pardons"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/biden-commutes-about-1500-sentences-and-pardons-39-people-convicted-of-non-violent-crimes-in-historic-single-day-act-of-clemency"
+    }
+   ]
+  },
+  {
+   "id": "ymurthy",
+   "area": "biden",
+   "level": "executive",
+   "title": "Murthy v. Missouri: Supreme Court rejects challenge to Biden officials pressing platforms over misinformation",
+   "grade": "wn",
+   "date": "2022–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Missouri, Louisiana and five social-media users sued, alleging White House, Surgeon General, CDC and FBI officials coerced platforms to suppress posts on COVID-19 and elections; lower courts found likely First Amendment violations and enjoined officials. On June 26, 2024, the Supreme Court reversed 6–3 (Barrett) for lack of standing, without deciding whether officials crossed the line into coercion. Alito's dissent called it 'one of the most important free speech cases' and said coercion was shown.",
+   "response": "The administration said it only urged platforms to enforce their own policies; plaintiffs said the pressure amounted to censorship.",
+   "sources": [
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/murthy-v-missouri-2024/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-biden-social-media-censorship-case"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2024/06/26/supreme-court-white-house-social-media-covid-misinformation/"
+    }
+   ]
+  },
+  {
+   "id": "yrodham",
+   "area": "modern",
+   "level": "president",
+   "title": "First lady's brother Hugh Rodham paid about $400,000 to seek Clinton clemency grants; money returned",
+   "grade": "g4",
+   "date": "2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In February 2001 it emerged that Hugh Rodham, Hillary Clinton's brother, had received about $400,000 in fees for successfully seeking a pardon for herbal-supplement marketer Glenn Braswell and a commutation for convicted cocaine trafficker Carlos Vignali, among Clinton's last-day grants. After disclosure, the Clintons said they were 'deeply disturbed' and Rodham returned the money. Investigations of the last-day grants by Congress and federal prosecutors produced no charges.",
+   "response": "Bill Clinton said he was unaware of the payments and that each grant was decided on its merits.",
+   "sources": [
+    {
+     "name": "Wikipedia: Bill Clinton pardon controversy",
+     "url": "https://en.wikipedia.org/wiki/Bill_Clinton_pardon_controversy"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "ydeaver",
+   "to": "weiga",
+   "type": "s",
+   "why": "Deaver was prosecuted by an independent counsel appointed under the 1978 Ethics in Government Act, which also set the post-employment lobbying limits at issue."
+  },
+  {
+   "from": "ydeaver",
+   "to": "pwedtech",
+   "type": "t",
+   "why": "Deaver and Nofziger were the two senior Reagan aides prosecuted in 1987–88 for lobbying former colleagues after leaving the White House."
+  },
+  {
+   "from": "ywatt",
+   "to": "phudscandal",
+   "type": "s",
+   "why": "Watt was charged by the HUD independent counsel over his paid contacts with HUD officials during the Pierce-era subsidy scandal."
+  },
+  {
+   "from": "ylavelle",
+   "to": "ymiers",
+   "type": "t",
+   "why": "Both arose from executive-privilege refusals to give Congress documents or testimony, leading to House contempt votes (Burford 1982, Miers and Bolten 2008)."
+  },
+  {
+   "from": "yreagandenial",
+   "to": "piracontra",
+   "type": "s",
+   "why": "Reagan withdrew his denial after the Tower Commission documented the arms-for-hostages trades at the core of Iran-Contra."
+  },
+  {
+   "from": "yreagandenial",
+   "to": "pircpardons",
+   "type": "t",
+   "why": "The 1992 pardons ended prosecutions that could have tested what senior officials, including the president, knew."
+  },
+  {
+   "from": "yiraqgate",
+   "to": "pgulfauth",
+   "type": "t",
+   "why": "U.S. credits and dual-use exports to Iraq preceded the 1990 invasion of Kuwait and the Gulf War Bush asked Congress to authorize."
+  },
+  {
+   "from": "yiraqgate",
+   "to": "piraqwmd",
+   "type": "t",
+   "why": "U.S. policy toward Saddam Hussein links both eras; dual-use exports were later cited in debates over Iraqi weapons programs."
+  },
+  {
+   "from": "ypassport",
+   "to": "yfilegate",
+   "type": "t",
+   "why": "Both involved political appointees obtaining government personal files on opponents, and both ended with independent counsels finding no crime by senior officials."
+  },
+  {
+   "from": "ypassport",
+   "to": "weiga",
+   "type": "s",
+   "why": "DiGenova was appointed under the independent counsel provisions of the Ethics in Government Act."
+  },
+  {
+   "from": "ytravelgate",
+   "to": "pwhitewater",
+   "type": "t",
+   "why": "Independent counsel Robert Ray handled Travelgate, Filegate and Whitewater as one investigation, issuing reports in 2000."
+  },
+  {
+   "from": "yfilegate",
+   "to": "pwhitewater",
+   "type": "t",
+   "why": "Filegate was folded into the Whitewater independent counsel investigation."
+  },
+  {
+   "from": "yclintonjones",
+   "to": "pclintonimp",
+   "type": "s",
+   "why": "Clinton's deposition in the Jones suit about Monica Lewinsky became the basis for the perjury article of impeachment."
+  },
+  {
+   "from": "yclintonjones",
+   "to": "wnixonfitz",
+   "type": "s",
+   "why": "The Court distinguished Nixon v. Fitzgerald, holding official-act immunity does not cover suits over private, pre-presidency conduct."
+  },
+  {
+   "from": "yclintonjones",
+   "to": "carroll",
+   "type": "s",
+   "why": "Clinton v. Jones is the precedent that private suits over pre-office conduct may proceed against a president, as in E. Jean Carroll's suits against Trump."
+  },
+  {
+   "from": "yclintoncontempt",
+   "to": "yclintonjones",
+   "type": "s",
+   "why": "Judge Wright held Clinton in contempt for false testimony given in the Jones case she presided over."
+  },
+  {
+   "from": "yclintoncontempt",
+   "to": "pclintonimp",
+   "type": "t",
+   "why": "The contempt finding came two months after the Senate acquitted Clinton on the related perjury and obstruction articles."
+  },
+  {
+   "from": "yespy",
+   "to": "pmorrison",
+   "type": "t",
+   "why": "Lengthy, costly probes such as Smaltz's Espy case fed bipartisan support for letting the independent counsel statute upheld in Morrison lapse in 1999."
+  },
+  {
+   "from": "ycisneros",
+   "to": "pmarcrich",
+   "type": "t",
+   "why": "Cisneros was pardoned on January 20, 2001, in the same last-day batch as Marc Rich."
+  },
+  {
+   "from": "ycisneros",
+   "to": "pmorrison",
+   "type": "t",
+   "why": "Barrett's 11-year investigation continued under the independent counsel statute even after it lapsed for new cases."
+  },
+  {
+   "from": "yfaln",
+   "to": "pmarcrich",
+   "type": "t",
+   "why": "Both were Clinton clemency grants made over Justice Department or FBI objections and condemned by Congress."
+  },
+  {
+   "from": "yfaln",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Clemency granted against Justice Department advice is an earlier example of the bypassing of the normal pardon process documented in 2025–2026."
+  },
+  {
+   "from": "yrodham",
+   "to": "pmarcrich",
+   "type": "t",
+   "why": "Rodham's paid lobbying surfaced in the same congressional and press scrutiny of Clinton's last-day pardons as the Rich grant."
+  },
+  {
+   "from": "yrodham",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Both involve money flowing to people close to a president around clemency grants; quid pro quo was alleged in neither case proven."
+  },
+  {
+   "from": "ymiers",
+   "to": "pusattys",
+   "type": "s",
+   "why": "The subpoenas the White House resisted were issued in the congressional investigation of the U.S. attorney firings."
+  },
+  {
+   "from": "ymiers",
+   "to": "pimpeach1",
+   "type": "t",
+   "why": "The absolute-immunity claim Judge Bates rejected was asserted again by the Trump White House to block testimony in the Ukraine inquiry, forming the basis for the obstruction-of-Congress article."
+  },
+  {
+   "from": "yrncemail",
+   "to": "nhatch",
+   "type": "s",
+   "why": "The White House said aides used RNC accounts so political work would not violate the Hatch Act."
+  },
+  {
+   "from": "yrncemail",
+   "to": "pclintonemail",
+   "type": "t",
+   "why": "Both involved officials conducting government business on non-government email, raising federal records-retention questions."
+  },
+  {
+   "from": "yrncemail",
+   "to": "docs",
+   "type": "t",
+   "why": "Both tested how presidential records must be preserved and handed to the National Archives under the Presidential Records Act."
+  },
+  {
+   "from": "ydoanhatch",
+   "to": "nhatch",
+   "type": "s",
+   "why": "The Office of Special Counsel applied the Hatch Act to Doan's solicitation of political help from appointees."
+  },
+  {
+   "from": "ycastrohatch",
+   "to": "nhatch",
+   "type": "s",
+   "why": "OSC found Castro and Sebelius violated the Hatch Act's bar on partisan advocacy in an official capacity."
+  },
+  {
+   "from": "ykjphatch",
+   "to": "nhatch",
+   "type": "s",
+   "why": "OSC applied the Hatch Act to official White House press briefings."
+  },
+  {
+   "from": "ydoanhatch",
+   "to": "ycastrohatch",
+   "type": "t",
+   "why": "In both parties' administrations OSC found Cabinet-level Hatch Act violations and presidents declined to impose discipline."
+  },
+  {
+   "from": "ycastrohatch",
+   "to": "ykjphatch",
+   "type": "t",
+   "why": "A later Democratic administration again had senior officials found in violation, with warnings but no penalties."
+  },
+  {
+   "from": "yabughraib",
+   "to": "ptorturememo",
+   "type": "t",
+   "why": "Abu Ghraib abuses came to light while OLC memos authorizing harsh interrogation were in force; investigators disputed how far the policies migrated to Iraq."
+  },
+  {
+   "from": "yabughraib",
+   "to": "pciatorture",
+   "type": "t",
+   "why": "Both documented detainee abuse in the post-9/11 interrogation era, with prosecutions limited to low-level personnel."
+  },
+  {
+   "from": "ycheneytf",
+   "to": "ymiers",
+   "type": "t",
+   "why": "Both were Bush-era assertions of executive confidentiality against outside demands for information; Cheney's won and Miers's lost."
+  },
+  {
+   "from": "ygsaconf",
+   "to": "igs",
+   "type": "t",
+   "why": "An inspector general report forced the GSA chief out in 2012; by 2025 the inspectors general themselves were being fired."
+  },
+  {
+   "from": "yvawait",
+   "to": "igs",
+   "type": "t",
+   "why": "The VA inspector general's findings drove a Cabinet resignation, illustrating the oversight role at stake in the 2025 IG removals."
+  },
+  {
+   "from": "ybergdahl",
+   "to": "pukrainehold",
+   "type": "t",
+   "why": "GAO found executive-branch statutory violations in both cases (notice and Antideficiency Act in 2014, Impoundment Control Act in 2020), with no penalty."
+  },
+  {
+   "from": "ybergdahl",
+   "to": "impound",
+   "type": "t",
+   "why": "GAO legal opinions, binding on no one, recur as the main check on executive spending violations in both parties' administrations."
+  },
+  {
+   "from": "ybenghazi",
+   "to": "pclintonemail",
+   "type": "s",
+   "why": "The Benghazi committee's document requests revealed Clinton's use of a private email server."
+  },
+  {
+   "from": "yautopen",
+   "to": "ppreemptive",
+   "type": "s",
+   "why": "The House report argued that Biden's autopen-signed preemptive pardons were void."
+  },
+  {
+   "from": "yautopen",
+   "to": "phunterpardon",
+   "type": "s",
+   "why": "The report singled out family pardons, saying there was no contemporaneous record of the decision meeting."
+  },
+  {
+   "from": "yautopen",
+   "to": "pbidendocs",
+   "type": "t",
+   "why": "Hur's description of Biden's memory fueled the later claims of concealed cognitive decline."
+  },
+  {
+   "from": "ycommute",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Biden's mass commutations are part of the modern clemency record against which later grants are measured."
+  },
+  {
+   "from": "ycommute",
+   "to": "phunterpardon",
+   "type": "t",
+   "why": "The record commutations came eleven days after Biden pardoned his son, adding to scrutiny of his clemency decisions."
+  },
+  {
+   "from": "ymayorkas",
+   "to": "pbideninquiry",
+   "type": "t",
+   "why": "The same House majority impeached Mayorkas and ran the impeachment inquiry into Biden."
+  }
+ ]
 }

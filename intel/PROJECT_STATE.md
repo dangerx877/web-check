@@ -51,7 +51,7 @@ Then take the next task from `RESEARCH_QUEUE.json`, add items and links to the r
   - Industries: tech, private prisons, farm subsidies, AT&T breakup.
 - Agent lesson: parallel agents must not share helper scripts in the scratchpad (one overwrote another's add.py).
 
-## Round 3 (not run)
+## Round 3 (done 2026-12-10, superseded note below)
 Seven agents were started on 2026-12-10 and stopped by the account usage limit before saving anything. To rerun them, use the same staging files and id prefixes:
 - trump_before_office (t): Trump 1973–2016
 - states_ne_mw (sn) and states_s_w (sw): state corruption
@@ -61,3 +61,12 @@ Seven agents were started on 2026-12-10 and stopped by the account usage limit b
 - industries_money_2 (z)
 
 Each agent gets a cap of 25 web searches and its own scratch folder. The id and title list is in data/existing_ids.txt and data/existing_titles.txt.
+
+## Status after round 3
+- Register: 702 items, 850 links. All seven round-3 files merged (t, sn, sw, y, x, k, z).
+- Main page: trump-record-map/index.html is the all-eras map. It traces connections 1–3 steps and has a wrongdoing-only filter. The Trump 2025–26 network map is trump-2025.html.
+- Items with weak sourcing, from agent reports:
+  - Blanton 1981, Oklahoma reforms, Kim/Cooley/Ballance: single source or from memory.
+  - May's 1952 pardon: no source.
+  - 2004 Trump bankruptcy figures: not fully checked.
+- Still missing: Greitens, Paul Powell, Bruno, pre-1900 Northeast; al-Awlaki, Katrina, the Interior royalty scandal; Sarbanes-Oxley; GENIUS Act.
