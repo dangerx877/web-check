@@ -195,6 +195,198 @@
      "url": "https://www.occrp.org/en/daily/7032-telia-to-pay-us-965-million-to-resolve-karimova-bribery-case"
     }
    ]
+  },
+  {
+   "id": "fopetrobras",
+   "area": "trump1",
+   "level": "business",
+   "title": "Brazil's state oil company Petrobras pays $853 million in U.S. bribery case",
+   "grade": "g2",
+   "date": "September 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Petrobras, Brazil's state-controlled oil company, entered a non-prosecution agreement and agreed to an $853.2 million criminal penalty, 80 percent of it credited to Brazil. DOJ said executives facilitated bribes to Brazilian politicians and parties, and that one executive directed payments to stop a parliamentary inquiry. A related SEC settlement brought combined amounts to about $1.8 billion.",
+   "response": "Petrobras said it had been a victim of the Car Wash scheme while accepting responsibility for its executives' acts; it received cooperation credit and no monitor.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/petr-leo-brasileiro-sa-petrobras-agrees-pay-more-850-million-fcpa-violations"
+    },
+    {
+     "name": "SEC",
+     "url": "https://www.sec.gov/news/press-release/2018-215"
+    }
+   ]
+  },
+  {
+   "id": "foericsson",
+   "area": "biden",
+   "level": "business",
+   "title": "Ericsson pays over $1 billion for bribery, then pleads guilty for breaching its deal",
+   "grade": "g1",
+   "date": "2019–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Swedish telecom firm Ericsson entered a 2019 deferred prosecution agreement and paid more than $1 billion to DOJ and the SEC over bribery in Djibouti, China, Vietnam, Indonesia and Kuwait. In March 2023 it pleaded guilty and paid an additional $206.7 million after DOJ found it breached the agreement, including by failing to disclose misconduct tied to its Iraq business.",
+   "response": "Ericsson accepted the breach finding and said it was strengthening compliance.",
+   "sources": [
+    {
+     "name": "Justice Department (2019)",
+     "url": "https://www.justice.gov/opa/pr/ericsson-agrees-pay-over-1-billion-resolve-fcpa-case"
+    },
+    {
+     "name": "Justice Department (2023)",
+     "url": "https://www.justice.gov/usao-sdny/pr/ericsson-plead-guilty-and-pay-over-206-million-following-breach-2019-fcpa-deferred"
+    },
+    {
+     "name": "ICIJ",
+     "url": "https://www.icij.org/investigations/ericsson-list/ericsson-agrees-to-206m-plea-bargain-with-us-in-bribery-case/"
+    }
+   ]
+  },
+  {
+   "id": "foairbus",
+   "area": "trump1",
+   "level": "business",
+   "title": "Airbus pays $3.9 billion to U.S., France and U.K. over bribes and export filings",
+   "grade": "g2",
+   "date": "January 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "European aircraft maker Airbus SE entered a U.S. deferred prosecution agreement for conspiracy to violate the FCPA and arms-export (ITAR) rules, part of a global resolution of more than $3.9 billion, then the largest foreign-bribery resolution. The U.S. share was about $527 million; DOJ said Airbus falsely reported commissions to agents for more than five years to obtain military export licenses.",
+   "response": "Airbus accepted the settlements and said it had transformed its compliance practices.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/airbus-agrees-pay-over-39-billion-global-penalties-resolve-foreign-bribery-and-itar-case"
+    },
+    {
+     "name": "Ropes & Gray",
+     "url": "https://www.ropesgray.com/en/newsroom/alerts/2020/01/Four-Years-and-Almost-4-Billion-Airbus-Corruption-Investigations-End-with-Sky-High-Fine"
+    }
+   ]
+  },
+  {
+   "id": "foglencore",
+   "area": "biden",
+   "level": "business",
+   "title": "Swiss commodity giant Glencore pleads guilty to bribery and market manipulation",
+   "grade": "g1",
+   "date": "May 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Glencore International A.G. and Glencore Ltd. pleaded guilty and agreed to pay over $1.1 billion to U.S. authorities to resolve foreign-bribery charges (payments to officials in several African and Latin American countries) and oil-market manipulation. Parallel U.K. and Brazilian cases added to the total.",
+   "response": "Glencore said the conduct reflected past practices and that it had strengthened its ethics and compliance program.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/gallery/glencore-entered-guilty-pleas-foreign-bribery-and-market-manipulation-schemes"
+    }
+   ]
+  },
+  {
+   "id": "fogoldman",
+   "area": "trump1",
+   "level": "business",
+   "title": "Goldman Sachs pays $2.9 billion over Malaysia's 1MDB fund; Malaysian unit pleads guilty",
+   "grade": "g1",
+   "date": "October 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Goldman Sachs paid more than $2.9 billion in a coordinated U.S. and foreign resolution over bond deals for Malaysia's 1MDB state fund, from which more than $2.7 billion was misappropriated; its Malaysian subsidiary pleaded guilty to FCPA conspiracy and the parent entered a deferred prosecution agreement. Bankers bribed Malaysian and Abu Dhabi officials with help from financier Jho Low.",
+   "response": "Goldman acknowledged the misconduct of former employees; its CEO had apologized to the people of Malaysia in 2018.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-investment-banker-sentenced-27b-bribery-and-money-laundering-scheme"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/ex-goldman-sachs-banker-sentenced-to-10-years-in-prison-in-1mdb-fraud"
+    }
+   ]
+  },
+  {
+   "id": "fong",
+   "area": "biden",
+   "level": "business",
+   "title": "Goldman bankers Roger Ng and Tim Leissner sentenced in 1MDB scheme",
+   "grade": "g1",
+   "date": "2022–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Former Goldman managing director Roger Ng was convicted by a jury in 2022 and sentenced in March 2023 to 10 years for bribery and money laundering in the 1MDB scheme. His boss Tim Leissner pleaded guilty in 2018, testified against Ng, and was sentenced in May 2025 to two years.",
+   "response": "Ng argued he was a scapegoat for Leissner and Goldman; the judge said 'the only explanation for your conduct is greed.'",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-edny/pr/former-goldman-sachs-managing-director-sentenced-10-years-prison-his-role-massive"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/03/10/ex-goldman-banker-ng-sentenced-to-10-years-prison-1mdb-corruption-case.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/ex-goldman-sachs-banker-gets-2-years-prison-1mdb-malaysia-rcna209899?rand=26684"
+    }
+   ]
+  },
+  {
+   "id": "fojholow",
+   "area": "trump1",
+   "level": "business",
+   "title": "Malaysian financier Jho Low charged in 1MDB theft; U.S. recovers about $1.4 billion",
+   "grade": "g5",
+   "date": "2018–2024",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Low Taek Jho (Jho Low) was charged with conspiring to launder billions embezzled from 1MDB and to violate the FCPA and remains a fugitive. In 2019 he and his family agreed to forfeit more than $700 million in assets in the U.S., U.K. and Switzerland, and DOJ says it has recovered or helped return about $1.4 billion to Malaysia. Some of his money was funneled into the 2012 U.S. election through Pras Michel.",
+   "response": "Low denies wrongdoing; the 2019 forfeiture settlement contained no admission of guilt.",
+   "sources": [
+    {
+     "name": "Justice Department (2019)",
+     "url": "https://www.justice.gov/opa/pr/united-states-reaches-settlement-recover-more-700-million-assets-allegedly-traceable"
+    },
+    {
+     "name": "Justice Department (2024)",
+     "url": "https://www.justice.gov/opa/pr/justice-department-recover-over-100-million-additional-funds-linked-1mdb-scheme"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/10/31/775065470/u-s-recovers-more-than-700-million-in-malaysian-slush-fund-scandal"
+    }
+   ]
+  },
+  {
+   "id": "fozarrab",
+   "area": "trump1",
+   "level": "business",
+   "title": "Turkish gold trader Reza Zarrab pleads guilty; Halkbank executive Hakan Atilla convicted",
+   "grade": "g1",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Gold trader Reza Zarrab pleaded guilty in October 2017 to helping Iran evade U.S. sanctions and testified that Turkish officials were bribed to facilitate the scheme. On January 3, 2018, a Manhattan jury convicted Halkbank deputy general manager Mehmet Hakan Atilla on five of six counts, including bank fraud and conspiracy.",
+   "response": "Turkey's government called the verdict a 'scandalous' interference in its internal affairs and said the case was a plot against Turkey.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/usao-sdny/pr/turkish-banker-convicted-conspiring-evade-us-sanctions-against-iran-and-other-offenses"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2018/01/04/575609816/scandalous-decision-how-a-turkish-bankers-conviction-in-u-s-is-roiling-ankara"
+    }
+   ]
   }
  ],
  "links": []
