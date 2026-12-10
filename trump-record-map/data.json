@@ -21,7 +21,17 @@
   "justice": "Justice, pardons, retribution",
   "war": "War and the Constitution",
   "ice": "ICE, immigration, rights",
-  "claims": "False claims and Epstein"
+  "claims": "False claims and Epstein",
+  "founding": "1776–1828: Founding",
+  "antebellum": "1829–1860: Antebellum",
+  "civilwar": "1861–1877: Civil War and Reconstruction",
+  "gilded": "1878–1932: Gilded Age to Depression",
+  "newdeal": "1933–1960: New Deal and postwar",
+  "watergate": "1961–1980: Vietnam and Watergate",
+  "modern": "1981–2000: Reagan to Clinton",
+  "recent": "2001–2016: Bush and Obama",
+  "trump1": "2017–2021: Trump first term",
+  "biden": "2021–2025: Biden"
  },
  "items": [
   {
@@ -2052,6 +2062,1818 @@
    "year": 2025,
    "era": "trump2",
    "level": "executive"
+  },
+  {
+   "id": "piracontra",
+   "area": "modern",
+   "level": "executive",
+   "title": "Iran-Contra: officials convicted for arms sales and Contra diversion",
+   "grade": "g1",
+   "date": "1985–1993",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan administration officials secretly sold arms to Iran and diverted proceeds to the Nicaraguan Contras despite the Boland Amendment ban. Independent Counsel Lawrence Walsh charged 14 people and obtained 11 convictions or guilty pleas, including national security adviser Robert McFarlane and Assistant Secretary Elliott Abrams; Oliver North's and John Poindexter's convictions were reversed on appeal over immunized testimony. Walsh's 1993 final report found no credible evidence Reagan violated a criminal statute but said he set the stage for crimes by others.",
+   "response": "Reagan said in March 1987 that the arms-for-hostages policy had happened despite his intentions and accepted responsibility; officials argued the program was foreign-policy discretion.",
+   "sources": [
+    {
+     "name": "Walsh Final Report, Summary of Prosecutions (FAS)",
+     "url": "https://irp.fas.org/offdocs/walsh/summpros.htm"
+    },
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/43291"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pircpardons",
+   "area": "modern",
+   "level": "president",
+   "title": "Bush pardons Weinberger and five other Iran-Contra figures",
+   "grade": "g4",
+   "date": "December 24, 1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "On Christmas Eve 1992 President Bush pardoned former Defense Secretary Caspar Weinberger 12 days before his trial on perjury and false-statement charges, plus McFarlane, Abrams, Clair George, Alan Fiers and Duane Clarridge. Walsh said the pardons completed the Iran-Contra cover-up and noted Bush could have been a witness at Weinberger's trial; Bush had not produced his own diaries to investigators until December 1992. Pardons are lawful and unreviewable, so legality was never at issue.",
+   "response": "Bush called the prosecutions 'the criminalization of policy differences' and said the men acted out of patriotism.",
+   "sources": [
+    {
+     "name": "UCSB American Presidency Project, Proclamation 6518",
+     "url": "https://www.presidency.ucsb.edu/documents/proclamation-6518-grant-executive-clemency"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/12/06/674079779/george-h-w-bushs-mixed-legacy-in-a-reagan-era-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "phudscandal",
+   "area": "modern",
+   "level": "executive",
+   "title": "HUD influence-peddling scandal under Secretary Samuel Pierce",
+   "grade": "g1",
+   "date": "1981–1998",
+   "year": 1989,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Political appointees at the Department of Housing and Urban Development steered housing subsidies to developers who hired well-connected Republican consultants. Independent counsel Arlin Adams (later Larry Thompson) obtained 16 convictions of former officials and businessmen, including Pierce aide Deborah Gore Dean, and about $2 million in fines. Pierce was not charged but in 1995 acknowledged his conduct contributed to the corruption.",
+   "response": "Pierce invoked the Fifth Amendment before Congress in 1989; in 1995 he admitted he 'helped create an environment' for abuse.",
+   "sources": [
+    {
+     "name": "Deseret News (1995)",
+     "url": "https://www.deseret.com/1995/1/11/19152703/ex-hud-chief-admits-conduct-contributed-to-80s-scandal/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/1993/0217/17031.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "psandl",
+   "area": "modern",
+   "level": "business",
+   "title": "Savings and loan collapse and taxpayer bailout",
+   "grade": "dt",
+   "date": "1986–1995",
+   "year": 1989,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "After 1980 and 1982 deregulation of thrifts, more than 1,000 savings and loans failed; the federal cost of resolving them is estimated at about $124 billion of a total of about $160 billion. Charles Keating's Lincoln Savings and Loan alone cost roughly $2–3.4 billion when it collapsed in 1989. Keating was convicted in state and federal court (later overturned; he pleaded guilty to four federal fraud counts in 1999).",
+   "response": "Deregulation backers blamed lax supervision and deposit insurance moral hazard; critics blamed the 1982 Garn-St Germain Act.",
+   "sources": [
+    {
+     "name": "FDIC",
+     "url": "https://www.fdic.gov/publications/charles-keating-and-lincoln-savings-and-loan"
+    },
+    {
+     "name": "Britannica, Charles Keating",
+     "url": "https://www.britannica.com/biography/Charles-Keating"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkeating5",
+   "area": "modern",
+   "level": "congress",
+   "title": "Keating Five senators rebuked for intervening with thrift regulators",
+   "grade": "g2",
+   "date": "1987–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "Senators Alan Cranston, Dennis DeConcini, Donald Riegle, John Glenn (Democrats) and John McCain (Republican), who received about $1.3 million in contributions tied to Charles Keating, met regulators in 1987 about Lincoln Savings. In 1991 the Senate Ethics Committee found Cranston, DeConcini and Riegle substantially and improperly interfered, reprimanded Cranston, and said Glenn and McCain exercised poor judgment.",
+   "response": "The senators said they were providing routine constituent service; McCain later called it the worst mistake of his life.",
+   "sources": [
+    {
+     "name": "TIME archive",
+     "url": "https://time.com/archive/6904639/the-keating-five/"
+    },
+    {
+     "name": "Christian Science Monitor (1991)",
+     "url": "https://csmonitor.com/1991/0304/ekeat.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pwedtech",
+   "area": "modern",
+   "level": "executive",
+   "title": "Wedtech defense contracting bribery; Meese resigns",
+   "grade": "g1",
+   "date": "1982–1989",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "Bronx contractor Wedtech fraudulently obtained no-bid Army and Navy contracts under a minority set-aside program by paying officials and lobbyists. Democratic Rep. Mario Biaggi and Rep. Robert Garcia were convicted (Garcia's later reversed), along with company executives; former Reagan aide Lyn Nofziger's 1988 illegal-lobbying conviction was reversed on appeal. Attorney General Edwin Meese, who had helped the company earlier and invested with a Wedtech consultant, was not charged but resigned in 1988 after the independent counsel report.",
+   "response": "Meese said the independent counsel's report 'vindicated' him because it brought no charges.",
+   "sources": [
+    {
+     "name": "Wikipedia, Wedtech scandal",
+     "url": "https://en.wikipedia.org/wiki/Wedtech_scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pgulfauth",
+   "area": "modern",
+   "level": "president",
+   "title": "Bush seeks and wins congressional authorization for Gulf War",
+   "grade": "ac",
+   "date": "January 12–14, 1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Before attacking Iraqi forces in Kuwait, President Bush asked Congress for authorization; the Senate approved 52–47 and the House 250–183 on January 12, 1991. It was the first direct congressional preapproval of major combat since the 1964 Gulf of Tonkin Resolution, and it sits in contrast to later unilateral strikes (Libya 2011, Syria 2017–2018, Iran 2025).",
+   "response": "Bush said he believed he did not legally need Congress's permission but welcomed its support.",
+   "sources": [
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/Historical-Highlights/1951-2000/House-passage-of-the-1991-resolution-authorizing-the-use-of-force-against-Iraq/"
+    },
+    {
+     "name": "House roll call 7 (1991)",
+     "url": "https://clerk.house.gov/evs/1991/roll007"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pwhitewater",
+   "area": "modern",
+   "level": "president",
+   "title": "Whitewater independent counsel: McDougals convicted, Clintons not charged",
+   "grade": "nf",
+   "date": "1994–2002",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Independent counsels Kenneth Starr and Robert Ray investigated the Clintons' Arkansas land venture and Madison Guaranty Savings and Loan. Jim and Susan McDougal and Arkansas Gov. Jim Guy Tucker were convicted in 1996. Ray's 2000 statement and 2002 final report found insufficient evidence that either Bill or Hillary Clinton knowingly took part in criminal conduct, after a roughly $52 million investigation.",
+   "response": "The Clintons said the probe was a politically motivated, years-long investigation that found nothing.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/clintons-cleared-on-whitewater"
+    },
+    {
+     "name": "ABC News, Ray statement",
+     "url": "https://abcnews.go.com/Politics/story?id=122886"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pclintonimp",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton impeached over Lewinsky testimony; acquitted",
+   "grade": "im",
+   "date": "December 1998–February 1999",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "On December 19, 1998 the House impeached Clinton for perjury before a grand jury (228–206) and obstruction of justice (221–212) related to his relationship with intern Monica Lewinsky; two other articles failed. On February 12, 1999 the Senate acquitted him, 45–55 on perjury and 50–50 on obstruction, far short of 67. A federal judge later held him in civil contempt for false Jones deposition testimony, and he surrendered his Arkansas law license for five years in a 2001 agreement.",
+   "response": "Clinton apologized for the relationship and misleading the public but argued the conduct was private and not an impeachable offense.",
+   "sources": [
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/the-presidency/impeachment/clinton-impeachment-and-its-fallout"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/president-bill-clinton-and-impeachable-offenses"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pmarcrich",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton's last-day pardon of fugitive Marc Rich amid ex-wife's donations",
+   "grade": "g4",
+   "date": "January 20, 2001",
+   "year": 2001,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Clinton pardoned commodities trader Marc Rich, a fugitive indicted in 1983 for tax evasion and trading with Iran, without a full Justice Department review. Rich's ex-wife Denise Rich had given about $450,000 to the Clinton library and more than $1 million to Democratic causes; she invoked the Fifth Amendment before Congress. A 2002 House Government Reform report ('Justice Undone') criticized the clemency process; a federal investigation produced no charges.",
+   "response": "Clinton said the pardon was granted on the merits, citing legal arguments and support from Israeli officials; committee Democrats called the report partisan innuendo.",
+   "sources": [
+    {
+     "name": "House Report 107-454 (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-107hrpt454/html/CRPT-107hrpt454-vol1.htm"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/Politics/story?id=121846"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pjohnnychung",
+   "area": "modern",
+   "level": "business",
+   "title": "1996 Democratic fundraising scandal: Johnny Chung, John Huang and others plead guilty",
+   "grade": "g1",
+   "date": "1996–1999",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Investigations of 1996 Clinton-Gore and DNC fundraising found illegal foreign and straw-donor contributions. Johnny Chung pleaded guilty in 1998 and told investigators money he gave Democrats came from a Chinese military officer; former DNC fundraiser and Lippo Group executive John Huang pleaded guilty in 1999; Charlie Trie and Maria Hsia were also convicted. The DNC returned millions in donations; major donors were invited to White House coffees and Lincoln Bedroom overnights, which was legal but widely criticized. Neither Clinton nor Vice President Gore was charged.",
+   "response": "Clinton said most Lincoln Bedroom guests were friends and that the White House was not for sale; Attorney General Reno declined to appoint an independent counsel.",
+   "sources": [
+    {
+     "name": "DOJ press release (1999)",
+     "url": "https://www.justice.gov/archive/opa/pr/1999/August/357crm.htm"
+    },
+    {
+     "name": "UPI (1998)",
+     "url": "https://www.upi.com/Archives/1998/12/14/UPI-Focus-Democratic-fund-raiser-sentenced/7553913611600/"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/campaign-finance-scandal-1990s"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pglba",
+   "area": "modern",
+   "level": "congress",
+   "title": "Gramm-Leach-Bliley Act repeals Glass-Steagall bank separation",
+   "grade": "lw",
+   "date": "November 12, 1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Passed 90–8 in the Senate and 362–57 in the House and signed by Clinton, the Act repealed Glass-Steagall provisions barring affiliations between commercial banks and securities firms, ratifying the Citicorp-Travelers merger. Economists still debate its role in the 2008 crisis; it also created federal financial-privacy rules still in force.",
+   "response": "Clinton said in 2015 the law did not cause the 2008 crisis; critics including some Democrats argue it enabled too-big-to-fail conglomerates.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/gramm-leach-bliley-act"
+    },
+    {
+     "name": "UCSB, Clinton signing statement",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-gramm-leach-bliley-act"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "piraqwmd",
+   "area": "recent",
+   "level": "president",
+   "title": "Bush administration prewar Iraq claims not substantiated by intelligence",
+   "grade": "g6",
+   "date": "2002–2008",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "No stockpiles of weapons of mass destruction were found after the 2003 invasion. The Senate Intelligence Committee's 2004 report found the intelligence community's WMD assessments flawed, and its June 2008 Phase II report (10–5 vote) found statements by the President, Vice President and Secretary of State asserting an Iraq–al-Qaeda partnership and Cheney's Atta–Prague claims were not substantiated by the intelligence.",
+   "response": "Republican committee members said most administration statements reflected the intelligence then available, which was itself wrong.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee press release",
+     "url": "https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence"
+    },
+    {
+     "name": "NBC News (2008)",
+     "url": "https://www.nbcnews.com/id/wbna24994710"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "ptorturememo",
+   "area": "recent",
+   "level": "executive",
+   "title": "OLC 'torture memos' authorizing waterboarding; DOJ ethics review",
+   "grade": "g4",
+   "date": "2002–2010",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Office of Legal Counsel lawyers John Yoo and Jay Bybee wrote 2002 memos narrowly defining torture and approving waterboarding and other 'enhanced' techniques. DOJ's Office of Professional Responsibility found professional misconduct, but in 2010 senior official David Margolis downgraded that to 'poor judgment,' so no bar referral or charges followed. The memos were withdrawn in 2004 and 2009.",
+   "response": "Yoo and Bybee said they gave good-faith legal advice under wartime pressure.",
+   "sources": [
+    {
+     "name": "NPR (2010)",
+     "url": "https://www.npr.org/sections/thetwo-way/2010/02/yoo_and_bybee_lawyers_behind_t.html"
+    },
+    {
+     "name": "OPR report on Bybee (FAS)",
+     "url": "https://irp.fas.org/agency/doj/opr-bybeefinal.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pciatorture",
+   "area": "recent",
+   "level": "executive",
+   "title": "Senate report: CIA interrogation program brutal, ineffective and misrepresented",
+   "grade": "g2",
+   "date": "2002–2014",
+   "year": 2014,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Senate Intelligence Committee's December 2014 study of the CIA detention program (6,700 pages; 500-page summary public) found at least 119 detainees held, at least 26 wrongfully, techniques harsher than described to Congress and the White House, and no evidence the techniques produced otherwise-unobtainable intelligence. The CIA destroyed interrogation videotapes in 2005. No CIA officer was prosecuted for the program.",
+   "response": "The CIA and committee Republicans issued rebuttals saying the program saved lives and the study cherry-picked evidence; Sen. John McCain endorsed the findings.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee findings",
+     "url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-press-findings-and-conclusions.pdf"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/the-cia-torture-report-what-you-need-to-know"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pnsawiretap",
+   "area": "recent",
+   "level": "executive",
+   "title": "Warrantless NSA wiretapping outside FISA; later legalized",
+   "grade": "g4",
+   "date": "2001–2008",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "After 9/11, Bush secretly authorized NSA to intercept communications involving people in the U.S. without FISA court warrants; the New York Times disclosed it in December 2005. A federal district court held it unconstitutional in ACLU v. NSA (2006), but the Sixth Circuit vacated that ruling on standing. Congress then passed the FISA Amendments Act of 2008, adding Section 702 and retroactive immunity for telecom carriers.",
+   "response": "The administration said the president's Article II power and the 2001 AUMF authorized the program.",
+   "sources": [
+    {
+     "name": "ACLU v. NSA case page",
+     "url": "https://aclu.org/cases/aclu-v-nsa-challenge-warrantless-wiretapping"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/political-science/wiretapping-war-terrorism"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "phalliburton",
+   "area": "recent",
+   "level": "business",
+   "title": "Halliburton/KBR Iraq contracts: auditors question billions",
+   "grade": "g4",
+   "date": "2003–2008",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Halliburton, which Vice President Cheney had led until 2000, received no-bid and cost-plus contracts in Iraq through subsidiary KBR. Defense Contract Audit Agency auditors questioned $108 million in fuel charges and recommended withholding $159.5 million in dining-facility billings, and later counted billions in questioned and unsupported costs; the Pentagon disagreed with many recommended disallowances. Cheney held deferred compensation and stock options but said he had no role in awarding contracts.",
+   "response": "Halliburton called critical reports a gross mischaracterization and said its charges were proper.",
+   "sources": [
+    {
+     "name": "Al Jazeera (2005)",
+     "url": "https://www.aljazeera.com/news/2005/3/14/auditors-fault-halliburton"
+    },
+    {
+     "name": "House Oversight Democrats memo",
+     "url": "https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/migrated/20070215105317-73621.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "plibby",
+   "area": "recent",
+   "level": "executive",
+   "title": "Cheney aide Scooter Libby convicted in CIA leak case; Bush commutes, Trump pardons",
+   "grade": "g1",
+   "date": "2003–2018",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "I. Lewis 'Scooter' Libby, Cheney's chief of staff, was convicted in March 2007 of perjury, obstruction and false statements in the investigation of the leak of CIA officer Valerie Plame's identity and sentenced to 30 months. Bush commuted the prison term in July 2007 but refused a full pardon after his lawyers found the evidence supported the verdict. Trump pardoned Libby in April 2018.",
+   "response": "Libby maintained his innocence; the 2018 White House statement cited a witness who recanted and his bar reinstatement; Plame called the pardon a signal that obstruction is acceptable.",
+   "sources": [
+    {
+     "name": "NPR (2018)",
+     "url": "https://npr.org/2018/04/13/602209933/president-trump-pardons-scooter-libby-former-cheney-chief-of-staff"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/trump-pardons-scooter-libby-for-his-role-in-cia-leak-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pusattys",
+   "area": "recent",
+   "level": "executive",
+   "title": "Firing of nine U.S. attorneys found partly partisan by DOJ inspector general",
+   "grade": "g2",
+   "date": "2006–2010",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "DOJ's inspector general and Office of Professional Responsibility reported in September 2008 that partisan political considerations played a part in removing several of the nine U.S. attorneys fired in 2006, singling out David Iglesias of New Mexico, and that Attorney General Alberto Gonzales was 'remarkably unengaged' and gave Congress inaccurate explanations. Gonzales resigned in 2007. A special prosecutor, Nora Dannehy, closed the criminal inquiry in 2010 without charges.",
+   "response": "Gonzales said U.S. attorneys serve at the president's pleasure and the removals were for performance; he acknowledged the process was mishandled.",
+   "sources": [
+    {
+     "name": "DOJ OIG report, conclusions",
+     "url": "https://oig.justice.gov/sites/default/files/archive/special/s0809a/chapter13.htm"
+    },
+    {
+     "name": "NPR (2008)",
+     "url": "https://www.npr.org/2008/09/29/95163820/justice-probe-partisan-politics-had-role-in-firings"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pabramoff",
+   "area": "recent",
+   "level": "business",
+   "title": "Abramoff lobbying scandal: lobbyist, congressman and Interior deputy convicted",
+   "grade": "g1",
+   "date": "2004–2011",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Lobbyist Jack Abramoff pleaded guilty in January 2006 to conspiracy, fraud and tax evasion involving tens of millions of dollars from Native American tribal casino clients. The probe produced about 20 convictions, including Rep. Bob Ney (R-Ohio), Deputy Interior Secretary J. Steven Griles (obstructing a Senate inquiry) and former GSA chief of staff David Safavian. It led to the Honest Leadership and Open Government Act of 2007.",
+   "response": "Abramoff later wrote that the lobbying system itself was corrupt; Ney and others acknowledged accepting gifts and trips.",
+   "sources": [
+    {
+     "name": "DOJ press release (Ney plea, 2006)",
+     "url": "https://www.justice.gov/opa/pr/2006/October/06_crm_701.html"
+    },
+    {
+     "name": "NBC News (Griles plea)",
+     "url": "https://www.nbcnews.com/id/wbna17753123"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/convictions-in-the-abramoff-corruption-probe"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "ptarp",
+   "area": "recent",
+   "level": "congress",
+   "title": "TARP bank bailout (Emergency Economic Stabilization Act of 2008)",
+   "grade": "ac",
+   "date": "October 2008–2014",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Congress authorized up to $700 billion for the Troubled Asset Relief Program, signed by Bush and continued under Obama, to recapitalize banks, AIG and automakers. The bank and AIG investments were repaid with a gain; GAO and CBO found the housing programs (about $31 billion) and auto rescue (about $9 billion lost) were the main costs, far below the original authorization.",
+   "response": "Critics in both parties called it a Wall Street bailout that rewarded firms that caused the crisis; Treasury said it prevented a financial collapse.",
+   "sources": [
+    {
+     "name": "GAO-24-107033",
+     "url": "https://www.gao.gov/products/gao-24-107033"
+    },
+    {
+     "name": "CBO final report on TARP",
+     "url": "https://cbo.gov/publication/59919"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "psolyndra",
+   "area": "recent",
+   "level": "business",
+   "title": "Solyndra $535 million loan guarantee default",
+   "grade": "nf",
+   "date": "2009–2015",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Solar maker Solyndra received a $535 million Energy Department loan guarantee in 2009 and went bankrupt in 2011. The DOE inspector general's 2015 report found company executives gave misleading information to obtain and keep the guarantee and that DOE's due diligence was 'less than fully effective,' with staff feeling pressure to process loans. DOJ declined to bring criminal charges, and the IG found no evidence of political interference, though it did not examine political factors in depth.",
+   "response": "The administration said the loan program was approved on its merits and that some losses were expected in a venture-loan portfolio.",
+   "sources": [
+    {
+     "name": "DOE Inspector General Special Report 11-0078-I",
+     "url": "https://www.energy.gov/ig/articles/special-report-11-0078-i"
+    },
+    {
+     "name": "Government Executive (2015)",
+     "url": "https://www.govexec.com/oversight/2015/08/energy-report-solyndra-knowingly-ripped-government/119582/?oref=ge-next-story"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pfastfurious",
+   "area": "recent",
+   "level": "executive",
+   "title": "ATF 'Fast and Furious' gunwalking operation; Holder held in contempt",
+   "grade": "g2",
+   "date": "2009–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "ATF agents in Arizona allowed about 2,000 guns bought by straw purchasers to reach Mexican cartels; two were found at the 2010 killing of Border Patrol agent Brian Terry. The DOJ inspector general's September 2012 report blamed 'misguided strategies' and cited 14 officials for possible discipline, but found no evidence Attorney General Eric Holder knew before 2011. The House held Holder in criminal and civil contempt in June 2012 after Obama asserted executive privilege over documents.",
+   "response": "Holder called the operation a fundamentally flawed tactic and said the contempt vote was politically motivated.",
+   "sources": [
+    {
+     "name": "NPR (2012)",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/09/19/161446695/justice-department-watchdog-blasts-fast-and-furious-operation"
+    },
+    {
+     "name": "DOJ statement on OIG report",
+     "url": "https://www.justice.gov/opa/pr/statement-attorney-general-eric-holder-office-inspector-general-s-report-operation-fast-and"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pirstaxex",
+   "area": "recent",
+   "level": "executive",
+   "title": "IRS used political keywords to screen tax-exempt applications",
+   "grade": "g4",
+   "date": "2010–2017",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "A May 2013 Treasury inspector general (TIGTA) audit found the IRS used 'inappropriate criteria' such as 'Tea Party' to flag applications for extra scrutiny and delay; later reviews showed progressive keywords were also on screening lists. DOJ in October 2015 said the IRS mishandled applications but found no evidence of political bias or criminal conduct and charged no one, including official Lois Lerner; the Trump DOJ reaffirmed that in 2017. The IRS settled lawsuits by conservative groups in 2017 with an apology.",
+   "response": "Obama called the conduct 'outrageous' in 2013; Lerner said mistakes were not politically motivated.",
+   "sources": [
+    {
+     "name": "CBS News (2015)",
+     "url": "https://www.cbsnews.com/news/doj-will-not-bring-charges-against-irss-lois-lerner"
+    },
+    {
+     "name": "NBC News (2017)",
+     "url": "https://www.nbcnews.com/politics/politics-news/disappointing-conservatives-trump-doj-won-t-charge-key-figure-irs-n799936"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "plibya",
+   "area": "recent",
+   "level": "president",
+   "title": "Libya air campaign continued past War Powers 60-day limit",
+   "grade": "g4",
+   "date": "March–October 2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama ordered U.S. participation in NATO strikes on Libya in March 2011 without congressional authorization and continued past the War Powers Resolution's 60-day clock, arguing the limited U.S. role did not amount to 'hostilities.' The House rebuked him 268–145 in June 2011 for failing to seek approval and rejected an authorization, but continued funding. Reports said the OLC and Pentagon general counsel had disagreed with the White House reading; no court ruled on the merits.",
+   "response": "The White House said the operation was limited, UN-authorized and did not involve sustained fighting or ground troops.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (2011)",
+     "url": "https://www.pbs.org/newshour/politics/house-votes-libya"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2011/06/house-votes-down-authorization-for-libya-but-continues-to-fund-it/?edition=US"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pdrones",
+   "area": "recent",
+   "level": "executive",
+   "title": "Drone strikes outside war zones: civilian toll disputed",
+   "grade": "dt",
+   "date": "2009–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama greatly expanded drone strikes in Pakistan, Yemen and Somalia, including the 2011 killing of U.S. citizen Anwar al-Awlaki under a secret OLC opinion. A July 2016 DNI report counted 473 strikes and 64–116 non-combatant deaths outside areas of active hostilities from 2009–2015; independent groups estimated about 200 to over 900. Obama issued an executive order requiring annual civilian-casualty reporting, which Trump revoked in 2019.",
+   "response": "The administration said strikes were legal under the 2001 AUMF and self-defense and used strict standards to avoid civilian harm.",
+   "sources": [
+    {
+     "name": "CBS News (2016)",
+     "url": "https://www.cbsnews.com/news/obama-administration-discloses-civilian-deaths-drones"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/36579/obama-admin-civilian-killed-2016-war-zones/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "paca",
+   "area": "recent",
+   "level": "congress",
+   "title": "Affordable Care Act enacted; individual mandate upheld as a tax",
+   "grade": "ac",
+   "date": "2010–2012",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Patient Protection and Affordable Care Act, passed with only Democratic votes and signed March 23, 2010, expanded Medicaid, created subsidized insurance exchanges and barred denials for pre-existing conditions. In NFIB v. Sebelius (2012) the Supreme Court upheld the mandate as a tax but made the Medicaid expansion optional for states. The uninsured rate fell from roughly 14–16 percent to historic lows by the late 2010s.",
+   "response": "Republicans said the law raised premiums and exceeded federal power and voted dozens of times to repeal it.",
+   "sources": [
+    {
+     "name": "Justia, NFIB v. Sebelius",
+     "url": "https://supreme.justia.com/us/567/519/case.html"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/nfib-v-sebelius"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pdapa",
+   "area": "recent",
+   "level": "courts",
+   "title": "Obama's DAPA deportation-relief program blocked (United States v. Texas)",
+   "grade": "g2",
+   "date": "2014–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama's 2014 Deferred Action for Parents of Americans program would have shielded about 4 million immigrants from deportation by executive action. Texas and 25 states won a nationwide injunction from Judge Andrew Hanen, affirmed by the Fifth Circuit; on June 23, 2016 the Supreme Court split 4–4, leaving the injunction in place without precedent. The program never took effect and was rescinded in 2017.",
+   "response": "The administration said it was a lawful use of prosecutorial discretion like prior deferred-action programs.",
+   "sources": [
+    {
+     "name": "Justia, United States v. Texas (2016)",
+     "url": "https://law.justia.com/cases/federal/us/579/15-674/"
+    },
+    {
+     "name": "Migration Policy Institute",
+     "url": "https://www.migrationpolicy.org/article/supreme-court-dapa-ruling-blow-obama-administration-moves-immigration-back-political-realm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcanning",
+   "area": "recent",
+   "level": "courts",
+   "title": "Supreme Court voids Obama recess appointments (NLRB v. Noel Canning)",
+   "grade": "g2",
+   "date": "June 26, 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama appointed three NLRB members in January 2012 while the Senate held pro forma sessions. The Supreme Court unanimously held the appointments invalid because the Senate was not in recess, though the justices split 5–4 on the broader reasoning. Hundreds of NLRB decisions had to be reconsidered.",
+   "response": "The administration argued pro forma sessions were a sham to block appointments.",
+   "sources": [
+    {
+     "name": "NPR (2014)",
+     "url": "https://www.npr.org/sections/thetwo-way/2014/06/26/325801235/in-narrow-ruling-supreme-court-invalidates-3-obama-appoinmtments"
+    },
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/topic/National-Labor-Relations-Board-v-Noel-Canning"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pclintonemail",
+   "area": "recent",
+   "level": "executive",
+   "title": "Hillary Clinton private email server: 'extremely careless,' no charges",
+   "grade": "nf",
+   "date": "2015–2018",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Secretary of State Hillary Clinton used a private email server; the FBI found 113 emails in 52 chains contained classified information when sent. In July 2016 FBI Director James Comey called her handling 'extremely careless' but said no reasonable prosecutor would bring a case, and none was charged. The June 2018 DOJ inspector general report faulted Comey as 'insubordinate' for his public statements but found no political bias and did not dispute the decision not to prosecute.",
+   "response": "Clinton called the server a mistake but said she never knowingly sent classified material.",
+   "sources": [
+    {
+     "name": "NPR (2018)",
+     "url": "https://www.npr.org/2018/06/14/612387464/report-expected-to-condemn-fbi-violations-in-2016-clinton-email-investigation"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/minnesota/news/watchdog-finds-comey-insubordinate-not-biased/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pclintonfdn",
+   "area": "recent",
+   "level": "business",
+   "title": "Clinton Foundation foreign donations while Clinton was secretary of state",
+   "grade": "g5",
+   "date": "2009–2021",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Clinton Foundation and its health affiliate accepted donations from foreign governments while Hillary Clinton led the State Department, some not reported as required under a 2008 ethics agreement. The State Department said it found no evidence the gifts influenced policy; an FBI preliminary probe was closed after federal prosecutors in Arkansas declined charges in 2020–2021, and a Trump-era DOJ review ended without charges.",
+   "response": "The foundation said it disclosed donors and that its charitable work was unaffected by government business.",
+   "sources": [
+    {
+     "name": "Bloomberg (2015)",
+     "url": "https://www.bloomberg.com/news/articles/2015-05-04/state-department-says-no-evidence-donations-influenced-clinton"
+    },
+    {
+     "name": "Philadelphia Inquirer (2020)",
+     "url": "https://www.inquirer.com/politics/nation/justice-department-hillary-clinton-inquiry-trump-20200110.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pmueller",
+   "area": "trump1",
+   "level": "president",
+   "title": "Mueller report: Russian interference, no conspiracy charge, obstruction left open",
+   "grade": "g5",
+   "date": "2017–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Special Counsel Robert Mueller found Russia interfered in the 2016 election 'in sweeping and systematic fashion' and documented numerous contacts between the Trump campaign and Russian-linked individuals, but did not establish a criminal conspiracy. On obstruction he examined about ten episodes, including efforts to remove Mueller, and wrote that the report 'does not conclude that the President committed a crime' but 'does not exonerate him,' citing the OLC policy against indicting a sitting president. Attorney General Barr and Deputy AG Rosenstein concluded the evidence did not establish obstruction.",
+   "response": "Trump called the result 'complete and total exoneration' and the probe a witch hunt; Democrats said Barr's summary mischaracterized the report.",
+   "sources": [
+    {
+     "name": "NPR (2019)",
+     "url": "https://www.npr.org/2019/03/24/706318191/trump-white-house-havent-seen-or-been-briefed-on-mueller-investigation-report"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/truth-o-meter/article/2019/mar/24/summary-special-counsel-robert-muellers-report-now/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pmanafort",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Campaign chairman Paul Manafort convicted of fraud; pardoned",
+   "grade": "g1",
+   "date": "2017–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Former Trump campaign chairman Paul Manafort was convicted by a Virginia jury in August 2018 on eight counts of tax and bank fraud tied to undisclosed Ukrainian political consulting income, then pleaded guilty in Washington to conspiracy and witness tampering. Mueller's office said he shared campaign polling data with a Russian associate. Trump pardoned him on December 23, 2020.",
+   "response": "Manafort's lawyers said the charges had nothing to do with Russian collusion; Trump called his treatment unfair.",
+   "sources": [
+    {
+     "name": "Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/politics/nation/trump-pardons-paul-manafort-charles-kushner-20201223.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pcohen",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Trump lawyer Michael Cohen pleads guilty to campaign finance crimes 'at the direction of' Trump",
+   "grade": "g1",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Michael Cohen pleaded guilty in August 2018 to tax evasion, bank false statements and two campaign finance violations for arranging the $130,000 payment to Stormy Daniels and the $150,000 AMI payment to Karen McDougal in 2016, and later to lying to Congress about a Moscow tower project. Prosecutors wrote he acted in coordination with and at the direction of 'Individual-1,' Trump. He was sentenced to three years and was not pardoned; the hush-money facts underlie the 2024 New York conviction (hush).",
+   "response": "Trump said the payments were personal, not campaign expenses, and called Cohen a liar.",
+   "sources": [
+    {
+     "name": "NPR (2018)",
+     "url": "https://www.npr.org/2018/12/12/676040070/michael-cohen-sentenced-to-3-years-in-prison-following-plea-that-implicated-trum"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/judge-gives-former-trump-lawyer-michael-cohen-3-years-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pflynn",
+   "area": "trump1",
+   "level": "executive",
+   "title": "National security adviser Michael Flynn pleads guilty to lying to FBI; pardoned",
+   "grade": "g1",
+   "date": "2017–2020",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Michael Flynn pleaded guilty in December 2017, and reaffirmed the plea in 2018, to lying to the FBI about his December 2016 conversations with Russian Ambassador Sergey Kislyak. In 2020 he sought to withdraw the plea and Attorney General Barr's DOJ moved to dismiss, which Judge Emmet Sullivan questioned. Trump pardoned him in November 2020; the judge then dismissed the case, noting the pardon did not mean Flynn was innocent.",
+   "response": "Flynn and supporters said FBI agents had set a 'perjury trap'; DOJ argued the false statements were not material.",
+   "sources": [
+    {
+     "name": "NBC News (2020)",
+     "url": "https://www.nbcnews.com/politics/justice-department/judge-take-final-shots-trump-flynn-he-agrees-dismiss-case-n1250415"
+    },
+    {
+     "name": "Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/politics/nation/donald-trump-pardons-michael-flynn-robert-mueller-russia-probe-20201126.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pstone",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Roger Stone convicted of lying to Congress and witness tampering; commuted, then pardoned",
+   "grade": "g1",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Washington jury convicted longtime Trump adviser Roger Stone on November 15, 2019 on seven counts: obstruction of a congressional investigation, five false statements to Congress about his WikiLeaks contacts, and witness tampering. He was sentenced to 40 months. Trump commuted the sentence on July 10, 2020, days before Stone was to report to prison, and pardoned him on December 23, 2020.",
+   "response": "The White House called Stone a victim of the Russia 'hoax'; Mueller wrote that Stone remained a convicted felon 'and rightly so.'",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-commutes-roger-stones-prison-sentence"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://politifact.com/article/2020/jul/14/fact-checking-4-claims-white-house-roger-stones-co/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pgatespapa",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Rick Gates and George Papadopoulos plead guilty in Mueller probe",
+   "grade": "g1",
+   "date": "2017–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Deputy campaign chairman Rick Gates pleaded guilty in February 2018 to conspiracy and a false statement and cooperated extensively, receiving 45 days of weekend jail and probation in 2019. Campaign foreign policy adviser George Papadopoulos pleaded guilty in 2017 to lying to the FBI about his contacts with a professor who claimed Russia had 'dirt' on Hillary Clinton, and served 14 days. Trump pardoned Papadopoulos on December 22, 2020; Gates and Cohen, who cooperated, were not pardoned.",
+   "response": "Papadopoulos later said he was entrapped; Gates expressed remorse at sentencing.",
+   "sources": [
+    {
+     "name": "NPR (Gates sentencing)",
+     "url": "https://www.npr.org/2019/12/17/788490826/rick-gates-key-witness-in-mueller-investigation-sentenced-to-45-days-in-jail"
+    },
+    {
+     "name": "National Law Journal (Papadopoulos)",
+     "url": "https://law.com/nationallawjournal/2018/09/07/ex-trump-campaign-advisor-george-papadopoulos-gets-14-day-jail-term"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pmuellerpardon",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump pardons Russia-probe defendants Manafort, Stone, Flynn and Papadopoulos",
+   "grade": "g4",
+   "date": "November–December 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After losing the 2020 election, Trump pardoned four people convicted in the Mueller investigation (Flynn, Papadopoulos, Manafort, Stone) plus Charles Kushner, his son-in-law's father, among 29 clemency grants on December 22–23, 2020. Most bypassed the DOJ pardon attorney. The two Mueller defendants not pardoned, Cohen and Gates, were the ones who cooperated with prosecutors. Pardons are lawful; critics said they rewarded silence in an investigation of the president.",
+   "response": "The White House said the defendants were victims of a politically motivated investigation.",
+   "sources": [
+    {
+     "name": "Las Vegas Sun (AP)",
+     "url": "https://lasvegassun.com/news/2020/dec/23/new-round-of-trump-clemency-benefits-manafort-othe/"
+    },
+    {
+     "name": "KTVU",
+     "url": "https://www.ktvu.com/news/trump-pardons-29-additional-people-including-paul-manafort-charles-kushner"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pukrainehold",
+   "area": "trump1",
+   "level": "executive",
+   "title": "GAO: Ukraine military aid hold violated Impoundment Control Act",
+   "grade": "g2",
+   "date": "2019–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "OMB withheld about $214 million in Defense Department security assistance for Ukraine in summer 2019 through nine apportionment footnotes, while Trump asked Ukraine's president to investigate Joe Biden. On January 16, 2020 the Government Accountability Office ruled the hold violated the Impoundment Control Act because 'faithful execution of the law does not permit the President to substitute his own policy priorities for those that Congress has enacted.'",
+   "response": "OMB said it was a lawful 'programmatic delay' and disputed GAO's authority.",
+   "sources": [
+    {
+     "name": "GAO decision B-331564",
+     "url": "https://www.gao.gov/products/b-331564"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/white-house-violated-law-withholding-ukraine-aid-government-accountability-office-says-today-2020-01-16"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pimpeach1",
+   "area": "trump1",
+   "level": "president",
+   "title": "First Trump impeachment (Ukraine); acquitted with Romney voting to convict",
+   "grade": "im",
+   "date": "December 2019–February 2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On December 18, 2019 the House impeached Trump on abuse of power (230–197) and obstruction of Congress (229–198) for pressuring Ukraine to announce investigations of Joe Biden while withholding aid and a White House meeting, and for defying subpoenas. On February 5, 2020 the Senate acquitted 48–52 on abuse of power and 47–53 on obstruction. Sen. Mitt Romney became the first senator to vote to convict a president of his own party.",
+   "response": "Trump called his call with Zelensky 'perfect' and the impeachment a partisan hoax.",
+   "sources": [
+    {
+     "name": "NPR (2020)",
+     "url": "https://www.npr.org/2020/02/05/801429948/not-guilty-trump-acquitted-on-2-articles-of-impeachment-as-historic-trial-closes"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-is-acquitted-of-both-articles-of-impeachment"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pimpeach2",
+   "area": "trump1",
+   "level": "president",
+   "title": "Second Trump impeachment (incitement of insurrection); acquitted 57–43",
+   "grade": "im",
+   "date": "January–February 2021",
+   "year": 2021,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On January 13, 2021, a week after the Capitol attack, the House impeached Trump for incitement of insurrection by 232–197, with 10 Republicans in favor, the most bipartisan presidential impeachment vote. On February 13, 2021 the Senate voted 57–43 to convict, with seven Republicans, short of the 67 needed. Several Republicans who voted to acquit said a former president could not be tried.",
+   "response": "Trump's lawyers argued his speech was protected and that 'the act of incitement never happened.'",
+   "sources": [
+    {
+     "name": "NPR (2021)",
+     "url": "https://www.npr.org/sections/trump-impeachment-trial-live-updates/2021/02/13/967098840/senate-acquits-trump-in-impeachment-trial-again"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-votes-to-acquit-trump-for-role-in-capitol-attack"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pemolsuits",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Emoluments suits over Trump hotels dismissed as moot",
+   "grade": "g5",
+   "date": "2017–2021",
+   "year": 2021,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "CREW and hospitality businesses, the District of Columbia and Maryland, and about 200 members of Congress sued Trump under the Foreign and Domestic Emoluments Clauses over payments from foreign and state governments to his hotels, especially the Trump International Hotel in Washington. Lower courts let the CREW and DC/Maryland cases proceed, but the Supreme Court declined the congressional case on standing (October 2020) and on January 25, 2021 vacated the others as moot after Trump left office. No court ever ruled on the merits.",
+   "response": "Trump's lawyers argued ordinary business transactions are not emoluments; CREW said he ran out the clock.",
+   "sources": [
+    {
+     "name": "CNBC (2021)",
+     "url": "https://www.cnbc.com/2021/01/25/emoluments-clause-supreme-court-dismisses-cases-over-trump-business-conflicts.html"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/analysis-opinion/supreme-court-ducks-opportunity-trump-emoluments-cases"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ptrumpfdn",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump ordered to pay $2 million for misusing Trump Foundation",
+   "grade": "g2",
+   "date": "2016–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In a New York Attorney General civil suit, the Donald J. Trump Foundation agreed to dissolve in December 2018. In November 2019 a New York judge ordered Trump to pay $2 million to charities after he admitted the foundation's funds were misused, including a 2016 Iowa fundraiser run by his campaign, paying legal settlements of his businesses and buying a portrait of himself. His children agreed to mandatory charity-governance training.",
+   "response": "Trump accused the attorney general of mischaracterizing the settlement for political purposes.",
+   "sources": [
+    {
+     "name": "New York Attorney General",
+     "url": "https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation"
+    },
+    {
+     "name": "NPR (2019)",
+     "url": "https://www.npr.org/2019/11/07/777287610/florida-judge-approves-2-million-settlement-in-trump-foundation-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pfamsep",
+   "area": "trump1",
+   "level": "executive",
+   "title": "'Zero tolerance' family separations at the southern border",
+   "grade": "g2",
+   "date": "2017–2021",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Under the 2018 'zero tolerance' prosecution policy (and a 2017 El Paso pilot), more than 5,000 children were separated from parents. A federal judge in Ms. L v. ICE (June 2018) ordered families reunited, and Trump ended the practice by executive order. The DHS inspector general found the department was unprepared, had no reliable system to track separated families despite public claims, and later that ICE deported hundreds of parents without a chance to reunite.",
+   "response": "Officials said they were enforcing existing law; Trump blamed prior law and Democrats, then signed an order ending separations.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/officials-were-not-fully-prepared-to-handle-family-separations-at-border-new-report-says"
+    },
+    {
+     "name": "DHS OIG-21-36 (May 2021)",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/DHS/OIG-21-36-May21.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ptravelban",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Third travel ban upheld (Trump v. Hawaii) after earlier versions blocked",
+   "grade": "wn",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump's January 2017 order barring entry from seven Muslim-majority countries, following a campaign call for a 'Muslim ban,' was blocked by federal courts, as was a revised March 2017 version. A third version (September 2017) was upheld 5–4 on June 26, 2018, with Chief Justice Roberts finding it within the president's authority under the Immigration and Nationality Act. The same decision formally repudiated Korematsu.",
+   "response": "The administration said the bans were based on vetting deficiencies, not religion; dissenters said a reasonable observer would see anti-Muslim animus.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/supreme-court-upholds-trump-travel-ban"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/?p=272060"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pdacarescind",
+   "area": "trump1",
+   "level": "courts",
+   "title": "DACA rescission struck down (DHS v. Regents)",
+   "grade": "g2",
+   "date": "2017–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In September 2017 the administration announced it would end Deferred Action for Childhood Arrivals, covering about 700,000 people. On June 18, 2020 the Supreme Court held 5–4 that the rescission was arbitrary and capricious under the Administrative Procedure Act because DHS failed to consider reliance interests and alternatives. DACA's own legality remains in separate litigation.",
+   "response": "Trump called the decision 'horrible and politically charged' and said he would try again.",
+   "sources": [
+    {
+     "name": "Cornell LII, DHS v. Regents",
+     "url": "https://www.law.cornell.edu/supremecourt/text/18-587"
+    },
+    {
+     "name": "Cato Supreme Court Review",
+     "url": "https://cato.org/supreme-court-review/2019-2020/daca-case-agencies-square-corners-reliance-interests-immigration-law"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pcensusq",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Census citizenship question blocked as pretextual (Department of Commerce v. New York)",
+   "grade": "g2",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Commerce Secretary Wilbur Ross added a citizenship question to the 2020 census, citing Voting Rights Act enforcement. On June 27, 2019 the Supreme Court (Roberts writing) held the stated rationale was 'contrived' and remanded; the administration then dropped the question. The district court found Ross had decided to add the question soon after taking office and sought a rationale afterward.",
+   "response": "Trump said he would pursue citizenship data through other agencies' records.",
+   "sources": [
+    {
+     "name": "SCOTUSblog symposium",
+     "url": "https://www.scotusblog.com/2020/06/symposium-the-supreme-court-again-rejects-flawed-administrative-action-targeting-latinos"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pwarpspeed",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Operation Warp Speed accelerates COVID-19 vaccines",
+   "grade": "ac",
+   "date": "2020–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The HHS–Defense Department partnership launched in May 2020 committed more than $10 billion to develop and pre-purchase vaccine candidates and manufacturing capacity, allowing Pfizer-BioNTech and Moderna vaccines to receive emergency authorization in December 2020, less than a year after the virus was sequenced. GAO documented the accelerated timeline and manufacturing challenges.",
+   "response": "Democrats credited researchers and noted slow early distribution; Trump called it a historic achievement.",
+   "sources": [
+    {
+     "name": "GAO-21-319",
+     "url": "https://www.gao.gov/products/GAO-21-319"
+    },
+    {
+     "name": "GAO blog",
+     "url": "https://www.gao.gov/blog/operation-warp-speed-federal-efforts-accelerate-covid-19-vaccine-therapeutic-development"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pfirststep",
+   "area": "trump1",
+   "level": "congress",
+   "title": "First Step Act federal sentencing and prison reform",
+   "grade": "ac",
+   "date": "December 21, 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "The bipartisan First Step Act passed the Senate 87–12 and the House 358–36 and was signed by Trump. It made the 2010 crack-cocaine sentencing reductions retroactive, reduced some mandatory minimums, and expanded earned-time credits for federal prisoners; thousands were released early.",
+   "response": "Some conservatives warned about releases; reform advocates called it a modest first step.",
+   "sources": [
+    {
+     "name": "American Bar Association",
+     "url": "https://www.americanbar.org/advocacy/governmental_legislative_work/publications/washingtonletter/Sweeping-Criminal-Justice-Reform-Passed/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2018/12/president-trump-signs-criminal-justice-reform-first-step-act-into-law/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ptcja",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Tax Cuts and Jobs Act of 2017",
+   "grade": "lw",
+   "date": "December 22, 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Passed with only Republican votes, the law cut the corporate rate permanently from 35 to 21 percent and temporarily reduced individual rates through 2025. CBO estimated it would add about $1.9 trillion to deficits over 2018–2027 including economic feedback (about $2.3 trillion static). The expiring individual provisions became the basis for 2025 extension legislation.",
+   "response": "Supporters said it boosted investment and wages; critics said benefits went mostly to corporations and the wealthy.",
+   "sources": [
+    {
+     "name": "CBO publication 53348",
+     "url": "https://cbo.gov/publication/53348"
+    },
+    {
+     "name": "Tax Policy Center",
+     "url": "https://taxpolicycenter.org/briefing-book/background/taxes-budget/off-budget.cfm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "psteel232",
+   "area": "trump1",
+   "level": "president",
+   "title": "Section 232 'national security' tariffs on steel and aluminum",
+   "grade": "g4",
+   "date": "March 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump imposed 25 percent tariffs on steel and 10 percent on aluminum imports on March 8, 2018, invoking Section 232 of the Trade Expansion Act of 1962 and Commerce findings that imports threatened national security, including against allies such as Canada and the EU after initial exemptions. Allies retaliated and a WTO panel in 2022 ruled the tariffs inconsistent with trade rules; U.S. courts upheld the president's Section 232 authority. Trump restored and raised them in 2025.",
+   "response": "The administration said a domestic steel industry is essential to defense; trading partners called the national-security rationale a pretext.",
+   "sources": [
+    {
+     "name": "CRS Insight IN10872",
+     "url": "https://www.everycrsreport.com/reports/IN10872.html"
+    },
+    {
+     "name": "White House fact sheet (2025)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-restores-section-232-tariffs/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "psoleimani",
+   "area": "trump1",
+   "level": "president",
+   "title": "Soleimani strike; Congress passes Iran war powers limit, Trump vetoes",
+   "grade": "g4",
+   "date": "January–May 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On January 3, 2020 a U.S. drone strike in Baghdad killed Iranian Quds Force commander Qassem Soleimani without congressional authorization. The Senate (55–45, with eight Republicans) and House (227–186) passed a resolution directing removal of forces from hostilities with Iran; Trump vetoed it on May 6, 2020 and the Senate failed to override. The administration cited Article II and the 2002 Iraq AUMF.",
+   "response": "Trump called the resolution 'very insulting' and said Soleimani was planning imminent attacks.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-fails-to-override-trump-veto-on-iran-conflict"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-vetoes-measure-restrain-his-actions-against-iran-calls-it-n1201641"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "phunterconv",
+   "area": "biden",
+   "level": "business",
+   "title": "Hunter Biden convicted on gun charges and pleads guilty to tax evasion",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After a 2023 plea deal collapsed, special counsel David Weiss charged Hunter Biden in two cases. A Delaware jury convicted him in June 2024 on three felony counts for lying about drug use on a 2018 gun purchase form, and in September 2024 he pleaded guilty in Los Angeles to nine tax counts covering at least $1.4 million in unpaid federal taxes. Sentencing was set for December 2024.",
+   "response": "Hunter Biden's lawyers said he was singled out because of his father; President Biden said he accepted the verdict and would not pardon him.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/biden-pardons-his-son-hunter-on-gun-and-tax-charges-despite-previously-saying-he-wouldnt"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2024/12/01/joe-biden-pardon-son-hunter-gun-trial-drugs-tax-evasion-felony-misdemeanor/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "phunterpardon",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden pardons son Hunter despite promising not to",
+   "grade": "g4",
+   "date": "December 1, 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On December 1, 2024, before sentencing, President Biden granted Hunter Biden a 'full and unconditional pardon' for any federal offenses committed from January 1, 2014 through December 1, 2024, reversing repeated public statements that he would not. The breadth of the 11-year window drew comparisons to Ford's pardon of Nixon. The pardon is lawful; criticism came from both parties.",
+   "response": "Biden said his son was 'selectively, and unfairly, prosecuted' and that raw politics infected the process.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/01/g-s1-36324/president-biden-pardons-son-hunter"
+    },
+    {
+     "name": "NBC News, pardon text",
+     "url": "https://www.nbcnews.com/politics/white-house/read-president-joe-biden-pardon-son-hunter-rcna182381"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "ppreemptive",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's preemptive pardons for Fauci, Milley, January 6 committee and family",
+   "grade": "g4",
+   "date": "January 20, 2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In his final hours, Biden issued preemptive pardons to Dr. Anthony Fauci, retired Gen. Mark Milley, members and staff of the House January 6 committee and police officers who testified, and five family members, none of whom had been charged. He cited threats of 'unjustified and politically motivated prosecutions.' Several were signed by autopen, which the 2025 administration later challenged; former DOJ officials questioned how effective preemptive pardons would be.",
+   "response": "Biden said the pardons were not an admission of wrongdoing; Trump called them 'disgraceful,' and Sen. Adam Schiff said they were unnecessary.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/01/20/nx-s1-5268258/biden-pardons-fauci-milley-and-members-of-jan-6-panel"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/biden-grants-preemptive-pardons-to-milley--fauci--and-others"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pbidendocs",
+   "area": "biden",
+   "level": "president",
+   "title": "Hur report: Biden willfully retained classified documents, no charges",
+   "grade": "nf",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Classified documents from Biden's vice presidency were found at the Penn Biden Center and his Delaware home in late 2022 and 2023, and his lawyers returned them. Special counsel Robert Hur's February 8, 2024 report found evidence Biden 'willfully retained and disclosed' classified material as a private citizen but concluded the evidence did not establish guilt beyond reasonable doubt, partly because jurors might see him as a 'well-meaning, elderly man with a poor memory.' Hur distinguished the case from Trump's alleged obstruction.",
+   "response": "Biden disputed the memory characterization and said he cooperated fully.",
+   "sources": [
+    {
+     "name": "NPR (2024)",
+     "url": "https://www.npr.org/2024/02/08/1200897377/biden-classified-documents-investigation"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/biden-willfully-disclosed-classified-materials-but-no-criminal-charges-warranted-special-counsel-says"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pstudentloans",
+   "area": "biden",
+   "level": "courts",
+   "title": "Biden student loan forgiveness struck down (Biden v. Nebraska)",
+   "grade": "g2",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden's 2022 plan to cancel up to $10,000 (and $20,000 for Pell recipients) of federal student debt for about 40 million borrowers, estimated at roughly $400 billion, relied on the 2003 HEROES Act. On June 30, 2023 the Supreme Court held 6–3 that the Act did not authorize mass cancellation. The administration later pursued smaller targeted forgiveness and a new repayment plan, which was also enjoined.",
+   "response": "Biden said the Court 'misinterpreted the Constitution' and pledged alternative routes under the Higher Education Act.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2023/06/supreme-court-strikes-down-biden-student-loan-forgiveness-program"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/supreme-court-rules-against-biden-administrations-student-loan-forgiveness-program"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pevictions",
+   "area": "biden",
+   "level": "courts",
+   "title": "CDC eviction moratorium extension struck down",
+   "grade": "g2",
+   "date": "August 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the Supreme Court signaled in June 2021 that the CDC's pandemic eviction moratorium needed congressional authorization, the CDC issued a new, narrower moratorium on August 3, 2021. On August 26, 2021 the Court ruled 6–3 that the CDC had likely exceeded its authority under the Public Health Service Act and lifted the stay, ending the moratorium. Biden had acknowledged doubts about its constitutionality when extending it.",
+   "response": "The administration said the extension bought time for rental-assistance funds to reach tenants.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2021/08/court-lifts-federal-ban-on-evictions"
+    },
+    {
+     "name": "American Bar Association",
+     "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2021-september/supreme-court-strikes-down-the-cdc/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "poshamandate",
+   "area": "biden",
+   "level": "courts",
+   "title": "OSHA vaccine-or-test mandate for large employers blocked",
+   "grade": "g2",
+   "date": "November 2021–January 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "OSHA's emergency standard required employers with 100 or more workers to mandate COVID-19 vaccination or weekly testing, covering about 84 million workers. On January 13, 2022 the Supreme Court stayed it 6–3 in NFIB v. OSHA as exceeding the agency's authority, while upholding (5–4) a separate vaccine mandate for health-care workers at Medicare and Medicaid facilities. OSHA withdrew the standard.",
+   "response": "Biden said he was disappointed and urged employers to adopt requirements voluntarily.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/01/fractured-court-blocks-vaccine-or-test-requirement-for-large-workplaces-but-green-lights-vaccine-mandate-for-health-care-workers"
+    },
+    {
+     "name": "Health Affairs",
+     "url": "https://www.healthaffairs.org/content/forefront/covid-19-vaccine-mandates-supreme-court-scope-and-limits-federal-authority"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pafghan",
+   "area": "biden",
+   "level": "executive",
+   "title": "Afghanistan withdrawal and Abbey Gate bombing",
+   "grade": "dt",
+   "date": "April–August 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Carrying out the 2020 Doha agreement negotiated by the Trump administration, Biden withdrew U.S. forces by August 31, 2021; the Afghan government collapsed and the Taliban took Kabul on August 15. During the evacuation of about 124,000 people, an ISIS-K suicide bomber at Abbey Gate killed 13 U.S. service members and more than 170 Afghans on August 26. A military investigation found the attack was not preventable at the tactical level; an August 29 drone strike killed 10 civilians, which the Pentagon acknowledged.",
+   "response": "Biden said ending the 20-year war was right and blamed the Doha deal's constraints; Republicans called the execution a disaster.",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/1.6340074"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/report-u-s-marines-returned-fire-after-suicide-bombing-but-no-enemies-were-shooting-at-them"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pira",
+   "area": "biden",
+   "level": "congress",
+   "title": "Inflation Reduction Act: climate, drug pricing and tax law",
+   "grade": "ac",
+   "date": "August 16, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Passed by budget reconciliation with only Democratic votes (Senate 51–50 with the Vice President's tiebreak), the law provided about $369 billion for clean energy and climate, allowed Medicare to negotiate some drug prices, capped insulin at $35 a month for Medicare enrollees, and imposed a 15 percent corporate minimum tax. Many energy credits were later curtailed in 2025.",
+   "response": "Republicans said it would raise taxes and not reduce inflation; independent analysts found modest near-term inflation effects.",
+   "sources": [
+    {
+     "name": "Harvard Environmental & Energy Law Program",
+     "url": "https://eelp.law.harvard.edu/legislation-that-complements-the-biden-administrations-action-on-climate/"
+    },
+    {
+     "name": "AIP FYI",
+     "url": "https://www.aip.org/fyi/2022/landmark-climate-bill-also-promises-boost-science-projects"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pchipsact",
+   "area": "biden",
+   "level": "congress",
+   "title": "CHIPS and Science Act subsidizes U.S. semiconductor manufacturing",
+   "grade": "ac",
+   "date": "August 9, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "Passed with bipartisan votes (Senate 64–33, House 243–187 with 24 Republicans), the law provided about $52 billion for semiconductor manufacturing and research, including $39 billion in grants, plus authorizations for science agencies, totaling over $280 billion. Grants went to Intel, TSMC, Samsung, Micron and others.",
+   "response": "Critics called it corporate welfare; supporters cited national-security supply-chain risks.",
+   "sources": [
+    {
+     "name": "AIP FYI",
+     "url": "https://www.aip.org/fyi/2022/long-awaited-chips-and-science-act-headed-biden-following-congressional-drama"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pinfralaw",
+   "area": "biden",
+   "level": "congress",
+   "title": "Bipartisan Infrastructure Investment and Jobs Act",
+   "grade": "ac",
+   "date": "November 15, 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "The $1.2 trillion law, including about $550 billion in new spending, funded roads, bridges, rail, transit, broadband, water pipes and electric-vehicle charging. It passed the Senate 69–30 with 19 Republicans and the House with 13 Republican votes.",
+   "response": "Some Republicans called it wasteful or tied to Democrats' larger spending agenda; supporters noted slow rollout of some programs.",
+   "sources": [
+    {
+     "name": "Harvard Environmental & Energy Law Program",
+     "url": "https://eelp.law.harvard.edu/legislation-that-complements-the-biden-administrations-action-on-climate/"
+    },
+    {
+     "name": "Department of Energy, Investing in America",
+     "url": "https://www.energy.gov/node/4827979"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pbideninquiry",
+   "area": "biden",
+   "level": "congress",
+   "title": "House impeachment inquiry into Biden ends without articles",
+   "grade": "g5",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "House Republicans opened an impeachment inquiry in September 2023 (formally authorized by party-line vote in December 2023) into whether Joe Biden benefited from his family's foreign business dealings. The August 2024 final report by the Oversight, Judiciary and Ways and Means committees asserted 'impeachable conduct' and said the family and associates received over $27 million, but did not recommend articles, and the House never voted to impeach.",
+   "response": "The White House called it a baseless political stunt; Democrats said the evidence showed Joe Biden committed no wrongdoing.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/gop-led-house-committees-release-lengthy-report-alleging-president-bid-rcna166954"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/key-takeaways-from-the-house-gops-biden-impeachment-inquiry-report"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pbidenfamily",
+   "area": "recent",
+   "level": "business",
+   "title": "Hunter Biden's Burisma and China business ties",
+   "grade": "g4",
+   "date": "2014–2024",
+   "year": 2020,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "While Joe Biden was vice president and led Ukraine policy, his son Hunter served on the board of Ukrainian gas company Burisma for about $50,000 a month and later did business with Chinese firm CEFC. The September 2020 Senate Republican report by Sens. Johnson and Grassley called the Burisma role 'problematic' and an ethics concern, but said its effect on U.S. policy was 'not clear' and found no evidence of wrongdoing by Joe Biden. Later House investigations also produced no finding that Joe Biden took official action for the family's businesses.",
+   "response": "Joe Biden said he never discussed his son's business; critics say the family traded on the Biden name.",
+   "sources": [
+    {
+     "name": "NPR (2020)",
+     "url": "https://www.npr.org/2020/09/23/916021299/gop-report-hunter-bidens-ukraine-job-problematic-effect-on-policy-unclear"
+    },
+    {
+     "name": "Senate HSGAC/Finance executive summary",
+     "url": "https://www.hsgac.senate.gov/imo/media/doc/200923_ExecutiveSummary_HSGACFinanceReport.pdf"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/what-make-johnson-grassley-report-biden-and-burisma"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "ptrumpforeign",
+   "area": "trump1",
+   "level": "business",
+   "title": "Foreign governments paid at least $7.8 million to Trump businesses during first term",
+   "grade": "g4",
+   "date": "2017–2021",
+   "year": 2024,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A January 2024 House Oversight Democratic staff report, based on a partial set of Mazars accounting records, found at least $7.8 million paid by at least 20 foreign governments to four Trump properties, including about $5.5 million from China, much of it rent from the state-owned Industrial and Commercial Bank of China at Trump Tower. The report called the total a floor; no court ever ruled on the emoluments question.",
+   "response": "The Trump Organization said it voluntarily donated foreign-government profits to the Treasury each year; Chairman Comer called the report 'beyond parody.'",
+   "sources": [
+    {
+     "name": "NPR (2024)",
+     "url": "https://www.npr.org/2024/01/04/1222896035/foreign-governments-paid-millions-to-trumps-companies-while-he-was-president"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-foreign-payments-emoluments-clause-house-democrats"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pborderwall",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Border wall emergency fund transfers ruled unlawful by Ninth Circuit",
+   "grade": "g2",
+   "date": "2019–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After Congress refused full wall funding and a 35-day shutdown, Trump declared a national emergency in February 2019 and redirected about $2.5 billion in Defense counter-drug funds and $3.6 billion in military construction funds. The Ninth Circuit ruled in 2020 that both transfers were unlawful, but the Supreme Court had stayed the injunction in July 2019, so construction continued. Congress twice voted to end the emergency; Trump vetoed both.",
+   "response": "The administration said the border crisis was a genuine emergency and the transfers lawful.",
+   "sources": [
+    {
+     "name": "Justia, Sierra Club v. Trump (9th Cir. 2020)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/19-17501/19-17501-2020-10-09.html"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/environment-and-energy/trump-border-wall-funding-rejected-by-ninth-circuit"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pigfire2020",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump removes five inspectors general in 2020",
+   "grade": "g4",
+   "date": "April–May 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In six weeks Trump removed or replaced inspectors general at the intelligence community (Michael Atkinson, who forwarded the Ukraine whistleblower complaint), State (Steve Linick, at Secretary Pompeo's request while investigating him), Defense, HHS and Transportation. Removals were lawful with 30 days' notice to Congress; critics in both parties said they undermined independent oversight, and Congress later tightened notice rules.",
+   "response": "Trump said he had lost confidence in the IGs and had the right to remove them.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/inspectors-general-trump-fired-watchdogs-list"
+    },
+    {
+     "name": "Brookings",
+     "url": "https://www.brookings.edu/articles/watchdogs-at-large"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "preaganigs",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan removes all 15 inspectors general on taking office",
+   "grade": "g4",
+   "date": "January 1981",
+   "year": 1981,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "On January 20, 1981 Reagan removed all 15 confirmed and acting inspectors general created by the 1978 Inspector General Act. After bipartisan protest that the offices must be nonpartisan, he renominated five of them. The episode is the main precedent for wholesale IG removals.",
+   "response": "The Reagan White House said it wanted its own team in place.",
+   "sources": [
+    {
+     "name": "Democracy Journal",
+     "url": "https://democracyjournal.org/magazine/specialissue/firing-the-inspectors-general"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pmorrison",
+   "area": "modern",
+   "level": "courts",
+   "title": "Morrison v. Olson upholds independent counsel law (statute lapses 1999)",
+   "grade": "lw",
+   "date": "1988–1999",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "In 1988 the Supreme Court upheld 7–1 the independent counsel provisions of the 1978 Ethics in Government Act, which allowed court-appointed prosecutors removable only for good cause, in a case arising from an investigation of a Reagan Justice official. Justice Scalia's lone dissent warned of an unaccountable prosecutor. After the Walsh and Starr investigations, Congress let the law expire in 1999, replacing it with DOJ special counsel regulations under which Mueller, Hur, Weiss and Smith were appointed.",
+   "response": "Both parties turned against the statute after bearing its costs; Scalia's view has gained influence in later removal-power cases.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/morrison-v-olson"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/morrison-v-olson"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
   }
  ],
  "links": [
@@ -2502,6 +4324,566 @@
    "to": "blanche",
    "type": "documented_sequence",
    "why": "Bondi’s firing made Blanche acting Attorney General."
+  },
+  {
+   "id": "L065",
+   "from": "pircpardons",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "The pardons ended the remaining Iran-Contra prosecutions, including Weinberger's pending trial."
+  },
+  {
+   "id": "L066",
+   "from": "pircpardons",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Pardoning figures in an investigation touching the president is a precedent cited in modern clemency debates."
+  },
+  {
+   "id": "L067",
+   "from": "pircpardons",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Both are mass pardons of people tied to the pardoning president's own political conduct, framed as ending 'political' prosecutions."
+  },
+  {
+   "id": "L068",
+   "from": "psandl",
+   "to": "pkeating5",
+   "type": "documented_sequence",
+   "why": "The Lincoln Savings failure prompted the senators' intervention and the ethics inquiry."
+  },
+  {
+   "id": "L069",
+   "from": "pgulfauth",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "The 1991 authorization is the benchmark against which unauthorized strikes such as Iran 2025 are compared."
+  },
+  {
+   "id": "L070",
+   "from": "pgulfauth",
+   "to": "venezuela",
+   "type": "documented_sequence",
+   "why": "Congressional preapproval precedent contrasts with unilateral operations against Venezuela."
+  },
+  {
+   "id": "L071",
+   "from": "pmarcrich",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "The Rich pardon is a standard precedent for donor-linked clemency."
+  },
+  {
+   "id": "L072",
+   "from": "pmarcrich",
+   "to": "donorpardons",
+   "type": "documented_sequence",
+   "why": "Rich is the canonical earlier case of a pardon following donations, cited in 2025 donor-pardon debates."
+  },
+  {
+   "id": "L073",
+   "from": "pmarcrich",
+   "to": "czpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Both pardoned wealthy financiers with large business interests outside regular DOJ review."
+  },
+  {
+   "id": "L074",
+   "from": "pwhitewater",
+   "to": "pclintonimp",
+   "type": "documented_sequence",
+   "why": "Starr's Whitewater mandate was expanded to the Lewinsky matter, producing the impeachment referral."
+  },
+  {
+   "id": "L075",
+   "from": "pjohnnychung",
+   "to": "wlf",
+   "type": "timing_or_shared_actors",
+   "why": "Foreign-linked money reaching a president's political or business circle is the common thread with 2025 World Liberty Financial scrutiny."
+  },
+  {
+   "id": "L076",
+   "from": "piraqwmd",
+   "to": "obliterated",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve presidential claims about weapons programs later disputed by intelligence assessments."
+  },
+  {
+   "id": "L077",
+   "from": "ptorturememo",
+   "to": "pciatorture",
+   "type": "documented_sequence",
+   "why": "The OLC memos provided the legal cover under which the CIA techniques were used."
+  },
+  {
+   "id": "L078",
+   "from": "ptorturememo",
+   "to": "boats",
+   "type": "timing_or_shared_actors",
+   "why": "Secret OLC opinions authorizing lethal or coercive force are a recurring precedent, including for the 2025 boat strikes."
+  },
+  {
+   "id": "L079",
+   "from": "plibby",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Bush's commutation and Trump's 2018 Libby pardon are standard precedents for clemency to political allies."
+  },
+  {
+   "id": "L080",
+   "from": "plibby",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Libby (2018) was one of Trump's first pardons of a political ally convicted of obstruction, a pattern later extended."
+  },
+  {
+   "id": "L081",
+   "from": "pusattys",
+   "to": "comeyjames",
+   "type": "documented_sequence",
+   "why": "The 2008 IG report on politicized U.S. attorney removals is the benchmark for later disputes over partisan prosecution and prosecutor installation."
+  },
+  {
+   "id": "L082",
+   "from": "pusattys",
+   "to": "igs",
+   "type": "timing_or_shared_actors",
+   "why": "The case shows the role of an inspector general in documenting politicization, relevant to 2025 IG removals."
+  },
+  {
+   "id": "L083",
+   "from": "phalliburton",
+   "to": "contractors",
+   "type": "timing_or_shared_actors",
+   "why": "Cost-plus wartime contracting to a firm tied to an official is a precedent for later contractor scrutiny."
+  },
+  {
+   "id": "L084",
+   "from": "plibya",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "The Obama 'no hostilities' theory for Libya is a precedent cited for later unilateral strikes, including Iran 2025."
+  },
+  {
+   "id": "L085",
+   "from": "plibya",
+   "to": "boats",
+   "type": "documented_sequence",
+   "why": "The narrow reading of 'hostilities' from 2011 is invoked to justify strike campaigns without authorization."
+  },
+  {
+   "id": "L086",
+   "from": "plibya",
+   "to": "venezuela",
+   "type": "documented_sequence",
+   "why": "War Powers precedent for operations without congressional approval."
+  },
+  {
+   "id": "L087",
+   "from": "pdrones",
+   "to": "boats",
+   "type": "documented_sequence",
+   "why": "Targeted lethal strikes outside declared war zones under secret legal opinions preceded the 2025 boat strikes."
+  },
+  {
+   "id": "L088",
+   "from": "pdrones",
+   "to": "yemen",
+   "type": "documented_sequence",
+   "why": "Yemen strikes began as part of the Obama-era drone campaign under the 2001 AUMF."
+  },
+  {
+   "id": "L089",
+   "from": "pdapa",
+   "to": "birthright",
+   "type": "documented_sequence",
+   "why": "The nationwide injunction used against DAPA became the tool later limited by the Supreme Court in the birthright citizenship case."
+  },
+  {
+   "id": "L090",
+   "from": "pdapa",
+   "to": "tps",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern executive discretion over immigration status, contested in court across administrations."
+  },
+  {
+   "id": "L091",
+   "from": "pclintonemail",
+   "to": "docs",
+   "type": "documented_sequence",
+   "why": "The Clinton email decision is the standard precedent compared with Biden and Trump classified documents cases."
+  },
+  {
+   "id": "L092",
+   "from": "pclintonemail",
+   "to": "comeyjames",
+   "type": "documented_sequence",
+   "why": "Comey's handling of the Clinton case fueled the grievances behind the later prosecution of Comey."
+  },
+  {
+   "id": "L093",
+   "from": "pirstaxex",
+   "to": "igs",
+   "type": "documented_sequence",
+   "why": "An inspector general audit exposed the IRS conduct, illustrating IG oversight later curtailed in 2025."
+  },
+  {
+   "id": "L094",
+   "from": "pfastfurious",
+   "to": "igs",
+   "type": "documented_sequence",
+   "why": "The DOJ inspector general's report was the main finding of fact on Fast and Furious."
+  },
+  {
+   "id": "L095",
+   "from": "pclintonfdn",
+   "to": "foundation",
+   "type": "timing_or_shared_actors",
+   "why": "Presidential-family charities and foreign donor access are scrutinized in both cases."
+  },
+  {
+   "id": "L096",
+   "from": "ptarp",
+   "to": "psandl",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal rescues of failed financial institutions, about two decades apart."
+  },
+  {
+   "id": "L097",
+   "from": "pukrainehold",
+   "to": "impound",
+   "type": "documented_sequence",
+   "why": "GAO's 2020 Ukraine ruling is the leading precedent applied to 2025 impoundment disputes."
+  },
+  {
+   "id": "L098",
+   "from": "pukrainehold",
+   "to": "pimpeach1",
+   "type": "documented_sequence",
+   "why": "The aid hold was the core conduct charged in the first impeachment."
+  },
+  {
+   "id": "L099",
+   "from": "pimpeach2",
+   "to": "j6",
+   "type": "documented_sequence",
+   "why": "The second impeachment charged Trump over the January 6 Capitol attack."
+  },
+  {
+   "id": "L100",
+   "from": "pimpeach2",
+   "to": "stolen",
+   "type": "documented_sequence",
+   "why": "The incitement article cited Trump's false claims that the 2020 election was stolen."
+  },
+  {
+   "id": "L101",
+   "from": "pimpeach2",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "The rioters at issue in the impeachment were pardoned in 2025."
+  },
+  {
+   "id": "L102",
+   "from": "pmuellerpardon",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "The 2020 pardons of Mueller defendants are precedents for clemency to political allies."
+  },
+  {
+   "id": "L103",
+   "from": "pmuellerpardon",
+   "to": "j6pardons",
+   "type": "documented_sequence",
+   "why": "Pardoning allies convicted in investigations of the president preceded the 2025 mass January 6 pardons."
+  },
+  {
+   "id": "L104",
+   "from": "pmuellerpardon",
+   "to": "kushner",
+   "type": "timing_or_shared_actors",
+   "why": "Charles Kushner, father of Jared Kushner, was pardoned in the same December 2020 batch."
+  },
+  {
+   "id": "L105",
+   "from": "pmanafort",
+   "to": "pmuellerpardon",
+   "type": "documented_sequence",
+   "why": "Manafort's conviction was later wiped by pardon."
+  },
+  {
+   "id": "L106",
+   "from": "pstone",
+   "to": "pmuellerpardon",
+   "type": "documented_sequence",
+   "why": "Stone's sentence was commuted and then pardoned."
+  },
+  {
+   "id": "L107",
+   "from": "pflynn",
+   "to": "pmuellerpardon",
+   "type": "documented_sequence",
+   "why": "Flynn's guilty plea was erased by a November 2020 pardon."
+  },
+  {
+   "id": "L108",
+   "from": "pgatespapa",
+   "to": "pmuellerpardon",
+   "type": "documented_sequence",
+   "why": "Papadopoulos was pardoned; Gates, who cooperated, was not."
+  },
+  {
+   "id": "L109",
+   "from": "pcohen",
+   "to": "hush",
+   "type": "documented_sequence",
+   "why": "Cohen's 2018 plea over the Daniels payment underlies the 2024 New York conviction."
+  },
+  {
+   "id": "L110",
+   "from": "pemolsuits",
+   "to": "emol",
+   "type": "documented_sequence",
+   "why": "The 2017–2021 emoluments suits ended without a merits ruling, leaving the clause untested for the 2025 emoluments disputes."
+  },
+  {
+   "id": "L111",
+   "from": "pemolsuits",
+   "to": "wlf",
+   "type": "documented_sequence",
+   "why": "Foreign payments to Trump businesses, unresolved in 2021, recur with World Liberty Financial."
+  },
+  {
+   "id": "L112",
+   "from": "pemolsuits",
+   "to": "jet",
+   "type": "documented_sequence",
+   "why": "The Qatari jet gift is tested against the same Foreign Emoluments Clause the 2017 suits invoked."
+  },
+  {
+   "id": "L113",
+   "from": "ptrumpfdn",
+   "to": "foundation",
+   "type": "documented_sequence",
+   "why": "The 2019 judgment is the Trump Foundation case recorded in the 2025 register."
+  },
+  {
+   "id": "L114",
+   "from": "ptrumpfdn",
+   "to": "civfraud",
+   "type": "timing_or_shared_actors",
+   "why": "Both were New York Attorney General civil actions against Trump's organizations."
+  },
+  {
+   "id": "L115",
+   "from": "pfamsep",
+   "to": "deaths",
+   "type": "timing_or_shared_actors",
+   "why": "Immigration enforcement harms documented in 2018 recur in 2025 detention records."
+  },
+  {
+   "id": "L116",
+   "from": "ptravelban",
+   "to": "aea",
+   "type": "documented_sequence",
+   "why": "Trump v. Hawaii's deference on immigration national-security findings is cited in later executive immigration actions."
+  },
+  {
+   "id": "L117",
+   "from": "pdacarescind",
+   "to": "tps",
+   "type": "documented_sequence",
+   "why": "DHS v. Regents' reliance-interest test is applied to 2025 TPS terminations."
+  },
+  {
+   "id": "L118",
+   "from": "pcensusq",
+   "to": "elections",
+   "type": "documented_sequence",
+   "why": "The pretext holding constrains later executive actions on election and census data."
+  },
+  {
+   "id": "L119",
+   "from": "ptcja",
+   "to": "econ",
+   "type": "documented_sequence",
+   "why": "The 2017 law's expiring provisions shaped the 2025 tax and deficit record."
+  },
+  {
+   "id": "L120",
+   "from": "psteel232",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "The 2018 Section 232 tariffs were the template for the 2025 tariffs."
+  },
+  {
+   "id": "L121",
+   "from": "psoleimani",
+   "to": "iran",
+   "type": "documented_sequence",
+   "why": "The 2020 strike and vetoed war powers resolution preceded the 2025 strikes on Iran."
+  },
+  {
+   "id": "L122",
+   "from": "psoleimani",
+   "to": "pgulfauth",
+   "type": "timing_or_shared_actors",
+   "why": "Unauthorized strike contrasts with the 1991 congressional authorization."
+  },
+  {
+   "id": "L123",
+   "from": "phunterconv",
+   "to": "phunterpardon",
+   "type": "documented_sequence",
+   "why": "The pardon came weeks before sentencing in both cases."
+  },
+  {
+   "id": "L124",
+   "from": "phunterpardon",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "The Hunter Biden pardon is the leading precedent for clemency to a president's family member."
+  },
+  {
+   "id": "L125",
+   "from": "phunterpardon",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Trump cited Biden's family pardon in defending his January 6 pardons."
+  },
+  {
+   "id": "L126",
+   "from": "ppreemptive",
+   "to": "pardonstats",
+   "type": "documented_sequence",
+   "why": "Preemptive pardons of uncharged people are a new precedent in clemency statistics."
+  },
+  {
+   "id": "L127",
+   "from": "ppreemptive",
+   "to": "comeyjames",
+   "type": "documented_sequence",
+   "why": "The pardons were explicitly meant to block retaliatory prosecutions like those later brought against Trump critics."
+  },
+  {
+   "id": "L128",
+   "from": "ppreemptive",
+   "to": "j6",
+   "type": "documented_sequence",
+   "why": "Pardoned committee members had investigated January 6."
+  },
+  {
+   "id": "L129",
+   "from": "pbidendocs",
+   "to": "docs",
+   "type": "documented_sequence",
+   "why": "The Hur report is the Biden half of the Biden-versus-Trump classified documents comparison."
+  },
+  {
+   "id": "L130",
+   "from": "pstudentloans",
+   "to": "tariffs",
+   "type": "documented_sequence",
+   "why": "The major-questions limits applied in Biden v. Nebraska were later invoked against emergency tariffs."
+  },
+  {
+   "id": "L131",
+   "from": "pchipsact",
+   "to": "chips",
+   "type": "documented_sequence",
+   "why": "The 2022 CHIPS grants are the subject of the 2025 renegotiation and equity-stake record."
+  },
+  {
+   "id": "L132",
+   "from": "pchipsact",
+   "to": "stakes",
+   "type": "documented_sequence",
+   "why": "2025 government equity stakes in chipmakers such as Intel were taken in exchange for CHIPS Act grants."
+  },
+  {
+   "id": "L133",
+   "from": "pira",
+   "to": "econ",
+   "type": "timing_or_shared_actors",
+   "why": "IRA energy credits were rolled back in 2025 economic legislation."
+  },
+  {
+   "id": "L134",
+   "from": "pbideninquiry",
+   "to": "pbidenfamily",
+   "type": "documented_sequence",
+   "why": "The inquiry centered on Hunter Biden's foreign business dealings."
+  },
+  {
+   "id": "L135",
+   "from": "pbidenfamily",
+   "to": "pimpeach1",
+   "type": "documented_sequence",
+   "why": "Trump's request that Ukraine investigate the Bidens over Burisma triggered the first impeachment."
+  },
+  {
+   "id": "L136",
+   "from": "ptrumpforeign",
+   "to": "pemolsuits",
+   "type": "documented_sequence",
+   "why": "The Mazars records quantified the foreign payments at issue in the dismissed emoluments suits."
+  },
+  {
+   "id": "L137",
+   "from": "ptrumpforeign",
+   "to": "emol",
+   "type": "documented_sequence",
+   "why": "First-term foreign payments are the baseline for 2025 emoluments concerns."
+  },
+  {
+   "id": "L138",
+   "from": "pborderwall",
+   "to": "guard",
+   "type": "documented_sequence",
+   "why": "Emergency declarations redirecting military resources to the border preceded 2025 domestic troop deployments."
+  },
+  {
+   "id": "L139",
+   "from": "pigfire2020",
+   "to": "igs",
+   "type": "documented_sequence",
+   "why": "The 2020 removals were the precedent for the January 2025 mass firing of inspectors general."
+  },
+  {
+   "id": "L140",
+   "from": "preaganigs",
+   "to": "igs",
+   "type": "documented_sequence",
+   "why": "Reagan's 1981 removal of all IGs is the closest precedent to the 2025 mass removals."
+  },
+  {
+   "id": "L141",
+   "from": "pmorrison",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "Walsh's Iran-Contra investigation operated under the independent counsel law upheld in Morrison."
+  },
+  {
+   "id": "L142",
+   "from": "pmorrison",
+   "to": "pwhitewater",
+   "type": "documented_sequence",
+   "why": "Starr's investigation under the same law led Congress to let it lapse in 1999."
+  },
+  {
+   "id": "L143",
+   "from": "pmorrison",
+   "to": "pmueller",
+   "type": "documented_sequence",
+   "why": "After the statute lapsed, Mueller was appointed under the replacement DOJ special counsel rules."
+  },
+  {
+   "id": "L144",
+   "from": "pmorrison",
+   "to": "cook",
+   "type": "timing_or_shared_actors",
+   "why": "Removal-power doctrine traced from Morrison's dissent is at issue in 2025 firings of independent officials."
   }
  ],
  "threads": [
