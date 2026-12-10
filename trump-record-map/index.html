@@ -3,174 +3,368 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trump Corruption Record Map</title>
+<title>Trump Corruption Connection Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a sober investigative survey — every claim graded by how strong the evidence is.
-   IDEA: a surveyor's map of territories (crypto, foreign money, pardons...) with sites plotted on it.
-   PICTURE: full-width map, a centre node with six territories and marked sites coloured by evidence grade.
-   COLOUR and TYPE: survey map card — sea, land, contour brown, ink, magenta route; Overpass.
-   LAYOUT: map with a legend panel, then the full gazetteer of every site with sources. */
+/* VOICE: investigative and sober; every item graded, every link labelled by how strong it is.
+   IDEA: an investigator's survey map: seven territories, three hubs, routes between sites.
+   PICTURE: full-width network map; sites coloured by evidence grade, routes styled by link type.
+   COLOUR and TYPE: survey map card (sea, land, contour brown, ink, route magenta), Overpass.
+   LAYOUT: map beside a legend/detail panel, then threads, the full gazetteer, the link table, the verdict. */
 :root{color-scheme:light dark;
 --sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#13262f);--ink:light-dark(#13242e,#e6eef0);
---mute:light-dark(#4b5d66,#9fb3bb);--brown:light-dark(#a8551b,#d9894e);--mag:light-dark(#d6127e,#ff4fa8);
---line:light-dark(#d8d6c4,#24414d);
---g1:light-dark(#7a0b2e,#ff6b8b);--g2:light-dark(#d6127e,#ff4fa8);--g3:light-dark(#a8551b,#e7a06a);--g4:light-dark(#2f6f8f,#7cc4e4);--g5:light-dark(#6b7b83,#a8b8bf)}
+--mute:light-dark(#4b5d66,#9fb3bb);--brown:light-dark(#a8551b,#e09a62);--mag:light-dark(#d6127e,#ff5cae);--line:light-dark(#d8d6c4,#28495a);
+--g1:light-dark(#6d0a29,#ff7896);--g2:light-dark(#d6127e,#ff5cae);--g3:light-dark(#a8551b,#e7a06a);--g4:light-dark(#2a6c8e,#7cc4e4);
+--g5:light-dark(#76858c,#a8b8bf);--g6:light-dark(#d98a00,#ffc24d);--dt:light-dark(#0f7d6e,#55d1bd);--wn:light-dark(#3c4a52,#cfd8dc);--nf:light-dark(#b4b9ad,#5d7380)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--land);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 14px;text-wrap:balance}
-h2{font-size:28px;line-height:1.1;font-weight:800;margin:0 0 8px;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 14px;text-wrap:balance;max-width:24ch}
+h2{font-size:30px;line-height:1.1;font-weight:800;margin:0 0 10px;text-wrap:balance}
 h3{font-size:18px;margin:0 0 4px;line-height:1.25}
 p{max-width:70ch;margin:0 0 12px}
-.lede{font-size:18px;color:var(--mute)}
+.lede{font-size:18px;max-width:78ch}
+.mute{color:var(--mute)}
 a{color:var(--mag)}
 .top{background:var(--sea)}
-.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;margin-top:22px}
-.fig{position:relative;min-height:560px;background:var(--land);border:1px solid var(--line);border-radius:6px}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:18px;margin-top:22px}
+.fig{position:relative;overflow:hidden;min-height:760px;background:var(--land);border:1px solid var(--line);border-radius:6px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.panel{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:18px}
-.legend{list-style:none;padding:0;margin:0 0 14px;font-size:14px}
-.legend li{display:flex;gap:8px;align-items:center;margin:4px 0}
-.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.panel{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:760px;overflow:auto}
+.legend{list-style:none;padding:0;margin:0 0 10px;font-size:14px;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+.legend li{display:flex;gap:7px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:14px;border:1px solid var(--line);border-radius:16px;padding:4px 10px;min-height:36px;cursor:pointer}
+.ctl input{accent-color:var(--mag)}
+input[type=search]{width:100%;font:16px Overpass,sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--land);color:var(--ink)}
+input:focus-visible,button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.sw{display:inline-block;width:26px;height:0;border-top:3px solid;vertical-align:middle}
 .badge{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;color:#fff;white-space:nowrap}
-#detail h3{font-size:20px}
-#detail .meta{font-size:14px;color:var(--mute);margin:6px 0}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
-.stat{background:var(--land);border-radius:6px;padding:14px}
-.stat b{display:block;font-size:clamp(24px,3vw,34px);line-height:1.1;color:var(--brown)}
+.badge.light{color:#13242e}
+#detail{border-top:1px solid var(--line);margin-top:10px;padding-top:12px}
+#detail h3{font-size:20px;margin-top:8px}
+.meta{font-size:14px;color:var(--mute);margin:4px 0}
+.links{list-style:none;padding:0;margin:6px 0 0}
+.links li{margin:0 0 8px;font-size:14px}
+button.jump{font:600 14px Overpass,sans-serif;background:none;border:0;padding:4px 0;color:var(--mag);cursor:pointer;text-align:left;min-height:32px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:22px}
+.stat{background:var(--land);border-radius:6px;padding:12px}
+.stat b{display:block;font-size:clamp(22px,2.6vw,32px);line-height:1.1;color:var(--brown);white-space:nowrap}
 .stat span{font-size:14px;color:var(--mute)}
-nav.scroll{display:flex;gap:16px;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
 @media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--land);z-index:2}}
-.terr{border-top:2px solid var(--brown);padding-top:18px;margin-top:36px}
-.site{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.threads{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
+.thread{border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--land)}
+.thread button{font:600 15px Overpass,sans-serif;background:var(--mag);color:#fff;border:0;border-radius:6px;padding:9px 14px;min-height:44px;cursor:pointer;margin-top:6px}
+.terr{border-top:2px solid var(--brown);padding-top:18px;margin-top:40px}
+.site{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
 .site p{margin:4px 0}
-.resp{color:var(--mute);font-size:15px}
-.src{font-size:14px}.src a{margin-right:10px}
-.bottom{background:var(--sea)}
-.bottom ul{max-width:75ch}
-button.node{cursor:pointer}
-svg text{font-family:Overpass,sans-serif;fill:var(--ink)}
-svg .t{font-weight:800;font-size:14px;fill:var(--brown)}
-svg circle.n{stroke:var(--land);stroke-width:2;cursor:pointer}
+.src{font-size:14px}.src a{margin-right:12px;display:inline-block}
+.conn{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
+th{font-weight:800}
+.verdict{background:var(--sea)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cols div{background:var(--land);border-radius:6px;padding:16px}
+.cols ul{padding-left:18px;margin:0}
+svg text{font-family:Overpass,sans-serif}
+svg .tl{font-weight:800;fill:var(--brown)}
+svg .nl{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:4px;pointer-events:none}
+svg circle.n{stroke:var(--land);stroke-width:1.5;cursor:pointer}
 svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
-svg circle.n.sel{stroke:var(--ink);stroke-width:3}
-@media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.site{grid-template-columns:minmax(0,1fr);gap:4px}.fig{min-height:460px}}
-@media(prefers-reduced-motion:no-preference){svg circle.n{transition:r .2s}}
+@media(max-width:1000px){.mapgrid{grid-template-columns:minmax(0,1fr)}.panel{max-height:none}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fig{min-height:560px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.site{grid-template-columns:minmax(0,1fr);gap:4px}.legend{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){svg path.e{transition:opacity .25s}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="band top"><div class="wrap">
-<h1>Trump's corruption record, mapped and graded by evidence</h1>
-<p class="lede">One criminal conviction, several civil findings of fraud and liability, four dropped criminal cases, and a second-term pattern of profits from crypto, foreign deals and pardons that ethics experts call unprecedented. Each site on the map is graded: a court verdict is not the same as an allegation. Researched December 6, 2026.</p>
+<h1>Trump's corruption record, mapped: the money is documented, the exchange is not proven</h1>
+<p class="lede">The record shows self-enrichment from foreign and corporate interests on a scale with no modern precedent, a long run of official acts ruled unlawful, and power used against critics and for donors. It does not show any court finding that a payment bought an official act, partly because the bodies that would test that are run by Trump's appointees and former lawyers. Every site below is graded by evidence and every route by how strong the link is. Researched through December 6, 2026.</p>
 <div class="mapgrid">
-  <div class="fig" id="fig" aria-label="Network map of the record"><svg id="map" role="img"></svg></div>
+  <div class="fig"><svg id="map" role="img" aria-label="Network map of documented items and their connections"></svg></div>
   <aside class="panel">
     <ul class="legend" id="legend"></ul>
-    <div id="detail"><p class="resp">Select any site on the map to read the finding, the response and the sources. Everything is also listed in full below.</p></div>
+    <div class="ctl" id="etypes"></div>
+    <input type="search" id="q" placeholder="Search: Qatar, Blanche, Nvidia..." aria-label="Search the map">
+    <div id="detail"><p class="mute">Select a site to see its finding, the response, its sources and every connection. The three large rings are hubs where many routes meet.</p></div>
   </aside>
 </div>
 <div class="stats">
-  <div class="stat"><b>34</b><span>felony counts, falsifying business records (NY, 2024); appeal pending</span></div>
-  <div class="stat"><b>~$1.4B</b><span>NPR estimate of family earnings from World Liberty Financial</span></div>
-  <div class="stat"><b>$59.5M</b><span>foreign licensing income in 2025, mostly Gulf (CNBC)</span></div>
-  <div class="stat"><b>17</b><span>inspectors general fired Jan 2025; a judge later ruled it unlawful</span></div>
+  <div class="stat"><b>34</b><span>felony counts, the one conviction (on appeal)</span></div>
+  <div class="stat"><b>$1.2–2.3B</b><span>family crypto income (own disclosure to Reuters)</span></div>
+  <div class="stat"><b>$187M</b><span>to Trump entities from a UAE royal's 49% stake</span></div>
+  <div class="stat"><b>~$420M</b><span>media settlements plus ballroom gifts</span></div>
+  <div class="stat"><b>519</b><span>U.S. citizens held by immigration agents</span></div>
+  <div class="stat"><b>37</b><span>deaths in ICE custody in FY2026, a record</span></div>
 </div>
 </div></header>
 
-<nav class="scroll" id="nav"></nav>
-<main class="band"><div class="wrap" id="gazetteer"></div></main>
+<nav class="scroll" id="nav"><a href="#threads">Threads</a></nav>
 
-<section class="band bottom"><div class="wrap">
-<h2>What the record does and does not prove</h2>
-<ul>
-<li><b>Proven in court:</b> falsifying business records (criminal conviction, under appeal); fraudulent financial statements (civil liability upheld in 2025, though the ~$500M penalty was voided); misuse of a charity; the Trump Organization's own tax-fraud conviction; sexual abuse and defamation liability in the Carroll cases.</li>
-<li><b>Never tested at trial:</b> the classified-documents, January 6 and Georgia cases were all dropped after the 2024 election, so neither guilt nor innocence was established.</li>
-<li><b>Second term:</b> no court has found bribery or an illegal quid pro quo by the president. The pardon power is near-absolute, and the 2024 Supreme Court immunity ruling makes prosecution for official acts very hard. The case here is about conflicts of interest and the documented timing of payments and official acts, which critics call corruption and the White House calls legal business run by his sons.</li>
-<li><b>Caution:</b> some dollar totals come from partisan sources (House Democratic staff) and use different baselines. They are labelled where used.</li>
-</ul>
+<main>
+<section class="band" id="threads"><div class="wrap">
+<h2>Seven threads that tie it together</h2>
+<p>Each thread follows money or official action across several sites. Press a thread to light its route on the map.</p>
+<div class="threads" id="threadlist"></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap" id="gazetteer"></div></section>
+<section class="band" id="links" style="padding-top:0"><div class="wrap">
+<h2>Every connection, labelled</h2>
+<p><b>Money</b>: a documented transfer. <b>Sequence</b>: the official record shows A led to B, but no money moved. <b>Timing</b>: same people or dates, no evidence of exchange. <b>Alleged</b>: someone claims A caused B; not established.</p>
+<table class="stack"><thead><tr><th>From</th><th>To</th><th>Link</th><th>Why they connect</th></tr></thead><tbody id="ltable"></tbody></table>
+</div></section>
+</main>
+
+<section class="band verdict" id="verdict"><div class="wrap">
+<h2>The verdict: an architecture that makes a quid pro quo easy to arrange and hard to prove</h2>
+<div class="cols">
+<div><h3>Proven</h3><ul><li>34-count felony conviction (on appeal); civil fraud liability; sexual abuse and defamation liability; charity misuse.</li><li>$1.2–2.3B in family crypto income, including $187M from a vehicle of the UAE's national security adviser, kept secret for a year.</li><li>Official acts ruled unlawful: IEEPA tariffs, birthright order, Guard federalizations, IG firings, Halligan appointment, law-firm orders, Harvard cuts, shutdown layoffs, impoundments (GAO).</li><li>Repeated false claims on gas, wars, tariffs and economic data.</li></ul></div>
+<div><h3>Documented, never ruled on</h3><ul><li>Chip approvals, a bank charter, a pardon and a dropped SEC case benefiting parties who paid the family.</li><li>About $90M in settlements and $330M in ballroom gifts from companies with business before the government.</li><li>Trump's former lawyers deciding his $230M claim and handling Epstein and Maxwell.</li><li>An Iran war without congressional authorization; boat strikes that killed survivors.</li></ul></div>
+<div><h3>Alleged, not established</h3><ul><li>Every claimed quid pro quo: chips for the stake, pardons for donations, the SEC for token buys.</li><li>Vindictive prosecution of critics (no court has found it; Abrego Garcia's case is the one finding, and he is not a critic).</li><li>No Epstein-related charge or finding against Trump.</li><li>Counterpoints: the pardon power is plenary, the SEC dropped many crypto cases, Gulf pressure pushed toward restraint, Bolton pleaded guilty, and the Supreme Court sided with the administration on TPS, profiling stops and third-country removals.</li></ul></div>
+</div>
+<p style="margin-top:18px;max-width:90ch">What comes next: a Democratic House with subpoena power from January 2027, the October 2026 emoluments suit, the Fourth Circuit's Comey–James ruling, the New York appeals, and Trump's decision on Epstein Transparency Act II. The documents that would settle the question (the withheld Qatar jet memo, Commerce's chip-approval records) are not yet public. Several 2026 items rest on summaries of mainstream reporting; conflicting figures are noted in the items.</p>
 </div></section>
 
 <script>
 {
-const G=[
- {k:'g1',name:'Criminal conviction'},
- {k:'g2',name:'Found liable or unlawful by a court'},
- {k:'g3',name:'Charged, then dropped (never tried)'},
- {k:'g4',name:'Documented conflict of interest (legality disputed)'},
- {k:'g5',name:'Allegation or open investigation'}];
-const T=[
- {id:'courts',name:'Courts and crimes',sites:[
-  {t:'Hush-money felony conviction',g:'g1',d:'May 2024',x:'A Manhattan jury convicted Trump on 34 felony counts of falsifying business records to hide a $130,000 payment to Stormy Daniels before the 2016 election. He received an unconditional discharge in January 2025. The Appellate Division heard his appeal on November 5, 2026; no ruling yet.',r:'Trump calls it a politically motivated prosecution and argues trial errors and presidential immunity.',s:[['CBS News','https://www.cbsnews.com/news/trump-appeal-conviction-new-york-hush-money-case'],['AJC, Nov 2026','https://www.ajc.com/news/2026/11/court-weighs-trumps-appeal-in-the-stormy-daniels-hush-money-case/']]},
-  {t:'Trump Organization tax fraud',g:'g1',d:'Dec 2022',x:'Two Trump Organization companies were convicted on 17 counts of tax fraud and fined $1.6 million for a scheme paying executives untaxed perks. CFO Allen Weisselberg pleaded guilty. Trump himself was not charged.',r:'The company said it was targeted for political reasons.',s:[]},
-  {t:'NY civil fraud case',g:'g2',d:'2024, appeal 2025',x:'A judge found Trump, his adult sons and the company liable for years of inflating asset values to get better loan and insurance terms. In 2025 the Appellate Division threw out the nearly $500M penalty as excessive but left the fraud liability standing; further appeals continue.',r:'Trump says no lender lost money and the valuations were opinions.',s:[['ABC News','https://abcnews.go.com/US/wireStory/donald-trumps-lawyers-urge-new-york-appeals-court-112182873'],['PBS','https://www.pbs.org/newshour/politics/donald-trump-appeals-454-million-civil-fraud-judgment-pushing-legal-fight-into-presidential-campaign']]},
-  {t:'Trump Foundation misuse',g:'g2',d:'2019',x:'A New York judge ordered Trump to pay $2 million after finding he misused his charity, finding he breached his duties, including letting his 2016 campaign direct a charity fundraiser; the foundation was dissolved.',r:'Trump said the case was a partisan attack by the NY attorney general.',s:[]},
-  {t:'E. Jean Carroll verdicts',g:'g2',d:'2023–2025',x:'Juries found Trump liable for sexual abuse and defamation ($5M) and further defamation ($83.3M). Both were upheld on appeal; the $83.3M award was upheld in September 2025 and Trump asked the Supreme Court to review.',r:'Trump denies the allegations and calls the verdicts biased.',s:[]},
-  {t:'Classified documents case',g:'g3',d:'2023–2024',x:'Charged with 40 counts over keeping classified documents at Mar-a-Lago and obstructing their return. Judge Cannon dismissed it in July 2024; the special counsel dropped the appeal after the election.',r:'Trump says he had the right to keep the papers.',s:[]},
-  {t:'January 6 federal case',g:'g3',d:'2023–2024',x:'Charged with conspiring to overturn the 2020 election. Narrowed by the Supreme Court immunity ruling, then dismissed at the special counsel\'s request after the 2024 election under DOJ policy against prosecuting a sitting president.',r:'Trump says he was protecting election integrity.',s:[]},
-  {t:'Georgia election case',g:'g3',d:'Nov 2025',x:'The racketeering case was dismissed in November 2025 after DA Fani Willis was disqualified and her replacement, Peter Skandalakis, declined to pursue it.',r:'Trump called it a witch hunt from the start.',s:[['NPR','https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed'],['AJC','https://www.ajc.com/politics/2025/11/georgia-dismisses-trump-election-case-ending-his-last-criminal-prosecution/']]},
-  {t:'Trump University',g:'g5',d:'2016',x:'Trump paid $25 million to settle fraud suits by former students, without admitting wrongdoing.',r:'Trump said he settled to focus on the presidency.',s:[]}]},
- {id:'crypto',name:'Crypto',sites:[
-  {t:'World Liberty Financial',g:'g4',d:'2024–2026',x:'The family\'s crypto venture has earned an estimated $1.4 billion (NPR). Trump confirmed on 60 Minutes he is a co-owner, while the company calls him "co-founder emeritus." In 2026 the OCC, a federal regulator under Trump, gave it a preliminary bank charter.',r:'The company and White House say there are no conflicts of interest.',s:[['NPR, Nov 2026','https://www.npr.org/2026/11/10/nx-s1-5983730/trumps-crypto-profits-raise-alarms-for-transparency-advocates'],['Mother Jones','https://www.motherjones.com/politics/2026/10/trump-world-liberty-financial-bank/']]},
-  {t:'UAE spy chief\'s 49% stake',g:'g5',d:'Jan 2025',x:'The Wall Street Journal reported that a firm controlled by UAE national security adviser Tahnoon bin Zayed bought 49% of World Liberty for $500 million days before the inauguration. Rep. Ro Khanna opened an investigation.',r:'The administration denies any quid pro quo.',s:[['Wikipedia summary','https://en.wikipedia.org/wiki/World_Liberty_Financial']]},
-  {t:'Binance, MGX and the CZ pardon',g:'g4',d:'2025',x:'Abu Dhabi fund MGX paid $2 billion into Binance using World Liberty\'s USD1 stablecoin, a deal that profits the Trump venture. Binance reportedly helped build USD1. In October 2025 Trump pardoned Binance founder Changpeng Zhao, who had pleaded guilty to money-laundering-control failures.',r:'World Liberty says it "had no role in the clemency process." No causal link has been proven.',s:[['PBS','https://www.pbs.org/newshour/politics/trump-pardons-binance-founder-changpeng-zhao'],['Al Jazeera','https://aljazeera.com/news/2025/10/24/is-trumps-pardon-of-binance-boss-changpeng-zhao-a-conflict-of-interest']]},
-  {t:'$TRUMP memecoin dinner',g:'g4',d:'May 2025',x:'The top holders of the president\'s memecoin were offered a private dinner with him, effectively selling access, with many buyers anonymous or foreign.',r:'The White House said Trump attended in his personal time.',s:[['Gizmodo','https://gizmodo.com/trump-coins-hit-all-time-lows-as-elizabeth-warren-targets-trump-familys-crypto-empire-2000837918']]}]},
- {id:'foreign',name:'Foreign money',sites:[
-  {t:'Qatar\'s $400M jet',g:'g4',d:'May 2025',x:'The administration accepted a luxury 747 from Qatar\'s royal family for use as Air Force One, to go to Trump\'s library afterwards. Many legal experts say it breaches the Constitution\'s foreign emoluments clause without congressional consent.',r:'The administration says it is a gift to the U.S. government, not to Trump.',s:[['Axios','https://www.axios.com/2025/05/15/trump-qatar-jet-foreign-emoluments-clause'],['PolitiFact','https://politifact.com/article/2025/may/13/Trump-Qatar-plane-unconstitutional-gift/']]},
-  {t:'Gulf licensing deals',g:'g4',d:'2025',x:'Foreign licensing income reached $59.5M in 2025: about $22M from UAE projects, $9M Saudi, $5M Qatar, including a resort built with state-owned Qatari Diar.',r:'The White House says his sons run the business, so there is no conflict.',s:[['CNBC','https://www.cnbc.com/2026/08/10/trump-foreign-real-estate-licensing-income-gulf-deals.html']]},
-  {t:'Vietnam golf project and tariffs',g:'g5',d:'2025',x:'The family broke ground on a $1.5B Vietnam resort with a $5M license fee. Weeks later a trade deal set Vietnam\'s tariff at 20%, under half the threatened rate. Critics see leverage; the link is their interpretation.',r:'The administration says trade terms are set on national interest.',s:[['Groundwork Collaborative','https://groundworkcollaborative.org/work/rigged']]},
-  {t:'$2.25B total estimate',g:'g5',d:'Jan 2026',x:'House Democratic oversight staff estimate the family profited about $2.25 billion from foreign payments and others. Forbes estimated his fortune grew from $2.3B to $5.1B in a year. Partisan estimate, different baselines.',r:'The White House rejects the figures.',s:[['Yahoo/Forbes','https://www.yahoo.com/news/karoline-leavitt-snaps-asked-trump-182544154.html']]}]},
- {id:'pardons',name:'Pardons',sites:[
-  {t:'Donor and ally pardons',g:'g4',d:'2025–2026',x:'More than 1,840 clemency grants in his first year back (Al Jazeera). Ten lobbyists registered to lobby on pardons. Reports document a fraudster pardoned three days after a campaign donation.',r:'The pardon power is constitutional and unreviewable; the White House says cases were unjust prosecutions.',s:[['Al Jazeera','https://aljazeera.com/news/longform/2026/2/15/a-pardon-for-a-price-how-donald-trump-has-reimagined-presidential-clemency'],['Campaign Legal Center','https://campaignlegal.org/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses']]},
-  {t:'Restitution wiped out',g:'g5',d:'2025',x:'Nikola founder Trevor Milton, a major Trump donor, was pardoned, erasing $661M in court-ordered restitution. House Judiciary Democrats estimate pardons erased about $1.7B in restitution overall (partisan figure).',r:'Supporters say the prosecutions were overreach.',s:[['House Judiciary Dems report','https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-hjc-dems-staff-report-pardons-inc.pdf']]}]},
- {id:'oversight',name:'Dismantling oversight',sites:[
-  {t:'Inspectors general fired',g:'g2',d:'Jan 2025',x:'About 17 inspectors general were fired overnight without the 30-day notice the law requires. Judge Ana Reyes ruled it unlawful in September 2025 but did not reinstate them. Their council (CIGIE) was later defunded.',r:'Trump says presidents may choose their own officials.',s:[['PBS','https://www.pbs.org/newshour/politics/trump-fires-more-than-a-dozen-independent-inspectors-general-at-government-agencies'],['Public Citizen','https://www.citizen.org/article/undoing-accountability/']]},
-  {t:'Eric Adams case dropped',g:'g2',d:'2025',x:'DOJ ordered the corruption case against NYC Mayor Eric Adams dropped without judging its merits; several prosecutors resigned rather than comply. Judge Dale Ho dismissed it with prejudice, writing that the arrangement raised the appearance of a quid pro quo on immigration cooperation.',r:'DOJ said the case hampered immigration enforcement and the mayor\'s work.',s:[['Axios','https://www.axios.com/2025/04/02/eric-adams-case-dismissed-judge'],['PBS','https://www.pbs.org/newshour/politics/justice-department-orders-prosecutors-to-drop-corruption-charges-against-new-york-mayor-eric-adams']]},
-  {t:'Anti-bribery enforcement paused',g:'g4',d:'Feb 2025',x:'An executive order paused enforcement of the Foreign Corrupt Practices Act, and DOJ\'s Public Integrity Section was cut back, with its leaders resigning.',r:'The administration said the law hurt U.S. competitiveness.',s:[['Yahoo analysis','https://www.yahoo.com/news/analysis-trumps-justice-department-hits-110117836.html']]},
-  {t:'$230M claim against his own DOJ',g:'g5',d:'Oct 2025',x:'Trump filed claims seeking about $230 million from the Justice Department over past investigations of him, to be decided by officials he appointed, including his former lawyers.',r:'Trump said he would give the money to charity.',s:[['Axios','https://www.axios.com/2025/10/21/trump-justice-department-payment-investigations'],['NBC','https://www.nbcnews.com/politics/donald-trump/trump-money-damages-doj-rcna239020']]}]},
- {id:'media',name:'Media settlements',sites:[
-  {t:'Paramount $16M and the merger',g:'g4',d:'July 2025',x:'Paramount paid $16M, mainly to Trump\'s future library, to settle a suit over a 60 Minutes edit widely seen as weak, while it needed FCC approval for its Skydance merger, which came weeks later.',r:'Paramount says the two were unrelated.',s:[['Axios','https://www.axios.com/2025/07/02/trump-paramount-cbs-harris-interview-lawsuit-settlement']]},
-  {t:'ABC $15M and Meta $25M',g:'g4',d:'2024–2025',x:'ABC agreed to pay $15M to his library foundation and Meta $25M to settle suits, as companies sought good relations with the incoming administration.',r:'Both said they settled to end costly litigation.',s:[['Bloomberg Law','https://news.bloomberglaw.com/ip-law/paramount-settles-trumps-60-minutes-suit-for-16-million-1']]}]}
+const G={g1:'Criminal conviction',g2:'Court or GAO ruled against him or found the act unlawful',g3:'Charged, then dropped',g4:'Documented conflict, legality disputed',g5:'Allegation or under investigation',g6:'Rated false by fact-checkers',dt:'Documented data or harm',wn:'Administration won in court',nf:'No charge or finding'};
+const ET={m:['Money','var(--mag)',''],s:['Sequence','var(--brown)',''],t:['Timing','var(--ink)','6 4'],a:['Alleged','var(--g5)','2 4']};
+const T=[['courts','Courts and crimes'],['crypto','Crypto and Gulf money'],['corp','Companies and the ballroom'],['justice','Justice, pardons, retribution'],['war','War and the Constitution'],['ice','ICE, immigration, rights'],['claims','False claims and Epstein']];
+const S=(n,u)=>[n,u];
+// [id, territory, title, grade, date, facts, response, sources, hub?]
+const N=[
+['hush','courts','Hush-money felony conviction','g1','May 2024',`34 counts of falsifying business records; unconditional discharge Jan 2025. Appeal argued Nov 5, 2026; a Nov 2026 Second Circuit ruling reopened a route to federal court.`,`Trump says prosecutors misused the law and immunized evidence was admitted.`,[S('ABC','https://abcnews.com/US/judges-hear-trumps-appeal-2024-criminal-hush-money/story?id=137859786'),S('AP/US News','https://www.usnews.com/news/best-states/new-york/articles/2026-11-23/federal-appeals-court-gives-president-donald-trump-a-path-to-erasing-hush-money-conviction')]],
+['taxfraud','courts','Trump Organization tax fraud','g1','2022',`Two Trump entities convicted on 17 counts, about $1.6M fine; CFO Weisselberg pleaded guilty. Trump was not charged.`,`None retrieved.`,[S('Wikipedia','https://en.wikipedia.org/wiki/The_Trump_Organization#Legal_issues')]],
+['civfraud','courts','New York civil fraud','g2','2024–2026',`Trump, his sons and company liable for inflating asset values. The ~$500M penalty was voided Aug 2025 but liability upheld; both sides now before the Court of Appeals.`,`Trump filed a 119-page brief seeking dismissal of what remains.`,[S("Crain's",'https://www.crainsnewyork.com/politics-policy/cny-trump-appeals-civil-fraud-ruling-20260409/')]],
+['carroll','courts','E. Jean Carroll verdicts','g2','2023–2026',`$5M (sexual abuse, defamation; Supreme Court declined review ~June 2026) and $83.3M (petitions by Trump and DOJ pending).`,`Trump and DOJ argue immunity and Westfall Act substitution.`,[S('CNBC','https://www.cnbc.com/2026/07/28/trump-asks-supreme-court-to-toss-83point3m-defamation-award-to-e-jean-carroll.html')]],
+['foundation','courts','Trump Foundation misuse','g2','2019',`Ordered to pay $2M for misusing charity funds, including for the 2016 campaign; foundation dissolved.`,`None retrieved.`,[S('Wikipedia','https://en.wikipedia.org/wiki/Donald_J._Trump_Foundation')]],
+['tu','courts','Trump University settlement','g4','2016',`$25M settlement of fraud suits, no admission of liability.`,`No admission.`,[S('Wikipedia','https://en.wikipedia.org/wiki/Trump_University')]],
+['docs','courts','Classified documents case','g3','2023–2024',`40 counts dismissed by Judge Cannon (July 2024) on the special counsel's appointment; appeal dropped after the election.`,`Trump says he could keep the papers.`,[S('Wikipedia','https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(classified_documents_case)')]],
+['j6','courts','January 6 federal case','g3','2023–2024',`Dismissed Nov 2024 under DOJ's sitting-president policy. Special Counsel Smith reported the evidence would have sufficed to convict.`,`Trump calls it election interference.`,[S('Wikipedia','https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(2020_election_obstruction_case)')]],
+['georgia','courts','Georgia election racketeering case','g3','Nov 2025',`Dismissed Nov 26, 2025 after DA Willis was disqualified. Co-defendants Chesebro, Powell and Ellis had pleaded guilty.`,`Trump called it a witch hunt.`,[S('NPR','https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed')]],
+
+['tahnoon','crypto','Hub: Sheikh Tahnoon bin Zayed','g4','2025–2026',`The UAE's national security adviser. He backs Aryam (49% of World Liberty), chairs G42 (chip approvals) and MGX ($2B paid in the family stablecoin). One foreign official sits on every side of the UAE thread.`,`World Liberty says the deal is unrelated to chips and Trump was not involved.`,[S('The Block','https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931')],1],
+['wlf','crypto','World Liberty Financial: secret UAE stake','g4','Jan 16, 2025',`Aryam Investment 1 bought 49% for $500M four days before the inauguration; $187M of the first $250M went to Trump-family entities and $31M+ to entities of envoy Steve Witkoff's family. Two G42 executives took board seats. Undisclosed until the WSJ reported it in Feb 2026. Forbes called it a "sweetheart deal".`,`Asked if foreign investors were buying influence, Trump said "I don't know." WLF denies any link to policy.`,[S('The Block','https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931'),S('Forbes','https://www.forbes.com/sites/kylemullins/2026/02/02/why-the-trump-uae-crypto-deal-made-no-financial-sense-for-the-emiratis/'),S('IBTimes','https://www.ibtimes.co.uk/trump-foreign-investors-influence-crypto-company-1830957')]],
+['chips','crypto','UAE / G42 AI-chip approvals','g4','2025–2026',`May 2025 US–UAE AI framework (about a fifth for G42); Nov 2025 approval for 35,000 Blackwell-equivalent chips; July 10, 2026 license-free access for G42 and Core42 for 270 days.`,`The rule cites strategy, not WLF. Sen. Warren calls it a "corrupt deal".`,[S('Al-Monitor/Reuters','https://www.al-monitor.com/originals/2026/07/us-makes-it-easier-export-nvidia-ai-chips-and-military-equipment-uae'),S('Analytics Insight','https://www.analyticsinsight.net/news/elizabeth-warren-calls-uae-chip-export-rule-corrupt-over-crypto-ties')]],
+['mgx','crypto','MGX pays $2B into Binance in USD1','g4','2025',`A Tahnoon-chaired fund settled its Binance investment in World Liberty's USD1 stablecoin, enlarging its float and reserve income.`,`Binance: MGX chose USD1 independently; Zhao: "simply a payment rail".`,[S('Yahoo/Decrypt','https://finance.yahoo.com/news/binance-ceo-denies-promoting-trump-134005440.html')]],
+['occ','crypto','Federal bank charter for World Liberty','g4','Aug 14, 2026',`The OCC granted preliminary conditional approval for a national trust charter to the firm co-owned by the president's family and a foreign official.`,`OCC: reviewed under established procedures; conflict objections are not grounds to deny.`,[S('American Banker','https://www.americanbanker.com/news/trump-linked-crypto-firm-gets-occ-nod-for-trust-bank-charter')]],
+['earnings','crypto','Crypto income: $1.2–2.3 billion','g4','2025–2026',`Trump's own disclosure: at least $1.2–1.4B in 2025 crypto income. Reuters: about $2.3B to the family, with outside investors losing about $2.25B. Partisan House Democrats: at least $436M from foreign interests.`,`Trump Org: a "sign of strength"; White House warns of "sham investigations".`,[S('Bloomberg Law','https://news.bloomberglaw.com/crypto/trumps-1-4-billion-haul-makes-him-biggest-us-crypto-moneymaker'),S('CryptoSlate/Reuters','https://cryptoslate.com/trump-familys-2-3b-crypto-windfall-matched-by-2-25b-in-investor-losses-reuters-finds/')]],
+['memecoin','crypto','$TRUMP memecoin dinner','g4','May 22, 2025',`The top 220 holders dined with Trump; Bloomberg found 19 of the top 25 wallets almost certainly foreign. The memecoin business earned $636M in 2025 while the coin fell about 97%.`,`No specific response retrieved.`,[S('Bloomberg','https://www.bloomberg.com/graphics/2025-trump-memecoin-foreign-crypto-traders')]],
+['sun','crypto','Justin Sun: $75M in, SEC case out','g4','2025–2026',`Sun bought $75M of WLF tokens; the SEC paused his fraud case in Feb 2025 and dismissed it with prejudice on Mar 5, 2026 for a $10M penalty. The SEC also dropped many unrelated crypto cases.`,`SEC: no comment; House Democrats allege "pay-to-play".`,[S('Bloomberg','https://www.bloomberg.com/news/articles/2026-03-05/sec-ends-case-against-crypto-billionaire-justin-sun')]],
+['licensing','crypto','Gulf licensing and the Qatar golf project','g4','2025–2026',`Foreign licensing income $59.5M in 2025, up 71%, over 60% from the Gulf (Dar Global $25.8M, Damac $11.3M). A ~$700M Trump golf project on land in state-owned Qatari Diar's development launched Nov 2026.`,`Trump Org: no deals with foreign governments; critics point to state-linked firms.`,[S('CNBC','https://www.cnbc.com/2026/08/10/trump-foreign-real-estate-licensing-income-gulf-deals.html'),S('Newsweek','https://www.newsweek.com/new-trump-golf-course-55-billion-beachside-project-announced-qatar-2066482')]],
+['jet','crypto','Qatar’s $400M jet','g4','May 2025',`A Boeing 747-8 from Qatar accepted in May 2025, destined for Trump's library. On Nov 6, 2026 DOJ withheld the memo that cleared it, citing privilege. Many experts see an Emoluments Clause problem.`,`White House: withholding is standard; DOJ cites privilege.`,[S('Freedom of the Press','https://freedom.press/the-classifieds/doj-refuses-to-release-qatari-jet-memo/'),S('Axios','https://www.axios.com/2025/05/15/trump-qatar-jet-foreign-emoluments-clause')]],
+['kushner','crypto','Kushner’s Affinity and the Iran envoy role','g4','2026',`Affinity holds $2B from Saudi Arabia's PIF and $1.5B+ from UAE and Qatar-linked investors; Kushner attended fund meetings while serving as Iran-war envoy, prompting a Wyden/Garcia probe.`,`Kushner sued Simon & Schuster (Dec 3, 2026) over a book alleging a "slush fund", calling it fiction.`,[S('Axios','https://www.axios.com/2026/03/16/jared-kushner-affinity-partners'),S('Al Jazeera','https://aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund')]],
+['emol','crypto','Emoluments lawsuit over UAE payments','g5','Oct 22, 2026',`A federal suit in Washington targets the UAE/WLF payments. No court has yet ruled that Trump violated either Emoluments Clause.`,`None retrieved.`,[S('Complaint','https://fm.cnbc.com/applications/cnbc.com/resources/editorialfiles/2026/10/22/Emoluments_Lawsuit_102226.pdf')]],
+
+['ballroom','corp','Hub: the White House ballroom','g4','2025–2026',`About $330M in gifts (Washington Post): $25M each from Apple, Nvidia and the Adelson foundation; $10M each from Lockheed, Microsoft and Palantir; $22M from Google via the YouTube settlement; $5M each from Meta and Amazon. Donors include firms with contracts or regulatory matters, and a pardon recipient's family. No statutory disclosure.`,`White House: "a wide array of great American companies and generous individuals"; no comment on individual gifts.`,[S('Washington Post','https://www.washingtonpost.com/investigations/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/'),S('NPR','https://www.npr.org/2026/10/16/nx-s1-6003821/investigation-details-who-donated-to-the-white-house-ballroom-project')],1],
+['settle','corp','Media settlements: about $90M','g4','2024–2025',`ABC $15M (+$1M fees), Meta $25M, X ~$10M, Paramount $16M, YouTube $24.5M. $56.5M went to the library foundation; $22M of YouTube's money went to the ballroom by court filing.`,`No admissions; companies deny links to regulatory matters.`,[S('Washington Post','https://www.washingtonpost.com/politics/2026/03/11/congressional-democrats-trump-library/'),S('PBS/AP','https://www.pbs.org/newshour/nation/youtube-to-pay-24-5-million-to-settle-lawsuit-over-trumps-account-suspension-after-jan-6-attack')]],
+['library','corp','Library fund accounting','g5','2026',`Democrats say up to $21.5M is "missing or spent without explanation"; a Dec 2026 filing lists Trump himself as a $53M donor (pass-through unclear).`,`None retrieved.`,[S('CBS','https://www.cbsnews.com/news/trump-library-democratic-congress/')]],
+['paramount','corp','Paramount settlement, then FCC merger approval','g4','July 2025',`Paramount paid $16M while its Skydance merger awaited the FCC; approval came weeks later, 2–1, with a CBS News ombudsman condition. Bari Weiss became CBS News chief.`,`Companies deny a link; FCC chair Carr praised the new CBS.`,[S('Washingtonian','https://washingtonian.com/2026/07/30/how-brendan-carr-became-magas-media-watchdog/'),S('Axios','https://www.axios.com/2025/07/02/trump-paramount-cbs-harris-interview-lawsuit-settlement')]],
+['kimmel','corp','FCC pressure and the Kimmel suspension','g5','Sept 2025',`Jimmy Kimmel's show was suspended after FCC chair Carr's threats, then restored.`,`Carr: no regrets.`,[S('Washingtonian','https://washingtonian.com/2026/07/30/how-brendan-carr-became-magas-media-watchdog/')]],
+['nvidia','corp','Nvidia: Trump set the export cut personally','g4','2025–2026',`China export licenses conditioned on paying the government 15% of revenue, later 25%. Jensen Huang testified: "President Trump started at 50 percent… when he decided 25 percent, I accepted." About 879,000 chips approved for China. Lawfare calls it an unconstitutional export tax; no court has ruled.`,`Nvidia and AMD say they follow export law.`,[S('CNBC','https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html'),S('Lawfare','https://www.lawfaremedia.org/article/trump-s-illegal-ai-chip-export-controls--and-who-can-challenge-them')]],
+['apple','corp','Apple: gifts alongside exemptions','g4','2025',`$1M to the inauguration; electronics tariff exemption after Tim Cook lobbied (Apr 2025); a gold-based plaque and $600B pledge, then a chip-tariff exemption (Aug 2025); $25M to the ballroom.`,`White House denies specific favors.`,[S('MacRumors','https://www.macrumors.com/2025/04/17/tim-cook-trump-apple-tariff-exemption/')]],
+['stakes','corp','Government stakes in private companies','g4','2025–2026',`Intel ~9.9%, MP Materials ~15%, Lithium Americas 5%, Trilogy Metals ~10%, US Steel golden share. The government sets rules for firms it now owns.`,`Framed as industrial policy.`,[S('CBS','https://www.cbsnews.com/news/trump-administration-stakes-companies-nvidia-investment/')]],
+['tariffs','corp','IEEPA tariffs struck down','g2','Feb 20, 2026',`The Supreme Court ruled 6–3 that IEEPA authorizes no tariffs. About $130.9B in refunds certified by Nov 24, 2026. Exemptions granted under that authority fell with it.`,`Replaced with Section 122, 301 and 232 tariffs.`,[S('SCOTUSblog','https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs/'),S('Stinson','https://www.stinson.com/newsroom-publications-supreme-court-invalidates-ieepa-tariffs-recent-developments-accelerate-refund-process')]],
+['lawfirms','corp','Law-firm executive orders','g2','2025–2026',`All four firms that sued won rulings that the orders are unconstitutional; the D.C. Circuit appeal is pending. Nine firms that settled pledged about $940M in pro bono work.`,`DOJ appealing.`,[S('Minnesota Lawyer','https://minnlawyer.com/2026/05/14/d-c-circuit-questions-trumps-executive-orders-punishing-major-law-firms/')]],
+['univ','corp','Universities: Harvard wins, others pay','g2','2025–2026',`Harvard won its funding case (Sept 2025; appeal pending). Columbia paid $221M, Cornell $30M plus $30M, Brown $50M to restore funding.`,`Government appealed Harvard.`,[S('Harvard Crimson','https://www.thecrimson.com/article/2026/10/6/harvard-funding-first-circuit-appeal/'),S('PBS/AP','https://www.pbs.org/newshour/politics/columbia-university-makes-deal-with-trump-administration-agrees-to-pay-more-than-220-million-to-restore-federal-')]],
+
+['blanche','justice','Hub: Trump’s former lawyers run DOJ','g4','2025–2026',`Todd Blanche, Trump's criminal defense lawyer, became Deputy and then acting Attorney General. He and other former Trump lawyers decide Trump's $230M claim, the Carroll petition and the Epstein releases, and Blanche interviewed Maxwell.`,`Blanche denies redacting Trump's name from Epstein files.`,[S('NPR','https://www.npr.org/2026/02/18/nx-s1-5702503/trump-government-lawsuits-pay-himself-billions'),S('ABC','https://abcnews.com/Politics/top-doj-official-denies-effort-redact-mentions-president/story?id=128574448')],1],
+['j6pardons','justice','January 6 and fake-elector pardons','g4','2025',`About 1,500 Jan 6 grants on day one; Nov 2025 pardons of Giuliani, Meadows, Eastman and about 77 people tied to the fake electors.`,`White House frames them as correcting a "weaponized" DOJ.`,[S('Wikipedia','https://en.wikipedia.org/wiki/Pardon_of_January_6_United_States_Capitol_attack_defendants')]],
+['donorpardons','justice','Donor-linked pardons','g4','2025–2026',`Julio Herrera Velutini pardoned Jan 2026 while charged with bribery; his daughter had given $3.5M to a Trump super PAC and $2.5M to the ballroom. Also Milton, Walczak, Kidan. Quid pro quo is alleged, not proven.`,`White House cites legal review.`,[S('Campaign Legal Center','https://campaignlegal.org/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses'),S('Forbes','https://www.forbes.com/sites/alisondurkee/2026/05/07/democrats-investigate-whether-trumps-pardons-were-pay-to-play-here-are-the-big-time-donors-and-business-allies-hes-sprung-free/')]],
+['czpardon','justice','Binance founder Changpeng Zhao pardoned','g4','Oct 2025',`Pardoned months after Binance-linked activity boosted World Liberty. Zhao had pleaded guilty to anti-money-laundering failures.`,`Trump: "I don't know who he is." WLF: no role in clemency.`,[S('PBS','https://www.pbs.org/newshour/politics/trump-pardons-binance-founder-changpeng-zhao'),S('FactCheck.org','https://www.factcheck.org/2025/11/addressing-trumps-claims-about-the-pardon-of-binance-founder/')]],
+['pardonstats','justice','How clemency is granted','g4','2025–2026',`Reuters: 96% of grants did not meet DOJ guidelines; 290 advocates behind 197 grants. CBS: about 70% bypassed the Pardon Attorney. 63 more grants on Dec 3, 2026.`,`None retrieved.`,[S('Campaign Legal Center','https://campaignlegal.org/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses')]],
+['restitution','justice','$1.7B in restitution erased (partisan estimate)','g5','Aug 2026',`House Judiciary Democrats' "Pardons, Inc." report: about $1.7B in restitution, fines and forfeitures wiped out, including Trevor Milton's $661M.`,`None retrieved.`,[S('Report PDF','https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-hjc-dems-staff-report-pardons-inc.pdf')]],
+['adams','justice','Eric Adams corruption case dropped','g3','2025',`DOJ dropped the case without judging its merits; SDNY's acting U.S. attorney resigned. Judge Ho dismissed it with prejudice, writing the deal "smacks of a bargain" of dismissal for immigration cooperation.`,`DOJ cited immigration cooperation and the mayoral race.`,[S('Axios','https://www.axios.com/2025/04/02/eric-adams-case-dismissed-judge')]],
+['comeyjames','justice','Comey and Letitia James indictments','g2','Nov 2025',`After Trump publicly demanded prosecutions, his hand-picked U.S. attorney indicted both; a judge dismissed the cases because her appointment was unlawful. Two grand juries refused to re-indict James. Fourth Circuit pending.`,`DOJ appealed.`,[S('CNN','https://www.cnn.com/2025/11/24/politics/james-comey-letitia-james-indictments-dismissed'),S('CBS','https://www.cbsnews.com/news/justice-department-appealing-james-comey-letitia-james-dismissals/')]],
+['comey8647','justice','Comey re-indicted over "86 47" post','g5','Apr 2026',`Two felony threat counts in North Carolina over a seashell photo; vindictive-prosecution and surveillance motions pending.`,`DOJ pursuing.`,[S('CBS','https://www.cbsnews.com/news/comey-appears-court-after-his-indictment-for-allegedly-threatening-trump/')]],
+['pulte','justice','One official’s referrals: James, Schiff, Cook','g5','2025–2026',`FHFA director Bill Pulte generated mortgage-fraud referrals against James, Sen. Schiff and Fed Governor Cook. The Schiff probe stalled for lack of evidence; DOJ is reviewing Pulte's and Ed Martin's conduct.`,`None retrieved.`,[S('CNN','https://www.cnn.com/2025/11/20/politics/justice-department-adam-schiff-ed-martin-bill-pulte-christine-bish')]],
+['cook','justice','Firing of Fed Governor Lisa Cook blocked','g2','June 29, 2026',`The Supreme Court let Cook stay 5–4 while she sues. The same day it allowed the FTC's Slaughter to be fired.`,`Administration cited mortgage-fraud allegations; Cook denies them.`,[S('SCOTUSblog','https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/')]],
+['bolton','justice','John Bolton conviction (counterexample)','g1','Dec 4, 2026',`Bolton pleaded guilty to mishandling classified information and was sentenced to six months. The probe began under Biden: not every case against a critic is baseless.`,`Trump celebrated on Truth Social.`,[S('Axios','https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information')]],
+['ftca','justice','Trump’s $230M claim against his own DOJ','g4','2024–2026',`Claims over the Russia probe and Mar-a-Lago search, to be decided by his former defense lawyers and paid from the Judgment Fund. No settlement confirmed.`,`Trump: "I'm the one who has to settle it."`,[S('NPR','https://www.npr.org/2026/02/18/nx-s1-5702503/trump-government-lawsuits-pay-himself-billions'),S('Axios','https://www.axios.com/2025/10/21/trump-justice-department-payment-investigations')]],
+['carrolldoj','justice','DOJ asks Supreme Court to cancel Carroll verdict','g4','July 2026',`Government lawyers filed their own petition to erase a private judgment against Trump.`,`DOJ: Westfall Act substitution.`,[S('CNBC','https://www.cnbc.com/2026/07/28/trump-asks-supreme-court-to-toss-83point3m-defamation-award-to-e-jean-carroll.html')]],
+['igs','justice','Inspectors general fired','g2','Jan 2025',`About 17 watchdogs fired without required notice; Judge Reyes ruled it unlawful (Sept 2025) but did not reinstate them. OMB withheld the IG council's funds for about six weeks; a House GOP bill would abolish it.`,`OMB cited "partisan" IG conduct.`,[S('Federal News Network','https://federalnewsnetwork.com/agency-oversight/2025/09/trump-unlawfully-fired-17-agency-igs-judge-finds-but-wont-reinstate-them/'),S('GovExec','https://www.govexec.com/oversight/2025/11/trump-administration-resumes-funding-inspectors-general-hub-after-previously-blocking-it/409615/')]],
+
+['iran','war','Iran war without congressional authorization','g4','Feb 28, 2026–',`"Operation Epic Fury" began with no declaration or authorization; $48.3B cost and at least 23 U.S. troops killed; over 3,000 killed in Iran. At the 60-day mark Trump told Congress hostilities had "terminated"; fighting resumed. One war-powers resolution passed both chambers (June 2026); the White House said it had "no significance".`,`Trump says no authorization is needed.`,[S('CNBC','https://www.cnbc.com/2026/05/01/trump-rejects-iran-peace-deal.html'),S('NBC','https://www.nbcnews.com/politics/congress/senate-rebukes-trump-approving-house-passed-iran-war-powers-resolution-rcna351445')]],
+['boats','war','Boat strikes and the killing of survivors','g5','Sept 2025–',`At least 73 strikes, 246–249 killed. On Sept 2, 2025 a follow-up strike killed two survivors clinging to wreckage. Experts told AP that killing shipwrecked survivors is a crime even under the administration's theory. Congressional inquiries opened.`,`Administration: lawful strikes in an armed conflict; Hegseth denies a "kill everybody" order.`,[S('PBS/AP','https://www.pbs.org/newshour/politics/what-the-law-says-about-killing-survivors-of-a-boat-strike-according-to-experts'),S('CNN','https://www.cnn.com/2025/11/28/politics/us-military-second-strike-caribbean')]],
+['venezuela','war','Venezuela strike and Maduro capture','g4','Jan 3, 2026',`U.S. forces struck Venezuela and captured Maduro without Congress or UN authorization; a 50-million-barrel oil deal followed within weeks.`,`Bondi: a law-enforcement action executing an indictment.`,[S('CRS','https://www.congress.gov/crs-product/IN12618'),S('FactCheck.org','https://www.factcheck.org/2026/01/exploring-the-legality-questions-about-venezuela-military-strike/')]],
+['yemen','war','Yemen strikes','dt','Mar–May 2025',`Over 1,000 targets and over $1B; the Pentagon acknowledged 153 civilian deaths.`,`Pentagon disclosure to Congress.`,[S('NBC','https://www.nbcnews.com/politics/national-security/trump-operation-houthis-cost-1-billion-rcna205333')]],
+['greenland','war','Greenland coercion','g4','Jan 2026',`Force and tariffs threatened against an ally; dropped Jan 21; a defense deal followed in September.`,`Trump ruled out force "but says he'll remember".`,[S('OPB','https://www.opb.org/article/2026/01/14/trump-says-anything-less-than-having-greenland-in-u-s-hands-is-unacceptable')]],
+['impound','war','Withholding money Congress approved','g2','2025–2026',`The Government Accountability Office (Congress's auditor, not a court) found on Sept 29, 2026 that a second "pocket rescission" broke the Impoundment Control Act, after earlier violations (counts range from 8 to 12).`,`OMB says GAO is wrong; Sen. Collins agreed it is illegal.`,[S('The Hill','https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/')]],
+['rifs','war','Shutdown layoffs blocked','g2','Oct 2025',`Judge Illston blocked shutdown layoffs as likely illegal; hundreds reversed.`,`Administration appealed.`,[S('NPR','https://www.npr.org/2025/10/28/nx-s1-5585083/government-shutdown-trump-rif-layoffs')]],
+['usaid','war','USAID dismantling','g2','Mar 2025',`Judge Chuang found the DOGE dismantling of USAID likely unconstitutional.`,`Appealed.`,[S('NPR','https://www.npr.org/2025/03/18/nx-s1-5332274/judge-ruling-usaid-shutdown')]],
+
+['deaths','ice','Record deaths in ICE custody','dt','FY2026',`36 deaths on ICE's own list (37 per Bloomberg Law), the most on record. Detention reached ~66,000; population up 77% while deaths more than tripled.`,`DHS: "NO spike in deaths."`,[S('MPI','https://www.migrationpolicy.org/journal/policy-beat/ice-mandatory-detention-deaths'),S('PHR/HRW','https://phr.org/wp-content/uploads/2026/06/PHR-HRW-Report-US-Deaths-ICE-detention-2026.pdf')]],
+['contractors','ice','Private jailers’ money loop','g4','2025–2026',`GEO and CoreCivic: $1.4B combined quarterly revenue; DHS bought four CoreCivic facilities for $1.6B; a GEO subsidiary gave $4.4M to MAGA Inc., which an expert called a loophole around the contractor-contribution ban.`,`CoreCivic: to "educate policymakers"; GEO did not respond.`,[S('Scripps','https://www.scrippsnews.com/investigations/ice-inc/major-ice-contractors-shower-republican-candidates-with-campaign-cash'),S('NPR','https://www.npr.org/2026/08/08/nx-s1-5923881/geo-group-corecivic-immigration-detention')]],
+['citizens','ice','519 U.S. citizens held','dt','Jan 2025–Oct 2026',`ProPublica: at least 519 citizens detained by immigration agents; about 300 accused of impeding officers, 63 detained while recording, about a dozen deported, mostly children.`,`DHS: "We don't arrest US citizens for immigration enforcement."`,[S('ProPublica','https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/')]],
+['perdomo','ice','Supreme Court allows appearance-based stops','wn','Sept 8, 2025',`Emergency stay (6–3) in Noem v. Vasquez Perdomo let agents stop people based partly on apparent ethnicity, language and job.`,`Kavanaugh: ethnicity can be a "relevant factor".`,[S('SCOTUSblog','https://www.scotusblog.com/cases/case-files/noem-v-perdomo/')]],
+['minneapolis','ice','Minneapolis: two citizens killed','g5','2026',`During Operation Metro Surge, federal agents killed U.S. citizens Renée Good and Alex Pretti. DOJ opened a civil-rights probe of Pretti's death; Minnesota says evidence sharing stopped again in October.`,`Noem fired as DHS Secretary Mar 5, 2026.`,[S('PBS/AP','https://www.pbs.org/newshour/nation/trump-administration-stopped-sharing-evidence-in-good-and-pretti-killings-minnesota-officials-say'),S('NPR','https://www.npr.org/2026/03/05/nx-s1-5667546/kristi-noem-homeland-security-firedTranscript')]],
+['chicago','ice','Chicago use-of-force injunction vacated','wn','2025–2026',`Judge Ellis found Border Patrol commander Bovino "not credible" and limited force on protesters; the Seventh Circuit vacated the injunction.`,`Administration appealed and won.`,[S('CBS Chicago','https://www.cbsnews.com/chicago/news/judge-sara-ellis-injunction-ruling-midway-blitz-gregory-bovino')]],
+['guard','ice','National Guard deployments ruled unlawful','g2','2025–2026',`Supreme Court blocked the Illinois federalization (Dec 23, 2025); Judge Breyer found LA Posse Comitatus violations; the Ninth Circuit held the LA federalization exceeded authority (Oct 23, 2026).`,`Administration keeps the Insurrection Act option.`,[S('SCOTUSblog','https://www.scotusblog.com/2025/12/supreme-court-rejects-trumps-effort-to-deploy-national-guard-in-illinois/'),S('9th Cir.','https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/23/25-3727.pdf')]],
+['aea','ice','Alien Enemies Act and CECOT flights','g2','2025–2026',`The Supreme Court required notice and due process; a Fifth Circuit panel found the invocation unlawful before the full court mooted it. The D.C. Circuit ended Judge Boasberg's contempt probe 2–1.`,`Administration cited national-security deliberations.`,[S('Courthouse News','https://www.courthousenews.com/judge-ordered-to-end-contempt-probe-over-deportation-flights/')]],
+['abrego','ice','Abrego Garcia','g2','2025–2026',`Wrongly deported to CECOT; returned and prosecuted; charges dismissed in May 2026 as vindictive. Left for Spain Nov 24, 2026.`,`Government appealing the dismissal.`,[S('OPB/AP','https://www.opb.org/article/2026/11/24/kilmar-abrego-garcia-who-fought-his-mistaken-deportation-is-leaving-the-us-voluntarily-for-spain/')]],
+['thirdcountry','ice','Deportations to third countries','g2','2026',`A district court and the First Circuit found the policy unlawful; the Supreme Court stayed that ruling. An Eswatini court found deportees were denied lawyers.`,`Administration won a stay.`,[S('American Prospect','https://prospect.org/2026/09/19/appeals-court-smacks-down-trump-third-country-removal-ice/')]],
+['birthright','ice','Birthright citizenship order struck down','g2','June 30, 2026',`The Supreme Court held the order unconstitutional in Trump v. Barbara (vote count reported inconsistently). It never took effect.`,`Trump said he would seek a rehearing.`,[S('Justia','https://supreme.justia.com/cases/federal/us/609/25-365/')]],
+['aaup','ice','Deporting scholars for speech','g2','2025–2026',`Judge Young (a Reagan appointee) ruled the ideological-deportation policy violated the First Amendment and set it aside; on appeal.`,`Appealed.`,[S('AAUP','https://www.aaup.org/news/court-rules-aaup-v-rubio-trump-admin-violated-first-amendment')]],
+['tps','ice','TPS terminations upheld','wn','June 2026',`The Supreme Court held terminations largely unreviewable (Haiti, Syria; about 330,000+ people).`,`—`,[S('SCOTUSblog','https://scotusblog.com/2026/06/supreme-court-allows-trump-administration-to-end-removal-protections-for-syrian-and-haitian-nati')]],
+['elections','ice','Elections orders blocked','g2','2025–2026',`Proof-of-citizenship requirement permanently barred; a March 2026 order (national voter list, DHS SAVE checks) partly blocked.`,`White House: rulings "would not be the last word".`,[S('Brennan Center','https://www.brennancenter.org/our-work/research-reports/status-trumps-2025-anti-voting-executive-order')]],
+
+['gas','claims','Gas at "$1.85"','g6','Nov 2026',`Pre-war average $2.98; peak $4.50 in May 2026; $3.69 in November, still 56 cents above inauguration day. PolitiFact: the Iran war is the main cause of the spike.`,`Trump frames the November retreat as success.`,[S('AP','https://www.yahoo.com/news/politics/articles/fact-focus-look-false-misleading-223712970.html'),S('PolitiFact','https://politifact.com/factchecks/2026/nov/11/social-media/gas-prices-election-trump-iran-war/')]],
+['eightwars','claims','"Ended eight wars"','g6','2025–2026',`The count grew from six to eight; it includes disputes that were never wars and one war still going. Fact-checkers credit his role in the Israel–Iran and Thailand–Cambodia ceasefires.`,`Trump cites the list in his Nobel push.`,[S('CNN','https://www.cnn.com/2025/10/17/politics/fact-check-trump-president-end-war')]],
+['obliterated','claims','Iran nuclear program "obliterated"','g6','June 2025',`A preliminary DIA assessment found a setback of months; the 2026 war was fought over a program said to be destroyed.`,`White House: DIA report "flat-out wrong".`,[S('CBS','https://www.cbsnews.com/news/trump-iran-strikes-set-back-nuclear-program-by-months-intel-assessment/')]],
+['hormuz','claims','"Eradicated" and "we control Hormuz"','g6','2026',`CNN found spring claims that Iran's military was "entirely eradicated" and the U.S. controlled Hormuz fell apart.`,`White House: "President Trump Was Right".`,[S('CNN','https://edition.cnn.com/2026/07/23/politics/trump-claims-iran-war-fact-check')]],
+['econ','claims','Tariffs and investment claims','g6','2025–2026',`Foreign countries do not pay the tariffs; the $17–18T investment figure is unsourced (the White House page showed $9.6T); NY Fed: tariffs added 2.9 points to goods inflation.`,`White House declined to source $18T.`,[S('FactCheck.org','https://www.factcheck.org/2025/12/factchecking-trumps-economic-speech/')]],
+['bls','claims','"Rigged" jobs data and the BLS firing','g6','Aug 2025',`No evidence of manipulation; the claim justified firing the BLS commissioner.`,`Trump: "I think her numbers were wrong."`,[S('FactCheck.org','https://www.factcheck.org/2025/08/no-evidence-for-trumps-claims-of-rigged-or-phony-job-numbers/')]],
+['gdp','claims','"Fake" GDP figures','g6','Dec 2026',`No evidence offered; Trump wants an investigation.`,`—`,[S('FactCheck.org','https://factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures')]],
+['dccrime','claims','DC "no crime at all"','g6','2025–2026',`The "87%" figure was carjackings only; crime fell but less than claimed. The claims justified the August 2025 Guard deployment.`,`White House cites 88–92% drops (WaPo: overstated).`,[S('CNN','https://www.cnn.com/2025/09/03/politics/fact-check-trump-washington-dc-crime')]],
+['stolen','claims','2020 "stolen"','g6','ongoing',`60+ lost lawsuits; his own attorney general found no widespread fraud.`,`Trump repeats the claim.`,[S('PolitiFact','https://api.politifact.com/article/2024/oct/26/fact-checking-donald-trumps-claims-about-the-2020')]],
+['epsteinT','claims','Epstein: Trump personally','nf','2003–2026',`No charge, no court or DOJ finding of wrongdoing. Documented: the friendship, a 2003 birthday-book letter bearing his name (which he denies writing), and more jet flights than previously known. DOJ says some file contents are "untrue and sensationalist" about him.`,`White House: "Democrat Epstein Hoax"; "it's not his signature".`,[S('PolitiFact','https://politifact.com/article/2025/sep/09/epstein-letter-trump-signature-congress/'),S('NPR','https://npr.org/2025/12/23/nx-s1-5653302/more-epstein-files-released-trump-mentioned')]],
+['epsteinDOJ','claims','Epstein files: DOJ’s shifting handling','g5','2025–2026',`Bondi: list "on my desk" (Feb 2025) then "no client list" (July 2025). The Transparency Act deadline was missed and redaction errors admitted; about 2.5M pages withheld. Act II passed 419–4 and unanimously in Dec 2026; Trump undecided.`,`DOJ calls Act II "deeply flawed".`,[S('NPR','https://www.npr.org/2026/12/03/nx-s1-6062451/bill-to-force-the-release-of-more-files-related-to-jeffrey-epstein-goes-to-trump'),S('DOJ','https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files')]],
+['wsj','claims','$10B suit against the Wall Street Journal','g2','2025–2026',`Trump's suit over the birthday-letter story was dismissed twice; Judge Gayles found he came "nowhere close" to showing actual malice (with or without prejudice is disputed).`,`Spokesperson: Trump will "continue to press forward".`,[S('CNBC','https://www.cnbc.com/2026/10/31/trump-murdoch-wsj-epstein-defamation-lawsuit-dismissed.html')]],
+['bondi','claims','Bondi subpoenaed, then fired','g4','Mar–Apr 2026',`House Oversight subpoenaed AG Bondi on Mar 4, 2026; Trump fired her on Apr 2 and Blanche became acting AG. The reason for the firing is not established.`,`None retrieved.`,[S('Britannica','https://www.britannica.com/topic/The-Epstein-Files-A-Timeline/2026-Contempt-more-documents-campaign-ads')]],
+['maxwell','claims','Maxwell interview and prison move','g5','July–Aug 2025',`Blanche interviewed Ghislaine Maxwell, who called Trump "very kind"; she was moved to a minimum-security camp about a week later. Victims' lawyer alleges a clemency bid.`,`None retrieved.`,[S('TIME','https://time.com/7311830/epstein-blanche-interview-trump-transcript/')]]
 ];
-const col=k=>getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim();
+const E=[
+['tahnoon','wlf','m','Aryam, his vehicle, paid $500M for 49%; $187M went to Trump-family entities.'],
+['tahnoon','chips','t','He chairs G42, which won chip approvals after the stake. Causation alleged by Warren, denied by WLF.'],
+['tahnoon','mgx','s','He chairs MGX.'],
+['mgx','wlf','m','The $2B settled in USD1 enlarged World Liberty’s float and reserve income.'],
+['mgx','czpardon','a','Binance’s deal benefited WLF before Zhao’s pardon. Denied by Trump, Zhao and WLF.'],
+['wlf','occ','s','A federal regulator granted a charter to the president’s family firm.'],
+['sun','wlf','m','Sun bought $75M of WLF tokens; his SEC case was later dropped (causation alleged).'],
+['memecoin','earnings','m','Token purchases bought ranked access; $636M in royalties.'],
+['wlf','earnings','m','World Liberty is a main source of the family’s crypto income.'],
+['licensing','iran','t','States paying Trump businesses shaped war decisions; Gulf leaders persuaded him to hold off strikes in May 2026.'],
+['jet','iran','t','Qatar, the jet’s donor, is a key mediator in the war.'],
+['kushner','iran','t','Gulf money flowed into Kushner’s fund while he served as Iran-war envoy; policy influence alleged.'],
+['bondi','jet','t','Bondi, a former registered agent for Qatar, wrote the memo clearing the jet; it is now withheld.'],
+['wlf','emol','a','The UAE payments are the basis of the pending emoluments suit.'],
+['jet','emol','a','Experts argue the jet raises the same constitutional problem.'],
+['settle','ballroom','m','YouTube’s settlement sent $22M to the ballroom by court filing.'],
+['settle','library','m','$56.5M from ABC, Meta and Paramount went to the library fund.'],
+['paramount','settle','s','Paramount’s $16M was part of the settlements; FCC approval of its merger followed within weeks.'],
+['paramount','kimmel','t','The same FCC chair pressured both broadcasters.'],
+['donorpardons','ballroom','m','Herrera Velutini’s daughter gave $2.5M to the ballroom before his pardon (causation alleged).'],
+['nvidia','ballroom','t','Nvidia gave $25M while Trump personally set its export cut.'],
+['apple','ballroom','t','Apple gave $25M after repeated tariff exemptions.'],
+['apple','tariffs','s','Some exemptions were granted under the IEEPA authority the Supreme Court struck down.'],
+['chips','nvidia','t','The same export-control power approves Gulf and China chip sales.'],
+['stakes','tariffs','t','The government sets trade rules for firms it now owns, such as Intel.'],
+['civfraud','comeyjames','s','James won the fraud case against Trump; after his public demand she was indicted by his hand-picked prosecutor. Retaliatory motive alleged, not ruled on.'],
+['pulte','comeyjames','s','Pulte’s referral started the James case.'],
+['pulte','cook','s','Pulte’s referral was the basis for trying to fire Cook; the Supreme Court blocked it.'],
+['comeyjames','comey8647','s','After the first case was dismissed, Comey was indicted again in another state.'],
+['docs','ftca','s','The Mar-a-Lago search is one basis of Trump’s $230M claim.'],
+['ftca','blanche','t','His former defense lawyers would approve paying him.'],
+['carroll','carrolldoj','s','Government lawyers joined the fight to erase a private judgment against him.'],
+['carrolldoj','blanche','t','The petition was filed by a DOJ led by his former lawyers.'],
+['j6','j6pardons','s','Defendants and allies from his own case were pardoned.'],
+['georgia','j6pardons','s','Co-defendants Giuliani, Meadows and Eastman were pardoned.'],
+['adams','citizens','a','Judge Ho: the dismissal "smacks of a bargain" for cooperation with immigration enforcement.'],
+['donorpardons','restitution','a','Pardons wiped out court-ordered payments to victims (partisan estimate).'],
+['czpardon','pardonstats','s','Part of a clemency process that mostly bypassed DOJ guidelines.'],
+['igs','pardonstats','a','Fewer watchdogs to scrutinize clemency, contracts and donors (critics’ inference).'],
+['igs','ballroom','a','No inspector general or statutory disclosure covers the ballroom fund (critics’ inference).'],
+['bolton','comeyjames','t','Critics prosecuted at the same time; Bolton’s case began under Biden and ended in a guilty plea.'],
+['obliterated','iran','s','A war over a program claimed destroyed.'],
+['hormuz','iran','s','War claims contradicted by events.'],
+['eightwars','iran','s','The "peacemaker" count overlaps a new war.'],
+['iran','gas','s','PolitiFact: the war is the main cause of the price spike behind the false "$1.85" claim.'],
+['boats','venezuela','s','The same "narco-terrorist" armed-conflict theory led to the Maduro operation and an oil deal (oil motive alleged).'],
+['iran','impound','a','War costs and tariff refunds strain a budget the executive reshapes (inference).'],
+['tariffs','impound','a','Executive claims over taxing and spending powers, both found unlawful.'],
+['tariffs','greenland','s','Tariff threats used for territorial aims against an ally.'],
+['econ','tariffs','s','"Foreigners pay" claims about tariffs that were later struck down.'],
+['bls','gdp','s','Same template: discredit unfavourable data, then its producer.'],
+['bls','stolen','s','Same template applied to elections.'],
+['dccrime','guard','s','Exaggerated crime claims justified deployments that courts later curbed.'],
+['contractors','deaths','s','Detention expansion: population up 77%, deaths more than tripled.'],
+['perdomo','citizens','s','Court-approved appearance-based stops produce citizen detentions.'],
+['minneapolis','guard','t','Federal force deployed into cities over local objections.'],
+['aea','abrego','s','The CECOT flights that wrongly removed Abrego Garcia.'],
+['abrego','thirdcountry','s','One case runs through removal, vindictive prosecution and departure.'],
+['elections','stolen','t','Elections orders rest on the false stolen-election narrative.'],
+['epsteinT','wsj','s','The birthday-letter story led to a $10B suit, dismissed twice.'],
+['epsteinDOJ','bondi','t','Bondi was subpoenaed over the files and fired a month later; reason not established.'],
+['blanche','maxwell','t','Trump’s former lawyer interviewed Maxwell; she was moved days later. Clemency motive alleged.'],
+['blanche','epsteinDOJ','t','The same former defense lawyer controls the Epstein releases.'],
+['bondi','blanche','s','Bondi’s firing made Blanche acting Attorney General.']
+];
+const TH=[
+['The UAE money machine','One UAE official funds the family firm, pays $2B through its coin, and gets chip approvals; a federal charter and a pardon follow.',['tahnoon','wlf','mgx','chips','occ','czpardon','earnings','emol']],
+['The ballroom collection plate','Settlement money, a pardon recipient’s family and companies with business before the government fund a private project with no disclosure rules.',['ballroom','settle','library','nvidia','apple','donorpardons','paramount']],
+['Trump’s lawyers decide Trump’s cases','Former defense lawyers run DOJ: his $230M claim, his Carroll appeal, Maxwell, the Epstein files and Bondi’s replacement.',['blanche','ftca','carrolldoj','maxwell','epsteinDOJ','bondi','carroll']],
+['Retribution against critics','A fraud judgment, public demands, one official’s referrals and a prosecutor ruled unlawfully appointed.',['civfraud','comeyjames','pulte','cook','comey8647','bolton']],
+['Gulf business and the Iran war','Gulf states paying Trump businesses shape a war fought over a program called "obliterated", which pushed gas to $4.50.',['licensing','jet','kushner','iran','obliterated','hormuz','gas','eightwars']],
+['From boats to Venezuela to CECOT','An armed-conflict theory moves from boat strikes to a capture abroad, and wartime law moves into deportations.',['boats','venezuela','aea','abrego','thirdcountry']],
+['The detention money loop','Detention grows, contractors profit and donate, deaths rise, and citizens are swept up.',['contractors','deaths','citizens','perdomo','minneapolis','guard','dccrime']]
+];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const gname=k=>G.find(g=>g.k===k).name;
-const badge=k=>`<span class="badge" style="background:var(--${k})">${gname(k)}</span>`;
-document.getElementById('legend').innerHTML=G.map(g=>`<li><span class="dot" style="background:var(--${g.k})"></span>${g.name}</li>`).join('');
-document.getElementById('nav').innerHTML=T.map(t=>`<a href="#${t.id}">${t.name}</a>`).join('');
-const srcs=s=>s.length?s.map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join(''):'<span class="resp">Widely reported court record</span>';
-document.getElementById('gazetteer').innerHTML=T.map(t=>`<section class="terr" id="${t.id}"><h2>${t.name}</h2>${t.sites.map(s=>`<div class="site"><div>${badge(s.g)}<div class="resp">${esc(s.d)}</div></div><div><h3>${esc(s.t)}</h3><p>${esc(s.x)}</p><p class="resp"><b>Response:</b> ${esc(s.r)}</p><p class="src">${srcs(s.s)}</p></div></div>`).join('')}</section>`).join('');
-const all=[];T.forEach((t,ti)=>t.sites.forEach((s,si)=>all.push({...s,ti,si,terr:t.name})));
-const det=document.getElementById('detail');
-let sel=null;
-function show(i){sel=i;const s=all[i];det.innerHTML=`${badge(s.g)}<h3 style="margin-top:8px">${esc(s.t)}</h3><div class="meta">${esc(s.terr)} · ${esc(s.d)}</div><p style="font-size:15px">${esc(s.x)}</p><p class="resp"><b>Response:</b> ${esc(s.r)}</p><p class="src">${srcs(s.s)}</p>`;draw()}
-const svg=document.getElementById('map');
-function draw(){
- const W=svg.clientWidth,H=svg.clientHeight,cx=W/2,cy=H/2,small=W<520;
- const R=Math.min(W,H)*0.34,r2=Math.min(W,H)*(small?0.12:0.13);
- let h=`<circle cx="${cx}" cy="${cy}" r="${R*1.25}" fill="none" stroke="${col('line')}" stroke-dasharray="3 5"/><circle cx="${cx}" cy="${cy}" r="${R*0.55}" fill="none" stroke="${col('line')}" stroke-dasharray="3 5"/>`;
- let nodes='',labels='';
- T.forEach((t,ti)=>{const a=-Math.PI/2+ti*2*Math.PI/T.length,tx=cx+Math.cos(a)*R,ty=cy+Math.sin(a)*R;
-  h+=`<line x1="${cx}" y1="${cy}" x2="${tx}" y2="${ty}" stroke="${col('mag')}" stroke-width="2" stroke-dasharray="6 4"/>`;
-  const n=t.sites.length;
-  t.sites.forEach((s,si)=>{const b=a+(si-(n-1)/2)*(2.2/Math.max(n,3))*(small?0.9:1);
-   const sx=tx+Math.cos(b)*r2,sy=ty+Math.sin(b)*r2,i=all.findIndex(z=>z.ti===ti&&z.si===si);
-   h+=`<line x1="${tx}" y1="${ty}" x2="${sx}" y2="${sy}" stroke="${col('brown')}" stroke-opacity=".5"/>`;
-   nodes+=`<circle class="n${sel===i?' sel':''}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(s.t)}" cx="${sx}" cy="${sy}" r="${sel===i?12:9}" fill="${col(s.g)}"><title>${esc(s.t)}</title></circle>`;});
-  const lx=tx+Math.cos(a)*(small?6:10),ly=ty+Math.sin(a)*(small?6:10);
-  labels+=`<circle cx="${tx}" cy="${ty}" r="6" fill="${col('brown')}"/><text class="t" x="${tx}" y="${ty-(ty<cy?r2+18:-(r2+26))}" text-anchor="middle" style="font-size:${small?12:14}px">${esc(small?t.name.split(' ')[0]:t.name)}</text>`;});
- h+=`<circle cx="${cx}" cy="${cy}" r="${small?30:38}" fill="${col('ink')}"/><text x="${cx}" y="${cy+5}" text-anchor="middle" style="fill:${col('land')};font-weight:800;font-size:${small?12:15}px">TRUMP</text>`;
- svg.innerHTML=h+labels+nodes;
+const byId={};N.forEach((n,i)=>byId[n[0]]={i,id:n[0],t:n[1],title:n[2],g:n[3],d:n[4],x:n[5],r:n[6],s:n[7],hub:!!n[8]});
+const nodes=N.map(n=>byId[n[0]]);
+const tName=Object.fromEntries(T);
+const adj={};nodes.forEach(n=>adj[n.id]=[]);E.forEach((e,k)=>{adj[e[0]].push(k);adj[e[1]].push(k)});
+const lightG=new Set(['g6','nf','wn']);
+const badge=g=>`<span class="badge${g==='g6'||g==='nf'?' light':''}" style="background:var(--${g})">${esc(G[g])}</span>`;
+const srcs=s=>s.map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join('');
+document.getElementById('legend').innerHTML=Object.entries(G).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${esc(v)}</li>`).join('');
+const on={m:true,s:true,t:true,a:true};
+document.getElementById('etypes').innerHTML=Object.entries(ET).map(([k,[n,c,d]])=>`<label><input type="checkbox" data-k="${k}" checked><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="${c}" stroke-width="3" stroke-dasharray="${d}"/></svg>${n}</label>`).join('');
+document.getElementById('nav').innerHTML+=T.map(([id,n])=>`<a href="#${id}">${esc(n)}</a>`).join('')+'<a href="#links">Connections</a><a href="#verdict">Verdict</a>';
+const linkLine=(k,from)=>{const e=E[k],o=e[0]===from?e[1]:e[0];return `<li><b>${ET[e[2]][0]}:</b> <button class="jump" data-go="${o}">${esc(byId[o].title)}</button><br><span class="mute">${esc(e[3])}</span></li>`};
+document.getElementById('threadlist').innerHTML=TH.map((t,i)=>`<div class="thread"><h3>${esc(t[0])}</h3><p class="mute" style="font-size:15px">${esc(t[1])}</p><button data-th="${i}">Show on map</button></div>`).join('');
+document.getElementById('gazetteer').innerHTML=T.map(([tid,tn])=>`<section class="terr" id="${tid}"><h2>${esc(tn)}</h2>${nodes.filter(n=>n.t===tid).map(n=>`<div class="site" id="s-${n.id}"><div>${badge(n.g)}<div class="mute" style="font-size:14px;margin-top:4px">${esc(n.d)}</div></div><div><h3>${esc(n.title)}</h3><p>${esc(n.x)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(n.r)}</p><p class="src">${srcs(n.s)}</p>${adj[n.id].length?`<p class="conn">Connects to: ${adj[n.id].map(k=>{const e=E[k],o=e[0]===n.id?e[1]:e[0];return `<a href="#s-${o}">${esc(byId[o].title)}</a> (${ET[e[2]][0].toLowerCase()})`}).join('; ')}</p>`:''}</div></div>`).join('')}</section>`).join('');
+document.getElementById('ltable').innerHTML=E.map(e=>`<tr><td>${esc(byId[e[0]].title)}</td><td>${esc(byId[e[1]].title)}</td><td>${ET[e[2]][0]}</td><td>${esc(e[3])}</td></tr>`).join('');
+const svg=document.getElementById('map'),det=document.getElementById('detail'),q=document.getElementById('q');
+let sel=null,focus=null,query='';
+function layout(W,H){
+ const cx=W/2,cy=H/2,Sz=Math.min(W,H),rx=W*0.37,ry=H*0.37,r1=Sz*0.058,r2=Sz*0.108;
+ const tc={};T.forEach(([id],i)=>{const a=-Math.PI/2+i*2*Math.PI/T.length;tc[id]={x:cx+Math.cos(a)*rx,y:cy+Math.sin(a)*ry,a}});
+ T.forEach(([id])=>{const c=tc[id],ns=nodes.filter(n=>n.t===id&&!n.hub),k1=Math.min(ns.length,7);
+  ns.forEach((n,j)=>{const ring=j<k1?0:1,cnt=ring?ns.length-k1:k1,idx=ring?j-k1:j,ang=c.a+Math.PI+(idx+(ring?.5:0))*2*Math.PI/cnt,rr=ring?r2:r1;n.x=c.x+Math.cos(ang)*rr;n.y=c.y+Math.sin(ang)*rr});
+  nodes.filter(n=>n.t===id&&n.hub).forEach(n=>{n.x=cx+(c.x-cx)*0.5;n.y=cy+(c.y-cy)*0.5})});
+ return {cx,cy,tc,r2,Sz};
 }
-svg.addEventListener('click',e=>{const c=e.target.closest('circle.n');if(c)show(+c.dataset.i)});
-svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+c.dataset.i)}});
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const L=layout(W,H),small=W<560,qs=query.toLowerCase();
+ const hit=n=>!qs||(n.title+' '+n.x+' '+n.r).toLowerCase().includes(qs);
+ const lit=new Set();if(sel){lit.add(sel);adj[sel].forEach(k=>{lit.add(E[k][0]);lit.add(E[k][1])})}if(focus)focus.forEach(i=>lit.add(i));
+ let h='';
+ T.forEach(([id,name])=>{const c=L.tc[id],up=c.y<L.cy-5,ly=up?c.y-L.r2-14:c.y+L.r2+24,anc=Math.abs(c.x-L.cx)<20?'middle':c.x<L.cx?'start':'end',lx=anc==='middle'?c.x:c.x+(anc==='start'?-L.r2:L.r2);
+  h+=`<circle cx="${c.x}" cy="${c.y}" r="${L.r2+12}" fill-opacity=".35" style="fill:var(--sea);stroke:var(--line)"/><text class="tl" x="${lx}" y="${ly}" text-anchor="${anc}" style="font-size:${small?11:14}px">${esc(small?name.split(/[ ,]/)[0]:name)}</text>`});
+ E.forEach((e,k)=>{if(!on[e[2]])return;const a=byId[e[0]],b=byId[e[1]],mx=(a.x+b.x)/2,my=(a.y+b.y)/2,qx=mx+(L.cx-mx)*0.35,qy=my+(L.cy-my)*0.35;
+  const act=(sel&&(e[0]===sel||e[1]===sel))||(focus&&focus.has(e[0])&&focus.has(e[1]));const any=sel||focus;
+  const [,c,d]=ET[e[2]];h+=`<path class="e" d="M${a.x},${a.y} Q${qx},${qy} ${b.x},${b.y}" fill="none" style="stroke:${c}" stroke-width="${act?2.6:1.4}" stroke-dasharray="${d}" opacity="${any?(act?.95:.07):.45}"/>`});
+ let lab='';
+ nodes.forEach(n=>{const any=sel||focus||qs,on2=(lit.has(n.id)||(qs&&hit(n))),r=n.hub?(small?11:15):(sel===n.id?9:(small?5:6.5));
+  h+=`<circle class="n" data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.title)}" cx="${n.x}" cy="${n.y}" r="${r}" style="fill:var(--${n.g})${n.hub?';stroke:var(--mag);stroke-width:3':''}" opacity="${any&&!on2?.25:1}"><title>${esc(n.title)}</title></circle>`;
+  if((n.hub&&!small)||sel===n.id||(!small&&qs&&hit(n)&&nodes.filter(hit).length<8))lab+=`<text class="nl" x="${n.x+(n.x<L.cx?r+4:-r-4)}" y="${n.y+4}" text-anchor="${n.x<L.cx?'start':'end'}" style="font-weight:${n.hub?800:600}">${esc(n.hub?n.title.replace('Hub: ',''):n.title.length>34&&small?n.title.slice(0,32)+'…':n.title)}</text>`});
+ svg.innerHTML=h+lab;
+}
+function show(id){sel=id;focus=null;const n=byId[id];
+ det.innerHTML=`${badge(n.g)}<h3>${esc(n.title)}</h3><div class="meta">${esc(tName[n.t])} · ${esc(n.d)}</div><p style="font-size:15px">${esc(n.x)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(n.r)}</p><p class="src">${srcs(n.s)}</p>${adj[id].length?`<h3 style="font-size:16px;margin-top:10px">Connections (${adj[id].length})</h3><ul class="links">${adj[id].map(k=>linkLine(k,id)).join('')}</ul>`:''}<p><a href="#s-${id}">Full entry</a></p>`;
+ draw()}
+function thread(i){const t=TH[i];sel=null;focus=new Set(t[2]);
+ det.innerHTML=`<h3>${esc(t[0])}</h3><p style="font-size:15px">${esc(t[1])}</p><ul class="links">${t[2].map(id=>`<li><button class="jump" data-go="${id}">${esc(byId[id].title)}</button></li>`).join('')}</ul>`;
+ draw();document.querySelector('.fig').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})}
+svg.addEventListener('click',e=>{const c=e.target.closest('circle.n');if(c)show(c.dataset.id)});
+svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(c.dataset.id)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)show(b.dataset.go);const t=e.target.closest('[data-th]');if(t)thread(+t.dataset.th)});
+document.getElementById('etypes').addEventListener('change',e=>{const k=e.target.dataset.k;if(k){on[k]=e.target.checked;draw()}});
+q.addEventListener('input',()=>{query=q.value.trim();draw()});
 const ro=new ResizeObserver(draw);ro.observe(svg);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
 new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+show('tahnoon');
 }
 </script>
 </body>
+</html>

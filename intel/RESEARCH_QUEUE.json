@@ -1,0 +1,15 @@
+{
+ "note": "Ordered by the directive's Phase 4 priorities. Each task adds graded, sourced items and typed links to data/evidence_register.json. Status: pending | active | done | blocked.",
+ "tasks": [
+  {"id": "Q001", "status": "pending", "workstream": "Engineering", "task": "Generate the map page from evidence_register.json so data lives in one place"},
+  {"id": "Q002", "status": "pending", "workstream": "B13 Donald Trump", "task": "Update open items after 2026-12-06: Carroll cert decision, 4th Cir. Comey-James, Epstein Act II signature, NY appeals, $230M claim"},
+  {"id": "Q003", "status": "pending", "workstream": "B13 Donald Trump", "task": "Fill gaps the researchers flagged: Ulbricht and BitMEX pardons, FCPA pause, Public Integrity Section cuts, Musk/DOGE conflicts, Trump Media deals, Mexico and Panama, Khalil and Ozturk outcomes"},
+  {"id": "Q004", "status": "pending", "workstream": "B13 Donald Trump", "task": "Campaign-promise ledger for the second term (fulfilled, partial, blocked, reversed), with sources"},
+  {"id": "Q005", "status": "pending", "workstream": "B13 Donald Trump", "task": "Documented accomplishments and policy outcomes, graded the same way, so the record covers positive as well as negative findings"},
+  {"id": "Q006", "status": "pending", "workstream": "B11/B12 Parties", "task": "Same evidence standard applied to other administrations (Biden family, Clinton, Obama, Bush): convictions, rulings against, pardons, conflicts"},
+  {"id": "Q007", "status": "pending", "workstream": "E41-E47 Epstein and Maxwell", "task": "Separate register for court records, convictions, settlements and institutional failures, with victim-protection rules; associations recorded as associations only"},
+  {"id": "Q008", "status": "pending", "workstream": "D31-D40 Constitutional accountability", "task": "Case table across administrations: case name, court, number, holding, current status"},
+  {"id": "Q009", "status": "pending", "workstream": "S181-S190 Verification", "task": "Rerun intel.py links from a network that can reach news and court sites; replace secondary sources with primary documents where possible"},
+  {"id": "Q010", "status": "pending", "workstream": "F/G corporate and finance", "task": "Corporate profiles for companies already in the register (Nvidia, Apple, Paramount, GEO, CoreCivic, Binance): achievements, enforcement history, ownership"}
+ ]
+}

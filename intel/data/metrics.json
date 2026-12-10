@@ -1,0 +1,48 @@
+{
+ "generated": "2026-12-10T15:43:37+00:00",
+ "items": 83,
+ "links": 64,
+ "sources": 113,
+ "unique_source_urls": 108,
+ "items_without_links": [
+  "aaup",
+  "birthright",
+  "chicago",
+  "foundation",
+  "hush",
+  "lawfirms",
+  "rifs",
+  "taxfraud",
+  "tps",
+  "tu",
+  "univ",
+  "usaid",
+  "yemen"
+ ],
+ "by_area": {
+  "Courts and crimes": 9,
+  "Crypto and Gulf money": 12,
+  "Companies and the ballroom": 11,
+  "Justice, pardons, retribution": 15,
+  "War and the Constitution": 8,
+  "ICE, immigration, rights": 14,
+  "False claims and Epstein": 14
+ },
+ "by_grade": {
+  "Criminal conviction": 3,
+  "Court or GAO ruled against him or found the act unlawful": 20,
+  "Documented conflict, legality disputed": 30,
+  "Charged, then dropped": 4,
+  "Allegation or under investigation": 10,
+  "Documented data or harm": 3,
+  "Administration won in court": 3,
+  "Rated false by fact-checkers": 9,
+  "No charge or finding": 1
+ },
+ "by_link_type": {
+  "proven_money_flow": 8,
+  "timing_or_shared_actors": 18,
+  "documented_sequence": 29,
+  "alleged_causation": 9
+ }
+}

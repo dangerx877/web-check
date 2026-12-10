@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="grade" for="node" attr.name="grade" attr.type="string"/>
+<key id="area" for="node" attr.name="area" attr.type="string"/>
+<key id="type" for="edge" attr.name="type" attr.type="string"/>
+<key id="why" for="edge" attr.name="why" attr.type="string"/>
+<graph edgedefault="directed">
+<node id="hush"><data key="title">Hush-money felony conviction</data><data key="grade">Criminal conviction</data><data key="area">courts</data></node>
+<node id="taxfraud"><data key="title">Trump Organization tax fraud</data><data key="grade">Criminal conviction</data><data key="area">courts</data></node>
+<node id="civfraud"><data key="title">New York civil fraud</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">courts</data></node>
+<node id="carroll"><data key="title">E. Jean Carroll verdicts</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">courts</data></node>
+<node id="foundation"><data key="title">Trump Foundation misuse</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">courts</data></node>
+<node id="tu"><data key="title">Trump University settlement</data><data key="grade">Documented conflict, legality disputed</data><data key="area">courts</data></node>
+<node id="docs"><data key="title">Classified documents case</data><data key="grade">Charged, then dropped</data><data key="area">courts</data></node>
+<node id="j6"><data key="title">January 6 federal case</data><data key="grade">Charged, then dropped</data><data key="area">courts</data></node>
+<node id="georgia"><data key="title">Georgia election racketeering case</data><data key="grade">Charged, then dropped</data><data key="area">courts</data></node>
+<node id="tahnoon"><data key="title">Hub: Sheikh Tahnoon bin Zayed</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="wlf"><data key="title">World Liberty Financial: secret UAE stake</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="chips"><data key="title">UAE / G42 AI-chip approvals</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="mgx"><data key="title">MGX pays $2B into Binance in USD1</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="occ"><data key="title">Federal bank charter for World Liberty</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="earnings"><data key="title">Crypto income: $1.2–2.3 billion</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="memecoin"><data key="title">$TRUMP memecoin dinner</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="sun"><data key="title">Justin Sun: $75M in, SEC case out</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="licensing"><data key="title">Gulf licensing and the Qatar golf project</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="jet"><data key="title">Qatar’s $400M jet</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="kushner"><data key="title">Kushner’s Affinity and the Iran envoy role</data><data key="grade">Documented conflict, legality disputed</data><data key="area">crypto</data></node>
+<node id="emol"><data key="title">Emoluments lawsuit over UAE payments</data><data key="grade">Allegation or under investigation</data><data key="area">crypto</data></node>
+<node id="ballroom"><data key="title">Hub: the White House ballroom</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="settle"><data key="title">Media settlements: about $90M</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="library"><data key="title">Library fund accounting</data><data key="grade">Allegation or under investigation</data><data key="area">corp</data></node>
+<node id="paramount"><data key="title">Paramount settlement, then FCC merger approval</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="kimmel"><data key="title">FCC pressure and the Kimmel suspension</data><data key="grade">Allegation or under investigation</data><data key="area">corp</data></node>
+<node id="nvidia"><data key="title">Nvidia: Trump set the export cut personally</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="apple"><data key="title">Apple: gifts alongside exemptions</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="stakes"><data key="title">Government stakes in private companies</data><data key="grade">Documented conflict, legality disputed</data><data key="area">corp</data></node>
+<node id="tariffs"><data key="title">IEEPA tariffs struck down</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">corp</data></node>
+<node id="lawfirms"><data key="title">Law-firm executive orders</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">corp</data></node>
+<node id="univ"><data key="title">Universities: Harvard wins, others pay</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">corp</data></node>
+<node id="blanche"><data key="title">Hub: Trump’s former lawyers run DOJ</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="j6pardons"><data key="title">January 6 and fake-elector pardons</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="donorpardons"><data key="title">Donor-linked pardons</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="czpardon"><data key="title">Binance founder Changpeng Zhao pardoned</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="pardonstats"><data key="title">How clemency is granted</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="restitution"><data key="title">$1.7B in restitution erased (partisan estimate)</data><data key="grade">Allegation or under investigation</data><data key="area">justice</data></node>
+<node id="adams"><data key="title">Eric Adams corruption case dropped</data><data key="grade">Charged, then dropped</data><data key="area">justice</data></node>
+<node id="comeyjames"><data key="title">Comey and Letitia James indictments</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">justice</data></node>
+<node id="comey8647"><data key="title">Comey re-indicted over "86 47" post</data><data key="grade">Allegation or under investigation</data><data key="area">justice</data></node>
+<node id="pulte"><data key="title">One official’s referrals: James, Schiff, Cook</data><data key="grade">Allegation or under investigation</data><data key="area">justice</data></node>
+<node id="cook"><data key="title">Firing of Fed Governor Lisa Cook blocked</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">justice</data></node>
+<node id="bolton"><data key="title">John Bolton conviction (counterexample)</data><data key="grade">Criminal conviction</data><data key="area">justice</data></node>
+<node id="ftca"><data key="title">Trump’s $230M claim against his own DOJ</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="carrolldoj"><data key="title">DOJ asks Supreme Court to cancel Carroll verdict</data><data key="grade">Documented conflict, legality disputed</data><data key="area">justice</data></node>
+<node id="igs"><data key="title">Inspectors general fired</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">justice</data></node>
+<node id="iran"><data key="title">Iran war without congressional authorization</data><data key="grade">Documented conflict, legality disputed</data><data key="area">war</data></node>
+<node id="boats"><data key="title">Boat strikes and the killing of survivors</data><data key="grade">Allegation or under investigation</data><data key="area">war</data></node>
+<node id="venezuela"><data key="title">Venezuela strike and Maduro capture</data><data key="grade">Documented conflict, legality disputed</data><data key="area">war</data></node>
+<node id="yemen"><data key="title">Yemen strikes</data><data key="grade">Documented data or harm</data><data key="area">war</data></node>
+<node id="greenland"><data key="title">Greenland coercion</data><data key="grade">Documented conflict, legality disputed</data><data key="area">war</data></node>
+<node id="impound"><data key="title">Withholding money Congress approved</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">war</data></node>
+<node id="rifs"><data key="title">Shutdown layoffs blocked</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">war</data></node>
+<node id="usaid"><data key="title">USAID dismantling</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">war</data></node>
+<node id="deaths"><data key="title">Record deaths in ICE custody</data><data key="grade">Documented data or harm</data><data key="area">ice</data></node>
+<node id="contractors"><data key="title">Private jailers’ money loop</data><data key="grade">Documented conflict, legality disputed</data><data key="area">ice</data></node>
+<node id="citizens"><data key="title">519 U.S. citizens held</data><data key="grade">Documented data or harm</data><data key="area">ice</data></node>
+<node id="perdomo"><data key="title">Supreme Court allows appearance-based stops</data><data key="grade">Administration won in court</data><data key="area">ice</data></node>
+<node id="minneapolis"><data key="title">Minneapolis: two citizens killed</data><data key="grade">Allegation or under investigation</data><data key="area">ice</data></node>
+<node id="chicago"><data key="title">Chicago use-of-force injunction vacated</data><data key="grade">Administration won in court</data><data key="area">ice</data></node>
+<node id="guard"><data key="title">National Guard deployments ruled unlawful</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="aea"><data key="title">Alien Enemies Act and CECOT flights</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="abrego"><data key="title">Abrego Garcia</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="thirdcountry"><data key="title">Deportations to third countries</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="birthright"><data key="title">Birthright citizenship order struck down</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="aaup"><data key="title">Deporting scholars for speech</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="tps"><data key="title">TPS terminations upheld</data><data key="grade">Administration won in court</data><data key="area">ice</data></node>
+<node id="elections"><data key="title">Elections orders blocked</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">ice</data></node>
+<node id="gas"><data key="title">Gas at "$1.85"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="eightwars"><data key="title">"Ended eight wars"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="obliterated"><data key="title">Iran nuclear program "obliterated"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="hormuz"><data key="title">"Eradicated" and "we control Hormuz"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="econ"><data key="title">Tariffs and investment claims</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="bls"><data key="title">"Rigged" jobs data and the BLS firing</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="gdp"><data key="title">"Fake" GDP figures</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="dccrime"><data key="title">DC "no crime at all"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="stolen"><data key="title">2020 "stolen"</data><data key="grade">Rated false by fact-checkers</data><data key="area">claims</data></node>
+<node id="epsteinT"><data key="title">Epstein: Trump personally</data><data key="grade">No charge or finding</data><data key="area">claims</data></node>
+<node id="epsteinDOJ"><data key="title">Epstein files: DOJ’s shifting handling</data><data key="grade">Allegation or under investigation</data><data key="area">claims</data></node>
+<node id="wsj"><data key="title">$10B suit against the Wall Street Journal</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">claims</data></node>
+<node id="bondi"><data key="title">Bondi subpoenaed, then fired</data><data key="grade">Documented conflict, legality disputed</data><data key="area">claims</data></node>
+<node id="maxwell"><data key="title">Maxwell interview and prison move</data><data key="grade">Allegation or under investigation</data><data key="area">claims</data></node>
+<edge id="L001" source="tahnoon" target="wlf"><data key="type">proven_money_flow</data><data key="why">Aryam, his vehicle, paid $500M for 49%; $187M went to Trump-family entities.</data></edge>
+<edge id="L002" source="tahnoon" target="chips"><data key="type">timing_or_shared_actors</data><data key="why">He chairs G42, which won chip approvals after the stake. Causation alleged by Warren, denied by WLF.</data></edge>
+<edge id="L003" source="tahnoon" target="mgx"><data key="type">documented_sequence</data><data key="why">He chairs MGX.</data></edge>
+<edge id="L004" source="mgx" target="wlf"><data key="type">proven_money_flow</data><data key="why">The $2B settled in USD1 enlarged World Liberty’s float and reserve income.</data></edge>
+<edge id="L005" source="mgx" target="czpardon"><data key="type">alleged_causation</data><data key="why">Binance’s deal benefited WLF before Zhao’s pardon. Denied by Trump, Zhao and WLF.</data></edge>
+<edge id="L006" source="wlf" target="occ"><data key="type">documented_sequence</data><data key="why">A federal regulator granted a charter to the president’s family firm.</data></edge>
+<edge id="L007" source="sun" target="wlf"><data key="type">proven_money_flow</data><data key="why">Sun bought $75M of WLF tokens; his SEC case was later dropped (causation alleged).</data></edge>
+<edge id="L008" source="memecoin" target="earnings"><data key="type">proven_money_flow</data><data key="why">Token purchases bought ranked access; $636M in royalties.</data></edge>
+<edge id="L009" source="wlf" target="earnings"><data key="type">proven_money_flow</data><data key="why">World Liberty is a main source of the family’s crypto income.</data></edge>
+<edge id="L010" source="licensing" target="iran"><data key="type">timing_or_shared_actors</data><data key="why">States paying Trump businesses shaped war decisions; Gulf leaders persuaded him to hold off strikes in May 2026.</data></edge>
+<edge id="L011" source="jet" target="iran"><data key="type">timing_or_shared_actors</data><data key="why">Qatar, the jet’s donor, is a key mediator in the war.</data></edge>
+<edge id="L012" source="kushner" target="iran"><data key="type">timing_or_shared_actors</data><data key="why">Gulf money flowed into Kushner’s fund while he served as Iran-war envoy; policy influence alleged.</data></edge>
+<edge id="L013" source="bondi" target="jet"><data key="type">timing_or_shared_actors</data><data key="why">Bondi, a former registered agent for Qatar, wrote the memo clearing the jet; it is now withheld.</data></edge>
+<edge id="L014" source="wlf" target="emol"><data key="type">alleged_causation</data><data key="why">The UAE payments are the basis of the pending emoluments suit.</data></edge>
+<edge id="L015" source="jet" target="emol"><data key="type">alleged_causation</data><data key="why">Experts argue the jet raises the same constitutional problem.</data></edge>
+<edge id="L016" source="settle" target="ballroom"><data key="type">proven_money_flow</data><data key="why">YouTube’s settlement sent $22M to the ballroom by court filing.</data></edge>
+<edge id="L017" source="settle" target="library"><data key="type">proven_money_flow</data><data key="why">$56.5M from ABC, Meta and Paramount went to the library fund.</data></edge>
+<edge id="L018" source="paramount" target="settle"><data key="type">documented_sequence</data><data key="why">Paramount’s $16M was part of the settlements; FCC approval of its merger followed within weeks.</data></edge>
+<edge id="L019" source="paramount" target="kimmel"><data key="type">timing_or_shared_actors</data><data key="why">The same FCC chair pressured both broadcasters.</data></edge>
+<edge id="L020" source="donorpardons" target="ballroom"><data key="type">proven_money_flow</data><data key="why">Herrera Velutini’s daughter gave $2.5M to the ballroom before his pardon (causation alleged).</data></edge>
+<edge id="L021" source="nvidia" target="ballroom"><data key="type">timing_or_shared_actors</data><data key="why">Nvidia gave $25M while Trump personally set its export cut.</data></edge>
+<edge id="L022" source="apple" target="ballroom"><data key="type">timing_or_shared_actors</data><data key="why">Apple gave $25M after repeated tariff exemptions.</data></edge>
+<edge id="L023" source="apple" target="tariffs"><data key="type">documented_sequence</data><data key="why">Some exemptions were granted under the IEEPA authority the Supreme Court struck down.</data></edge>
+<edge id="L024" source="chips" target="nvidia"><data key="type">timing_or_shared_actors</data><data key="why">The same export-control power approves Gulf and China chip sales.</data></edge>
+<edge id="L025" source="stakes" target="tariffs"><data key="type">timing_or_shared_actors</data><data key="why">The government sets trade rules for firms it now owns, such as Intel.</data></edge>
+<edge id="L026" source="civfraud" target="comeyjames"><data key="type">documented_sequence</data><data key="why">James won the fraud case against Trump; after his public demand she was indicted by his hand-picked prosecutor. Retaliatory motive alleged, not ruled on.</data></edge>
+<edge id="L027" source="pulte" target="comeyjames"><data key="type">documented_sequence</data><data key="why">Pulte’s referral started the James case.</data></edge>
+<edge id="L028" source="pulte" target="cook"><data key="type">documented_sequence</data><data key="why">Pulte’s referral was the basis for trying to fire Cook; the Supreme Court blocked it.</data></edge>
+<edge id="L029" source="comeyjames" target="comey8647"><data key="type">documented_sequence</data><data key="why">After the first case was dismissed, Comey was indicted again in another state.</data></edge>
+<edge id="L030" source="docs" target="ftca"><data key="type">documented_sequence</data><data key="why">The Mar-a-Lago search is one basis of Trump’s $230M claim.</data></edge>
+<edge id="L031" source="ftca" target="blanche"><data key="type">timing_or_shared_actors</data><data key="why">His former defense lawyers would approve paying him.</data></edge>
+<edge id="L032" source="carroll" target="carrolldoj"><data key="type">documented_sequence</data><data key="why">Government lawyers joined the fight to erase a private judgment against him.</data></edge>
+<edge id="L033" source="carrolldoj" target="blanche"><data key="type">timing_or_shared_actors</data><data key="why">The petition was filed by a DOJ led by his former lawyers.</data></edge>
+<edge id="L034" source="j6" target="j6pardons"><data key="type">documented_sequence</data><data key="why">Defendants and allies from his own case were pardoned.</data></edge>
+<edge id="L035" source="georgia" target="j6pardons"><data key="type">documented_sequence</data><data key="why">Co-defendants Giuliani, Meadows and Eastman were pardoned.</data></edge>
+<edge id="L036" source="adams" target="citizens"><data key="type">alleged_causation</data><data key="why">Judge Ho: the dismissal "smacks of a bargain" for cooperation with immigration enforcement.</data></edge>
+<edge id="L037" source="donorpardons" target="restitution"><data key="type">alleged_causation</data><data key="why">Pardons wiped out court-ordered payments to victims (partisan estimate).</data></edge>
+<edge id="L038" source="czpardon" target="pardonstats"><data key="type">documented_sequence</data><data key="why">Part of a clemency process that mostly bypassed DOJ guidelines.</data></edge>
+<edge id="L039" source="igs" target="pardonstats"><data key="type">alleged_causation</data><data key="why">Fewer watchdogs to scrutinize clemency, contracts and donors (critics’ inference).</data></edge>
+<edge id="L040" source="igs" target="ballroom"><data key="type">alleged_causation</data><data key="why">No inspector general or statutory disclosure covers the ballroom fund (critics’ inference).</data></edge>
+<edge id="L041" source="bolton" target="comeyjames"><data key="type">timing_or_shared_actors</data><data key="why">Critics prosecuted at the same time; Bolton’s case began under Biden and ended in a guilty plea.</data></edge>
+<edge id="L042" source="obliterated" target="iran"><data key="type">documented_sequence</data><data key="why">A war over a program claimed destroyed.</data></edge>
+<edge id="L043" source="hormuz" target="iran"><data key="type">documented_sequence</data><data key="why">War claims contradicted by events.</data></edge>
+<edge id="L044" source="eightwars" target="iran"><data key="type">documented_sequence</data><data key="why">The "peacemaker" count overlaps a new war.</data></edge>
+<edge id="L045" source="iran" target="gas"><data key="type">documented_sequence</data><data key="why">PolitiFact: the war is the main cause of the price spike behind the false "$1.85" claim.</data></edge>
+<edge id="L046" source="boats" target="venezuela"><data key="type">documented_sequence</data><data key="why">The same "narco-terrorist" armed-conflict theory led to the Maduro operation and an oil deal (oil motive alleged).</data></edge>
+<edge id="L047" source="iran" target="impound"><data key="type">alleged_causation</data><data key="why">War costs and tariff refunds strain a budget the executive reshapes (inference).</data></edge>
+<edge id="L048" source="tariffs" target="impound"><data key="type">alleged_causation</data><data key="why">Executive claims over taxing and spending powers, both found unlawful.</data></edge>
+<edge id="L049" source="tariffs" target="greenland"><data key="type">documented_sequence</data><data key="why">Tariff threats used for territorial aims against an ally.</data></edge>
+<edge id="L050" source="econ" target="tariffs"><data key="type">documented_sequence</data><data key="why">"Foreigners pay" claims about tariffs that were later struck down.</data></edge>
+<edge id="L051" source="bls" target="gdp"><data key="type">documented_sequence</data><data key="why">Same template: discredit unfavourable data, then its producer.</data></edge>
+<edge id="L052" source="bls" target="stolen"><data key="type">documented_sequence</data><data key="why">Same template applied to elections.</data></edge>
+<edge id="L053" source="dccrime" target="guard"><data key="type">documented_sequence</data><data key="why">Exaggerated crime claims justified deployments that courts later curbed.</data></edge>
+<edge id="L054" source="contractors" target="deaths"><data key="type">documented_sequence</data><data key="why">Detention expansion: population up 77%, deaths more than tripled.</data></edge>
+<edge id="L055" source="perdomo" target="citizens"><data key="type">documented_sequence</data><data key="why">Court-approved appearance-based stops produce citizen detentions.</data></edge>
+<edge id="L056" source="minneapolis" target="guard"><data key="type">timing_or_shared_actors</data><data key="why">Federal force deployed into cities over local objections.</data></edge>
+<edge id="L057" source="aea" target="abrego"><data key="type">documented_sequence</data><data key="why">The CECOT flights that wrongly removed Abrego Garcia.</data></edge>
+<edge id="L058" source="abrego" target="thirdcountry"><data key="type">documented_sequence</data><data key="why">One case runs through removal, vindictive prosecution and departure.</data></edge>
+<edge id="L059" source="elections" target="stolen"><data key="type">timing_or_shared_actors</data><data key="why">Elections orders rest on the false stolen-election narrative.</data></edge>
+<edge id="L060" source="epsteinT" target="wsj"><data key="type">documented_sequence</data><data key="why">The birthday-letter story led to a $10B suit, dismissed twice.</data></edge>
+<edge id="L061" source="epsteinDOJ" target="bondi"><data key="type">timing_or_shared_actors</data><data key="why">Bondi was subpoenaed over the files and fired a month later; reason not established.</data></edge>
+<edge id="L062" source="blanche" target="maxwell"><data key="type">timing_or_shared_actors</data><data key="why">Trump’s former lawyer interviewed Maxwell; she was moved days later. Clemency motive alleged.</data></edge>
+<edge id="L063" source="blanche" target="epsteinDOJ"><data key="type">timing_or_shared_actors</data><data key="why">The same former defense lawyer controls the Epstein releases.</data></edge>
+<edge id="L064" source="bondi" target="blanche"><data key="type">documented_sequence</data><data key="why">Bondi’s firing made Blanche acting Attorney General.</data></edge>
+</graph>
+</graphml>

@@ -1,0 +1,41 @@
+# Investigative evidence register: project state
+
+Last checkpoint: 2026-12-10. Read this file to resume work without rereading the whole project.
+
+## What exists and works
+
+| Part | Path | Status |
+|---|---|---|
+| Deep-dive report (≈9,200 words, graded, 53 connections) | `reports/Trump corruption and abuse of power.md` | Done, as of 2026-12-06 |
+| Research notes from six research areas | `research_notes/Trump corruption and abuse of power/` | Done |
+| Interactive connection map (83 items, 64 links, 7 threads) | `trump-record-map/index.html`, published as a private claude.ai artifact | Done; tested in headless Chromium at desktop and phone widths, no script errors |
+| Evidence register: the map's data as JSON, the single source of truth going forward | `intel/data/evidence_register.json` | Done |
+| Automation, standard library only, no AI or paid APIs | `intel/bots/intel.py` | `validate`, `metrics`, `links`, `export`, `path` all run |
+| Exports | `intel/data/exports/` (items.csv, links.csv, graph.graphml) | Generated |
+
+## Rules every new record follows
+
+- Every item carries one grade: conviction, court/GAO ruling against, charged then dropped, documented conflict, allegation, rated false, data, administration won, or no charge/finding.
+- Every link carries one type: proven money flow, documented sequence, timing or shared actors only, or alleged causation, plus a sentence saying why.
+- Every item has at least one https source and a recorded response from the subject where one was found.
+- A route between two items is a chain of documented links, never proof of wrongdoing. Presence in a document, photo or flight log is not evidence of a crime.
+
+## How to resume
+
+```
+cd intel
+python3 bots/intel.py validate     # must print OK before any publish
+python3 bots/intel.py metrics      # coverage counts -> data/metrics.json
+python3 bots/intel.py export       # CSV and GraphML
+python3 bots/intel.py path wlf czpardon
+```
+
+Then take the next task from `RESEARCH_QUEUE.json`, add items and links to the register, rerun `validate`, and regenerate the map from the register.
+
+## Known limitations
+
+- **Source checking is blocked here.** This environment's network policy refuses most news and court sites (all 108 source URLs failed through the proxy on 2026-12-10). `links` caches results and should be rerun from a machine that can reach them. Failures here mean "unreachable from this environment", not "dead link".
+- **Many 2026 facts rest on search summaries**, not full articles; the report flags conflicting figures (WSJ dismissal with or without prejudice, birthright vote count, GAO violation count).
+- **Status unknown as of 2026-12-06:** Supreme Court action on the $83.3M Carroll petition, the Fourth Circuit's Comey–James ruling, Trump's decision on Epstein Transparency Act II, New York appeals.
+- **The map page still holds its own copy of the data.** Generating the page from the register is the next engineering step, so the two cannot drift.
+- **Scope.** The register covers one subject (Donald Trump's record through 2026-12-06). The wider directive (all of history, both parties, global corporations and institutions) is far beyond what one session can research to this evidence standard; it is queued as separate workstreams, not claimed as done.

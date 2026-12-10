@@ -1,0 +1,65 @@
+id,from,to,type,why
+L001,tahnoon,wlf,proven_money_flow,"Aryam, his vehicle, paid $500M for 49%; $187M went to Trump-family entities."
+L002,tahnoon,chips,timing_or_shared_actors,"He chairs G42, which won chip approvals after the stake. Causation alleged by Warren, denied by WLF."
+L003,tahnoon,mgx,documented_sequence,He chairs MGX.
+L004,mgx,wlf,proven_money_flow,The $2B settled in USD1 enlarged World Liberty’s float and reserve income.
+L005,mgx,czpardon,alleged_causation,"Binance’s deal benefited WLF before Zhao’s pardon. Denied by Trump, Zhao and WLF."
+L006,wlf,occ,documented_sequence,A federal regulator granted a charter to the president’s family firm.
+L007,sun,wlf,proven_money_flow,Sun bought $75M of WLF tokens; his SEC case was later dropped (causation alleged).
+L008,memecoin,earnings,proven_money_flow,Token purchases bought ranked access; $636M in royalties.
+L009,wlf,earnings,proven_money_flow,World Liberty is a main source of the family’s crypto income.
+L010,licensing,iran,timing_or_shared_actors,States paying Trump businesses shaped war decisions; Gulf leaders persuaded him to hold off strikes in May 2026.
+L011,jet,iran,timing_or_shared_actors,"Qatar, the jet’s donor, is a key mediator in the war."
+L012,kushner,iran,timing_or_shared_actors,Gulf money flowed into Kushner’s fund while he served as Iran-war envoy; policy influence alleged.
+L013,bondi,jet,timing_or_shared_actors,"Bondi, a former registered agent for Qatar, wrote the memo clearing the jet; it is now withheld."
+L014,wlf,emol,alleged_causation,The UAE payments are the basis of the pending emoluments suit.
+L015,jet,emol,alleged_causation,Experts argue the jet raises the same constitutional problem.
+L016,settle,ballroom,proven_money_flow,YouTube’s settlement sent $22M to the ballroom by court filing.
+L017,settle,library,proven_money_flow,"$56.5M from ABC, Meta and Paramount went to the library fund."
+L018,paramount,settle,documented_sequence,Paramount’s $16M was part of the settlements; FCC approval of its merger followed within weeks.
+L019,paramount,kimmel,timing_or_shared_actors,The same FCC chair pressured both broadcasters.
+L020,donorpardons,ballroom,proven_money_flow,Herrera Velutini’s daughter gave $2.5M to the ballroom before his pardon (causation alleged).
+L021,nvidia,ballroom,timing_or_shared_actors,Nvidia gave $25M while Trump personally set its export cut.
+L022,apple,ballroom,timing_or_shared_actors,Apple gave $25M after repeated tariff exemptions.
+L023,apple,tariffs,documented_sequence,Some exemptions were granted under the IEEPA authority the Supreme Court struck down.
+L024,chips,nvidia,timing_or_shared_actors,The same export-control power approves Gulf and China chip sales.
+L025,stakes,tariffs,timing_or_shared_actors,"The government sets trade rules for firms it now owns, such as Intel."
+L026,civfraud,comeyjames,documented_sequence,"James won the fraud case against Trump; after his public demand she was indicted by his hand-picked prosecutor. Retaliatory motive alleged, not ruled on."
+L027,pulte,comeyjames,documented_sequence,Pulte’s referral started the James case.
+L028,pulte,cook,documented_sequence,Pulte’s referral was the basis for trying to fire Cook; the Supreme Court blocked it.
+L029,comeyjames,comey8647,documented_sequence,"After the first case was dismissed, Comey was indicted again in another state."
+L030,docs,ftca,documented_sequence,The Mar-a-Lago search is one basis of Trump’s $230M claim.
+L031,ftca,blanche,timing_or_shared_actors,His former defense lawyers would approve paying him.
+L032,carroll,carrolldoj,documented_sequence,Government lawyers joined the fight to erase a private judgment against him.
+L033,carrolldoj,blanche,timing_or_shared_actors,The petition was filed by a DOJ led by his former lawyers.
+L034,j6,j6pardons,documented_sequence,Defendants and allies from his own case were pardoned.
+L035,georgia,j6pardons,documented_sequence,"Co-defendants Giuliani, Meadows and Eastman were pardoned."
+L036,adams,citizens,alleged_causation,"Judge Ho: the dismissal ""smacks of a bargain"" for cooperation with immigration enforcement."
+L037,donorpardons,restitution,alleged_causation,Pardons wiped out court-ordered payments to victims (partisan estimate).
+L038,czpardon,pardonstats,documented_sequence,Part of a clemency process that mostly bypassed DOJ guidelines.
+L039,igs,pardonstats,alleged_causation,"Fewer watchdogs to scrutinize clemency, contracts and donors (critics’ inference)."
+L040,igs,ballroom,alleged_causation,No inspector general or statutory disclosure covers the ballroom fund (critics’ inference).
+L041,bolton,comeyjames,timing_or_shared_actors,Critics prosecuted at the same time; Bolton’s case began under Biden and ended in a guilty plea.
+L042,obliterated,iran,documented_sequence,A war over a program claimed destroyed.
+L043,hormuz,iran,documented_sequence,War claims contradicted by events.
+L044,eightwars,iran,documented_sequence,"The ""peacemaker"" count overlaps a new war."
+L045,iran,gas,documented_sequence,"PolitiFact: the war is the main cause of the price spike behind the false ""$1.85"" claim."
+L046,boats,venezuela,documented_sequence,"The same ""narco-terrorist"" armed-conflict theory led to the Maduro operation and an oil deal (oil motive alleged)."
+L047,iran,impound,alleged_causation,War costs and tariff refunds strain a budget the executive reshapes (inference).
+L048,tariffs,impound,alleged_causation,"Executive claims over taxing and spending powers, both found unlawful."
+L049,tariffs,greenland,documented_sequence,Tariff threats used for territorial aims against an ally.
+L050,econ,tariffs,documented_sequence,"""Foreigners pay"" claims about tariffs that were later struck down."
+L051,bls,gdp,documented_sequence,"Same template: discredit unfavourable data, then its producer."
+L052,bls,stolen,documented_sequence,Same template applied to elections.
+L053,dccrime,guard,documented_sequence,Exaggerated crime claims justified deployments that courts later curbed.
+L054,contractors,deaths,documented_sequence,"Detention expansion: population up 77%, deaths more than tripled."
+L055,perdomo,citizens,documented_sequence,Court-approved appearance-based stops produce citizen detentions.
+L056,minneapolis,guard,timing_or_shared_actors,Federal force deployed into cities over local objections.
+L057,aea,abrego,documented_sequence,The CECOT flights that wrongly removed Abrego Garcia.
+L058,abrego,thirdcountry,documented_sequence,"One case runs through removal, vindictive prosecution and departure."
+L059,elections,stolen,timing_or_shared_actors,Elections orders rest on the false stolen-election narrative.
+L060,epsteinT,wsj,documented_sequence,"The birthday-letter story led to a $10B suit, dismissed twice."
+L061,epsteinDOJ,bondi,timing_or_shared_actors,Bondi was subpoenaed over the files and fired a month later; reason not established.
+L062,blanche,maxwell,timing_or_shared_actors,Trump’s former lawyer interviewed Maxwell; she was moved days later. Clemency motive alleged.
+L063,blanche,epsteinDOJ,timing_or_shared_actors,The same former defense lawyer controls the Epstein releases.
+L064,bondi,blanche,documented_sequence,Bondi’s firing made Blanche acting Attorney General.
