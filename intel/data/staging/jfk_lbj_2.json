@@ -1,0 +1,609 @@
+{
+ "items": [
+  {
+   "id": "jl1960fraud",
+   "area": "newdeal",
+   "level": "state",
+   "title": "Claims that Democratic vote fraud in Illinois and Texas gave Kennedy the 1960 election",
+   "grade": "g5",
+   "date": "1960–1962",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "After Kennedy's narrow 1960 wins in Illinois and Texas, Republicans alleged vote fraud by Chicago's Daley machine and in Texas. A U.S. attorney and a Cook County grand jury investigated; a handful of Chicago election workers were jailed and hundreds of others indicted were acquitted. A recount sought by Cook County State's Attorney Benjamin Adamowski found small undercounts, and later studies concluded the discrepancies were too small to change the Illinois result; the Texas allegations were never proved.",
+   "response": "Nixon declined to demand a recount or contest the result and asked reporter Earl Mazo to stop his fraud series; he later wrote that fraud occurred in both states. Democrats denied that fraud changed the outcome.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-drama-behind-president-kennedys-1960-election-win"
+    },
+    {
+     "name": "JSTOR Daily",
+     "url": "https://daily.jstor.org/should-nixon-have-demanded-a-recount"
+    },
+    {
+     "name": "Slate: Was Nixon Robbed?",
+     "url": "https://slate.com/news-and-politics/2000/10/was-nixon-robbed.html"
+    }
+   ]
+  },
+  {
+   "id": "jlmissilegap",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Kennedy's 1960 'missile gap' charge: the U.S. was in fact far ahead of the Soviet Union",
+   "grade": "g6",
+   "date": "1958–1961",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Kennedy campaigned in 1960 on a 'missile gap' favoring the Soviet Union. Corona satellite photography reviewed in early 1961 showed no gap; Defense Secretary McNamara said in February 1961 there were no signs of a Soviet crash ICBM effort, and Deputy Secretary Roswell Gilpatric said publicly in October 1961 that U.S. forces were vastly superior. A September 1961 intelligence estimate put Soviet ICBMs at no more than 25. Kennedy had received an intelligence briefing on Soviet missiles in July 1960.",
+   "response": "Defenders note that Air Force and some intelligence estimates in the late 1950s did project a Soviet lead; historians debate how much Kennedy knew and whether he ignored the briefing because the issue helped his campaign.",
+   "sources": [
+    {
+     "name": "Britannica: Missile gap",
+     "url": "https://www.britannica.com/topic/missile-gap"
+    },
+    {
+     "name": "Arms Control Association: The Missile Gap Myth",
+     "url": "https://www.armscontrol.org/act/2011-05/missile-gap-myth-and-its-progeny"
+    },
+    {
+     "name": "The Space Review (Dwayne Day)",
+     "url": "https://thespacereview.com/article/523/1"
+    }
+   ]
+  },
+  {
+   "id": "jlbayofpigs",
+   "area": "watergate",
+   "level": "president",
+   "title": "Bay of Pigs invasion fails; over 1,100 CIA-trained exiles captured",
+   "grade": "dt",
+   "date": "April 1961–December 1962",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On April 17, 1961, about 1,400 CIA-trained Cuban exiles of Brigade 2506, under a plan inherited from Eisenhower and approved by Kennedy, landed at the Bay of Pigs and were defeated within days. More than 1,100 were captured; after 20 months in prison 1,113 were released in December 1962 in exchange for about $53 million in food and medicine negotiated by James Donovan.",
+   "response": "Kennedy publicly accepted responsibility ('victory has a hundred fathers and defeat is an orphan') while denying U.S. forces would intervene; he later replaced CIA leadership.",
+   "sources": [
+    {
+     "name": "State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs"
+    },
+    {
+     "name": "JFK Library",
+     "url": "https://JFKLibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs"
+    },
+    {
+     "name": "CIA: The Negotiator",
+     "url": "https://www.cia.gov/stories/story/the-negotiator"
+    }
+   ]
+  },
+  {
+   "id": "jlmongoose",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Kennedy authorizes Operation Mongoose covert campaign against Castro's Cuba",
+   "grade": "g4",
+   "date": "November 1961–October 1962",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "At a White House meeting on November 3, 1961, Kennedy authorized a covert program to undermine the Castro government, codenamed Operation Mongoose and run by Edward Lansdale with the CIA's Task Force W and the Pentagon, overseen by the Special Group (Augmented) with Attorney General Robert Kennedy closely involved. It included sabotage, propaganda and plans for an internal revolt; some actions were carried out, but it was suspended during the October 1962 missile crisis. The Church Committee later examined how CIA assassination plots against Castro overlapped the same period.",
+   "response": "The administration treated Mongoose as a secret program and never acknowledged it publicly at the time; the Church Committee found no evidence Kennedy authorized assassination, though officials disputed what 'getting rid of' Castro meant.",
+   "sources": [
+    {
+     "name": "FRUS 1961–63 vol. X, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1961-63v10/d270"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2019-10-03/kennedy-cuba-operation-mongoose"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/rfk-operation-mongoose"
+    }
+   ]
+  },
+  {
+   "id": "jlexner",
+   "area": "watergate",
+   "level": "president",
+   "title": "Church Committee: Kennedy's 'close friend' Judith Campbell Exner also knew mobsters Giancana and Roselli",
+   "grade": "g4",
+   "date": "1960–1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The Senate Church Committee's 1975 interim report on assassination plots disclosed that a 'close friend' of President Kennedy had frequent contact with Sam Giancana and John Roselli, the Mafia figures the CIA had recruited for plots against Castro; FBI Director Hoover had briefed the White House on the link in 1962. The friend was later identified as Judith Campbell Exner. Giancana was killed in June 1975 just before he was due to testify.",
+   "response": "The committee withheld her name and sex, judging the relationship irrelevant to its CIA inquiry; Kennedy loyalists disputed Exner's later claims that she carried messages between Kennedy and Giancana, which were never corroborated.",
+   "sources": [
+    {
+     "name": "Time: J.F.K. and the Mobsters' Moll",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,945439-1,00.html"
+    },
+    {
+     "name": "Senate Intelligence Committee: Church Committee reports",
+     "url": "https://www.intelligence.senate.gov/resources/intelligence-related-commissions/"
+    },
+    {
+     "name": "Wikipedia: Judith Exner",
+     "url": "https://en.wikipedia.org/wiki/Judith_Exner"
+    }
+   ]
+  },
+  {
+   "id": "jlmissilecrisis",
+   "area": "watergate",
+   "level": "president",
+   "title": "Kennedy ends the Cuban Missile Crisis, with a secret Jupiter-missile trade kept from the public",
+   "grade": "ac",
+   "date": "October 1962–April 1963",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "After U-2 photos found Soviet missiles in Cuba in October 1962, Kennedy imposed a naval 'quarantine' and negotiated their withdrawal in exchange for a public no-invasion pledge. Robert Kennedy also privately assured Soviet Ambassador Dobrynin that U.S. Jupiter missiles would be removed from Turkey; they were withdrawn in April 1963. The few officials who knew kept the trade secret, and it was fully confirmed only in 1989.",
+   "response": "Kennedy aides long presented the outcome as Soviet capitulation; they said secrecy was needed to protect NATO unity.",
+   "sources": [
+    {
+     "name": "State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+    },
+    {
+     "name": "National Security Archive: Jupiter missiles",
+     "url": "https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile"
+    },
+    {
+     "name": "National Security Archive: The Cover-Up",
+     "url": "https://nsarchive.gwu.edu/media/cuban-missile-crisis-cover"
+    }
+   ]
+  },
+  {
+   "id": "jlequalpay",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Kennedy signs the Equal Pay Act of 1963",
+   "grade": "lw",
+   "date": "June 10, 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Both",
+   "finding": "The Equal Pay Act (Public Law 88-38), enacted as an amendment to the Fair Labor Standards Act and signed June 10, 1963, bars sex-based pay differences for equal work. Kennedy's proposal covered 'comparable' work, but Congress narrowed it to 'equal' work. Enforcement moved from the Labor Department to the EEOC in 1978–79.",
+   "response": "Kennedy called it a first step; business groups had won the narrower 'equal work' standard.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/equal-pay-act.htm"
+    },
+    {
+     "name": "American Presidency Project: signing remarks",
+     "url": "https://www.presidency.ucsb.edu/documents/remarks-upon-signing-the-equal-pay-act"
+    },
+    {
+     "name": "EEOC",
+     "url": "https://www.eeoc.gov/index%2Ephp/newsroom/equal-pay-act-signed-50-years-ago-today"
+    }
+   ]
+  },
+  {
+   "id": "jltestban",
+   "area": "watergate",
+   "level": "president",
+   "title": "Limited Test Ban Treaty ends atmospheric nuclear testing; Senate approves 80–19",
+   "grade": "ac",
+   "date": "August–October 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The U.S., U.K. and Soviet Union signed the Limited Test Ban Treaty in Moscow on August 5, 1963, banning nuclear tests in the atmosphere, outer space and under water. After a Kennedy public campaign and grudging Joint Chiefs endorsement, the Senate consented 80–19 on September 24, 1963, and it entered into force October 10.",
+   "response": "Opponents, including Edward Teller and some Republican and Southern Democratic senators, argued it would weaken U.S. deterrence and was hard to verify.",
+   "sources": [
+    {
+     "name": "National Archives: Milestone Documents",
+     "url": "https://www.archives.gov/milestone-documents/test-ban-treaty"
+    },
+    {
+     "name": "JFK Library",
+     "url": "https://jfklibrary.org/JFK/JFK-in-History/Nuclear-Test-Ban-Treaty.aspx"
+    },
+    {
+     "name": "FRUS 1961–63 vol. VII, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1961-63v07/d366"
+    }
+   ]
+  },
+  {
+   "id": "jlkingwiretap",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Attorney General Robert Kennedy authorizes FBI wiretaps on Martin Luther King Jr.",
+   "grade": "g4",
+   "date": "October 1963–1966",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "At J. Edgar Hoover's request of October 7, 1963, citing King's ties to former Communist associate Stanley Levison, Attorney General Robert Kennedy approved on October 10 wiretaps on King's home and SCLC offices 'on a trial basis'. The Church Committee found the FBI then expanded to hotel-room microphones from January 1964 without Kennedy's authorization and used the material in a campaign to discredit King. Warrantless national-security wiretaps were not then subject to court approval.",
+   "response": "Robert Kennedy's defenders say he approved the taps to disprove Hoover's communism charge and protect the civil rights bill; the King Institute and Church Committee note the surveillance found no evidence King was under Communist control.",
+   "sources": [
+    {
+     "name": "Stanford King Institute: FBI",
+     "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/martin-luther-king-jr-fbi-j-edgar-hoover-communism"
+    },
+    {
+     "name": "NY Review of Books (1976)",
+     "url": "https://www.nybooks.com/articles/1976/11/11/the-campaign-to-destroy-martin-luther-king/"
+    }
+   ]
+  },
+  {
+   "id": "jlwarren",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Warren Commission finds Oswald acted alone; House committee's 1979 'probable conspiracy' rests on discredited acoustics",
+   "grade": "nf",
+   "date": "1964–1982",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Johnson created the Warren Commission, which reported in September 1964 that Lee Harvey Oswald fired the shots that killed Kennedy and found no evidence of a conspiracy. The House Select Committee on Assassinations (1979) agreed Oswald fired the fatal shots but, relying on a police Dictabelt recording, found a 'high probability' of a second gunman; four of twelve members dissented. A 1982 National Academy of Sciences panel found the acoustic data did not support a second gunman.",
+   "response": "The HSCA said the Commission acted in good faith but stated its conclusions too definitively and that the CIA and FBI withheld information, including on the anti-Castro plots.",
+   "sources": [
+    {
+     "name": "National Archives: HSCA report",
+     "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1a"
+    },
+    {
+     "name": "Britannica: Conspiracy theories",
+     "url": "https://www.britannica.com:443/event/assassination-of-John-F-Kennedy/Conspiracy-theories"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/biographies/oswald/conspiracy-cases-for-and-against/"
+    }
+   ]
+  },
+  {
+   "id": "jl64convention",
+   "area": "watergate",
+   "level": "president",
+   "title": "FBI 'special squad' at the 1964 Democratic convention reports political intelligence to Johnson aides",
+   "grade": "g2",
+   "date": "August 1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "At Johnson's request, Hoover sent a roughly 30-agent FBI team to the August 1964 Atlantic City convention, nominally to watch for violence. Using informants, wiretaps on King's hotel room and SCLC and civil rights offices, and agents posing as NBC reporters, it sent reports on the Mississippi Freedom Democratic Party challenge and other intraparty maneuvering to White House aides Walter Jenkins and Bill Moyers. The Church Committee (1976) found the FBI was used to gather political intelligence for the Johnson administration, calling it an abuse.",
+   "response": "FBI officials, including Cartha DeLoach, told the committee the squad's purpose was security and that political information was incidental; Johnson aides said they wanted warning of disruptions.",
+   "sources": [
+    {
+     "name": "Church Committee Book II (AARC)",
+     "url": "https://www.aarclibrary.org/publib/church/reports/book2/pdf/ChurchB2_3E_Abuse.pdf"
+    },
+    {
+     "name": "Time (1975)",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,879504-2,00.html"
+    },
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    }
+   ]
+  },
+  {
+   "id": "jlpentpapers",
+   "area": "watergate",
+   "level": "president",
+   "title": "Pentagon Papers show Johnson planned Vietnam escalation while campaigning against a wider war",
+   "grade": "g6",
+   "date": "1964–1965 (published 1971)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "The Defense Department's secret study of Vietnam decision-making, leaked by Daniel Ellsberg and published in 1971, showed that the administration intensified covert raids on North Vietnam and from spring 1964 planned an overt air war, while Johnson told 1964 campaign audiences he sought no wider war. Covert operations near the Gulf of Tonkin were not disclosed when Congress passed the prepared Tonkin resolution, and the 1965 ground-troop expansion was initially played down. The study found similar public-private gaps under Truman, Eisenhower and Kennedy.",
+   "response": "Johnson's defenders and some historians argue contingency planning was not a decision and that Johnson had not committed to bombing before the election; the full study was declassified in 2011.",
+   "sources": [
+    {
+     "name": "Britannica: Pentagon Papers",
+     "url": "https://www.britannica.com/topic/Pentagon-Papers"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/pentagon-papers"
+    },
+    {
+     "name": "Pulitzer Prize: New York Times 1972",
+     "url": "https://www.pulitzer.org/winners/new-york-times-1"
+    }
+   ]
+  },
+  {
+   "id": "jlimmig65",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Immigration and Nationality Act of 1965 abolishes national-origins quotas",
+   "grade": "lw",
+   "date": "October 3, 1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Johnson signed the Hart-Celler Act at the Statue of Liberty on October 3, 1965; it took full effect June 30, 1968. It ended the national-origins formula in place since the 1920s, which had favored northern and western Europe, and replaced it with equal per-country ceilings and preferences for family reunification and skills. It also imposed the first numerical cap on Western Hemisphere immigration. It is the framework of current U.S. immigration law.",
+   "response": "Supporters, including Johnson, predicted it would not greatly change the size or makeup of immigration; it in fact shifted immigration toward Asia and Latin America.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Immigration_and_Naturalization_Act_of_1965"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/immigration-act-1965-changes"
+    },
+    {
+     "name": "CBP history timeline",
+     "url": "https://www.cbp.gov/about/history/timeline/timeline-date/1965"
+    }
+   ]
+  },
+  {
+   "id": "jlfairhousing",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Fair Housing Act (Title VIII, Civil Rights Act of 1968) bans housing discrimination",
+   "grade": "lw",
+   "date": "April 11, 1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After stalling since 1966, the fair-housing bill passed days after Martin Luther King Jr.'s April 4, 1968 assassination and the riots that followed; Johnson signed it April 11. It barred discrimination in the sale, rental and financing of housing by race, color, religion and national origin, later extended to sex, disability and familial status. The Justice Department began enforcement suits under it, including the 1973 case against Fred and Donald Trump.",
+   "response": "Critics argued its original enforcement powers were weak; Congress strengthened them in 1988. The same law included the Anti-Riot Act provisions criticized by civil libertarians.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://justice.gov/crt/1968-and-beginnings-federal-enforcement-fair-housing1"
+    },
+    {
+     "name": "Britannica: Fair Housing Act",
+     "url": "https://www.britannica.com/topic/Fair-Housing-Act"
+    },
+    {
+     "name": "History.com",
+     "url": "https://history.com/articles/fair-housing-act"
+    }
+   ]
+  },
+  {
+   "id": "jlchennault",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Johnson orders FBI wiretap and surveillance in the 1968 Chennault affair",
+   "grade": "g4",
+   "date": "October–November 1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "In the final days of the 1968 campaign, Johnson had the FBI wiretap the South Vietnamese embassy and tail Republican fundraiser Anna Chennault, who was urging Saigon to stay away from Paris peace talks until after the election. The intercepts showed Chennault saying she spoke for the Nixon campaign, but Johnson lacked direct evidence against Nixon and did not go public; Humphrey also chose not to disclose it. The Church Committee cited the 1968 checks, including of Spiro Agnew's phone records, as political use of the FBI.",
+   "response": "Johnson privately called the interference 'treason' but said he could not reveal the source; Nixon denied involvement, though notes by aide H.R. Haldeman found later indicate he directed efforts to slow the talks.",
+   "sources": [
+    {
+     "name": "FRUS 1964–68 vol. VII, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1964-68v07/d212"
+    },
+    {
+     "name": "UVA Miller Center Presidential Recordings",
+     "url": "https://prde.upress.virginia.edu/conversations/4006140"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/notes-nixon-aide-suggest-he-did-interfere-1968-peace-talks-180961627/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "jlfortas48",
+   "to": "jl1948box13",
+   "type": "s",
+   "why": "Fortas won the Supreme Court stay that kept Johnson on the November 1948 ballot after the Box 13 dispute."
+  },
+  {
+   "from": "jl1948box13",
+   "to": "jlktbc",
+   "type": "t",
+   "why": "Johnson's narrow 1948 Senate win came as the family's KTBC broadcasting holdings grew under FCC approvals."
+  },
+  {
+   "from": "jlbrownroot",
+   "to": "jl1948box13",
+   "type": "t",
+   "why": "Brown & Root's Herman and George Brown were major backers of Johnson's Senate campaigns, including 1948."
+  },
+  {
+   "from": "jlbrownroot",
+   "to": "jlrmk",
+   "type": "s",
+   "why": "The Brown & Root relationship begun with 1940s contracts and donations continued to Vietnam base contracts in the RMK-BRJ consortium."
+  },
+  {
+   "from": "jlestes",
+   "to": "jlestesusda",
+   "type": "s",
+   "why": "Estes's cotton-allotment schemes led to the USDA penalties and advisory-board controversy."
+  },
+  {
+   "from": "jlestes",
+   "to": "jlmarshall",
+   "type": "s",
+   "why": "Estes made the uncorroborated Marshall death allegation against Johnson decades after his own conviction."
+  },
+  {
+   "from": "jlfortas48",
+   "to": "scfortas",
+   "type": "t",
+   "why": "Fortas, who won Johnson's 1948 ballot case, was later made a justice by Johnson and resigned in 1969."
+  },
+  {
+   "from": "jlktbc",
+   "to": "wbobbybaker",
+   "type": "t",
+   "why": "The Bobby Baker inquiry heard testimony that an insurance agent bought KTBC advertising after selling Johnson life insurance."
+  },
+  {
+   "from": "jlktbc",
+   "to": "paramount",
+   "type": "t",
+   "why": "Both involve FCC licensing decisions entangled with a president's or his family's interests."
+  },
+  {
+   "from": "jl1960fraud",
+   "to": "stolen",
+   "type": "t",
+   "why": "Both are claims that fraud decided a presidential election; in 1960 the losing candidate declined to contest the result."
+  },
+  {
+   "from": "jlbayofpigs",
+   "to": "jlmongoose",
+   "type": "s",
+   "why": "After the Bay of Pigs failure, Kennedy ordered a review that led to Operation Mongoose in November 1961."
+  },
+  {
+   "from": "jlmongoose",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Church Committee examined the CIA's Castro assassination plots run alongside Mongoose."
+  },
+  {
+   "from": "jlexner",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Exner-Giancana link surfaced in the Church Committee's report on assassination plots that used Giancana and Roselli."
+  },
+  {
+   "from": "jlmongoose",
+   "to": "jlmissilecrisis",
+   "type": "s",
+   "why": "Soviet fears of a U.S. invasion amid Mongoose helped prompt the missile deployment; Mongoose was suspended during the crisis."
+  },
+  {
+   "from": "jlmissilecrisis",
+   "to": "jltestban",
+   "type": "s",
+   "why": "The near-war of October 1962 spurred the 1963 test-ban negotiations and the Moscow hotline."
+  },
+  {
+   "from": "jlkingwiretap",
+   "to": "wcointelpro",
+   "type": "s",
+   "why": "The 1963 King wiretaps fed the FBI campaign against King later exposed as part of COINTELPRO-era abuses."
+  },
+  {
+   "from": "jlkingwiretap",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee documented the King wiretaps and their unauthorized expansion."
+  },
+  {
+   "from": "jlkingwiretap",
+   "to": "wfisa",
+   "type": "s",
+   "why": "Warrantless national-security wiretaps like those on King led Congress to require FISA court warrants in 1978."
+  },
+  {
+   "from": "jl64convention",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee's Book II documented the FBI's 1964 convention squad as political misuse of the FBI."
+  },
+  {
+   "from": "jl64convention",
+   "to": "jlkingwiretap",
+   "type": "s",
+   "why": "The convention squad used wiretaps on King's Atlantic City hotel room that followed the 1963 authorization."
+  },
+  {
+   "from": "jlchennault",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee cited the 1968 Chennault surveillance and Agnew phone checks as political use of the FBI."
+  },
+  {
+   "from": "jl64convention",
+   "to": "kfbiterm",
+   "type": "s",
+   "why": "Revelations of Hoover-era political use of the FBI led Congress to limit FBI directors to ten-year terms."
+  },
+  {
+   "from": "jlpentpapers",
+   "to": "wtonkin",
+   "type": "s",
+   "why": "The Pentagon Papers showed covert raids behind the Tonkin incident were concealed when Congress passed the resolution."
+  },
+  {
+   "from": "jlpentpapers",
+   "to": "wpentagonpapers",
+   "type": "s",
+   "why": "The study of Johnson-era decisions was the document Nixon tried to suppress in NYT v. United States."
+  },
+  {
+   "from": "jlpentpapers",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "Disclosures of executive deception on Vietnam built support for the 1973 War Powers Resolution."
+  },
+  {
+   "from": "jlrmk",
+   "to": "jlpentpapers",
+   "type": "t",
+   "why": "RMK-BRJ's Vietnam construction contracts expanded with the escalation the Pentagon Papers describe."
+  },
+  {
+   "from": "jlequalpay",
+   "to": "kcra64",
+   "type": "s",
+   "why": "The Equal Pay Act was followed a year later by Title VII, which broadened bans on sex discrimination in employment."
+  },
+  {
+   "from": "kcra64",
+   "to": "jlfairhousing",
+   "type": "s",
+   "why": "The 1968 Fair Housing Act extended the 1964 Act's anti-discrimination framework to housing."
+  },
+  {
+   "from": "jlfairhousing",
+   "to": "thousing73",
+   "type": "s",
+   "why": "The Justice Department's 1973 suit against Fred and Donald Trump was brought under the Fair Housing Act."
+  },
+  {
+   "from": "jlimmig65",
+   "to": "ptravelban",
+   "type": "s",
+   "why": "Trump v. Hawaii weighed the travel ban against the 1965 Act's ban on nationality discrimination in immigrant visas."
+  },
+  {
+   "from": "jlimmig65",
+   "to": "birthright",
+   "type": "t",
+   "why": "Both concern the statutory and constitutional framework of who may immigrate and become a citizen."
+  },
+  {
+   "from": "jlwarren",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The HSCA found the CIA withheld the Castro plots from the Warren Commission, later documented by the Church Committee."
+  },
+  {
+   "from": "jltestban",
+   "to": "kmedicare",
+   "type": "t",
+   "why": "Both are signature Kennedy–Johnson era legislative and treaty achievements approved by bipartisan Senate votes in 1963–65."
+  }
+ ]
+}

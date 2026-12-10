@@ -1122,3 +1122,120 @@ L1120,seensign,xcraig,timing_or_shared_actors,Ensign and Craig were Republican s
 L1121,seedwards,cfeca,documented_sequence,Edwards was charged under federal campaign contribution limits created by the Federal Election Campaign Act.
 L1122,semenendez15,cmcdonnellv,documented_sequence,"The judge cited McDonnell v. United States in acquitting Menendez on some counts, which led prosecutors to drop the case."
 L1123,semenendez15,cmenendez,documented_sequence,"After the first case collapsed, Menendez was indicted again in 2023 and convicted in 2024."
+L1124,tcbannon,j6,timing_or_shared_actors,Bannon's contempt case grew out of the House investigation of the same January 6 events later charged against Trump.
+L1125,tcnavarro,tcbannon,timing_or_shared_actors,"Same charge, same committee and same four-month sentence for two Trump advisers."
+L1126,tcbannonwall,pmuellerpardon,timing_or_shared_actors,Bannon's federal wall-fraud pardon came in the same first-term clemency wave; the state case proceeded anyway.
+L1127,tcbannonwall,kpardonclause,documented_sequence,"Presidential pardons reach only federal offenses, so New York could still prosecute Bannon."
+L1128,tcweisstax,taxfraud,documented_sequence,Weisselberg's plea and testimony led to the Trump Organization's tax-fraud conviction.
+L1129,tcweissperj,civfraud,documented_sequence,His perjury plea concerned false testimony in the New York civil fraud case.
+L1130,tcweissperj,tcweisstax,timing_or_shared_actors,Second criminal case against the same Trump CFO.
+L1131,tcgiulibar,stolen,documented_sequence,The disbarment rested on Giuliani's false 2020 'stolen election' statements.
+L1132,tcgiuli148,georgia,timing_or_shared_actors,Giuliani's false claims about Freeman and Moss were also part of the Georgia racketeering indictment.
+L1133,tcgiuli148,foparnas,timing_or_shared_actors,Parnas and Fruman were Giuliani's associates in the Ukraine campaign.
+L1134,tceastman,j6,documented_sequence,Eastman's electoral-count plan is central to the federal January 6 case in which he was an unindicted co-conspirator.
+L1135,tceastman,j6pardons,documented_sequence,"Eastman was among the fake-elector-plan allies pardoned federally in 2025, which did not affect state bar discipline."
+L1136,tcclark,j6,documented_sequence,Clark's Georgia letter push is described in the federal January 6 indictment.
+L1137,tcclark,georgia,documented_sequence,Clark was a defendant in the Georgia case before its 2025 dismissal.
+L1138,tcpowell,georgia,documented_sequence,Powell's plea came in the Georgia racketeering case.
+L1139,tcellis,georgia,documented_sequence,Ellis's plea came in the Georgia racketeering case.
+L1140,tcchesebro,georgia,documented_sequence,Chesebro's plea came in the Georgia racketeering case.
+L1141,tcchesebro,j6pardons,documented_sequence,"Chesebro, Powell and Ellis were among those named in Trump's November 2025 fake-elector pardon."
+L1142,tcmeadows,georgia,documented_sequence,Meadows's charges ended with the dismissal of the Georgia case.
+L1143,tcmeadows,sctrumpvus,timing_or_shared_actors,Meadows cited presidential immunity arguments in seeking Supreme Court review.
+L1144,tcnauta,docs,documented_sequence,Nauta and De Oliveira were Trump's co-defendants in the classified documents case.
+L1145,tcnauta,sccannon,documented_sequence,Cannon's dismissal of the case set up the appeal that DOJ then dropped.
+L1146,tcbarrack,tahnoon,timing_or_shared_actors,Barrack's alleged UAE contacts involved the same Abu Dhabi leadership later tied to Trump family deals.
+L1147,tchegsig,yemen,documented_sequence,The Signal chat discussed the March 2025 Yemen strikes.
+L1148,tcwitkoff,wlf,documented_sequence,Witkoff co-founded World Liberty and his son sold the UAE deal.
+L1149,tcwitkoff,mgx,documented_sequence,Zach Witkoff announced the MGX $2 billion deal using World Liberty's USD1.
+L1150,tcwitkoff,jet,documented_sequence,Witkoff helped broker Qatar's offer of the 747.
+L1151,cfmckinsey,cpurdue,documented_sequence,McKinsey's criminal case stems from its advice to Purdue on boosting OxyContin sales.
+L1152,cfinsys,cpurdue,timing_or_shared_actors,"Both are opioid makers convicted for marketing practices; Insys executives, unlike the Sacklers, were prosecuted individually."
+L1153,cfdistrib,cpurdue,timing_or_shared_actors,Distributor and manufacturer settlements resolved parallel state opioid claims.
+L1154,cfjjtalc,cpurdue,documented_sequence,The 2024 Supreme Court ruling against Purdue's nonconsensual third-party releases shaped the Red River judge's rejection of J&J's releases.
+L1155,cfjjrisperdal,bpfizer,timing_or_shared_actors,Part of the same wave of off-label marketing pleas by large drugmakers under the False Claims Act.
+L1156,cfgsk,bpfizer,timing_or_shared_actors,GSK's $3 billion topped Pfizer's $2.3 billion as the largest health-fraud settlement.
+L1157,cfabbott,cfjjrisperdal,timing_or_shared_actors,Both pleas involved promoting drugs to sedate elderly dementia patients.
+L1158,cftobaccoceos,cftobaccomsa,documented_sequence,The testimony and leaked documents fueled the state lawsuits that ended in the 1998 settlement.
+L1159,cftobaccomsa,cftobaccorico,documented_sequence,"The federal RICO suit followed a year after the states' settlement, which did not cover federal claims."
+L1160,cftobaccocut,cftobaccorico,documented_sequence,The reduced remedy request shaped the limited outcome of the RICO case.
+L1161,cftobaccoceos,cftobaccorico,documented_sequence,Kessler's findings relied on the same addiction denials contradicted by internal documents.
+L1162,cfmadoff,cfmadoffsec,documented_sequence,Madoff's confession prompted the inspector general's review of the SEC's missed warnings.
+L1163,cfstanford,cfmadoffsec,timing_or_shared_actors,Kotz found parallel SEC failures in both Ponzi schemes.
+L1164,cfmilken,cfmilkenpardon,documented_sequence,The pardon erased Milken's 1990 felony convictions.
+L1165,cfmilkenpardon,donorpardons,timing_or_shared_actors,"Milken's clemency, urged by wealthy donors, is an early example of the donor-linked pardon pattern."
+L1166,cfmilkenpardon,pardonstats,documented_sequence,"The Milken pardon bypassed the Pardon Attorney process, as many later grants did."
+L1167,cfmilkenpardon,cblago,timing_or_shared_actors,Milken's pardon and Blagojevich's commutation were announced the same day.
+L1168,cfmilken,psandl,timing_or_shared_actors,"Drexel junk bonds were heavily held by savings and loans that later failed, including Lincoln Savings."
+L1169,cfarchegos,bltcm,timing_or_shared_actors,Both were leveraged fund collapses that imposed large losses on major banks.
+L1170,civaldez,ciexxonbaker,documented_sequence,The Valdez spill's private damages case produced the Supreme Court's 1:1 punitive-damages cap.
+L1171,cipgesanbruno,cipgecamp,documented_sequence,PG&E was still on federal criminal probation from the San Bruno case when its equipment started the Camp Fire.
+L1172,cigmignition,citoyota,documented_sequence,The SDNY modeled GM's deferred prosecution and forfeiture on the Toyota agreement a year earlier.
+L1173,civwdiesel,cboeing,timing_or_shared_actors,Both are corporate pleas or deals for defrauding regulators; Boeing's case ended with the charge dropped rather than a plea.
+L1174,cstdoil,ciexxonclimate,documented_sequence,ExxonMobil descends from the Standard Oil companies broken up in 1911.
+L1175,civaldez,zbpplea,timing_or_shared_actors,Valdez set the environmental-penalty record that BP's 2013 Deepwater Horizon plea far exceeded.
+L1176,cibhopal,ciroundup,timing_or_shared_actors,"Union Carbide and Monsanto were both U.S. chemical makers whose liabilities passed to buyers (Dow, Bayer)."
+L1177,ciroundup,cidurnell,documented_sequence,The Roundup litigation wave led Bayer to seek Supreme Court preemption of failure-to-warn claims.
+L1178,cipfaswater,ci3mearplug,timing_or_shared_actors,"3M faced its two largest mass-tort settlements, PFAS and earplugs, in the same year."
+L1179,bstaggers,cieastpal,timing_or_shared_actors,Rail deregulation since the Staggers Act framed the debate over safety rules after East Palestine.
+L1180,zubb,cidukecoalash,timing_or_shared_actors,Both were Obama-era criminal cases over Appalachian coal operations' safety and environmental failures.
+L1181,cidukecoalash,cipgesanbruno,timing_or_shared_actors,Both utilities were placed on federal criminal probation with monitors in the mid-2010s.
+L1182,tcpruittbooth,pukrainehold,timing_or_shared_actors,GAO used the same Antideficiency Act authority to find agency spending unlawful in both cases.
+L1183,tczinkeig,zhatchosc,timing_or_shared_actors,Both are watchdog findings of ethics violations by senior first-term Trump officials that produced no penalty.
+L1184,tckushclear,fopifaffinity,timing_or_shared_actors,The foreign-influence concerns flagged in Kushner's clearance review preceded Gulf funding of his Affinity Partners.
+L1185,tckushclear,kushner,timing_or_shared_actors,"Kushner returned to a government envoy role while running Affinity, renewing the conflict concerns raised in 2019."
+L1186,tcivankatm,fochinatm,timing_or_shared_actors,China's trademark grants to the president and to his daughter's brand came during the same trade talks.
+L1187,tcivankatm,hemolclause,timing_or_shared_actors,Critics argued foreign trademark grants to family businesses raised Emoluments Clause questions never adjudicated.
+L1188,tcivankatm,tckushclear,timing_or_shared_actors,Ivanka Trump received her clearance the same day as Kushner while holding foreign business interests.
+L1189,tcinaugdc,pemolsuits,timing_or_shared_actors,Both concern payments into the Trump International Hotel in Washington.
+L1190,tcinaugdc,zinaugtech,timing_or_shared_actors,"Large unrestricted inaugural donations recur in 2025, with the 2017 committee's spending as precedent."
+L1191,tczuberi,tcinaugdc,timing_or_shared_actors,"Zuberi's $900,000 donation went to the same inaugural committee later sued over its hotel spending."
+L1192,tczuberi,tcbarrack,timing_or_shared_actors,Barrack chaired the inaugural committee to which Zuberi donated; both drew federal scrutiny.
+L1193,tcgiulisettle,tcgiuli148,documented_sequence,The settlement and contempt findings resolved collection of the $148 million defamation verdict.
+L1194,tcgiulisettle,tcgiulibar,timing_or_shared_actors,Both stem from Giuliani's false 2020 election claims.
+L1195,tcgiulisettle,j6pardons,timing_or_shared_actors,"Giuliani was later among the fake-elector-related figures pardoned federally, which did not affect the civil judgment."
+L1196,tcwaltz,tchegsig,documented_sequence,Waltz set up the Signal group in which Hegseth posted strike details later faulted by the inspector general.
+L1197,tcwaltz,yemen,documented_sequence,The leaked chat concerned the March 2025 Yemen strikes.
+L1198,jlfortas48,jl1948box13,documented_sequence,Fortas won the Supreme Court stay that kept Johnson on the November 1948 ballot after the Box 13 dispute.
+L1199,jl1948box13,jlktbc,timing_or_shared_actors,Johnson's narrow 1948 Senate win came as the family's KTBC broadcasting holdings grew under FCC approvals.
+L1200,jlbrownroot,jl1948box13,timing_or_shared_actors,"Brown & Root's Herman and George Brown were major backers of Johnson's Senate campaigns, including 1948."
+L1201,jlbrownroot,jlrmk,documented_sequence,The Brown & Root relationship begun with 1940s contracts and donations continued to Vietnam base contracts in the RMK-BRJ consortium.
+L1202,jlestes,jlestesusda,documented_sequence,Estes's cotton-allotment schemes led to the USDA penalties and advisory-board controversy.
+L1203,jlestes,jlmarshall,documented_sequence,Estes made the uncorroborated Marshall death allegation against Johnson decades after his own conviction.
+L1204,jlfortas48,scfortas,timing_or_shared_actors,"Fortas, who won Johnson's 1948 ballot case, was later made a justice by Johnson and resigned in 1969."
+L1205,jlktbc,wbobbybaker,timing_or_shared_actors,The Bobby Baker inquiry heard testimony that an insurance agent bought KTBC advertising after selling Johnson life insurance.
+L1206,jlktbc,paramount,timing_or_shared_actors,Both involve FCC licensing decisions entangled with a president's or his family's interests.
+L1207,jl1960fraud,stolen,timing_or_shared_actors,Both are claims that fraud decided a presidential election; in 1960 the losing candidate declined to contest the result.
+L1208,jlbayofpigs,jlmongoose,documented_sequence,"After the Bay of Pigs failure, Kennedy ordered a review that led to Operation Mongoose in November 1961."
+L1209,jlmongoose,wassassplots,documented_sequence,The Church Committee examined the CIA's Castro assassination plots run alongside Mongoose.
+L1210,jlexner,wassassplots,documented_sequence,The Exner-Giancana link surfaced in the Church Committee's report on assassination plots that used Giancana and Roselli.
+L1211,jlmongoose,jlmissilecrisis,documented_sequence,Soviet fears of a U.S. invasion amid Mongoose helped prompt the missile deployment; Mongoose was suspended during the crisis.
+L1212,jlmissilecrisis,jltestban,documented_sequence,The near-war of October 1962 spurred the 1963 test-ban negotiations and the Moscow hotline.
+L1213,jlkingwiretap,wcointelpro,documented_sequence,The 1963 King wiretaps fed the FBI campaign against King later exposed as part of COINTELPRO-era abuses.
+L1214,jlkingwiretap,wchurch,documented_sequence,The Church Committee documented the King wiretaps and their unauthorized expansion.
+L1215,jlkingwiretap,wfisa,documented_sequence,Warrantless national-security wiretaps like those on King led Congress to require FISA court warrants in 1978.
+L1216,jl64convention,wchurch,documented_sequence,The Church Committee's Book II documented the FBI's 1964 convention squad as political misuse of the FBI.
+L1217,jl64convention,jlkingwiretap,documented_sequence,The convention squad used wiretaps on King's Atlantic City hotel room that followed the 1963 authorization.
+L1218,jlchennault,wchurch,documented_sequence,The Church Committee cited the 1968 Chennault surveillance and Agnew phone checks as political use of the FBI.
+L1219,jl64convention,kfbiterm,documented_sequence,Revelations of Hoover-era political use of the FBI led Congress to limit FBI directors to ten-year terms.
+L1220,jlpentpapers,wtonkin,documented_sequence,The Pentagon Papers showed covert raids behind the Tonkin incident were concealed when Congress passed the resolution.
+L1221,jlpentpapers,wpentagonpapers,documented_sequence,The study of Johnson-era decisions was the document Nixon tried to suppress in NYT v. United States.
+L1222,jlpentpapers,wwarpowers,documented_sequence,Disclosures of executive deception on Vietnam built support for the 1973 War Powers Resolution.
+L1223,jlrmk,jlpentpapers,timing_or_shared_actors,RMK-BRJ's Vietnam construction contracts expanded with the escalation the Pentagon Papers describe.
+L1224,jlequalpay,kcra64,documented_sequence,"The Equal Pay Act was followed a year later by Title VII, which broadened bans on sex discrimination in employment."
+L1225,kcra64,jlfairhousing,documented_sequence,The 1968 Fair Housing Act extended the 1964 Act's anti-discrimination framework to housing.
+L1226,jlfairhousing,thousing73,documented_sequence,The Justice Department's 1973 suit against Fred and Donald Trump was brought under the Fair Housing Act.
+L1227,jlimmig65,ptravelban,documented_sequence,Trump v. Hawaii weighed the travel ban against the 1965 Act's ban on nationality discrimination in immigrant visas.
+L1228,jlimmig65,birthright,timing_or_shared_actors,Both concern the statutory and constitutional framework of who may immigrate and become a citizen.
+L1229,jlwarren,wassassplots,documented_sequence,"The HSCA found the CIA withheld the Castro plots from the Warren Commission, later documented by the Church Committee."
+L1230,jltestban,kmedicare,timing_or_shared_actors,Both are signature Kennedy–Johnson era legislative and treaty achievements approved by bipartisan Senate votes in 1963–65.
+L1231,cfbinance,czpardon,documented_sequence,Zhao's 2023 guilty plea is the conviction Trump pardoned in 2025.
+L1232,cfbinance,mgx,timing_or_shared_actors,MGX's $2 billion Binance investment settled in the Trump family's USD1 stablecoin while Binance sought relief from its plea.
+L1233,cfsbf,zfairshake,documented_sequence,FTX's collapse preceded the crypto industry's record Fairshake super PAC spending in 2024.
+L1234,cfsalame,cfsbf,documented_sequence,Salame's straw-donor scheme routed FTX money for Bankman-Fried.
+L1235,cfsalame,cfeca,documented_sequence,Salame was prosecuted under FECA's ban on contributions in the name of another.
+L1236,cfubs,cfcsplea,documented_sequence,The UBS case opened the offshore-banking crackdown that led to Credit Suisse's guilty plea.
+L1237,cfbofa,ccountrywide,documented_sequence,The settlement covered Countrywide mortgage securities that Bank of America acquired in 2008.
+L1238,cfbofa,bjpm13,timing_or_shared_actors,Both were record DOJ mortgage-securities settlements in 2013–2014 with no individuals charged.
+L1239,cfmozilo,ccountrywide,documented_sequence,"Mozilo ran Countrywide, the lender at the center of the 2008 mortgage settlements."
+L1240,cftheranos,cfmilkenpardon,timing_or_shared_actors,"Both are high-profile white-collar convictions; Holmes, unlike Milken, has not received clemency."

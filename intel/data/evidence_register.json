@@ -27045,6 +27045,876 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "tcpruittbooth",
+   "area": "trump1",
+   "level": "executive",
+   "title": "GAO: EPA broke spending law on Administrator Scott Pruitt's $43,000 soundproof booth",
+   "grade": "g2",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The Government Accountability Office concluded in April 2018 that EPA violated the Antideficiency Act and a statute capping office improvements for presidential appointees at $5,000 when it installed a roughly $43,000 private phone booth for Administrator Scott Pruitt without notifying Congress. Pruitt resigned in July 2018 amid multiple ethics inquiries into his spending, travel and housing.",
+   "response": "EPA said the booth was needed so Pruitt could take sensitive calls, including from the president, without being overheard; GAO's decision addressed legality, not whether the booth was appropriate.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/gao-says-epa-violated-spending-law-on-scott-pruitts-privacy-booth"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/epa-chief-scott-pruitt-s-43k-soundproof-phone-booth-violated-n866391"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "tczinkeig",
+   "area": "biden",
+   "level": "executive",
+   "title": "Interior inspector general finds ex-Secretary Ryan Zinke misused his office and misled investigators; DOJ declines charges",
+   "grade": "g2",
+   "date": "2017–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In February 2022 Interior's inspector general found that Ryan Zinke, Trump's first interior secretary, misused his position on a Whitefish, Montana, development tied to Halliburton chairman David Lesar's group and lied to an agency ethics official. A second report found he misled investigators about a Connecticut tribal casino decision. The IG referred both to the Justice Department, which declined prosecution in 2021; Zinke resigned in December 2018 and was elected to the House in 2022.",
+   "response": "Zinke denied lying and his campaign called the report a political hit job.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/02/16/1081180054/ryan-zinke-interior-investigation-ig-report"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/zinke-misused-position-lied-to-ethics-official-according-to-federal-investigators"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2022-election/ryan-zinke-knowingly-misled-federal-investigators-interior-secretary-i-rcna44614?ex=digest"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tckushclear",
+   "area": "trump1",
+   "level": "president",
+   "title": "Whistleblower: White House overrode career staff to grant Jared Kushner a top-secret clearance",
+   "grade": "g4",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "White House security official Tricia Newbold told the House Oversight Committee in 2019 that 25 clearance denials had been overturned, including Kushner's, which career adjudicators had denied citing foreign influence, outside activities and personal conduct; her supervisor Carl Kline overruled them. Ivanka Trump's clearance was granted the same day. Presidents have legal authority to grant clearances, so no law was found broken.",
+   "response": "Kushner's lawyer said his clearance went through the regular process with no pressure; Republican committee staff said Newbold lacked direct knowledge of why she was overruled. Trump had earlier denied intervening.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/04/01/708726227/whistle-blower-says-white-house-overturned-denials-of-25-for-security-clearances"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-whistleblower-says-trump-administration-overturned-25-security-clearance-n989511"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "tcivankatm",
+   "area": "trump1",
+   "level": "business",
+   "title": "China approves Ivanka Trump brand trademarks while she serves as White House adviser, amid ZTE reversal",
+   "grade": "g4",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "China granted Ivanka Trump's company provisional or final approval for several trademarks in May 2018, the same weeks President Trump moved to rescue the Chinese telecom firm ZTE from U.S. penalties; AP counted 18 trademarks granted to Trump- and Ivanka-linked companies in September–October 2018. She remained owner of the brand while serving as a White House adviser; the business closed in July 2018. No body ruled on whether the approvals were emoluments.",
+   "response": "Her company said seeking to protect a brand from squatters was routine and nothing was improper; China said it treats all applicants equally.",
+   "sources": [
+    {
+     "name": "CREW",
+     "url": "https://citizensforethics.org/?p=157267"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/news/world/asia-pacific/ivanka-trump-s-firm-gets-chinese-trademarks-days-before-zte-reversal-1.3512932"
+    },
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2018/nov/6/china-grants-trump-family-18-trademarks-in-2-month/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "tcinaugdc",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump Organization and 2017 inaugural committee pay $750,000 to settle D.C. suit over hotel overpayments",
+   "grade": "g4",
+   "date": "2017–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "D.C. Attorney General Karl Racine sued in 2020, alleging the 58th Presidential Inaugural Committee, which raised a record $107 million, overpaid the Trump International Hotel for event space and enriched the Trump family. In May 2022 the committee and Trump Organization settled for $750,000, paid to two D.C. nonprofits, without admitting wrongdoing; the committee's $350,000 share was paid by its insurer.",
+   "response": "Trump's side denied wrongdoing and said it settled to avoid litigation costs.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/05/03/1096123493/trump-inauguration-dc-hotel-lawsuit-settlement"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trumps-businesses-inaugural-committee-settle-d-c-lawsuit-for-750000"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tczuberi",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump inaugural donor Imaad Zuberi sentenced to 12 years for illegal lobbying, campaign-finance crimes and obstruction",
+   "grade": "g1",
+   "date": "2016–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Venture capitalist Imaad Zuberi, who gave $900,000 through his company to Trump's 2017 inaugural committee and also donated to Democrats, pleaded guilty to acting as an unregistered foreign agent, illegal campaign contributions, tax evasion and obstruction of the investigation into the inaugural donation. In February 2021 he was sentenced to 144 months, $15.7 million restitution and a $1.75 million fine.",
+   "response": "Zuberi's lawyers sought a shorter sentence; no inaugural committee official was charged.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/opa/pr/political-donor-sentenced-12-years-prison-lobbying-and-campaign-contribution-crimes-tax"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/california-investor-who-donated-nearly-1m-trump-inauguration-sentenced-12-n1258303"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "tcgiulisettle",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Two judges hold Giuliani in contempt; he settles with Georgia election workers and keeps homes",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In January 2025 Judge Lewis Liman held Rudy Giuliani in contempt for failing to turn over information in the collection case and Judge Beryl Howell found he had again defamed Ruby Freeman and Shaye Moss. Days later he settled: the workers were compensated on undisclosed terms after taking his Manhattan apartment and other assets, he kept his Florida condo and World Series rings, and he agreed to stop defaming them.",
+   "response": "Giuliani said the settlement involved no admission of liability and disputed the contempt findings, saying he had not named the women.",
+   "sources": [
+    {
+     "name": "OPB (AP)",
+     "url": "https://opb.org/article/2025/01/16/giuliani-settles-legal-fight-with-former-georgia-election-workers-and-agrees-to-stop-defaming-them"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-florida-condo-world-series-rings-trial-defamation-rcna187881"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "tcwaltz",
+   "area": "trump2",
+   "level": "executive",
+   "title": "National security adviser Mike Waltz moved out after Signal chat breach, later confirmed UN ambassador",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Mike Waltz created the Signal group in which officials discussed March 2025 Yemen strike plans and accidentally added The Atlantic's editor. On May 1, 2025, he left the national security adviser post and Trump nominated him UN ambassador; the Senate confirmed him 47–43 on September 19, 2025. No finding was made against him personally.",
+   "response": "Waltz said he took responsibility for building the group; Trump praised him and said the leak did no damage.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-confirms-former-national-security-adviser-mike-waltz-as-trumps-un-ambassador"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/senate-confirms-mike-waltz-trump-un-ambassador"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "jl1960fraud",
+   "area": "newdeal",
+   "level": "state",
+   "title": "Claims that Democratic vote fraud in Illinois and Texas gave Kennedy the 1960 election",
+   "grade": "g5",
+   "date": "1960–1962",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "After Kennedy's narrow 1960 wins in Illinois and Texas, Republicans alleged vote fraud by Chicago's Daley machine and in Texas. A U.S. attorney and a Cook County grand jury investigated; a handful of Chicago election workers were jailed and hundreds of others indicted were acquitted. A recount sought by Cook County State's Attorney Benjamin Adamowski found small undercounts, and later studies concluded the discrepancies were too small to change the Illinois result; the Texas allegations were never proved.",
+   "response": "Nixon declined to demand a recount or contest the result and asked reporter Earl Mazo to stop his fraud series; he later wrote that fraud occurred in both states. Democrats denied that fraud changed the outcome.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/the-drama-behind-president-kennedys-1960-election-win"
+    },
+    {
+     "name": "JSTOR Daily",
+     "url": "https://daily.jstor.org/should-nixon-have-demanded-a-recount"
+    },
+    {
+     "name": "Slate: Was Nixon Robbed?",
+     "url": "https://slate.com/news-and-politics/2000/10/was-nixon-robbed.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlmissilegap",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Kennedy's 1960 'missile gap' charge: the U.S. was in fact far ahead of the Soviet Union",
+   "grade": "g6",
+   "date": "1958–1961",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Kennedy campaigned in 1960 on a 'missile gap' favoring the Soviet Union. Corona satellite photography reviewed in early 1961 showed no gap; Defense Secretary McNamara said in February 1961 there were no signs of a Soviet crash ICBM effort, and Deputy Secretary Roswell Gilpatric said publicly in October 1961 that U.S. forces were vastly superior. A September 1961 intelligence estimate put Soviet ICBMs at no more than 25. Kennedy had received an intelligence briefing on Soviet missiles in July 1960.",
+   "response": "Defenders note that Air Force and some intelligence estimates in the late 1950s did project a Soviet lead; historians debate how much Kennedy knew and whether he ignored the briefing because the issue helped his campaign.",
+   "sources": [
+    {
+     "name": "Britannica: Missile gap",
+     "url": "https://www.britannica.com/topic/missile-gap"
+    },
+    {
+     "name": "Arms Control Association: The Missile Gap Myth",
+     "url": "https://www.armscontrol.org/act/2011-05/missile-gap-myth-and-its-progeny"
+    },
+    {
+     "name": "The Space Review (Dwayne Day)",
+     "url": "https://thespacereview.com/article/523/1"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jlbayofpigs",
+   "area": "watergate",
+   "level": "president",
+   "title": "Bay of Pigs invasion fails; over 1,100 CIA-trained exiles captured",
+   "grade": "dt",
+   "date": "April 1961–December 1962",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On April 17, 1961, about 1,400 CIA-trained Cuban exiles of Brigade 2506, under a plan inherited from Eisenhower and approved by Kennedy, landed at the Bay of Pigs and were defeated within days. More than 1,100 were captured; after 20 months in prison 1,113 were released in December 1962 in exchange for about $53 million in food and medicine negotiated by James Donovan.",
+   "response": "Kennedy publicly accepted responsibility ('victory has a hundred fathers and defeat is an orphan') while denying U.S. forces would intervene; he later replaced CIA leadership.",
+   "sources": [
+    {
+     "name": "State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs"
+    },
+    {
+     "name": "JFK Library",
+     "url": "https://JFKLibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs"
+    },
+    {
+     "name": "CIA: The Negotiator",
+     "url": "https://www.cia.gov/stories/story/the-negotiator"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlmongoose",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Kennedy authorizes Operation Mongoose covert campaign against Castro's Cuba",
+   "grade": "g4",
+   "date": "November 1961–October 1962",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "At a White House meeting on November 3, 1961, Kennedy authorized a covert program to undermine the Castro government, codenamed Operation Mongoose and run by Edward Lansdale with the CIA's Task Force W and the Pentagon, overseen by the Special Group (Augmented) with Attorney General Robert Kennedy closely involved. It included sabotage, propaganda and plans for an internal revolt; some actions were carried out, but it was suspended during the October 1962 missile crisis. The Church Committee later examined how CIA assassination plots against Castro overlapped the same period.",
+   "response": "The administration treated Mongoose as a secret program and never acknowledged it publicly at the time; the Church Committee found no evidence Kennedy authorized assassination, though officials disputed what 'getting rid of' Castro meant.",
+   "sources": [
+    {
+     "name": "FRUS 1961–63 vol. X, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1961-63v10/d270"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2019-10-03/kennedy-cuba-operation-mongoose"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/rfk-operation-mongoose"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlexner",
+   "area": "watergate",
+   "level": "president",
+   "title": "Church Committee: Kennedy's 'close friend' Judith Campbell Exner also knew mobsters Giancana and Roselli",
+   "grade": "g4",
+   "date": "1960–1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The Senate Church Committee's 1975 interim report on assassination plots disclosed that a 'close friend' of President Kennedy had frequent contact with Sam Giancana and John Roselli, the Mafia figures the CIA had recruited for plots against Castro; FBI Director Hoover had briefed the White House on the link in 1962. The friend was later identified as Judith Campbell Exner. Giancana was killed in June 1975 just before he was due to testify.",
+   "response": "The committee withheld her name and sex, judging the relationship irrelevant to its CIA inquiry; Kennedy loyalists disputed Exner's later claims that she carried messages between Kennedy and Giancana, which were never corroborated.",
+   "sources": [
+    {
+     "name": "Time: J.F.K. and the Mobsters' Moll",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,945439-1,00.html"
+    },
+    {
+     "name": "Senate Intelligence Committee: Church Committee reports",
+     "url": "https://www.intelligence.senate.gov/resources/intelligence-related-commissions/"
+    },
+    {
+     "name": "Wikipedia: Judith Exner",
+     "url": "https://en.wikipedia.org/wiki/Judith_Exner"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlmissilecrisis",
+   "area": "watergate",
+   "level": "president",
+   "title": "Kennedy ends the Cuban Missile Crisis, with a secret Jupiter-missile trade kept from the public",
+   "grade": "ac",
+   "date": "October 1962–April 1963",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "After U-2 photos found Soviet missiles in Cuba in October 1962, Kennedy imposed a naval 'quarantine' and negotiated their withdrawal in exchange for a public no-invasion pledge. Robert Kennedy also privately assured Soviet Ambassador Dobrynin that U.S. Jupiter missiles would be removed from Turkey; they were withdrawn in April 1963. The few officials who knew kept the trade secret, and it was fully confirmed only in 1989.",
+   "response": "Kennedy aides long presented the outcome as Soviet capitulation; they said secrecy was needed to protect NATO unity.",
+   "sources": [
+    {
+     "name": "State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+    },
+    {
+     "name": "National Security Archive: Jupiter missiles",
+     "url": "https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile"
+    },
+    {
+     "name": "National Security Archive: The Cover-Up",
+     "url": "https://nsarchive.gwu.edu/media/cuban-missile-crisis-cover"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlequalpay",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Kennedy signs the Equal Pay Act of 1963",
+   "grade": "lw",
+   "date": "June 10, 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Both",
+   "finding": "The Equal Pay Act (Public Law 88-38), enacted as an amendment to the Fair Labor Standards Act and signed June 10, 1963, bars sex-based pay differences for equal work. Kennedy's proposal covered 'comparable' work, but Congress narrowed it to 'equal' work. Enforcement moved from the Labor Department to the EEOC in 1978–79.",
+   "response": "Kennedy called it a first step; business groups had won the narrower 'equal work' standard.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/equal-pay-act.htm"
+    },
+    {
+     "name": "American Presidency Project: signing remarks",
+     "url": "https://www.presidency.ucsb.edu/documents/remarks-upon-signing-the-equal-pay-act"
+    },
+    {
+     "name": "EEOC",
+     "url": "https://www.eeoc.gov/index%2Ephp/newsroom/equal-pay-act-signed-50-years-ago-today"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jltestban",
+   "area": "watergate",
+   "level": "president",
+   "title": "Limited Test Ban Treaty ends atmospheric nuclear testing; Senate approves 80–19",
+   "grade": "ac",
+   "date": "August–October 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The U.S., U.K. and Soviet Union signed the Limited Test Ban Treaty in Moscow on August 5, 1963, banning nuclear tests in the atmosphere, outer space and under water. After a Kennedy public campaign and grudging Joint Chiefs endorsement, the Senate consented 80–19 on September 24, 1963, and it entered into force October 10.",
+   "response": "Opponents, including Edward Teller and some Republican and Southern Democratic senators, argued it would weaken U.S. deterrence and was hard to verify.",
+   "sources": [
+    {
+     "name": "National Archives: Milestone Documents",
+     "url": "https://www.archives.gov/milestone-documents/test-ban-treaty"
+    },
+    {
+     "name": "JFK Library",
+     "url": "https://jfklibrary.org/JFK/JFK-in-History/Nuclear-Test-Ban-Treaty.aspx"
+    },
+    {
+     "name": "FRUS 1961–63 vol. VII, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1961-63v07/d366"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlkingwiretap",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Attorney General Robert Kennedy authorizes FBI wiretaps on Martin Luther King Jr.",
+   "grade": "g4",
+   "date": "October 1963–1966",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "At J. Edgar Hoover's request of October 7, 1963, citing King's ties to former Communist associate Stanley Levison, Attorney General Robert Kennedy approved on October 10 wiretaps on King's home and SCLC offices 'on a trial basis'. The Church Committee found the FBI then expanded to hotel-room microphones from January 1964 without Kennedy's authorization and used the material in a campaign to discredit King. Warrantless national-security wiretaps were not then subject to court approval.",
+   "response": "Robert Kennedy's defenders say he approved the taps to disprove Hoover's communism charge and protect the civil rights bill; the King Institute and Church Committee note the surveillance found no evidence King was under Communist control.",
+   "sources": [
+    {
+     "name": "Stanford King Institute: FBI",
+     "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/martin-luther-king-jr-fbi-j-edgar-hoover-communism"
+    },
+    {
+     "name": "NY Review of Books (1976)",
+     "url": "https://www.nybooks.com/articles/1976/11/11/the-campaign-to-destroy-martin-luther-king/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlwarren",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Warren Commission finds Oswald acted alone; House committee's 1979 'probable conspiracy' rests on discredited acoustics",
+   "grade": "nf",
+   "date": "1964–1982",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Johnson created the Warren Commission, which reported in September 1964 that Lee Harvey Oswald fired the shots that killed Kennedy and found no evidence of a conspiracy. The House Select Committee on Assassinations (1979) agreed Oswald fired the fatal shots but, relying on a police Dictabelt recording, found a 'high probability' of a second gunman; four of twelve members dissented. A 1982 National Academy of Sciences panel found the acoustic data did not support a second gunman.",
+   "response": "The HSCA said the Commission acted in good faith but stated its conclusions too definitively and that the CIA and FBI withheld information, including on the anti-Castro plots.",
+   "sources": [
+    {
+     "name": "National Archives: HSCA report",
+     "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1a"
+    },
+    {
+     "name": "Britannica: Conspiracy theories",
+     "url": "https://www.britannica.com:443/event/assassination-of-John-F-Kennedy/Conspiracy-theories"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/biographies/oswald/conspiracy-cases-for-and-against/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jl64convention",
+   "area": "watergate",
+   "level": "president",
+   "title": "FBI 'special squad' at the 1964 Democratic convention reports political intelligence to Johnson aides",
+   "grade": "g2",
+   "date": "August 1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "At Johnson's request, Hoover sent a roughly 30-agent FBI team to the August 1964 Atlantic City convention, nominally to watch for violence. Using informants, wiretaps on King's hotel room and SCLC and civil rights offices, and agents posing as NBC reporters, it sent reports on the Mississippi Freedom Democratic Party challenge and other intraparty maneuvering to White House aides Walter Jenkins and Bill Moyers. The Church Committee (1976) found the FBI was used to gather political intelligence for the Johnson administration, calling it an abuse.",
+   "response": "FBI officials, including Cartha DeLoach, told the committee the squad's purpose was security and that political information was incidental; Johnson aides said they wanted warning of disruptions.",
+   "sources": [
+    {
+     "name": "Church Committee Book II (AARC)",
+     "url": "https://www.aarclibrary.org/publib/church/reports/book2/pdf/ChurchB2_3E_Abuse.pdf"
+    },
+    {
+     "name": "Time (1975)",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,879504-2,00.html"
+    },
+    {
+     "name": "Senate.gov: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlpentpapers",
+   "area": "watergate",
+   "level": "president",
+   "title": "Pentagon Papers show Johnson planned Vietnam escalation while campaigning against a wider war",
+   "grade": "g6",
+   "date": "1964–1965 (published 1971)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "The Defense Department's secret study of Vietnam decision-making, leaked by Daniel Ellsberg and published in 1971, showed that the administration intensified covert raids on North Vietnam and from spring 1964 planned an overt air war, while Johnson told 1964 campaign audiences he sought no wider war. Covert operations near the Gulf of Tonkin were not disclosed when Congress passed the prepared Tonkin resolution, and the 1965 ground-troop expansion was initially played down. The study found similar public-private gaps under Truman, Eisenhower and Kennedy.",
+   "response": "Johnson's defenders and some historians argue contingency planning was not a decision and that Johnson had not committed to bombing before the election; the full study was declassified in 2011.",
+   "sources": [
+    {
+     "name": "Britannica: Pentagon Papers",
+     "url": "https://www.britannica.com/topic/Pentagon-Papers"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/pentagon-papers"
+    },
+    {
+     "name": "Pulitzer Prize: New York Times 1972",
+     "url": "https://www.pulitzer.org/winners/new-york-times-1"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlimmig65",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Immigration and Nationality Act of 1965 abolishes national-origins quotas",
+   "grade": "lw",
+   "date": "October 3, 1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Johnson signed the Hart-Celler Act at the Statue of Liberty on October 3, 1965; it took full effect June 30, 1968. It ended the national-origins formula in place since the 1920s, which had favored northern and western Europe, and replaced it with equal per-country ceilings and preferences for family reunification and skills. It also imposed the first numerical cap on Western Hemisphere immigration. It is the framework of current U.S. immigration law.",
+   "response": "Supporters, including Johnson, predicted it would not greatly change the size or makeup of immigration; it in fact shifted immigration toward Asia and Latin America.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Immigration_and_Naturalization_Act_of_1965"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/immigration-act-1965-changes"
+    },
+    {
+     "name": "CBP history timeline",
+     "url": "https://www.cbp.gov/about/history/timeline/timeline-date/1965"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlfairhousing",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Fair Housing Act (Title VIII, Civil Rights Act of 1968) bans housing discrimination",
+   "grade": "lw",
+   "date": "April 11, 1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After stalling since 1966, the fair-housing bill passed days after Martin Luther King Jr.'s April 4, 1968 assassination and the riots that followed; Johnson signed it April 11. It barred discrimination in the sale, rental and financing of housing by race, color, religion and national origin, later extended to sex, disability and familial status. The Justice Department began enforcement suits under it, including the 1973 case against Fred and Donald Trump.",
+   "response": "Critics argued its original enforcement powers were weak; Congress strengthened them in 1988. The same law included the Anti-Riot Act provisions criticized by civil libertarians.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://justice.gov/crt/1968-and-beginnings-federal-enforcement-fair-housing1"
+    },
+    {
+     "name": "Britannica: Fair Housing Act",
+     "url": "https://www.britannica.com/topic/Fair-Housing-Act"
+    },
+    {
+     "name": "History.com",
+     "url": "https://history.com/articles/fair-housing-act"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "jlchennault",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Johnson orders FBI wiretap and surveillance in the 1968 Chennault affair",
+   "grade": "g4",
+   "date": "October–November 1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "In the final days of the 1968 campaign, Johnson had the FBI wiretap the South Vietnamese embassy and tail Republican fundraiser Anna Chennault, who was urging Saigon to stay away from Paris peace talks until after the election. The intercepts showed Chennault saying she spoke for the Nixon campaign, but Johnson lacked direct evidence against Nixon and did not go public; Humphrey also chose not to disclose it. The Church Committee cited the 1968 checks, including of Spiro Agnew's phone records, as political use of the FBI.",
+   "response": "Johnson privately called the interference 'treason' but said he could not reveal the source; Nixon denied involvement, though notes by aide H.R. Haldeman found later indicate he directed efforts to slow the talks.",
+   "sources": [
+    {
+     "name": "FRUS 1964–68 vol. VII, Editorial Note",
+     "url": "https://history.state.gov/historicaldocuments/frus1964-68v07/d212"
+    },
+    {
+     "name": "UVA Miller Center Presidential Recordings",
+     "url": "https://prde.upress.virginia.edu/conversations/4006140"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/smart-news/notes-nixon-aide-suggest-he-did-interfere-1968-peace-talks-180961627/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cftheranos",
+   "area": "biden",
+   "title": "Theranos founder Elizabeth Holmes convicted of investor fraud, sentenced to 11 years",
+   "grade": "g1",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A federal jury in San Jose convicted Holmes in January 2022 on four counts of wire fraud and conspiracy for deceiving investors about Theranos's blood-testing technology. Judge Edward Davila sentenced her in November 2022 to 11 years and three months. Former president Ramesh 'Sunny' Balwani was convicted on 12 fraud counts in a separate trial.",
+   "response": "Holmes maintained she never intended to defraud; the judge found she had not accepted responsibility.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/11/18/1137606060/elizabeth-holmes-sentenced-11-years-prison%E2%80%9C"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elizabeth-holmes-sentenced-theranos-fraud-11-years"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfbinance",
+   "area": "biden",
+   "title": "Binance and founder Changpeng Zhao plead guilty; exchange pays $4.3 billion",
+   "grade": "g1",
+   "date": "November 2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Binance pleaded guilty to Bank Secrecy Act, unlicensed money-transmitting and sanctions violations and agreed to pay about $4.3 billion, with a monitor. Zhao pleaded guilty to failing to maintain an anti-money-laundering program, paid a $50 million fine and resigned as CEO; he later served four months. DOJ called it its largest corporate plea paired with a CEO plea.",
+   "response": "Zhao said he made mistakes and took responsibility; Binance said it accepted responsibility for past failings.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/binance-crypto-ceo-changpeng-zhao-money-laundering"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfsbf",
+   "area": "biden",
+   "title": "FTX founder Sam Bankman-Fried convicted of fraud, sentenced to 25 years",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A Manhattan jury convicted Bankman-Fried in November 2023 of fraud and conspiracy over the theft of FTX customer deposits after the exchange collapsed in 2022. In March 2024 he was sentenced to 25 years and ordered to forfeit $11 billion. He had been one of the largest political donors of the 2022 cycle, giving publicly to Democrats and, he said, quietly to Republicans.",
+   "response": "Bankman-Fried apologized but denied intending fraud and appealed; the judge said his goal was 'power and influence.'",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2024-03-28/bankman-fried-is-sentenced-to-25-years-in-prison"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2024/03/28/sam-bankman-fried-ftx-prison-sentence"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfsalame",
+   "area": "biden",
+   "title": "FTX executive Ryan Salame gets 7.5 years, including straw-donor campaign-finance plea",
+   "grade": "g1",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Salame pleaded guilty to conspiring to make unlawful political contributions and to operate an unlicensed money-transmitting business. He admitted helping route FTX money to candidates in his own name to hide Bankman-Fried's role; prosecutors said the overall scheme pushed more than $100 million in illegal contributions into U.S. politics. A judge sentenced him to 90 months in May 2024, above the government's request.",
+   "response": "Salame did not cooperate; he later argued prosecutors broke a promise not to pursue his partner.",
+   "sources": [
+    {
+     "name": "Courthouse News",
+     "url": "https://courthousenews.com/former-ftx-executive-ryan-salame-sentenced-to-7-5-years-for-election-donor-scheme-with-sam-bankman-fried/"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cfcsplea",
+   "area": "recent",
+   "title": "Credit Suisse pleads guilty to helping Americans evade taxes, pays $2.6 billion",
+   "grade": "g1",
+   "date": "May 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Credit Suisse AG pleaded guilty to conspiring to aid U.S. taxpayers in filing false returns and paid about $2.6 billion to DOJ, the Federal Reserve and New York regulators. It was the first major bank in two decades to plead guilty. Prosecutors refused a deferred prosecution deal over poor cooperation, but the bank was not required to hand over client names and kept its licenses; no top executives were charged.",
+   "response": "Credit Suisse said it deeply regretted the misconduct and that the plea would not materially affect its business.",
+   "sources": [
+    {
+     "name": "DOJ (2014)",
+     "url": "https://www.justice.gov/opa/pr/2014/May/14-ag-531.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2014/05/19/314083026/credit-suisse-pleads-guilty-to-helping-u-s-tax-evaders"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfubs",
+   "area": "recent",
+   "title": "UBS admits aiding U.S. tax evasion, pays $780 million under deferred prosecution",
+   "grade": "g4",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "UBS entered a deferred prosecution agreement in February 2009, paid $780 million and disclosed names of about 250 U.S. account holders, later turning over about 4,450 more under a U.S.-Swiss agreement. The bank was not convicted. The case, prompted by whistleblower Bradley Birkenfeld, opened the broader offshore-banking crackdown that led to Credit Suisse's plea.",
+   "response": "UBS accepted responsibility and closed its U.S. cross-border private banking business.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/credit-suisse-guilty-offshore-tax-scheme-rich-americans-ubs/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/doj-credit-suisse-guilty-plea-warning-foreign-banks-aid-u-s-tax-evasion"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfbofa",
+   "area": "recent",
+   "title": "Bank of America pays record $16.65 billion over mortgage securities",
+   "grade": "g4",
+   "date": "August 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Bank of America, including Countrywide and Merrill Lynch, agreed to a $16.65 billion settlement, about $9.65 billion in cash and $7 billion in consumer relief, over toxic mortgage-backed securities sold before 2008. It admitted in a statement of facts that it sold securities without disclosing material information. DOJ called it the largest settlement with a single entity in U.S. history; no individuals were charged.",
+   "response": "Bank of America said the settlement was in the best interests of shareholders and let it move forward.",
+   "sources": [
+    {
+     "name": "DOJ (2014)",
+     "url": "https://www.justice.gov/opa/pr/2014/August/14-ag-884.html"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/bank-america-pay-nearly-17-billion-settlement-justice-department"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cfmozilo",
+   "area": "recent",
+   "title": "Countrywide CEO Angelo Mozilo: criminal probe closed without charges after $67.5 million SEC deal",
+   "grade": "nf",
+   "date": "2010–2016",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Mozilo agreed in October 2010 to a $67.5 million SEC settlement of fraud and insider-trading charges without admitting wrongdoing. Federal prosecutors closed their criminal investigation in February 2011 without charges, and in June 2016 DOJ also dropped a planned civil fraud case. He became a symbol of the absence of executive prosecutions after the 2008 crisis.",
+   "response": "Mozilo denied wrongdoing; his lawyers welcomed the decisions.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna41675299"
+    },
+    {
+     "name": "NPR (2016)",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/06/17/482531127/justice-department-drops-fraud-case-against-countrywides-mozilo"
+    }
+   ],
+   "level": "business",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
   }
  ],
  "links": [
@@ -35314,6 +36184,419 @@
    "to": "cipgesanbruno",
    "type": "timing_or_shared_actors",
    "why": "Both utilities were placed on federal criminal probation with monitors in the mid-2010s."
+  },
+  {
+   "id": "L1182",
+   "from": "tcpruittbooth",
+   "to": "pukrainehold",
+   "type": "timing_or_shared_actors",
+   "why": "GAO used the same Antideficiency Act authority to find agency spending unlawful in both cases."
+  },
+  {
+   "id": "L1183",
+   "from": "tczinkeig",
+   "to": "zhatchosc",
+   "type": "timing_or_shared_actors",
+   "why": "Both are watchdog findings of ethics violations by senior first-term Trump officials that produced no penalty."
+  },
+  {
+   "id": "L1184",
+   "from": "tckushclear",
+   "to": "fopifaffinity",
+   "type": "timing_or_shared_actors",
+   "why": "The foreign-influence concerns flagged in Kushner's clearance review preceded Gulf funding of his Affinity Partners."
+  },
+  {
+   "id": "L1185",
+   "from": "tckushclear",
+   "to": "kushner",
+   "type": "timing_or_shared_actors",
+   "why": "Kushner returned to a government envoy role while running Affinity, renewing the conflict concerns raised in 2019."
+  },
+  {
+   "id": "L1186",
+   "from": "tcivankatm",
+   "to": "fochinatm",
+   "type": "timing_or_shared_actors",
+   "why": "China's trademark grants to the president and to his daughter's brand came during the same trade talks."
+  },
+  {
+   "id": "L1187",
+   "from": "tcivankatm",
+   "to": "hemolclause",
+   "type": "timing_or_shared_actors",
+   "why": "Critics argued foreign trademark grants to family businesses raised Emoluments Clause questions never adjudicated."
+  },
+  {
+   "id": "L1188",
+   "from": "tcivankatm",
+   "to": "tckushclear",
+   "type": "timing_or_shared_actors",
+   "why": "Ivanka Trump received her clearance the same day as Kushner while holding foreign business interests."
+  },
+  {
+   "id": "L1189",
+   "from": "tcinaugdc",
+   "to": "pemolsuits",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern payments into the Trump International Hotel in Washington."
+  },
+  {
+   "id": "L1190",
+   "from": "tcinaugdc",
+   "to": "zinaugtech",
+   "type": "timing_or_shared_actors",
+   "why": "Large unrestricted inaugural donations recur in 2025, with the 2017 committee's spending as precedent."
+  },
+  {
+   "id": "L1191",
+   "from": "tczuberi",
+   "to": "tcinaugdc",
+   "type": "timing_or_shared_actors",
+   "why": "Zuberi's $900,000 donation went to the same inaugural committee later sued over its hotel spending."
+  },
+  {
+   "id": "L1192",
+   "from": "tczuberi",
+   "to": "tcbarrack",
+   "type": "timing_or_shared_actors",
+   "why": "Barrack chaired the inaugural committee to which Zuberi donated; both drew federal scrutiny."
+  },
+  {
+   "id": "L1193",
+   "from": "tcgiulisettle",
+   "to": "tcgiuli148",
+   "type": "documented_sequence",
+   "why": "The settlement and contempt findings resolved collection of the $148 million defamation verdict."
+  },
+  {
+   "id": "L1194",
+   "from": "tcgiulisettle",
+   "to": "tcgiulibar",
+   "type": "timing_or_shared_actors",
+   "why": "Both stem from Giuliani's false 2020 election claims."
+  },
+  {
+   "id": "L1195",
+   "from": "tcgiulisettle",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Giuliani was later among the fake-elector-related figures pardoned federally, which did not affect the civil judgment."
+  },
+  {
+   "id": "L1196",
+   "from": "tcwaltz",
+   "to": "tchegsig",
+   "type": "documented_sequence",
+   "why": "Waltz set up the Signal group in which Hegseth posted strike details later faulted by the inspector general."
+  },
+  {
+   "id": "L1197",
+   "from": "tcwaltz",
+   "to": "yemen",
+   "type": "documented_sequence",
+   "why": "The leaked chat concerned the March 2025 Yemen strikes."
+  },
+  {
+   "id": "L1198",
+   "from": "jlfortas48",
+   "to": "jl1948box13",
+   "type": "documented_sequence",
+   "why": "Fortas won the Supreme Court stay that kept Johnson on the November 1948 ballot after the Box 13 dispute."
+  },
+  {
+   "id": "L1199",
+   "from": "jl1948box13",
+   "to": "jlktbc",
+   "type": "timing_or_shared_actors",
+   "why": "Johnson's narrow 1948 Senate win came as the family's KTBC broadcasting holdings grew under FCC approvals."
+  },
+  {
+   "id": "L1200",
+   "from": "jlbrownroot",
+   "to": "jl1948box13",
+   "type": "timing_or_shared_actors",
+   "why": "Brown & Root's Herman and George Brown were major backers of Johnson's Senate campaigns, including 1948."
+  },
+  {
+   "id": "L1201",
+   "from": "jlbrownroot",
+   "to": "jlrmk",
+   "type": "documented_sequence",
+   "why": "The Brown & Root relationship begun with 1940s contracts and donations continued to Vietnam base contracts in the RMK-BRJ consortium."
+  },
+  {
+   "id": "L1202",
+   "from": "jlestes",
+   "to": "jlestesusda",
+   "type": "documented_sequence",
+   "why": "Estes's cotton-allotment schemes led to the USDA penalties and advisory-board controversy."
+  },
+  {
+   "id": "L1203",
+   "from": "jlestes",
+   "to": "jlmarshall",
+   "type": "documented_sequence",
+   "why": "Estes made the uncorroborated Marshall death allegation against Johnson decades after his own conviction."
+  },
+  {
+   "id": "L1204",
+   "from": "jlfortas48",
+   "to": "scfortas",
+   "type": "timing_or_shared_actors",
+   "why": "Fortas, who won Johnson's 1948 ballot case, was later made a justice by Johnson and resigned in 1969."
+  },
+  {
+   "id": "L1205",
+   "from": "jlktbc",
+   "to": "wbobbybaker",
+   "type": "timing_or_shared_actors",
+   "why": "The Bobby Baker inquiry heard testimony that an insurance agent bought KTBC advertising after selling Johnson life insurance."
+  },
+  {
+   "id": "L1206",
+   "from": "jlktbc",
+   "to": "paramount",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve FCC licensing decisions entangled with a president's or his family's interests."
+  },
+  {
+   "id": "L1207",
+   "from": "jl1960fraud",
+   "to": "stolen",
+   "type": "timing_or_shared_actors",
+   "why": "Both are claims that fraud decided a presidential election; in 1960 the losing candidate declined to contest the result."
+  },
+  {
+   "id": "L1208",
+   "from": "jlbayofpigs",
+   "to": "jlmongoose",
+   "type": "documented_sequence",
+   "why": "After the Bay of Pigs failure, Kennedy ordered a review that led to Operation Mongoose in November 1961."
+  },
+  {
+   "id": "L1209",
+   "from": "jlmongoose",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Church Committee examined the CIA's Castro assassination plots run alongside Mongoose."
+  },
+  {
+   "id": "L1210",
+   "from": "jlexner",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Exner-Giancana link surfaced in the Church Committee's report on assassination plots that used Giancana and Roselli."
+  },
+  {
+   "id": "L1211",
+   "from": "jlmongoose",
+   "to": "jlmissilecrisis",
+   "type": "documented_sequence",
+   "why": "Soviet fears of a U.S. invasion amid Mongoose helped prompt the missile deployment; Mongoose was suspended during the crisis."
+  },
+  {
+   "id": "L1212",
+   "from": "jlmissilecrisis",
+   "to": "jltestban",
+   "type": "documented_sequence",
+   "why": "The near-war of October 1962 spurred the 1963 test-ban negotiations and the Moscow hotline."
+  },
+  {
+   "id": "L1213",
+   "from": "jlkingwiretap",
+   "to": "wcointelpro",
+   "type": "documented_sequence",
+   "why": "The 1963 King wiretaps fed the FBI campaign against King later exposed as part of COINTELPRO-era abuses."
+  },
+  {
+   "id": "L1214",
+   "from": "jlkingwiretap",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee documented the King wiretaps and their unauthorized expansion."
+  },
+  {
+   "id": "L1215",
+   "from": "jlkingwiretap",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "Warrantless national-security wiretaps like those on King led Congress to require FISA court warrants in 1978."
+  },
+  {
+   "id": "L1216",
+   "from": "jl64convention",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee's Book II documented the FBI's 1964 convention squad as political misuse of the FBI."
+  },
+  {
+   "id": "L1217",
+   "from": "jl64convention",
+   "to": "jlkingwiretap",
+   "type": "documented_sequence",
+   "why": "The convention squad used wiretaps on King's Atlantic City hotel room that followed the 1963 authorization."
+  },
+  {
+   "id": "L1218",
+   "from": "jlchennault",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee cited the 1968 Chennault surveillance and Agnew phone checks as political use of the FBI."
+  },
+  {
+   "id": "L1219",
+   "from": "jl64convention",
+   "to": "kfbiterm",
+   "type": "documented_sequence",
+   "why": "Revelations of Hoover-era political use of the FBI led Congress to limit FBI directors to ten-year terms."
+  },
+  {
+   "id": "L1220",
+   "from": "jlpentpapers",
+   "to": "wtonkin",
+   "type": "documented_sequence",
+   "why": "The Pentagon Papers showed covert raids behind the Tonkin incident were concealed when Congress passed the resolution."
+  },
+  {
+   "id": "L1221",
+   "from": "jlpentpapers",
+   "to": "wpentagonpapers",
+   "type": "documented_sequence",
+   "why": "The study of Johnson-era decisions was the document Nixon tried to suppress in NYT v. United States."
+  },
+  {
+   "id": "L1222",
+   "from": "jlpentpapers",
+   "to": "wwarpowers",
+   "type": "documented_sequence",
+   "why": "Disclosures of executive deception on Vietnam built support for the 1973 War Powers Resolution."
+  },
+  {
+   "id": "L1223",
+   "from": "jlrmk",
+   "to": "jlpentpapers",
+   "type": "timing_or_shared_actors",
+   "why": "RMK-BRJ's Vietnam construction contracts expanded with the escalation the Pentagon Papers describe."
+  },
+  {
+   "id": "L1224",
+   "from": "jlequalpay",
+   "to": "kcra64",
+   "type": "documented_sequence",
+   "why": "The Equal Pay Act was followed a year later by Title VII, which broadened bans on sex discrimination in employment."
+  },
+  {
+   "id": "L1225",
+   "from": "kcra64",
+   "to": "jlfairhousing",
+   "type": "documented_sequence",
+   "why": "The 1968 Fair Housing Act extended the 1964 Act's anti-discrimination framework to housing."
+  },
+  {
+   "id": "L1226",
+   "from": "jlfairhousing",
+   "to": "thousing73",
+   "type": "documented_sequence",
+   "why": "The Justice Department's 1973 suit against Fred and Donald Trump was brought under the Fair Housing Act."
+  },
+  {
+   "id": "L1227",
+   "from": "jlimmig65",
+   "to": "ptravelban",
+   "type": "documented_sequence",
+   "why": "Trump v. Hawaii weighed the travel ban against the 1965 Act's ban on nationality discrimination in immigrant visas."
+  },
+  {
+   "id": "L1228",
+   "from": "jlimmig65",
+   "to": "birthright",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern the statutory and constitutional framework of who may immigrate and become a citizen."
+  },
+  {
+   "id": "L1229",
+   "from": "jlwarren",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The HSCA found the CIA withheld the Castro plots from the Warren Commission, later documented by the Church Committee."
+  },
+  {
+   "id": "L1230",
+   "from": "jltestban",
+   "to": "kmedicare",
+   "type": "timing_or_shared_actors",
+   "why": "Both are signature Kennedy–Johnson era legislative and treaty achievements approved by bipartisan Senate votes in 1963–65."
+  },
+  {
+   "id": "L1231",
+   "from": "cfbinance",
+   "to": "czpardon",
+   "type": "documented_sequence",
+   "why": "Zhao's 2023 guilty plea is the conviction Trump pardoned in 2025."
+  },
+  {
+   "id": "L1232",
+   "from": "cfbinance",
+   "to": "mgx",
+   "type": "timing_or_shared_actors",
+   "why": "MGX's $2 billion Binance investment settled in the Trump family's USD1 stablecoin while Binance sought relief from its plea."
+  },
+  {
+   "id": "L1233",
+   "from": "cfsbf",
+   "to": "zfairshake",
+   "type": "documented_sequence",
+   "why": "FTX's collapse preceded the crypto industry's record Fairshake super PAC spending in 2024."
+  },
+  {
+   "id": "L1234",
+   "from": "cfsalame",
+   "to": "cfsbf",
+   "type": "documented_sequence",
+   "why": "Salame's straw-donor scheme routed FTX money for Bankman-Fried."
+  },
+  {
+   "id": "L1235",
+   "from": "cfsalame",
+   "to": "cfeca",
+   "type": "documented_sequence",
+   "why": "Salame was prosecuted under FECA's ban on contributions in the name of another."
+  },
+  {
+   "id": "L1236",
+   "from": "cfubs",
+   "to": "cfcsplea",
+   "type": "documented_sequence",
+   "why": "The UBS case opened the offshore-banking crackdown that led to Credit Suisse's guilty plea."
+  },
+  {
+   "id": "L1237",
+   "from": "cfbofa",
+   "to": "ccountrywide",
+   "type": "documented_sequence",
+   "why": "The settlement covered Countrywide mortgage securities that Bank of America acquired in 2008."
+  },
+  {
+   "id": "L1238",
+   "from": "cfbofa",
+   "to": "bjpm13",
+   "type": "timing_or_shared_actors",
+   "why": "Both were record DOJ mortgage-securities settlements in 2013–2014 with no individuals charged."
+  },
+  {
+   "id": "L1239",
+   "from": "cfmozilo",
+   "to": "ccountrywide",
+   "type": "documented_sequence",
+   "why": "Mozilo ran Countrywide, the lender at the center of the 2008 mortgage settlements."
+  },
+  {
+   "id": "L1240",
+   "from": "cftheranos",
+   "to": "cfmilkenpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Both are high-profile white-collar convictions; Holmes, unlike Milken, has not received clemency."
   }
  ],
  "threads": [

@@ -1,0 +1,294 @@
+{
+ "items": [
+  {
+   "id": "tcpruittbooth",
+   "area": "trump1",
+   "level": "executive",
+   "title": "GAO: EPA broke spending law on Administrator Scott Pruitt's $43,000 soundproof booth",
+   "grade": "g2",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The Government Accountability Office concluded in April 2018 that EPA violated the Antideficiency Act and a statute capping office improvements for presidential appointees at $5,000 when it installed a roughly $43,000 private phone booth for Administrator Scott Pruitt without notifying Congress. Pruitt resigned in July 2018 amid multiple ethics inquiries into his spending, travel and housing.",
+   "response": "EPA said the booth was needed so Pruitt could take sensitive calls, including from the president, without being overheard; GAO's decision addressed legality, not whether the booth was appropriate.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/gao-says-epa-violated-spending-law-on-scott-pruitts-privacy-booth"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/epa-chief-scott-pruitt-s-43k-soundproof-phone-booth-violated-n866391"
+    }
+   ]
+  },
+  {
+   "id": "tczinkeig",
+   "area": "biden",
+   "level": "executive",
+   "title": "Interior inspector general finds ex-Secretary Ryan Zinke misused his office and misled investigators; DOJ declines charges",
+   "grade": "g2",
+   "date": "2017–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In February 2022 Interior's inspector general found that Ryan Zinke, Trump's first interior secretary, misused his position on a Whitefish, Montana, development tied to Halliburton chairman David Lesar's group and lied to an agency ethics official. A second report found he misled investigators about a Connecticut tribal casino decision. The IG referred both to the Justice Department, which declined prosecution in 2021; Zinke resigned in December 2018 and was elected to the House in 2022.",
+   "response": "Zinke denied lying and his campaign called the report a political hit job.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/02/16/1081180054/ryan-zinke-interior-investigation-ig-report"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/zinke-misused-position-lied-to-ethics-official-according-to-federal-investigators"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2022-election/ryan-zinke-knowingly-misled-federal-investigators-interior-secretary-i-rcna44614?ex=digest"
+    }
+   ]
+  },
+  {
+   "id": "tckushclear",
+   "area": "trump1",
+   "level": "president",
+   "title": "Whistleblower: White House overrode career staff to grant Jared Kushner a top-secret clearance",
+   "grade": "g4",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "White House security official Tricia Newbold told the House Oversight Committee in 2019 that 25 clearance denials had been overturned, including Kushner's, which career adjudicators had denied citing foreign influence, outside activities and personal conduct; her supervisor Carl Kline overruled them. Ivanka Trump's clearance was granted the same day. Presidents have legal authority to grant clearances, so no law was found broken.",
+   "response": "Kushner's lawyer said his clearance went through the regular process with no pressure; Republican committee staff said Newbold lacked direct knowledge of why she was overruled. Trump had earlier denied intervening.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/04/01/708726227/whistle-blower-says-white-house-overturned-denials-of-25-for-security-clearances"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-whistleblower-says-trump-administration-overturned-25-security-clearance-n989511"
+    }
+   ]
+  },
+  {
+   "id": "tcivankatm",
+   "area": "trump1",
+   "level": "business",
+   "title": "China approves Ivanka Trump brand trademarks while she serves as White House adviser, amid ZTE reversal",
+   "grade": "g4",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "China granted Ivanka Trump's company provisional or final approval for several trademarks in May 2018, the same weeks President Trump moved to rescue the Chinese telecom firm ZTE from U.S. penalties; AP counted 18 trademarks granted to Trump- and Ivanka-linked companies in September–October 2018. She remained owner of the brand while serving as a White House adviser; the business closed in July 2018. No body ruled on whether the approvals were emoluments.",
+   "response": "Her company said seeking to protect a brand from squatters was routine and nothing was improper; China said it treats all applicants equally.",
+   "sources": [
+    {
+     "name": "CREW",
+     "url": "https://citizensforethics.org/?p=157267"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/news/world/asia-pacific/ivanka-trump-s-firm-gets-chinese-trademarks-days-before-zte-reversal-1.3512932"
+    },
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2018/nov/6/china-grants-trump-family-18-trademarks-in-2-month/"
+    }
+   ]
+  },
+  {
+   "id": "tcinaugdc",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump Organization and 2017 inaugural committee pay $750,000 to settle D.C. suit over hotel overpayments",
+   "grade": "g4",
+   "date": "2017–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "D.C. Attorney General Karl Racine sued in 2020, alleging the 58th Presidential Inaugural Committee, which raised a record $107 million, overpaid the Trump International Hotel for event space and enriched the Trump family. In May 2022 the committee and Trump Organization settled for $750,000, paid to two D.C. nonprofits, without admitting wrongdoing; the committee's $350,000 share was paid by its insurer.",
+   "response": "Trump's side denied wrongdoing and said it settled to avoid litigation costs.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/05/03/1096123493/trump-inauguration-dc-hotel-lawsuit-settlement"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trumps-businesses-inaugural-committee-settle-d-c-lawsuit-for-750000"
+    }
+   ]
+  },
+  {
+   "id": "tczuberi",
+   "area": "biden",
+   "level": "business",
+   "title": "Trump inaugural donor Imaad Zuberi sentenced to 12 years for illegal lobbying, campaign-finance crimes and obstruction",
+   "grade": "g1",
+   "date": "2016–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Venture capitalist Imaad Zuberi, who gave $900,000 through his company to Trump's 2017 inaugural committee and also donated to Democrats, pleaded guilty to acting as an unregistered foreign agent, illegal campaign contributions, tax evasion and obstruction of the investigation into the inaugural donation. In February 2021 he was sentenced to 144 months, $15.7 million restitution and a $1.75 million fine.",
+   "response": "Zuberi's lawyers sought a shorter sentence; no inaugural committee official was charged.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/opa/pr/political-donor-sentenced-12-years-prison-lobbying-and-campaign-contribution-crimes-tax"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/california-investor-who-donated-nearly-1m-trump-inauguration-sentenced-12-n1258303"
+    }
+   ]
+  },
+  {
+   "id": "tcgiulisettle",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Two judges hold Giuliani in contempt; he settles with Georgia election workers and keeps homes",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In January 2025 Judge Lewis Liman held Rudy Giuliani in contempt for failing to turn over information in the collection case and Judge Beryl Howell found he had again defamed Ruby Freeman and Shaye Moss. Days later he settled: the workers were compensated on undisclosed terms after taking his Manhattan apartment and other assets, he kept his Florida condo and World Series rings, and he agreed to stop defaming them.",
+   "response": "Giuliani said the settlement involved no admission of liability and disputed the contempt findings, saying he had not named the women.",
+   "sources": [
+    {
+     "name": "OPB (AP)",
+     "url": "https://opb.org/article/2025/01/16/giuliani-settles-legal-fight-with-former-georgia-election-workers-and-agrees-to-stop-defaming-them"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/rudy-giuliani-florida-condo-world-series-rings-trial-defamation-rcna187881"
+    }
+   ]
+  },
+  {
+   "id": "tcwaltz",
+   "area": "trump2",
+   "level": "executive",
+   "title": "National security adviser Mike Waltz moved out after Signal chat breach, later confirmed UN ambassador",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Mike Waltz created the Signal group in which officials discussed March 2025 Yemen strike plans and accidentally added The Atlantic's editor. On May 1, 2025, he left the national security adviser post and Trump nominated him UN ambassador; the Senate confirmed him 47–43 on September 19, 2025. No finding was made against him personally.",
+   "response": "Waltz said he took responsibility for building the group; Trump praised him and said the leak did no damage.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-confirms-former-national-security-adviser-mike-waltz-as-trumps-un-ambassador"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/senate-confirms-mike-waltz-trump-un-ambassador"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "tcpruittbooth",
+   "to": "pukrainehold",
+   "type": "t",
+   "why": "GAO used the same Antideficiency Act authority to find agency spending unlawful in both cases."
+  },
+  {
+   "from": "tczinkeig",
+   "to": "zhatchosc",
+   "type": "t",
+   "why": "Both are watchdog findings of ethics violations by senior first-term Trump officials that produced no penalty."
+  },
+  {
+   "from": "tckushclear",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "The foreign-influence concerns flagged in Kushner's clearance review preceded Gulf funding of his Affinity Partners."
+  },
+  {
+   "from": "tckushclear",
+   "to": "kushner",
+   "type": "t",
+   "why": "Kushner returned to a government envoy role while running Affinity, renewing the conflict concerns raised in 2019."
+  },
+  {
+   "from": "tcivankatm",
+   "to": "fochinatm",
+   "type": "t",
+   "why": "China's trademark grants to the president and to his daughter's brand came during the same trade talks."
+  },
+  {
+   "from": "tcivankatm",
+   "to": "hemolclause",
+   "type": "t",
+   "why": "Critics argued foreign trademark grants to family businesses raised Emoluments Clause questions never adjudicated."
+  },
+  {
+   "from": "tcivankatm",
+   "to": "tckushclear",
+   "type": "t",
+   "why": "Ivanka Trump received her clearance the same day as Kushner while holding foreign business interests."
+  },
+  {
+   "from": "tcinaugdc",
+   "to": "pemolsuits",
+   "type": "t",
+   "why": "Both concern payments into the Trump International Hotel in Washington."
+  },
+  {
+   "from": "tcinaugdc",
+   "to": "zinaugtech",
+   "type": "t",
+   "why": "Large unrestricted inaugural donations recur in 2025, with the 2017 committee's spending as precedent."
+  },
+  {
+   "from": "tczuberi",
+   "to": "tcinaugdc",
+   "type": "t",
+   "why": "Zuberi's $900,000 donation went to the same inaugural committee later sued over its hotel spending."
+  },
+  {
+   "from": "tczuberi",
+   "to": "tcbarrack",
+   "type": "t",
+   "why": "Barrack chaired the inaugural committee to which Zuberi donated; both drew federal scrutiny."
+  },
+  {
+   "from": "tcgiulisettle",
+   "to": "tcgiuli148",
+   "type": "s",
+   "why": "The settlement and contempt findings resolved collection of the $148 million defamation verdict."
+  },
+  {
+   "from": "tcgiulisettle",
+   "to": "tcgiulibar",
+   "type": "t",
+   "why": "Both stem from Giuliani's false 2020 election claims."
+  },
+  {
+   "from": "tcgiulisettle",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Giuliani was later among the fake-elector-related figures pardoned federally, which did not affect the civil judgment."
+  },
+  {
+   "from": "tcwaltz",
+   "to": "tchegsig",
+   "type": "s",
+   "why": "Waltz set up the Signal group in which Hegseth posted strike details later faulted by the inspector general."
+  },
+  {
+   "from": "tcwaltz",
+   "to": "yemen",
+   "type": "s",
+   "why": "The leaked chat concerned the March 2025 Yemen strikes."
+  }
+ ]
+}

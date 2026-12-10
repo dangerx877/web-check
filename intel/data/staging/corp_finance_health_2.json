@@ -1,0 +1,246 @@
+{
+ "items": [
+  {
+   "id": "cftheranos",
+   "area": "biden",
+   "title": "Theranos founder Elizabeth Holmes convicted of investor fraud, sentenced to 11 years",
+   "grade": "g1",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A federal jury in San Jose convicted Holmes in January 2022 on four counts of wire fraud and conspiracy for deceiving investors about Theranos's blood-testing technology. Judge Edward Davila sentenced her in November 2022 to 11 years and three months. Former president Ramesh 'Sunny' Balwani was convicted on 12 fraud counts in a separate trial.",
+   "response": "Holmes maintained she never intended to defraud; the judge found she had not accepted responsibility.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/11/18/1137606060/elizabeth-holmes-sentenced-11-years-prison%E2%80%9C"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elizabeth-holmes-sentenced-theranos-fraud-11-years"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfbinance",
+   "area": "biden",
+   "title": "Binance and founder Changpeng Zhao plead guilty; exchange pays $4.3 billion",
+   "grade": "g1",
+   "date": "November 2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Binance pleaded guilty to Bank Secrecy Act, unlicensed money-transmitting and sanctions violations and agreed to pay about $4.3 billion, with a monitor. Zhao pleaded guilty to failing to maintain an anti-money-laundering program, paid a $50 million fine and resigned as CEO; he later served four months. DOJ called it its largest corporate plea paired with a CEO plea.",
+   "response": "Zhao said he made mistakes and took responsibility; Binance said it accepted responsibility for past failings.",
+   "sources": [
+    {
+     "name": "DOJ",
+     "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/binance-crypto-ceo-changpeng-zhao-money-laundering"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfsbf",
+   "area": "biden",
+   "title": "FTX founder Sam Bankman-Fried convicted of fraud, sentenced to 25 years",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "A Manhattan jury convicted Bankman-Fried in November 2023 of fraud and conspiracy over the theft of FTX customer deposits after the exchange collapsed in 2022. In March 2024 he was sentenced to 25 years and ordered to forfeit $11 billion. He had been one of the largest political donors of the 2022 cycle, giving publicly to Democrats and, he said, quietly to Republicans.",
+   "response": "Bankman-Fried apologized but denied intending fraud and appealed; the judge said his goal was 'power and influence.'",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2024-03-28/bankman-fried-is-sentenced-to-25-years-in-prison"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2024/03/28/sam-bankman-fried-ftx-prison-sentence"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfsalame",
+   "area": "biden",
+   "title": "FTX executive Ryan Salame gets 7.5 years, including straw-donor campaign-finance plea",
+   "grade": "g1",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Salame pleaded guilty to conspiring to make unlawful political contributions and to operate an unlicensed money-transmitting business. He admitted helping route FTX money to candidates in his own name to hide Bankman-Fried's role; prosecutors said the overall scheme pushed more than $100 million in illegal contributions into U.S. politics. A judge sentenced him to 90 months in May 2024, above the government's request.",
+   "response": "Salame did not cooperate; he later argued prosecutors broke a promise not to pursue his partner.",
+   "sources": [
+    {
+     "name": "Courthouse News",
+     "url": "https://courthousenews.com/former-ftx-executive-ryan-salame-sentenced-to-7-5-years-for-election-donor-scheme-with-sam-bankman-fried/"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfcsplea",
+   "area": "recent",
+   "title": "Credit Suisse pleads guilty to helping Americans evade taxes, pays $2.6 billion",
+   "grade": "g1",
+   "date": "May 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Credit Suisse AG pleaded guilty to conspiring to aid U.S. taxpayers in filing false returns and paid about $2.6 billion to DOJ, the Federal Reserve and New York regulators. It was the first major bank in two decades to plead guilty. Prosecutors refused a deferred prosecution deal over poor cooperation, but the bank was not required to hand over client names and kept its licenses; no top executives were charged.",
+   "response": "Credit Suisse said it deeply regretted the misconduct and that the plea would not materially affect its business.",
+   "sources": [
+    {
+     "name": "DOJ (2014)",
+     "url": "https://www.justice.gov/opa/pr/2014/May/14-ag-531.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2014/05/19/314083026/credit-suisse-pleads-guilty-to-helping-u-s-tax-evaders"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfubs",
+   "area": "recent",
+   "title": "UBS admits aiding U.S. tax evasion, pays $780 million under deferred prosecution",
+   "grade": "g4",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "UBS entered a deferred prosecution agreement in February 2009, paid $780 million and disclosed names of about 250 U.S. account holders, later turning over about 4,450 more under a U.S.-Swiss agreement. The bank was not convicted. The case, prompted by whistleblower Bradley Birkenfeld, opened the broader offshore-banking crackdown that led to Credit Suisse's plea.",
+   "response": "UBS accepted responsibility and closed its U.S. cross-border private banking business.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/credit-suisse-guilty-offshore-tax-scheme-rich-americans-ubs/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/doj-credit-suisse-guilty-plea-warning-foreign-banks-aid-u-s-tax-evasion"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfbofa",
+   "area": "recent",
+   "title": "Bank of America pays record $16.65 billion over mortgage securities",
+   "grade": "g4",
+   "date": "August 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Bank of America, including Countrywide and Merrill Lynch, agreed to a $16.65 billion settlement, about $9.65 billion in cash and $7 billion in consumer relief, over toxic mortgage-backed securities sold before 2008. It admitted in a statement of facts that it sold securities without disclosing material information. DOJ called it the largest settlement with a single entity in U.S. history; no individuals were charged.",
+   "response": "Bank of America said the settlement was in the best interests of shareholders and let it move forward.",
+   "sources": [
+    {
+     "name": "DOJ (2014)",
+     "url": "https://www.justice.gov/opa/pr/2014/August/14-ag-884.html"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/bank-america-pay-nearly-17-billion-settlement-justice-department"
+    }
+   ],
+   "level": "business"
+  },
+  {
+   "id": "cfmozilo",
+   "area": "recent",
+   "title": "Countrywide CEO Angelo Mozilo: criminal probe closed without charges after $67.5 million SEC deal",
+   "grade": "nf",
+   "date": "2010–2016",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Mozilo agreed in October 2010 to a $67.5 million SEC settlement of fraud and insider-trading charges without admitting wrongdoing. Federal prosecutors closed their criminal investigation in February 2011 without charges, and in June 2016 DOJ also dropped a planned civil fraud case. He became a symbol of the absence of executive prosecutions after the 2008 crisis.",
+   "response": "Mozilo denied wrongdoing; his lawyers welcomed the decisions.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna41675299"
+    },
+    {
+     "name": "NPR (2016)",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/06/17/482531127/justice-department-drops-fraud-case-against-countrywides-mozilo"
+    }
+   ],
+   "level": "business"
+  }
+ ],
+ "links": [
+  {
+   "from": "cfbinance",
+   "to": "czpardon",
+   "type": "s",
+   "why": "Zhao's 2023 guilty plea is the conviction Trump pardoned in 2025."
+  },
+  {
+   "from": "cfbinance",
+   "to": "mgx",
+   "type": "t",
+   "why": "MGX's $2 billion Binance investment settled in the Trump family's USD1 stablecoin while Binance sought relief from its plea."
+  },
+  {
+   "from": "cfsbf",
+   "to": "zfairshake",
+   "type": "s",
+   "why": "FTX's collapse preceded the crypto industry's record Fairshake super PAC spending in 2024."
+  },
+  {
+   "from": "cfsalame",
+   "to": "cfsbf",
+   "type": "s",
+   "why": "Salame's straw-donor scheme routed FTX money for Bankman-Fried."
+  },
+  {
+   "from": "cfsalame",
+   "to": "cfeca",
+   "type": "s",
+   "why": "Salame was prosecuted under FECA's ban on contributions in the name of another."
+  },
+  {
+   "from": "cfubs",
+   "to": "cfcsplea",
+   "type": "s",
+   "why": "The UBS case opened the offshore-banking crackdown that led to Credit Suisse's guilty plea."
+  },
+  {
+   "from": "cfbofa",
+   "to": "ccountrywide",
+   "type": "s",
+   "why": "The settlement covered Countrywide mortgage securities that Bank of America acquired in 2008."
+  },
+  {
+   "from": "cfbofa",
+   "to": "bjpm13",
+   "type": "t",
+   "why": "Both were record DOJ mortgage-securities settlements in 2013–2014 with no individuals charged."
+  },
+  {
+   "from": "cfmozilo",
+   "to": "ccountrywide",
+   "type": "s",
+   "why": "Mozilo ran Countrywide, the lender at the center of the 2008 mortgage settlements."
+  },
+  {
+   "from": "cftheranos",
+   "to": "cfmilkenpardon",
+   "type": "t",
+   "why": "Both are high-profile white-collar convictions; Holmes, unlike Milken, has not received clemency."
+  }
+ ]
+}

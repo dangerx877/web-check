@@ -118,3 +118,13 @@ New request: government contracting corruption and related businesses (prefix gc
 - earmarks and Duke Cunningham–style bribery;
 - the GSA and Pentagon procurement scandals: Ill Wind and Fat Leonard, both of which exist, so link to them.
 Also pending: the 50 states (5 agents).
+
+## Round 6 (stopped by the weekly usage limit, which resets 2026-12-16 11am UTC)
+- Merged: trump_circle_2 (8 items), jfk_lbj_2 (15), corp_finance_health_2 (8). Register: 1,045 items, 1,240 links.
+- Saved nothing; rerun these unchanged when the limit resets:
+  - musk (mu)
+  - tech_network (tn)
+  - corp_industry_2 (ci)
+  - gov_contracting (gc)
+  - states_r1–r5 (s1–s5): the 50 states, each case tied to the federal government
+- To save usage, run them in two waves of 4–6 agents.
