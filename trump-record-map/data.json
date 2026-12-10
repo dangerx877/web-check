@@ -30299,6 +30299,544 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "s1mecountout",
+   "area": "gilded",
+   "level": "state",
+   "state": "ME",
+   "title": "Maine 'Count-Out': Gov. Alonzo Garcelon's council throws out returns to seat a Fusion legislature",
+   "grade": "g2",
+   "date": "1879–1880",
+   "year": 1880,
+   "president": "Rutherford B. Hayes",
+   "party": "Democratic",
+   "finding": "After the September 1879 election, Gov. Alonzo Garcelon (Democratic-Greenback Fusion) and his Executive Council used technical defects in returns to 'count out' Republican legislators and seat Fusionists. The Maine Supreme Judicial Court, in unanimous opinions of the justices, rejected the council's reasoning and later declared the Fusion legislature illegitimate. Gen. Joshua Chamberlain, commanding the militia, refused to recognize anyone until the court ruled; Garcelon left office and a Republican government took over.",
+   "response": "Garcelon said the justices' opinion could not change his course; Fusionists said they were enforcing election law strictly.",
+   "sources": [
+    {
+     "name": "Down East",
+     "url": "https://downeast.com/history/maine-governor-steal-election"
+    },
+    {
+     "name": "Maine Legislature: 1880 Opinions of the Justices",
+     "url": "https://lldc.mainelegislature.org/Open/Laws/1880/Laws1880_s0225-0276_Opinions_of_Justices.pdf"
+    },
+    {
+     "name": "Wikipedia: 1879 Maine gubernatorial election",
+     "url": "https://en.wikipedia.org/wiki/1879_Maine_gubernatorial_election"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s1melepage",
+   "area": "recent",
+   "level": "state",
+   "state": "ME",
+   "title": "Gov. Paul LePage (R) threatens school's state funding over hiring of House Speaker Mark Eves",
+   "grade": "g4",
+   "date": "2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "The Legislature's nonpartisan Office of Program Evaluation and Government Accountability (OPEGA) found in September 2015 that LePage's administration moved to withhold state funding from Good Will-Hinckley school after he objected to its hiring of Democratic Speaker Mark Eves as president; the school rescinded the offer. The Government Oversight Committee accepted the findings 7–5. Some legislators pushed impeachment orders, but no impeachment followed; Eves's federal civil suit was later dismissed.",
+   "response": "LePage said he acted to protect taxpayers from a partisan hire and called the probe politically motivated.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Governor_Paul_LePage_threatened_with_impeachment_(2015)"
+    },
+    {
+     "name": "Maine Public",
+     "url": "https://www.mainepublic.org/politics/2015-12-03/oversight-panel-accepts-report-stating-lepage-threatened-schools-finances-because-it-hired-eves"
+    },
+    {
+     "name": "Bangor Daily News",
+     "url": "https://bangordailynews.com/2015/12/03/news/two-legislators-push-impeachment-as-oversight-panel-ends-lepage-inquiry/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s1nhjam",
+   "area": "recent",
+   "level": "state",
+   "state": "NH",
+   "title": "New Hampshire GOP Election Day phone-jamming: Allen Raymond and Chuck McGee plead guilty in federal court",
+   "grade": "g1",
+   "date": "2002–2006",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On Election Day 2002, during a close U.S. Senate race, a telemarketing firm hired through the New Hampshire Republican Party flooded Democratic and union get-out-the-vote phone lines with hang-up calls. Federal prosecutors charged the plotters; state GOP executive director Chuck McGee and contractor Allen Raymond pleaded guilty and testified, serving about seven and three months in prison.",
+   "response": "The state Republican Party said the scheme was not authorized by party leadership and later settled a civil suit with Democrats.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2002_New_Hampshire_Senate_election_phone_jamming_scandal"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archive/opa/pr/2005/December/05_crm_672.html"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Phone_jamming"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s1nhtobin",
+   "area": "recent",
+   "level": "state",
+   "state": "NH",
+   "title": "RNC regional official James Tobin's phone-jamming conviction overturned; acquitted on retrial",
+   "grade": "g3",
+   "date": "2005–2009",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "James Tobin, the Republican National Committee's New England political director, was convicted in 2005 of conspiracy in the jamming scheme. The First Circuit reversed in March 2007, finding the telephone-harassment statute 'not a close fit'; the district judge acquitted him in 2008 and the First Circuit upheld the acquittal. Separate federal charges of lying to the FBI, brought in Maine, were dismissed in 2009.",
+   "response": "Tobin's lawyers called the later charges vindictive prosecution; he denied wrongdoing.",
+   "sources": [
+    {
+     "name": "JURIST (2007)",
+     "url": "https://www.jurist.org/news/2007/03/bush-campaigners-conviction-in-new/"
+    },
+    {
+     "name": "JURIST (2008)",
+     "url": "https://www.jurist.org/news/2008/02/bush-campaigner-acquitted-in-new/?edition=full"
+    },
+    {
+     "name": "Bangor Daily News",
+     "url": "https://www.bangordailynews.com/2009/05/26/bangor/court-ends-bangor-manrsquos-legal-saga-in-phonejamming-case/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s1nhbrock",
+   "area": "modern",
+   "level": "state",
+   "state": "NH",
+   "title": "New Hampshire Chief Justice David Brock impeached by House, acquitted by Senate",
+   "grade": "im",
+   "date": "2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "In July 2000 the New Hampshire House impeached Chief Justice David Brock, the state's first impeachment, on articles including maladministration and lying under oath, after a probe into justices commenting on cases from which they were recused, including a colleague's divorce case, and a call to a lower-court judge. After a trial from September 18 to October 10, 2000, the state Senate rejected all four articles. The court later adopted formal recusal procedures.",
+   "response": "Brock denied lying and said the practices were long-standing court customs, not misconduct.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/new-hampshires-chief-justice-acquitted"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2000/10/11/1112318/state-chief-justice-impeachment"
+    },
+    {
+     "name": "NH Business Review",
+     "url": "https://www.nhbr.com/new-hampshires-impeachment-crisis-of-2000/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "s1vtjaypeak",
+   "area": "biden",
+   "level": "state",
+   "state": "VT",
+   "title": "Jay Peak EB-5 fraud: owner Ariel Quiros gets 5 years; ex-president Bill Stenger admits lying to Vermont regulators",
+   "grade": "g1",
+   "date": "2008–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Developers of Jay Peak and Burke Mountain projects raised money from more than 800 foreign investors through the federal EB-5 visa program, using a Vermont state-run regional center, and misused tens of millions of dollars. After a 2016 SEC case, Quiros pleaded guilty to wire-fraud conspiracy and was sentenced in April 2022 to 60 months; Stenger got 18 months for false statements to Vermont regulators, and William Kelly got 18 months. Prosecutors and local media called it Vermont's largest financial fraud.",
+   "response": "Quiros said 'I deeply regret being involved in this case'; state officials said they were misled by the developers.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, District of Vermont",
+     "url": "https://www.justice.gov/usao-vt/pr/ariel-quiros-sentenced-60-months-prison-eb-5-fraud-vermont-s-northeast-kingdom"
+    },
+    {
+     "name": "U.S. Attorney, District of Vermont",
+     "url": "https://www.justice.gov/usao-vt/pr/william-stenger-sentenced-18-months-prison-connection-anc-vermont-eb-5-project-northeast"
+    },
+    {
+     "name": "Vermont Public",
+     "url": "https://www.vermontpublic.org/vpr-news/2022-04-29/former-ski-resort-owner-gets-5-years-in-vermont-fraud-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s1vtrandall",
+   "area": "recent",
+   "level": "state",
+   "state": "VT",
+   "title": "Randall v. Sorrell: Supreme Court strikes Vermont's campaign spending and contribution limits",
+   "grade": "lw",
+   "date": "2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Vermont's 1997 Act 64 capped what state candidates could spend and set low contribution limits. On June 26, 2006, the Supreme Court (6–3, plurality by Justice Breyer) struck down both, reaffirming Buckley v. Valeo on spending limits and holding for the first time that contribution limits were unconstitutionally low. The ruling constrains states writing anti-corruption campaign-finance laws.",
+   "response": "Vermont argued spending limits curbed fundraising pressure and the appearance of corruption; dissenters said Buckley should be revisited.",
+   "sources": [
+    {
+     "name": "FEC",
+     "url": "https://www.fec.gov/updates/randall-v-sorrell-04-1528-04-1530-and-04-1697"
+    },
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supremecourt/text/04-1528.ZC1.html"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/court-cases/randall-v-sorrell"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s1deaddicks",
+   "area": "gilded",
+   "level": "state",
+   "state": "DE",
+   "title": "'Gas' Addicks's bid to buy a U.S. Senate seat leaves Delaware unrepresented",
+   "grade": "g4",
+   "date": "1889–1906",
+   "year": 1901,
+   "president": "William McKinley",
+   "party": "Republican",
+   "finding": "Gas-company promoter J. Edward Addicks spent heavily to build a Union Republican faction in the Delaware legislature to elect himself to the U.S. Senate. The resulting three-way deadlock left a seat vacant from 1899, and both Delaware seats were empty from 1901 to 1903; Addicks peaked at 22 of the 27 votes needed. A compromise in March 1903 seated his lieutenant J. Frank Allee. The case was cited in the push for direct election of senators.",
+   "response": "Addicks denied bribery and said he was fighting an entrenched party ring.",
+   "sources": [
+    {
+     "name": "U.S. Senate: contested elections",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/000Addicks_Kenney.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/J._Edward_Addicks"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s1demcguiness",
+   "area": "biden",
+   "level": "state",
+   "state": "DE",
+   "title": "Delaware Auditor Kathy McGuiness (D) convicted of misdemeanors over hiring her daughter",
+   "grade": "g1",
+   "date": "2021–2024",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A jury in July 2022 acquitted State Auditor McGuiness of felony theft and intimidation but convicted her of conflict of interest, official misconduct and structuring tied to her daughter's state job and contracts. She was sentenced in October 2022 to probation, a $10,000 fine and community service, and resigned hours later. The structuring count was thrown out, and the Delaware Supreme Court later reversed the misconduct count but upheld the conflict-of-interest conviction.",
+   "response": "McGuiness said the prosecution was political and that she did nothing other officials had not done.",
+   "sources": [
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/kathy-mcguiness-delaware-auditor-sentenced-probation"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/kathy-mcguiness-conviction-upheld-reversed/"
+    },
+    {
+     "name": "Delaware News (AG statement)",
+     "url": "https://news.delaware.gov/?p=186195"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s1nybruno",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "NY Senate Majority Leader Joseph Bruno (R): honest-services conviction vacated after Skilling, acquitted on retrial",
+   "grade": "g3",
+   "date": "2009–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "A federal jury in 2009 convicted Bruno, longtime Republican Senate Majority Leader, on two counts of honest-services mail fraud for undisclosed consulting payments from businesses with state interests. After Skilling v. United States (2010) limited the statute to bribes and kickbacks, the Second Circuit in 2011 vacated the convictions but allowed retrial under a bribery theory. A federal jury in Albany acquitted him on both counts in 2014.",
+   "response": "Bruno maintained his innocence throughout and called the prosecution a waste of taxpayer money.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D.N.Y.",
+     "url": "https://www.justice.gov/usao-ndny/pr/bruno-acquitted-honest-services-mail-fraud-involving-bribery"
+    },
+    {
+     "name": "Second Circuit opinion (Justia)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/10-1885/10-1885_opn-2011-11-16.html"
+    },
+    {
+     "name": "FBI Albany",
+     "url": "https://www.fbi.gov/albany/press-releases/2011/retrial-of-former-new-york-state-senate-majority-leader-joseph-l.-bruno-authorized-by-the-second-circuit-court-of-appeals-sufficient-evidence-of-quid-pro-quo-presented-at-trial"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s1nybenjamin",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "Lt. Gov. Brian Benjamin (D) resigns over federal bribery charges; case dropped in 2025",
+   "grade": "g3",
+   "date": "2022–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Federal prosecutors charged Benjamin in April 2022 with steering a $50,000 state grant to a developer's nonprofit in exchange for campaign contributions; he resigned the same day. A district judge dismissed the bribery counts, the Second Circuit reinstated them in 2024, and the Supreme Court declined review. After cooperating co-defendant Gerald Migdol died, the Southern District of New York dropped the case on January 17, 2025, saying it could no longer prove the charges.",
+   "response": "Benjamin thanked SDNY leadership for dismissing the case; his lawyers said it was 'tragic that this case was ever brought.'",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/newyork/news/brian-benjamin-bribery-fraud-charges-dropped"
+    },
+    {
+     "name": "NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/01/17/bribery-fraud-charges-dropped-against-former-new-york-lt-governor"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "s1nysulzer",
+   "area": "gilded",
+   "level": "state",
+   "state": "NY",
+   "title": "Gov. William Sulzer (D) impeached and removed after breaking with Tammany",
+   "grade": "im",
+   "date": "1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Sulzer, elected in 1912 with Tammany Hall's backing, broke with boss Charles F. Murphy, opened graft probes of Tammany officials and pushed a direct-primary law. The Tammany-controlled Assembly impeached him in August 1913, chiefly for falsifying his sworn campaign-expenditure statement and diverting contributions to stock speculation. The Court of Impeachment removed him on October 17, 1913, about 43–12; he remains the only New York governor removed.",
+   "response": "Sulzer and supporters called the impeachment a Tammany plot; he was elected to the Assembly weeks later.",
+   "sources": [
+    {
+     "name": "Britannica",
+     "url": "https://www.britannica.com/biography/William-Sulzer"
+    },
+    {
+     "name": "City & State NY",
+     "url": "https://www.cityandstateny.com/opinion/2021/03/the-story-of-nys-only-gubernatorial-impeachment/175118/?oref=csny-next-story"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/William_Sulzer"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s1nyseabury",
+   "area": "gilded",
+   "level": "state",
+   "state": "NY",
+   "title": "Seabury investigations expose Tammany-era court and city corruption in New York",
+   "grade": "g2",
+   "date": "1930–1932",
+   "year": 1931,
+   "president": "Herbert Hoover",
+   "party": "Democratic",
+   "finding": "Judge Samuel Seabury, appointed by the Appellate Division and then by the Legislature's Hofstadter Committee with Gov. Franklin Roosevelt's acquiescence, documented bribery in the magistrates' courts, police frame-ups and unexplained wealth among Tammany officials. The inquiries removed or forced out judges and officials and culminated in charges against Mayor Jimmy Walker. The findings helped elect reform mayor Fiorello La Guardia in 1933.",
+   "response": "Tammany leaders called the inquiry a Republican fishing expedition.",
+   "sources": [
+    {
+     "name": "NY Courts Historical Society",
+     "url": "https://history.nycourts.gov/wp-content/uploads/2026/08/2026-08-03_Seabury-Article.pdf"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://www.americanheritage.com/franklin-roosevelt-takes-tammany-hall"
+    },
+    {
+     "name": "Wikipedia: Hofstadter Committee",
+     "url": "https://www.wikipedia.org/wiki/Seabury_Commission"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s1nywalker",
+   "area": "gilded",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Jimmy Walker (D) resigns during Gov. Roosevelt's removal hearing",
+   "grade": "g4",
+   "date": "1932",
+   "year": 1932,
+   "president": "Herbert Hoover",
+   "party": "Democratic",
+   "finding": "Seabury charged that Walker took large sums from businessmen seeking city favors, including a $246,000 'beneficence' account. Gov. Franklin Roosevelt, then seeking the Democratic presidential nomination, conducted a removal hearing in August 1932; Walker resigned on September 1, 1932 and left for Europe. He was never criminally charged.",
+   "response": "Walker called the gifts personal kindnesses from friends and said he was denied a fair hearing.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://Www.wikipedia.org/wiki/Jimmy_Walker"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/1932-fifty-years-ago-3"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s1nyodwyer",
+   "area": "newdeal",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor William O'Dwyer (D) resigns amid police-graft probe; Truman names him ambassador to Mexico",
+   "grade": "g5",
+   "date": "1950–1952",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "As a Brooklyn DA investigation into bookmaker Harry Gross's payoffs to police reached City Hall, O'Dwyer resigned in 1950 after Bronx boss Edward Flynn, a Truman confidant, decided he had to go. Truman named him ambassador to Mexico, which critics saw as shielding him from local inquiries. He was never charged.",
+   "response": "O'Dwyer denied knowledge of corruption and said he resigned for health reasons.",
+   "sources": [
+    {
+     "name": "The Chief-Leader",
+     "url": "https://thechiefleader.com/stories/walker-odwyer-adams,51523"
+    },
+    {
+     "name": "AOL/USA Today",
+     "url": "https://www.aol.com/news/eric-adams-first-nyc-mayor-020410550.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "s1mdanderson",
+   "area": "watergate",
+   "level": "state",
+   "state": "MD",
+   "title": "Baltimore County Executive Dale Anderson (D) convicted of extortion in federal kickback probe that exposed Agnew",
+   "grade": "g1",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "The U.S. Attorney's office in Maryland (George Beall) investigated engineers and contractors paying about 5 percent kickbacks for Baltimore County work. In March 1974 a federal jury convicted Anderson, Agnew's successor as county executive, on 32 counts of extortion, conspiracy and tax evasion; he was sentenced to five years. The same probe found Vice President Spiro Agnew had taken kickbacks as county executive, governor and vice president.",
+   "response": "Anderson denied wrongdoing and appealed; his conviction was upheld.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dale_Anderson_(politician)"
+    },
+    {
+     "name": "Maryland Manual",
+     "url": "https://msa.maryland.gov/msa/mdmanual/36loc/bco/former/html/msa01486.html"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/history/spiro-t-agnew-resigns-vice-presidency-disgrace"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "s1ctrowlandpardon",
+   "area": "trump2",
+   "level": "state",
+   "state": "CT",
+   "title": "Trump pardons twice-convicted ex-Connecticut Gov. John Rowland (R)",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On May 28, 2025 President Trump pardoned Rowland, who had pleaded guilty in 2004 to conspiracy to steal honest services after resigning as governor, and was convicted again in 2014 of concealing campaign consulting payments. The same batch included ex-Rep. Michael Grimm. The pardon was lawful; critics said it erased accountability for public corruption.",
+   "response": "Former GOP Rep. Chris Shays said he would not have pardoned Rowland; supporters said he had served his time and rebuilt his life.",
+   "sources": [
+    {
+     "name": "Connecticut Public",
+     "url": "https://www.ctpublic.org/news/2025-05-28/trump-pardon-john-rowland-connecticut"
+    },
+    {
+     "name": "NHPR",
+     "url": "https://www.nhpr.org/2025-05-29/he-still-has-that-stain-friends-critics-react-to-trump-pardon-of-former-ct-gov-john-rowland"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/05/30/trump-latest-pardons-political-allies-celebrities-convicted-fraud-corruption/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "s1macorreia",
+   "area": "biden",
+   "level": "state",
+   "state": "MA",
+   "title": "Fall River Mayor Jasiel Correia (D) gets 6 years for extorting marijuana vendors",
+   "grade": "g1",
+   "date": "2018–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Federal prosecutors charged Correia with defrauding investors in his app company and extorting hundreds of thousands of dollars from marijuana businesses seeking city approval letters. A jury convicted him on 21 counts in May 2021; Judge Douglas Woodlock acquitted him of eight wire-fraud and tax counts and on September 21, 2021 sentenced him to six years.",
+   "response": "Correia maintained his innocence; the judge cited his 'absolute lack of remorse.'",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Mass.",
+     "url": "https://www.justice.gov/usao-ma/pr/former-fall-river-mayor-sentenced-six-years-federal-prison"
+    },
+    {
+     "name": "NBC Boston",
+     "url": "https://www.nbcboston.com/news/local/former-fall-river-mayor-jasiel-correia-to-be-sentenced-tuesday/2496974/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -39800,6 +40338,146 @@
    "to": "cimetaftc",
    "type": "timing_or_shared_actors",
    "why": "The FTC pursued both the privacy order and the monopoly case against the same company."
+  },
+  {
+   "id": "L1358",
+   "from": "s1nhjam",
+   "to": "s1nhtobin",
+   "type": "documented_sequence",
+   "why": "Guilty pleas by Raymond and McGee led prosecutors to the RNC official who connected them."
+  },
+  {
+   "id": "L1359",
+   "from": "s1vtrandall",
+   "to": "cbuckley",
+   "type": "documented_sequence",
+   "why": "Randall applied and reaffirmed Buckley v. Valeo's ban on spending limits to a state law."
+  },
+  {
+   "id": "L1360",
+   "from": "s1vtrandall",
+   "to": "wbuckley",
+   "type": "documented_sequence",
+   "why": "The Court struck Vermont's caps relying on Buckley's spending-limit holding."
+  },
+  {
+   "id": "L1361",
+   "from": "s1vtrandall",
+   "to": "ccitizensu",
+   "type": "timing_or_shared_actors",
+   "why": "Randall was an early step in the Roberts Court's loosening of campaign-finance limits completed in Citizens United."
+  },
+  {
+   "id": "L1362",
+   "from": "s1deaddicks",
+   "to": "g17th",
+   "type": "documented_sequence",
+   "why": "Delaware's years-long vacancy from the Addicks deadlock was cited in the case for direct election of senators."
+  },
+  {
+   "id": "L1363",
+   "from": "s1nybruno",
+   "to": "cskilling",
+   "type": "documented_sequence",
+   "why": "Bruno's honest-services convictions were vacated because Skilling limited the statute to bribes and kickbacks."
+  },
+  {
+   "id": "L1364",
+   "from": "s1nybruno",
+   "to": "cmcnally",
+   "type": "documented_sequence",
+   "why": "Bruno was charged under the honest-services statute Congress wrote after McNally."
+  },
+  {
+   "id": "L1365",
+   "from": "s1nybenjamin",
+   "to": "cpercoco",
+   "type": "timing_or_shared_actors",
+   "why": "Both are SDNY prosecutions of New York officials in which appellate courts weighed how far federal fraud and bribery laws reach."
+  },
+  {
+   "id": "L1366",
+   "from": "s1nybenjamin",
+   "to": "ccuomo",
+   "type": "timing_or_shared_actors",
+   "why": "Benjamin was Gov. Hochul's lieutenant governor after Cuomo's resignation."
+  },
+  {
+   "id": "L1367",
+   "from": "s1nysulzer",
+   "to": "ctweed",
+   "type": "timing_or_shared_actors",
+   "why": "Sulzer's removal was engineered by the same Tammany Hall organization that Tweed once ran."
+  },
+  {
+   "id": "L1368",
+   "from": "s1nyseabury",
+   "to": "s1nywalker",
+   "type": "documented_sequence",
+   "why": "Seabury's findings produced the charges Roosevelt heard against Walker."
+  },
+  {
+   "id": "L1369",
+   "from": "s1nywalker",
+   "to": "s1nyodwyer",
+   "type": "timing_or_shared_actors",
+   "why": "Both NYC mayors left office under corruption probes without being charged."
+  },
+  {
+   "id": "L1370",
+   "from": "s1nyodwyer",
+   "to": "nkefauver",
+   "type": "timing_or_shared_actors",
+   "why": "O'Dwyer's record in office was examined during the Senate's Kefauver crime hearings of 1950–51."
+  },
+  {
+   "id": "L1371",
+   "from": "s1nyodwyer",
+   "to": "adams",
+   "type": "timing_or_shared_actors",
+   "why": "Reporting on the Adams case compared him with Walker and O'Dwyer, earlier mayors who resigned under probes."
+  },
+  {
+   "id": "L1372",
+   "from": "s1mdanderson",
+   "to": "wagnew",
+   "type": "documented_sequence",
+   "why": "The Baltimore County kickback investigation that convicted Anderson uncovered Agnew's bribes and forced his resignation."
+  },
+  {
+   "id": "L1373",
+   "from": "s1mdanderson",
+   "to": "snmandel",
+   "type": "timing_or_shared_actors",
+   "why": "The same Maryland federal office pursued Gov. Mandel's mail-fraud case in the same period."
+  },
+  {
+   "id": "L1374",
+   "from": "s1ctrowlandpardon",
+   "to": "crowland",
+   "type": "documented_sequence",
+   "why": "The pardon covers Rowland's two federal corruption convictions."
+  },
+  {
+   "id": "L1375",
+   "from": "s1ctrowlandpardon",
+   "to": "xgrimm",
+   "type": "timing_or_shared_actors",
+   "why": "Rowland and ex-Rep. Grimm were pardoned in the same May 2025 batch."
+  },
+  {
+   "id": "L1376",
+   "from": "s1ctrowlandpardon",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Rowland's pardon is part of the second-term clemency record."
+  },
+  {
+   "id": "L1377",
+   "from": "s1macorreia",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Correia's extortion convictions rest on the Hobbs Act's 'under color of official right' theory."
   }
  ],
  "threads": [

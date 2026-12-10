@@ -307,7 +307,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "Under a deal Trump approved by executive order in September 2025 and signed in December, TikTok USDS Joint Venture LLC closed on Jan. 22, 2026. Oracle (chaired by Trump ally Larry Ellison), Silver Lake and MGX, an Abu Dhabi fund chaired by Sheikh Tahnoon, hold 15% each; ByteDance keeps 19.9%. Oracle stores U.S. data and audits security, and the algorithm is to be retrained on U.S. data. Critics questioned whether licensing ByteDance's algorithm meets the law's ban on 'operational relationship'.",
-   "response": "The administration called it a deal that saves TikTok and protects Americans; Sen. Ed Markey said it 'raises many more questions than answers'.",
+   "response": "Sen. Ed Markey said the final deal 'raises many more questions than answers'; China did not directly comment.",
    "sources": [
     {
      "name": "Axios",
@@ -334,7 +334,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "Larry Ellison, Oracle co-founder and Trump ally, and his son David, Paramount Skydance CEO, gained CBS through the FCC-approved Skydance merger (2025), a 15% Oracle stake and security role in TikTok's U.S. venture (2026), and Warner Bros. Discovery including CNN (closed Oct. 2026), with Larry Ellison backstopping equity financing. Trump publicly favored Ellison-led bids. The concentration of news outlets with an owner friendly to the president drew opposition from state attorneys general and Hollywood figures.",
-   "response": "David Ellison has said Paramount will be editorially independent and that the deals strengthen competition with tech giants.",
+   "response": "None found.",
    "sources": [
     {
      "name": "NPR",
@@ -357,7 +357,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "Warner Bros. Discovery agreed to an $83 billion deal with Netflix, then in February 2026 declared Paramount Skydance's hostile bid superior; Netflix withdrew and Paramount paid its $2.8 billion termination fee. Trump signaled preference for the Ellison bid, and the deal closed Oct. 6, 2026 after court approval, over a suit by a coalition of state attorneys general on antitrust grounds and an open letter from thousands in Hollywood. The combination put CBS News and CNN under one owner.",
-   "response": "Paramount said the combination creates a stronger competitor to streaming and tech platforms.",
+   "response": "WBD's board called Paramount's bid 'superior'; opponents including 12 states argued the merger harms competition and news diversity.",
    "sources": [
     {
      "name": "NPR",
@@ -370,6 +370,133 @@
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/10/11/warner-bros-netflix-paramount-acquisition-timeline-wbd/"
+    }
+   ]
+  },
+  {
+   "id": "tnrice",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump presses Netflix to drop Susan Rice from its board during Warner Bros. contest",
+   "grade": "g4",
+   "date": "Feb 2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "While Netflix and Paramount Skydance competed for Warner Bros. Discovery, a deal requiring federal antitrust clearance, Trump publicly pressured Netflix to remove former Biden and Obama official Susan Rice from its board and signaled he favored the Ellison-led Paramount bid. Netflix withdrew its offer days later.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/27/nx-s1-5728865/warner-bros-paramount-ellison-family"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-02-26/netflix-drops-warner-bros-offer-leaving-paramount-the-winner"
+    }
+   ]
+  },
+  {
+   "id": "tnmetasettle",
+   "area": "trump2",
+   "level": "business",
+   "title": "Meta pays Trump $25 million to settle his 2021 suspension suit; $22 million to library",
+   "grade": "g4",
+   "date": "Jan 29, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Meta agreed to pay $25 million to end Trump's 2021 lawsuit over his Facebook and Instagram suspension after Jan. 6, a suit legal experts considered weak. $22 million goes to the foundation for Trump's future presidential library and the rest to legal fees and co-plaintiffs. The deal followed Mark Zuckerberg's Mar-a-Lago visit, Meta's $1 million inaugural gift and its end of third-party fact-checking.",
+   "response": "Meta admitted no wrongdoing and declined further comment.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/01/29/nx-s1-5279570/meta-trump-settlement-facebook-instagram-suspensions"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/meta-agrees-to-pay-25-million-settlement-to-trump-over-jan-6-suspension-lawsuit"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/meta-trump-25-million-lawsuit-settlement"
+    }
+   ]
+  },
+  {
+   "id": "tnxsettle",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk's X pays about $10 million to settle Trump's Twitter-ban suit",
+   "grade": "g4",
+   "date": "Feb 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "X Corp., owned by Elon Musk while he led DOGE, agreed to pay roughly $10 million to settle Trump's 2021 suit over his Twitter suspension. A federal judge had dismissed the case and it was on appeal. The payment was the second of the platform settlements following Trump's return to office.",
+   "response": "None found from X.",
+   "sources": [
+    {
+     "name": "NPR (context)",
+     "url": "https://www.npr.org/2025/09/29/nx-s1-5557371/youtube-trump-lawsuit-settlement"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/youtube-settles-trump-lawsuit-white-house-ballroom"
+    }
+   ]
+  },
+  {
+   "id": "tnytsettle",
+   "area": "trump2",
+   "level": "business",
+   "title": "YouTube pays $24.5 million to settle Trump suit; $22 million earmarked for White House ballroom",
+   "grade": "g4",
+   "date": "Sept 29, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Google's YouTube agreed to pay $24.5 million to end Trump's 2021 lawsuit over his post-Jan. 6 suspension, though his account had been restored in 2023. Per the court filing, $22 million goes to the Trust for the National Mall to support construction of Trump's White House ballroom and $2.5 million to co-plaintiffs including the American Conservative Union and Naomi Wolf. Google was then awaiting remedies in two federal antitrust cases.",
+   "response": "The filing says it is not an admission of liability. Law professor Eric Goldman called it 'straight influence-peddling'.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/09/29/nx-s1-5557371/youtube-trump-lawsuit-settlement"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/business-news/youtube-24-million-settle-trump-lawsuit-rcna234565"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/9/30/youtube-to-pay-24-5m-to-settle-lawsuit-over-trumps-account-suspension"
+    }
+   ]
+  },
+  {
+   "id": "tnabcsettle",
+   "area": "biden",
+   "level": "business",
+   "title": "ABC News pays $15 million to Trump library to settle Stephanopoulos defamation suit",
+   "grade": "g4",
+   "date": "Dec 14, 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Disney's ABC News agreed to give $15 million to a future Trump presidential foundation and museum, plus $1 million in legal fees, and post an editor's note of regret. Trump had sued over George Stephanopoulos repeatedly saying Trump was 'found liable for rape'; the jury in E. Jean Carroll's case found sexual abuse, which the judge said was rape in the common sense. Settling avoided depositions; it was the first of the media settlements with the president-elect.",
+   "response": "ABC said it was 'pleased that the parties have reached an agreement to dismiss the lawsuit'. Press-freedom advocates said it encouraged suits against the media.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/abc-agrees-to-pay-15-million-to-trumps-presidential-library-to-settle-defamation-lawsuit"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/14/nx-s1-5229089/abc-e-jean-carroll-trump-george-stephanopoulos"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/media/abc-news-pay-15-million-legal-settlement-trump-george-stephanopoulos-rcna184269"
     }
    ]
   }
