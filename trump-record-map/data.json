@@ -31444,6 +31444,696 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "gilded"
+  },
+  {
+   "id": "gcvanwyck",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "House Select Committee on Government Contracts (Van Wyck Committee) exposes Union war-contract fraud",
+   "grade": "ac",
+   "date": "1861–1862",
+   "year": 1861,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "At the urging of Rep. Charles Van Wyck (R-NY), the House created a seven-member select committee in 1861 to investigate Union army and navy purchasing. Its final report ran to about 1,100 pages and documented overpriced and defective supplies, favoritism and unsupervised contracts. It criticized War Secretary Simon Cameron, Navy Secretary Gideon Welles and Gen. John C. Frémont.",
+   "response": "Cameron's defenders said the War Department had to arm a mass army within weeks and could not follow normal procedures.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/United_States_House_Select_Committee_on_Government_Contracts"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://www.americanheritage.com/lincolns-corrupt-war-department"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "gccameron",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "House censures former War Secretary Simon Cameron over war contracts",
+   "grade": "g2",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "On April 30, 1862 the House censured Simon Cameron, Lincoln's first War Secretary, for conduct 'highly injurious to the public service,' including entrusting public money to associate Alexander Cummings and giving contracts without supervision. Cameron had left the War Department in January 1862 to become minister to Russia. Investigators did not find that he personally profited from the contracts.",
+   "response": "Lincoln told Congress on May 26, 1862 that he and the other department heads were 'equally responsible' with Cameron for the emergency purchases.",
+   "sources": [
+    {
+     "name": "House Divided (Dickinson College)",
+     "url": "https://hd.housedivided.dickinson.edu/node/32740"
+    },
+    {
+     "name": "Mr. Lincoln's White House",
+     "url": "https://www.mrlincolnswhitehouse.org/residents-visitors/cabinet-vice-presidents/cabinet-vice-presidents-simon-cameron-1799-1889"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/031Simon_Cameron.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "gcspareparts",
+   "area": "modern",
+   "level": "executive",
+   "title": "Pentagon spare-parts scandal: $435 hammer and $600 toilet-seat cover",
+   "grade": "dt",
+   "date": "1983–1985",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In the mid-1980s the Project on Military Procurement (later POGO) and congressional investigators publicized Pentagon purchases such as a $435 hammer and a roughly $600 toilet-seat cover for P-3 aircraft. The cases became symbols of defense waste during the Reagan buildup. Later analyses note some prices reflected accounting allocations of overhead and whole assemblies rather than simple overcharging.",
+   "response": "Defense officials and later analysts (Heritage, CSIS) argued the prices reflected overhead allocation and that structural procurement problems mattered more than fraud.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/defense/report/defense-spending-fraud-waste-and-abuse-hype-reality-and-real-solutions"
+    },
+    {
+     "name": "CSIS Defense360",
+     "url": "https://defense360.csis.org/the-mistake-that-decapitated-pentagon-innovation/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "gcpackard",
+   "area": "modern",
+   "level": "executive",
+   "title": "Packard Commission on defense management finds 'no rational system' of procurement",
+   "grade": "ac",
+   "date": "1985–1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan appointed the Blue Ribbon Commission on Defense Management, chaired by David Packard, in 1985 after the spare-parts scandals. Its interim (February 1986) and final (June 1986) reports said there was 'no rational system' for defense procurement and that the main cost problems were structural rather than fraud. Many recommendations, including a top acquisition official, were enacted in the Goldwater–Nichols Act and related laws.",
+   "response": "Critics said the commission underplayed fraud; it was followed two years later by the Ill Wind bribery prosecutions.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Packard_Commission"
+    },
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/node/14876"
+    },
+    {
+     "name": "CIA FOIA reading room",
+     "url": "https://www.cia.gov/readingroom/print/2012450"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "gcgoldwater",
+   "area": "modern",
+   "level": "congress",
+   "title": "Goldwater–Nichols Act reorganizes the Pentagon, adopting Packard Commission ideas",
+   "grade": "lw",
+   "date": "1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The Goldwater–Nichols Department of Defense Reorganization Act of 1986 strengthened the chairman of the Joint Chiefs and joint commands, and with companion legislation carried out several Packard Commission recommendations, including an Under Secretary of Defense for Acquisition. It remains the basic framework for Pentagon organization.",
+   "response": "Passed by large bipartisan margins over initial Pentagon resistance.",
+   "sources": [
+    {
+     "name": "Wikipedia (Packard Commission)",
+     "url": "https://en.wikipedia.org/wiki/Packard_Commission"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "gccuster",
+   "area": "recent",
+   "level": "business",
+   "title": "Custer Battles: jury finds Iraq security contractor defrauded the government; appeals court revives case",
+   "grade": "g2",
+   "date": "2004–2009",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Whistleblowers sued Custer Battles LLC under the False Claims Act over inflated invoices for Coalition Provisional Authority work in Iraq, including using sham shell companies to mark up costs. In 2006 a jury found the company liable, but the trial judge set the verdict aside, reasoning that CPA payments from Iraqi funds were not claims on the United States. In 2009 the Fourth Circuit reversed, holding the Act reaches a claim if any part was paid with U.S. funds, and ordered a new trial.",
+   "response": "The company denied fraud and argued the CPA was not a U.S. government entity.",
+   "sources": [
+    {
+     "name": "Justia (4th Cir. 2009)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/07-1220/071220.p-2011-03-15.html"
+    },
+    {
+     "name": "Crowell & Moring",
+     "url": "https://www.crowell.com/en/insights/client-alerts/fourth-circuit-rules-in-custer-battles"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Custer_Battles"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gchilla",
+   "area": "recent",
+   "level": "executive",
+   "title": "CPA comptroller Robert Stein and contractor Philip Bloom imprisoned in Hilla reconstruction bribery ring",
+   "grade": "g1",
+   "date": "2003–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Robert Stein, a Coalition Provisional Authority comptroller in Hilla (Al-Hillah), Iraq, and contractor Philip Bloom rigged bids so that more than 20 reconstruction contracts went to Bloom's companies in exchange for cash, cars and other kickbacks. Stein was sentenced in 2007 to nine years for conspiracy, bribery, money laundering and weapons charges; Bloom got 46 months and forfeited $3.6 million. SIGIR investigators uncovered the scheme.",
+   "response": "Both pleaded guilty.",
+   "sources": [
+    {
+     "name": "FBI Washington Field Office (2009)",
+     "url": "https://www.fbi.gov/washingtondc/press-releases/2009/wfo060409.htm"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/paperchase/2007/06/former-us-army-reserve-officer.php"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gchillaarmy",
+   "area": "recent",
+   "level": "executive",
+   "title": "Army officers Whiteford, Wheeler and Harrison convicted in Hilla CPA bribery scheme",
+   "grade": "g1",
+   "date": "2003–2010",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Several U.S. Army reserve officers who worked with the CPA South Central Region were convicted for taking cash and goods from contractor Philip Bloom. Lt. Col. Michael Wheeler was sentenced in 2010; Col. Curtis Whiteford received five years and Lt. Col. Debra Harrison 30 months. SIGIR called the Wheeler sentencing the culmination of its investigation into the scheme.",
+   "response": "Defendants pleaded guilty or were convicted at trial.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/former-us-army-officer-sentenced-five-years-prison-role-bribery-conspiracy-al-hillah-iraq"
+    },
+    {
+     "name": "FBI Washington Field Office",
+     "url": "https://www.fbi.gov/washingtondc/press-releases/2009/wfo060409.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gccockerham",
+   "area": "recent",
+   "level": "executive",
+   "title": "Army Maj. John Cockerham, wife and relatives sentenced in Kuwait contract bribery",
+   "grade": "g1",
+   "date": "2004–2009",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Army contracting officer John Cockerham took millions of dollars in bribes from contractors seeking military supply contracts in Kuwait and Iraq and had relatives hide the money. In 2009 he received a lengthy prison sentence; his wife and other relatives were also sentenced for money laundering. It was among the largest of dozens of wartime contracting-officer bribery cases.",
+   "response": "Cockerham pleaded guilty.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/army-officer-wife-and-relatives-sentenced-bribery-and-money-laundering-scheme-related-dod"
+    },
+    {
+     "name": "FBI San Antonio",
+     "url": "https://www.fbi.gov/sanantonio/press-releases/2009/sa120209.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcsigir",
+   "area": "recent",
+   "level": "executive",
+   "title": "SIGIR final report: at least $8 billion of $60 billion Iraq reconstruction wasted",
+   "grade": "dt",
+   "date": "2004–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "The Special Inspector General for Iraq Reconstruction, created in 2004, reviewed about $60 billion in U.S. rebuilding funds over nine years. Its March 2013 report 'Learning From Iraq' found at least $8 billion wasted, after some 220 audits and 170 inspections that produced 139 contractor debarments. Billions more in Iraqi funds handled by the Coalition Provisional Authority could not be fully accounted for.",
+   "response": "Inspector General Stuart Bowen recommended delaying large reconstruction spending until security is established and scaling back initial projects.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/iraq-reconstruction"
+    },
+    {
+     "name": "POGO",
+     "url": "https://www.pogo.org/analysis/sigir-releases-its-final-report"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/World/Middle-East/2013/0306/How-more-than-8-billion-in-US-taxpayers-money-went-to-waste-in-Iraq"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcsigar",
+   "area": "trump2",
+   "level": "executive",
+   "title": "SIGAR final report: $26–29 billion of Afghanistan reconstruction lost to waste, fraud and abuse",
+   "grade": "dt",
+   "date": "2008–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Special Inspector General for Afghanistan Reconstruction issued its final report on December 3, 2025, covering roughly $145 billion appropriated for rebuilding from 2002 to 2021. It documented 1,327 instances of waste, fraud and abuse totaling $26 billion to $29.2 billion. The office closed permanently on January 31, 2026, as required by the 2025 defense authorization law.",
+   "response": "The State Department has said the Taliban diverted some remaining aid; defenders of the effort note SIGAR audits also produced savings and prosecutions.",
+   "sources": [
+    {
+     "name": "Defense One",
+     "url": "https://www.defenseone.com/threats/2025/12/watchdogs-final-report-highlights-us-govs-148-billion-afghanistan-reconstruction-failure/409909"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/u-s-mission-afghanistan-fraught-with-waste-sigar-report"
+    },
+    {
+     "name": "SIGAR",
+     "url": "https://www.sigar.mil/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "gckatrinanobid",
+   "area": "recent",
+   "level": "executive",
+   "title": "Katrina no-bid cleanup contracts: DHS inspector general finds FEMA exposed taxpayers to waste",
+   "grade": "g4",
+   "date": "2005–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "After Hurricane Katrina, FEMA awarded large no-bid or limited-competition contracts to Shaw Group, Bechtel, CH2M Hill and Fluor. The DHS inspector general found FEMA did not properly review their invoices, and in another review that FEMA awarded $3.6 billion in Katrina contracts to companies with poor credit histories and incomplete paperwork, possibly violating federal law. A House Government Reform minority staff report identified 19 Katrina contracts worth $8.75 billion plagued by waste or mismanagement.",
+   "response": "FEMA said emergency conditions required fast awards and that the no-bid contracts would be rebid; the companies said they performed the work billed.",
+   "sources": [
+    {
+     "name": "NBC News (AP)",
+     "url": "https://www.nbcnews.com/news/amp/wbna18262059"
+    },
+    {
+     "name": "House Government Reform minority report (UNT archive)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20080915224202/http://oversight.house.gov/documents/20060824110705-30132.pdf"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna15587326"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gckatrinahousing",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: millions wasted and potential fraud in FEMA's Katrina housing maintenance contracts",
+   "grade": "g2",
+   "date": "2005–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "GAO report GAO-08-106 (November 2007) found that FEMA's ineffective oversight of Mississippi contracts to maintain and deactivate emergency trailers led to millions of dollars of waste and potential fraud, including payments for work not done. Earlier GAO work found a no-bid Katrina contract led to $7.8 million in waste.",
+   "response": "FEMA agreed to strengthen contract monitoring.",
+   "sources": [
+    {
+     "name": "GAO",
+     "url": "https://www.gao.gov/products/gao-08-106"
+    },
+    {
+     "name": "GovInfo (full text)",
+     "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-106/html/GAOREPORTS-GAO-08-106.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/fema-wasted-millions-in-katrina-recovery"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcppp",
+   "area": "trump1",
+   "level": "executive",
+   "title": "SBA inspector general: over $200 billion in COVID PPP and disaster loans potentially fraudulent",
+   "grade": "dt",
+   "date": "2020–2023",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Small Business Administration inspector general estimated in June 2023 that more than $200 billion of about $1.2 trillion in pandemic EIDL and PPP funds, about 17 percent, went to potentially fraudulent recipients: over $136 billion in EIDL and about $64 billion in PPP. The report cited relaxed controls in 2020 that let applicants self-certify, and counted 1,011 indictments and $30 billion seized or returned.",
+   "response": "SBA disputed the estimate, saying likely fraud was about $36 billion and that the method produced many false positives; the inspector general stood by its figure.",
+   "sources": [
+    {
+     "name": "SBA OIG Report 23-09",
+     "url": "https://www.sba.gov/document/report-23-09-covid-19-pandemic-eidl-ppp-loan-fraud-landscape"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/06/27/1184555444/200-billion-pandemic-business-loans-fraudulent"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/covid-relief-loans-fraud-200-billion-small-business-administration"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "gcfuentes",
+   "area": "trump1",
+   "level": "business",
+   "title": "Former White House aide Zach Fuentes wins $3 million Navajo mask contract 11 days after forming company",
+   "grade": "g4",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Zach Fuentes, a former deputy chief of staff to Trump, formed a company and 11 days later won a $3 million Indian Health Service contract, awarded with limited competition, to supply respirator masks to Navajo Nation hospitals at $3.24 each. IHS later found nearly 250,000 delivered masks likely unsuitable for medical use and over 100,000 not matching the contract. Rep. Gerry Connolly asked the HHS inspector general to investigate and the House coronavirus subcommittee requested documents; no public finding of wrongdoing followed.",
+   "response": "Fuentes said his White House connections played no role in the award.",
+   "sources": [
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/the-feds-gave-a-former-white-house-official-3-million-to-supply-masks-to-navajo-hospitals-some-may-not-work"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/democratic-congressman-calls-for-probe-into-former-white-house-officials-3-million-mask-deal"
+    },
+    {
+     "name": "House Select Subcommittee letter",
+     "url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/2020-07-14.Clyburn%20to%20Fuentes%20contractor%20re%20PPE.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "gcearmarkdisc",
+   "area": "recent",
+   "level": "congress",
+   "title": "Congress adopts earmark disclosure rules after Cunningham and Abramoff scandals",
+   "grade": "lw",
+   "date": "2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "In the 110th Congress (2007), the House and Senate adopted formal rules requiring members to disclose their earmark requests and certify they have no financial interest in them, with lists published by committees. The rules followed the Cunningham defense-earmark bribery and Abramoff lobbying scandals. They remain in force whether or not earmarks are allowed.",
+   "response": "Watchdog groups said disclosure was incomplete without limits on volume.",
+   "sources": [
+    {
+     "name": "Congressional Research Service (via EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/files/2020-12-03_R45429_87f5921b74879a94d5acee2667f53b7a8f864bb7.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcearmarkban",
+   "area": "recent",
+   "level": "congress",
+   "title": "Republican House and Senate impose earmark moratorium",
+   "grade": "ac",
+   "date": "2010–2021",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "After winning the House in 2010, House Republicans under John Boehner agreed by unanimous consent to extend their earmark moratorium through the 112th Congress (2011–2012), and the Senate adopted a similar ban. The moratorium was a party and committee policy, not a chamber rule enforceable by points of order, and lasted about a decade.",
+   "response": "Some appropriators argued the ban shifted spending decisions to executive agencies and weakened Congress's power of the purse.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2010/11/18/house-republicans-extend-earmark-ban/"
+    },
+    {
+     "name": "Congressional Research Service (via EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/files/2020-12-03_R45429_87f5921b74879a94d5acee2667f53b7a8f864bb7.html"
+    },
+    {
+     "name": "House Appropriations Committee",
+     "url": "https://appropriations.house.gov/news/press-releases/lewis-statement-gop-earmark-moratorium"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcearmarkreturn",
+   "area": "biden",
+   "level": "congress",
+   "title": "Congress restores earmarks as 'Community Project Funding' with new limits",
+   "grade": "lw",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In 2021 House Democrats brought back earmarks under the names Community Project Funding and Congressionally Directed Spending, capped at about 1 percent of discretionary spending, barred for for-profit recipients and requiring online disclosure. On March 17, 2021 the House Republican Conference voted 102–84 to repeal its own earmark ban and take part.",
+   "response": "The Heritage Foundation and other fiscal conservatives urged a renewed ban, calling earmarks a source of wasteful spending and corruption.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/sites/default/files/2021-03/BG3602.pdf"
+    },
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/budget-and-spending/report/fact-sheet-renew-the-earmark-ban"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "gcgaorevolving",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: 52 defense contractors employed 2,435 former Pentagon officials",
+   "grade": "dt",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "GAO report GAO-08-485 (May 2008) found that in 2006, 52 defense contractors employed 2,435 former Defense Department senior and acquisition officials, including generals, admirals, program managers and contracting officers; about 65 percent worked for seven firms such as SAIC, Northrop Grumman, Booz Allen Hamilton and Lockheed Martin. Contractors' own data reported only 1,263, about half the number found in IRS records. A 2021 GAO follow-up found 14 major contractors had hired about 1,700 recent former senior officials.",
+   "response": "Contractors said they followed post-employment ethics rules; DOD agreed to improve tracking.",
+   "sources": [
+    {
+     "name": "GAO",
+     "url": "https://www.gao.gov/products/GAO-08-485"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/defense/2008/05/gao-post-government-employment-of-defense-contracting-officials-could-pose-conflict-of-interest/26931"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcpogobrass",
+   "area": "trump1",
+   "level": "executive",
+   "title": "POGO 'Brass Parachutes' tracks senior Pentagon officials moving to contractors",
+   "grade": "dt",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Project On Government Oversight's 2018 report 'Brass Parachutes' tracked hundreds of senior Pentagon officials and officers who became lobbyists, board members, executives or consultants for defense contractors, many at the top five contractors. It said the most recent government-wide data were GAO's 2006 figures and that weak disclosure laws hid most moves.",
+   "response": "Industry groups say former officials bring needed expertise and are bound by cooling-off and recusal rules.",
+   "sources": [
+    {
+     "name": "POGO",
+     "url": "https://pogo.org/reports/brass-parachutes"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://adops.motherjones.com/politics/2018/11/thanks-to-messy-transparency-laws-the-pentagons-revolving-door-still-spins"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "gcndaa847",
+   "area": "recent",
+   "level": "congress",
+   "title": "2008 defense law requires written ethics opinions before ex-officials join contractors",
+   "grade": "lw",
+   "date": "2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Section 847 of the National Defense Authorization Act for Fiscal Year 2008, enacted in January 2008, requires senior and acquisition officials who leave the Defense Department to obtain a written ethics opinion before taking compensation from a contractor within two years, and bars contractors from hiring them without one. GAO said the rule would make the opinions more available to contractors.",
+   "response": "GAO and POGO later said tracking remained weak.",
+   "sources": [
+    {
+     "name": "GAO (accessible text of GAO-08-485)",
+     "url": "https://gao.gov/assets/a275722.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "gcbooz",
+   "area": "biden",
+   "level": "business",
+   "title": "Booz Allen pays $377 million to settle claims it billed commercial costs to government contracts",
+   "grade": "g4",
+   "date": "2011–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Booz Allen Hamilton agreed in July 2023 to pay $377,453,150 to resolve allegations that from 2011 to 2021 it improperly charged costs of its commercial and international businesses to U.S. government contracts. DOJ called it one of the largest procurement fraud settlements in history. The case began as a whistleblower suit by former employee Sarah Feinberg, who was set to receive about $70 million.",
+   "response": "Booz Allen admitted no liability and said it settled to avoid the delay, uncertainty and expense of litigation.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/booz-allen-agrees-pay-37745-million-settle-false-claims-act-allegations"
+    },
+    {
+     "name": "Booz Allen Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364623000164/bah-20230721.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "gcfca2025",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Record $6.8 billion in False Claims Act recoveries in fiscal 2025",
+   "grade": "dt",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Justice Department reported in January 2026 that False Claims Act settlements and judgments in fiscal 2025 exceeded $6.8 billion, the most in the law's history, bringing recoveries since the 1986 amendments to more than $85 billion. Whistleblowers filed a record 1,297 qui tam suits, and qui tam cases produced about $5.3 billion. More than $5.7 billion involved health care; defense and procurement cases made up a smaller share.",
+   "response": "Law firms noted much of the total is under appeal and some recoveries predate the administration; DOJ did not report the number of recoveries.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/doj-received-record-6-8-billion-from-false-claims-act-in-2025"
+    },
+    {
+     "name": "Taxpayers Against Fraud",
+     "url": "https://www.taf.org/fiscal-year-2025-numbers-at-a-glance/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "gccampeast",
+   "area": "trump2",
+   "level": "business",
+   "title": "Small firm with no detention experience gets $1.2 billion Fort Bliss 'Camp East Montana' contract; later replaced",
+   "grade": "g4",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On July 18, 2025 the Army awarded Acquisition Logistics LLC a contract worth up to about $1.2 billion to build and run a tent detention camp at Fort Bliss, Texas, planned as the nation's largest immigration detention site. The small business had no listed corrections experience and had never won a federal contract above $16 million. After scrutiny of conditions and a bid protest by a competitor, DHS moved to give a 180-day no-bid contract to run the camp to Amentum; nearly $600 million had been committed under the original contract.",
+   "response": "The administration said the emergency required speed and that the camp met detention standards; the company did not explain its selection publicly.",
+   "sources": [
+    {
+     "name": "AP via WRDW",
+     "url": "https://www.wrdw.com/2025/08/28/mystery-surrounds-12-billion-army-contract-build-huge-detention-tent-camp-texas-desert/"
+    },
+    {
+     "name": "NBC DFW",
+     "url": "https://www.nbcdfw.com/news/local/texas-news/ice-replaces-contractor-camp-east-montana-texas-el-paso/3996503/"
+    },
+    {
+     "name": "Public Citizen",
+     "url": "https://www.citizen.org/wp-content/uploads/Billion-Dollar-Collapse-of-an-ICE-Detention-Center-Contract.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "gcfisher",
+   "area": "trump1",
+   "level": "business",
+   "title": "Fisher Sand & Gravel border-wall award: Pentagon inspector general finds it proper but cannot trace White House contacts",
+   "grade": "nf",
+   "date": "2019–2021",
+   "year": 2021,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In December 2019 the Army Corps of Engineers awarded Fisher Sand & Gravel about $400 million to build roughly 31 miles of border barrier in Yuma County, Arizona, after Trump had repeatedly and publicly urged the Corps to hire the firm. At the request of House Homeland Security Chairman Bennie Thompson, the Defense Department inspector general reviewed the award and in 2021 found contracting officials awarded it properly. The IG said it could not determine the full extent of interactions White House officials may have had with Corps officials.",
+   "response": "An administration official said Fisher's roughly $13 million-per-mile bid was the lowest and met technical specifications.",
+   "sources": [
+    {
+     "name": "DoD Inspector General",
+     "url": "https://www.dodig.mil/reports.html/Article/2842822/audit-of-the-us-army-corps-of-engineers-border-infrastructure-contract-dodig-20/"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/oversight/2021/11/ig-400m-border-contract-awarded-properly-though-investigators-met-roadblocks-interviews/186909"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/pentagon-watchdog-investigating-400-million-border-wall-contract"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
   }
  ],
  "links": [
@@ -41288,6 +41978,321 @@
    "to": "cmcdonnellv",
    "type": "timing_or_shared_actors",
    "why": "Federal prosecutors closed the Kitzhaber probe without charges in 2017, the year after McDonnell narrowed what counts as an 'official act'."
+  },
+  {
+   "id": "L1407",
+   "from": "gwarprofit",
+   "to": "gcvanwyck",
+   "type": "documented_sequence",
+   "why": "Union procurement frauds prompted the House to create the Van Wyck contracts committee."
+  },
+  {
+   "id": "L1408",
+   "from": "gcvanwyck",
+   "to": "gccameron",
+   "type": "documented_sequence",
+   "why": "The committee's report led to the House censure of Cameron."
+  },
+  {
+   "id": "L1409",
+   "from": "gcvanwyck",
+   "to": "gfca1863",
+   "type": "documented_sequence",
+   "why": "The committee's findings of contractor fraud fed the push for the 1863 False Claims Act."
+  },
+  {
+   "id": "L1410",
+   "from": "gccameron",
+   "to": "sesimmons",
+   "type": "timing_or_shared_actors",
+   "why": "Both are 1862 Civil War contract scandals involving Republican officials."
+  },
+  {
+   "id": "L1411",
+   "from": "gcspareparts",
+   "to": "gcpackard",
+   "type": "documented_sequence",
+   "why": "The spare-parts scandals led Reagan to appoint the Packard Commission."
+  },
+  {
+   "id": "L1412",
+   "from": "gcspareparts",
+   "to": "bfca1986",
+   "type": "documented_sequence",
+   "why": "Defense overpricing scandals drove Congress to strengthen the False Claims Act in 1986."
+  },
+  {
+   "id": "L1413",
+   "from": "gcpackard",
+   "to": "gcgoldwater",
+   "type": "documented_sequence",
+   "why": "Packard Commission recommendations were enacted through Goldwater–Nichols."
+  },
+  {
+   "id": "L1414",
+   "from": "gcpackard",
+   "to": "billwind",
+   "type": "timing_or_shared_actors",
+   "why": "Ill Wind bribery cases surfaced two years after the commission said fraud was not the main problem."
+  },
+  {
+   "id": "L1415",
+   "from": "piraqwmd",
+   "to": "gcsigir",
+   "type": "timing_or_shared_actors",
+   "why": "The 2003 invasion launched the reconstruction program SIGIR later audited."
+  },
+  {
+   "id": "L1416",
+   "from": "gcsigir",
+   "to": "gchilla",
+   "type": "documented_sequence",
+   "why": "SIGIR investigators uncovered the Hilla bribery scheme."
+  },
+  {
+   "id": "L1417",
+   "from": "gchilla",
+   "to": "gchillaarmy",
+   "type": "proven_money_flow",
+   "why": "Bloom's bribes flowed to the Army officers convicted alongside Stein."
+  },
+  {
+   "id": "L1418",
+   "from": "gcsigir",
+   "to": "phalliburton",
+   "type": "timing_or_shared_actors",
+   "why": "Halliburton/KBR's Iraq contracts were among those SIGIR and auditors questioned."
+  },
+  {
+   "id": "L1419",
+   "from": "gcsigir",
+   "to": "ckbr",
+   "type": "timing_or_shared_actors",
+   "why": "KBR billing disputes were part of the same Iraq reconstruction oversight."
+  },
+  {
+   "id": "L1420",
+   "from": "gccuster",
+   "to": "bfca1986",
+   "type": "documented_sequence",
+   "why": "The Custer Battles suit used the qui tam provisions revived in 1986."
+  },
+  {
+   "id": "L1421",
+   "from": "gccuster",
+   "to": "gfca1863",
+   "type": "documented_sequence",
+   "why": "The Fourth Circuit applied the Civil War-era False Claims Act to Iraq-era contracting."
+  },
+  {
+   "id": "L1422",
+   "from": "gccockerham",
+   "to": "cfatleonard",
+   "type": "timing_or_shared_actors",
+   "why": "Both are wartime military contracting-officer bribery schemes."
+  },
+  {
+   "id": "L1423",
+   "from": "wigact",
+   "to": "gcsigir",
+   "type": "documented_sequence",
+   "why": "SIGIR was a special inspector general built on the 1978 IG model."
+  },
+  {
+   "id": "L1424",
+   "from": "pafghan",
+   "to": "gcsigar",
+   "type": "timing_or_shared_actors",
+   "why": "SIGAR's final accounting covers the reconstruction that ended with the 2021 withdrawal."
+  },
+  {
+   "id": "L1425",
+   "from": "gcsigir",
+   "to": "gcsigar",
+   "type": "documented_sequence",
+   "why": "SIGAR was modeled on SIGIR, the Iraq reconstruction inspector general."
+  },
+  {
+   "id": "L1426",
+   "from": "igs",
+   "to": "gcsigar",
+   "type": "timing_or_shared_actors",
+   "why": "SIGAR closed in 2026 amid the 2025 firing and shrinking of inspectors general."
+  },
+  {
+   "id": "L1427",
+   "from": "gckatrinanobid",
+   "to": "gckatrinahousing",
+   "type": "timing_or_shared_actors",
+   "why": "Both are post-Katrina FEMA contract failures found by auditors."
+  },
+  {
+   "id": "L1428",
+   "from": "phalliburton",
+   "to": "gckatrinanobid",
+   "type": "timing_or_shared_actors",
+   "why": "KBR, Halliburton's unit, also received Katrina-era rebuilding work as no-bid contracting drew scrutiny after Iraq."
+  },
+  {
+   "id": "L1429",
+   "from": "pigfire2020",
+   "to": "gcppp",
+   "type": "documented_sequence",
+   "why": "Trump removed Glenn Fine as chair of the pandemic spending watchdog in April 2020 as PPP money flowed."
+  },
+  {
+   "id": "L1430",
+   "from": "gcppp",
+   "to": "snfof",
+   "type": "timing_or_shared_actors",
+   "why": "Feeding Our Future exploited the same relaxed pandemic-era controls in a federal nutrition program."
+  },
+  {
+   "id": "L1431",
+   "from": "gcppp",
+   "to": "bfca1986",
+   "type": "documented_sequence",
+   "why": "DOJ has used the False Claims Act to recover improper PPP loans."
+  },
+  {
+   "id": "L1432",
+   "from": "ccunningham",
+   "to": "gcearmarkdisc",
+   "type": "documented_sequence",
+   "why": "Cunningham's sale of defense earmarks prompted the 2007 disclosure rules."
+  },
+  {
+   "id": "L1433",
+   "from": "cabramoff",
+   "to": "gcearmarkdisc",
+   "type": "documented_sequence",
+   "why": "The Abramoff scandal drove the 2007 ethics and earmark rules."
+  },
+  {
+   "id": "L1434",
+   "from": "gcearmarkdisc",
+   "to": "gcearmarkban",
+   "type": "documented_sequence",
+   "why": "Disclosure was followed by an outright moratorium after the 2010 election."
+  },
+  {
+   "id": "L1435",
+   "from": "gcearmarkban",
+   "to": "gcearmarkreturn",
+   "type": "documented_sequence",
+   "why": "The decade-long moratorium was ended by the 2021 Community Project Funding rules."
+  },
+  {
+   "id": "L1436",
+   "from": "bdruyun",
+   "to": "gcgaorevolving",
+   "type": "documented_sequence",
+   "why": "Druyun's job deal with Boeing helped prompt congressional demands for revolving-door data and GAO's review."
+  },
+  {
+   "id": "L1437",
+   "from": "gcgaorevolving",
+   "to": "gcpogobrass",
+   "type": "documented_sequence",
+   "why": "POGO built on GAO's 2006 counts as the latest official revolving-door data."
+  },
+  {
+   "id": "L1438",
+   "from": "gcpogobrass",
+   "to": "frevolving",
+   "type": "timing_or_shared_actors",
+   "why": "Both document the revolving door into influence work."
+  },
+  {
+   "id": "L1439",
+   "from": "bprocint",
+   "to": "gcgaorevolving",
+   "type": "documented_sequence",
+   "why": "GAO assessed how post-employment rules dating to the 1988 Procurement Integrity Act worked in practice."
+  },
+  {
+   "id": "L1440",
+   "from": "gcgaorevolving",
+   "to": "gcndaa847",
+   "type": "timing_or_shared_actors",
+   "why": "GAO reviewed the new 2008 post-employment rule in the same report."
+  },
+  {
+   "id": "L1441",
+   "from": "bfca1986",
+   "to": "gcbooz",
+   "type": "documented_sequence",
+   "why": "Feinberg's suit used the qui tam provisions revived in 1986."
+  },
+  {
+   "id": "L1442",
+   "from": "gcgaorevolving",
+   "to": "gcbooz",
+   "type": "timing_or_shared_actors",
+   "why": "Booz Allen was one of seven firms employing most former DOD officials in GAO's count."
+  },
+  {
+   "id": "L1443",
+   "from": "bfca1986",
+   "to": "gcfca2025",
+   "type": "documented_sequence",
+   "why": "The 1986 amendments underpin the $85 billion in recoveries and the record qui tam filings."
+  },
+  {
+   "id": "L1444",
+   "from": "gfca1863",
+   "to": "gcfca2025",
+   "type": "documented_sequence",
+   "why": "The Civil War law is the statute that produced the 2025 record."
+  },
+  {
+   "id": "L1445",
+   "from": "zobbbadet",
+   "to": "gccampeast",
+   "type": "proven_money_flow",
+   "why": "The 2025 budget law's detention money funds camps like Camp East Montana."
+  },
+  {
+   "id": "L1446",
+   "from": "gccampeast",
+   "to": "contractors",
+   "type": "timing_or_shared_actors",
+   "why": "The Fort Bliss award is part of the 2025–2026 detention contracting surge."
+  },
+  {
+   "id": "L1447",
+   "from": "gccampeast",
+   "to": "deaths",
+   "type": "timing_or_shared_actors",
+   "why": "Camp East Montana's conditions drew scrutiny amid record deaths in ICE custody."
+  },
+  {
+   "id": "L1448",
+   "from": "gccampeast",
+   "to": "zdelaney",
+   "type": "timing_or_shared_actors",
+   "why": "Both are large 2025 detention contracts awarded with limited competition."
+  },
+  {
+   "id": "L1449",
+   "from": "gckatrinanobid",
+   "to": "gccampeast",
+   "type": "timing_or_shared_actors",
+   "why": "Emergency no-bid awards to untested firms echo Katrina-era contracting."
+  },
+  {
+   "id": "L1450",
+   "from": "gcfisher",
+   "to": "pborderwall",
+   "type": "timing_or_shared_actors",
+   "why": "Fisher's contract was funded during the border-wall push whose fund transfers the Ninth Circuit ruled unlawful."
+  },
+  {
+   "id": "L1451",
+   "from": "gcfisher",
+   "to": "tcbannonwall",
+   "type": "timing_or_shared_actors",
+   "why": "Fisher built a private wall segment for Bannon's 'We Build the Wall' group."
   }
  ],
  "threads": [
