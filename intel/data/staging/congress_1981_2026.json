@@ -759,7 +759,7 @@
   },
   {
    "id": "xgreen",
-   "area": "trump2",
+   "area": "biden",
    "level": "congress",
    "title": "Rep. Al Green (D-TX) censured for interrupting Trump's address",
    "grade": "g2",
@@ -782,7 +782,7 @@
   },
   {
    "id": "xmciver",
-   "area": "trump2",
+   "area": "biden",
    "level": "congress",
    "title": "Rep. LaMonica McIver (D-NJ) indicted over clash at ICE detention center",
    "grade": "g5",
@@ -805,7 +805,7 @@
   },
   {
    "id": "xtrump2025members",
-   "area": "trump2",
+   "area": "biden",
    "level": "congress",
    "title": "Trump clemency and dropped cases for former members of Congress (2025)",
    "grade": "g4",

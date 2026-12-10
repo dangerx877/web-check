@@ -676,7 +676,7 @@
    "year": 1976,
    "president": "Gerald Ford",
    "party": "Both",
-   "finding": "J. Edgar Hoover led the Bureau from 1924 until his death in 1972, and later inquiries documented COINTELPRO and files he kept on public figures. After Senate-passed bills died in 1974 and 1975, Congress in October 1976 (Public Law 94-503, sponsored by Sen. Robert Byrd) limited directors to one ten-year term, non-renewable so a director would have no incentive to curry favor with the President. The Senate report said it did not limit the President's power to remove a director.",
+   "finding": "J. Edgar Hoover led the Bureau from 1924 until his death in 1972, a tenure that later inquiries into COINTELPRO showed had escaped close oversight. After Senate-passed bills died in 1974 and 1975, Congress in October 1976 (Public Law 94-503, sponsored by Sen. Robert Byrd) limited directors to one ten-year term, non-renewable so a director would have no incentive to curry favor with the President. The Senate report said it did not limit the President's power to remove a director.",
    "response": "None found.",
    "sources": [
     {
@@ -796,7 +796,341 @@
      "url": "https://ebsco.com/research-starters/law/us-congress-members-are-implicated-koreagate-scandal"
     }
    ]
+  },
+  {
+   "id": "khumphrey",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Humphrey's Executor v. United States limits the President's power to fire independent commissioners",
+   "grade": "lw",
+   "date": "1933–1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Roosevelt removed Federal Trade Commissioner William Humphrey in 1933 over policy differences, though the FTC Act allowed removal only for inefficiency, neglect of duty or malfeasance. On May 27, 1935 the Supreme Court ruled 9–0 that Congress could restrict removal of members of independent, quasi-legislative agencies, narrowing Myers v. United States (1926). The ruling underpinned for-cause protections at the FTC, NLRB, Federal Reserve and other agencies until Trump's 2025 firings put it before the Supreme Court in Trump v. Slaughter.",
+   "response": "Roosevelt argued the President must be able to remove officials who do not share his policies.",
+   "sources": [
+    {
+     "name": "Justia: Humphrey's Executor v. United States, 295 U.S. 602",
+     "url": "https://supreme.justia.com/us/295/602"
+    },
+    {
+     "name": "Cornell LII Wex: Humphrey's Executor",
+     "url": "https://www.law.cornell.edu/wex/Humphreys_Executor"
+    },
+    {
+     "name": "Library of Congress: U.S. Reports, 295 U.S. 602",
+     "url": "https://www.loc.gov/resource/usrep.usrep295602"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "hwhiskeypardon",
+   "to": "kpardonclause",
+   "type": "s",
+   "why": "Washington's Whiskey Rebellion amnesty was the first use of the Pardon Clause."
+  },
+  {
+   "from": "kpardonclause",
+   "to": "kgarland",
+   "type": "s",
+   "why": "Ex parte Garland interpreted the clause as unlimited except for impeachment."
+  },
+  {
+   "from": "kgarland",
+   "to": "wnixonpardon",
+   "type": "s",
+   "why": "Ford's pardon of Nixon before any charge relied on Garland's holding that a pardon can precede conviction."
+  },
+  {
+   "from": "kgarland",
+   "to": "ppreemptive",
+   "type": "s",
+   "why": "Biden's preemptive pardons rely on the same Garland principle that pardons may come before charges."
+  },
+  {
+   "from": "kpardonclause",
+   "to": "j6pardons",
+   "type": "s",
+   "why": "The January 6 pardons were issued under the Pardon Clause, which Congress cannot limit."
+  },
+  {
+   "from": "kpardonclause",
+   "to": "donorpardons",
+   "type": "s",
+   "why": "Donor-linked pardons test the clause's lack of any check other than impeachment and elections."
+  },
+  {
+   "from": "kpardonclause",
+   "to": "pardonstats",
+   "type": "s",
+   "why": "Clemency statistics measure how presidents use the power the clause created."
+  },
+  {
+   "from": "kapprops",
+   "to": "kantidefic",
+   "type": "s",
+   "why": "The Antideficiency Act enforces the Appropriations Clause against agency overspending."
+  },
+  {
+   "from": "kapprops",
+   "to": "himpound1803",
+   "type": "s",
+   "why": "Jefferson's deferral of gunboat funds is cited as the first test of who controls appropriated money."
+  },
+  {
+   "from": "kapprops",
+   "to": "impound",
+   "type": "s",
+   "why": "Withholding money Congress approved raises the same Appropriations Clause question."
+  },
+  {
+   "from": "kapprops",
+   "to": "kbudgetact",
+   "type": "s",
+   "why": "The 1921 Act built the budget and audit machinery that enforces Congress's power of the purse."
+  },
+  {
+   "from": "kantidefic",
+   "to": "rifs",
+   "type": "s",
+   "why": "Shutdowns, and the layoffs attempted during them, flow from the Antideficiency Act's bar on spending during funding lapses."
+  },
+  {
+   "from": "kbudgetact",
+   "to": "wica",
+   "type": "s",
+   "why": "The 1974 Impoundment Control Act gave the GAO created in 1921 a role in policing withheld funds."
+  },
+  {
+   "from": "kbudgetact",
+   "to": "pukrainehold",
+   "type": "s",
+   "why": "GAO, created by the 1921 Act, ruled the Ukraine aid hold unlawful."
+  },
+  {
+   "from": "kbudgetact",
+   "to": "impound",
+   "type": "s",
+   "why": "GAO's impoundment rulings on 2025–2026 withholdings rest on authority from the 1921 Act."
+  },
+  {
+   "from": "kchinexcl",
+   "to": "gwongkimark",
+   "type": "s",
+   "why": "Wong Kim Ark, a U.S.-born son of Chinese immigrants, was denied re-entry under the exclusion laws, producing the birthright ruling."
+  },
+  {
+   "from": "kplessy",
+   "to": "kbrown",
+   "type": "s",
+   "why": "Brown rejected Plessy's 'separate but equal' doctrine for public schools."
+  },
+  {
+   "from": "kbrown",
+   "to": "nlittlerock",
+   "type": "s",
+   "why": "Eisenhower sent troops to Little Rock to enforce desegregation ordered under Brown."
+  },
+  {
+   "from": "kbrown",
+   "to": "nfaubus",
+   "type": "s",
+   "why": "Faubus defied court orders implementing Brown."
+  },
+  {
+   "from": "kbrown",
+   "to": "kcra64",
+   "type": "s",
+   "why": "Resistance to Brown led Congress to add enforcement tools, including school desegregation suits, in the 1964 Act."
+  },
+  {
+   "from": "kcra64",
+   "to": "kvra65",
+   "type": "s",
+   "why": "The 1964 Act left voting barriers largely unaddressed, leading to the Voting Rights Act a year later."
+  },
+  {
+   "from": "g15th",
+   "to": "kvra65",
+   "type": "s",
+   "why": "The VRA enforced the 15th Amendment's ban on racial discrimination in voting."
+  },
+  {
+   "from": "kvra65",
+   "to": "fshelby",
+   "type": "s",
+   "why": "Shelby County v. Holder struck down the VRA's Section 4(b) coverage formula, ending preclearance."
+  },
+  {
+   "from": "ktwea",
+   "to": "knixonsurcharge",
+   "type": "s",
+   "why": "Yoshida upheld Nixon's surcharge under Section 5(b) of the Trading with the Enemy Act."
+  },
+  {
+   "from": "ktwea",
+   "to": "kieepa",
+   "type": "s",
+   "why": "IEEPA was written to restrict and replace peacetime use of TWEA powers."
+  },
+  {
+   "from": "knixonsurcharge",
+   "to": "kieepa",
+   "type": "s",
+   "why": "Congress's reaction to open-ended emergency uses of TWEA, including the 1971 surcharge, shaped IEEPA."
+  },
+  {
+   "from": "kieepa",
+   "to": "tariffs",
+   "type": "s",
+   "why": "Trump's 2025 tariffs were the first use of IEEPA to impose tariffs; courts struck them down."
+  },
+  {
+   "from": "knixonsurcharge",
+   "to": "tariffs",
+   "type": "s",
+   "why": "The Trump administration cited Yoshida as precedent for emergency tariffs under IEEPA."
+  },
+  {
+   "from": "ksmoot",
+   "to": "kbingham",
+   "type": "t",
+   "why": "Bingham's censure arose from lobbyist access during the writing of the Smoot-Hawley tariff."
+  },
+  {
+   "from": "ksmoot",
+   "to": "tariffs",
+   "type": "t",
+   "why": "Smoot-Hawley is the standard historical comparison for broad across-the-board tariff increases."
+  },
+  {
+   "from": "nfara",
+   "to": "kbillycarter",
+   "type": "s",
+   "why": "Billy Carter was required to register as Libya's agent under the 1938 Foreign Agents Registration Act."
+  },
+  {
+   "from": "khuac",
+   "to": "kparnell",
+   "type": "t",
+   "why": "Thomas chaired HUAC during the 1947 Hollywood hearings before his own conviction."
+  },
+  {
+   "from": "khuac",
+   "to": "nmccensure",
+   "type": "t",
+   "why": "HUAC and McCarthy's Senate hearings were parallel anti-Communist investigations of the same period."
+  },
+  {
+   "from": "ntrumancomm",
+   "to": "kmay",
+   "type": "s",
+   "why": "The Senate war-investigating committee founded by Truman exposed May's dealings with the Garsson contractors."
+  },
+  {
+   "from": "kleche",
+   "to": "fpendergast",
+   "type": "t",
+   "why": "Both Democratic machines were brought down by federal prosecutions in 1939 under FDR's Justice Department."
+  },
+  {
+   "from": "krfc",
+   "to": "nbirscandal",
+   "type": "t",
+   "why": "The RFC and tax-bureau scandals together formed the 1951 'mess in Washington' issue against Truman."
+  },
+  {
+   "from": "krfc",
+   "to": "nfivepct",
+   "type": "t",
+   "why": "Both involved influence-peddlers with White House ties selling access to federal decisions."
+  },
+  {
+   "from": "kmedicare",
+   "to": "nsocsec",
+   "type": "s",
+   "why": "Medicare and Medicaid were enacted as amendments to the Social Security Act of 1935."
+  },
+  {
+   "from": "kmedicare",
+   "to": "bpartd",
+   "type": "s",
+   "why": "Medicare Part D in 2003 added drug coverage to the program created in 1965."
+  },
+  {
+   "from": "kfoia66",
+   "to": "kfoia74",
+   "type": "s",
+   "why": "Weaknesses of the 1966 law led to the 1974 amendments."
+  },
+  {
+   "from": "wcointelpro",
+   "to": "kprivacy",
+   "type": "s",
+   "why": "DOJ cites illegal surveillance such as COINTELPRO and Watergate as the reason for the Privacy Act."
+  },
+  {
+   "from": "wenemies",
+   "to": "kprivacy",
+   "type": "s",
+   "why": "Nixon-era use of government files against opponents prompted limits on agency record sharing."
+  },
+  {
+   "from": "wnixonimpeach",
+   "to": "knixongsa",
+   "type": "s",
+   "why": "After Nixon resigned, Congress seized his papers and tapes, which the Court upheld."
+  },
+  {
+   "from": "knixongsa",
+   "to": "kpra",
+   "type": "s",
+   "why": "The fight over Nixon's materials led Congress to make all presidential records public property."
+  },
+  {
+   "from": "kpra",
+   "to": "docs",
+   "type": "s",
+   "why": "Trump's classified documents case turned on records that belonged to the government under the PRA."
+  },
+  {
+   "from": "kpra",
+   "to": "pbidendocs",
+   "type": "s",
+   "why": "The Hur investigation of Biden's retained documents also arose from records rules dating to the PRA era."
+  },
+  {
+   "from": "wcointelpro",
+   "to": "kfbiterm",
+   "type": "s",
+   "why": "Revelations about Hoover's FBI prompted the ten-year limit on directors."
+  },
+  {
+   "from": "kkoreagate",
+   "to": "kpassman",
+   "type": "s",
+   "why": "Passman was the second member indicted in the Koreagate investigation."
+  },
+  {
+   "from": "klance",
+   "to": "weiga",
+   "type": "a",
+   "why": "The Lance affair is often cited among the pressures behind the financial-disclosure rules in the 1978 Ethics in Government Act."
+  },
+  {
+   "from": "gmyers",
+   "to": "khumphrey",
+   "type": "s",
+   "why": "Humphrey's Executor narrowed Myers' broad presidential removal power."
+  },
+  {
+   "from": "khumphrey",
+   "to": "cook",
+   "type": "s",
+   "why": "The attempted firing of Fed Governor Lisa Cook tested the for-cause removal protections Humphrey's Executor upheld."
+  }
+ ]
 }

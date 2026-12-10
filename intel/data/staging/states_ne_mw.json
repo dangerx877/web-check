@@ -611,7 +611,368 @@
     }
    ],
    "level": "state"
+  },
+  {
+   "id": "snhhexpel",
+   "area": "biden",
+   "title": "Ohio House expels ex-Speaker Larry Householder (R) over HB6 bribery charges",
+   "grade": "g2",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "state": "OH",
+   "finding": "On June 16, 2021 the Republican-controlled Ohio House voted 75–21, just over the two-thirds needed, to expel Householder under its disorderly-conduct power while his federal racketeering case over the FirstEnergy-funded House Bill 6 nuclear bailout was pending. It was the first Ohio House expulsion since 1857 and the first of a speaker. He had been re-elected in November 2020 despite the indictment.",
+   "response": "Householder said he was innocent and that the charges did not amount to disorderly conduct; Gov. Mike DeWine said the vote should be respected.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/06/16/1007392550/lawmakers-have-expelled-a-former-ohio-house-speaker-over-his-bribery-indictment"
+    },
+    {
+     "name": "Statehouse News Bureau",
+     "url": "https://www.statenews.org/government-politics/2021-06-16/larry-householder-becomes-first-ohio-rep-expelled-since-1857"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snoriemelvin",
+   "area": "recent",
+   "title": "Pennsylvania Supreme Court Justice Joan Orie Melvin (R) convicted of using state staff for campaigns",
+   "grade": "g1",
+   "date": "2003–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "state": "PA",
+   "finding": "A Pittsburgh jury in February 2013 convicted Justice Orie Melvin on six of seven counts, including theft of services and conspiracy, for using her Superior Court staff and her sister's state Senate staff to work on her 2003 and 2009 Supreme Court campaigns. She resigned and was sentenced to house arrest, probation and an order to write apology notes; the Superior Court upheld the conviction.",
+   "response": "Orie Melvin maintained her innocence and called the prosecution politically motivated.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Pennsylvania_Supreme_Court_justice_found_guilty_on_six_counts_of_corruption"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/state_supreme_court_justice_and_sister_are_convicted_in_political_corruptio"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2013/05/09/Public-humiliation-added-to-justices-sentence/UPI-22421368127211/"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snlarsen",
+   "area": "modern",
+   "title": "Pennsylvania Supreme Court Justice Rolf Larsen impeached and removed",
+   "grade": "im",
+   "date": "1993–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "state": "PA",
+   "finding": "Larsen was convicted in 1994 of conspiracy for obtaining prescription antidepressants in his employees' names, and a sentencing judge ordered him removed. The Pennsylvania House then impeached him on articles that also cited improper communications about pending cases; the state Senate convicted him on one article in October 1994 and removed him, the only Pennsylvania Supreme Court justice removed by the Senate.",
+   "response": "Larsen said he was targeted for exposing misconduct by fellow justices; he later won a ruling that he could collect a pension.",
+   "sources": [
+    {
+     "name": "TribLive",
+     "url": "https://archive.triblive.com/news/rolf-larsen-impeached-pa-supreme-court-justice-dies-at-79-2"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snkane",
+   "area": "recent",
+   "title": "Pennsylvania Attorney General Kathleen Kane (D) convicted of perjury over grand jury leak",
+   "grade": "g1",
+   "date": "2014–2018",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "state": "PA",
+   "finding": "A Montgomery County jury in August 2016 convicted Kane on all nine counts, including two felony perjury counts, obstruction and official oppression, for leaking secret grand jury material to embarrass a former prosecutor and then lying about it under oath. She resigned the next day and was sentenced to 10 to 23 months in jail; the state Supreme Court declined her appeal in 2018.",
+   "response": "Kane said she made honest mistakes, did nothing wrong, and was targeted after exposing pornographic emails among state officials.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/08/16/490244814/embattled-pennsylvania-attorney-general-resigns-after-perjury-conviction"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2016/08/pennsylvania-ag-resigns-following-perjury-conviction"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snmaethics",
+   "area": "recent",
+   "title": "Massachusetts 2009 ethics and lobbying reform after Speaker DiMasi's indictment",
+   "grade": "lw",
+   "date": "2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "state": "MA",
+   "finding": "After DiMasi's resignation and indictment and other State House scandals, the Legislature passed and Gov. Deval Patrick signed a 2009 law that strengthened the State Ethics Commission's enforcement powers, raised penalties, banned most lobbyist gifts to officials, and tightened lobbyist registration and disclosure.",
+   "response": "Supporters said the law was overdue; critics said it left legislative records exempt from public-records law.",
+   "sources": [
+    {
+     "name": "WAMC",
+     "url": "https://www.wamc.org/top-stories/2011-06-17/ethics-lobby-reforms-preceded-dimasi-verdict"
+    }
+   ],
+   "level": "state"
+  },
+  {
+   "id": "snctcfra",
+   "area": "recent",
+   "title": "Connecticut 2005 reform: public financing and state-contractor donation ban after Rowland",
+   "grade": "lw",
+   "date": "2005–2010",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Both",
+   "state": "CT",
+   "finding": "After Gov. John Rowland's 2004 resignation and guilty plea, the Legislature passed and Gov. M. Jodi Rell signed Public Act 05-5 in December 2005, creating the voluntary Citizens' Election Program of full public financing for state candidates and banning contributions from state contractors and lobbyists. Federal courts upheld the public financing system and the contractor ban, but the Second Circuit struck down the lobbyist ban and the 'trigger' provisions for extra funds.",
+   "response": "Opponents argued the bans violated free-speech rights; courts agreed in part.",
+   "sources": [
+    {
+     "name": "Connecticut General Assembly (PA 05-5)",
+     "url": "https://www.cga.ct.gov/2005/ACT/PA/2005PA-00005-R00SB-02103SS3-PA.htm"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/research-reports/connecticuts-landmark-pay-play-law"
+    },
+    {
+     "name": "CT SEEC",
+     "url": "https://seec.ct.gov/Portal/data/Publications/Reports/2010_citizens_election_program_report_final.pdf"
+    }
+   ],
+   "level": "state"
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "snmandel",
+   "to": "cmcnally",
+   "type": "s",
+   "why": "A federal judge vacated Mandel's mail-fraud conviction in 1987 because McNally held the statute did not cover honest-services theories."
+  },
+  {
+   "from": "snkilpatrick",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "Kilpatrick's convictions included extortion of city contractors under color of official right, the Hobbs Act theory."
+  },
+  {
+   "from": "sndimora",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "Dimora was convicted of Hobbs Act conspiracy for trading official favors for gifts."
+  },
+  {
+   "from": "sndimora",
+   "to": "cmcdonnellv",
+   "type": "s",
+   "why": "In 2022 a judge vacated two Dimora counts and cut five years from his sentence, applying McDonnell's narrower 'official act' definition."
+  },
+  {
+   "from": "snkilpatrick",
+   "to": "cblago",
+   "type": "t",
+   "why": "Both big-city/state Democratic corruption convicts received Trump clemency (Kilpatrick in 2021, Blagojevich in 2020 and 2025)."
+  },
+  {
+   "from": "snkilpatrick",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Kilpatrick's commutation is part of the record of politically connected clemency for corruption convicts."
+  },
+  {
+   "from": "sndimasi",
+   "to": "cskilling",
+   "type": "s",
+   "why": "DiMasi's 2011 honest-services fraud conviction rested on the kickback theory that Skilling preserved."
+  },
+  {
+   "from": "sndimasi",
+   "to": "snmaethics",
+   "type": "s",
+   "why": "DiMasi's resignation and indictment prompted the 2009 Massachusetts ethics and lobbying law."
+  },
+  {
+   "from": "snflaherty",
+   "to": "snfinneran",
+   "type": "t",
+   "why": "Consecutive Massachusetts House speakers both resigned and pleaded guilty to federal crimes."
+  },
+  {
+   "from": "snfinneran",
+   "to": "sndimasi",
+   "type": "t",
+   "why": "DiMasi succeeded Finneran and became the third consecutive speaker convicted."
+  },
+  {
+   "from": "sncoingate",
+   "to": "sntaft",
+   "type": "s",
+   "why": "The Coingate investigation of Tom Noe led Taft to disclose unreported golf outings with Noe, producing his ethics conviction."
+  },
+  {
+   "from": "sncoingate",
+   "to": "chouseholder",
+   "type": "t",
+   "why": "Both Ohio Republican pay-to-play scandals involved donors receiving state money or legislation."
+  },
+  {
+   "from": "sntaft",
+   "to": "chouseholder",
+   "type": "t",
+   "why": "Ohio's two major 21st-century Republican scandals: a governor's ethics conviction and a speaker's bribery conviction."
+  },
+  {
+   "from": "chouseholder",
+   "to": "snhhexpel",
+   "type": "s",
+   "why": "Householder's federal HB6 indictment led the Ohio House to expel him."
+  },
+  {
+   "from": "cfirstenergy",
+   "to": "snhhexpel",
+   "type": "m",
+   "why": "FirstEnergy's roughly $60 million routed through Householder's Generation Now fund was the money at the center of his expulsion."
+  },
+  {
+   "from": "sncaucus",
+   "to": "sngab",
+   "type": "s",
+   "why": "The caucus scandal led Wisconsin to create the nonpartisan Government Accountability Board in 2007."
+  },
+  {
+   "from": "sncaucus",
+   "to": "cbonusgate",
+   "type": "t",
+   "why": "Both scandals involved legislative caucus staff paid with public money to do campaign work."
+  },
+  {
+   "from": "snfumo",
+   "to": "cbonusgate",
+   "type": "t",
+   "why": "Fumo's misuse of Senate staff for political work paralleled Pennsylvania's Bonusgate prosecutions in the same years."
+  },
+  {
+   "from": "snoriemelvin",
+   "to": "cbonusgate",
+   "type": "t",
+   "why": "Orie Melvin was convicted of the same pattern, using state-paid staff for campaigns, prosecuted in the Bonusgate era."
+  },
+  {
+   "from": "snlarsen",
+   "to": "snoriemelvin",
+   "type": "t",
+   "why": "Larsen and Orie Melvin are the only sitting Pennsylvania Supreme Court justices convicted of crimes."
+  },
+  {
+   "from": "crowland",
+   "to": "snctcfra",
+   "type": "s",
+   "why": "Rowland's resignation and guilty plea drove passage of Connecticut's 2005 public-financing and contractor-ban law."
+  },
+  {
+   "from": "snganim",
+   "to": "snctcfra",
+   "type": "t",
+   "why": "Ganim's 2003 conviction was among the Connecticut scandals cited in the push for the 2005 reform."
+  },
+  {
+   "from": "snctcfra",
+   "to": "cbuckley",
+   "type": "s",
+   "why": "Connecticut designed its program as voluntary public financing with contribution bans, the model Buckley v. Valeo permits."
+  },
+  {
+   "from": "snctcfra",
+   "to": "ccitizensu",
+   "type": "t",
+   "why": "Connecticut's public financing remained a state-level counterweight as Citizens United expanded independent spending."
+  },
+  {
+   "from": "snbidrig",
+   "to": "chobbsact",
+   "type": "s",
+   "why": "Cammarano and other Bid Rig officials pleaded guilty to Hobbs Act extortion conspiracy."
+  },
+  {
+   "from": "snsharpejames",
+   "to": "snaddonizio",
+   "type": "t",
+   "why": "Two Newark mayors convicted of federal corruption crimes four decades apart."
+  },
+  {
+   "from": "snpvb",
+   "to": "ctweed",
+   "type": "t",
+   "why": "Machine-era New York City corruption: party bosses profiting from city contracts a century apart."
+  },
+  {
+   "from": "sncurley",
+   "to": "fhague",
+   "type": "t",
+   "why": "Curley in Boston and Hague in Jersey City ran contemporary Democratic urban machines that drew federal prosecution or scrutiny."
+  },
+  {
+   "from": "sncurley",
+   "to": "fpendergast",
+   "type": "t",
+   "why": "Curley and Pendergast, both Democratic city bosses, were federally convicted within a decade of each other; Truman, a Pendergast protégé, granted Curley clemency."
+  },
+  {
+   "from": "sndiprete",
+   "to": "sncianci",
+   "type": "t",
+   "why": "Rhode Island's governor and Providence's mayor were both convicted of bribery-related crimes within four years."
+  },
+  {
+   "from": "sncianci",
+   "to": "snfox",
+   "type": "t",
+   "why": "Providence licensing corruption reappeared when Speaker Fox, a city licensing board official, took a liquor-license bribe."
+  },
+  {
+   "from": "snhevesi",
+   "to": "csilver",
+   "type": "t",
+   "why": "Albany pay-to-play cases: the state comptroller and Assembly speaker were both convicted."
+  },
+  {
+   "from": "snfof",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Bock was convicted of federal-programs bribery under 18 U.S.C. 666, the statute Snyder narrowed to exclude gratuities."
+  },
+  {
+   "from": "snfof",
+   "to": "minneapolis",
+   "type": "a",
+   "why": "The administration cited Minnesota benefit-fraud cases including Feeding Our Future when justifying its 2025–2026 Minneapolis enforcement surge."
+  },
+  {
+   "from": "snmandel",
+   "to": "wagnew",
+   "type": "t",
+   "why": "Two Maryland governors convicted in the 1970s; Agnew's bribery case also dated from his time in Maryland office."
+  },
+  {
+   "from": "snkidscash",
+   "to": "snoriemelvin",
+   "type": "t",
+   "why": "Pennsylvania judicial corruption cases that led to calls for judicial ethics and selection reform."
+  }
+ ]
 }
