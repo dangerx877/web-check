@@ -241,6 +241,141 @@
      "url": "https://www.csmonitor.com/World/Middle-East/2013/0306/How-more-than-8-billion-in-US-taxpayers-money-went-to-waste-in-Iraq"
     }
    ]
+  },
+  {
+   "id": "gcsigar",
+   "area": "trump2",
+   "level": "executive",
+   "title": "SIGAR final report: $26–29 billion of Afghanistan reconstruction lost to waste, fraud and abuse",
+   "grade": "dt",
+   "date": "2008–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Special Inspector General for Afghanistan Reconstruction issued its final report on December 3, 2025, covering roughly $145 billion appropriated for rebuilding from 2002 to 2021. It documented 1,327 instances of waste, fraud and abuse totaling $26 billion to $29.2 billion. The office closed permanently on January 31, 2026, as required by the 2025 defense authorization law.",
+   "response": "The State Department has said the Taliban diverted some remaining aid; defenders of the effort note SIGAR audits also produced savings and prosecutions.",
+   "sources": [
+    {
+     "name": "Defense One",
+     "url": "https://www.defenseone.com/threats/2025/12/watchdogs-final-report-highlights-us-govs-148-billion-afghanistan-reconstruction-failure/409909"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/u-s-mission-afghanistan-fraught-with-waste-sigar-report"
+    },
+    {
+     "name": "SIGAR",
+     "url": "https://www.sigar.mil/"
+    }
+   ]
+  },
+  {
+   "id": "gckatrinanobid",
+   "area": "recent",
+   "level": "executive",
+   "title": "Katrina no-bid cleanup contracts: DHS inspector general finds FEMA exposed taxpayers to waste",
+   "grade": "g4",
+   "date": "2005–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "After Hurricane Katrina, FEMA awarded large no-bid or limited-competition contracts to Shaw Group, Bechtel, CH2M Hill and Fluor. The DHS inspector general found FEMA did not properly review their invoices, and in another review that FEMA awarded $3.6 billion in Katrina contracts to companies with poor credit histories and incomplete paperwork, possibly violating federal law. A House Government Reform minority staff report identified 19 Katrina contracts worth $8.75 billion plagued by waste or mismanagement.",
+   "response": "FEMA said emergency conditions required fast awards and that the no-bid contracts would be rebid; the companies said they performed the work billed.",
+   "sources": [
+    {
+     "name": "NBC News (AP)",
+     "url": "https://www.nbcnews.com/news/amp/wbna18262059"
+    },
+    {
+     "name": "House Government Reform minority report (UNT archive)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20080915224202/http://oversight.house.gov/documents/20060824110705-30132.pdf"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna15587326"
+    }
+   ]
+  },
+  {
+   "id": "gckatrinahousing",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: millions wasted and potential fraud in FEMA's Katrina housing maintenance contracts",
+   "grade": "g2",
+   "date": "2005–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "GAO report GAO-08-106 (November 2007) found that FEMA's ineffective oversight of Mississippi contracts to maintain and deactivate emergency trailers led to millions of dollars of waste and potential fraud, including payments for work not done. Earlier GAO work found a no-bid Katrina contract led to $7.8 million in waste.",
+   "response": "FEMA agreed to strengthen contract monitoring.",
+   "sources": [
+    {
+     "name": "GAO",
+     "url": "https://www.gao.gov/products/gao-08-106"
+    },
+    {
+     "name": "GovInfo (full text)",
+     "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-106/html/GAOREPORTS-GAO-08-106.htm"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/fema-wasted-millions-in-katrina-recovery"
+    }
+   ]
+  },
+  {
+   "id": "gcppp",
+   "area": "trump1",
+   "level": "executive",
+   "title": "SBA inspector general: over $200 billion in COVID PPP and disaster loans potentially fraudulent",
+   "grade": "dt",
+   "date": "2020–2023",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The Small Business Administration inspector general estimated in June 2023 that more than $200 billion of about $1.2 trillion in pandemic EIDL and PPP funds, about 17 percent, went to potentially fraudulent recipients: over $136 billion in EIDL and about $64 billion in PPP. The report cited relaxed controls in 2020 that let applicants self-certify, and counted 1,011 indictments and $30 billion seized or returned.",
+   "response": "SBA disputed the estimate, saying likely fraud was about $36 billion and that the method produced many false positives; the inspector general stood by its figure.",
+   "sources": [
+    {
+     "name": "SBA OIG Report 23-09",
+     "url": "https://www.sba.gov/document/report-23-09-covid-19-pandemic-eidl-ppp-loan-fraud-landscape"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/06/27/1184555444/200-billion-pandemic-business-loans-fraudulent"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/covid-relief-loans-fraud-200-billion-small-business-administration"
+    }
+   ]
+  },
+  {
+   "id": "gcfuentes",
+   "area": "trump1",
+   "level": "business",
+   "title": "Former White House aide Zach Fuentes wins $3 million Navajo mask contract 11 days after forming company",
+   "grade": "g4",
+   "date": "2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Zach Fuentes, a former deputy chief of staff to Trump, formed a company and 11 days later won a $3 million Indian Health Service contract, awarded with limited competition, to supply respirator masks to Navajo Nation hospitals at $3.24 each. IHS later found nearly 250,000 delivered masks likely unsuitable for medical use and over 100,000 not matching the contract. Rep. Gerry Connolly asked the HHS inspector general to investigate and the House coronavirus subcommittee requested documents; no public finding of wrongdoing followed.",
+   "response": "Fuentes said his White House connections played no role in the award.",
+   "sources": [
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/the-feds-gave-a-former-white-house-official-3-million-to-supply-masks-to-navajo-hospitals-some-may-not-work"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/democratic-congressman-calls-for-probe-into-former-white-house-officials-3-million-mask-deal"
+    },
+    {
+     "name": "House Select Subcommittee letter",
+     "url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/2020-07-14.Clyburn%20to%20Fuentes%20contractor%20re%20PPE.pdf"
+    }
+   ]
   }
  ],
  "links": [
@@ -345,6 +480,60 @@
    "to": "gcsigir",
    "type": "s",
    "why": "SIGIR was a special inspector general built on the 1978 IG model."
+  },
+  {
+   "from": "pafghan",
+   "to": "gcsigar",
+   "type": "t",
+   "why": "SIGAR's final accounting covers the reconstruction that ended with the 2021 withdrawal."
+  },
+  {
+   "from": "gcsigir",
+   "to": "gcsigar",
+   "type": "s",
+   "why": "SIGAR was modeled on SIGIR, the Iraq reconstruction inspector general."
+  },
+  {
+   "from": "igs",
+   "to": "gcsigar",
+   "type": "t",
+   "why": "SIGAR closed in 2026 amid the 2025 firing and shrinking of inspectors general."
+  },
+  {
+   "from": "gckatrinanobid",
+   "to": "gckatrinahousing",
+   "type": "t",
+   "why": "Both are post-Katrina FEMA contract failures found by auditors."
+  },
+  {
+   "from": "phalliburton",
+   "to": "gckatrinanobid",
+   "type": "t",
+   "why": "KBR, Halliburton's unit, also received Katrina-era rebuilding work as no-bid contracting drew scrutiny after Iraq."
+  },
+  {
+   "from": "pigfire2020",
+   "to": "gcppp",
+   "type": "s",
+   "why": "Trump removed Glenn Fine as chair of the pandemic spending watchdog in April 2020 as PPP money flowed."
+  },
+  {
+   "from": "gcppp",
+   "to": "snfof",
+   "type": "t",
+   "why": "Feeding Our Future exploited the same relaxed pandemic-era controls in a federal nutrition program."
+  },
+  {
+   "from": "xcovidtrades",
+   "to": "gcppp",
+   "type": "t",
+   "why": "Both are 2020 pandemic-era integrity controversies."
+  },
+  {
+   "from": "gcppp",
+   "to": "bfca1986",
+   "type": "s",
+   "why": "DOJ has used the False Claims Act to recover improper PPP loans."
   }
  ]
 }

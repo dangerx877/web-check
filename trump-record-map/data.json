@@ -28471,6 +28471,1834 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
+  },
+  {
+   "id": "musec2018",
+   "area": "trump1",
+   "level": "business",
+   "title": "Musk's 'funding secured' tweet: SEC fraud charge settled for $20 million and loss of Tesla chairmanship",
+   "grade": "g2",
+   "date": "2018-08-07 to 2018-09-29",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On Aug. 7, 2018, Musk tweeted that he had 'funding secured' to take Tesla private at $420 a share. The SEC charged that the statement was false and misleading because he had not discussed deal terms, including price, with any financing partner. Musk and Tesla each agreed to pay a $20 million penalty; Musk had to step down as chairman for three years and Tesla added two independent directors. A federal court entered the consent judgment.",
+   "response": "Settled without admitting or denying the allegations; Musk remained CEO and later called the settlement coerced and the SEC hostile to him.",
+   "sources": [
+    {
+     "name": "SEC press release 2018-226",
+     "url": "https://www.sec.gov/news/press-release/2018-226"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/09/29/653014733/elon-musk-settles-with-sec-agrees-to-step-down-as-tesla-chairman"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "musectwitter",
+   "area": "trump2",
+   "level": "business",
+   "title": "SEC sues Musk over late disclosure of his Twitter stake; judge refuses to dismiss",
+   "grade": "g5",
+   "date": "2025-01-14 to 2026-02-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On Jan. 14, 2025, in the last week of Chair Gary Gensler's tenure, the SEC sued Musk in federal court in Washington, alleging he filed his 5% Twitter ownership report 11 days late in 2022 and bought more than $500 million in shares at artificially low prices, saving at least $150 million at other shareholders' expense. The SEC continued the case under Trump. Judge Sparkle Sooknanan refused to move it to Texas in October 2025 and denied Musk's motion to dismiss on Feb. 3, 2026; the case moved to discovery with no finding yet.",
+   "response": "Musk's lawyer called the suit a 'sham'; Musk argued the delay was inadvertent and the case was selective enforcement in retaliation for his criticism of the SEC. The judge rejected the First Amendment argument.",
+   "sources": [
+    {
+     "name": "SEC litigation release",
+     "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26219"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/01/14/nx-s1-5260229/sec-sues-elon-musk-twitter-stock-x"
+    },
+    {
+     "name": "InvestmentNews",
+     "url": "https://www.investmentnews.com/regulation-legal-compliance/legal-judge-rejects-musks-bid-to-dismiss-sec-twitter-disclosure-case/265141"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mutornetta",
+   "area": "biden",
+   "level": "courts",
+   "title": "Delaware court voids Musk's $56 billion Tesla pay; state Supreme Court restores it but leaves $1 in damages",
+   "grade": "g2",
+   "date": "2024-01-30 to 2025-12-19",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In Tornetta v. Musk, Delaware Chancellor Kathaleen McCormick ruled in January 2024 that Tesla's board breached its fiduciary duties in approving Musk's 2018 option grant and rescinded it. On Dec. 19, 2025, the Delaware Supreme Court held rescission an improper remedy because it left Musk unpaid for six years of work, reinstated the package (then worth about $139 billion), awarded nominal damages of $1, and cut plaintiffs' lawyers' fee from $345 million to about $54.5 million. Justices had varying views on the breach finding itself.",
+   "response": "Musk attacked the Chancery ruling and Tesla reincorporated in Texas; after the reversal, Tesla shareholders had already approved a new 2025 package that could be worth up to $878 billion.",
+   "sources": [
+    {
+     "name": "Harvard Law corporate governance forum",
+     "url": "https://corpgov.law.harvard.edu/?p=178988"
+    },
+    {
+     "name": "Skadden",
+     "url": "https://www.skadden.com/insights/publications/2025/12/delaware-supreme-court-restores-musks-2018-pay-package"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "muamericapac",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk spends about $290 million on the 2024 election, mostly through America PAC",
+   "grade": "dt",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Year-end FEC filings showed Musk spent more than $290 million in the 2024 cycle (a Washington Post analysis put it at least $288 million), making him the largest individual political donor of the election. He gave about $239 million to America PAC, his super PAC that ran the Trump campaign's swing-state get-out-the-vote operation, plus about $20.5 million to RBG PAC and money to other Republican efforts.",
+   "response": "Musk said he backed Trump to protect free speech and cut government spending and debt.",
+   "sources": [
+    {
+     "name": "CNN via KRDO",
+     "url": "https://krdo.com/news/2025/02/01/elon-musk-spent-more-than-290-million-on-the-2024-election-year-end-fec-filings-show/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elon-musk-277-million-trump-republican-candidates-donations/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "mumillion",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk's $1 million-a-day petition giveaway to swing-state voters challenged as an illegal lottery",
+   "grade": "g5",
+   "date": "2024-10-19 to 2024-11-04",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "America PAC gave $1 million a day to registered voters in swing states who signed its petition supporting the First and Second Amendments, about $17 million in total. Philadelphia DA Larry Krasner sued to stop it as an illegal lottery; Judge Angelo Foglietta denied an injunction on Nov. 4, 2024, later writing that Krasner offered only speculation. A separate class action by participants alleging they were misled was later reported settled.",
+   "response": "America PAC's lawyers told the court winners were chosen as paid spokespeople, not at random; Musk called the giveaway lawful and said it raised awareness of the Constitution.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2024-election/musks-america-pac-can-keep-writing-checks-voters-judge-says-rcna178713"
+    },
+    {
+     "name": "CBS Philadelphia",
+     "url": "https://www.cbsnews.com/amp/philadelphia/news/trump-elon-musk-larry-krasner-philadelphia"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musk-settles-suit-over-1-million-giveaway-to-2024-voters"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "murbgpac",
+   "area": "biden",
+   "level": "business",
+   "title": "Musk-funded 'RBG PAC' tells voters Trump would not sign a national abortion ban",
+   "grade": "dt",
+   "date": "2024-10 to 2024-11",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "FEC filings showed Musk put about $20.5 million into RBG PAC, which invoked the late Justice Ruth Bader Ginsburg's name in late-campaign ads aimed at persuading voters that Trump would refuse to sign a federal abortion ban. Ginsburg's family had no role in it.",
+   "response": "None found from Musk on the specific ads.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/elon-musk-277-million-trump-republican-candidates-donations/"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://spokesman.com/stories/2025/feb/01/elon-musk-donated-288-million-in-2024-election-fin"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "mudogeeo",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Trump's first-day order renames U.S. Digital Service as the U.S. DOGE Service",
+   "grade": "dt",
+   "date": "2025-01-20",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "An executive order signed Jan. 20, 2025, repurposed the U.S. Digital Service as the U.S. DOGE Service inside the Executive Office of the President and created a temporary organization set to end July 4, 2026. Its stated mission was narrow, modernizing federal technology and software, but DOGE teams were installed in agencies and drove grant and contract cancellations, layoffs and data-access demands.",
+   "response": "The White House said DOGE would root out waste, fraud and abuse; it later told courts Musk was an adviser who did not run DOGE.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/13/nx-s1-5293124/special-government-employee-trump-musk-doge"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2025/02/25/elon-musk-who-supposedly-is-running-doge-is-not-officially-in-charge-of-anything"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "musge",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk serves as an unpaid 'special government employee' with no public financial disclosure",
+   "grade": "g4",
+   "date": "2025-01 to 2025-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The White House said Musk was a senior adviser serving as a special government employee, a 1962 status that allows up to 130 days of work a year and does not require a public financial disclosure report. Ethics experts said this let the owner of companies holding billions in federal contracts direct cuts across agencies with lighter ethics scrutiny. In court filings the administration said Musk was not the DOGE administrator and had no formal authority.",
+   "response": "Press Secretary Karoline Leavitt said Musk complied with all applicable laws and would recuse himself from conflicts; Trump said Musk would not be involved where there was a conflict.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/02/13/nx-s1-5293124/special-government-employee-trump-musk-doge"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/white-house-says-elon-musk-serving-special-government-employee-rcna190520"
+    },
+    {
+     "name": "E&E News",
+     "url": "https://www.eenews.net/articles/what-musks-special-doge-employment-status-means/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muchuang",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Chuang: Musk's role in shuttering USAID likely violated the Appointments Clause",
+   "grade": "g2",
+   "date": "2025-03-18",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In Does 1-26 v. Musk, U.S. District Judge Theodore Chuang of Maryland found Musk likely exercised the power of an officer of the United States without Senate confirmation, violating the Appointments Clause, and that DOGE's dismantling of USAID likely usurped Congress's power over agencies it created. He barred further USAID closure actions without approval of a USAID official and ordered restored system access. It was the first ruling that Musk was likely acting unconstitutionally.",
+   "response": "The administration said Musk was only an adviser with no formal authority and appealed; the White House called the ruling judicial overreach.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-finds-doges-usaid-shutdown-likely-unconstitutional"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/doges-usaid-dismantling-likely-violates-the-constitution-judge-rules"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/03/18/elon-musks-doge-leadership-likely-violates-constitutions-appointments-clause-judge-says"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mufourth",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Fourth Circuit stays the USAID ruling against Musk and DOGE",
+   "grade": "wn",
+   "date": "2025-03-28",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Fourth Circuit panel stayed Judge Chuang's injunction pending appeal on March 28, 2025. Judge A. Marvin Quattlebaum, joined by Judge Paul Niemeyer, wrote that 'unconventional does not necessarily equal unconstitutional,' and two of three judges found Musk was likely acting constitutionally. The appeal was later held in abeyance in June 2025.",
+   "response": "The plaintiffs said the panel ignored Musk's public statements of control over DOGE.",
+   "sources": [
+    {
+     "name": "Clearinghouse: Does 1-26 v. Musk",
+     "url": "https://clearinghouse.net/case/46119"
+    },
+    {
+     "name": "Techdirt",
+     "url": "https://www.techdirt.com/2025/03/31/an-unfortunate-update-doge-dodges-an-injunction/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muhollander",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Hollander blocks DOGE's broad access to Social Security records as a 'fishing expedition'",
+   "grade": "g2",
+   "date": "2025-03-20 to 2025-04-30",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In AFSCME v. Social Security Administration, U.S. District Judge Ellen Lipton Hollander of Maryland found DOGE's demand for unredacted SSA data, including Social Security numbers, earnings, bank and medical information, amounted to a 'fishing expedition' based on 'little more than suspicion' of fraud. She limited the team to anonymized data after training and background checks and ordered deletion of personal data already obtained. The full Fourth Circuit declined to lift her order, 9–6.",
+   "response": "The administration said DOGE needed the data to find fraud and improper payments and appealed to the Supreme Court.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-allows-doge-team-to-access-social-security-systems"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/06/06/supreme-court-doge-team-access-social-security-systems-data-musk/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muscotusssa",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Supreme Court lets DOGE into Social Security data while the case proceeds",
+   "grade": "wn",
+   "date": "2025-06-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On an emergency application, the Supreme Court stayed Judge Hollander's order on June 6, 2025, allowing the SSA DOGE team access to agency records while litigation continues. The unsigned order gave little reasoning; Justices Sotomayor, Kagan and Jackson dissented, Jackson warning of the privacy risk to millions of Americans.",
+   "response": "The White House called it a victory for common sense and for rooting out waste and fraud.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/supreme-court-allows-doge-team-to-access-social-security-systems"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/6/6/us-supreme-court-grants-doge-access-to-sensitive-social-security-data"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mufoia",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge Cooper: DOGE is likely an agency subject to the Freedom of Information Act",
+   "grade": "g2",
+   "date": "2025-03-10",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Ruling for Citizens for Responsibility and Ethics in Washington, U.S. District Judge Christopher Cooper found DOGE likely exercises substantial independent authority, making it an agency subject to FOIA rather than a presidential advisory body, and noted its 'unusual secrecy.' He ordered expedited processing of CREW's requests and preservation of records but did not order immediate production.",
+   "response": "A White House official said the judge misunderstood how DOGE works and predicted reversal.",
+   "sources": [
+    {
+     "name": "CREW",
+     "url": "https://www.citizensforethics.org/news/press-releases/judge-rules-doge-likely-subject-to-foia-must-give-crew-documents/"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2025/03/11/doge-isnt-exempt-from-foia-requests-judge-rules/"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/oversight/2025/03/judge-orders-doge-comply-foia-requests/403660/?oref=ge-next-story"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muscotusfoia",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Supreme Court narrows discovery into DOGE in the FOIA case",
+   "grade": "wn",
+   "date": "2025-06-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The same day as the Social Security order, the Supreme Court granted the administration's request to limit court-ordered discovery into DOGE's structure and Musk's role in CREW's FOIA suit, telling the appeals court to narrow it in light of separation-of-powers concerns. The underlying question of whether DOGE is subject to FOIA was left for the lower courts.",
+   "response": "The administration argued discovery into the president's advisers intruded on executive privilege; Justices Sotomayor, Kagan and Jackson would have denied it.",
+   "sources": [
+    {
+     "name": "Yahoo/Washington Post",
+     "url": "https://www.yahoo.com/news/supreme-court-hands-doge-big-204726488.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mureceipts",
+   "area": "trump2",
+   "level": "executive",
+   "title": "DOGE's 'wall of receipts' overstates savings; an $8 million contract listed as $8 billion",
+   "grade": "g6",
+   "date": "2025-02 to 2025-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DOGE's public savings website was found by multiple news outlets to double-, triple- and quadruple-count items, list contracts already ended, and inflate values; a contract DOGE listed at $8 billion was worth about $8 million. NPR's matching against federal contract data found verifiable savings of roughly $2.3 billion at a time DOGE claimed tens of billions, and Politico found at least 14 repeated items worth $325 million.",
+   "response": "Musk said DOGE would make mistakes and fix them quickly, and DOGE revised entries; supporters said total savings still ran into the billions.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/doge-wall-of-receipts-shows-errors-tallying-billions-in-savings"
+    },
+    {
+     "name": "NPR",
+     "url": "https://npr.org/2025/03/01/nx-s1-5313853/doge-savings-receipts-musk-trump"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/a-look-at-the-misleading-and-incorrect-claims-on-doges-wall-of-receipts"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mugao",
+   "area": "trump2",
+   "level": "executive",
+   "title": "GAO audit: DOGE savings website overstated savings and lacked support",
+   "grade": "g6",
+   "date": "2026-08",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Government Accountability Office review of DOGE's 'wall of receipts' (GAO-26-108615), covering about $110 billion in claimed savings, found estimates for contracts, grants and leases that were incorrect or unsupported, and that the site did not disclose data-quality limits. For example, 108 of 264 leases listed as DOGE terminations were already being terminated before DOGE existed. GAO also noted DOGE had begun posting claims without identifying details that would allow checking.",
+   "response": "The U.S. DOGE Service did not provide comments on the report.",
+   "sources": [
+    {
+     "name": "GAO-26-108615",
+     "url": "https://www.gao.gov/products/GAO-26-108615"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/management/2026/08/doge-took-credit-savings-never-happened-watchdog-finds/415270/?oref=ge-next-story"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mu150",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk: 150-year-olds and 'tens of millions' of dead people on Social Security rolls",
+   "grade": "g6",
+   "date": "2025-02",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In February 2025 Musk posted that Social Security records showed people aged 150 and older, and he and Trump suggested tens of millions of dead people were collecting benefits. Fact-checkers and SSA's own acting commissioner found the records he cited came from the Social Security number database, not the benefit rolls, and that missing birth dates produce default ages; as of December 2024 only about 89,000 people aged 99 or older received benefits. Improper payments are real (about $71.8 billion from 2015–2022) but are mostly overpayments to living people.",
+   "response": "Musk said the data showed fraud and that DOGE was cleaning up records; the White House said SSA would mark records of people over 120 as deceased.",
+   "sources": [
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2025/02/trump-musk-exaggerate-scale-of-improper-social-security-payments-to-the-dead/"
+    },
+    {
+     "name": "Boston College Center for Retirement Research",
+     "url": "https://crr.bc.edu/150-year-olds-arent-getting-social-security-heres-a-better-task-for-doge/"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/new-social-security-chief-contradicts-claims-millions-dead-people-are-getting-payouts/15933337/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "musavings",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk promised up to $2 trillion in cuts; DOGE claimed under $200 billion, largely unverified",
+   "grade": "dt",
+   "date": "2024-10 to 2025-06",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "During the 2024 campaign Musk said DOGE could cut at least $2 trillion from the federal budget, later lowering the target to $1 trillion and then $150 billion. By June 2025 DOGE claimed about $180 billion in savings, a figure analysts could not reconcile with spending data; total federal outlays continued to rise in 2025.",
+   "response": "Musk said DOGE had saved taxpayers billions and blamed Congress for not codifying cuts; he called the target revisions realistic adjustments.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/6/6/has-doge-really-saved-the-us-government-180bn"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/03/13/doge-saved-federal-government-115-billion-experts-doubt-figures-elon-musk/"
+    },
+    {
+     "name": "AOL/Business Insider",
+     "url": "https://www.aol.com/news/elon-musk-doge-promised-2-201718416.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mucontracts38b",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk companies got at least $38 billion in federal money as DOGE targeted the agencies that pay and regulate them",
+   "grade": "g4",
+   "date": "2025-02",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A Washington Post analysis found Musk's companies received at least $38 billion in government contracts, loans, subsidies and tax credits over two decades, two-thirds of it promised in the prior five years, with 52 active contracts at seven agencies (including NASA, the Defense Department and GSA) worth another $11.8 billion. DOGE sought staff, budget or contract cuts at all seven agencies, while Musk's SpaceX remained NASA's and the Pentagon's key launch provider.",
+   "response": "The White House said Musk would comply with all ethics rules and recuse from conflicts; Musk said his companies won contracts on merit and cost.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/02/26/elon-musk-companies-billion-government-funding-tesla-spacex-doge/"
+    },
+    {
+     "name": "NZ Herald/Washington Post",
+     "url": "https://www.nzherald.co.nz/business/elon-musks-business-empire-is-built-on-us38-billion-in-government-funding/KN2MGEP65VA2XIIBBGE5UU7GKM"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2025/04/03/doge-pentagon-budget-spacex-government-contracts-musk/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muliability",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Senate Democrats: Musk companies faced $2.37 billion in federal liability as DOGE cut their regulators",
+   "grade": "g5",
+   "date": "2025-04",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A staff report by Democrats on the Senate Permanent Subcommittee on Investigations identified 65 actual or potential actions by 11 agencies against Musk's companies, with at least $2.37 billion in potential penalties when Trump took office, $1.89 billion of it involving Tesla. Agencies named include the FAA (SpaceX launches), NHTSA (Tesla Autopilot and recalls), the SEC and the NLRB, several of which faced DOGE-driven staff cuts. The report is a minority document without subpoena power or a formal finding.",
+   "response": "Musk and the White House rejected conflict claims; Republicans called the report a partisan attack.",
+   "sources": [
+    {
+     "name": "HSGAC/PSI minority report",
+     "url": "https://www.hsgac.senate.gov/wp-content/uploads/DOGE_REPORT_FINAL_7_ExecSummary-1.pdf"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2025/04/28/musk_doge_help_companies/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muwarren130",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Warren report: 130 days of Musk conflicts of interest",
+   "grade": "g5",
+   "date": "2025-06-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Sen. Elizabeth Warren's office released a report cataloging more than 100 instances in which it said Musk used his DOGE role to benefit Tesla, SpaceX, xAI and his other firms, including cuts at agencies investigating them and government business for Starlink. It is a partisan minority report with no formal finding.",
+   "response": "Musk dismissed Warren's criticism; the White House said he followed all conflict rules.",
+   "sources": [
+    {
+     "name": "Warren report (PDF)",
+     "url": "https://www.warren.senate.gov/imo/media/doc/130_days_of_elon_musk_report.pdf"
+    },
+    {
+     "name": "Yahoo/Fortune",
+     "url": "https://www.yahoo.com/news/elon-musk-abused-doge-gig-142605180.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "munlrb",
+   "area": "trump2",
+   "level": "executive",
+   "title": "NLRB whistleblower: DOGE accounts pulled 10+ gigabytes of case data from the agency suing SpaceX",
+   "grade": "g5",
+   "date": "2025-03 to 2025-04",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "NLRB IT staffer Daniel Berulis said in a sworn disclosure to Congress that DOGE staff received sweeping system access, logging was disabled, and more than 10 gigabytes of case data left the network, followed minutes later by blocked login attempts from a Russian IP address. The NLRB had pending cases against SpaceX, which was arguing the board's structure is unconstitutional. No finding of misuse has been made public.",
+   "response": "The NLRB told NPR it did not authorize DOGE access; the White House later indicated DOGE had accessed NLRB data and denied wrongdoing.",
+   "sources": [
+    {
+     "name": "NPR via MPR News",
+     "url": "https://www.mprnews.org/story/2025/04/15/npr-doge-nlrb-elon-musk-spacex-security"
+    },
+    {
+     "name": "NPR takeaways",
+     "url": "https://www.npr.org/2025/04/15/nx-s1-5355895/doge-musk-nlrb-takeaways-security"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muwisconsin",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk spends over $20 million on Wisconsin Supreme Court race; his candidate loses",
+   "grade": "dt",
+   "date": "2025-04-01",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "While serving as a special government employee, Musk and his groups spent more than $21 million (some estimates over $25 million) backing conservative Brad Schimel for the Wisconsin Supreme Court, including $1 million checks handed to voters at a rally. Liberal Susan Crawford won by about 10 points, preserving the court's liberal majority.",
+   "response": "Musk framed the race as crucial to control of the U.S. House through redistricting; after the loss he said he expected to spend much less on politics.",
+   "sources": [
+    {
+     "name": "WHYY/NPR",
+     "url": "https://whyy.org/articles/elon-musk-leaving-washington-dc-doge-trump/"
+    },
+    {
+     "name": "Irish Times",
+     "url": "https://www.irishtimes.com/world/us/2025/04/03/elon-musk-denies-his-role-in-trump-administration-is-coming-to-premature-end"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mudepart",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Musk leaves government after his special-employee term runs out and he criticizes Trump's budget bill",
+   "grade": "dt",
+   "date": "2025-05-28 to 2025-05-30",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Musk announced on X on May 28, 2025, that his time as a special government employee was ending, a day after criticizing the 'One Big Beautiful Bill' for undermining DOGE's work. Trump hosted him for a send-off in the Oval Office on May 30. His exit came amid falling Tesla sales and protests at Tesla showrooms.",
+   "response": "Musk said DOGE would 'only grow stronger over time' and become a way of life in government; Trump said Musk was 'not really leaving.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/05/30/nx-s1-5415641/musk-leaves-doge-what-comes-next"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/elon-musk-leaving-trump-administration-after-efforts-to-slash-federal-budget-through-doge"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/elon-musk-leaves-trump-white-house-rcna209636"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mubbb",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk calls Trump's budget bill a 'disgusting abomination'",
+   "grade": "dt",
+   "date": "2025-06-03",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After leaving government, Musk attacked the One Big Beautiful Bill Act on June 3, 2025, as a 'disgusting abomination' that would add trillions to the national debt and urged voters to pressure Congress to kill it. The bill also ended electric-vehicle tax credits that benefited Tesla. Trump signed it on July 4, 2025.",
+   "response": "Trump said Musk was upset about losing the EV mandate; Musk said his objection was the deficit.",
+   "sources": [
+    {
+     "name": "Yahoo/Reuters factbox",
+     "url": "https://www.yahoo.com/news/factbox-disgusting-abomination-crazy-trump-201521259.html"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/05/elon-musk-america-party-trump-feud-debt-tax-cuts-big-beautiful-bill/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mufeud",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump threatens to cancel Musk's federal contracts; Musk threatens to pull SpaceX's Dragon",
+   "grade": "g4",
+   "date": "2025-06-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "As their feud escalated on June 5, 2025, Trump wrote that 'the easiest way to save money in our Budget' was to terminate Musk's government subsidies and contracts. Musk replied that SpaceX would begin decommissioning its Dragon spacecraft, NASA's only U.S. vehicle for carrying astronauts to the International Space Station, then reversed hours later. Tesla shares fell about 14% that day. No contracts were cancelled.",
+   "response": "Musk later said some of his posts 'went too far'; Trump said he was 'very disappointed' in Musk.",
+   "sources": [
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/elon-musks-says-spacex-could-begin-decommissioning-its-dragon-spacecraft-after-trump-threat-to-cancel-contracts"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/6/5/tesla-shares-slide-as-ceo-musk-and-president-trump-have-a-public-face-off"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/the-trump-musk-fight-could-have-huge-consequences-for-u-s-space-programs/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muepstein",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk posts that Trump 'is in the Epstein files' and that is why they were not released",
+   "grade": "g5",
+   "date": "2025-06-05",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "During the June 2025 feud, Musk posted without evidence that Trump was in the Epstein files and that this was 'the real reason they have not been made public.' He later deleted the post. Subsequent document releases showed Trump's name in Epstein-related records, but presence in the files is not evidence of wrongdoing and no finding against Trump resulted.",
+   "response": "The White House called it 'an unfortunate episode' from Musk, who was unhappy with the bill; Trump said he had 'nothing to do with' Epstein's crimes.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/texas/news/trump-german-chancellor-merz-meeting-white-house-today-2025-06-05"
+    },
+    {
+     "name": "Yahoo feud timeline",
+     "url": "https://www.yahoo.com/news/trump-musk-feud-timeline-epstein-084454853.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "muamparty",
+   "area": "trump2",
+   "level": "business",
+   "title": "Musk announces the 'America Party,' then backs away",
+   "grade": "dt",
+   "date": "2025-07-05 to 2025-09",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On July 5, 2025, after the budget bill became law, Musk declared 'Today, the America Party is formed,' promising to target a few House and Senate seats. Within three months reports said he had quietly set the plan aside and was focusing on his companies.",
+   "response": "Trump called the idea 'ridiculous' and said Musk had gone 'completely off the rails'; Musk said the two-party system was a 'uniparty' that bankrupts the country.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/06/g-s1-76292/musk-political-party-america"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/05/elon-musk-america-party-trump-feud-debt-tax-cuts-big-beautiful-bill/"
+    },
+    {
+     "name": "KOMO/Sinclair",
+     "url": "https://komonews.com/news/nation-world/elon-musk-backs-away-third-party-plans-after-rift-trump-tesla-space-x-president-jd-vance-make-america-great-again-national-guard-midterms"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mudisband",
+   "area": "trump2",
+   "level": "executive",
+   "title": "DOGE 'doesn't exist' eight months before its charter ends",
+   "grade": "dt",
+   "date": "2025-11-23",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "OPM Director Scott Kupor told Reuters in November 2025 that DOGE no longer existed as a centralized entity, with its functions absorbed by OPM and other agencies, eight months before its July 2026 expiration. Many former DOGE staff took regular federal posts; the government-wide hiring freeze was also ended.",
+   "response": "The White House said DOGE's mission continued inside agencies; critics noted more than 100 former DOGE staff remained embedded in government.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/7336327/doge-disbanded-elon-musk/"
+    },
+    {
+     "name": "The Daily Record/Reuters",
+     "url": "https://thedailyrecord.com/2025/11/24/trump-doge-disbanded-federal-agencies/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "mutesla878",
+   "area": "trump2",
+   "level": "business",
+   "title": "Tesla shareholders approve a Musk pay plan worth up to $878 billion after reincorporating in Texas",
+   "grade": "dt",
+   "date": "2025-11",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the Delaware Chancery ruling, Tesla moved its incorporation to Texas, citing the court's interference with shareholder votes on Musk's pay. In November 2025 shareholders approved a new performance award that could be worth about $878 billion if market-value and operating targets are met, the largest pay package in corporate history.",
+   "response": "Tesla's board said the package was needed to retain Musk; proxy advisers ISS and Glass Lewis had recommended against it.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/rcna250165"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "s4warmoth",
+   "area": "civilwar",
+   "level": "state",
+   "state": "LA",
+   "title": "Gov. Henry Clay Warmoth (R) impeached by Louisiana House amid disputed 1872 election; never tried",
+   "grade": "im",
+   "date": "1868–1872",
+   "year": 1872,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Reconstruction governor Henry Clay Warmoth broke with the Grant-backed Republican faction and allied with Democrats behind John McEnery against Grant's candidate William Pitt Kellogg in the contested 1872 election. In December 1872 the Louisiana House impeached him (reported vote 58–6), suspending him from office; Lt. Gov. P.B.S. Pinchback became the nation's first Black governor. Warmoth was never tried and the charges lapsed when his term ended. The charges centered on election manipulation and factional fighting rather than a proven bribery case.",
+   "response": "Warmoth called the impeachment a partisan maneuver by the Grant-aligned 'Custom House' Republicans.",
+   "sources": [
+    {
+     "name": "Louisiana Secretary of State",
+     "url": "https://www.sos.la.gov/HistoricalResources/AboutLouisiana/LouisianaGovernors1861-1877/Pages/HenryClayWarmoth.aspx"
+    },
+    {
+     "name": "64 Parishes",
+     "url": "https://64parishes.org/entry/henry-clay-warmoth"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "s4lottery",
+   "area": "gilded",
+   "level": "state",
+   "state": "LA",
+   "title": "Louisiana Lottery Company buys political protection, wins charter-extension fight in 1890 legislature",
+   "grade": "g4",
+   "date": "1868–1893",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "None",
+   "finding": "Chartered in 1868 during Reconstruction, the Louisiana State Lottery Company held a state monopoly and sold tickets nationwide by mail. It was widely reported to have bought legislators and officials; in 1890, after the anti-lottery governor got a bill revoking the charter through, its lobbyists pushed a charter extension and constitutional amendment through the legislature. The bribery claims were never adjudicated in court. The company's national mail business prompted federal action the same year.",
+   "response": "The company argued it funded charities and state institutions such as Charity Hospital in exchange for its monopoly.",
+   "sources": [
+    {
+     "name": "64 Parishes",
+     "url": "https://64parishes.org/entry/louisiana-lottery"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://americanheritage.com/born-iniquity"
+    },
+    {
+     "name": "American Battlefield Trust",
+     "url": "https://battlefields.org/learn/articles/louisiana-state-lottery"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s4antilottery",
+   "area": "gilded",
+   "level": "state",
+   "state": "LA",
+   "title": "Federal Anti-Lottery Act of 1890 bars Louisiana Lottery from the mails; upheld in In re Rapier",
+   "grade": "lw",
+   "date": "1890–1892",
+   "year": 1890,
+   "president": "Benjamin Harrison",
+   "party": "Both",
+   "finding": "At President Benjamin Harrison's request, Congress passed the Anti-Lottery Act on September 19, 1890, barring lottery tickets, advertisements and payments from the U.S. mail, with fines up to $500 and a year in prison. In In re Rapier (1892) the Supreme Court upheld the law against a challenge brought over Louisiana Lottery advertising. Cut off from the mail, the company let its charter expire in 1893 and moved to Honduras. The case established federal postal power as a tool against state-sanctioned corruption.",
+   "response": "Lottery defenders argued the law infringed freedom of the press; the Supreme Court rejected that argument.",
+   "sources": [
+    {
+     "name": "Harrison message to Congress (UCSB Presidency Project)",
+     "url": "https://www.presidency.ucsb.edu/documents/message-congress-requesting-legislation-empowering-the-post-office-department-purge-mails"
+    },
+    {
+     "name": "Smithsonian National Postal Museum",
+     "url": "https://postalmuseum.si.edu/research-article/all-bets-are-off/the-tipping-point"
+    },
+    {
+     "name": "Free Speech Center: In re Rapier",
+     "url": "https://firstamendment.mtsu.edu/article/in-re-rapier/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s4ferguson",
+   "area": "gilded",
+   "level": "state",
+   "state": "TX",
+   "title": "Gov. James 'Pa' Ferguson (D) impeached and removed; barred from Texas office",
+   "grade": "im",
+   "date": "1915–1917",
+   "year": 1917,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "After Ferguson vetoed University of Texas appropriations to force out faculty he disliked, a Travis County grand jury indicted him for misapplying public funds and embezzlement. On August 24, 1917 the Texas House adopted 21 articles of impeachment; the Senate convicted him on 10, including misuse of state funds and accepting $156,500 from an undisclosed source. He resigned a day before judgment, but the Senate's judgment barring him from state office was sustained. He then ran his wife, Miriam 'Ma' Ferguson, who won the governorship in 1924.",
+   "response": "Ferguson said he resigned before conviction so the judgment was void, and never identified the source of the $156,500 loan.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2014/07/02/texas-first-impeachment/"
+    },
+    {
+     "name": "Texas State Library and Archives",
+     "url": "https://www.tsl.texas.gov/governors/personality/pferguson-anti-1.html"
+    },
+    {
+     "name": "Texas Standard",
+     "url": "https://texasstandard.org/stories/that-time-texas-impeached-its-governor/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s4walton",
+   "area": "gilded",
+   "level": "state",
+   "state": "OK",
+   "title": "Gov. Jack Walton (D) impeached and removed after statewide martial law against the Klan and grand jury",
+   "grade": "im",
+   "date": "1923",
+   "year": 1923,
+   "president": "Warren G. Harding",
+   "party": "Democratic",
+   "finding": "Walton put Okmulgee and Tulsa counties under martial law against Ku Klux Klan violence in mid-1923, then on September 15 declared statewide martial law as a grand jury was set to investigate his own misuse of office, and used the National Guard to block the legislature from meeting. The Oklahoma House impeached him and on November 19, 1923 the Senate convicted him on 11 charges including illegal collection of campaign funds, padding the payroll, and abuse of the pardon power. He was removed from office.",
+   "response": "Walton said he was being removed by the Klan for fighting it; historians note both his anti-Klan stand and documented abuses of office.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Oklahoma History and Culture",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=WA014"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/oklahoma-imposes-martial-law-response-kkk-violence"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "s4hall",
+   "area": "watergate",
+   "level": "state",
+   "state": "OK",
+   "title": "Ex-Gov. David Hall (D) convicted under federal Hobbs Act and Travel Act days after leaving office",
+   "grade": "g1",
+   "date": "1971–1975",
+   "year": 1975,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "finding": "Three days after his term ended in January 1975, a federal grand jury in Oklahoma City indicted David Hall on extortion and bribery counts under the Hobbs Act and Travel Act. Prosecutors showed he tried to steer a $10 million state retirement-fund investment to a friend's company in exchange for a payoff, in a scheme also involving Secretary of State John Rogers. Convicted in March 1975, he was sentenced to three years and served about 18 months in federal prison. He was the first Oklahoma governor convicted for acts in office.",
+   "response": "Hall maintained his innocence and said he was entrapped by an informant working with the FBI.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Oklahoma History and Culture",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=HA007"
+    },
+    {
+     "name": "KGOU",
+     "url": "https://www.kgou.org/post/former-oklahoma-gov-david-hall-convicted-bribery-and-extortion-dies-85"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "s4brilab",
+   "area": "watergate",
+   "level": "state",
+   "state": "TX",
+   "title": "FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted",
+   "grade": "g3",
+   "date": "1979–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Brilab ('bribery-labor') was an FBI undercover operation run under the Carter Justice Department, in which agents posing as insurance men offered payoffs for state employee-insurance contracts. Texas House Speaker Billy Clayton accepted $5,000 in cash, which he kept but never spent; he and two co-defendants were cleared in October 1980. In Louisiana the same sting produced a 1981 federal RICO conspiracy conviction of reputed mob boss Carlos Marcello and former state commissioner Charles Roemer II.",
+   "response": "Clayton said he had intended to return the money and was never influenced; he remained Speaker.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1980/1024/102426.html"
+    },
+    {
+     "name": "Reporting Texas",
+     "url": "https://www.reportingtexas.com/?p=23123"
+    },
+    {
+     "name": "U.S. v. Marcello (Leagle)",
+     "url": "https://leagle.com/decision/19811094508fsupp5861969"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "s4tucker",
+   "area": "modern",
+   "level": "state",
+   "state": "AR",
+   "title": "Gov. Jim Guy Tucker (D) convicted in Whitewater fraud trial; resigns",
+   "grade": "g1",
+   "date": "1985–1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Independent counsel Kenneth Starr, after winning court approval to broaden the Whitewater probe, tried Arkansas Gov. Jim Guy Tucker alongside Clinton's former partners James and Susan McDougal. On May 28, 1996 a federal jury convicted Tucker of mail fraud and conspiracy over a $150,000 loan obtained through David Hale's SBA-backed lending company. He resigned in July 1996 and was succeeded by Lt. Gov. Mike Huckabee (R). President Clinton was not charged.",
+   "response": "Tucker maintained his innocence and called the case politically driven by the independent counsel.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/politicaljunkie/2010/05/27/127219755/flashback-friday-on-this-day-in-1996-ark-gov-tucker-guilty-will-resign"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/whitewater-probe-is-finally-over/"
+    },
+    {
+     "name": "Encyclopedia of Arkansas",
+     "url": "https://encyclopediaofarkansas.net/?p=14765"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "s4langford",
+   "area": "recent",
+   "level": "state",
+   "state": "AL",
+   "title": "Birmingham Mayor Larry Langford (D) convicted of taking bribes on Jefferson County sewer bond deals",
+   "grade": "g1",
+   "date": "2002–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "As Jefferson County Commission president, Langford steered bond and swap business on the county's multibillion-dollar sewer debt to investment banker Bill Blount, whose firm earned about $7 million in fees, while Blount gave Langford roughly $236,000 in cash, clothes and jewelry. A federal jury convicted him on 60 counts of bribery, fraud, money laundering and tax charges in October 2009, removing him as mayor; he got 15 years in March 2010. The debt deals pushed the county toward what became the largest municipal bankruptcy in U.S. history in 2011.",
+   "response": "Langford said the gifts were from a longtime friend and not bribes; the 11th Circuit upheld the conviction in 2011.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Ala. (archive)",
+     "url": "https://www.justice.gov/archive/usao/aln/News/March%202010/MARCH%205,%202010%20FEDERAL%20JUDGE%20SENTENCES%20FORMER%20BIRMINGHAM%20MAYOR%20AND%20FORMER%20JEFFERSON%20COUNTY%20COMMISSION%20PRESIDENT%20TO%2015%20YEARS%20FOR%20BRIBERY%20SCHEME.htm"
+    },
+    {
+     "name": "The Bond Buyer",
+     "url": "https://www.bondbuyer.com/news/langford-convicted-on-60-counts"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna35727690"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s4donhill",
+   "area": "recent",
+   "level": "state",
+   "state": "TX",
+   "title": "Dallas Mayor Pro Tem Don Hill (D) convicted of extorting affordable-housing developers; 18 years",
+   "grade": "g1",
+   "date": "2004–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In the largest public-corruption case in Dallas history, a federal jury in October 2009 convicted former Mayor Pro Tem Don Hill and four others of bribery and extortion, including conspiracy to commit bribery concerning a local government receiving federal benefits (18 U.S.C. 666). Developer Brian Potashnik funneled payments to Hill and associates so his low-income housing projects would clear the City Council. Judge Barbara Lynn sentenced Hill to 18 years in February 2010; his wife got nine. He was released early in 2017 with terminal cancer.",
+   "response": "Hill denied the charges and said payments were legitimate consulting fees.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Tex. (archive)",
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel10/DCC_hill_farrington_lee_sen_pr.html"
+    },
+    {
+     "name": "FBI Dallas",
+     "url": "https://www.fbi.gov/dallas/press-releases/2009/dl100509.htm"
+    },
+    {
+     "name": "WFAA",
+     "url": "https://wfaa.com/article/news/former-dallas-mayor-pro-tem-don-hill-sentenced-to-18-years/287-411216894"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s4broussard",
+   "area": "recent",
+   "level": "state",
+   "state": "LA",
+   "title": "Jefferson Parish President Aaron Broussard pleads guilty to bribery and theft from federally funded parish",
+   "grade": "g1",
+   "date": "2003–2013",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Broussard, two-term president of Louisiana's Jefferson Parish (including during Hurricane Katrina), pleaded guilty in September 2012 to conspiracy to commit bribery and wire fraud and theft concerning programs receiving federal funds. He took about $1,500 a month from contractor William Mack in return for steering parish telecommunications work, and kept his ex-wife Karen Parker in a no-show parish job. In February 2013 he was sentenced to 46 months. Parker and former parish attorney Tom Wilkinson pleaded to misprision of a felony.",
+   "response": "Broussard apologized at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Attorney E.D. La.",
+     "url": "https://www.justice.gov/usao-edla/pr/former-jefferson-parish-president-aaron-f-broussard-and-others-sentenced-corruption"
+    },
+    {
+     "name": "U.S. Attorney E.D. La. plea (archive)",
+     "url": "https://www.justice.gov/archive/usao/lae/news/2012/2012_09_25_aaron_broussard_plea.html"
+    },
+    {
+     "name": "WWNO",
+     "url": "https://www.wwno.org/latest-news/2012-09-25/broussard-pleads-guilty-in-corruption-case"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s4walker",
+   "area": "recent",
+   "level": "state",
+   "state": "MS",
+   "title": "Mississippi Marine Resources director Bill Walker gets 5 years for misusing federal coastal grants",
+   "grade": "g1",
+   "date": "2002–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Bill Walker led the Mississippi Department of Marine Resources from 2002 until he was fired in January 2013 after state and federal audits. He pleaded guilty to conspiracy to commit federal program fraud, admitting he and others steered about $210,000 in federal money granted through the agency, including Interior Department Coastal Impact Assistance Program funds, to buy property owned by his son. He was sentenced to 60 months in June 2014; seven other agency figures were also sentenced in a joint federal-state probe.",
+   "response": "Walker accepted responsibility at his plea; the state auditor kept pursuing over $350,000 in civil demands.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. Miss.",
+     "url": "https://www.justice.gov/usao-sdms/pr/former-executive-director-mississippi-department-marine-resources-sentenced-60-months"
+    },
+    {
+     "name": "Interior OIG investigative summary",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/InvestigativeSummary_CIAPMississippi.pdf"
+    },
+    {
+     "name": "Mississippi State Auditor",
+     "url": "https://www.osa.ms.gov/news/auditor-pickering-releases-statement-walker-sentencing"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s4noah",
+   "area": "recent",
+   "level": "state",
+   "state": "LA",
+   "title": "New Orleans housing agency (NOAH) director Stacey Jackson gets 5 years for kickbacks from federal home-repair money",
+   "grade": "g1",
+   "date": "2005–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Stacey Jackson ran New Orleans Affordable Homeownership, a city-affiliated nonprofit that spent federal grant money on home remediation in the Ray Nagin era after Hurricane Katrina. She pleaded guilty to conspiracy to steal government funds and solicit kickbacks from contractors on a federally funded program, including having contractor Earl Myers renovate her own properties with NOAH funds and giving false documents to the grand jury. She was sentenced to five years in 2014; contractors Richard Hall and others were also convicted. HUD's Inspector General took part in the case.",
+   "response": "Jackson initially called the probe a political attack; she later pleaded guilty.",
+   "sources": [
+    {
+     "name": "U.S. Attorney E.D. La.",
+     "url": "https://www.justice.gov/usao-edla/pr/former-executive-director-noah-stacey-jackson-sentenced-five-years-prison"
+    },
+    {
+     "name": "HUD OIG",
+     "url": "https://www.hudoig.gov/newsroom/press-release/former-executive-director-noah-stacey-jackson-pleads-guilty-conspiracy-steal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "s4robinson",
+   "area": "trump1",
+   "level": "state",
+   "state": "AL",
+   "title": "Alabama Rep. Oliver Robinson (D) took bribes to fight EPA Superfund cleanup; coal executive and Balch lawyer convicted",
+   "grade": "g1",
+   "date": "2014–2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Drummond Company executive David Roberson and Balch & Bingham partner Joel Gilbert paid about $360,000 through the Oliver Robinson Foundation to have Robinson, whose district bordered the North Birmingham 35th Avenue Superfund site, persuade residents and state agencies to oppose EPA's plan to expand the site and add it to the National Priorities List. Robinson pleaded guilty in 2017 to bribery, honest-services wire fraud and tax evasion and got 33 months. A federal jury convicted Gilbert and Roberson in July 2018; Gilbert got five years, and the 11th Circuit affirmed.",
+   "response": "Gilbert and Roberson said they were paying for legitimate community outreach and lawful advocacy.",
+   "sources": [
+    {
+     "name": "U.S. Attorney N.D. Ala. (verdict)",
+     "url": "https://www.justice.gov/usao-ndal/pr/federal-jury-convicts-lawyer-and-coal-company-executive-bribing-state-legislator"
+    },
+    {
+     "name": "U.S. Attorney N.D. Ala. (Robinson sentence)",
+     "url": "https://www.justice.gov/usao-ndal/pr/former-state-legislator-sentenced-33-months-prison-accepting-bribes"
+    },
+    {
+     "name": "Sierra Club",
+     "url": "https://www.sierraclub.org/sierra/birmingham-superfund-scandal-leads-prison-time-for-coal-lobbyist-lawyer-drummond"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s4hutchinson",
+   "area": "trump1",
+   "level": "state",
+   "state": "AR",
+   "title": "Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare",
+   "grade": "g1",
+   "date": "2014–2023",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Preferred Family Healthcare, a Missouri nonprofit funded largely by Medicaid, paid state Sen. Jeremy Hutchinson more than $350,000 in retainers from 2014 to 2017 while he held up agency budgets and drafted and voted on legislation benefiting it. He pleaded guilty in 2019 in Arkansas (bribery, tax fraud) and Missouri (conspiracy to commit federal program bribery) and was sentenced in 2023 to a combined eight years. The charity paid over $8 million under a non-prosecution agreement; its former executives were sentenced in 2024.",
+   "response": "Hutchinson, nephew of Gov. Asa Hutchinson, accepted responsibility at sentencing.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (Missouri sentence)",
+     "url": "https://www.justice.gov/opa/pr/former-arkansas-state-senator-sentenced-role-bribery-scheme"
+    },
+    {
+     "name": "U.S. Department of Justice (Arkansas sentence)",
+     "url": "https://www.justice.gov/opa/pr/former-arkansas-state-senator-sentenced-bribery-and-tax-fraud"
+    },
+    {
+     "name": "Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2023/apr/26/former-state-senator-jeremy-hutchinson-sentenced/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "s4lumumba",
+   "area": "trump2",
+   "level": "state",
+   "state": "MS",
+   "title": "Jackson Mayor Chokwe Antar Lumumba (D) and Hinds DA Jody Owens plead guilty in FBI bribery sting",
+   "grade": "g1",
+   "date": "2023–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "A federal grand jury indicted Jackson Mayor Chokwe Antar Lumumba, Hinds County District Attorney Jody Owens and City Councilman Aaron Banks over payments from FBI agents posing as developers seeking a downtown hotel project. Lumumba argued he took no 'official act', the standard set by McDonnell v. United States. Owens pleaded guilty and resigned; on July 6, 2026, a week before trial, Lumumba pleaded guilty to conspiracy to commit bribery, wire fraud and money laundering and Banks to bribery conspiracy. Lumumba was later sentenced to more than three years and forfeited $50,000.",
+   "response": "Lumumba maintained his innocence for nearly two years before pleading; at the plea he said 'I accept the facts that he read.'",
+   "sources": [
+    {
+     "name": "Mississippi Today",
+     "url": "https://mississippitoday.org/2026/07/06/ex-mayor-lumumba-plea-corruption-fbi/"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/US/wireStory/former-mayor-mississippis-capital-city-pleads-guilty-bribery-134554599"
+    },
+    {
+     "name": "Mississippi Free Press",
+     "url": "https://www.mississippifreepress.org/jackson-mayor-councilman-and-hinds-county-da-set-to-go-on-trial-for-bribery-case-in-july-2026/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "cifcadiesel",
+   "area": "biden",
+   "level": "business",
+   "title": "Fiat Chrysler's U.S. unit pleads guilty in diesel emissions fraud, pays about $300 million",
+   "grade": "g1",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In June 2022 FCA US LLC (formerly Chrysler Group, now part of Stellantis) pleaded guilty to one felony count of conspiring to defraud the United States, commit wire fraud and violate the Clean Air Act over software that cheated emissions tests on more than 100,000 model-year 2014–2016 EcoDiesel Ram 1500 and Jeep Grand Cherokee vehicles. It paid a $96.1 million fine and $203.6 million forfeiture and received three years' probation. Three employees were separately indicted.",
+   "response": "The company accepted the plea; Stellantis said the matter concerned legacy conduct before the 2021 merger.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/fca-us-llc-enters-guilty-plea-fraud-conspiracy"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/fiat-chrysler-automobiles-pleads-guilty-fined-300-million-emissions-fr-rcna30487"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cicummins",
+   "area": "biden",
+   "level": "business",
+   "title": "Cummins agrees to record $1.675 billion Clean Air Act penalty over Ram truck defeat devices",
+   "grade": "g4",
+   "date": "2013–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In January 2024 the Justice Department, EPA and California announced that engine maker Cummins would pay a $1.642 billion federal civil penalty, $1.675 billion with California's claims, the largest Clean Air Act civil penalty to date. Regulators said Cummins installed defeat devices on about 630,000 2013–2019 Ram 2500/3500 engines and undisclosed emission devices on 330,000 more; the company must recall and fix the trucks, with total cost about $2 billion.",
+   "response": "Cummins said it had seen no evidence anyone acted in bad faith and did not admit wrongdoing.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/united-states-and-california-announce-diesel-engine-manufacturer-cummins-inc-agrees-pay"
+    },
+    {
+     "name": "EPA",
+     "url": "https://epa.gov/enforcement/2024-cummins-inc-vehicle-emission-control-violations-settlement"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/01/10/1224027439/ram-trucks-recall-emissions-cheating-scandal-cummins"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cihino",
+   "area": "biden",
+   "level": "business",
+   "title": "Toyota's Hino Motors pleads guilty to diesel engine emissions fraud, pays over $1.6 billion",
+   "grade": "g1",
+   "date": "2010–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In January 2025 Hino Motors, a Toyota truck-engine subsidiary, pleaded guilty to a multi-year conspiracy to falsify emissions and fuel-economy data for more than 105,000 diesel engines sold in the U.S. from 2010 to 2022. The court imposed a $521.76 million criminal fine, a $1.087 billion forfeiture judgment, five years' probation and a ban on importing its diesel engines; Hino also agreed to a $525 million civil penalty.",
+   "response": "Hino accepted responsibility as part of the global resolution.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/court-sentences-hino-motors-ltd-toyota-subsidiary-and-imposes-over-16b-penalties-emissions"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/01/16/nx-s1-5262576/hino-toyota-trucks-emissions-fraud"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cipilgrims",
+   "area": "biden",
+   "level": "business",
+   "title": "Pilgrim's Pride pleads guilty to broiler-chicken price fixing, pays $107.9 million",
+   "grade": "g1",
+   "date": "2012–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Pilgrim's Pride, majority-owned by Brazil's JBS, pleaded guilty in February 2021 in Denver to conspiring to fix prices and rig bids for broiler chicken, the first company to plead in the industry-wide case; prosecutors said at least $361 million in sales were affected. The court fined it $107.9 million, below guidelines for cooperation. Ten industry executives, including two former Pilgrim's CEOs, had been indicted and pleaded not guilty.",
+   "response": "Pilgrim's accepted the plea; the individual executives denied the charges.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/one-nation-s-largest-chicken-producers-pleads-guilty-price-fixing-and-sentenced-107-million"
+    },
+    {
+     "name": "DTN Progressive Farmer",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2021/02/23/pilgrims-pride-pleads-guilty-part"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cibroilercivil",
+   "area": "biden",
+   "level": "business",
+   "title": "Tyson and Pilgrim's pay to settle broiler price-fixing suits by grocers and buyers",
+   "grade": "g4",
+   "date": "2016–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In civil antitrust litigation in Chicago brought by buyers including Kroger, Walmart and Chick-fil-A, Tyson Foods paid $221.5 million and Pilgrim's Pride $75 million to settle claims they conspired to inflate broiler chicken prices. Tyson was not criminally charged in the federal case after reporting conduct to prosecutors under the leniency program.",
+   "response": "Tyson and Pilgrim's settled without admitting liability in the civil cases.",
+   "sources": [
+    {
+     "name": "DTN Progressive Farmer",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2021/02/23/pilgrims-pride-pleads-guilty-part"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cifb5b",
+   "area": "trump1",
+   "level": "business",
+   "title": "Facebook pays record $5 billion FTC privacy penalty after Cambridge Analytica",
+   "grade": "g4",
+   "date": "2012–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In July 2019 the FTC and Justice Department announced that Facebook would pay $5 billion, the largest penalty ever imposed on any company for violating consumers' privacy, to settle charges it violated a 2012 FTC order by deceiving users about their control over personal data. The 20-year order created an independent board privacy committee and required CEO Mark Zuckerberg to certify compliance personally. The FTC vote was 3–2; Commissioner Rohit Chopra objected that executives faced no penalties and critics called the sum a fraction of annual revenue.",
+   "response": "Facebook settled without admitting the allegations and said it would build new privacy protections.",
+   "sources": [
+    {
+     "name": "FTC",
+     "url": "https://ftc.gov/news-events/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/facebook-agrees-pay-5-billion-and-implement-robust-new-protections-user-information"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://pbs.org/newshour/nation/ftc-fines-facebook-5-billion-for-privacy-violations-adds-oversight"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "cicambridge",
+   "area": "trump1",
+   "level": "business",
+   "title": "Cambridge Analytica harvests data on up to 87 million Facebook users; FTC sues firm, CEO and app developer",
+   "grade": "g2",
+   "date": "2014–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The data firm Cambridge Analytica, which worked for the 2016 Trump campaign, obtained profile data on as many as 87 million Facebook users through a personality-quiz app built by researcher Aleksandr Kogan, without users' permission. Alongside the Facebook settlement in July 2019, the FTC brought deception cases against Cambridge Analytica, former CEO Alexander Nix and Kogan; Nix and Kogan agreed to orders, and the FTC later issued an opinion finding the bankrupt firm had deceived consumers.",
+   "response": "Nix and Kogan settled without admitting wrongdoing; the campaign said it did not use the firm's psychographic data.",
+   "sources": [
+    {
+     "name": "FTC",
+     "url": "https://ftc.gov/news-events/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://pbs.org/newshour/nation/ftc-fines-facebook-5-billion-for-privacy-violations-adds-oversight"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ciequifax",
+   "area": "trump1",
+   "level": "business",
+   "title": "Equifax agrees to pay at least $575 million over 2017 breach exposing 147 million people",
+   "grade": "g4",
+   "date": "2017–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Hackers exploited a vulnerability Equifax had been warned about in March 2017 but failed to patch, stealing names and birth dates of at least 147 million people, 145.5 million Social Security numbers and 209,000 card numbers. In July 2019 Equifax settled with the FTC, CFPB and states for at least $575 million and up to $700 million, including up to $425 million for consumers, a $100 million CFPB penalty and $175 million to states, plus biennial security assessments.",
+   "response": "Equifax settled without admitting the allegations and said it had invested heavily in security since the breach.",
+   "sources": [
+    {
+     "name": "FTC",
+     "url": "https://www.ftc.gov/news-events/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related"
+    },
+    {
+     "name": "CFPB",
+     "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-ftc-states-announce-settlement-with-equifax-over-2017-data-breach"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ciubersullivan",
+   "area": "biden",
+   "level": "business",
+   "title": "Former Uber security chief Joe Sullivan convicted of covering up 2016 data breach",
+   "grade": "g1",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In October 2022 a federal jury in San Francisco convicted Uber's former chief security officer Joseph Sullivan of obstructing an FTC investigation and concealing a felony. Prosecutors said that while the FTC was probing Uber's data security, he hid a 2016 breach exposing data on about 57 million users and arranged a $100,000 payment to the hackers under nondisclosure agreements. It was among the first criminal prosecutions of a corporate security executive over a breach response.",
+   "response": "Sullivan's lawyers said he acted with Uber's legal team's knowledge; security professionals warned the case made executives scapegoats.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Cal.",
+     "url": "https://www.justice.gov/usao-ndca/pr/former-chief-security-officer-uber-convicted-federal-charges-covering-data-breach"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/10/07/uber-joe-sullivan-conviction-cisos"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "ciamazonprime",
+   "area": "trump2",
+   "level": "business",
+   "title": "Amazon pays $2.5 billion to settle FTC charges it tricked customers into Prime",
+   "grade": "g4",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In September 2025, days into a jury trial in Seattle, Amazon agreed to pay a $1 billion civil penalty and $1.5 billion in refunds to about 35 million customers to settle the FTC's 2023 suit alleging it enrolled people in Prime without consent and made cancellation deliberately hard. The order requires a clear option to decline Prime and simpler cancellation.",
+   "response": "Amazon and its executives admitted no wrongdoing and said they had always followed the law.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/amazon-to-pay-2-5-billion-to-settle-ftc-allegations-it-duped-customers-into-enrolling-in-prime"
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2025/09/25/amazon-prime-ftc-settlement"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "ciamazonftc",
+   "area": "biden",
+   "level": "business",
+   "title": "FTC and 17 states sue Amazon for illegally maintaining monopoly power",
+   "grade": "g5",
+   "date": "2023–",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In September 2023 the FTC and 17 states sued Amazon in Seattle, alleging it illegally maintained monopolies in the online superstore market and in marketplace services sold to third-party sellers, through anti-discounting tactics and by tying Prime eligibility to its fulfillment service. The suit sought a permanent injunction rather than an immediate breakup. The case has not been tried.",
+   "response": "Amazon called the suit 'wrong on the facts and the law' and said it would harm consumers through higher prices and slower delivery.",
+   "sources": [
+    {
+     "name": "FTC",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-sues-amazon-illegally-maintaining-monopoly-power?ref=theurbanist.org"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/09/26/1191099421/amazon-ftc-lawsuit-antitrust-monopoly"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cimetaftc",
+   "area": "trump2",
+   "level": "business",
+   "title": "Judge rules Meta is not an illegal monopoly, rejects FTC bid to split off Instagram and WhatsApp",
+   "grade": "g3",
+   "date": "2020–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The FTC sued Facebook in 2020 alleging its purchases of Instagram (2012) and WhatsApp (2014) were meant to neutralize rivals. After trial, Judge James Boasberg ruled on November 18, 2025 that the FTC had not shown Meta currently holds a social-media monopoly, finding the market includes TikTok and YouTube, and declined to order divestiture.",
+   "response": "Meta said the court recognized it faces fierce competition; an FTC spokesperson said the agency was 'deeply disappointed' and questioned the judge's impartiality.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/18/nx-s1-5495626/meta-ftc-instagram-whatsapp-antitrust-ruling"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "ciraytheon",
+   "area": "biden",
+   "level": "business",
+   "title": "Raytheon pays over $950 million for Qatar bribery, export-control violations and Pentagon overbilling",
+   "grade": "g2",
+   "date": "2012–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In October 2024 RTX's Raytheon entered two deferred prosecution agreements: in Brooklyn, for conspiring to violate the FCPA and Arms Export Control Act by bribing a high-level Qatari military official in 2012–2016 (over $252 million criminal penalty, forfeiture and a three-year monitor); and in Massachusetts, on two counts of major fraud for giving the Pentagon false cost data that inflated contracts by over $111 million. With a False Claims Act settlement and $124 million SEC resolution, the total exceeded $950 million.",
+   "response": "RTX said the matters were previously disclosed legacy conduct that occurred largely before 2020.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/raytheon-company-pay-over-950m-connection-defective-pricing-foreign-bribery-and-export"
+    },
+    {
+     "name": "Breaking Defense",
+     "url": "https://breakingdefense.com/2024/10/rtx-to-pay-950-million-to-resolve-federal-charges-of-fraud-bribery/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "ciwalmartopioid",
+   "area": "trump1",
+   "level": "business",
+   "title": "Justice Department sues Walmart over opioid dispensing; settles in 2026 for $50 million",
+   "grade": "g4",
+   "date": "2013–2026",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In December 2020 the Justice Department sued Walmart, alleging its pharmacies filled thousands of invalid opioid prescriptions and the company failed to report suspicious orders as required by the Controlled Substances Act since 2013, missing red flags raised by its own pharmacists. In August 2026 Walmart agreed to pay $50 million and set up a hotline for reporting suspected illegal dispensing; the release states the claims are allegations with no determination of liability.",
+   "response": "Walmart denied the claims, said DOJ was blaming pharmacists for DEA's own failures, and called the settlement amount immaterial.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/walmart-agrees-pay-50-million-illegally-filling-unlawful-opioid-prescriptions"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/8/28/walmart-settles-us-governments-opioid-lawsuit"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "ciwalmart31",
+   "area": "biden",
+   "level": "business",
+   "title": "Walmart agrees to $3.1 billion settlement of state and local opioid suits",
+   "grade": "g4",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In November 2022 Walmart agreed to pay $3.1 billion to resolve thousands of lawsuits by states and local governments over its pharmacies' role in the opioid crisis, alongside similar pharmacy-chain settlements by CVS and Walgreens. The deal was separate from the federal Controlled Substances Act suit, which continued until 2026.",
+   "response": "Walmart did not admit liability and said its pharmacists had refused thousands of suspicious prescriptions.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/8/28/walmart-settles-us-governments-opioid-lawsuit"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cipeanutcorp",
+   "area": "recent",
+   "level": "business",
+   "title": "Peanut Corporation of America owner Stewart Parnell gets 28 years for knowingly shipping salmonella-tainted peanuts",
+   "grade": "g1",
+   "date": "2008–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A 2008–2009 salmonella outbreak traced to PCA's Georgia plant killed nine people and sickened hundreds, prompting one of the largest food recalls in U.S. history. Former owner Stewart Parnell was convicted in 2014 of conspiracy, fraud and introducing adulterated food after evidence he shipped product that tested positive or was never tested; in September 2015 he was sentenced to 28 years, which the Justice Department called the harshest criminal sentence ever in a food-safety case. His brother Michael got 20 years and quality-control manager Mary Wilkerson five.",
+   "response": "Parnell apologized at sentencing; his lawyers said they would appeal.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thesalt/2015/09/21/442335132/peanut-exec-gets-28-years-in-prison-for-deadly-salmonella-outbreak"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/former-peanut-exec-gets-28-years-prison-outbreak-n431241"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cichiquita",
+   "area": "recent",
+   "level": "business",
+   "title": "Chiquita pleads guilty to paying Colombian terrorist group AUC, fined $25 million",
+   "grade": "g1",
+   "date": "1997–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Chiquita Brands International pleaded guilty in 2007 to engaging in transactions with a designated foreign terrorist organization after making more than 100 payments totaling about $1.7 million to the right-wing paramilitary AUC in Colombia's banana regions from 1997 to 2004, continuing after the 2001 terrorist designation and after its lawyers advised stopping. It paid a $25 million criminal fine, adopted a compliance program and served five years' probation. No executives were charged.",
+   "response": "Chiquita said the payments were extortion made to protect its employees' lives.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/news/colombia-chiquita-papers/2024-06-10/chiquita-found-liable-colombia-paramilitary-killings"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/features/2024/06/14/explainer-chiquita-ordered-to-pay-38m-for-financing-violent-paramilitary-forces-in-colombia/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cichiquitaverdict",
+   "area": "biden",
+   "level": "business",
+   "title": "Florida federal jury finds Chiquita liable for paramilitary killings, awards $38.3 million",
+   "grade": "g2",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On June 10, 2024 a federal jury in West Palm Beach found Chiquita liable to the families of eight men killed by the AUC, awarding about $38.3 million. Jurors found Chiquita knowingly provided substantial assistance to the AUC, creating a foreseeable risk of harm, and rejected its duress defense. It was the first verdict against Chiquita among many similar suits consolidated in U.S. court.",
+   "response": "Chiquita said it expected the verdict to be overturned and that the payments were made under extortion.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/06/12/nx-s1-5003706/jury-chiquita-liable-paramilitary-killings-colombia"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/news/colombia-chiquita-papers/2024-06-10/chiquita-found-liable-colombia-paramilitary-killings"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "citransocean",
+   "area": "recent",
+   "level": "business",
+   "title": "Transocean pleads guilty over Deepwater Horizon, pays $1.4 billion",
+   "grade": "g1",
+   "date": "2010–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Transocean, owner and operator of the Deepwater Horizon rig that exploded in April 2010, killing 11 workers and causing the largest U.S. offshore oil spill, agreed in January 2013 to plead guilty to a Clean Water Act violation. It paid a $400 million criminal penalty with five years' probation, the maximum, and a then-record $1 billion civil Clean Water Act penalty. The plea was entered in February 2013.",
+   "response": "Transocean accepted the plea; it maintained BP bore primary responsibility for well design decisions.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/transocean-agrees-plead-guilty-environmental-crime-and-enter-civil-settlement-resolve-us"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/transocean-pleads-guilty-sentenced-pay-400-millionin-criminal-penalties-criminal"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/01/03/168551216/transocean-to-pay-1-4-billion-in-gulf-oil-spill-settlement"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cimetawithin",
+   "area": "biden",
+   "level": "business",
+   "title": "FTC loses bid to block Meta's purchase of VR fitness firm Within",
+   "grade": "g3",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "The FTC sued in 2022 to block Meta's acquisition of Within Unlimited, maker of the Supernatural VR fitness app, testing a theory that a dominant firm buying a potential entrant harms future competition. A federal judge denied a preliminary injunction in early 2023, the deal closed, and the FTC dropped the case.",
+   "response": "Meta said the ruling confirmed the deal was pro-competitive.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/ftc-faces-long-and-winding-road-ahead-in-amazon-antitrust-lawsuit"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -37356,6 +39184,622 @@
    "to": "s3jimblack",
    "type": "timing_or_shared_actors",
    "why": "Phipps and Black were the two top North Carolina Democrats convicted federally in the 2000s."
+  },
+  {
+   "id": "L1270",
+   "from": "musec2018",
+   "to": "musectwitter",
+   "type": "timing_or_shared_actors",
+   "why": "Both SEC cases concern Musk's market-moving disclosures about companies he was buying or taking private."
+  },
+  {
+   "id": "L1271",
+   "from": "musectwitter",
+   "to": "sun",
+   "type": "timing_or_shared_actors",
+   "why": "The SEC kept pursuing Musk under Trump while dropping its case against Trump business partner Justin Sun, a contrast in enforcement."
+  },
+  {
+   "id": "L1272",
+   "from": "mutornetta",
+   "to": "mutesla878",
+   "type": "documented_sequence",
+   "why": "After the Chancery ruling voided his pay, Tesla reincorporated in Texas and approved an even larger package."
+  },
+  {
+   "id": "L1273",
+   "from": "muamericapac",
+   "to": "mumillion",
+   "type": "documented_sequence",
+   "why": "America PAC, funded by Musk, ran the $1 million petition giveaway."
+  },
+  {
+   "id": "L1274",
+   "from": "muamericapac",
+   "to": "murbgpac",
+   "type": "timing_or_shared_actors",
+   "why": "Both were Musk-funded 2024 super PAC efforts for Trump."
+  },
+  {
+   "id": "L1275",
+   "from": "muamericapac",
+   "to": "fsuperpac24",
+   "type": "timing_or_shared_actors",
+   "why": "America PAC was among the largest super PACs of 2024."
+  },
+  {
+   "id": "L1276",
+   "from": "muamericapac",
+   "to": "fmagainc",
+   "type": "timing_or_shared_actors",
+   "why": "America PAC and MAGA Inc. were the two main pro-Trump super PACs of 2024."
+  },
+  {
+   "id": "L1277",
+   "from": "muamericapac",
+   "to": "mudogeeo",
+   "type": "alleged_causation",
+   "why": "Critics argue Musk's $290 million in support preceded his appointment to run DOGE; no quid pro quo has been found."
+  },
+  {
+   "id": "L1278",
+   "from": "muamericapac",
+   "to": "muwisconsin",
+   "type": "documented_sequence",
+   "why": "After the 2024 cycle Musk used the same America PAC tactics, including $1 million checks, in Wisconsin."
+  },
+  {
+   "id": "L1279",
+   "from": "mudogeeo",
+   "to": "musge",
+   "type": "documented_sequence",
+   "why": "The DOGE order set up the structure in which Musk served as a special government employee."
+  },
+  {
+   "id": "L1280",
+   "from": "mudogeeo",
+   "to": "usaid",
+   "type": "documented_sequence",
+   "why": "DOGE teams led the dismantling of USAID."
+  },
+  {
+   "id": "L1281",
+   "from": "musge",
+   "to": "muchuang",
+   "type": "documented_sequence",
+   "why": "Musk's unconfirmed role was the basis of the Appointments Clause ruling."
+  },
+  {
+   "id": "L1282",
+   "from": "musge",
+   "to": "pcanning",
+   "type": "timing_or_shared_actors",
+   "why": "Like Noel Canning, the DOGE cases test constitutional limits on how officials gain authority without Senate confirmation."
+  },
+  {
+   "id": "L1283",
+   "from": "muchuang",
+   "to": "usaid",
+   "type": "documented_sequence",
+   "why": "Chuang's ruling addressed DOGE's role in closing USAID."
+  },
+  {
+   "id": "L1284",
+   "from": "muchuang",
+   "to": "mufourth",
+   "type": "documented_sequence",
+   "why": "The Fourth Circuit stayed Chuang's injunction."
+  },
+  {
+   "id": "L1285",
+   "from": "muchuang",
+   "to": "kapprops",
+   "type": "documented_sequence",
+   "why": "Chuang held that closing an agency Congress created likely usurped Congress's spending and legislative powers."
+  },
+  {
+   "id": "L1286",
+   "from": "muhollander",
+   "to": "muscotusssa",
+   "type": "documented_sequence",
+   "why": "The Supreme Court stayed Hollander's Social Security data order."
+  },
+  {
+   "id": "L1287",
+   "from": "muhollander",
+   "to": "nsocsec",
+   "type": "timing_or_shared_actors",
+   "why": "The data at issue are records built under the Social Security Act of 1935."
+  },
+  {
+   "id": "L1288",
+   "from": "mu150",
+   "to": "muhollander",
+   "type": "timing_or_shared_actors",
+   "why": "DOGE's claims of massive Social Security fraud were the stated reason for demanding SSA data the court found unjustified."
+  },
+  {
+   "id": "L1289",
+   "from": "mufoia",
+   "to": "muscotusfoia",
+   "type": "documented_sequence",
+   "why": "The Supreme Court narrowed discovery in CREW's FOIA case against DOGE."
+  },
+  {
+   "id": "L1290",
+   "from": "mureceipts",
+   "to": "mugao",
+   "type": "documented_sequence",
+   "why": "GAO's audit confirmed the overstatements reporters first found on the DOGE website."
+  },
+  {
+   "id": "L1291",
+   "from": "mureceipts",
+   "to": "musavings",
+   "type": "timing_or_shared_actors",
+   "why": "Both document the gap between DOGE's savings claims and verifiable figures."
+  },
+  {
+   "id": "L1292",
+   "from": "musavings",
+   "to": "impound",
+   "type": "timing_or_shared_actors",
+   "why": "DOGE cancellations of appropriated grants and contracts overlap with the administration's withholding of money Congress approved."
+  },
+  {
+   "id": "L1293",
+   "from": "mucontracts38b",
+   "to": "musge",
+   "type": "alleged_causation",
+   "why": "Critics argue Musk's SGE role let a major federal contractor direct cuts at agencies that pay his companies."
+  },
+  {
+   "id": "L1294",
+   "from": "mucontracts38b",
+   "to": "mufeud",
+   "type": "documented_sequence",
+   "why": "Trump's threat to cancel Musk's contracts rested on the federal money documented in the Post analysis."
+  },
+  {
+   "id": "L1295",
+   "from": "muliability",
+   "to": "munlrb",
+   "type": "timing_or_shared_actors",
+   "why": "The NLRB data episode is one of the regulator conflicts the Senate report cites."
+  },
+  {
+   "id": "L1296",
+   "from": "muliability",
+   "to": "igs",
+   "type": "timing_or_shared_actors",
+   "why": "The firing of inspectors general removed internal watchdogs at agencies with open matters involving Musk's companies."
+  },
+  {
+   "id": "L1297",
+   "from": "muliability",
+   "to": "muwarren130",
+   "type": "timing_or_shared_actors",
+   "why": "Both Democratic reports catalog alleged Musk conflicts during his DOGE tenure."
+  },
+  {
+   "id": "L1298",
+   "from": "muliability",
+   "to": "rifs",
+   "type": "timing_or_shared_actors",
+   "why": "DOGE-driven staff cuts at regulators are part of the broader federal layoff record."
+  },
+  {
+   "id": "L1299",
+   "from": "mudepart",
+   "to": "mubbb",
+   "type": "documented_sequence",
+   "why": "Musk's criticism of the budget bill came as he left government and preceded the feud."
+  },
+  {
+   "id": "L1300",
+   "from": "mubbb",
+   "to": "mufeud",
+   "type": "documented_sequence",
+   "why": "Musk's attack on the bill escalated into the June 5 public feud."
+  },
+  {
+   "id": "L1301",
+   "from": "mufeud",
+   "to": "muepstein",
+   "type": "documented_sequence",
+   "why": "The Epstein post came during the same June 5 exchange."
+  },
+  {
+   "id": "L1302",
+   "from": "muepstein",
+   "to": "epsteinT",
+   "type": "timing_or_shared_actors",
+   "why": "Musk's claim fed the political dispute over Trump's ties to Epstein."
+  },
+  {
+   "id": "L1303",
+   "from": "muepstein",
+   "to": "epsteinDOJ",
+   "type": "timing_or_shared_actors",
+   "why": "Musk's post intensified pressure on DOJ's handling of the Epstein files."
+  },
+  {
+   "id": "L1304",
+   "from": "mubbb",
+   "to": "muamparty",
+   "type": "documented_sequence",
+   "why": "Musk announced the America Party the day after the bill became law."
+  },
+  {
+   "id": "L1305",
+   "from": "mudepart",
+   "to": "mudisband",
+   "type": "documented_sequence",
+   "why": "DOGE dissolved as a central body within six months of Musk's exit."
+  },
+  {
+   "id": "L1306",
+   "from": "mudogeeo",
+   "to": "mudisband",
+   "type": "documented_sequence",
+   "why": "DOGE ended before the July 2026 expiration set in the founding order."
+  },
+  {
+   "id": "L1307",
+   "from": "musge",
+   "to": "wigact",
+   "type": "timing_or_shared_actors",
+   "why": "With inspectors general removed and Musk's disclosures not public, oversight of DOGE fell largely to courts and FOIA."
+  },
+  {
+   "id": "L1308",
+   "from": "s4lottery",
+   "to": "s4antilottery",
+   "type": "documented_sequence",
+   "why": "The Louisiana Lottery's national mail business and political influence prompted Harrison to request, and Congress to pass, the 1890 Anti-Lottery Act."
+  },
+  {
+   "id": "L1309",
+   "from": "s4warmoth",
+   "to": "swlong",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Louisiana governors impeached by the state House whose Senate trials never reached a verdict."
+  },
+  {
+   "id": "L1310",
+   "from": "s4ferguson",
+   "to": "swpaxton",
+   "type": "documented_sequence",
+   "why": "Ferguson's 1917 removal was the precedent Texas lawmakers and reporters cited when the House impeached Paxton in 2023."
+  },
+  {
+   "id": "L1311",
+   "from": "s4walton",
+   "to": "s4hall",
+   "type": "timing_or_shared_actors",
+   "why": "Two Oklahoma Democratic governors removed or convicted for abuse of office, fifty years apart."
+  },
+  {
+   "id": "L1312",
+   "from": "s4hall",
+   "to": "chobbsact",
+   "type": "documented_sequence",
+   "why": "Hall was convicted under the Hobbs Act's extortion 'under color of official right' provision."
+  },
+  {
+   "id": "L1313",
+   "from": "s4hall",
+   "to": "swokscam",
+   "type": "timing_or_shared_actors",
+   "why": "Oklahoma's federal corruption prosecutions of the 1970s preceded the FBI's county-commissioner (OKSCAM) probe."
+  },
+  {
+   "id": "L1314",
+   "from": "s4brilab",
+   "to": "wabscam",
+   "type": "timing_or_shared_actors",
+   "why": "Brilab and Abscam were parallel FBI undercover bribery stings of 1979–1980 under the Carter Justice Department."
+  },
+  {
+   "id": "L1315",
+   "from": "s4brilab",
+   "to": "swsharpstown",
+   "type": "timing_or_shared_actors",
+   "why": "A second Texas House Speaker faced federal charges within a decade of the Sharpstown conviction of Speaker Mutscher."
+  },
+  {
+   "id": "L1316",
+   "from": "s4tucker",
+   "to": "pwhitewater",
+   "type": "documented_sequence",
+   "why": "Tucker's conviction came from Independent Counsel Starr's expanded Whitewater investigation, tried with the McDougals."
+  },
+  {
+   "id": "L1317",
+   "from": "s4langford",
+   "to": "csiegelman",
+   "type": "timing_or_shared_actors",
+   "why": "Overlapping Alabama federal corruption prosecutions of Democratic officials in the 2000s."
+  },
+  {
+   "id": "L1318",
+   "from": "s4langford",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "Langford's and similar local bribery convictions rest on federal bribery statutes the Supreme Court later narrowed for gratuities in Snyder."
+  },
+  {
+   "id": "L1319",
+   "from": "s4donhill",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "Hill was convicted under 18 U.S.C. 666 (bribery concerning programs receiving federal funds), the statute Snyder later limited to bribes, not gratuities."
+  },
+  {
+   "id": "L1320",
+   "from": "s4broussard",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "Broussard pleaded to theft and bribery concerning programs receiving federal funds, the section 666 framework later narrowed in Snyder."
+  },
+  {
+   "id": "L1321",
+   "from": "s4broussard",
+   "to": "swnagin",
+   "type": "timing_or_shared_actors",
+   "why": "Two New Orleans-area chief executives in office during Katrina were later convicted of federal bribery."
+  },
+  {
+   "id": "L1322",
+   "from": "s4noah",
+   "to": "swnagin",
+   "type": "timing_or_shared_actors",
+   "why": "NOAH was a Nagin-era city housing program; its director's federal case preceded Nagin's own conviction."
+  },
+  {
+   "id": "L1323",
+   "from": "s4walker",
+   "to": "swmswelfare",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involve Mississippi agency heads diverting federal grant money (coastal grants, then TANF) and were exposed by the state auditor working with federal prosecutors."
+  },
+  {
+   "id": "L1324",
+   "from": "s4walker",
+   "to": "swnancynew",
+   "type": "timing_or_shared_actors",
+   "why": "A pattern of federal funds routed through Mississippi agencies to insiders' property and nonprofits."
+  },
+  {
+   "id": "L1325",
+   "from": "s4robinson",
+   "to": "cskilling",
+   "type": "timing_or_shared_actors",
+   "why": "Robinson and his bribers were convicted of honest-services wire fraud of the bribe-and-kickback kind that Skilling left standing."
+  },
+  {
+   "id": "L1326",
+   "from": "s4robinson",
+   "to": "chubbard",
+   "type": "timing_or_shared_actors",
+   "why": "Concurrent Alabama legislative corruption cases, one state (Hubbard) and one federal (Robinson)."
+  },
+  {
+   "id": "L1327",
+   "from": "s4hutchinson",
+   "to": "swjonwoods",
+   "type": "timing_or_shared_actors",
+   "why": "Two Arkansas Republican state senators sentenced in overlapping federal probes of payments to legislators."
+  },
+  {
+   "id": "L1328",
+   "from": "s4hutchinson",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "Hutchinson's Missouri plea was to federal program bribery under section 666, the statute Snyder later narrowed."
+  },
+  {
+   "id": "L1329",
+   "from": "s4lumumba",
+   "to": "cmcdonnellv",
+   "type": "documented_sequence",
+   "why": "Lumumba's defense argued he took no 'official act', the standard McDonnell v. United States set for federal bribery."
+  },
+  {
+   "id": "L1330",
+   "from": "s4lumumba",
+   "to": "csnyder",
+   "type": "timing_or_shared_actors",
+   "why": "The Jackson case was charged after Snyder narrowed section 666, and prosecutors framed it as quid pro quo bribery."
+  },
+  {
+   "id": "L1331",
+   "from": "s4lumumba",
+   "to": "swmswelfare",
+   "type": "timing_or_shared_actors",
+   "why": "Successive federal corruption cases in Jackson, Mississippi, the seat of the TANF scandal."
+  },
+  {
+   "id": "L1332",
+   "from": "civwdiesel",
+   "to": "cifcadiesel",
+   "type": "documented_sequence",
+   "why": "The Volkswagen case pushed EPA to screen diesel software for defeat devices, which exposed FCA's EcoDiesel cheating in 2017."
+  },
+  {
+   "id": "L1333",
+   "from": "cifcadiesel",
+   "to": "cicummins",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involve diesel engines in Ram trucks sold by Chrysler/Stellantis and the same EPA defeat-device enforcement push."
+  },
+  {
+   "id": "L1334",
+   "from": "civwdiesel",
+   "to": "cihino",
+   "type": "documented_sequence",
+   "why": "Hino's plea is part of the post-Volkswagen wave of criminal emissions-fraud cases against engine makers."
+  },
+  {
+   "id": "L1335",
+   "from": "citoyota",
+   "to": "cihino",
+   "type": "timing_or_shared_actors",
+   "why": "Hino is a Toyota subsidiary; Toyota previously paid a $1.2 billion criminal penalty in the unintended-acceleration case."
+  },
+  {
+   "id": "L1336",
+   "from": "gsherman",
+   "to": "cipilgrims",
+   "type": "documented_sequence",
+   "why": "The chicken price-fixing charge was brought under Section 1 of the Sherman Act."
+  },
+  {
+   "id": "L1337",
+   "from": "cipilgrims",
+   "to": "cibroilercivil",
+   "type": "timing_or_shared_actors",
+   "why": "The criminal plea and the civil buyer suits concern the same alleged broiler price-fixing conspiracy."
+  },
+  {
+   "id": "L1338",
+   "from": "cicambridge",
+   "to": "cifb5b",
+   "type": "documented_sequence",
+   "why": "The FTC opened the Facebook investigation that produced the $5 billion penalty after the Cambridge Analytica revelations."
+  },
+  {
+   "id": "L1339",
+   "from": "cifb5b",
+   "to": "ztechlobby",
+   "type": "timing_or_shared_actors",
+   "why": "Meta's record lobbying spending followed its run of federal privacy and antitrust cases."
+  },
+  {
+   "id": "L1340",
+   "from": "kprivacy",
+   "to": "ciequifax",
+   "type": "timing_or_shared_actors",
+   "why": "The 1974 Privacy Act covers only federal agencies, leaving private data brokers like Equifax to FTC enforcement and case-by-case settlements."
+  },
+  {
+   "id": "L1341",
+   "from": "ciequifax",
+   "to": "ciubersullivan",
+   "type": "timing_or_shared_actors",
+   "why": "Both 2016–2017 breach cases fed the push to hold companies and executives liable for hiding or mishandling breaches."
+  },
+  {
+   "id": "L1342",
+   "from": "ciamazonprime",
+   "to": "cifb5b",
+   "type": "timing_or_shared_actors",
+   "why": "Both are record FTC consumer-protection penalties resolved by settlements without admissions."
+  },
+  {
+   "id": "L1343",
+   "from": "zmsantitrust",
+   "to": "ciamazonftc",
+   "type": "documented_sequence",
+   "why": "The FTC's Amazon case relies on the Microsoft monopoly-maintenance precedent under Sherman Act Section 2."
+  },
+  {
+   "id": "L1344",
+   "from": "zgoogsearch",
+   "to": "cimetaftc",
+   "type": "timing_or_shared_actors",
+   "why": "The government won its Google search monopoly case but lost against Meta, showing the limits of the Big Tech antitrust push."
+  },
+  {
+   "id": "L1345",
+   "from": "zmsantitrust",
+   "to": "cimetaftc",
+   "type": "documented_sequence",
+   "why": "Both sides argued the Microsoft monopoly-maintenance standard in the Meta trial."
+  },
+  {
+   "id": "L1346",
+   "from": "ciamazonftc",
+   "to": "ciamazonprime",
+   "type": "timing_or_shared_actors",
+   "why": "The FTC brought both cases against Amazon in 2023; the Prime deceptive-enrollment case settled first."
+  },
+  {
+   "id": "L1347",
+   "from": "ciraytheon",
+   "to": "fofcpapause",
+   "type": "timing_or_shared_actors",
+   "why": "Raytheon's FCPA resolution came months before the 2025 order pausing FCPA enforcement."
+  },
+  {
+   "id": "L1348",
+   "from": "cfatleonard",
+   "to": "ciraytheon",
+   "type": "timing_or_shared_actors",
+   "why": "Both are major cases of defense-procurement corruption and overbilling at the Pentagon."
+  },
+  {
+   "id": "L1349",
+   "from": "cpurdue",
+   "to": "ciwalmartopioid",
+   "type": "documented_sequence",
+   "why": "After suing manufacturers and distributors, opioid enforcement moved down the chain to pharmacies like Walmart."
+  },
+  {
+   "id": "L1350",
+   "from": "cfdistrib",
+   "to": "ciwalmart31",
+   "type": "documented_sequence",
+   "why": "The $26 billion distributor deal was the template for the 2022 pharmacy-chain settlements."
+  },
+  {
+   "id": "L1351",
+   "from": "ciwalmart31",
+   "to": "ciwalmartopioid",
+   "type": "timing_or_shared_actors",
+   "why": "The state and local settlement left the federal Controlled Substances Act suit pending until 2026."
+  },
+  {
+   "id": "L1352",
+   "from": "zbpplea",
+   "to": "citransocean",
+   "type": "timing_or_shared_actors",
+   "why": "BP's record plea and Transocean's plea resolved federal criminal liability for the same Deepwater Horizon disaster."
+  },
+  {
+   "id": "L1353",
+   "from": "civaldez",
+   "to": "citransocean",
+   "type": "timing_or_shared_actors",
+   "why": "Both are landmark oil-spill prosecutions under the Clean Water Act, two decades apart."
+  },
+  {
+   "id": "L1354",
+   "from": "cichiquita",
+   "to": "cichiquitaverdict",
+   "type": "documented_sequence",
+   "why": "The 2007 plea admitted the AUC payments that victims' families later used to win the 2024 civil verdict."
+  },
+  {
+   "id": "L1355",
+   "from": "gpurefood",
+   "to": "cipeanutcorp",
+   "type": "documented_sequence",
+   "why": "Parnell was convicted of introducing adulterated food under the federal food-safety law descended from the 1906 Pure Food and Drug Act."
+  },
+  {
+   "id": "L1356",
+   "from": "cimetawithin",
+   "to": "cimetaftc",
+   "type": "timing_or_shared_actors",
+   "why": "Both FTC challenges to Meta acquisitions ended in court losses for the agency."
+  },
+  {
+   "id": "L1357",
+   "from": "cifb5b",
+   "to": "cimetaftc",
+   "type": "timing_or_shared_actors",
+   "why": "The FTC pursued both the privacy order and the monopoly case against the same company."
   }
  ],
  "threads": [
