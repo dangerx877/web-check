@@ -537,8 +537,8 @@
    "year": 2026,
    "president": "Donald Trump",
    "party": "None",
-   "finding": "Amazon MGM bought rights to a documentary about the first lady for a reported $40 million, a price far above typical documentary deals, with a reported share going to Melania Trump as executive producer, and spent about $35 million more on marketing. 'Melania' opened Jan. 30, 2026, earning about $7 million domestically, the best documentary opening in about a decade but short of its estimated $40–45 million break-even. Amazon founder Jeff Bezos had dined with the Trumps and Amazon gave $1 million to the inauguration.",
-   "response": "Amazon said it licensed the film because it expected customers to love it. None found from the first lady's office on her compensation.",
+   "finding": "Amazon MGM bought rights to a documentary about the first lady for a reported $40 million, a price far above typical documentary deals and spent about $35 million more on marketing. 'Melania' opened Jan. 30, 2026, earning about $7 million domestically, the best documentary opening in about a decade but short of its estimated $40–45 million break-even. Amazon had given $1 million to the inauguration and the deal came as Amazon faced FTC antitrust litigation.",
+   "response": "None found.",
    "sources": [
     {
      "name": "People via AOL",
@@ -565,7 +565,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "Trump Media & Technology Group, owner of Truth Social, in which Trump's stake is held in a trust, reported a 2025 consolidated net loss of $712.3 million, mostly unrealized losses on digital assets, against revenue of a few million dollars. It ended the year with about $2.5 billion in financial assets after capital raises. Losses continued in 2026: $405.9 million in Q1 and $238.1 million in Q2.",
-   "response": "The company said its balance sheet was strong and it would adopt a more disciplined crypto treasury framework.",
+   "response": "The company said it would move to a more disciplined framework for managing its digital-asset treasury.",
    "sources": [
     {
      "name": "Trump Media release via Finviz",
@@ -592,7 +592,7 @@
    "president": "Donald Trump",
    "party": "None",
    "finding": "In mid-2025 TMTG raised nearly $2.4 billion in a private placement to build a bitcoin treasury, holding about 9,477 bitcoin by June 2026. The president, whose family-linked stake is the company's largest, was simultaneously promoting a strategic bitcoin reserve and pro-crypto regulation, tying the value of his holding to his own policy decisions.",
-   "response": "Trump Media said the strategy protects the company against discrimination by financial institutions.",
+   "response": "None found.",
    "sources": [
     {
      "name": "Fortune (Aug 2025)",
@@ -628,5 +628,252 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "tnthielvance",
+   "to": "tnthielmasters",
+   "type": "t",
+   "why": "Thiel funded both 2022 Senate protégés through super PACs in the same cycle."
+  },
+  {
+   "from": "tnthielvance",
+   "to": "tnpalantirice",
+   "type": "t",
+   "why": "Thiel, Vance's chief patron, co-founded Palantir, which won expanded ICE work once Vance became vice president."
+  },
+  {
+   "from": "tnpalantirice",
+   "to": "zobbbadet",
+   "type": "t",
+   "why": "ICE's 2025 budget expansion enlarged the deportation apparatus that Palantir's ImmigrationOS serves."
+  },
+  {
+   "from": "tnpalantirice",
+   "to": "tnpalantirarmy",
+   "type": "t",
+   "why": "Both contracts reflect Palantir's rapid growth in federal awards in 2025."
+  },
+  {
+   "from": "tnpalantirarmy",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Palantir, a major federal contractor, gave $10 million toward Trump's ballroom."
+  },
+  {
+   "from": "tna16zendorse",
+   "to": "zfairshake",
+   "type": "t",
+   "why": "a16z was a lead funder of the Fairshake crypto PAC network in the same 2024 cycle in which its founders backed Trump."
+  },
+  {
+   "from": "tna16zendorse",
+   "to": "tnleadingfuture",
+   "type": "s",
+   "why": "After backing Trump on crypto and AI, a16z built an AI super PAC on the Fairshake model."
+  },
+  {
+   "from": "tnleadingfuture",
+   "to": "zfairshake",
+   "type": "s",
+   "why": "Leading the Future copied Fairshake's structure and strategist."
+  },
+  {
+   "from": "tnleadingfuture",
+   "to": "tnlfbores",
+   "type": "s",
+   "why": "Bores was the network's first announced target."
+  },
+  {
+   "from": "tnleadingfuture",
+   "to": "tnaieo",
+   "type": "t",
+   "why": "The PAC and the order share the goal of stopping state AI regulation."
+  },
+  {
+   "from": "tnsacksczar",
+   "to": "tnaieo",
+   "type": "s",
+   "why": "Sacks announced and championed the preemption order."
+  },
+  {
+   "from": "tnaimoratorium",
+   "to": "tnaieo",
+   "type": "s",
+   "why": "After the Senate struck the legislative moratorium 99–1, the White House sought the same result by executive order."
+  },
+  {
+   "from": "tnsacksczar",
+   "to": "wlf",
+   "type": "t",
+   "why": "Sacks shaped crypto policy while the president's family profited from World Liberty Financial."
+  },
+  {
+   "from": "tnsacksczar",
+   "to": "chips",
+   "type": "t",
+   "why": "As AI czar Sacks championed the AI-chip export deals with the UAE."
+  },
+  {
+   "from": "tnpafaca",
+   "to": "tntiktoknonenf",
+   "type": "s",
+   "why": "The administration declined to enforce the law the Supreme Court had just upheld."
+  },
+  {
+   "from": "tntiktoknonenf",
+   "to": "tntiktokjv",
+   "type": "s",
+   "why": "Repeated enforcement pauses kept TikTok running until the joint-venture deal closed."
+  },
+  {
+   "from": "tntiktokjv",
+   "to": "mgx",
+   "type": "t",
+   "why": "MGX, the Tahnoon-chaired fund that put $2 billion into Binance in World Liberty's USD1, took a 15% TikTok stake."
+  },
+  {
+   "from": "tntiktokjv",
+   "to": "tahnoon",
+   "type": "t",
+   "why": "Sheikh Tahnoon's MGX became a TikTok U.S. owner with Trump's approval."
+  },
+  {
+   "from": "tntiktokjv",
+   "to": "tnellisonmedia",
+   "type": "s",
+   "why": "Oracle's stake and security role in TikTok became part of the Ellison media holdings."
+  },
+  {
+   "from": "paramount",
+   "to": "tnellisonmedia",
+   "type": "s",
+   "why": "FCC approval of Skydance–Paramount gave the Ellisons CBS."
+  },
+  {
+   "from": "tnellisonmedia",
+   "to": "tnwbd",
+   "type": "s",
+   "why": "Paramount Skydance used Ellison financing to take over Warner Bros. Discovery."
+  },
+  {
+   "from": "tnrice",
+   "to": "tnwbd",
+   "type": "t",
+   "why": "Trump's pressure on Netflix came days before Netflix withdrew its Warner Bros. bid."
+  },
+  {
+   "from": "paramount",
+   "to": "tncolbert",
+   "type": "t",
+   "why": "Colbert was cancelled days after mocking the Paramount settlement while the merger awaited FCC approval."
+  },
+  {
+   "from": "tncolbert",
+   "to": "kimmel",
+   "type": "t",
+   "why": "Both late-night hosts critical of Trump were taken off or slated off air amid regulatory pressure on their networks."
+  },
+  {
+   "from": "tnabcsettle",
+   "to": "settle",
+   "type": "s",
+   "why": "ABC's payment was the first of the media and platform settlements."
+  },
+  {
+   "from": "tnmetasettle",
+   "to": "settle",
+   "type": "s",
+   "why": "Meta's $25 million is part of the roughly $90 million settlement total."
+  },
+  {
+   "from": "tnxsettle",
+   "to": "settle",
+   "type": "s",
+   "why": "X's payment is part of the settlement total."
+  },
+  {
+   "from": "tnytsettle",
+   "to": "settle",
+   "type": "s",
+   "why": "YouTube's payment is part of the settlement total."
+  },
+  {
+   "from": "tnabcsettle",
+   "to": "library",
+   "type": "m",
+   "why": "ABC's $15 million went to the presidential library foundation."
+  },
+  {
+   "from": "tnmetasettle",
+   "to": "library",
+   "type": "m",
+   "why": "$22 million of Meta's payment went to the library foundation."
+  },
+  {
+   "from": "tnytsettle",
+   "to": "ballroom",
+   "type": "m",
+   "why": "$22 million of YouTube's payment was earmarked by filing for the White House ballroom."
+  },
+  {
+   "from": "tnytsettle",
+   "to": "zgoogremedy",
+   "type": "t",
+   "why": "Google settled while awaiting federal antitrust remedies."
+  },
+  {
+   "from": "tnmetasettle",
+   "to": "zinaugtech",
+   "type": "t",
+   "why": "Meta gave $1 million to the inauguration weeks before settling."
+  },
+  {
+   "from": "tnmelania",
+   "to": "zinaugtech",
+   "type": "t",
+   "why": "Amazon gave $1 million to the inauguration before its $40 million film purchase."
+  },
+  {
+   "from": "tnmetasettle",
+   "to": "tnytsettle",
+   "type": "t",
+   "why": "Both platforms settled near-identical 2021 suspension suits that had been widely viewed as weak."
+  },
+  {
+   "from": "tntmtg2025",
+   "to": "tctmtginsider",
+   "type": "t",
+   "why": "The SPAC merger that took Trump Media public was the subject of the insider-trading convictions."
+  },
+  {
+   "from": "tntmtgbtc",
+   "to": "tntmtg2025",
+   "type": "s",
+   "why": "Falling crypto prices on the bitcoin treasury drove most of the 2025 loss."
+  },
+  {
+   "from": "tntmtgbtc",
+   "to": "earnings",
+   "type": "t",
+   "why": "Trump Media's crypto treasury is one of several family crypto exposures."
+  },
+  {
+   "from": "tntmtgbtc",
+   "to": "memecoin",
+   "type": "t",
+   "why": "Both tie the president's personal finances to crypto markets his policies affect."
+  },
+  {
+   "from": "tntmtg2025",
+   "to": "tntmtgtae",
+   "type": "s",
+   "why": "After mounting losses the company sought a new business through the fusion merger."
+  },
+  {
+   "from": "tnthielvance",
+   "to": "tna16zendorse",
+   "type": "t",
+   "why": "Both show Silicon Valley investors financing the 2024 Trump–Vance ticket's rise."
+  }
+ ]
 }
