@@ -785,6 +785,236 @@
      "url": "https://webarchive.library.unt.edu/eot2008/20090102235059/http://senate.gov/artandhistory/history/minute/Senator_Condemned_for_Excessive_Campaign_Expenditures.htm"
     }
    ]
+  },
+  {
+   "id": "sewheeler",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Sen. Burton K. Wheeler (D-MT) indicted after leading Daugherty probe; cleared",
+   "grade": "g3",
+   "date": "1924–1925",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "Democratic",
+   "finding": "In April 1924, while Wheeler was leading the Senate investigation of Attorney General Harry Daugherty, a Montana federal grand jury indicted him for taking a fee to influence oil and gas permits; a Washington grand jury added a conspiracy indictment. A Senate committee cleared him, a Montana jury acquitted him in 1925, and the remaining indictment was later dropped.",
+   "response": "Wheeler and his defenders said Justice Department agents fabricated the case in retaliation for his investigation.",
+   "sources": [
+    {
+     "name": "Senate.gov: One hundred years since Teapot Dome",
+     "url": "https://www.senate.gov/artandhistory/senate-stories/one-hundred-years-since-teapot-dome.htm"
+    },
+    {
+     "name": "Time: Indicted senators",
+     "url": "https://time.com/3767693/indicted-senators/"
+    }
+   ]
+  },
+  {
+   "id": "sefsmith",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Senate refuses to seat Frank L. Smith (R-IL) over utility magnate's campaign money",
+   "grade": "g2",
+   "date": "1926–1928",
+   "year": 1928,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "Smith, as chairman of the Illinois Commerce Commission, took about $125,000 for his 1926 Senate primary from utility magnate Samuel Insull, whose companies he regulated. On January 19, 1928, the Senate voted 61–23 that he was not entitled to the seat, and he resigned his claim on February 9, 1928.",
+   "response": "Smith said the contributions were legal under Illinois law and that the Senate could not judge a state's choice.",
+   "sources": [
+    {
+     "name": "Senate.gov: Frank Smith case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/110Frank_Smith.htm"
+    },
+    {
+     "name": "NBC Chicago: The (other) man who tried to buy a Senate seat",
+     "url": "https://www.nbcchicago.com/blogs/ward-room/The-Man-Who-Tried-To-Buy-A-Senate-Seat-123097393.html"
+    }
+   ]
+  },
+  {
+   "id": "sevare",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Senate refuses to seat William Vare (R-PA) over campaign spending and fraud",
+   "grade": "g2",
+   "date": "1926–1929",
+   "year": 1929,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "Philadelphia boss William Vare's 1926 primary and general election were marked by heavy spending and vote-fraud allegations investigated by a Senate committee. On December 6, 1929, the Senate voted 58–22 to deny him the seat, and neither he nor his opponent William Wilson was seated.",
+   "response": "Vare denied fraud and argued Pennsylvania voters had elected him.",
+   "sources": [
+    {
+     "name": "Senate.gov: Wilson v. Vare case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/109Wilson_Vare.htm"
+    },
+    {
+     "name": "Senate.gov: Contested Senate elections",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections"
+    }
+   ]
+  },
+  {
+   "id": "selanger",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Sen. William Langer (R-ND) survives 'moral turpitude' expulsion case",
+   "grade": "g3",
+   "date": "1941–1942",
+   "year": 1942,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Langer, a former North Dakota governor convicted (and later cleared) in a 1934 federal case over soliciting political contributions from relief workers, was challenged on charges of corruption and moral turpitude. The committee majority recommended he not be seated, but on March 27, 1942, the Senate voted 52–30 against that, and later paid his defense costs.",
+   "response": "Langer said the charges rehashed old political fights in North Dakota.",
+   "sources": [
+    {
+     "name": "Senate.gov: William Langer expulsion case",
+     "url": "https://www.senate.gov/about/powers-procedures/expulsion/123WilliamLanger_expulsion.htm"
+    },
+    {
+     "name": "Senate Historical Office: Wild Bill",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Wild_Bill.htm"
+    }
+   ]
+  },
+  {
+   "id": "sebilbo",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Sen. Theodore Bilbo (D-MS) barred from taking his seat over war-contractor gifts and voter intimidation",
+   "grade": "g2",
+   "date": "1946–1947",
+   "year": 1947,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "A Senate war investigating committee reported that Bilbo used his office for personal gain, taking gifts from contractors he helped obtain war work, and a campaign committee examined his racist intimidation of Black voters. In January 1947 the Senate set aside his credentials; he died of cancer on August 21, 1947, before a vote.",
+   "response": "Bilbo denied the charges and called the effort a plot by Northern liberals.",
+   "sources": [
+    {
+     "name": "Senate.gov: Theodore Bilbo case",
+     "url": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/126Theodore_Bilbo.htm"
+    },
+    {
+     "name": "Senate Historical Office: Member's Death Ends a Senate Predicament",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Members_Death_Ends_a_Senate_Predicament.htm"
+    }
+   ]
+  },
+  {
+   "id": "sedodd",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Sen. Thomas Dodd (D-CT) censured for personal use of campaign funds",
+   "grade": "g2",
+   "date": "June 23, 1967",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "After staff leaked documents to columnists Drew Pearson and Jack Anderson, the new Senate Select Committee on Standards and Conduct found Dodd had used about $116,000 from testimonial dinners for personal expenses. The Senate censured him 92–5 on June 23, 1967, its first censure since McCarthy; it rejected a second count on double-billing travel.",
+   "response": "Dodd said the testimonial money was a gift to him and that disloyal staff had stolen his files.",
+   "sources": [
+    {
+     "name": "Senate.gov: Thomas Dodd censure case",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/135ThomasDodd.htm"
+    },
+    {
+     "name": "EBSCO: Senator Thomas J. Dodd censured",
+     "url": "https://www.ebsco.com/research-starters/history/senator-thomas-j-dodd-censured-misappropriating-funds"
+    }
+   ]
+  },
+  {
+   "id": "sekennedy",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Sen. Edward Kennedy (D-MA) pleads guilty to leaving the scene of fatal Chappaquiddick crash",
+   "grade": "g1",
+   "date": "July 1969",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "Kennedy drove off a bridge on Chappaquiddick Island on July 18, 1969, and did not report the crash for about ten hours; passenger Mary Jo Kopechne died. On July 25 he pleaded guilty to leaving the scene of an accident and received a suspended two-month jail sentence; a grand jury declined further charges in 1970.",
+   "response": "In a televised address Kennedy called his failure to report the accident immediately 'indefensible.'",
+   "sources": [
+    {
+     "name": "Britannica: Chappaquiddick incident",
+     "url": "https://www.britannica.com/print/article/2208100"
+    },
+    {
+     "name": "History.com: Incident on Chappaquiddick Island",
+     "url": "https://www.history.com/this-day-in-history/july-18/incident-on-chappaquiddick-island"
+    }
+   ]
+  },
+  {
+   "id": "sebrewster",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Sen. Daniel Brewster (D-MD) convicted of taking illegal gratuity; ends in no-contest plea",
+   "grade": "g1",
+   "date": "1969–1975",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "Brewster was indicted in 1969 for taking $24,500 from Spiegel Inc. tied to postal-rate legislation; in 1972 the Supreme Court held the Speech or Debate Clause did not bar the prosecution (United States v. Brewster). A jury convicted him of accepting an illegal gratuity, the D.C. Circuit reversed in 1974, and he then pleaded no contest to a misdemeanor gratuity charge.",
+   "response": "Brewster maintained the payments were campaign contributions.",
+   "sources": [
+    {
+     "name": "Justice Department Criminal Resource Manual 2045: U.S. v. Brewster",
+     "url": "https://www.justice.gov/archives/jm/criminal-resource-manual-2045-us-v-brewster"
+    },
+    {
+     "name": "Wikipedia: Daniel Brewster",
+     "url": "https://en.wikipedia.org/wiki/Daniel_Brewster"
+    }
+   ]
+  },
+  {
+   "id": "segurney",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Sen. Edward Gurney (R-FL) indicted in builder kickback scheme, acquitted",
+   "grade": "g3",
+   "date": "1974–1976",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Gurney, a Watergate Committee member and Nixon defender, was indicted on July 10, 1974, over an alleged scheme to collect $233,000 from Florida housing contractors seeking federal housing help, and for lying to a grand jury. He did not seek re-election and left the Senate at the end of 1974; juries acquitted him on all counts in 1975 and 1976.",
+   "response": "Gurney said aides raised the money without his knowledge.",
+   "sources": [
+    {
+     "name": "U.S. District Court M.D. Fla.: Senator Ed Gurney fights to clear his name",
+     "url": "https://www.flmd.uscourts.gov/senator-ed-gurney-fights-clear-his-name"
+    },
+    {
+     "name": "Fox News: Senators indicted while in office",
+     "url": "https://www.foxnews.com/story/fox-facts-senators-indicted-while-in-office"
+    }
+   ]
+  },
+  {
+   "id": "setalmadge",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Sen. Herman Talmadge (D-GA) 'denounced' for financial misconduct",
+   "grade": "g2",
+   "date": "October 11, 1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "The Ethics Committee found Talmadge had filed false expense claims and improperly reported campaign receipts and expenditures, with money funneled through an office account. On October 11, 1979, the Senate voted 81–15 to denounce his conduct as 'reprehensible'; he lost re-election in 1980.",
+   "response": "Talmadge blamed a former aide, called the outcome a 'personal victory' because the Senate did not use the word censure.",
+   "sources": [
+    {
+     "name": "Senate.gov: Herman Talmadge censure case",
+     "url": "https://www.senate.gov/about/powers-procedures/censure/139HermanTalmadge.htm"
+    },
+    {
+     "name": "EBSCO: Senate denounces Herman E. Talmadge",
+     "url": "https://www.ebsco.com/research-starters/law/senate-denounces-herman-e-talmadge-money-laundering"
+    }
+   ]
   }
  ],
  "links": []
