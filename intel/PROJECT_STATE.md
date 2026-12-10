@@ -82,3 +82,14 @@ Each agent gets a cap of 25 web searches and its own scratch folder. The id and 
   - Epstein: Brunel, Barak, MCC guards.
   - Judges: Judicial Conduct Act 1980, Pickering.
 - Unsourced or single-source items: Snow, Harris, Lukens and Tucker, the McLaurin quote, May's 1952 pardon.
+
+## Next up (planned for next week): all 50 states
+States with no items: CO DE ID IN IA KS ME MT NE NV NH NC ND OR SD VT WA WY. Pre-1900 coverage is thin.
+Plan: five regional agents, about 10 states each, ids prefixed s1–s5.
+Each agent covers:
+- every governor impeached, removed, indicted or convicted;
+- every legislative leader (speaker or senate president) convicted or forced out;
+- convicted mayors of major cities;
+- one or two defining scandals per state;
+- city machines and the buying of state legislatures before 1913.
+Each agent gets a cap of 25–30 searches and its own scratch folder. Before merging, run the dedupe script; it is in this session's scratchpad, so recreate it if that is gone.
