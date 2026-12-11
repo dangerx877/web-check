@@ -79,6 +79,7 @@ sehemphill	1861	congress	Democratic		Sen. John Hemphill (D-TX) expelled for supp
 sewigfall	1861	congress	Democratic		Sen. Louis T. Wigfall (D-TX) expelled for supporting the Confederacy
 sesebastian	1861	congress	Democratic		Sen. William K. Sebastian (D-AR) expelled in 1861; expulsion reversed in 1877
 sebreckinridge	1861	congress	Democratic		Sen. John C. Breckinridge (D-KY), former vice president, expelled as a 'traitor'
+gcvanwyck	1861	congress	Republican		House Select Committee on Government Contracts (Van Wyck Committee) exposes Union war-contract fraud
 ghomestead	1862	congress	Republican		Homestead Act of 1862
 bpacrr	1862	congress	Both		Pacific Railway Acts grant land and bonds to railroads
 sewjohnson	1862	congress	Democratic		Sen. Waldo P. Johnson (D-MO) expelled for disloyalty
@@ -87,6 +88,7 @@ sebright	1862	congress	Democratic		Sen. Jesse D. Bright (D-IN) expelled over let
 sepowell	1862	congress	Democratic		Sen. Lazarus Powell (D-KY) survives Civil War expulsion attempt
 sestark	1862	congress	Democratic		Sen. Benjamin Stark (D-OR) seated despite disloyalty charges
 sesimmons	1862	congress	Republican		Sen. James F. Simmons (R-RI) resigns facing expulsion over war-contract fees
+gccameron	1862	executive	Republican		House censures former War Secretary Simon Cameron over war contracts
 ghabeasact	1863	congress	Both		Habeas Corpus Suspension Act of 1863
 gfca1863	1863	congress	Both		False Claims Act of 1863 ('Lincoln Law') against war profiteers
 bfca1863	1863	congress	Both		False Claims Act ('Lincoln Law') against war-contractor fraud
@@ -110,8 +112,11 @@ hawhittemore	1870	congress	Republican		Rep. Benjamin Whittemore (R-SC) censured 
 hawhitseat	1870	congress	Republican		House refuses to seat Whittemore after his reelection
 hadeweese	1870	congress	Republican		Rep. John T. Deweese (R-NC) censured for selling a Naval Academy appointment
 habutler	1870	congress	Republican		Rep. Roderick Butler (R-TN) censured for selling a West Point appointment
+s3holden	1871	state	Republican	NC	Gov. William Woods Holden (R) impeached and removed after using militia against the Klan
+s2butler	1871	state	Republican	NE	Nebraska Gov. David Butler (R) impeached and removed over school-land funds from the federal government
 gcreditmob	1872	congress	Both		Crédit Mobilier: railroad stock for members of Congress
 gyellowstone	1872	congress	Both		Yellowstone becomes the first national park
+s4warmoth	1872	state	Republican	LA	Gov. Henry Clay Warmoth (R) impeached by Louisiana House amid disputed 1872 election; never tried
 ccreditmob	1873	congress	Both		Crédit Mobilier: Reps. Oakes Ames (R) and James Brooks (D) censured
 ctweed	1873	state	Democratic	NY	Boss Tweed and the Tammany Hall ring (D) convicted
 gtweed	1873	state	Democratic	NY	Boss Tweed and the Tammany Ring loot New York City
@@ -121,6 +126,7 @@ habrooks	1873	congress	Democratic		Rep. James Brooks (D-NY) censured for taking 
 sepatterson	1873	congress	Republican		Sen. James W. Patterson (R-NH): committee urges expulsion over Crédit Mobilier stock
 secaldwell	1873	congress	Republican		Sen. Alexander Caldwell (R-KS) resigns before expulsion vote over bought election
 sepomeroy	1873	congress	Republican		Sen. Samuel Pomeroy (R-KS) accused of buying a legislator's vote; Senate takes no action
+s2kssenate	1873	state	Republican	KS	Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses
 gwhiskey	1875	executive	Republican		Whiskey Ring: Treasury officials and distillers steal excise taxes
 hajybrown	1875	congress	Democratic		Rep. John Young Brown (D-KY) censured for denouncing Rep. Benjamin Butler
 gbabcock	1876	president	Republican		Grant testifies for indicted secretary Orville Babcock
@@ -128,6 +134,7 @@ gbelknap	1876	executive	Republican		War Secretary William Belknap impeached over
 gcomp1877	1877	congress	Both		Disputed 1876 election, Electoral Commission and Compromise of 1877
 gmcdpardon	1877	president	Republican		Grant pardons convicted Whiskey Ring leader John McDonald
 gposse	1878	congress	Both		Posse Comitatus Act of 1878
+s1mecountout	1880	state	Democratic	ME	Maine 'Count-Out': Gov. Alonzo Garcelon's council throws out returns to seat a Fusion legislature
 ggarfield	1881	president	Republican		Garfield assassinated by a disappointed office-seeker
 gstarroute	1882	executive	Republican		Star Route mail-contract frauds; officials acquitted
 kchinexcl	1882	congress	Both		Chinese Exclusion Act of 1882, first federal law to bar an ethnic group
@@ -140,6 +147,8 @@ bicc	1887	congress	Both		Interstate Commerce Act creates first federal regulator
 gsherman	1890	congress	Both		Sherman Antitrust Act of 1890
 bsherman	1890	congress	Both		Sherman Antitrust Act
 habynum	1890	congress	Democratic		Rep. William D. Bynum (D-IN) censured on a party-line vote
+s4lottery	1890	state	None	LA	Louisiana Lottery Company buys political protection, wins charter-extension fight in 1890 legislature
+s4antilottery	1890	state	Both	LA	Federal Anti-Lottery Act of 1890 bars Louisiana Lottery from the mails; upheld in In re Rapier
 gpullman	1894	president	Democratic		Cleveland sends troops into Pullman Strike over governor's objection; In re Debs
 bdebs	1895	courts	Both		Pullman strike: federal injunction and troops; In re Debs upheld
 fhanna	1896	business	Republican		Mark Hanna raises about $3.5 million from corporations and banks for McKinley
@@ -149,34 +158,44 @@ fquay	1899	state	Republican	PA	Pennsylvania Republican boss Matthew Quay acquitt
 sequay	1899	congress	Republican		Sen. Matthew Quay (R-PA) indicted over bank-fund conspiracy, acquitted
 haroberts	1900	congress	Democratic		House excludes Rep.-elect Brigham H. Roberts (D-UT) over polygamy
 seclark	1900	congress	Democratic		Sen. William A. Clark (D-MT) resigns after committee finds he bought his election
+s1deaddicks	1901	state	Republican	DE	'Gas' Addicks's bid to buy a U.S. Senate seat leaves Delaware unrepresented
 setillman	1902	congress	Democratic		Sen. Benjamin Tillman (D-SC) censured for fistfight on the Senate floor
 semclaurin	1902	congress	Democratic		Sen. John McLaurin (D-SC) censured for fistfight with Tillman
 fpenrose	1904	state	Republican	PA	Boies Penrose runs the Pennsylvania Republican machine
 bnorsec	1904	courts	Both		Northern Securities v. United States breaks up Morgan-Hill railroad trust
 sedietrich	1904	congress	Republican		Sen. Charles Dietrich (R-NE) indicted for selling a postmastership; charges quashed
+s5puter	1904	state	None	OR	Oregon land-fraud ringleader Stephen Puter convicted; Roosevelt pardons him after he testifies
 hawilliamson	1905	congress	Republican		Rep. John N. Williamson (R-OR) convicted in Oregon land fraud; Supreme Court reverses
 sejhmitchell	1905	congress	Republican		Sen. John H. Mitchell (R-OR) convicted in Oregon land frauds
+s5mays	1905	state	Republican	OR	Oregon land-fraud trials: State Sen. Franklin Mays and U.S. Attorney John Hall convicted; Taft pardons them
 gpurefood	1906	congress	Both		Pure Food and Drug Act and Meat Inspection Act of 1906
 gantiquities	1906	president	Republican		Antiquities Act of 1906 and Roosevelt's national monuments
 bhepburn	1906	congress	Both		Elkins and Hepburn Acts let regulators set railroad rates
 seburton	1906	congress	Republican		Sen. Joseph Burton (R-KS), first sitting senator whose conviction was upheld
+s5warren	1906	state	Republican	WY	Wyoming Gov. and Sen. Francis E. Warren (R) accused of illegally fencing federal range land
 ctillman	1907	congress	Both		Tillman Act bans corporate contributions
 gtillman	1907	congress	Both		Tillman Act of 1907 bans corporate contributions
 bpanic1907	1907	business	None		Panic of 1907: J.P. Morgan and the Treasury rescue banks
+s5borah	1907	state	Republican	ID	Idaho Senator-elect William Borah (R) acquitted in federal timber-land fraud case
+s5schmitz	1907	state	Independent	CA	San Francisco Mayor Eugene Schmitz convicted of extortion and removed; conviction overturned
+s5ruef	1908	state	Independent	CA	San Francisco boss Abe Ruef convicted of bribery after Roosevelt-backed graft prosecution
 gpublicity	1910	congress	Both		Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits
 hahermann	1910	congress	Republican		Rep. Binger Hermann (R-OR) indicted in Oregon land fraud; not convicted
 cstdoil	1911	business	None		Standard Oil broken up under the Sherman Act
 gstdoil	1911	business	Both		Supreme Court orders Standard Oil broken up
 glorimer	1912	state	Republican	IL	Senate voids William Lorimer's seat over legislative bribery
+s5mtcpa	1912	state	Both	MT	Montana voters pass 1912 Corrupt Practices Act banning corporate election spending after Copper King bribery
 g16th	1913	congress	Both		16th Amendment authorizes federal income tax
 g17th	1913	congress	Both		17th Amendment: direct election of senators after legislatures were bought
 gfedres	1913	congress	Both		Federal Reserve Act of 1913
 bpujo	1913	congress	Democratic		Pujo Committee documents a Wall Street 'money trust'
 bfedact	1913	congress	Democratic		Federal Reserve Act creates a public lender of last resort
+s1nysulzer	1913	state	Democratic	NY	Gov. William Sulzer (D) impeached and removed after breaking with Tammany
 hamcdermott	1914	congress	Democratic		Lobby committee recommends rebuke of Rep. James T. McDermott (D-IL) over Mulhall payments
 habuchanan	1915	congress	Democratic		Rep. Frank Buchanan (D-IL) indicted in German-funded munitions strike plot
 gnpsact	1916	congress	Both		National Park Service Organic Act of 1916
 ktwea	1917	congress	Both		Trading with the Enemy Act of 1917 gives the President wartime economic powers
+s4ferguson	1917	state	Democratic	TX	Gov. James 'Pa' Ferguson (D) impeached and removed; barred from Texas office
 gsedition	1918	president	Democratic		Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech
 gdebs	1919	executive	Democratic		Eugene Debs imprisoned for antiwar speech; Harding commutes
 habergerseat	1919	congress	Independent		House twice refuses to seat Socialist Rep.-elect Victor Berger (WI)
@@ -187,8 +206,11 @@ senewberry	1920	congress	Republican		Sen. Truman Newberry (R-MI) convicted of ca
 kbudgetact	1921	congress	Both		Budget and Accounting Act of 1921 creates the executive budget and the GAO
 habergerconv	1921	congress	Independent		Victor Berger's Espionage Act conviction reversed by the Supreme Court
 hablanton	1921	congress	Democratic		Rep. Thomas Blanton (D-TX) censured for obscene material in the Record
+s2lensmall	1922	state	Republican	IL	Illinois Gov. Len Small (R) acquitted of embezzling state interest; civil court orders repayment
+s4walton	1923	state	Democratic	OK	Gov. Jack Walton (D) impeached and removed after statewide martial law against the Klan and grand jury
 halangley	1924	congress	Republican		Rep. John W. Langley (R-KY) convicted of conspiring to violate Prohibition
 sewheeler	1924	congress	Democratic		Sen. Burton K. Wheeler (D-MT) indicted after leading Daugherty probe; cleared
+s2mccray	1924	state	Republican	IN	Indiana Gov. Warren McCray (R) convicted of federal mail fraud, resigns; Hoover pardons him
 cfcpa1925	1925	congress	Both		Federal Corrupt Practices Act of 1925
 gforbes	1925	executive	Republican		Veterans Bureau director Charles Forbes convicted of defrauding the government
 gfcpa1925	1925	congress	Both		Federal Corrupt Practices Act of 1925
@@ -197,8 +219,10 @@ boildeplete	1926	congress	Both		Oil depletion allowance: 27.5% tax deduction for
 gdoheny	1927	business	None		Oilmen Doheny and Sinclair acquitted of bribery; Sinclair jailed for contempt
 gohiogang	1927	executive	Republican		Ohio Gang: AG Harry Daugherty tried twice, hung juries; Alien Property Custodian Thomas Miller convicted
 gmcgrain	1927	courts	Both		McGrain v. Daugherty upholds Congress's power to compel testimony
+s2duvall	1927	state	Republican	IN	Indianapolis Mayor John Duvall (R) convicted under Indiana corrupt practices law in Klan-era scandal
 hamichaelson	1928	congress	Republican		Rep. M. Alfred Michaelson (R-IL) indicted over liquor in his trunks; cleared
 sefsmith	1928	congress	Republican		Senate refuses to seat Frank L. Smith (R-IL) over utility magnate's campaign money
+s2edjackson	1928	state	Republican	IN	Indiana Gov. Ed Jackson (R) tried for offering a Klan-backed bribe to Gov. McCray; freed by statute of limitations
 cteapotoil	1929	business	None		Teapot Dome oilmen: Sinclair jailed for contempt, Doheny acquitted
 gteapot	1929	executive	Republican		Teapot Dome: Interior Secretary Albert Fall convicted of bribery
 swlong	1929	state	Democratic	LA	Gov. Huey Long (D) impeached by Louisiana House; Senate trial ended by 'Round Robin'
@@ -207,17 +231,21 @@ sevare	1929	congress	Republican		Senate refuses to seat William Vare (R-PA) over
 ksmoot	1930	congress	Republican		Smoot-Hawley Tariff: industry lobbying drives record duty increases
 hashoemaker	1930	congress	Independent		Rep. Francis Shoemaker (Farmer-Labor-MN) elected after Leavenworth term
 harowbottom	1931	congress	Republican		Rep. Harry Rowbottom (R-IN) convicted of taking bribes for post office jobs
+s1nyseabury	1931	state	Democratic	NY	Seabury investigations expose Tammany-era court and city corruption in New York
 gbonus	1932	president	Republican		Hoover orders Army to clear the Bonus Army; MacArthur exceeds orders
 bnorris	1932	congress	Both		Norris–La Guardia Act curbs federal strike injunctions
+s1nywalker	1932	state	Democratic	NY	NYC Mayor Jimmy Walker (D) resigns during Gov. Roosevelt's removal hearing
 bpecora	1933	congress	Both		Pecora investigation exposes Wall Street practices
 bmitchell	1933	business	None		National City Bank chief Charles Mitchell resigns; acquitted of tax evasion
 bglass	1933	congress	Both		Banking Act of 1933 (Glass-Steagall) separates commercial and investment banking
 bfdic	1933	congress	Both		Federal deposit insurance created (FDIC)
 bsecact	1934	congress	Both		Securities Act 1933 and Exchange Act 1934 create federal securities regulation and the SEC
 bnye	1934	congress	Republican		Nye Committee investigates 'merchants of death' munitions industry
+s2langer	1934	state	Republican	ND	North Dakota Gov. William Langer convicted over kickbacks from federally paid relief workers; removed, later acquitted
 nsocsec	1935	congress	Democratic		Social Security Act of 1935
 khumphrey	1935	courts	Democratic		Humphrey's Executor v. United States limits the President's power to fire independent commissioners
 hasnow	1935	congress	Republican		Former Rep. Donald F. Snow (R-ME) convicted of bribery
+s5morley	1935	state	Republican	CO	Klan-backed Colorado Gov. Clarence Morley (R) later convicted of federal mail fraud
 hahoeppel	1936	congress	Democratic		Rep. John H. Hoeppel (D-CA) convicted of conspiring to sell a West Point appointment
 scritter	1936	courts	Republican		Judge Halsted Ritter impeached and removed on catch-all article
 ncourtpack	1937	president	Democratic		FDR court-packing plan defeated
@@ -255,6 +283,7 @@ jlfortas48	1948	courts	Democratic		Abe Fortas wins Justice Hugo Black's stay tha
 nfivepct	1949	executive	Democratic		"Five percenters" influence-peddling and Gen. Harry Vaughan
 nnato	1949	president	Both		North Atlantic Treaty creates NATO
 kparnell	1949	congress	Republican		HUAC chairman Rep. J. Parnell Thomas (R-NJ) convicted of payroll fraud
+s1nyodwyer	1950	state	Democratic	NY	NYC Mayor William O'Dwyer (D) resigns amid police-graft probe; Truman names him ambassador to Mexico
 nbirscandal	1951	executive	Democratic		Bureau of Internal Revenue corruption purge and reorganization
 nkefauver	1951	congress	Democratic		Kefauver Committee televised organized-crime hearings
 n22nd	1951	congress	Both		22nd Amendment limits presidents to two terms
@@ -271,26 +300,42 @@ nunitedfruit	1954	business	None		United Fruit Company lobbying for the Guatemala
 kbrown	1954	courts	Both		Brown v. Board of Education strikes down school segregation
 hmbramblett	1954	congress	Republican		Rep. Ernest Bramblett (R-CA) convicted over payroll padding
 fdaley	1955	state	Democratic	IL	Richard J. Daley's Chicago machine controls 35,000+ patronage jobs
+s5nvgaming	1955	state	Both	NV	Nevada creates Gaming Control Board (1955) and Gaming Commission (1959) under threat of federal action
 nconnelly	1956	executive	Democratic		Truman aide Matthew Connelly and DOJ tax chief T. Lamar Caudle convicted
 nhighways	1956	congress	Both		Federal-Aid Highway Act creates the Interstate System
 hmtlane	1956	congress	Democratic		Rep. Thomas J. Lane (D-MA) convicted of income tax evasion, then re-elected
+s2hodge	1956	state	Republican	IL	Illinois Auditor Orville Hodge (R) pleads guilty to embezzling state funds; office later abolished
 nlittlerock	1957	president	Republican		Eisenhower sends troops to enforce Little Rock desegregation
 nfaubus	1957	state	Democratic	AR	Gov. Orval Faubus defies federal desegregation orders
 nadams	1958	executive	Republican		Chief of Staff Sherman Adams resigns over Goldfine gifts
 ngoldfine	1958	business	None		Industrialist Bernard Goldfine held in contempt and convicted of tax evasion
+jl1960fraud	1960	state	Democratic		Claims that Democratic vote fraud in Illinois and Texas gave Kennedy the 1960 election
+jlmissilegap	1960	president	Democratic		Kennedy's 1960 'missile gap' charge: the U.S. was in fact far ahead of the Soviet Union
+s5blackbook	1960	state	Both	NV	Nevada 'Black Book' bars named mobsters from casinos
 nmic	1961	president	Republican		Eisenhower warns of the military-industrial complex
 bmic	1961	president	Republican		Eisenhower warns of the 'military-industrial complex'
 jlmarshall	1961	president	Democratic		Estes's uncorroborated claim that Johnson was linked to USDA official Henry Marshall's 1961 death
+jlbayofpigs	1961	president	Democratic		Bay of Pigs invasion fails; over 1,100 CIA-trained exiles captured
+jlmongoose	1961	executive	Democratic		Kennedy authorizes Operation Mongoose covert campaign against Castro's Cuba
 cbribery201	1962	congress	Both		Federal bribery and gratuity statute (18 U.S.C. 201)
 jlestes	1962	business	Democratic		Texas financier and Democratic donor Billie Sol Estes convicted of fraud
 jlestesusda	1962	executive	Democratic		Agriculture Department named Estes to cotton advisory board after fining him for illegal allotments
+jlexner	1962	president	Democratic		Church Committee: Kennedy's 'close friend' Judith Campbell Exner also knew mobsters Giancana and Roselli
+jlmissilecrisis	1962	president	Democratic		Kennedy ends the Cuban Missile Crisis, with a secret Jupiter-missile trade kept from the public
 wbobbybaker	1963	congress	Democratic		Senate aide Bobby Baker resigns, later convicted of tax evasion and fraud
 hmboykinjohnson	1963	congress	Democratic		Reps. Frank Boykin (D-AL) and Thomas F. Johnson (D-MD) convicted in savings-and-loan influence case
+jlequalpay	1963	congress	Both		Kennedy signs the Equal Pay Act of 1963
+jltestban	1963	president	Democratic		Limited Test Ban Treaty ends atmospheric nuclear testing; Senate approves 80–19
+jlkingwiretap	1963	executive	Democratic		Attorney General Robert Kennedy authorizes FBI wiretaps on Martin Luther King Jr.
 wtonkin	1964	congress	Both		Gulf of Tonkin Resolution authorizes Vietnam escalation on a disputed attack
 wsenethics	1964	congress	Both		Senate creates its ethics committee after the Bobby Baker case
 kcra64	1964	congress	Both		Civil Rights Act of 1964 bans segregation in public accommodations and job discrimination
+jlwarren	1964	executive	Democratic		Warren Commission finds Oswald acted alone; House committee's 1979 'probable conspiracy' rests on discredited acoustics
+jl64convention	1964	president	Democratic		FBI 'special squad' at the 1964 Democratic convention reports political intelligence to Johnson aides
+jlpentpapers	1964	president	Democratic		Pentagon Papers show Johnson planned Vietnam escalation while campaigning against a wider war
 kvra65	1965	congress	Both		Voting Rights Act of 1965 bans discriminatory voting practices and requires federal preclearance
 kmedicare	1965	president	Democratic		Johnson signs Medicare and Medicaid into law
+jlimmig65	1965	congress	Both		Immigration and Nationality Act of 1965 abolishes national-origins quotas
 kfoia66	1966	congress	Both		Freedom of Information Act of 1966 creates a public right to federal records
 hmusvjohnson	1966	courts	Both		United States v. Johnson: Speech or Debate Clause bars prosecutions built on a member's floor speech
 jlrmk	1966	business	Democratic		Brown & Root consortium gets Vietnam base-building contracts; critics tie them to Johnson donations
@@ -299,6 +344,8 @@ sedodd	1967	congress	Democratic		Sen. Thomas Dodd (D-CT) censured for personal u
 wcointelpro	1968	executive	Both		FBI COINTELPRO targets civil rights leaders, antiwar and political groups
 fsouthern	1968	president	Republican		Republican 'Southern strategy' and the 1964–1994 realignment; RNC chair apologizes in 2005
 hmhousecode	1968	congress	Both		House creates Standards of Official Conduct committee and first Code of Conduct
+jlfairhousing	1968	congress	Both		Fair Housing Act (Title VIII, Civil Rights Act of 1968) bans housing discrimination
+jlchennault	1968	executive	Democratic		Johnson orders FBI wiretap and surveillance in the 1968 Chennault affair
 scfortas	1969	courts	Democratic		Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal
 schaynsworth	1969	courts	Republican		Senate rejects Nixon nominee Clement Haynsworth over stock-holding conflicts
 hmpowellvmc	1969	courts	Both		Powell v. McCormack: House may exclude only for constitutional qualifications
@@ -347,11 +394,13 @@ kprivacy	1974	congress	Both		Privacy Act of 1974 limits federal agencies' collec
 hmpodell	1974	congress	Democratic		Rep. Bertram Podell (D-NY) pleads guilty to conspiracy and conflict of interest
 hmbrasco	1974	congress	Democratic		Rep. Frank Brasco (D-NY) convicted of conspiracy over mob trucking payoffs
 segurney	1974	congress	Republican		Sen. Edward Gurney (R-FL) indicted in builder kickback scheme, acquitted
+s1mdanderson	1974	state	Democratic	MD	Baltimore County Executive Dale Anderson (D) convicted of extortion in federal kickback probe that exposed Agnew
 wwatergateaides	1975	executive	Republican		Watergate cover-up: Mitchell, Haldeman and Ehrlichman convicted
 wtrainnyc	1975	courts	Republican		Train v. City of New York: Nixon could not impound Clean Water Act funds
 wassassplots	1975	executive	Both		Church Committee finds CIA plotted to kill foreign leaders
 wconnally	1975	executive	Republican		Former Treasury Secretary John Connally acquitted in milk fund bribery case
 boilrepeal	1975	congress	Both		Tax Reduction Act of 1975 ends depletion allowance for major oil companies
+s4hall	1975	state	Democratic	OK	Ex-Gov. David Hall (D) convicted under federal Hobbs Act and Travel Act days after leaving office
 cbuckley	1976	courts	Both		Buckley v. Valeo: money as speech, corruption as the only rationale
 clockheed	1976	business	None		Lockheed foreign bribery scandal
 wchurch	1976	congress	Both		Church Committee documents CIA, FBI, IRS and NSA abuses
@@ -396,6 +445,7 @@ hmfthompson	1980	congress	Democratic		Rep. Frank Thompson Jr. (D-NJ) convicted o
 hmjmurphy	1980	congress	Democratic		Rep. John M. Murphy (D-NY) convicted of taking an unlawful gratuity in Abscam
 hmchwilson	1980	congress	Democratic		Rep. Charles H. Wilson (D-CA) censured for gifts, ghost employees and campaign funds
 hmflood	1980	congress	Democratic		Rep. Daniel Flood (D-PA) resigns and pleads guilty to conspiracy over payoffs
+s4brilab	1980	state	Democratic	TX	FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted
 preaganigs	1981	president	Republican		Reagan removes all 15 inspectors general on taking office
 fmargiotta	1981	state	Republican	NY	Nassau County Republican boss Joseph Margiotta convicted in insurance kickbacks
 swokscam	1981	state	Both	OK	Oklahoma county commissioner kickback scandal (OKSCAM): about 230 convicted
@@ -411,11 +461,15 @@ xstuddscrane	1983	congress	Both		Reps. Gerry Studds (D) and Dan Crane (R) censur
 ylavelle	1983	executive	Republican		EPA Superfund scandal: Rita Lavelle convicted of perjury; Administrator Burford resigns
 hmhansen	1984	congress	Republican		Rep. George Hansen (R-ID) convicted of false disclosure and reprimanded 354–52
 cibhopal	1984	business	None		Bhopal gas leak at Union Carbide's Indian plant kills thousands; $470 million settlement, local unit later convicted
+s2pdouglas	1984	state	Republican	NE	Nebraska Attorney General Paul Douglas (R) impeached over Commonwealth Savings dealings; acquitted, perjury conviction reversed
+gcspareparts	1985	executive	Republican		Pentagon spare-parts scandal: $435 hammer and $600 toilet-seat cover
 bfca1986	1986	congress	Both		1986 False Claims Act amendments revive whistleblower suits
 tusfl	1986	business	None		USFL wins $1 against the NFL after Trump-backed antitrust suit
 swedwards85	1986	state	Democratic	LA	Gov. Edwin Edwards (D) tried for hospital-permit racketeering: mistrial, then acquittal
 snpvb	1986	state	Democratic	NY	New York Parking Violations Bureau scandal: Bronx boss Stanley Friedman convicted
 scclaiborne	1986	courts	Democratic		Judge Harry Claiborne, imprisoned for tax evasion, impeached and removed
+gcpackard	1986	executive	Republican		Packard Commission on defense management finds 'no rational system' of procurement
+gcgoldwater	1986	congress	Both		Goldwater–Nichols Act reorganizes the Pentagon, adopting Packard Commission ideas
 piracontra	1987	executive	Republican		Iran-Contra: officials convicted for arms sales and Contra diversion
 cmcnally	1987	courts	Both		McNally v. United States and the honest-services statute (18 U.S.C. 1346)
 cwalker	1987	state	Democratic	IL	Former Gov. Dan Walker (D) pleads guilty to bank fraud
@@ -429,6 +483,7 @@ bprocint	1988	congress	Both		Procurement Integrity Act of 1988
 thsr88	1988	business	None		Trump pays $750,000 civil penalty over unreported Holiday and Bally stock buys
 swmecham	1988	state	Republican	AZ	Arizona Gov. Evan Mecham (R) impeached and removed
 hmbiaggi	1988	congress	Democratic		Rep. Mario Biaggi (D-NY) convicted twice, including Wedtech racketeering; resigns
+s5shrimpscam	1988	state	Both	CA	'Shrimpscam' FBI sting convicts California legislators of both parties
 phudscandal	1989	executive	Republican		HUD influence-peddling scandal under Secretary Samuel Pierce
 psandl	1989	business	Both		Savings and loan collapse and taxpayer bailout
 tcp5	1989	business	None		Trump's 1989 death-penalty ads in Central Park jogger case; still calls exonerated men guilty in 2016
@@ -468,6 +523,7 @@ hmhford	1993	congress	Democratic		Rep. Harold Ford Sr. (D-TN) acquitted of bank 
 snlarsen	1994	state	None	PA	Pennsylvania Supreme Court Justice Rolf Larsen impeached and removed
 hmhubbard	1994	congress	Democratic		Rep. Carroll Hubbard (D-KY) pleads guilty to three felonies after House bank scandal
 cftobaccoceos	1994	business	None		Seven tobacco CEOs testify under oath that nicotine is not addictive
+s5nolan	1994	state	Republican	CA	Assembly Republican leader Pat Nolan (R) pleads guilty in Shrimpscam; Trump pardons him in 2019
 clda	1995	congress	Both		Lobbying Disclosure Act of 1995
 t1995loss	1995	business	None		Trump declared a $916 million loss in 1995, possibly avoiding income tax for up to 18 years
 xpackwood	1995	congress	Republican		Sen. Bob Packwood (R-OR) resigns after Ethics Committee recommends expulsion
@@ -481,6 +537,7 @@ xrostenkowski	1996	congress	Democratic		Rep. Dan Rostenkowski (D) pleads guilty 
 snflaherty	1996	state	Democratic	MA	Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion
 ywatt	1996	executive	Republican		Ex-Interior Secretary James Watt indicted in HUD probe, pleads guilty to misdemeanor
 hmkolter	1996	congress	Democratic		Rep. Joseph Kolter (D-PA) pleads guilty in House Post Office embezzlement
+s4tucker	1996	state	Democratic	AR	Gov. Jim Guy Tucker (D) convicted in Whitewater fraud trial; resigns
 csymington	1997	state	Republican	AZ	Gov. Fife Symington (R) convicted, reversed, pardoned
 fcoffees	1997	president	Democratic		White House coffees and Lincoln Bedroom stays for DNC donors
 frncnpf	1997	congress	Republican		RNC's National Policy Forum and the Hong Kong-collateralized loan
@@ -509,6 +566,7 @@ tmohawk00	2000	business	None		Trump pays into $250,000 lobbying settlement over 
 ytravelgate	2000	president	Democratic		Travelgate: counsel finds Hillary Clinton's account 'factually inaccurate,' declines prosecution
 yfilegate	2000	executive	Democratic		Filegate: White House security office obtained 900 FBI files; no senior involvement found
 hmshuster	2000	congress	Republican		Ethics Committee rebukes Rep. Bud Shuster (R-PA) over ties to lobbyist ex-aide
+s1nhbrock	2000	state	None	NH	New Hampshire Chief Justice David Brock impeached by House, acquitted by Senate
 pmarcrich	2001	president	Democratic		Clinton's last-day pardon of fugitive Marc Rich amid ex-wife's donations
 zmsantitrust	2001	courts	None		United States v. Microsoft: monopoly ruling upheld, breakup reversed
 xclintonmembers	2001	congress	Democratic		Clinton grants clemency to ex-Reps. Dan Rostenkowski (D) and Mel Reynolds (D)
@@ -528,6 +586,7 @@ bpartd	2003	congress	Republican		Medicare Part D bars government from negotiatin
 zhca	2003	business	None		Columbia/HCA pleads guilty, pays record $1.7 billion in Medicare fraud
 snganim	2003	state	Democratic	CT	Bridgeport Mayor Joseph Ganim (D) convicted of racketeering; re-elected after prison
 hmjanklow	2003	congress	Republican		Rep. Bill Janklow (R-SD) convicted of manslaughter in fatal crash; resigns
+s3phipps	2003	state	Democratic	NC	N.C. Agriculture Commissioner Meg Scott Phipps (D) pleads guilty to federal extortion over state-fair contracts
 phalliburton	2004	business	Republican		Halliburton/KBR Iraq contracts: auditors question billions
 crowland	2004	state	Republican	CT	Gov. John Rowland (R) resigns, convicted twice
 bdruyun	2004	executive	None		Air Force acquisition chief Darleen Druyun convicted in Boeing job deal
@@ -546,6 +605,8 @@ sntaft	2005	state	Republican	OH	Ohio Gov. Bob Taft (R) becomes first Ohio govern
 snctcfra	2005	state	Both	CT	Connecticut 2005 reform: public financing and state-contractor donation ban after Rowland
 yabughraib	2005	executive	Republican		Abu Ghraib: soldiers court-martialed for detainee abuse; Graner gets 10 years
 cftobaccocut	2005	business	Republican		Bush Justice Department cuts tobacco remedy demand from $130 billion to $10 billion
+s1nhjam	2005	state	Republican	NH	New Hampshire GOP Election Day phone-jamming: Allen Raymond and Chuck McGee plead guilty in federal court
+s5montoyanm	2005	state	Democratic	NM	Former New Mexico Treasurer Michael Montoya (D) pleads guilty to federal extortion
 pabramoff	2006	business	Republican		Abramoff lobbying scandal: lobbyist, congressman and Interior deputy convicted
 cabramoff	2006	congress	Republican		Jack Abramoff scandal: Rep. Bob Ney (R) convicted
 cryan	2006	state	Republican	IL	Gov. George Ryan (R) convicted in 'licenses for bribes' probe
@@ -558,6 +619,12 @@ sncoingate	2006	state	Republican	OH	Ohio 'Coingate': GOP fundraiser Tom Noe conv
 hmfoley	2006	congress	Republican		Rep. Mark Foley (R-FL) page scandal: Ethics finds House leaders negligent, no sanctions
 fotongsun	2006	business	None		Koreagate figure Tongsun Park convicted as an unregistered agent of Saddam Hussein's Iraq
 cftobaccorico	2006	business	None		Judge Kessler finds cigarette makers violated RICO in 50-year fraud (U.S. v. Philip Morris)
+s3campbell	2006	state	Democratic	GA	Ex-Atlanta Mayor Bill Campbell (D) acquitted of racketeering, convicted of federal tax evasion
+s1vtrandall	2006	state	Both	VT	Randall v. Sorrell: Supreme Court strikes Vermont's campaign spending and contribution limits
+s5gsting	2006	state	Both	NV	Operation G-Sting: Clark County commissioners convicted of taking strip-club bribes
+s5vigil	2006	state	Democratic	NM	New Mexico Treasurer Robert Vigil (D) convicted of federal attempted extortion
+gccuster	2006	business	None		Custer Battles: jury finds Iraq security contractor defrauded the government; appeals court revives case
+gckatrinanobid	2006	executive	Republican		Katrina no-bid cleanup contracts: DHS inspector general finds FEMA exposed taxpayers to waste
 plibby	2007	executive	Republican		Cheney aide Scooter Libby convicted in CIA leak case; Bush commutes, Trump pardons
 chloga	2007	congress	Both		Honest Leadership and Open Government Act of 2007
 swveco	2007	state	Republican	AK	VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes
@@ -565,6 +632,11 @@ xcraig	2007	congress	Republican		Sen. Larry Craig (R-ID) pleads guilty to disord
 snfinneran	2007	state	Democratic	MA	Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony
 sngab	2007	state	Both	WI	Wisconsin creates nonpartisan Government Accountability Board after caucus scandal
 ydoanhatch	2007	executive	Republican		Special Counsel finds GSA chief Lurita Doan violated Hatch Act at White House political briefing
+s3jimblack	2007	state	Democratic	NC	N.C. House Speaker Jim Black (D) pleads guilty to federal gratuity charge over chiropractors' cash
+cichiquita	2007	business	None		Chiquita pleads guilty to paying Colombian terrorist group AUC, fined $25 million
+gchilla	2007	executive	None		CPA comptroller Robert Stein and contractor Philip Bloom imprisoned in Hilla reconstruction bribery ring
+gckatrinahousing	2007	executive	Republican		GAO: millions wasted and potential fraud in FEMA's Katrina housing maintenance contracts
+gcearmarkdisc	2007	congress	Both		Congress adopts earmark disclosure rules after Cunningham and Abramoff scandals
 pusattys	2008	executive	Republican		Firing of nine U.S. attorneys found partly partisan by DOJ inspector general
 ptarp	2008	congress	Both		TARP bank bailout (Emergency Economic Stabilization Act of 2008)
 baig	2008	business	None		Federal Reserve rescues AIG for 79.9% stake
@@ -578,6 +650,9 @@ epnpa	2008	state	None	FL	Epstein pleads guilty to Florida state charges under fe
 fosiemens	2008	business	None		Siemens pleads guilty, pays $800 million in then-record FCPA case
 sedomenici	2008	congress	Republican		Sen. Pete Domenici (R-NM) admonished for calling U.S. attorney about indictments
 ciexxonbaker	2008	courts	Both		Exxon Shipping v. Baker: Supreme Court cuts Valdez punitive damages from $2.5 billion to about $500 million
+s1nhtobin	2008	state	Republican	NH	RNC regional official James Tobin's phone-jamming conviction overturned; acquitted on retrial
+gcgaorevolving	2008	executive	None		GAO: 52 defense contractors employed 2,435 former Pentagon officials
+gcndaa847	2008	congress	Both		2008 defense law requires written ethics opinions before ex-officials join contractors
 cjefferson	2009	congress	Democratic		Rep. William Jefferson (D) 'freezer cash' bribery conviction
 csansom	2009	state	Republican	FL	Florida Speaker Ray Sansom (R) charged; case dropped
 bpfizer	2009	business	None		Pfizer pays $2.3B, subsidiary pleads guilty over Bextra marketing
@@ -590,6 +665,11 @@ sckent	2009	courts	Republican		Judge Samuel Kent pleads guilty to obstruction, i
 seburris	2009	congress	Democratic		Sen. Roland Burris (D-IL) admonished over testimony on Blagojevich appointment
 cfmadoff	2009	business	None		Bernard Madoff pleads guilty to $65 billion Ponzi scheme, gets 150 years
 cfmadoffsec	2009	business	None		SEC inspector general: agency botched five Madoff probes despite repeated warnings
+cfubs	2009	business	None		UBS admits aiding U.S. tax evasion, pays $780 million under deferred prosecution
+s4langford	2009	state	Democratic	AL	Birmingham Mayor Larry Langford (D) convicted of taking bribes on Jefferson County sewer bond deals
+s4donhill	2009	state	Democratic	TX	Dallas Mayor Pro Tem Don Hill (D) convicted of extorting affordable-housing developers; 18 years
+gchillaarmy	2009	executive	None		Army officers Whiteford, Wheeler and Harrison convicted in Hilla CPA bribery scheme
+gccockerham	2009	executive	None		Army Maj. John Cockerham, wife and relatives sentenced in Kuwait contract bribery
 paca	2010	congress	Democratic		Affordable Care Act enacted; individual mandate upheld as a tax
 cskilling	2010	courts	Both		Skilling v. United States limits honest-services fraud to bribes and kickbacks
 ccitizensu	2010	courts	Both		Citizens United v. FEC lifts limits on corporate and union independent spending
@@ -600,6 +680,7 @@ bdoddfrank	2010	congress	Democratic		Dodd-Frank Act after the 2008 crisis
 swal2010	2010	state	Republican	AL	Alabama 2010 ethics package bans PAC-to-PAC transfers
 snhevesi	2010	state	Democratic	NY	New York Comptroller Alan Hevesi (D) pleads guilty in pension-fund pay-to-play
 scporteous	2010	courts	Democratic		Judge Thomas Porteous impeached, removed and barred from office
+s3easley	2010	state	Democratic	NC	Ex-Gov. Mike Easley (D) enters Alford plea to campaign-finance felony; federal probe dropped
 psolyndra	2011	business	Democratic		Solyndra $535 million loan guarantee default
 plibya	2011	president	Democratic		Libya air campaign continued past War Powers 60-day limit
 cblago	2011	state	Democratic	IL	Gov. Rod Blagojevich (D) impeached, convicted; commuted 2020, pardoned 2025
@@ -609,6 +690,10 @@ sndimasi	2011	state	Democratic	MA	Massachusetts House Speaker Sal DiMasi (D) con
 snkidscash	2011	state	Democratic	PA	Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks
 seensign	2011	congress	Republican		Sen. John Ensign (R-NV) resigns; Ethics report finds evidence of crimes and refers him to DOJ
 cfvioxx	2011	business	None		Merck pleads guilty, pays $950 million over Vioxx promotion
+cfmozilo	2011	business	None		Countrywide CEO Angelo Mozilo: criminal probe closed without charges after $67.5 million SEC deal
+s3hamilton	2011	state	Republican	VA	Virginia Del. Phil Hamilton (R) convicted of federal bribery for ODU job tied to $500,000 earmark
+s3holdenpardon	2011	state	Both	NC	N.C. Senate votes posthumous pardon for impeached Reconstruction Gov. Holden
+gcearmarkban	2011	congress	Republican		Republican House and Senate impose earmark moratorium
 pfastfurious	2012	executive	Democratic		ATF 'Fast and Furious' gunwalking operation; Holder held in contempt
 cstockact	2012	congress	Both		STOCK Act applies insider-trading law to Congress
 cbonusgate	2012	state	Both	PA	Pennsylvania 'Bonusgate' and 'Computergate' convictions
@@ -622,6 +707,8 @@ seedwards	2012	congress	Democratic		Former Sen. John Edwards (D-NC) indicted ove
 cfgsk	2012	business	None		GlaxoSmithKline pleads guilty, pays $3 billion over Paxil, Wellbutrin and Avandia
 cfabbott	2012	business	None		Abbott pleads guilty, pays $1.5 billion over Depakote off-label marketing
 cfstanford	2012	business	None		Allen Stanford sentenced to 110 years for $7 billion Ponzi scheme
+s4broussard	2012	state	Democratic	LA	Jefferson Parish President Aaron Broussard pleads guilty to bribery and theft from federally funded parish
+s5atp	2012	state	Both	MT	American Tradition Partnership v. Bullock: Supreme Court voids Montana's century-old corporate spending ban
 pirstaxex	2013	executive	Democratic		IRS used political keywords to screen tax-exempt applications
 fshelby	2013	courts	Both		Shelby County v. Holder strikes the Voting Rights Act preclearance formula
 bjpm13	2013	business	None		JPMorgan pays record $13B over mortgage securities
@@ -634,6 +721,8 @@ snkilpatrick	2013	state	Democratic	MI	Detroit Mayor Kwame Kilpatrick (D) convict
 snoriemelvin	2013	state	Republican	PA	Pennsylvania Supreme Court Justice Joan Orie Melvin (R) convicted of using state staff for campaigns
 secrapo	2013	congress	Republican		Sen. Mike Crapo (R-ID) pleads guilty to drunken driving
 cfjjrisperdal	2013	business	None		Johnson & Johnson pays $2.2 billion; Janssen pleads guilty over Risperdal marketing
+citransocean	2013	business	None		Transocean pleads guilty over Deepwater Horizon, pays $1.4 billion
+gcsigir	2013	executive	None		SIGIR final report: at least $8 billion of $60 billion Iraq reconstruction wasted
 pciatorture	2014	executive	Republican		Senate report: CIA interrogation program brutal, ineffective and misrepresented
 pcanning	2014	courts	Democratic		Supreme Court voids Obama recess appointments (NLRB v. Noel Canning)
 cmccutcheon	2014	courts	Both		McCutcheon v. FEC strikes aggregate contribution limits
@@ -645,6 +734,13 @@ yvawait	2014	executive	Democratic		VA wait-time scandal: hidden lists in Phoenix
 ybergdahl	2014	executive	Democratic		GAO: Bergdahl-for-Taliban swap violated 30-day notice law and Antideficiency Act
 foalstom	2014	business	None		France's Alstom pleads guilty, pays $772 million for bribes abroad
 citoyota	2014	business	None		Toyota pays $1.2 billion criminal penalty for misleading public on unintended acceleration
+cfcsplea	2014	business	None		Credit Suisse pleads guilty to helping Americans evade taxes, pays $2.6 billion
+cfbofa	2014	business	None		Bank of America pays record $16.65 billion over mortgage securities
+s3cannon	2014	state	Democratic	NC	Charlotte Mayor Patrick Cannon (D) takes FBI sting bribes, pleads guilty
+s4walker	2014	state	None	MS	Mississippi Marine Resources director Bill Walker gets 5 years for misusing federal coastal grants
+s4noah	2014	state	None	LA	New Orleans housing agency (NOAH) director Stacey Jackson gets 5 years for kickbacks from federal home-repair money
+s1nybruno	2014	state	Republican	NY	NY Senate Majority Leader Joseph Bruno (R): honest-services conviction vacated after Skilling, acquitted on retrial
+s2sorenson	2014	state	Republican	IA	Iowa state Sen. Kent Sorenson (R) pleads guilty over secret Ron Paul campaign payments; aide Jesse Benton later pardoned by Trump
 pclintonfdn	2015	business	Democratic		Clinton Foundation foreign donations while Clinton was secretary of state
 cfatleonard	2015	business	None		'Fat Leonard' Navy bribery scandal
 zbpcivil	2015	business	None		BP's $20.8 billion civil settlement with U.S. and five Gulf states
@@ -657,6 +753,10 @@ hmhastert	2015	congress	Republican		Former Speaker Dennis Hastert (R-IL) pleads 
 semenendez15	2015	congress	Democratic		Sen. Bob Menendez (D-NJ) first bribery case: mistrial, charges dropped, Ethics admonishment
 cigmignition	2015	business	None		GM admits hiding ignition-switch defect, forfeits $900 million under deferred prosecution
 cidukecoalash	2015	business	None		Duke Energy subsidiaries plead guilty to coal-ash Clean Water Act crimes, pay $102 million
+cipeanutcorp	2015	business	None		Peanut Corporation of America owner Stewart Parnell gets 28 years for knowingly shipping salmonella-tainted peanuts
+s1melepage	2015	state	Republican	ME	Gov. Paul LePage (R) threatens school's state funding over hiring of House Speaker Mark Eves
+s5kitzhaber	2015	state	Democratic	OR	Oregon Gov. John Kitzhaber (D) resigns over fiancée's paid consulting; ethics panel fines him $20,000
+s2gearup	2015	state	Republican	SD	South Dakota GEAR UP scandal: federal college-prep grant diverted at Mid-Central cooperative
 tu	2016	president	Republican		Trump University settlement
 pdrones	2016	executive	Democratic		Drone strikes outside war zones: civilian toll disputed
 pdapa	2016	courts	Democratic		Obama's DAPA deportation-relief program blocked (United States v. Texas)
@@ -694,6 +794,8 @@ fosaudihotel	2017	business	None		Saudi-paid lobbyists book about 500 room-nights
 fochinatm	2017	business	Republican		China grants Trump preliminary approval for 38 trademarks after he takes office
 civwdiesel	2017	business	None		Volkswagen pleads guilty in diesel emissions cheating, pays $4.3 billion
 citakata	2017	business	None		Takata pleads guilty to airbag test fraud, pays $1 billion
+s4robinson	2017	state	Democratic	AL	Alabama Rep. Oliver Robinson (D) took bribes to fight EPA Superfund cleanup; coal executive and Balch lawyer convicted
+s5kelley	2017	state	Democratic	WA	Washington State Auditor Troy Kelley (D) convicted in federal court
 pmanafort	2018	executive	Republican		Campaign chairman Paul Manafort convicted of fraud; pardoned
 pcohen	2018	executive	Republican		Trump lawyer Michael Cohen pleads guilty to campaign finance crimes 'at the direction of' Trump
 pgatespapa	2018	executive	Republican		Rick Gates and George Papadopoulos plead guilty in Mueller probe
@@ -710,6 +812,12 @@ xstockman	2018	congress	Republican		Rep. Steve Stockman (R-TX) convicted of char
 fopetrobras	2018	business	None		Brazil's state oil company Petrobras pays $853 million in U.S. bribery case
 fozarrab	2018	business	None		Turkish gold trader Reza Zarrab pleads guilty; Halkbank executive Hakan Atilla convicted
 foira	2018	executive	None		Mueller indicts Russia's Internet Research Agency and 13 Russians; GRU officers charged for 2016 hacks
+tcpruittbooth	2018	executive	Republican		GAO: EPA broke spending law on Administrator Scott Pruitt's $43,000 soundproof booth
+tcivankatm	2018	business	Republican		China approves Ivanka Trump brand trademarks while she serves as White House adviser, amid ZTE reversal
+s3causey	2018	state	Republican	NC	N.C. Insurance Commissioner Mike Causey (R) reports bribe offer and wears FBI wire
+musec2018	2018	business	None		Musk's 'funding secured' tweet: SEC fraud charge settled for $20 million and loss of Tesla chairmanship
+gcpogobrass	2018	executive	None		POGO 'Brass Parachutes' tracks senior Pentagon officials moving to contractors
+s2greitens	2018	state	Republican	MO	Missouri Gov. Eric Greitens (R) resigns in deal as felony charges are dropped
 foundation	2019	president	Republican		Trump Foundation misuse
 pmueller	2019	president	Republican		Mueller report: Russian interference, no conspiracy charge, obstruction left open
 pstone	2019	executive	Republican		Roger Stone convicted of lying to Congress and witness tampering; commuted, then pardoned
@@ -733,6 +841,17 @@ fohalkbank	2019	business	None		Turkey's state-owned Halkbank indicted for helpin
 fohuawei	2019	business	None		Huawei indicted for Iran sanctions fraud, trade-secret theft and racketeering
 cfinsys	2019	business	None		Insys founder John Kapoor and four executives convicted of opioid racketeering
 ciexxonclimate	2019	business	None		ExxonMobil climate-deception probes and state suits; Supreme Court lets Massachusetts case proceed
+tckushclear	2019	president	Republican		Whistleblower: White House overrode career staff to grant Jared Kushner a top-secret clearance
+s3lindberg	2019	state	Republican	NC	Donor Greg Lindberg convicted of trying to bribe N.C. Insurance Commissioner Mike Causey (R)
+s3hayes	2019	state	Republican	NC	N.C. GOP chair Robin Hayes pleads guilty to lying to FBI in Lindberg case; Trump pardons him
+s3bevinpardons	2019	state	Republican	KY	Gov. Matt Bevin (R) issues hundreds of last-month pardons, including donor-linked killer; FBI probe
+s3maddox	2019	state	Democratic	FL	Tallahassee Commissioner Scott Maddox (D) pleads guilty in FBI City Hall bribery probe
+s4hutchinson	2019	state	Republican	AR	Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare
+cifb5b	2019	business	None		Facebook pays record $5 billion FTC privacy penalty after Cambridge Analytica
+cicambridge	2019	business	None		Cambridge Analytica harvests data on up to 87 million Facebook users; FTC sues firm, CEO and app developer
+ciequifax	2019	business	None		Equifax agrees to pay at least $575 million over 2017 breach exposing 147 million people
+s2portage	2019	state	Republican	IN	Portage, Indiana Mayor James Snyder (R) convicted of taking $13,000 from truck dealer; Supreme Court voids the §666 count
+s2stenger	2019	state	Democratic	MO	St. Louis County Executive Steve Stenger (D) pleads guilty to federal pay-to-play bribery
 pmuellerpardon	2020	president	Republican		Trump pardons Russia-probe defendants Manafort, Stone, Flynn and Papadopoulos
 pukrainehold	2020	executive	Republican		GAO: Ukraine military aid hold violated Impoundment Control Act
 pdacarescind	2020	courts	Republican		DACA rescission struck down (DHS v. Regents)
@@ -761,6 +880,10 @@ fossci	2020	executive	None		Bipartisan Senate Intelligence report: Manafort shar
 cfmilkenpardon	2020	business	Republican		Trump pardons Michael Milken in February 2020 clemency batch
 cipgecamp	2020	business	None		PG&E pleads guilty to 84 counts of involuntary manslaughter for 2018 Camp Fire
 ciroundup	2020	business	None		Bayer agrees to pay up to $10.9 billion to settle Monsanto Roundup cancer suits
+ciwalmartopioid	2020	business	None		Justice Department sues Walmart over opioid dispensing; settles in 2026 for $50 million
+gcppp	2020	executive	None		SBA inspector general: over $200 billion in COVID PPP and disaster loans potentially fraudulent
+gcfuentes	2020	business	None		Former White House aide Zach Fuentes wins $3 million Navajo mask contract 11 days after forming company
+s2waltz	2020	state	Republican	IN	Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty
 pimpeach2	2021	president	Republican		Second Trump impeachment (incitement of insurrection); acquitted 57–43
 pemolsuits	2021	courts	Republican		Emoluments suits over Trump hotels dismissed as moot
 pevictions	2021	courts	Democratic		CDC eviction moratorium extension struck down
@@ -780,6 +903,14 @@ fokhashoggi	2021	executive	None		U.S. intelligence: Saudi crown prince approved 
 fopifaffinity	2021	business	Republican		Saudi wealth fund puts $2 billion into Kushner's Affinity Partners over its own panel's objections
 foparnas	2021	business	None		Giuliani associates Parnas and Fruman convicted over donations including a Russian businessman's money
 fomeng	2021	business	None		Huawei CFO Meng Wanzhou admits misleading a bank, goes home under deferred prosecution
+tczuberi	2021	business	None		Trump inaugural donor Imaad Zuberi sentenced to 12 years for illegal lobbying, campaign-finance crimes and obstruction
+s3baker	2021	state	None	KY	Bevin-pardoned Patrick Baker convicted in federal court of the same killing
+s3burnette	2021	state	None	FL	Tallahassee developer J.T. Burnette convicted of bribing city officials
+cipilgrims	2021	business	None		Pilgrim's Pride pleads guilty to broiler-chicken price fixing, pays $107.9 million
+cibroilercivil	2021	business	None		Tyson and Pilgrim's pay to settle broiler price-fixing suits by grocers and buyers
+s1macorreia	2021	state	Democratic	MA	Fall River Mayor Jasiel Correia (D) gets 6 years for extorting marijuana vendors
+gcearmarkreturn	2021	congress	Both		Congress restores earmarks as 'Community Project Funding' with new limits
+gcfisher	2021	business	None		Fisher Sand & Gravel border-wall award: Pentagon inspector general finds it proper but cannot trace White House contacts
 taxfraud	2022	president	Republican		Trump Organization tax fraud
 poshamandate	2022	courts	Democratic		OSHA vaccine-or-test mandate for large employers blocked
 pira	2022	congress	Democratic		Inflation Reduction Act: climate, drug pricing and tax law
@@ -799,6 +930,20 @@ tcbannon	2022	executive	Republican		Ex-Trump strategist Steve Bannon convicted o
 tcweisstax	2022	business	None		Trump Organization CFO Allen Weisselberg pleads guilty to 15 tax-fraud felonies
 tcbarrack	2022	business	Republican		Trump inaugural chair Tom Barrack acquitted of acting as UAE agent
 cfdistrib	2022	business	None		McKesson, Cardinal, AmerisourceBergen and J&J agree to $26 billion opioid settlement
+tczinkeig	2022	executive	Republican		Interior inspector general finds ex-Secretary Ryan Zinke misused his office and misled investigators; DOJ declines charges
+tcinaugdc	2022	business	Republican		Trump Organization and 2017 inaugural committee pay $750,000 to settle D.C. suit over hotel overpayments
+cftheranos	2022	business	None		Theranos founder Elizabeth Holmes convicted of investor fraud, sentenced to 11 years
+s3bickers	2022	state	Democratic	GA	Atlanta City Hall pay-to-play: Mayor Kasim Reed (D) aide Mitzi Bickers convicted of bribery
+cifcadiesel	2022	business	None		Fiat Chrysler's U.S. unit pleads guilty in diesel emissions fraud, pays about $300 million
+ciubersullivan	2022	business	None		Former Uber security chief Joe Sullivan convicted of covering up 2016 data breach
+ciwalmart31	2022	business	None		Walmart agrees to $3.1 billion settlement of state and local opioid suits
+s1vtjaypeak	2022	state	None	VT	Jay Peak EB-5 fraud: owner Ariel Quiros gets 5 years; ex-president Bill Stenger admits lying to Vermont regulators
+s1demcguiness	2022	state	Democratic	DE	Delaware Auditor Kathy McGuiness (D) convicted of misdemeanors over hiring her daughter
+s5englishcullen	2022	state	Democratic	HI	Hawaii Senate Majority Leader Kalani English (D) and Rep. Ty Cullen (D) plead guilty to federal bribery
+s2sittenfeld	2022	state	Democratic	OH	Cincinnati councilman P.G. Sittenfeld (D) convicted of bribery over PAC donations; Trump pardons him
+s2stlalder	2022	state	Democratic	MO	St. Louis Board of Aldermen President Lewis Reed (D) and two aldermen imprisoned for developer bribes
+tnthielvance	2022	business	None		Peter Thiel gives $15 million to J.D. Vance's 2022 Senate super PAC; FEC dismisses complaint
+tnthielmasters	2022	business	None		Thiel also bankrolls Blake Masters' losing 2022 Arizona Senate bid
 carroll	2023	president	Republican		E. Jean Carroll verdicts
 docs	2023	president	Republican		Classified documents case
 j6	2023	president	Republican		January 6 federal case
@@ -837,6 +982,14 @@ tcellis	2023	courts	Republican		Trump campaign lawyer Jenna Ellis pleads guilty 
 tcchesebro	2023	courts	Republican		Fake-elector architect Kenneth Chesebro pleads guilty in Georgia
 cipfaswater	2023	business	None		DuPont, Chemours, Corteva and 3M agree to more than $11 billion in PFAS drinking-water settlements
 ci3mearplug	2023	business	None		3M pays $6 billion to settle service members' defective Combat Arms earplug suits
+cfbinance	2023	business	None		Binance and founder Changpeng Zhao plead guilty; exchange pays $4.3 billion
+ciamazonftc	2023	business	None		FTC and 17 states sue Amazon for illegally maintaining monopoly power
+cimetawithin	2023	business	None		FTC loses bid to block Meta's purchase of VR fitness firm Within
+s5sidhu	2023	state	Republican	CA	Anaheim Mayor Harry Sidhu (R) pleads guilty to obstructing FBI probe of Angel Stadium sale
+gcbooz	2023	business	None		Booz Allen pays $377 million to settle claims it billed commercial costs to government contracts
+s2rjohnson	2023	state	Republican	MI	Former Michigan House Speaker Rick Johnson (R) gets 55 months for bribes as state marijuana licensing chair
+s2burke	2023	state	Democratic	IL	Chicago Ald. Ed Burke (D), longest-serving alderman, convicted of federal racketeering and bribery
+s2eberhart	2023	state	Republican	IN	Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job
 hush	2024	president	Republican		Hush-money felony conviction
 civfraud	2024	president	Republican		New York civil fraud
 phunterconv	2024	business	Democratic		Hunter Biden convicted on gun charges and pleads guilty to tax evasion
@@ -880,6 +1033,18 @@ tctmtginsider	2024	business	None		Three investors in Trump Media's SPAC imprison
 cfmckinsey	2024	business	None		McKinsey pays $650 million for Purdue opioid advice; ex-partner pleads guilty to obstruction
 cfarchegos	2024	business	None		Archegos founder Bill Hwang convicted, sentenced to 18 years after $36 billion collapse
 cieastpal	2024	business	None		Norfolk Southern East Palestine derailment: $310 million federal settlement and $600 million class deal
+cfsbf	2024	business	None		FTX founder Sam Bankman-Fried convicted of fraud, sentenced to 25 years
+cfsalame	2024	business	None		FTX executive Ryan Salame gets 7.5 years, including straw-donor campaign-finance plea
+s3oxendine	2024	state	Republican	GA	Ex-Georgia Insurance Commissioner John Oxendine (R) pleads guilty to federal health-care fraud
+mutornetta	2024	courts	None		Delaware court voids Musk's $56 billion Tesla pay; state Supreme Court restores it but leaves $1 in damages
+muamericapac	2024	business	Republican		Musk spends about $290 million on the 2024 election, mostly through America PAC
+mumillion	2024	business	Republican		Musk's $1 million-a-day petition giveaway to swing-state voters challenged as an illegal lottery
+murbgpac	2024	business	Republican		Musk-funded 'RBG PAC' tells voters Trump would not sign a national abortion ban
+cicummins	2024	business	None		Cummins agrees to record $1.675 billion Clean Air Act penalty over Ram truck defeat devices
+ciraytheon	2024	business	None		Raytheon pays over $950 million for Qatar bribery, export-control violations and Pentagon overbilling
+cichiquitaverdict	2024	business	None		Florida federal jury finds Chiquita liable for paramilitary killings, awards $38.3 million
+tna16zendorse	2024	business	None		Andreessen Horowitz founders endorse and fund Trump, citing crypto and AI policy
+tnabcsettle	2024	business	None		ABC News pays $15 million to Trump library to settle Stephanopoulos defamation suit
 georgia	2025	president	Republican		Georgia election racketeering case
 wlf	2025	president	Republican		World Liberty Financial: secret UAE stake
 mgx	2025	business	Republican		MGX pays $2B into Binance in USD1
@@ -947,6 +1112,57 @@ tcnauta	2025	business	None		Trump aide Walt Nauta and Mar-a-Lago manager Carlos 
 tchegsig	2025	executive	Republican		Pentagon inspector general: Hegseth's Signal chat on Yemen strikes risked troops and broke rules
 tcwitkoff	2025	executive	Republican		Envoy Steve Witkoff kept World Liberty crypto stake while negotiating with Gulf states
 cfjjtalc	2025	business	None		Judge rejects J&J's third 'Texas two-step' bankruptcy to end talc cancer suits
+tcgiulisettle	2025	courts	Republican		Two judges hold Giuliani in contempt; he settles with Georgia election workers and keeps homes
+tcwaltz	2025	executive	Republican		National security adviser Mike Waltz moved out after Signal chat breach, later confirmed UN ambassador
+s3kelsey	2025	state	Republican	TN	Tennessee Sen. Brian Kelsey (R) pleads guilty in campaign-finance scheme; Trump pardons him two weeks into sentence
+s3robinsmith	2025	state	Republican	TN	Tennessee Rep. Robin Smith (R) pleads guilty in Casada mailer kickback scheme; spared prison after Trump pardons others
+musectwitter	2025	business	None		SEC sues Musk over late disclosure of his Twitter stake; judge refuses to dismiss
+mudogeeo	2025	executive	Republican		Trump's first-day order renames U.S. Digital Service as the U.S. DOGE Service
+musge	2025	executive	Republican		Musk serves as an unpaid 'special government employee' with no public financial disclosure
+muchuang	2025	courts	Republican		Judge Chuang: Musk's role in shuttering USAID likely violated the Appointments Clause
+mufourth	2025	courts	Republican		Fourth Circuit stays the USAID ruling against Musk and DOGE
+muhollander	2025	courts	Republican		Judge Hollander blocks DOGE's broad access to Social Security records as a 'fishing expedition'
+muscotusssa	2025	courts	Republican		Supreme Court lets DOGE into Social Security data while the case proceeds
+mufoia	2025	courts	Republican		Judge Cooper: DOGE is likely an agency subject to the Freedom of Information Act
+muscotusfoia	2025	courts	Republican		Supreme Court narrows discovery into DOGE in the FOIA case
+mureceipts	2025	executive	Republican		DOGE's 'wall of receipts' overstates savings; an $8 million contract listed as $8 billion
+mu150	2025	executive	Republican		Musk: 150-year-olds and 'tens of millions' of dead people on Social Security rolls
+musavings	2025	executive	Republican		Musk promised up to $2 trillion in cuts; DOGE claimed under $200 billion, largely unverified
+mucontracts38b	2025	business	Republican		Musk companies got at least $38 billion in federal money as DOGE targeted the agencies that pay and regulate them
+muliability	2025	executive	Republican		Senate Democrats: Musk companies faced $2.37 billion in federal liability as DOGE cut their regulators
+muwarren130	2025	executive	Republican		Warren report: 130 days of Musk conflicts of interest
+munlrb	2025	executive	Republican		NLRB whistleblower: DOGE accounts pulled 10+ gigabytes of case data from the agency suing SpaceX
+muwisconsin	2025	business	Republican		Musk spends over $20 million on Wisconsin Supreme Court race; his candidate loses
+mudepart	2025	executive	Republican		Musk leaves government after his special-employee term runs out and he criticizes Trump's budget bill
+mubbb	2025	business	None		Musk calls Trump's budget bill a 'disgusting abomination'
+mufeud	2025	president	Republican		Trump threatens to cancel Musk's federal contracts; Musk threatens to pull SpaceX's Dragon
+muepstein	2025	business	None		Musk posts that Trump 'is in the Epstein files' and that is why they were not released
+muamparty	2025	business	None		Musk announces the 'America Party,' then backs away
+mudisband	2025	executive	Republican		DOGE 'doesn't exist' eight months before its charter ends
+mutesla878	2025	business	None		Tesla shareholders approve a Musk pay plan worth up to $878 billion after reincorporating in Texas
+cihino	2025	business	None		Toyota's Hino Motors pleads guilty to diesel engine emissions fraud, pays over $1.6 billion
+ciamazonprime	2025	business	None		Amazon pays $2.5 billion to settle FTC charges it tricked customers into Prime
+cimetaftc	2025	business	None		Judge rules Meta is not an illegal monopoly, rejects FTC bid to split off Instagram and WhatsApp
+s1nybenjamin	2025	state	Democratic	NY	Lt. Gov. Brian Benjamin (D) resigns over federal bribery charges; case dropped in 2025
+s1ctrowlandpardon	2025	state	Republican	CT	Trump pardons twice-convicted ex-Connecticut Gov. John Rowland (R)
+s5peters	2025	state	Republican	CO	Mesa County Clerk Tina Peters (R) imprisoned for election-system breach; Trump's federal 'pardon' cannot reach state conviction
+gcsigar	2025	executive	None		SIGAR final report: $26–29 billion of Afghanistan reconstruction lost to waste, fraud and abuse
+gccampeast	2025	business	None		Small firm with no detention experience gets $1.2 billion Fort Bliss 'Camp East Montana' contract; later replaced
+tnpalantirice	2025	business	None		ICE pays Palantir about $30 million to build 'ImmigrationOS' deportation platform
+tnpalantirarmy	2025	business	None		Army consolidates Palantir work into enterprise deal worth up to $10 billion
+tnsacksczar	2025	executive	None		AI and crypto czar David Sacks: NYT finds 449 AI-linked holdings; he calls it a 'hit piece'
+tnaieo	2025	president	Republican		Trump order seeks to override state AI laws through DOJ suits and grant conditions
+tnaimoratorium	2025	congress	Both		Senate votes 99–1 to strip 10-year state AI-law moratorium from budget bill
+tnleadingfuture	2025	business	None		a16z and OpenAI's Brockman launch $100 million-plus 'Leading the Future' AI super PAC
+tnlfbores	2025	business	None		AI super PAC targets New York legislator Alex Bores, author of state AI-safety law
+tnpafaca	2025	courts	Both		Congress forces TikTok sale or ban; Supreme Court upholds law (TikTok v. Garland)
+tntiktoknonenf	2025	executive	Republican		Bondi letters let Apple, Google, Oracle and others ignore TikTok ban for a year
+tnmetasettle	2025	business	None		Meta pays Trump $25 million to settle his 2021 suspension suit; $22 million to library
+tnxsettle	2025	business	None		Musk's X pays about $10 million to settle Trump's Twitter-ban suit
+tnytsettle	2025	business	None		YouTube pays $24.5 million to settle Trump suit; $22 million earmarked for White House ballroom
+tncolbert	2025	business	None		CBS cancels Colbert's Late Show three days after he calls Paramount's Trump payout a 'big fat bribe'
+tntmtgbtc	2025	business	None		Trump Media raises about $2.4 billion to buy bitcoin while the president sets crypto policy
+tntmtgtae	2025	business	None		Trump Media agrees all-stock merger with fusion firm TAE Technologies
 tahnoon	2026	president	Republican		Hub: Sheikh Tahnoon bin Zayed
 chips	2026	president	Republican		UAE / G42 AI-chip approvals
 occ	2026	president	Republican		Federal bank charter for World Liberty
@@ -1012,3 +1228,13 @@ foadani	2026	business	None		India's Gautam Adani indicted over $250 million brib
 sekelly	2026	executive	Republican		Pentagon censures Sen. Mark Kelly over 'illegal orders' video; judge blocks it as a First Amendment violation
 tceastman	2026	courts	Republican		California disbars Trump election lawyer John Eastman
 cidurnell	2026	courts	Both		Monsanto v. Durnell: Supreme Court bars state failure-to-warn suits over Roundup labels
+s3hopefl	2026	state	Republican	FL	Hope Florida: grand jury finds DeSantis (R) administration misappropriated $10M from Medicaid settlement; no charges
+mugao	2026	executive	Republican		GAO audit: DOGE savings website overstated savings and lacked support
+s4lumumba	2026	state	Democratic	MS	Jackson Mayor Chokwe Antar Lumumba (D) and Hinds DA Jody Owens plead guilty in FBI bribery sting
+gcfca2025	2026	executive	None		Record $6.8 billion in False Claims Act recoveries in fiscal 2025
+tntiktokjv	2026	business	None		TikTok U.S. venture closes: Oracle, Silver Lake and Abu Dhabi's MGX take 15% each
+tnellisonmedia	2026	business	None		Hub: the Ellisons assemble CBS, a TikTok stake and Warner Bros. with Trump's apparent blessing
+tnwbd	2026	business	None		Paramount Skydance beats Netflix for Warner Bros. Discovery in about $110 billion deal
+tnrice	2026	president	Republican		Trump presses Netflix to drop Susan Rice from its board during Warner Bros. contest
+tnmelania	2026	business	None		Amazon pays $40 million for Melania Trump documentary, plus about $35 million to market it
+tntmtg2025	2026	business	None		Trump Media loses $712 million in 2025 on tiny revenue as crypto bets sour
