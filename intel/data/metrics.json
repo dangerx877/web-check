@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T23:25:30+00:00",
- "items": 1240,
- "links": 1522,
- "sources": 2689,
- "unique_source_urls": 2435,
+ "generated": "2026-12-11T00:13:56+00:00",
+ "items": 1272,
+ "links": 1566,
+ "sources": 2772,
+ "unique_source_urls": 2513,
  "items_without_links": [
   "cfvioxx",
   "citakata",
@@ -100,25 +100,25 @@
   "War and the Constitution": 8,
   "ICE, immigration, rights": 16,
   "False claims and Epstein": 28,
-  "1981\u20132000: Reagan to Clinton": 122,
-  "2001\u20132016: Bush and Obama": 213,
-  "2017\u20132021: Trump first term": 105,
-  "2021\u20132025: Biden": 172,
-  "1961\u20131980: Vietnam and Watergate": 136,
+  "1981\u20132000: Reagan to Clinton": 124,
+  "2001\u20132016: Bush and Obama": 216,
+  "2017\u20132021: Trump first term": 108,
+  "2021\u20132025: Biden": 177,
+  "1961\u20131980: Vietnam and Watergate": 137,
   "1933\u20131960: New Deal and postwar": 77,
   "1878\u20131932: Gilded Age to Depression": 102,
   "1861\u20131877: Civil War and Reconstruction": 70,
   "1776\u20131828: Founding": 35,
   "1829\u20131860: Antebellum": 30,
-  "2025\u20132026: Trump second term": 70
+  "2025\u20132026: Trump second term": 88
  },
  "by_grade": {
-  "Criminal conviction": 312,
-  "Court or GAO ruled against him or found the act unlawful": 210,
-  "Documented conflict, legality disputed": 197,
-  "Charged, then dropped": 78,
-  "Allegation or under investigation": 47,
-  "Documented data or harm": 89,
+  "Criminal conviction": 314,
+  "Court or GAO ruled against him or found the act unlawful": 211,
+  "Documented conflict, legality disputed": 212,
+  "Charged, then dropped": 79,
+  "Allegation or under investigation": 48,
+  "Documented data or harm": 101,
   "Administration won in court": 15,
   "Rated false by fact-checkers": 22,
   "No charge or finding": 26,
@@ -128,8 +128,8 @@
  },
  "by_link_type": {
   "proven_money_flow": 26,
-  "timing_or_shared_actors": 644,
-  "documented_sequence": 823,
-  "alleged_causation": 29
+  "timing_or_shared_actors": 664,
+  "documented_sequence": 845,
+  "alleged_causation": 31
  }
 }

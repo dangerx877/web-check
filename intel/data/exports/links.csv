@@ -1521,3 +1521,47 @@ L1519,tntmtgbtc,earnings,timing_or_shared_actors,Trump Media's crypto treasury i
 L1520,tntmtgbtc,memecoin,timing_or_shared_actors,Both tie the president's personal finances to crypto markets his policies affect.
 L1521,tntmtg2025,tntmtgtae,documented_sequence,After mounting losses the company sought a new business through the fusion merger.
 L1522,tnthielvance,tna16zendorse,timing_or_shared_actors,Both show Silicon Valley investors financing the 2024 Trump–Vance ticket's rise.
+L1523,copollard,copollardrel,documented_sequence,Pollard's life sentence ran into the 2015 parole and the 2020 expiry that let him move to Israel.
+L1524,copollardrel,cohuckpollard,timing_or_shared_actors,"After moving to Israel, Pollard met the U.S. ambassador whom he credited with supporting his release."
+L1525,coisraeliran,piracontra,documented_sequence,Israel's 1985 arms transfers were the first phase of the arms-for-hostages operation later prosecuted as Iran-Contra.
+L1526,coisraeliran,yreagandenial,timing_or_shared_actors,Reagan's denial covered the period that began with the Israeli shipments.
+L1527,coisraeliran,pircpardons,timing_or_shared_actors,Iran-Contra officials who arranged the arms sales were later pardoned.
+L1528,cofulbright,nfara,documented_sequence,The Justice Department invoked the 1938 Foreign Agents Registration Act against the Council.
+L1529,cofranklin,corosen,documented_sequence,Franklin's plea underpinned the case against the lobbyists; its dismissal led the court to cut his sentence.
+L1530,coudp,zfairshake,timing_or_shared_actors,Both super PAC networks spent record single-issue sums in the 2024 primaries.
+L1531,coudp,zfairbrown,timing_or_shared_actors,Same cycle: single-issue super PACs targeted individual incumbents with eight-figure spending.
+L1532,coadelson,coembassy,alleged_causation,"Critics say the Adelsons' donations bought the embassy move; the record shows advocacy and money, not a documented quid pro quo."
+L1533,coadelsonknesset,coadelson,documented_sequence,Trump's own Knesset remarks credited the Adelsons' advocacy described in the earlier record.
+L1534,coadelsonknesset,coembassy,alleged_causation,Trump's remarks suggest donor influence on the embassy decision; causation is not documented.
+L1535,conso,cowhatsapp,documented_sequence,The Entity List finding on NSO's spyware preceded the U.S. jury verdict on its WhatsApp hacking.
+L1536,comou,conetzah,documented_sequence,Aid under the 2016 agreement is what the Leahy Law reviews of Israeli units governed.
+L1537,comou,consm20,documented_sequence,NSM-20 set conditions on weapons supplied under the aid agreement.
+L1538,consm20,conetzah,timing_or_shared_actors,The NSM-20 report and the Leahy unit reviews ran in parallel in 2024 and both left aid flowing.
+L1539,coiccwarrant,coicceo,documented_sequence,The order cited the Netanyahu and Gallant warrants as grounds for sanctions.
+L1540,coicceo,coiccjudges,documented_sequence,The judges were designated under the February 2025 order.
+L1541,copardonbibi,fojohpardon,timing_or_shared_actors,"Weeks apart, Trump intervened in a foreign leader's criminal case and pardoned Honduras's convicted ex-president."
+L1542,copardonbibi,coiccwarrant,timing_or_shared_actors,Netanyahu faces both the domestic corruption trial and the ICC warrant.
+L1543,cofulbright,coesther,timing_or_shared_actors,Both concern foreign-government funding of U.S. advocacy and the reach of FARA disclosure.
+L1544,coesther,nfara,documented_sequence,"The campaign was disclosed through FARA filings, and the complaint invokes the 1938 law's labeling rules."
+L1545,cocecotpay,aea,documented_sequence,The CECOT payment covered men removed under the Alien Enemies Act invocation.
+L1546,cocecotpay,abrego,documented_sequence,Abrego Garcia was wrongly sent to CECOT under the same arrangement.
+L1547,cocecotpay,thirdcountry,timing_or_shared_actors,CECOT was the first large third-country detention arrangement of the term.
+L1548,coms13,cocecotpay,documented_sequence,The MS-13 transfers were part of the same March 2025 deal with El Salvador.
+L1549,aea,cocecotswap,documented_sequence,Men removed under the Alien Enemies Act were held in CECOT until the exchange.
+L1550,cocecotswap,venezuela,timing_or_shared_actors,The exchange preceded the later U.S. military action against Venezuela.
+L1551,coargswap,zfarm2025,timing_or_shared_actors,Farm groups contrasted the Argentina support with tariff relief for U.S. farmers.
+L1552,coargswap,coargrepay,documented_sequence,The swap line drawn before the election was repaid in January 2026.
+L1553,copakwlf,wlf,documented_sequence,"The Pakistan deal was signed by World Liberty Financial, the Trump family venture."
+L1554,copakwlf,tcwitkoff,timing_or_shared_actors,Witkoff's son led the WLF delegation while his father served as envoy.
+L1555,copakwlf,earnings,timing_or_shared_actors,Foreign partnerships fed the crypto income the family reported.
+L1556,coboatolc,boats,documented_sequence,The opinion is the legal basis claimed for the boat strikes.
+L1557,coboatolc,venezuela,documented_sequence,The armed-conflict theory preceded the strike on Venezuela and Maduro's capture.
+L1558,cohungary,fohalkdpa,timing_or_shared_actors,Both are sanctions or prosecutions eased for a leader on good terms with Trump.
+L1559,covietnam,licensing,documented_sequence,The Vietnam project is part of the foreign licensing income growth.
+L1560,covietnam,econ,timing_or_shared_actors,Approval came during the tariff negotiations recorded in the trade item.
+L1561,cooman,licensing,documented_sequence,Dar Global's Oman license fees are part of the Gulf licensing income.
+L1562,comaldives,licensing,documented_sequence,"Dar Global, the largest licensing payer, is also the Maldives partner."
+L1563,comaldives,earnings,timing_or_shared_actors,The token sale joins the family's crypto ventures recorded in the income item.
+L1564,cooman,comaldives,timing_or_shared_actors,"Same partner, Dar Global, on both projects."
+L1565,cooman,ptrumpforeign,timing_or_shared_actors,Continues the first-term pattern of foreign-government-linked payments to Trump businesses.
+L1566,coembassy,copollardrel,timing_or_shared_actors,Both were Trump first-term decisions welcomed by Israel's government.
