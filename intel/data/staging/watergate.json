@@ -1,0 +1,505 @@
+{
+ "items": [
+  {
+   "id": "wgtaping",
+   "area": "watergate",
+   "level": "president",
+   "title": "Butterfield discloses Nixon's secret White House taping system",
+   "grade": "dt",
+   "date": "1971–1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Former aide Alexander Butterfield confirmed to Senate Watergate Committee staff on July 13, 1973, and in televised testimony on July 16, that a voice-activated system had secretly recorded conversations in the Oval Office, Nixon's Executive Office Building office, the Cabinet Room and four White House telephones since 1971. The system was shut off on July 18, 1973, and the Senate committee and special prosecutor subpoenaed tapes within days. The tapes became the central evidence in the cover-up trials, United States v. Nixon and the impeachment inquiry.",
+   "response": "The White House confirmed the system existed but Nixon refused to surrender tapes, citing executive privilege and separation of powers.",
+   "sources": [
+    {
+     "name": "Gerald R. Ford Library – Butterfield papers finding aid",
+     "url": "https://www.fordlibrarymuseum.gov/digital-research-room/finding-aids/alexander-p-butterfield-papers-1973"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/july-16/watergate-tapes-revealed-in-live-testimony"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgervinreport",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate Watergate (Ervin) Committee final report documents break-in, cover-up and campaign abuses",
+   "grade": "g2",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "The Senate Select Committee on Presidential Campaign Activities, chaired by Sam Ervin (D-NC) with vice chairman Howard Baker (R-TN), held televised hearings from May 1973 and issued its final report (S. Rept. 93-981, about 1,250 pages) on June 27, 1974. It documented the break-in, the cover-up, hush-money payments, campaign 'dirty tricks' and illegal fund-raising, and recommended reforms including an independent public prosecutor and campaign-finance controls. Its findings of a cover-up were confirmed by later guilty pleas and the 1975 convictions of Mitchell, Haldeman and Ehrlichman.",
+   "response": "Nixon called the hearings partisan and refused the committee's tape subpoenas; Republican members filed some separate views.",
+   "sources": [
+    {
+     "name": "U.S. Senate",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm"
+    },
+    {
+     "name": "National Archives DocsTeach",
+     "url": "https://www.docsteach.org/documents/document/final-report-of-the-senate-select-committee-on-presidential-campaign-activities"
+    }
+   ],
+   "collection": "watergate",
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "wgsmokinggun",
+   "area": "watergate",
+   "level": "president",
+   "title": "'Smoking gun' tape: Nixon approves using the CIA to block the FBI's Watergate probe (June 23, 1972)",
+   "grade": "g2",
+   "date": "1972–1974",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Six days after the break-in, Nixon approved H.R. Haldeman's plan to have CIA Deputy Director Vernon Walters tell acting FBI Director L. Patrick Gray that the investigation threatened CIA operations, to stop the FBI from tracing campaign money. The recording was released August 5, 1974, after United States v. Nixon; the House Judiciary Committee had already cited the CIA approach in Article I (obstruction of justice). Republican support collapsed and Nixon resigned on August 9, 1974. The tape, Nixon's own admission and the cover-up convictions confirm the plan.",
+   "response": "Nixon's August 5, 1974 statement admitted the tapes were 'at variance' with his earlier statements but argued the FBI investigation ultimately went forward.",
+   "sources": [
+    {
+     "name": "Nixon Library – transcript Oval 741-2",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/forresearchers/find/tapes/finding_aids/tapesubjectlogs/trnoval741-002.pdf"
+    },
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/the-presidency/secret-white-house-tapes/smoking-gun"
+    }
+   ],
+   "collection": "watergate",
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "wgdenials",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon's denials that he knew of or joined the cover-up contradicted by his own tapes",
+   "grade": "g6",
+   "date": "1972–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In public statements including a May 22, 1973 statement on the investigations, Nixon said he had no prior knowledge of the break-in, took no part in the cover-up and had not tried to limit the FBI investigation. The June 23, 1972 tape showed he approved the CIA-FBI plan days after the break-in, and on August 5, 1974 he conceded that the newly released transcripts were 'at variance with certain of my previous statements.'",
+   "response": "Nixon said he had not realized the significance of the June 23 conversations and that he had failed to inform his lawyers and supporters.",
+   "sources": [
+    {
+     "name": "American Presidency Project – Statements about the Watergate investigations (1973)",
+     "url": "https://www.presidency.ucsb.edu/documents/statements-about-the-watergate-investigations"
+    },
+    {
+     "name": "American Presidency Project – Aug. 5, 1974 statement",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-announcing-availability-additional-transcripts-presidential-tape-recordings"
+    },
+    {
+     "name": "Nixon Library – August 5, 1974",
+     "url": "https://www.nixonlibrary.gov/research/almanac/august-5-1974"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wggap",
+   "area": "watergate",
+   "level": "president",
+   "title": "18½-minute gap: court-appointed experts find tape erased in at least five separate segments",
+   "grade": "g4",
+   "date": "1973–2003",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "A subpoenaed June 20, 1972 recording of Nixon and Haldeman contained an 18½-minute buzz where conversation had been erased. An advisory panel of technical experts appointed by Judge John Sirica reported in January 1974 that the gap was made by at least five separate manual erase-and-record operations on a Uher 5000 recorder, not by a single accident. Who erased it was never determined; National Archives efforts from 2000 to 2003 could not recover the speech.",
+   "response": "Secretary Rose Mary Woods testified she may have accidentally erased about four or five minutes while transcribing; the White House offered no explanation for the rest. Nixon denied ordering any erasure.",
+   "sources": [
+    {
+     "name": "National Archives press release 2003",
+     "url": "https://www.archives.gov/press/press-releases/2003/nr03-43"
+    },
+    {
+     "name": "NARA grand jury materials – Q&A on the gap",
+     "url": "https://webarchive.library.unt.edu/web/20121002001245/http://media.nara.gov/research/nixon-grand-jury/9-9/9-9-q-and-a-gap.pdf"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2005/01/24/4463532/rose-mary-woods-devoted-nixon-secretary-dies"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wghushmoney",
+   "area": "watergate",
+   "level": "president",
+   "title": "Hush money to the burglars and Dean's 'cancer on the presidency' warning",
+   "grade": "g1",
+   "date": "1972–1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After the break-in, campaign and White House officials raised cash, including funds handled by Nixon lawyer Herbert Kalmbach and campaign aide Fred LaRue, to pay the defendants' legal fees and support in exchange for silence. On March 21, 1973, counsel John Dean told Nixon there was 'a cancer' close to the presidency and that E. Howard Hunt was demanding about $120,000; when Dean estimated a million dollars might be needed, Nixon said 'we could get that,' and Hunt's lawyer received $75,000 that night. LaRue pleaded guilty to conspiracy to obstruct justice, and the payments were part of the 1975 convictions of Mitchell, Haldeman and Ehrlichman and Article I of the impeachment articles.",
+   "response": "Nixon later said he had rejected paying clemency-linked blackmail; Haldeman was convicted of perjury for testifying that Nixon said paying would be wrong.",
+   "sources": [
+    {
+     "name": "Miller Center – Cancer on the Presidency",
+     "url": "https://millercenter.org/node/55711"
+    },
+    {
+     "name": "Nixon Library – Watergate trial tapes",
+     "url": "https://www.nixonlibrary.gov/watergate-trial-tapes"
+    },
+    {
+     "name": "Gerald R. Ford Library – Watergate files",
+     "url": "https://www.fordlibrarymuseum.gov/exhibits/watergate-files"
+    }
+   ],
+   "collection": "watergate",
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "wgdean",
+   "area": "watergate",
+   "level": "executive",
+   "title": "White House Counsel John Dean testifies against Nixon and pleads guilty to obstruction conspiracy",
+   "grade": "g1",
+   "date": "1973–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Dean, fired on April 30, 1973, testified to the Senate Watergate Committee in June 1973 that Nixon knew of the cover-up by September 1972 and discussed hush money and clemency. He pleaded guilty in October 1973 to conspiracy to obstruct justice, was the government's chief witness in the 1974 cover-up trial and served about four months. The tapes later corroborated the core of his testimony.",
+   "response": "The White House attacked Dean's credibility and Nixon said Dean had misled him about the cover-up.",
+   "sources": [
+    {
+     "name": "American Archive of Public Broadcasting",
+     "url": "https://americanarchive.org/primary_source_sets/watergate/3-512-251fj2b06r"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/storied-figures-who-made-watergate-an-american-epic"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgmagruder",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CREEP deputy director Jeb Magruder pleads guilty to Watergate conspiracy",
+   "grade": "g1",
+   "date": "1973–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Jeb Stuart Magruder, deputy director of the Committee for the Re-election of the President, admitted approving Gordon Liddy's intelligence plan and committing perjury at the first burglary trial. He pleaded guilty in August 1973 to one count of conspiracy to obstruct justice and defraud the United States and was sentenced in May 1974 to 10 months to four years; he served about seven months. Campaign aide Herbert Porter also pleaded guilty to lying to the FBI.",
+   "response": "Magruder testified that John Mitchell approved the Liddy plan; Mitchell denied it.",
+   "sources": [
+    {
+     "name": "National Archives – U.S. District Court Watergate files",
+     "url": "https://www.archives.gov/research/investigations/watergate/us-district-court-files"
+    },
+    {
+     "name": "Seattle Times",
+     "url": "https://archive.seattletimes.com/archive/20050601/deepplayers01/the-watergate-players"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgcolson",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Special Counsel Charles Colson pleads guilty to obstructing justice in the Ellsberg case",
+   "grade": "g1",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Charles Colson, Nixon's special counsel and author of the enemies-list effort, pleaded guilty in June 1974 to obstruction of justice for a scheme to defame Pentagon Papers defendant Daniel Ellsberg and influence his trial. Watergate cover-up charges against him were dropped under the plea. He was sentenced to one to three years and a $5,000 fine and served about seven months.",
+   "response": "Colson said he pleaded guilty to clear his conscience and later founded Prison Fellowship.",
+   "sources": [
+    {
+     "name": "Deseret News",
+     "url": "https://www.deseret.com/1992/6/12/18989360/for-many-post-watergate-life-included-prison-writing"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/storied-figures-who-made-watergate-an-american-epic"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgsegretti",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Campaign 'dirty tricks': Donald Segretti pleads guilty over fake campaign literature",
+   "grade": "g1",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Recruited by Nixon appointments secretary Dwight Chapin and paid through Herbert Kalmbach, lawyer Donald Segretti ran a sabotage campaign against Democratic primary candidates in 1971–72, including forged letters and fake flyers. The Senate Watergate Committee examined the operation in October 1973. Segretti pleaded guilty to three misdemeanor counts of distributing illegal campaign literature and served about four months of a six-month sentence.",
+   "response": "Segretti described the tricks as pranks; the Nixon campaign said it had not authorized illegal acts.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,910784,00.html"
+    },
+    {
+     "name": "Above the Law",
+     "url": "https://abovethelaw.com/?p=119304"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgchapin",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Nixon appointments secretary Dwight Chapin convicted of lying to the grand jury",
+   "grade": "g1",
+   "date": "1973–1976",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Dwight Chapin, who hired Donald Segretti, was convicted in April 1974 of lying to a federal grand jury about his dealings with Segretti. He served about nine months in federal prison from 1975 to 1976. He was not charged over the dirty-tricks activity itself.",
+   "response": "Chapin maintained he had not knowingly lied.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,906920,00.html"
+    },
+    {
+     "name": "History.com – Watergate: where are they now",
+     "url": "https://www.history.com/articles/watergate-where-are-they-now"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wggray",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Acting FBI Director L. Patrick Gray burns Hunt's files and resigns",
+   "grade": "g4",
+   "date": "1972–1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Ten days after the break-in, John Dean and John Ehrlichman gave Gray documents from E. Howard Hunt's White House safe; Gray later burned them. During his confirmation hearings he also admitted passing FBI Watergate files to Dean. Nixon withdrew his nomination and Gray resigned on April 27, 1973, after the destruction became public. He was never charged over the files.",
+   "response": "Gray said he was told the papers were politically sensitive and unrelated to Watergate, and that he destroyed them without reading them.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/watergate-fbi-chief-gray-dies"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gray-louis-patrick-iii"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgcoconspirator",
+   "area": "watergate",
+   "level": "president",
+   "title": "Watergate grand jury names President Nixon an unindicted co-conspirator",
+   "grade": "g4",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In February 1974 the grand jury that indicted Mitchell, Haldeman, Ehrlichman and others voted to name Nixon an unindicted co-conspirator in the cover-up; Special Prosecutor Leon Jaworski did not seek an indictment of a sitting president. The secret finding was disclosed in June 1974 and argued before the Supreme Court in United States v. Nixon. Nixon was never charged and was pardoned by Ford; the conspiracy itself was confirmed by the 1975 convictions.",
+   "response": "Nixon's lawyers argued the grand jury had no power to name a sitting president and asked the Supreme Court to expunge the designation; the Court declined to decide that question.",
+   "sources": [
+    {
+     "name": "Supreme Court oral argument transcript, July 8, 1974",
+     "url": "https://www.supremecourt.gov/pdfs/transcripts/1973/73-1766_73-1834_07-08-1974.pdf"
+    },
+    {
+     "name": "National Archives – Nixon grand jury records",
+     "url": "https://www.archives.gov/research/investigations/watergate/nixon-grand-jury"
+    }
+   ],
+   "collection": "watergate",
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "wgroadmap",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Watergate 'Road Map': grand jury's evidence report on Nixon unsealed in 2018",
+   "grade": "dt",
+   "date": "1974–2018",
+   "year": 2018,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "On March 1, 1974, the Watergate grand jury, through Judge Sirica and Special Prosecutor Jaworski, transmitted to the House Judiciary Committee a sealed 'Grand Jury Report and Recommendation Concerning Transmission of Evidence to the House of Representatives': a set of statements on Nixon's conduct, each backed by testimony or tape excerpts. Chief Judge Beryl Howell ordered it released on October 11, 2018, and the National Archives posted it on October 31, 2018. It was cited as precedent for sending grand jury material to Congress during the Mueller investigation.",
+   "response": "Nixon's lawyers objected in 1974 to transmitting the material; Sirica and the appeals court (Haldeman v. Sirica) allowed it.",
+   "sources": [
+    {
+     "name": "National Archives – Watergate Road Map",
+     "url": "https://www.archives.gov/research/investigations/watergate/roadmap"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/11/04/663561182/long-sealed-newly-released-watergate-road-map-could-guide-russia-probe"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgcrook",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon: 'I'm not a crook' (November 17, 1973)",
+   "grade": "g6",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Speaking to Associated Press managing editors at Walt Disney World, Nixon defended his record and finances and said 'people have got to know whether or not their president is a crook. Well, I'm not a crook.' He admitted failing to supervise campaign fund-raising. The tapes released in 1974 showed he had approved obstructing the FBI investigation, and a congressional tax committee found improper deductions on his returns.",
+   "response": "Nixon said he had never profited from public service and had never obstructed justice.",
+   "sources": [
+    {
+     "name": "Nixon Library – November 17, 1973",
+     "url": "https://www.nixonlibrary.gov/research/almanac/november-17-1973"
+    },
+    {
+     "name": "UPI archive",
+     "url": "https://www.upi.com/Archives/1973/11/18/President-Nixon-I-am-not-a-crook/9181542425918/"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgtranscripts",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon releases edited tape transcripts; House Judiciary Committee finds they do not comply with its subpoena",
+   "grade": "g2",
+   "date": "1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Instead of the tapes subpoenaed by the House Judiciary Committee, Nixon announced on April 29, 1974 and released on April 30 about 1,250 pages of edited transcripts, marked with phrases such as '(expletive deleted)' and '(unintelligible).' The committee voted to inform him that the transcripts did not comply with its subpoena, and its own transcripts of eight conversations showed passages omitted or altered. Defiance of the committee's subpoenas became Article III of the impeachment articles.",
+   "response": "Nixon said the transcripts would show 'the whole story' and that releasing the tapes themselves would harm the presidency.",
+   "sources": [
+    {
+     "name": "House Judiciary Committee comparison of transcripts (GovInfo)",
+     "url": "https://govinfo.gov/content/pkg/CHRG-93hhrg36316O/pdf/CHRG-93hhrg36316O.pdf"
+    },
+    {
+     "name": "Harvard Crimson, May 3, 1974",
+     "url": "https://www.thecrimson.com/article/1974/5/3/nixon-comes-up-short-pthis-weeks/"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgsirica",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Nixon v. Sirica: appeals court orders tapes turned over to the grand jury judge",
+   "grade": "lw",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "The en banc U.S. Court of Appeals for the D.C. Circuit ruled on October 12, 1973 that presidential conversations are only 'presumptively privileged' and that the grand jury's showing of need required Nixon to give subpoenaed tapes to Judge Sirica for private review. Nixon's attempt to avoid compliance by offering summaries led to the firing of Special Prosecutor Archibald Cox on October 20 (the 'Saturday Night Massacre'). The ruling framed United States v. Nixon.",
+   "response": "Nixon did not appeal to the Supreme Court and proposed the 'Stennis compromise' of verified summaries instead.",
+   "sources": [
+    {
+     "name": "Justia – Nixon v. Sirica, 487 F.2d 700",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/487/700/82051/"
+    },
+    {
+     "name": "Reporters Committee for Freedom of the Press",
+     "url": "https://www.rcfp.org/legal-fight-over-nixon-tapes/"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgsenatesuit",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Senate Watergate Committee loses suit for Nixon tapes (Senate Select Committee v. Nixon)",
+   "grade": "wn",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The Senate committee sued to enforce its subpoena for five tapes. In May 1974 the D.C. Circuit ruled for Nixon, holding that the committee had not shown the tapes were critical to its legislative functions, especially since the House Judiciary Committee already had copies of some. It is a precedent on limits of congressional subpoenas of presidential communications.",
+   "response": "Nixon's lawyers argued that executive privilege barred congressional access; Ervin said the committee had a duty to find the facts.",
+   "sources": [
+    {
+     "name": "Justia – Senate Select Committee v. Nixon, 498 F.2d 725",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/498/725/325890/"
+    },
+    {
+     "name": "UNC Libraries – Nixon vs. the Senate subpoenas",
+     "url": "https://exhibits.lib.unc.edu/exhibits/show/watergate/nixon-vs--the-senate-subpoenas"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgprmpa",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Presidential Recordings and Materials Preservation Act (1974) seizes Nixon's tapes for the public",
+   "grade": "lw",
+   "date": "1974",
+   "year": 1974,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "After Ford's administration agreed in the Nixon–Sampson agreement to let Nixon control and eventually destroy his tapes, Congress passed this law, signed December 19, 1974, placing Nixon's presidential materials in National Archives custody and requiring public release of those not personal. The Supreme Court upheld it in Nixon v. Administrator of General Services (1977). It led to the Presidential Records Act of 1978, and the Archives has opened about 2,700 hours of Nixon recordings.",
+   "response": "Nixon sued, arguing the law violated separation of powers, executive privilege and his privacy; he lost.",
+   "sources": [
+    {
+     "name": "National Archives – 1974 Act",
+     "url": "https://www.archives.gov/presidential-libraries/laws/1974-act.html"
+    },
+    {
+     "name": "National Archives Prologue blog",
+     "url": "https://prologue.blogs.archives.gov/2024/12/19/more-than-watergate-the-prmpa"
+    },
+    {
+     "name": "Public Law 93-526 (House.gov)",
+     "url": "https://usc-cdn.house.gov/statutes/pl/93/525.pdf"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgfrost",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon tells David Frost 'when the president does it, that means that it is not illegal' (1977)",
+   "grade": "g4",
+   "date": "1977",
+   "year": 1977,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In televised interviews broadcast in May 1977 to about 45 million viewers, Nixon argued that a president acting on national-security grounds, such as against antiwar groups, does not act illegally. In the same series he said he had 'let the American people down' but did not admit criminal conduct in Watergate. The claim conflicts with United States v. Nixon and the 1974 impeachment articles; it is frequently cited in modern immunity debates.",
+   "response": "Nixon said he had made mistakes and errors of judgment but denied committing an impeachable offense or crime.",
+   "sources": [
+    {
+     "name": "Teaching American History – transcript",
+     "url": "https://teachingamericanhistory.org/document/transcript-of-david-frosts-interview-with-richard-nixon/"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://justsecurity.org/150422/when-the-president-does-it"
+    }
+   ],
+   "collection": "watergate"
+  }
+ ],
+ "links": []
+}

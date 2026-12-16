@@ -1,0 +1,274 @@
+{
+ "items": [
+  {
+   "id": "agmerrimac",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Office of Security's Projects MERRIMAC and RESISTANCE infiltrate and monitor U.S. antiwar groups",
+   "grade": "g2",
+   "date": "1967–1973",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Starting in 1967, the CIA's Office of Security ran Project MERRIMAC, which placed informants in Washington-area peace and Black activist groups said to threaten CIA facilities, and Project RESISTANCE, which collected information on campus dissidents from college officials and local police. Both fed material to Operation CHAOS. The Rockefeller Commission's 1975 report, in its chapter on the Office of Security, found that infiltrating and monitoring domestic groups went beyond protecting CIA property and was improper under the 1947 National Security Act's bar on internal-security functions. CIA documents on both projects were later released under FOIA.",
+   "response": "The CIA said the projects were meant to protect its buildings, staff and recruiters from violent protest. It ended them in the early 1970s and accepted the Commission's recommendations.",
+   "sources": [
+    {
+     "name": "Rockefeller Commission report (CIA Reading Room)",
+     "url": "https://www.cia.gov/readingroom/docs/REPORT%20TO%20THE%20PRESIDENT%20B%5B15890372%5D.pdf"
+    },
+    {
+     "name": "CIA Reading Room: Project MERRIMAC",
+     "url": "https://cia.gov/readingroom/node/2069113"
+    },
+    {
+     "name": "Wikipedia: Project RESISTANCE",
+     "url": "https://www.wikipedia.org/wiki/Project_RESISTANCE"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agartichoke",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA Projects BLUEBIRD and ARTICHOKE test drugs, hypnosis and harsh methods for interrogation",
+   "grade": "g4",
+   "date": "1950–1953",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "CIA records released under FOIA show the agency set up Project BLUEBIRD in 1950, renamed ARTICHOKE in 1951, to study 'special interrogation' methods including drugs, hypnosis and isolation, testing them on detainees and suspected agents abroad. The work led into MKUltra in 1953. The Church Committee reviewed the programs in 1975–76. Because most MKUltra-era files were destroyed in 1973, how many people were tested and with what results is not fully known; the record does not support claims that working 'mind control' was achieved.",
+   "response": "The CIA said the work was defensive, prompted by fears that Soviet and Chinese interrogators were using such methods on captured Americans.",
+   "sources": [
+    {
+     "name": "CIA Reading Room: Project BLUEBIRD/ARTICHOKE",
+     "url": "https://www.cia.gov/readingroom/docs/project%20bluebirdartichoke%5B15132379%5D.pdf"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agolson",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA secretly doses Army scientist Frank Olson with LSD days before his fatal fall; Ford apologizes in 1975",
+   "grade": "g4",
+   "date": "1953–1976",
+   "year": 1953,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In November 1953, CIA officers secretly gave LSD to Frank Olson, a biological-warfare scientist at Fort Detrick, at a retreat; nine days later he fell to his death from a New York hotel window. The Rockefeller Commission disclosed the dosing in 1975, 22 years after the family had been told only that he died in a fall. President Ford apologized to the family at the White House on July 21, 1975, and Congress approved a $750,000 settlement in 1976. The family's later claim that Olson was murdered was investigated by the Manhattan district attorney in the 1990s without charges and remains unproven.",
+   "response": "Ford: the government apologized for the CIA's conduct. Ford White House memos show officials wanted to settle partly to avoid disclosing sensitive information about Olson's work.",
+   "sources": [
+    {
+     "name": "Ford Library: Olson Family Compensation Case",
+     "url": "https://www.fordlibrarymuseum.gov/library/document/0067/1563112.pdf"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/magazine/article/nov-28-1953-lsd-and-the-death-of-a-cia-scientist"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2002/08/07/1147964/cia-scientist-frank-olson"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agproject112",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project 112: Pentagon chemical and biological tests on troops kept secret for decades; GAO faults its search for exposed veterans",
+   "grade": "g2",
+   "date": "1962–1973 (acknowledged 2000–2003)",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "Project 112, launched under Defense Secretary McNamara in 1962, planned 134 chemical and biological warfare tests, of which about 50 were carried out on land and at sea (the sea tests were Project SHAD), exposing thousands of service members, often without their knowledge. The Pentagon denied or did not acknowledge the tests until 2000, then reported to Congress in 2003. GAO found in 2004 that DOD had identified the major tests, but in 2008 (GAO-08-366) that it stopped looking for exposed people in 2003 without a sound basis, and that outside sources had found about 600 more.",
+   "response": "DOD said it had identified the tests and notified the VA of about 6,000 names. It partly agreed with GAO's 2008 recommendations.",
+   "sources": [
+    {
+     "name": "GAO-08-366",
+     "url": "https://www.gao.gov/products/gao-08-366"
+    },
+    {
+     "name": "GAO-04-410",
+     "url": "https://gao.gov/products/GAO-04-410"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agedgewood",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Edgewood Arsenal drug and chemical tests on soldiers; courts order the Army to give medical care",
+   "grade": "g2",
+   "date": "1955–1975 (rulings 2013–2016)",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "From 1955 to 1975 the Army tested nerve agents, LSD, BZ and hundreds of other substances on roughly 7,000 soldier volunteers at Edgewood Arsenal, Maryland, some with CIA involvement, often without telling them what they were given or later warning them of health risks. In Vietnam Veterans of America v. CIA, a federal court in California ordered the Army in 2013 to notify test subjects of new health information, and the Ninth Circuit ruled in 2015 that the Army, not the VA, must provide their medical care. The government's appeals ended in January 2016.",
+   "response": "The Army argued that VA care satisfied its obligations and that the claims were too old; the courts rejected the first argument. The Army later set up a program for former test subjects.",
+   "sources": [
+    {
+     "name": "Ninth Circuit opinion (Justia)",
+     "url": "https://us9thcircuitcourtofappealsopinions.justia.com/2015/07/01/vietnam-veterans-of-america-v-cia/"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/pay-benefits/military-benefits/health-care/2015/07/11/vets-used-in-secret-tests-make-progress-in-court/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agseaspray",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Sea-Spray: Navy sprays bacteria over San Francisco in secret open-air germ-warfare test",
+   "grade": "dt",
+   "date": "September 1950 (disclosed 1976–1977)",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From September 20 to 27, 1950, a Navy ship released clouds of Serratia marcescens and Bacillus globigii bacteria off San Francisco to measure how a biological attack would spread; monitors at 43 sites indicated nearly all of the city's 800,000 residents inhaled the particles. At 1977 Senate health subcommittee hearings the Army disclosed it had conducted 239 open-air biological tests over populated areas between 1949 and 1969. About 11 patients at a San Francisco hospital developed rare Serratia infections soon after the test and one, Edward Nevin, died; courts later rejected his family's suit, finding causation not proven.",
+   "response": "The Army told the Senate it believed the simulants were harmless at the time and the tests were needed for civil defense. The Nevin family's wrongful-death suit was dismissed and the Supreme Court declined review.",
+   "sources": [
+    {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/history/when-us-army-secretly-tested-biological-weapons-san-francisco-180955819/"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agmou1982",
+   "area": "modern",
+   "level": "executive",
+   "title": "1982 CIA–Justice agreement leaves drug crimes by CIA assets off the mandatory crime-reporting list for 13 years",
+   "grade": "g4",
+   "date": "1982–1995",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In 1982 Attorney General William French Smith and CIA Director William Casey signed a memorandum of understanding on reporting federal crimes that required the CIA to report crimes by its employees, but whose list of reportable crimes by non-employee agents and assets omitted narcotics offenses. The arrangement stayed in place until 1995. CIA Inspector General Frederick Hitz's 1998 report and testimony, and the Justice Department inspector general's 1997 report, confirmed the omission and found the guidance was never properly circulated inside the agency; Hitz said he found no evidence it reflected a decision to look the other way on drug trafficking.",
+   "response": "Hitz called the omission a 'rather odd history' and said narcotics 'just happens' to be left off the list. The CIA said it changed its reporting rules in 1995.",
+   "sources": [
+    {
+     "name": "Justice Department OIG (1997), ch. XI",
+     "url": "https://oig.justice.gov/special/9712/ch11p1.htm"
+    },
+    {
+     "name": "House Intelligence hearing, March 16, 1998 (FAS)",
+     "url": "https://irp.fas.org/congress/1998_hr/980316-ps.htm"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/hitz.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agdarkalliance",
+   "area": "modern",
+   "level": "executive",
+   "title": "'Dark Alliance' and the claim the CIA caused the crack epidemic: inspectors general confirm Contra-linked dealers, not a CIA plan",
+   "grade": "g6",
+   "date": "1996–1998",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Gary Webb's 1996 San Jose Mercury News series reported that a Contra-linked drug ring sold tons of cocaine in Los Angeles and helped spread crack. Investigations by the Justice Department inspector general (1997) and CIA Inspector General Frederick Hitz (1998) confirmed that the Blandón–Meneses network had Contra ties and that the CIA worked with people it knew or suspected were involved in drug trafficking without always reporting them. Both found no evidence that the CIA or its employees conspired to bring drugs into the U.S. or deliberately caused the crack epidemic; that broader popular claim is not supported by the official record.",
+   "response": "The CIA said the reports cleared it of any conspiracy. Critics, including Webb, argued the Hitz report's own details showed the agency tolerated trafficking by its allies.",
+   "sources": [
+    {
+     "name": "Justice Department OIG report (1997)",
+     "url": "https://oig.justice.gov/special/9712/ch11p1.htm"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/cia.html"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agblacksites",
+   "area": "recent",
+   "level": "courts",
+   "title": "European Court of Human Rights rules CIA ran secret torture prisons in Poland, Romania and Lithuania",
+   "grade": "g2",
+   "date": "2014–2018",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In July 2014 the European Court of Human Rights ruled that Abu Zubaydah and Abd al-Rahim al-Nashiri were held and subjected to 'torture and inhuman or degrading treatment' at a CIA black site in Poland in 2002–2003, and held Poland responsible for enabling it. In May 2018 the court found that Romania hosted a CIA prison ('Detention Site Black') from 2003 to 2005 and Lithuania one from 2005 to 2006, and ordered damages. The rulings relied in part on the U.S. Senate Intelligence Committee's 2014 report summary.",
+   "response": "Poland, Romania and Lithuania denied hosting the sites; the U.S. was not a party and did not comment on the specific locations, which remain classified in U.S. records.",
+   "sources": [
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/en/latest/news/2018/05/landmark-rulings-expose-romanian-and-lithuanian-complicity-in-cia-secret-detention-programme/"
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2018/05/31/lithuania/romania-ruling-highlights-cia-torture-complicity"
+    },
+    {
+     "name": "ECHR factsheet: secret detention",
+     "url": "https://prd-echr.coe.int/documents/d/echr/FS_Secret_detention_ENG"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agelmasri",
+   "area": "recent",
+   "level": "courts",
+   "title": "El-Masri: European court finds CIA rendition team tortured a German citizen seized by mistaken identity",
+   "grade": "g2",
+   "date": "2003–2012",
+   "year": 2012,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Khaled El-Masri, a German citizen, was detained by Macedonian agents in December 2003, held 23 days, then handed to a CIA rendition team and flown to a CIA-run prison in Afghanistan, where he was held about four months before being released in Albania. On December 13, 2012 the Grand Chamber of the European Court of Human Rights unanimously found that the CIA team's treatment at Skopje airport amounted to torture, held Macedonia responsible and awarded €60,000. U.S. courts had dismissed his suit against the CIA in 2006–2007 under the state-secrets privilege.",
+   "response": "The U.S. never acknowledged the case; the government invoked state secrets and the Supreme Court declined review in 2007. Macedonia denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Open Society Justice Initiative",
+     "url": "https://www.justiceinitiative.org/litigation/el-masri-v-macedonia"
+    },
+    {
+     "name": "Council of Europe",
+     "url": "https://www.coe.int/web/impact-convention-human-rights/-/compensation-and-official-apology-for-victim-of-cia-torture-and-secret-rendition-"
+    },
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/en/latest/news/2012/12/historic-ruling-europe-s-role-cia-renditions/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  }
+ ],
+ "links": []
+}
