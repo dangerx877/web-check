@@ -142,3 +142,10 @@ Also pending: the 50 states (5 agents).
   - Musk: the FAA/Starlink and NHTSA details are unsourced, and the Supreme Court FOIA order is from memory.
   - Gov. contracting: no deportation-flight items.
 - Remaining ideas: the gaps above, a link checker run from a network that allows news and court hosts, and source verification for single-source items.
+
+## Round: proven conspiracies (2026-12-16)
+- Merged: jfk_files, proven_corp, sept11, area51, big_business, coups, epstein_moon, proven_gov, early_republic, ufo, pres_illegal, ties (160 links only).
+- Register: 1,543 items, 2,162 links; 93 tagged proven_conspiracy. Published as artifact version 1797441687-d227 with the "Proven conspiracies" filter.
+- Gaps: Kosovo, signing statements, TikTok; Patriot Act/DHS items; Operation Northwoods (sourced in proven_gov, skipped in coups); Laos; Hamilton–Reynolds.
+- Weak sourcing: Safe Burglary (catalog-only sources); ITT perjury dismissal; Apollo-hoax rebuttal points lack dedicated sources.
+- Rule: proven_conspiracy only when an official record confirms it; moon-landing hoax graded g6; no investigation confirmed alien craft.
