@@ -337,6 +337,151 @@
      "url": "https://www.axios.com/2022/03/16/cuomo-ny-health-agency-nursing-home-covid-deaths-report"
     }
    ]
+  },
+  {
+   "id": "fmflint",
+   "area": "biden",
+   "level": "state",
+   "state": "MI",
+   "title": "Flint water crisis prosecutions of ex-Gov. Rick Snyder and eight others end in dismissal",
+   "grade": "g3",
+   "date": "2014–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After Flint's 2014 switch to Flint River water under a state-appointed emergency manager exposed residents to lead and coincided with a deadly Legionnaires' disease outbreak, Michigan's attorney general in 2021 obtained 41 charges against nine defendants, including former Gov. Rick Snyder (misdemeanor willful neglect of duty) and his former health director (involuntary manslaughter), through a one-judge grand jury. In June 2022 the Michigan Supreme Court ruled 6–0 that a judge acting as a one-person grand jury could not issue indictments; the charges were dismissed and in 2023 the court declined to revive them, ending the prosecutions. Earlier cases had ended with misdemeanor no-contest pleas by several lower officials, and the state agreed to a $600 million civil settlement in 2020.",
+   "response": "Snyder's lawyers called the charges baseless and politically motivated; the prosecution team said the rulings denied Flint residents a trial on the merits.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/michigan-supreme-court-orders-charges-dismissed-against-ex-governor-8-others-over-flint-water"
+    },
+    {
+     "name": "Michigan Attorney General",
+     "url": "https://www.michigan.gov/ag/news/press-releases/2023/10/31/flint-water-prosecution-team-responds-to-michigan-supreme-courts-decision"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/10/05/1126884708/a-michigan-judge-drops-felony-charges-against-7-people-in-flint-water-scandal"
+    }
+   ]
+  },
+  {
+   "id": "fmpetraeus",
+   "area": "recent",
+   "level": "executive",
+   "title": "Former CIA Director David Petraeus pleads guilty to mishandling classified notebooks",
+   "grade": "g1",
+   "date": "2011–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "David Petraeus, the retired general who served as President Obama's CIA director until resigning in November 2012, pleaded guilty in March 2015 to one misdemeanor count of unauthorized removal and retention of classified material. Prosecutors said he gave his biographer access to eight 'black books' containing code words, covert officers' identities and other national defense information and kept them at home; investigators found none of it in the biography. On April 23, 2015 he was sentenced to two years' probation and a $100,000 fine; prosecutors did not pursue charges of lying to the FBI.",
+   "response": "Petraeus apologized in court; critics, including some later prosecuted leakers, said the misdemeanor deal showed a double standard.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/03/03/390443553/petraeus-enters-into-plea-agreement-on-criminal-charge"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/2015/04/23/apologetic-petraeus-gets-probation-for-leaking-secrets-to-his-mistress/"
+    }
+   ]
+  },
+  {
+   "id": "fmvazquez",
+   "area": "trump1",
+   "level": "state",
+   "state": "PR",
+   "title": "Ex-Puerto Rico Gov. Wanda Vázquez pleads guilty in campaign-finance case; Trump pardons her",
+   "grade": "g1",
+   "date": "2020–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Wanda Vázquez Garced, governor of Puerto Rico in 2019–2021 (New Progressive Party, aligned with national Republicans), was indicted in 2022 on bribery-related charges alleging that a Venezuelan-Italian banker funded her campaign in exchange for replacing the territory's financial regulator. In August 2025, as trial neared, she pleaded guilty to a lesser federal campaign-finance violation, as did co-defendants banker Julio Herrera Velutini and former FBI agent Mark Rossini; prosecutors sought a year in prison. President Trump pardoned all three in January 2026, before sentencing.",
+   "response": "A White House official said her prosecution was politically motivated and that there was no quid pro quo; it said $3.5 million in donations to MAGA Inc. by the banker's daughter had nothing to do with the pardon. Puerto Rico's resident commissioner condemned the pardon.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-to-pardon-former-puerto-rico-gov-vazquez-in-campaign-finance-case-white-house-says"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-pardons-former-puerto-rican-gov-wanda-vazquez-garced-rcna254457"
+    }
+   ]
+  },
+  {
+   "id": "fmcherfilus",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Sheila Cherfilus-McCormick (D-FL) indicted on charges of stealing $5 million in FEMA funds for her campaign",
+   "grade": "g5",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "A federal grand jury in Miami indicted Rep. Sheila Cherfilus-McCormick and co-defendants in November 2025, alleging they diverted a $5 million FEMA overpayment made in July 2021 to her family's health-care company, Trinity Healthcare Services, under a COVID-19 vaccination staffing contract, laundered it through multiple accounts and used it to fund her 2021 congressional campaign, partly through straw donors. The charges carry a maximum of 53 years. The Office of Congressional Ethics and House Ethics Committee had been reviewing her finances since 2023. The charges are allegations; she is presumed innocent.",
+   "response": "Cherfilus-McCormick denied wrongdoing, pleaded not guilty and called the prosecution politically motivated.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/opa/pr/south-florida-congresswoman-charged-stealing-5-million-fema-funds-and-making-illegal"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/20/g-s1-98482/sheila-cherfilus-mccormick-indicted-stealing-disaster-funds"
+    }
+   ]
+  },
+  {
+   "id": "fmridleythomas",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles politician Mark Ridley-Thomas (D) convicted of bribery over benefits for his son from USC",
+   "grade": "g1",
+   "date": "2017–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury in March 2023 convicted former Los Angeles County supervisor and city councilman Mark Ridley-Thomas of seven felonies, including bribery, conspiracy and honest-services fraud, for seeking benefits for his son from a University of Southern California social-work dean, including admission, a scholarship and a professorship, in exchange for supporting county contracts sought by the school. On August 28, 2023 he was sentenced to 42 months in prison and a $30,000 fine; the dean, Marilyn Flynn, had pleaded guilty. He was allowed to remain free while appealing to the Ninth Circuit.",
+   "response": "Ridley-Thomas maintained his innocence, said he never traded votes, and appealed; supporters said he was prosecuted for helping his son.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, Central District of California",
+     "url": "https://www.justice.gov/usao-cdca/pr/mark-ridley-thomas-sentenced-3-12-years-prison-corruptly-securing-benefits-son-school"
+    },
+    {
+     "name": "Fox LA",
+     "url": "https://www.foxla.com/news/mark-ridley-thomas-to-remain-free-during-appeal"
+    }
+   ]
+  },
+  {
+   "id": "fmhubbell",
+   "area": "modern",
+   "level": "executive",
+   "title": "Associate Attorney General Webster Hubbell pleads guilty to defrauding his former law firm",
+   "grade": "g1",
+   "date": "1994–1999",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Webster Hubbell, a Clinton friend and former Rose Law Firm partner who became the Justice Department's No. 3 official in 1993, resigned in March 1994 and pleaded guilty in December 1994 to fraud and tax charges for overbilling the firm and its clients by about $400,000. He was sentenced in June 1995 to 21 months in prison and served about 16 months. Independent counsel Kenneth Starr later charged him with tax evasion and other counts; in 1999 he pleaded guilty to two lesser charges and received probation. Starr also scrutinized roughly $700,000 in consulting fees Hubbell received from Clinton allies after resigning, but no wrongdoing by the Clintons was charged.",
+   "response": "Hubbell apologized for the overbilling; Clinton allies said the consulting payments were acts of friendship and not hush money, and Hubbell said he had no damaging information about the Clintons.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/no-jail-time-for-clinton-pal/"
+    },
+    {
+     "name": "Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2016/may/06/hubbell-talks-of-prison-life-20160506/"
+    }
+   ]
   }
  ],
  "links": []
