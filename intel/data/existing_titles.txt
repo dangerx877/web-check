@@ -765,7 +765,7 @@ halangley	1924	congress	Republican		g1	Rep. John W. Langley (R-KY) convicted of 
 hamichaelson	1928	congress	Republican		g3	Rep. M. Alfred Michaelson (R-IL) indicted over liquor in his trunks; cleared
 hashoemaker	1930	congress	Independent		g1	Rep. Francis Shoemaker (Farmer-Labor-MN) elected after Leavenworth term
 harowbottom	1931	congress	Republican		g1	Rep. Harry Rowbottom (R-IN) convicted of taking bribes for post office jobs
-hasnow	1935	congress	Republican		g1	Former Rep. Donald F. Snow (R-ME) convicted of bribery
+hasnow	1935	congress	Republican		g1	Former Rep. Donald F. Snow (R-ME) imprisoned for embezzling estate funds; pardoned
 hahoeppel	1936	congress	Democratic		g1	Rep. John H. Hoeppel (D-CA) convicted of conspiring to sell a West Point appointment
 scfortas	1969	courts	Democratic		g4	Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal
 schaynsworth	1969	courts	Republican		g2	Senate rejects Nixon nominee Clement Haynsworth over stock-holding conflicts
@@ -1541,3 +1541,56 @@ picontractor	2022	president	Democratic		g2	Georgia v. President: Biden's federal
 pisave	2025	president	Democratic		g2	Missouri v. Biden: Eighth Circuit blocks Biden's SAVE student-loan repayment plan
 pilawfirms	2025	president	Republican		g2	Judges strike down Trump's executive orders punishing law firms
 pislaughter	2026	president	Republican		wn	Trump v. Slaughter: Supreme Court upholds Trump's firing of FTC commissioner, overruling Humphrey's Executor
+gpkosovo	1999	president	Democratic		g4	Clinton continues Kosovo air war past the War Powers Resolution's 60-day limit without authorization
+gpkosovovote	1999	congress	Both		dt	House deadlocks 213–213 on authorizing Kosovo air strikes, then funds the operation
+gpcampbell	2000	courts	Both		wn	Campbell v. Clinton: courts dismiss members' War Powers suit over Kosovo for lack of standing
+gpolckosovo	2000	executive	Democratic		g4	Justice Department OLC rules Kosovo funding law authorized hostilities beyond 60 days
+gpdtasign	2005	president	Republican		g4	Bush signing statement reserves power to construe McCain detainee-treatment ban
+gpabatask	2006	president	Republican		g4	ABA task force says Bush signing statements 'undermine the rule of law'
+gpgaosign	2007	executive	Republican		g2	GAO: agencies did not carry out 6 of 19 sampled provisions Bush's signing statements objected to
+gpobamasign	2009	president	Democratic		g4	Obama memo pledges restraint on signing statements, then issues dozens challenging provisions
+gptrumpsign	2017	president	Republican		g4	Trump's first-term signing statements challenge hundreds of provisions, including Russia sanctions law
+gptiktok2020	2020	courts	Republican		g2	Judges block Trump's 2020 executive orders banning TikTok
+gptiktokeo	2025	president	Republican		g4	Trump issues repeated orders not to enforce the TikTok divest-or-ban law
+gppatriot	2001	congress	Both		lw	USA PATRIOT Act enacted six weeks after 9/11
+gpnsl2007	2007	executive	Republican		g2	Justice Department inspector general finds 'widespread and serious misuse' of FBI National Security Letters
+gpnsl2008	2008	executive	Republican		nf	Inspector general follow-up: FBI made 'significant progress' on National Security Letter reforms
+gpexigent	2010	executive	Republican		g2	Inspector general details FBI's use of 'exigent letters' to get phone records without legal process
+gpnslgag	2008	courts	Republican		g2	John Doe, Inc. v. Mukasey: appeals court rules National Security Letter gag rules violate the First Amendment without judicial review
+gpusafreedom	2015	congress	Both		lw	USA Freedom Act replaces NSA bulk phone-records collection after PATRIOT provisions lapse
+gpdhsact	2002	congress	Both		lw	Homeland Security Act of 2002 creates DHS from 22 agencies
+gpdhsrgv	2019	executive	Republican		g2	DHS inspector general finds 'dangerous overcrowding' and prolonged detention of children at Border Patrol sites
+gpdhstexts	2022	executive	None		g4	Secret Service texts from January 5–6, 2021 erased; DHS inspector general delayed telling Congress
+gplaoswar	1969	executive	Both		g4	Secret war in Laos: CIA-run ground war and U.S. bombing kept from most of Congress and the public
+gpsymington	1969	congress	Both		ac	Symington subcommittee exposes U.S. commitments and the war in Laos
+gplaosbomb	1973	executive	Both		dt	U.S. flew over 580,000 bombing missions over Laos; unexploded bombs still kill and maim
+gpcasechurch	1973	congress	Both		lw	Case–Church Amendment cuts off funds for combat in or over Laos, Cambodia and Vietnam
+gpreynolds1792	1792	congress	Both		nf	Monroe, Muhlenberg and Venable confront Treasury Secretary Hamilton over payments to James Reynolds; drop the matter
+gpreynolds	1797	executive	Federalist		g4	Hamilton's 'Reynolds Pamphlet' admits affair and blackmail payments, denies Treasury speculation
+feshad	1964	executive	Democratic		dt	Project SHAD: Navy ships sprayed with nerve agents and biological simulants; Pentagon denied for decades
+fehiss	1950	executive	Democratic		g1	Former State Department official Alger Hiss convicted of perjury over Soviet espionage denials
+feamerasia	1945	executive	Democratic		g1	Amerasia case: 1,700 classified documents found at magazine; espionage charges collapse into minor pleas
+feinsull	1934	business	None		g3	Utility magnate Samuel Insull acquitted of mail fraud after his holding-company empire collapses
+fepuhca	1935	congress	Both		lw	Public Utility Holding Company Act of 1935 breaks up utility pyramids after the Insull crash
+fefielding	1974	president	Republican		g1	White House 'Plumbers' break into Ellsberg's psychiatrist's office; Ehrlichman, Liddy and two burglars convicted
+fehughesrebozo	1973	president	Republican		g4	Howard Hughes's $100,000 cash to Nixon friend Bebe Rebozo, held three years and returned
+fecorpgifts	1973	business	Republican		g1	Gulf Oil, American Airlines, Goodyear and other firms plead guilty to illegal corporate gifts to Nixon's 1972 campaign
+fenixontax	1974	president	Republican		g2	Joint tax committee finds Nixon's papers deduction improper; he pays about $465,000 in back taxes and interest
+feblaine	1876	congress	Republican		g4	Mulligan letters: Speaker James G. Blaine (R-ME) accused of favors for a railroad; House probe fades
+fesandcreek	1864	executive	None		g2	Sand Creek massacre: congressional committee condemns Col. Chivington; no one tried
+fecruikshank	1876	courts	Both		lw	Colfax massacre convictions voided: United States v. Cruikshank limits federal power over private violence
+fetulsa	1921	state	None	OK	dt	Tulsa race massacre: state commission finds city officials deputized and armed the mob; no one ever prosecuted
+femoore	1923	courts	Both		lw	Moore v. Dempsey: Supreme Court voids Arkansas death sentences from mob-dominated Elaine trials
+fetriangle	1911	business	None		g3	Triangle Waist Company owners acquitted of manslaughter after 146 die behind locked factory door
+feelixir	1937	business	None		dt	Elixir Sulfanilamide kills more than 100; untested drug prompts 1938 Food, Drug and Cosmetic Act
+feradium	1938	business	None		g2	Radium Dial Company: Illinois commission rules for poisoned dial painters after firm denied radium danger
+fefdca	1938	congress	Both		lw	Federal Food, Drug, and Cosmetic Act of 1938 requires proof of drug safety before sale
+femylai	1971	executive	None		g1	My Lai massacre and Army cover-up: Peers inquiry finds division-level concealment; only Lt. Calley convicted
+fewhitney	1938	business	None		g1	Former NYSE president Richard Whitney pleads guilty to embezzlement and goes to Sing Sing
+fekentstate	1970	state	Republican	OH	g3	Kent State: Ohio Guard kills four students; federal commission calls shooting 'inexcusable,' charges against eight guardsmen dismissed
+fedixonyates	1955	executive	Republican		g2	Dixon-Yates power contract cancelled over Budget Bureau consultant's conflict; Supreme Court later voids it
+fehoffa	1964	business	None		g1	Teamsters chief Jimmy Hoffa convicted of jury tampering and fraud; Nixon commutes with union-office ban
+felincolnconsp	1865	courts	None		g1	Lincoln assassination conspiracy: military commission convicts eight; four hanged
+fesacco	1927	state	None	MA	g4	Sacco and Vanzetti executed after trial Massachusetts later says was 'permeated by prejudice'
+fearchbald	1913	courts	None		im	Commerce Court Judge Robert Archbald impeached and removed for deals with litigants
+fekcvote	1937	state	Democratic	MO	g1	Kansas City 1936 vote fraud: 259 Pendergast machine workers convicted

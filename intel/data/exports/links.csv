@@ -2245,3 +2245,36 @@ L2243,fecruikshank,gcomp1877,timing_or_shared_actors,Cruikshank and the 1877 set
 L2244,femoore,fecruikshank,timing_or_shared_actors,Moore v. Dempsey began expanding federal review of state injustice that Cruikshank had narrowed.
 L2245,fetulsa,femoore,timing_or_shared_actors,Both involve 1919–1921 racial massacres in which local authorities failed to prosecute white perpetrators.
 L2246,fecorpgifts,ctillman,documented_sequence,The pleas were prosecutions under the corporate-contribution ban that began with the 1907 Tillman Act.
+L2247,fmrobbsilberman,piraqwmd,documented_sequence,"The commission was created in 2004 after prewar claims about Iraqi weapons were not borne out, and it reviewed the intelligence behind them."
+L2248,fmrobbsilberman,pgsscireport,timing_or_shared_actors,Both the 2004 Senate report and the 2005 presidential commission found the prewar WMD assessments unsupported.
+L2249,pgsscireport,fmssciphase2,documented_sequence,"Phase II was the committee's promised follow-up to its 2004 Phase I report, examining how officials used the intelligence."
+L2250,fmssciphase2,nnsaddamlink,timing_or_shared_actors,"Phase II found statements on an Iraq–al-Qaeda relationship were not supported by the intelligence, matching the 9/11 Commission's conclusion."
+L2251,fmconwayhatch,zhatchosc,timing_or_shared_actors,"The 2019 Conway recommendation preceded OSC's 2021 finding that 13 senior Trump officials violated the Hatch Act, with the same enforcement gap."
+L2252,nhatch,fmconwayhatch,documented_sequence,OSC applied the 1939 Hatch Act's bar on political activity in an official capacity to the White House counselor.
+L2253,fmbecerrahatch,ykjphatch,timing_or_shared_actors,"Both are Special Counsel Hatch Act findings against senior Biden officials, left to the president to discipline."
+L2254,fmbecerrahatch,fmdeltorohatch,timing_or_shared_actors,OSC found a second Biden cabinet-level official in violation the following year.
+L2255,nhatch,fmdeltorohatch,documented_sequence,OSC applied the Hatch Act to a service secretary's official-capacity statements abroad.
+L2256,pgcrossfire,fmclinesmith,documented_sequence,The inspector general's review found Clinesmith's altered email and referred him for prosecution.
+L2257,fmclinesmith,fmdurham,documented_sequence,Clinesmith's plea was the only conviction produced by Durham's special counsel inquiry.
+L2258,fmdurham,pgcrossfire,timing_or_shared_actors,Durham disputed the inspector general's conclusion that the Russia investigation was adequately predicated.
+L2259,fmcomeyig,pclintonemail,documented_sequence,The 2018 inspector general report reviewed Comey's handling of the Clinton email investigation and his July 2016 announcement.
+L2260,fmmccabe,fmcomeyig,timing_or_shared_actors,Both FBI leaders were faulted by the same inspector general in 2018 for conduct during the 2016 investigations.
+L2261,fmcomeyig,comeyjames,timing_or_shared_actors,"Comey, faulted but not charged after the 2019 memo review, was later indicted in 2025; shared actor only."
+L2262,fmblackwater,pmuellerpardon,timing_or_shared_actors,Trump pardoned the Blackwater guards in the same December 2020 clemency batch as Russia-probe defendants.
+L2263,fmblackwater,phalliburton,timing_or_shared_actors,Both involve private contractors in the Iraq war whose conduct drew federal scrutiny.
+L2264,fmkerik,cblago,timing_or_shared_actors,"Trump pardoned Kerik on February 18, 2020, the same day he commuted Blagojevich's sentence."
+L2265,fmtomprice,tcpruittbooth,timing_or_shared_actors,Price's travel and Pruitt's spending were parallel first-term inspector general and GAO findings on cabinet expenses.
+L2266,fmtomprice,tczinkeig,timing_or_shared_actors,Another first-term cabinet secretary faulted by his department's inspector general.
+L2267,fmcuomonursing,ccuomo,timing_or_shared_actors,The nursing-home audit came after Cuomo resigned in 2021 over the attorney general's harassment report; same official.
+L2268,fmvazquez,fojohpardon,timing_or_shared_actors,Both pardons of foreign or territorial leaders convicted in U.S. courts came within weeks of each other.
+L2269,cskilling,fmridleythomas,documented_sequence,Ridley-Thomas was convicted of honest-services fraud as narrowed by Skilling to bribery and kickback schemes.
+L2270,pwhitewater,fmhubbell,documented_sequence,Independent counsel Starr's Whitewater probe produced Hubbell's prosecutions and examined payments he received from Clinton allies.
+L2271,cstockact,fmfedtrades,timing_or_shared_actors,Both address officials trading on access to market-moving information; the Fed tightened its own rules after 2021.
+L2272,xcovidtrades,fmfedtrades,timing_or_shared_actors,Senators' and Fed officials' trades in the 2020 COVID market turmoil drew parallel scrutiny.
+L2273,fmcpa88b,gchilla,timing_or_shared_actors,The same inspector general's office uncovered the Hilla bribery ring while auditing CPA money management.
+L2274,fmcpa88b,phalliburton,timing_or_shared_actors,Both are wartime audits questioning billions in Iraq spending.
+L2275,psandl,fmneilbush,documented_sequence,Silverado was one of the thrift failures of the savings-and-loan collapse that drew federal enforcement against directors.
+L2276,pkeating5,fmneilbush,timing_or_shared_actors,Both are 1991 official findings from the savings-and-loan collapse involving politically connected figures.
+L2277,fmbcci,bhsbc,timing_or_shared_actors,Both are major banks penalized for laundering illicit money through the U.S. financial system.
+L2278,fmrajaratnam,ccollins,timing_or_shared_actors,Both are insider-trading convictions passing boardroom information to traders.
+L2279,fmpetraeus,pclintonemail,timing_or_shared_actors,Both cases about senior officials' handling of classified information were frequently compared for consistency of charging decisions.

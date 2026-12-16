@@ -43488,6 +43488,661 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "newdeal"
+  },
+  {
+   "id": "fmbcci",
+   "area": "modern",
+   "level": "business",
+   "title": "BCCI pleads guilty to racketeering and forfeits $550 million in U.S. assets",
+   "grade": "g1",
+   "date": "1991–1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "The Bank of Credit and Commerce International pleaded guilty to federal racketeering charges; the plea was announced in December 1991 and accepted by a federal judge on January 24, 1992, with forfeiture of all $550 million of its U.S. assets, then the largest criminal payment on record. BCCI admitted secretly acquiring control of First American Bank of Washington, D.C., the Independence Bank of Encino and the National Bank of Georgia. The confirming record is the plea itself, Federal Reserve enforcement actions and the 1992 Senate Foreign Relations subcommittee report (Kerry–Brown), which found First American's executives withheld information that hid BCCI's ownership. It also paid a $10 million fine to settle New York charges.",
+   "response": "First American chairman Clark Clifford and president Robert Altman denied knowing BCCI secretly controlled the bank; Altman was acquitted in New York in 1993 and charges against Clifford were dropped because of his health.",
+   "sources": [
+    {
+     "name": "UPI (1991)",
+     "url": "https://www.upi.com/Archives/1991/12/19/BCCI-forfeits-all-US-assets/3108693118800/"
+    },
+    {
+     "name": "Senate BCCI report (FAS archive)",
+     "url": "https://irp.fas.org/congress/1992_rpt/bcci/12reg.htm"
+    },
+    {
+     "name": "Deseret News (1992)",
+     "url": "https://www.deseret.com/1992/1/24/18963827/judge-accepts-bcci-plea-orders-assets-forfeited/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "fmrobbsilberman",
+   "area": "recent",
+   "level": "executive",
+   "title": "Robb-Silberman commission: prewar Iraq WMD intelligence 'dead wrong'",
+   "grade": "g2",
+   "date": "2004–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The presidential Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction, chaired by former Sen. Charles Robb and Judge Laurence Silberman, reported on March 31, 2005 that the intelligence community was 'dead wrong' in almost all of its prewar judgments about Iraq's weapons, calling it a major intelligence failure. It found the president's daily briefings overstated the case through attention-grabbing headlines and repetition of questionable data, and that analysts presumed Iraq was hiding weapons. Its mandate did not allow it to examine how policymakers used the intelligence.",
+   "response": "Bush appointed the commission and in June 2005 accepted 69 of its 74 recommendations; critics said the excluded question of policymakers' use of intelligence was the central one.",
+   "sources": [
+    {
+     "name": "White House archives: transmittal letter",
+     "url": "https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html"
+    },
+    {
+     "name": "Arms Control Association",
+     "url": "https://armscontrol.org/act/2005-05/commission-slams-wmd-intelligence"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmssciphase2",
+   "area": "recent",
+   "level": "executive",
+   "title": "Senate Intelligence Phase II: some prewar Iraq statements by Bush officials not supported by intelligence",
+   "grade": "g2",
+   "date": "2002–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On June 5, 2008 the Senate Intelligence Committee released its final Phase II reports, approved 10–5, on whether public statements by the president, vice president, secretary of state and other officials in 2002–2003 were substantiated by intelligence. Chairman Jay Rockefeller said several conclusions found statements were not supported, notably on links between Iraq and al-Qaeda, while many other statements on weapons programs were found to reflect the intelligence of the time. A companion report examined the Pentagon policy office's intelligence activities.",
+   "response": "Vice Chairman Kit Bond and the Republican minority disputed the conclusions, saying the intelligence supported most statements and that Democrats' own prewar statements should also have been reviewed.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna24994710"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB254/index.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmconwayhatch",
+   "area": "trump1",
+   "level": "president",
+   "title": "Special Counsel recommends firing White House counselor Kellyanne Conway for repeated Hatch Act violations",
+   "grade": "g2",
+   "date": "2017–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On June 13, 2019 the Office of Special Counsel reported to President Trump that counselor Kellyanne Conway violated the Hatch Act on numerous occasions by disparaging Democratic presidential candidates while speaking in her official capacity on television and social media, calling the violations 'persistent, notorious, and deliberate.' It recommended her removal from federal service, reportedly the first such recommendation for a White House official; a March 2018 OSC finding had already found violations in the 2017 Alabama Senate race. The president did not discipline her.",
+   "response": "The White House called the findings 'deeply flawed' and a violation of Conway's free-speech and due-process rights; Conway had dismissed the law in a May 2019 interview.",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2019-06-13/osc-finds-kellyanne-conway-repeatedly-violated-the-hatch-act-recommends-removal-from-federal-service/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/06/13/732359174/kellyanne-conway-should-be-fired-for-violating-ethics-law-oversight-office-says"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fmbecerrahatch",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel finds HHS Secretary Xavier Becerra violated the Hatch Act",
+   "grade": "g2",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On April 18, 2023 the Office of Special Counsel sent President Biden a report finding that Health and Human Services Secretary Xavier Becerra violated the Hatch Act by expressing support for Sen. Alex Padilla's reelection while speaking in his official capacity at a 2022 event. Discipline of a Senate-confirmed appointee rests with the president; no discipline was reported.",
+   "response": "Becerra called it an 'inadvertent violation.'",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2023-04-18/osc-issues-report-to-the-president-finding-hhs-secretary-xavier-becerra-violated-the-hatch-act/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2023/04/us-investigative-agency-says-cabinet-secretary-violated-federal-political-activity-law"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmdeltorohatch",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel finds Navy Secretary Carlos Del Toro violated the Hatch Act",
+   "grade": "g2",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On September 5, 2024 the Office of Special Counsel reported to President Biden that Navy Secretary Carlos Del Toro violated the Hatch Act by advocating for and against presidential candidates while appearing in his official capacity during a January 2024 trip to the United Kingdom, including encouraging a vote for Biden in a BBC interview. OSC noted he had received at least three Hatch Act briefings, and Special Counsel Hampton Dellinger called his initial refusal to take responsibility 'troubling.' Discipline rested with the president; none was reported.",
+   "response": "Del Toro's lawyer first called the finding a mechanical application of the rules and noted he had self-reported; on September 14 Del Toro said he took responsibility and apologized.",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2024-09-05/osc-announces-hatch-act-enforcement-decisions/"
+    },
+    {
+     "name": "USNI News",
+     "url": "https://news.usni.org/2024/09/14/secnav-del-toro-apologizes-for-comments-behind-hatch-act-violations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmdurham",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel Durham faults FBI's Trump-Russia probe; his two trials end in acquittals",
+   "grade": "g4",
+   "date": "2019–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Special Counsel John Durham's May 15, 2023 report concluded the FBI opened the full Crossfire Hurricane investigation in 2016 on 'raw, unanalyzed, and uncorroborated intelligence' and that its handling of important aspects was 'seriously deficient.' It recommended no new charges. Durham's prosecution produced one guilty plea (FBI lawyer Kevin Clinesmith), and juries acquitted both defendants he took to trial, lawyer Michael Sussmann and analyst Igor Danchenko. The report did not disturb findings that Russia interfered in the 2016 election.",
+   "response": "The FBI said it had already addressed the missteps and that the senior officials involved had left; the inspector general had found the probe adequately predicated, which Durham disputed. Trump said the report showed he was 'scammed.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/05/15/1176219884/trump-russia-investigation-durham"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/special-counsel-issues-report-criticizing-fbi-launching-trump-russia-i-rcna84465"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmmccabe",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Inspector general finds FBI Deputy Director Andrew McCabe 'lacked candor'; firing later rescinded in settlement",
+   "grade": "g2",
+   "date": "2016–2022",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In April 2018 Justice Department Inspector General Michael Horowitz found that FBI Deputy Director Andrew McCabe lacked candor, three times under oath, about his role in authorizing a 2016 disclosure to the Wall Street Journal. Attorney General Jeff Sessions had fired him in March 2018, hours before he could retire with a full pension; prosecutors later declined to charge him. In a 2021–2022 settlement of his lawsuit, the Justice Department rescinded the firing and restored his pension, without altering the inspector general's finding.",
+   "response": "McCabe disputed the findings and called the process a pretext to fire him because of Trump's attacks; Horowitz said the settlement did not change his findings.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/04/13/602331134/justice-department-details-case-against-fired-deputy-fbi-director-mccabe"
+    },
+    {
+     "name": "NPR (settlement)",
+     "url": "https://www.npr.org/2021/10/14/1039690679/andrew-mccabe-lawsuit-trump-fbi"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fmcomeyig",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Inspector general finds FBI Director James Comey broke Justice policy in Clinton probe and with his Trump memos",
+   "grade": "g2",
+   "date": "2016–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A June 2018 Justice Department inspector general review found Comey's July 2016 announcement on the Clinton email case was 'inconsistent with Department policy,' departed from practice by criticizing uncharged conduct, and was insubordinate; it found no evidence that political bias affected the decision not to charge Clinton. An August 2019 report found Comey violated Justice and FBI policies on retention, handling and dissemination of FBI records by keeping memos of his conversations with President Trump and having one shared with a reporter. Prosecutors declined to charge him over the memos.",
+   "response": "Comey said nothing in the 2018 report made him think 'we did the wrong thing' and noted the 2019 report found no classified information was leaked to the media.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-the-inspector-general-report-reveals-about-comey-and-the-clinton-probe"
+    },
+    {
+     "name": "DOJ Inspector General report (2019)",
+     "url": "https://oig.justice.gov/reports/2019/o1902.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fmblackwater",
+   "area": "recent",
+   "level": "business",
+   "title": "Blackwater guards convicted for 2007 Nisour Square killings in Baghdad; Trump pardons them",
+   "grade": "g1",
+   "date": "2007–2020",
+   "year": 2014,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "On September 16, 2007 Blackwater Worldwide guards escorting a State Department convoy opened fire in Baghdad's Nisour Square, killing 14 Iraqi civilians, at least two of them children, by the U.S. count. A federal jury in 2014 convicted Nicholas Slatten of first-degree murder (he received life) and Paul Slough, Evan Liberty and Dustin Heard of manslaughter; after appeals and retrials the convictions stood. President Trump granted all four full pardons on December 22, 2020.",
+   "response": "Defense lawyers argued the guards fired in self-defense believing they were under attack and welcomed the pardons; Iraqi officials and a retired U.S. general condemned the pardons.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/949679837"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-pardons-security-contractors-involved-in-baghdad-massacre"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmkerik",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "Ex-NYPD Commissioner and Bush Homeland Security nominee Bernard Kerik pleads guilty to eight felonies",
+   "grade": "g1",
+   "date": "2004–2020",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Bernard Kerik, New York City police commissioner on 9/11 and President Bush's withdrawn 2004 nominee for Homeland Security secretary, pleaded guilty in November 2009 to eight felonies including tax fraud and lying to White House officials vetting him for the cabinet post. In February 2010 a judge sentenced him to four years, above the guideline range, plus about $188,000 in restitution; he served about three years. President Trump granted him a full pardon on February 18, 2020.",
+   "response": "Kerik apologized at sentencing; after the pardon he said Trump had told him to 'move on' and called it a second chance.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/trump-pardons-bernard-kerik-why-former-n-y-police-commissioner-n1138236"
+    },
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/amp/newyork/news/trump-pardons-former-nypd-commissioner-bernard-kerik-commutes-sentence-of-illinois-gov-blagojevich/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmtomprice",
+   "area": "trump1",
+   "level": "executive",
+   "title": "HHS inspector general: Secretary Tom Price's travel wasted at least $341,000 and broke federal rules",
+   "grade": "g2",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Health and Human Services Secretary Tom Price resigned in September 2017 after reports of his use of private charter jets. The HHS inspector general reported in July 2018 that 20 of 21 trips reviewed, including 12 charter flights, violated federal travel regulations, wasting at least $341,000, and recommended the department seek repayment. Price had repaid about $59,000 for his own and his wife's seats.",
+   "response": "Price's spokesman said the report showed paperwork and regulatory issues that were good-faith mistakes by staff.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/07/13/628849448/hhs-all-but-one-of-tom-prices-plane-trips-broke-federal-rules"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/agency-watchdog-slams-former-hhs-chief-tom-price-on-costly-travel"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fmcuomonursing",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "Comptroller audit: Cuomo administration undercounted nursing-home COVID deaths by about 4,100 and misled the public",
+   "grade": "g4",
+   "date": "2020–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "A January 2021 report by Attorney General Letitia James found the state Health Department undercounted nursing-home resident COVID deaths by as much as 50 percent by excluding residents who died in hospitals. State Comptroller Thomas DiNapoli's March 2022 audit confirmed that about 4,100 deaths (13,147 actual versus 9,076 reported) went unreported from April 2020 to February 2021 and said the public was 'misled by those at the highest level of state government through distortion and suppression of the facts.' The audits did not establish who personally directed the reporting, and no one was charged.",
+   "response": "Cuomo's spokesperson said the audit 'smacks of politics' and that the counting method did not change total deaths, since all deaths were reported somewhere.",
+   "sources": [
+    {
+     "name": "NY State Comptroller",
+     "url": "https://www.osc.ny.gov/press/releases/2022/03/dinapoli-states-pandemic-response-nursing-homes-hindered-ill-prepared-state-agency"
+    },
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/cuomo-covid-nursing-home-deaths-undercounted"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/03/16/cuomo-ny-health-agency-nursing-home-covid-deaths-report"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmflint",
+   "area": "biden",
+   "level": "state",
+   "state": "MI",
+   "title": "Flint water crisis prosecutions of ex-Gov. Rick Snyder and eight others end in dismissal",
+   "grade": "g3",
+   "date": "2014–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After Flint's 2014 switch to Flint River water under a state-appointed emergency manager exposed residents to lead and coincided with a deadly Legionnaires' disease outbreak, Michigan's attorney general in 2021 obtained 41 charges against nine defendants, including former Gov. Rick Snyder (misdemeanor willful neglect of duty) and his former health director (involuntary manslaughter), through a one-judge grand jury. In June 2022 the Michigan Supreme Court ruled 6–0 that a judge acting as a one-person grand jury could not issue indictments; the charges were dismissed and in 2023 the court declined to revive them, ending the prosecutions. Earlier cases had ended with misdemeanor no-contest pleas by several lower officials, and the state agreed to a $600 million civil settlement in 2020.",
+   "response": "Snyder's lawyers called the charges baseless and politically motivated; the prosecution team said the rulings denied Flint residents a trial on the merits.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/michigan-supreme-court-orders-charges-dismissed-against-ex-governor-8-others-over-flint-water"
+    },
+    {
+     "name": "Michigan Attorney General",
+     "url": "https://www.michigan.gov/ag/news/press-releases/2023/10/31/flint-water-prosecution-team-responds-to-michigan-supreme-courts-decision"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/10/05/1126884708/a-michigan-judge-drops-felony-charges-against-7-people-in-flint-water-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmpetraeus",
+   "area": "recent",
+   "level": "executive",
+   "title": "Former CIA Director David Petraeus pleads guilty to mishandling classified notebooks",
+   "grade": "g1",
+   "date": "2011–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "David Petraeus, the retired general who served as President Obama's CIA director until resigning in November 2012, pleaded guilty in March 2015 to one misdemeanor count of unauthorized removal and retention of classified material. Prosecutors said he gave his biographer access to eight 'black books' containing code words, covert officers' identities and other national defense information and kept them at home; investigators found none of it in the biography. On April 23, 2015 he was sentenced to two years' probation and a $100,000 fine; prosecutors did not pursue charges of lying to the FBI.",
+   "response": "Petraeus apologized in court; critics, including some later prosecuted leakers, said the misdemeanor deal showed a double standard.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/03/03/390443553/petraeus-enters-into-plea-agreement-on-criminal-charge"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/2015/04/23/apologetic-petraeus-gets-probation-for-leaking-secrets-to-his-mistress/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmvazquez",
+   "area": "trump1",
+   "level": "state",
+   "state": "PR",
+   "title": "Ex-Puerto Rico Gov. Wanda Vázquez pleads guilty in campaign-finance case; Trump pardons her",
+   "grade": "g1",
+   "date": "2020–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Wanda Vázquez Garced, governor of Puerto Rico in 2019–2021 (New Progressive Party, aligned with national Republicans), was indicted in 2022 on bribery-related charges alleging that a Venezuelan-Italian banker funded her campaign in exchange for replacing the territory's financial regulator. In August 2025, as trial neared, she pleaded guilty to a lesser federal campaign-finance violation, as did co-defendants banker Julio Herrera Velutini and former FBI agent Mark Rossini; prosecutors sought a year in prison. President Trump pardoned all three in January 2026, before sentencing.",
+   "response": "A White House official said her prosecution was politically motivated and that there was no quid pro quo; it said $3.5 million in donations to MAGA Inc. by the banker's daughter had nothing to do with the pardon. Puerto Rico's resident commissioner condemned the pardon.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-to-pardon-former-puerto-rico-gov-vazquez-in-campaign-finance-case-white-house-says"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-pardons-former-puerto-rican-gov-wanda-vazquez-garced-rcna254457"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "fmcherfilus",
+   "area": "biden",
+   "level": "congress",
+   "title": "Rep. Sheila Cherfilus-McCormick (D-FL) indicted on charges of stealing $5 million in FEMA funds for her campaign",
+   "grade": "g5",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "A federal grand jury in Miami indicted Rep. Sheila Cherfilus-McCormick and co-defendants in November 2025, alleging they diverted a $5 million FEMA overpayment made in July 2021 to her family's health-care company, Trinity Healthcare Services, under a COVID-19 vaccination staffing contract, laundered it through multiple accounts and used it to fund her 2021 congressional campaign, partly through straw donors. The charges carry a maximum of 53 years. The Office of Congressional Ethics and House Ethics Committee had been reviewing her finances since 2023. The charges are allegations; she is presumed innocent.",
+   "response": "Cherfilus-McCormick denied wrongdoing, pleaded not guilty and called the prosecution politically motivated.",
+   "sources": [
+    {
+     "name": "U.S. Justice Department",
+     "url": "https://www.justice.gov/opa/pr/south-florida-congresswoman-charged-stealing-5-million-fema-funds-and-making-illegal"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/11/20/g-s1-98482/sheila-cherfilus-mccormick-indicted-stealing-disaster-funds"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmridleythomas",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles politician Mark Ridley-Thomas (D) convicted of bribery over benefits for his son from USC",
+   "grade": "g1",
+   "date": "2017–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury in March 2023 convicted former Los Angeles County supervisor and city councilman Mark Ridley-Thomas of seven felonies, including bribery, conspiracy and honest-services fraud, for seeking benefits for his son from a University of Southern California social-work dean, including admission, a scholarship and a professorship, in exchange for supporting county contracts sought by the school. On August 28, 2023 he was sentenced to 42 months in prison and a $30,000 fine; the dean, Marilyn Flynn, had pleaded guilty. He was allowed to remain free while appealing to the Ninth Circuit.",
+   "response": "Ridley-Thomas maintained his innocence, said he never traded votes, and appealed; supporters said he was prosecuted for helping his son.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, Central District of California",
+     "url": "https://www.justice.gov/usao-cdca/pr/mark-ridley-thomas-sentenced-3-12-years-prison-corruptly-securing-benefits-son-school"
+    },
+    {
+     "name": "Fox LA",
+     "url": "https://www.foxla.com/news/mark-ridley-thomas-to-remain-free-during-appeal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmhubbell",
+   "area": "modern",
+   "level": "executive",
+   "title": "Associate Attorney General Webster Hubbell pleads guilty to defrauding his former law firm",
+   "grade": "g1",
+   "date": "1994–1999",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Webster Hubbell, a Clinton friend and former Rose Law Firm partner who became the Justice Department's No. 3 official in 1993, resigned in March 1994 and pleaded guilty in December 1994 to fraud and tax charges for overbilling the firm and its clients by about $400,000. He was sentenced in June 1995 to 21 months in prison and served about 16 months. Independent counsel Kenneth Starr later charged him with tax evasion and other counts; in 1999 he pleaded guilty to two lesser charges and received probation. Starr also scrutinized roughly $700,000 in consulting fees Hubbell received from Clinton allies after resigning, but no wrongdoing by the Clintons was charged.",
+   "response": "Hubbell apologized for the overbilling; Clinton allies said the consulting payments were acts of friendship and not hush money, and Hubbell said he had no damaging information about the Clintons.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/no-jail-time-for-clinton-pal/"
+    },
+    {
+     "name": "Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2016/may/06/hubbell-talks-of-prison-life-20160506/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "fmfedtrades",
+   "area": "biden",
+   "level": "executive",
+   "title": "Federal Reserve officials' 2020 trading: two regional presidents resign; inspector general finds no law broken but faults disclosures",
+   "grade": "g4",
+   "date": "2020–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After disclosures in 2021 that Dallas Fed President Robert Kaplan and Boston Fed President Eric Rosengren traded stocks or funds in 2020 while the Fed was intervening heavily in markets, both resigned and the Fed adopted stricter trading rules. The Fed inspector general's July 2022 memo addressed Chair Jerome Powell and Vice Chair Richard Clarida, who left in early 2022 after amending his disclosures. The inspector general's January 2024 report found Kaplan's and Rosengren's trades did not violate laws or Fed rules, but found Kaplan's 2020 disclosure deficient and said Rosengren's trading created the appearance of a conflict of interest; it called the rules then in force inadequate.",
+   "response": "Kaplan and Rosengren said their trades complied with the rules then in place; Sen. Elizabeth Warren called the inspector general's findings 'simply not credible' and urged an independent inspector general for the Fed.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2024/01/22/watchdog-report-is-critical-of-former-fed-officials-in-stock-trading-controversy.html"
+    },
+    {
+     "name": "Federal Reserve OIG",
+     "url": "https://oig.federalreserve.gov/releases/investigation-closing-reserve-bank-trading.pdf"
+    },
+    {
+     "name": "Federal Reserve OIG (Board trading, 2022)",
+     "url": "https://oig.federalreserve.gov/releases/investigation-closing-board-trading.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "fmcpa88b",
+   "area": "recent",
+   "level": "executive",
+   "title": "Inspector general: U.S. occupation authority in Iraq lacked controls over $8.8 billion handed to Iraqi ministries",
+   "grade": "g4",
+   "date": "2003–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "A January 30, 2005 audit by the Special Inspector General for Iraq Reconstruction, Stuart Bowen Jr., found the Coalition Provisional Authority, which governed Iraq from June 2003 to June 2004 under L. Paul Bremer, provided 'less than adequate controls' over about $8.8 billion of Iraq's own Development Fund money disbursed to Iraqi ministries, with no assurance it was properly used or accounted for. Auditors cited payrolls padded with ghost employees. The audit did not establish how much was stolen, and no CPA official was charged over the $8.8 billion; separate SIGIR cases led to convictions in a Hilla contracting ring.",
+   "response": "Bremer rejected the audit, saying it held the CPA to peacetime Western accounting standards that were unrealistic amid war and a collapsed Iraqi government, and that the money was Iraqi and went to keep ministries running.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna6887087"
+    },
+    {
+     "name": "SIGIR audit 05-004 (DTIC)",
+     "url": "https://apps.dtic.mil/sti/pdfs/ADA460443.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmneilbush",
+   "area": "modern",
+   "level": "business",
+   "title": "Regulators cite president's son Neil Bush for conflicts of interest at failed Silverado Savings",
+   "grade": "g2",
+   "date": "1985–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Neil Bush, son of then–Vice President and later President George H. W. Bush, was a director of Denver's Silverado Banking, Savings and Loan, which failed in December 1988 at a taxpayer cost of about $1 billion. In April 1991 the Office of Thrift Supervision ruled he had engaged in conflicts of interest by voting on loans to business partners, including developers Kenneth Good and Bill Walters, without adequate disclosure, and ordered him to avoid future conflicts; five other directors received tougher sanctions. Bush and other directors later contributed to a $49.5 million settlement of a federal civil suit without admitting wrongdoing.",
+   "response": "Neil Bush denied wrongdoing, said other officials knew of his ties and that he was targeted because of his father.",
+   "sources": [
+    {
+     "name": "Roanoke Times (1991)",
+     "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1991/rt9104/910419/04190261.htm"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/archive/6716030/running-with-a-bad-crowd-neil-bush-the-1-billion-silverado-debacle"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1990/0718/eneil.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "fmrajaratnam",
+   "area": "recent",
+   "level": "business",
+   "title": "Galleon hedge fund founder Raj Rajaratnam convicted in insider-trading ring, gets then-record 11 years",
+   "grade": "g1",
+   "date": "2009–2012",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A federal jury in May 2011 convicted Galleon Group founder Raj Rajaratnam on all 14 counts of conspiracy and securities fraud for trading on inside tips from corporate insiders, a case built in part on wiretaps, a first for a major insider-trading prosecution. In October 2011 he was sentenced to 11 years, then the longest prison term for insider trading, plus a fine and forfeiture. Former Goldman Sachs director Rajat Gupta, who passed him boardroom information, was convicted in 2012.",
+   "response": "Rajaratnam maintained his trades were based on research and appealed; the conviction was upheld.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/10/13/141318071/11-year-sentence-for-hedge-fund-boss-rajaratnam"
+    },
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://justice.gov/archive/usao/nys/pressreleases/October11/rajaratnamrajsentencingpr.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "fmclinesmith",
+   "area": "trump1",
+   "level": "executive",
+   "title": "FBI lawyer Kevin Clinesmith pleads guilty to altering CIA email used in Carter Page surveillance",
+   "grade": "g1",
+   "date": "2017–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Kevin Clinesmith, an FBI lawyer on the Crossfire Hurricane team, pleaded guilty in August 2020 to making a false statement after altering a CIA email in 2017 to say Carter Page was 'not a source' for the CIA, when the CIA had reported he was one; the email supported the final FISA renewal. The Justice Department inspector general found the alteration and referred him for prosecution; the case was brought by Special Counsel John Durham. In January 2021 he was sentenced to 12 months' probation and 400 hours of community service, the only conviction from Durham's inquiry.",
+   "response": "Clinesmith said he believed the information he added was accurate and that he did not intend to mislead the court, and apologized.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/miami/news/john-durham-report-released-special-counsel-fbi-trump-russia-investigation"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/785525132"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
   }
  ],
  "links": [
@@ -59212,6 +59867,237 @@
    "to": "ctillman",
    "type": "documented_sequence",
    "why": "The pleas were prosecutions under the corporate-contribution ban that began with the 1907 Tillman Act."
+  },
+  {
+   "id": "L2247",
+   "from": "fmrobbsilberman",
+   "to": "piraqwmd",
+   "type": "documented_sequence",
+   "why": "The commission was created in 2004 after prewar claims about Iraqi weapons were not borne out, and it reviewed the intelligence behind them."
+  },
+  {
+   "id": "L2248",
+   "from": "fmrobbsilberman",
+   "to": "pgsscireport",
+   "type": "timing_or_shared_actors",
+   "why": "Both the 2004 Senate report and the 2005 presidential commission found the prewar WMD assessments unsupported."
+  },
+  {
+   "id": "L2249",
+   "from": "pgsscireport",
+   "to": "fmssciphase2",
+   "type": "documented_sequence",
+   "why": "Phase II was the committee's promised follow-up to its 2004 Phase I report, examining how officials used the intelligence."
+  },
+  {
+   "id": "L2250",
+   "from": "fmssciphase2",
+   "to": "nnsaddamlink",
+   "type": "timing_or_shared_actors",
+   "why": "Phase II found statements on an Iraq–al-Qaeda relationship were not supported by the intelligence, matching the 9/11 Commission's conclusion."
+  },
+  {
+   "id": "L2251",
+   "from": "fmconwayhatch",
+   "to": "zhatchosc",
+   "type": "timing_or_shared_actors",
+   "why": "The 2019 Conway recommendation preceded OSC's 2021 finding that 13 senior Trump officials violated the Hatch Act, with the same enforcement gap."
+  },
+  {
+   "id": "L2252",
+   "from": "nhatch",
+   "to": "fmconwayhatch",
+   "type": "documented_sequence",
+   "why": "OSC applied the 1939 Hatch Act's bar on political activity in an official capacity to the White House counselor."
+  },
+  {
+   "id": "L2253",
+   "from": "fmbecerrahatch",
+   "to": "ykjphatch",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Special Counsel Hatch Act findings against senior Biden officials, left to the president to discipline."
+  },
+  {
+   "id": "L2254",
+   "from": "fmbecerrahatch",
+   "to": "fmdeltorohatch",
+   "type": "timing_or_shared_actors",
+   "why": "OSC found a second Biden cabinet-level official in violation the following year."
+  },
+  {
+   "id": "L2255",
+   "from": "nhatch",
+   "to": "fmdeltorohatch",
+   "type": "documented_sequence",
+   "why": "OSC applied the Hatch Act to a service secretary's official-capacity statements abroad."
+  },
+  {
+   "id": "L2256",
+   "from": "pgcrossfire",
+   "to": "fmclinesmith",
+   "type": "documented_sequence",
+   "why": "The inspector general's review found Clinesmith's altered email and referred him for prosecution."
+  },
+  {
+   "id": "L2257",
+   "from": "fmclinesmith",
+   "to": "fmdurham",
+   "type": "documented_sequence",
+   "why": "Clinesmith's plea was the only conviction produced by Durham's special counsel inquiry."
+  },
+  {
+   "id": "L2258",
+   "from": "fmdurham",
+   "to": "pgcrossfire",
+   "type": "timing_or_shared_actors",
+   "why": "Durham disputed the inspector general's conclusion that the Russia investigation was adequately predicated."
+  },
+  {
+   "id": "L2259",
+   "from": "fmcomeyig",
+   "to": "pclintonemail",
+   "type": "documented_sequence",
+   "why": "The 2018 inspector general report reviewed Comey's handling of the Clinton email investigation and his July 2016 announcement."
+  },
+  {
+   "id": "L2260",
+   "from": "fmmccabe",
+   "to": "fmcomeyig",
+   "type": "timing_or_shared_actors",
+   "why": "Both FBI leaders were faulted by the same inspector general in 2018 for conduct during the 2016 investigations."
+  },
+  {
+   "id": "L2261",
+   "from": "fmcomeyig",
+   "to": "comeyjames",
+   "type": "timing_or_shared_actors",
+   "why": "Comey, faulted but not charged after the 2019 memo review, was later indicted in 2025; shared actor only."
+  },
+  {
+   "id": "L2262",
+   "from": "fmblackwater",
+   "to": "pmuellerpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Trump pardoned the Blackwater guards in the same December 2020 clemency batch as Russia-probe defendants."
+  },
+  {
+   "id": "L2263",
+   "from": "fmblackwater",
+   "to": "phalliburton",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve private contractors in the Iraq war whose conduct drew federal scrutiny."
+  },
+  {
+   "id": "L2264",
+   "from": "fmkerik",
+   "to": "cblago",
+   "type": "timing_or_shared_actors",
+   "why": "Trump pardoned Kerik on February 18, 2020, the same day he commuted Blagojevich's sentence."
+  },
+  {
+   "id": "L2265",
+   "from": "fmtomprice",
+   "to": "tcpruittbooth",
+   "type": "timing_or_shared_actors",
+   "why": "Price's travel and Pruitt's spending were parallel first-term inspector general and GAO findings on cabinet expenses."
+  },
+  {
+   "id": "L2266",
+   "from": "fmtomprice",
+   "to": "tczinkeig",
+   "type": "timing_or_shared_actors",
+   "why": "Another first-term cabinet secretary faulted by his department's inspector general."
+  },
+  {
+   "id": "L2267",
+   "from": "fmcuomonursing",
+   "to": "ccuomo",
+   "type": "timing_or_shared_actors",
+   "why": "The nursing-home audit came after Cuomo resigned in 2021 over the attorney general's harassment report; same official."
+  },
+  {
+   "id": "L2268",
+   "from": "fmvazquez",
+   "to": "fojohpardon",
+   "type": "timing_or_shared_actors",
+   "why": "Both pardons of foreign or territorial leaders convicted in U.S. courts came within weeks of each other."
+  },
+  {
+   "id": "L2269",
+   "from": "cskilling",
+   "to": "fmridleythomas",
+   "type": "documented_sequence",
+   "why": "Ridley-Thomas was convicted of honest-services fraud as narrowed by Skilling to bribery and kickback schemes."
+  },
+  {
+   "id": "L2270",
+   "from": "pwhitewater",
+   "to": "fmhubbell",
+   "type": "documented_sequence",
+   "why": "Independent counsel Starr's Whitewater probe produced Hubbell's prosecutions and examined payments he received from Clinton allies."
+  },
+  {
+   "id": "L2271",
+   "from": "cstockact",
+   "to": "fmfedtrades",
+   "type": "timing_or_shared_actors",
+   "why": "Both address officials trading on access to market-moving information; the Fed tightened its own rules after 2021."
+  },
+  {
+   "id": "L2272",
+   "from": "xcovidtrades",
+   "to": "fmfedtrades",
+   "type": "timing_or_shared_actors",
+   "why": "Senators' and Fed officials' trades in the 2020 COVID market turmoil drew parallel scrutiny."
+  },
+  {
+   "id": "L2273",
+   "from": "fmcpa88b",
+   "to": "gchilla",
+   "type": "timing_or_shared_actors",
+   "why": "The same inspector general's office uncovered the Hilla bribery ring while auditing CPA money management."
+  },
+  {
+   "id": "L2274",
+   "from": "fmcpa88b",
+   "to": "phalliburton",
+   "type": "timing_or_shared_actors",
+   "why": "Both are wartime audits questioning billions in Iraq spending."
+  },
+  {
+   "id": "L2275",
+   "from": "psandl",
+   "to": "fmneilbush",
+   "type": "documented_sequence",
+   "why": "Silverado was one of the thrift failures of the savings-and-loan collapse that drew federal enforcement against directors."
+  },
+  {
+   "id": "L2276",
+   "from": "pkeating5",
+   "to": "fmneilbush",
+   "type": "timing_or_shared_actors",
+   "why": "Both are 1991 official findings from the savings-and-loan collapse involving politically connected figures."
+  },
+  {
+   "id": "L2277",
+   "from": "fmbcci",
+   "to": "bhsbc",
+   "type": "timing_or_shared_actors",
+   "why": "Both are major banks penalized for laundering illicit money through the U.S. financial system."
+  },
+  {
+   "id": "L2278",
+   "from": "fmrajaratnam",
+   "to": "ccollins",
+   "type": "timing_or_shared_actors",
+   "why": "Both are insider-trading convictions passing boardroom information to traders."
+  },
+  {
+   "id": "L2279",
+   "from": "fmpetraeus",
+   "to": "pclintonemail",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases about senior officials' handling of classified information were frequently compared for consistency of charging decisions."
   }
  ],
  "threads": [

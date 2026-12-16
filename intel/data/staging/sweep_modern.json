@@ -148,29 +148,6 @@
    ]
   },
   {
-   "id": "fmfisaig",
-   "area": "trump1",
-   "level": "executive",
-   "title": "Inspector general finds 17 significant errors in FBI's Carter Page surveillance applications; FBI lawyer later pleads guilty",
-   "grade": "g2",
-   "date": "2016–2020",
-   "year": 2019,
-   "president": "Donald Trump",
-   "party": "None",
-   "finding": "Justice Department Inspector General Michael Horowitz's December 2019 report found 17 significant errors or omissions in the four FISA applications to surveil former Trump campaign adviser Carter Page, filed from October 2016 (Obama administration) through June 2017 (Trump administration), and said the FBI team failed to ensure they were accurate and complete. It found the Crossfire Hurricane investigation had adequate predication and no documentary or testimonial evidence that political bias drove the decision to seek surveillance. FBI lawyer Kevin Clinesmith, referred by the inspector general, pleaded guilty in 2020 to altering a CIA email to say Page was 'not a source.'",
-   "response": "Attorney General Barr accepted the criticism of the surveillance process but rejected the finding that the investigation was adequately predicated; the FBI announced corrective actions.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/785525132"
-    },
-    {
-     "name": "Senate Judiciary: Horowitz testimony",
-     "url": "https://www.judiciary.senate.gov/download/horowitz-testimony?download=1"
-    }
-   ]
-  },
-  {
    "id": "fmdurham",
    "area": "biden",
    "level": "executive",
@@ -607,5 +584,204 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "fmrobbsilberman",
+   "to": "piraqwmd",
+   "type": "s",
+   "why": "The commission was created in 2004 after prewar claims about Iraqi weapons were not borne out, and it reviewed the intelligence behind them."
+  },
+  {
+   "from": "fmrobbsilberman",
+   "to": "pgsscireport",
+   "type": "t",
+   "why": "Both the 2004 Senate report and the 2005 presidential commission found the prewar WMD assessments unsupported."
+  },
+  {
+   "from": "pgsscireport",
+   "to": "fmssciphase2",
+   "type": "s",
+   "why": "Phase II was the committee's promised follow-up to its 2004 Phase I report, examining how officials used the intelligence."
+  },
+  {
+   "from": "fmssciphase2",
+   "to": "nnsaddamlink",
+   "type": "t",
+   "why": "Phase II found statements on an Iraq–al-Qaeda relationship were not supported by the intelligence, matching the 9/11 Commission's conclusion."
+  },
+  {
+   "from": "fmconwayhatch",
+   "to": "zhatchosc",
+   "type": "t",
+   "why": "The 2019 Conway recommendation preceded OSC's 2021 finding that 13 senior Trump officials violated the Hatch Act, with the same enforcement gap."
+  },
+  {
+   "from": "nhatch",
+   "to": "fmconwayhatch",
+   "type": "s",
+   "why": "OSC applied the 1939 Hatch Act's bar on political activity in an official capacity to the White House counselor."
+  },
+  {
+   "from": "fmbecerrahatch",
+   "to": "ykjphatch",
+   "type": "t",
+   "why": "Both are Special Counsel Hatch Act findings against senior Biden officials, left to the president to discipline."
+  },
+  {
+   "from": "fmbecerrahatch",
+   "to": "fmdeltorohatch",
+   "type": "t",
+   "why": "OSC found a second Biden cabinet-level official in violation the following year."
+  },
+  {
+   "from": "nhatch",
+   "to": "fmdeltorohatch",
+   "type": "s",
+   "why": "OSC applied the Hatch Act to a service secretary's official-capacity statements abroad."
+  },
+  {
+   "from": "pgcrossfire",
+   "to": "fmclinesmith",
+   "type": "s",
+   "why": "The inspector general's review found Clinesmith's altered email and referred him for prosecution."
+  },
+  {
+   "from": "fmclinesmith",
+   "to": "fmdurham",
+   "type": "s",
+   "why": "Clinesmith's plea was the only conviction produced by Durham's special counsel inquiry."
+  },
+  {
+   "from": "fmdurham",
+   "to": "pgcrossfire",
+   "type": "t",
+   "why": "Durham disputed the inspector general's conclusion that the Russia investigation was adequately predicated."
+  },
+  {
+   "from": "fmcomeyig",
+   "to": "pclintonemail",
+   "type": "s",
+   "why": "The 2018 inspector general report reviewed Comey's handling of the Clinton email investigation and his July 2016 announcement."
+  },
+  {
+   "from": "fmmccabe",
+   "to": "fmcomeyig",
+   "type": "t",
+   "why": "Both FBI leaders were faulted by the same inspector general in 2018 for conduct during the 2016 investigations."
+  },
+  {
+   "from": "fmcomeyig",
+   "to": "comeyjames",
+   "type": "t",
+   "why": "Comey, faulted but not charged after the 2019 memo review, was later indicted in 2025; shared actor only."
+  },
+  {
+   "from": "fmblackwater",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Trump pardoned the Blackwater guards in the same December 2020 clemency batch as Russia-probe defendants."
+  },
+  {
+   "from": "fmblackwater",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Both involve private contractors in the Iraq war whose conduct drew federal scrutiny."
+  },
+  {
+   "from": "fmkerik",
+   "to": "cblago",
+   "type": "t",
+   "why": "Trump pardoned Kerik on February 18, 2020, the same day he commuted Blagojevich's sentence."
+  },
+  {
+   "from": "fmtomprice",
+   "to": "tcpruittbooth",
+   "type": "t",
+   "why": "Price's travel and Pruitt's spending were parallel first-term inspector general and GAO findings on cabinet expenses."
+  },
+  {
+   "from": "fmtomprice",
+   "to": "tczinkeig",
+   "type": "t",
+   "why": "Another first-term cabinet secretary faulted by his department's inspector general."
+  },
+  {
+   "from": "fmcuomonursing",
+   "to": "ccuomo",
+   "type": "t",
+   "why": "The nursing-home audit came after Cuomo resigned in 2021 over the attorney general's harassment report; same official."
+  },
+  {
+   "from": "fmvazquez",
+   "to": "fojohpardon",
+   "type": "t",
+   "why": "Both pardons of foreign or territorial leaders convicted in U.S. courts came within weeks of each other."
+  },
+  {
+   "from": "cskilling",
+   "to": "fmridleythomas",
+   "type": "s",
+   "why": "Ridley-Thomas was convicted of honest-services fraud as narrowed by Skilling to bribery and kickback schemes."
+  },
+  {
+   "from": "pwhitewater",
+   "to": "fmhubbell",
+   "type": "s",
+   "why": "Independent counsel Starr's Whitewater probe produced Hubbell's prosecutions and examined payments he received from Clinton allies."
+  },
+  {
+   "from": "cstockact",
+   "to": "fmfedtrades",
+   "type": "t",
+   "why": "Both address officials trading on access to market-moving information; the Fed tightened its own rules after 2021."
+  },
+  {
+   "from": "xcovidtrades",
+   "to": "fmfedtrades",
+   "type": "t",
+   "why": "Senators' and Fed officials' trades in the 2020 COVID market turmoil drew parallel scrutiny."
+  },
+  {
+   "from": "fmcpa88b",
+   "to": "gchilla",
+   "type": "t",
+   "why": "The same inspector general's office uncovered the Hilla bribery ring while auditing CPA money management."
+  },
+  {
+   "from": "fmcpa88b",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Both are wartime audits questioning billions in Iraq spending."
+  },
+  {
+   "from": "psandl",
+   "to": "fmneilbush",
+   "type": "s",
+   "why": "Silverado was one of the thrift failures of the savings-and-loan collapse that drew federal enforcement against directors."
+  },
+  {
+   "from": "pkeating5",
+   "to": "fmneilbush",
+   "type": "t",
+   "why": "Both are 1991 official findings from the savings-and-loan collapse involving politically connected figures."
+  },
+  {
+   "from": "fmbcci",
+   "to": "bhsbc",
+   "type": "t",
+   "why": "Both are major banks penalized for laundering illicit money through the U.S. financial system."
+  },
+  {
+   "from": "fmrajaratnam",
+   "to": "ccollins",
+   "type": "t",
+   "why": "Both are insider-trading convictions passing boardroom information to traders."
+  },
+  {
+   "from": "fmpetraeus",
+   "to": "pclintonemail",
+   "type": "t",
+   "why": "Both cases about senior officials' handling of classified information were frequently compared for consistency of charging decisions."
+  }
+ ]
 }
