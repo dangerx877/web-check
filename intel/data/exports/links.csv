@@ -2162,3 +2162,55 @@ L2160,ggarfield,fpendleton,documented_sequence,Garfield's assassination by a dis
 L2161,wsenethics,seensign,documented_sequence,The Senate ethics committee created after the Bobby Baker case found 'substantial credible evidence' against Ensign in 2011 and referred him to the Justice Department.
 L2162,hmhousecode,crangel,documented_sequence,The House ethics committee and conduct code created in 1967–68 are the process under which Rangel was censured in 2010.
 L2163,witt,citt,timing_or_shared_actors,"Same 1971–72 ITT antitrust settlement and convention-pledge affair, filed under the executive and business lanes."
+L2164,gpkosovo,wwarpowers,documented_sequence,The Kosovo campaign ran past the 60-day clock set by the 1973 War Powers Resolution.
+L2165,gpkosovo,gpkosovovote,documented_sequence,"The air campaign prompted the April 1999 House votes on authorization, war and withdrawal."
+L2166,gpkosovo,gpcampbell,documented_sequence,Members sued after the bombing continued without House authorization.
+L2167,gpkosovovote,gpcampbell,documented_sequence,The plaintiffs cited the failed 213–213 authorization vote.
+L2168,gpkosovovote,gpolckosovo,documented_sequence,OLC relied on the Kosovo supplemental appropriation Congress passed in 1999.
+L2169,gpkosovo,gpolckosovo,documented_sequence,OLC's 2000 opinion justified continuing the Kosovo hostilities past 60 days.
+L2170,gpolckosovo,wwarpowers,documented_sequence,The opinion read around the Resolution's Section 8(a) bar on inferring authorization from appropriations.
+L2171,gpkosovo,plibya,timing_or_shared_actors,Both presidents continued air campaigns past the 60-day limit without authorization.
+L2172,gpolckosovo,coboatolc,timing_or_shared_actors,Both are Justice Department opinions supplying legal grounds for uses of force Congress did not authorize.
+L2173,gpcampbell,iran,timing_or_shared_actors,Courts' refusal to hear members' war-powers suits leaves disputes like the 2026 Iran war to the political branches.
+L2174,gpkosovo,venezuela,timing_or_shared_actors,Both involve sustained military action without congressional authorization.
+L2175,gpdtasign,gpabatask,documented_sequence,"Bush's signing statements, including on the detainee-treatment ban, led the ABA to form its 2006 task force."
+L2176,gpabatask,gpobamasign,documented_sequence,Obama's 2009 memo responded to public criticism of Bush-era signing statements.
+L2177,gpgaosign,gpobamasign,timing_or_shared_actors,GAO's findings on agency noncompliance preceded Obama's review of signing statements.
+L2178,gpdtasign,gpgaosign,timing_or_shared_actors,GAO tested whether objections in Bush's signing statements were followed by noncompliance.
+L2179,gpdtasign,ptorturememo,timing_or_shared_actors,The signing statement reserved authority over interrogation limits while OLC memos had authorized harsh methods.
+L2180,gpdtasign,pciatorture,timing_or_shared_actors,The detainee-treatment ban and its signing statement came during the CIA interrogation program.
+L2181,gpobamasign,gptrumpsign,timing_or_shared_actors,Trump continued and expanded the signing-statement practice.
+L2182,gptrumpsign,impound,timing_or_shared_actors,Both assert presidential authority not to carry out parts of laws Congress passed.
+L2183,gptiktok2020,tnpafaca,timing_or_shared_actors,"After courts blocked the IEEPA-based ban, Congress passed a statute forcing divestiture."
+L2184,tnpafaca,gptiktokeo,documented_sequence,Trump ordered non-enforcement of the law the Supreme Court had just upheld.
+L2185,gptiktokeo,tntiktoknonenf,documented_sequence,The non-enforcement orders underpinned the attorney general's letters assuring companies they would not be penalized.
+L2186,gptiktokeo,tntiktokjv,documented_sequence,The repeated delays kept TikTok operating until the U.S. joint venture closed.
+L2187,gptiktokeo,impound,timing_or_shared_actors,Both involve declining to execute statutes as Congress wrote them.
+L2188,gppatriot,gpnsl2007,documented_sequence,The PATRIOT Act expanded the NSL authority the inspector general found misused.
+L2189,gpnsl2007,gpnsl2008,documented_sequence,The 2008 report followed up on the 2007 recommendations.
+L2190,gpnsl2007,gpexigent,documented_sequence,"The 2007 report first identified exigent letters, leading to the 2010 review."
+L2191,gppatriot,gpnslgag,documented_sequence,The challenged gag provisions were part of the NSL statute as amended by the PATRIOT Act and its 2006 reauthorization.
+L2192,gppatriot,pgbulk215,documented_sequence,The NSA bulk phone-records program was approved under PATRIOT Act Section 215.
+L2193,gppatriot,pibulk215,documented_sequence,ACLU v. Clapper held Section 215 never authorized bulk collection.
+L2194,pibulk215,gpusafreedom,documented_sequence,"Weeks after the ruling, Congress ended bulk collection in the USA Freedom Act."
+L2195,gppatriot,gpusafreedom,documented_sequence,The USA Freedom Act reenacted and modified lapsed PATRIOT provisions.
+L2196,gppatriot,wfisa,documented_sequence,The PATRIOT Act amended the 1978 FISA framework.
+L2197,gpnsl2007,wigact,documented_sequence,The inspector-general system begun in 1978 (extended to Justice in 1988) produced the NSL findings.
+L2198,gpdhsact,gpdhsrgv,documented_sequence,"The Act created DHS and its inspector general, which reported on Border Patrol overcrowding."
+L2199,gpdhsact,ymayorkas,documented_sequence,The Act created the secretary's post whose holder was impeached in 2024.
+L2200,gpdhsact,piwolfgao,documented_sequence,GAO's ruling turned on DHS succession rules under the Homeland Security Act and Vacancies Act.
+L2201,gpdhsact,gckatrinanobid,documented_sequence,"The Act moved FEMA into DHS, whose inspector general reviewed Katrina contracts."
+L2202,gpdhsact,gpdhstexts,documented_sequence,The Act moved the Secret Service into DHS under the DHS inspector general's oversight.
+L2203,gpdhsrgv,pfamsep,timing_or_shared_actors,The overcrowding findings came during the same period of border detention policies.
+L2204,gpdhsrgv,deaths,timing_or_shared_actors,Both document conditions in immigration custody.
+L2205,gpdhstexts,igs,timing_or_shared_actors,Both raise questions about inspector-general independence and effectiveness.
+L2206,gplaoswar,gpsymington,documented_sequence,The Symington subcommittee's hearings exposed the extent of the Laos war to Congress.
+L2207,gplaoswar,gplaosbomb,documented_sequence,The covert war included the bombing campaign whose ordnance still causes casualties.
+L2208,gpsymington,gpcasechurch,timing_or_shared_actors,"After the Laos disclosures, Congress cut off funds for combat in Laos and the rest of Indochina."
+L2209,gplaoswar,cucambodia,timing_or_shared_actors,Both were secret U.S. bombing campaigns in neutral countries kept from Congress.
+L2210,gplaoswar,wtonkin,timing_or_shared_actors,The Tonkin Resolution was cited as authority for operations across Southeast Asia.
+L2211,gplaoswar,wchurch,timing_or_shared_actors,"The Church Committee later examined CIA covert operations, including paramilitary programs."
+L2212,gpcasechurch,wwarpowers,timing_or_shared_actors,Both 1973 measures reasserted congressional control over war.
+L2213,gpcasechurch,kapprops,documented_sequence,Case–Church used Congress's appropriations power to end combat funding.
+L2214,gpreynolds1792,gpreynolds,documented_sequence,Callender's 1797 publication of the 1792 documents prompted Hamilton's pamphlet.
+L2215,gpreynolds,hfirstparties,timing_or_shared_actors,The fight pitted Federalist Hamilton against Democratic-Republican Monroe during early party conflict.

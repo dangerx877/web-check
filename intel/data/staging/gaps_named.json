@@ -1,0 +1,941 @@
+{
+ "items": [
+  {
+   "id": "gpkosovo",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton continues Kosovo air war past the War Powers Resolution's 60-day limit without authorization",
+   "grade": "g4",
+   "date": "March 24–June 10, 1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "President Clinton committed U.S. forces to NATO's 78-day air campaign against Yugoslavia over Kosovo beginning March 24, 1999. Congress never passed an authorization, and the bombing continued past the 60-day point at which the War Powers Resolution requires withdrawal absent congressional approval. No court ruled on the merits.",
+   "response": "The administration said its actions were consistent with the War Powers Resolution because Congress had approved emergency funding for the operation; critics noted the Resolution says appropriations do not count as authorization.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2013/sep/04/peter-king/rep-peter-king-says-bill-clinton-continued-kosovo-/"
+    },
+    {
+     "name": "Salon",
+     "url": "https://salon.com/1999/05/06/war"
+    }
+   ]
+  },
+  {
+   "id": "gpkosovovote",
+   "area": "modern",
+   "level": "congress",
+   "title": "House deadlocks 213–213 on authorizing Kosovo air strikes, then funds the operation",
+   "grade": "dt",
+   "date": "April 28 – May 1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "On April 28, 1999, the House tied 213–213 on a Senate-passed concurrent resolution authorizing air and missile strikes against Yugoslavia, so it failed; 26 Democrats opposed it and 31 Republicans supported it. The House also rejected a declaration of war and a resolution ordering withdrawal. Congress then passed an emergency supplemental appropriation (Pub. L. 106-31) paying for the operation.",
+   "response": "Supporters said the funding showed support for the troops; opponents said the tie vote showed Congress had not approved the war.",
+   "sources": [
+    {
+     "name": "Congressional Record (govinfo)",
+     "url": "https://www.govinfo.gov/link/crec/145/H/2414"
+    },
+    {
+     "name": "Global Policy Forum",
+     "url": "https://archive.globalpolicy.org/security/issues/kosovo37.htm"
+    }
+   ]
+  },
+  {
+   "id": "gpcampbell",
+   "area": "modern",
+   "level": "courts",
+   "title": "Campbell v. Clinton: courts dismiss members' War Powers suit over Kosovo for lack of standing",
+   "grade": "wn",
+   "date": "1999–2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Rep. Tom Campbell (R-CA) and other House members sued, arguing President Clinton violated the War Powers Resolution and the Constitution by continuing the Kosovo bombing after the House refused to authorize it. The district court dismissed for lack of standing, and the D.C. Circuit affirmed on February 18, 2000 (203 F.3d 19), holding that members of Congress could not sue the president over the alleged violation.",
+   "response": "The Justice Department argued the members lacked standing and that Congress retained political remedies such as cutting off funds.",
+   "sources": [
+    {
+     "name": "D.C. Circuit opinion",
+     "url": "https://media.cadc.uscourts.gov/opinions/docs/2000/02/99-5214a.txt"
+    },
+    {
+     "name": "Justice Department brief",
+     "url": "https://www.justice.gov/osg/brief/campbell-v-clinton-opposition"
+    }
+   ]
+  },
+  {
+   "id": "gpolckosovo",
+   "area": "modern",
+   "level": "executive",
+   "title": "Justice Department OLC rules Kosovo funding law authorized hostilities beyond 60 days",
+   "grade": "g4",
+   "date": "December 19, 2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The Office of Legal Counsel's opinion 'Authorization for Continuing Hostilities in Kosovo' concluded that the Kosovo emergency supplemental appropriation (Pub. L. 106-31) authorized continuing hostilities after the War Powers Resolution's 60-day period, despite Section 8(a), which says appropriations shall not be inferred as authorization. It did not address the constitutionality of the original strikes. The opinion has been cited in later war-powers debates.",
+   "response": "OLC said Congress 'clearly intended to authorize continuing military operations.' Critics, including former OLC head Jack Goldsmith, said the reasoning never explained the strikes' original constitutional basis.",
+   "sources": [
+    {
+     "name": "Justice Department OLC",
+     "url": "https://www.justice.gov/sites/default/files/olc/opinions/2000/12/31/op-olc-v024-p0327.pdf"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/potential-relevance-olcs-kosovo-war-powers-resolution-opinion-syria-debate"
+    }
+   ]
+  },
+  {
+   "id": "gpdtasign",
+   "area": "recent",
+   "level": "president",
+   "title": "Bush signing statement reserves power to construe McCain detainee-treatment ban",
+   "grade": "g4",
+   "date": "December 30, 2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "After Congress passed Sen. John McCain's Detainee Treatment Act banning cruel, inhuman or degrading treatment of detainees by veto-proof margins, President Bush signed it with a statement saying he would construe it consistent with his constitutional authority over the executive branch and as commander in chief. Critics said it signaled he did not consider himself bound. No court ruled on the statement.",
+   "response": "The administration said signing statements protect the president's constitutional prerogatives and that predecessors used them; critics including Sens. Leahy and Specter said they intrude on Congress's power.",
+   "sources": [
+    {
+     "name": "Cato Institute",
+     "url": "https://www.cato.org/blog/obamas-first-signing-statement.md"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2009/03/obama-proposes-limits-on-presidential/"
+    }
+   ]
+  },
+  {
+   "id": "gpabatask",
+   "area": "recent",
+   "level": "president",
+   "title": "ABA task force says Bush signing statements 'undermine the rule of law'",
+   "grade": "g4",
+   "date": "July 24, 2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "An American Bar Association task force appointed by ABA President Michael Greco reported that presidents issued fewer than 600 signing statements challenging bill provisions from 1789 to 2000, and that the frequency and purpose of such statements changed dramatically under President Bush, who challenged hundreds of provisions (the Boston Globe counted more than 750). It recommended presidents veto bills they consider unconstitutional; the ABA House of Delegates adopted the recommendations. The ABA is a private body, not a court.",
+   "response": "The White House said the statements were lawful and in line with past practice; conservative critics such as Ed Whelan argued the report overstated the numbers and misread their effect.",
+   "sources": [
+    {
+     "name": "ABA report (supremecourt.gov copy)",
+     "url": "https://www.supremecourt.gov/opinions/URLs_Cited/OT2009/08-861/ABA_Task_Force_%20Pres_Signing_Statements.PDF"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2006/07/26/5584522/why-the-bar-would-rather-bush-use-vetoes"
+    },
+    {
+     "name": "National Review",
+     "url": "https://www.nationalreview.com/bench-memos/aba-report-presidential-signing-statements-critique-part-ii-ed-whelan/amp/"
+    }
+   ]
+  },
+  {
+   "id": "gpgaosign",
+   "area": "recent",
+   "level": "executive",
+   "title": "GAO: agencies did not carry out 6 of 19 sampled provisions Bush's signing statements objected to",
+   "grade": "g2",
+   "date": "June 18, 2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "GAO's decision B-308603 examined 19 provisions in fiscal 2006 appropriations acts that President Bush's signing statements had objected to. It found 10 were executed as written, 6 were not, and 3 were not triggered. GAO did not judge the constitutional merits and later testified it could not conclude the noncompliance was caused by the signing statements.",
+   "response": "The administration maintained the statements were routine constitutional reservations; Democratic leaders said the findings showed agencies ignoring public law.",
+   "sources": [
+    {
+     "name": "GAO B-308603",
+     "url": "https://www.gao.gov/products/b-308603"
+    },
+    {
+     "name": "GAO-08-553T testimony",
+     "url": "https://www.gao.gov/products/gao-08-553t"
+    }
+   ]
+  },
+  {
+   "id": "gpobamasign",
+   "area": "recent",
+   "level": "president",
+   "title": "Obama memo pledges restraint on signing statements, then issues dozens challenging provisions",
+   "grade": "g4",
+   "date": "March 9, 2009 – 2017",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "President Obama's March 9, 2009 memorandum told agencies to consult the attorney general before relying on Bush-era signing statements to disregard a statute and promised to use constitutional objections with 'caution and restraint.' He went on to issue about 37 signing statements, including objections to provisions on detainee transfers and other national-security matters. Critics from both parties said he continued a practice he had criticized as a candidate.",
+   "response": "The White House said the statements stated legitimate constitutional objections openly and in limited form.",
+   "sources": [
+    {
+     "name": "Federal Register memo",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2009-03-11/pdf/E9-5442.pdf"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2016/dec/26/obama-circumvents-constitution-with-signing-statem/"
+    }
+   ]
+  },
+  {
+   "id": "gptrumpsign",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's first-term signing statements challenge hundreds of provisions, including Russia sanctions law",
+   "grade": "g4",
+   "date": "2017–2021",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "President Trump issued signing statements in his first term objecting to provisions of law, by one count affecting more than 700 provisions. When he signed the Countering America's Adversaries Through Sanctions Act in August 2017, which limited his ability to ease Russia sanctions, he issued statements calling it 'seriously flawed' and saying parts were unconstitutional. Defense authorization signing statements similarly reserved authority to disregard reporting and restriction provisions.",
+   "response": "The White House said the statements protected the president's constitutional authority over foreign affairs; Congress did not challenge them in court.",
+   "sources": [
+    {
+     "name": "Harvard Law Review",
+     "url": "https://harvardlawreview.org/category/recent-signing-statement/"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/what-make-trumps-ndaa-signing-statement"
+    }
+   ]
+  },
+  {
+   "id": "gptiktok2020",
+   "area": "trump1",
+   "level": "courts",
+   "title": "Judges block Trump's 2020 executive orders banning TikTok",
+   "grade": "g2",
+   "date": "September–December 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "President Trump's August 2020 executive order under the International Emergency Economic Powers Act led the Commerce Department to move to bar TikTok downloads and services. Judge Carl Nichols (D.D.C.) enjoined the app-store ban on September 27 and further restrictions on December 7, finding Commerce 'likely overstepped' its authority; Judge Wendy Beetlestone (E.D. Pa.) separately enjoined the measures in October, finding them likely unauthorized by IEEPA.",
+   "response": "The Commerce Department said it would 'vigorously defend' the order and appealed.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/12/07/944039053/u-s-judge-halts-trumps-tiktok-ban-the-2nd-court-to-fully-block-the-action"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2020/12/08/second-us-judge-blocks-commerce-department-restrictions-on-tiktok.html"
+    }
+   ]
+  },
+  {
+   "id": "gptiktokeo",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump issues repeated orders not to enforce the TikTok divest-or-ban law",
+   "grade": "g4",
+   "date": "January 20 – December 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Days after the Supreme Court upheld the Protecting Americans from Foreign Adversary Controlled Applications Act, President Trump ordered the attorney general not to enforce it for 75 days. He extended the delay by executive order on April 4 (75 days), June 19 (90 days, to September 17) and September 16 (to December 16, 2025). The law allows a single 90-day extension, conditioned on certification to Congress that a divestiture is under way.",
+   "response": "The White House described the orders as an exercise of enforcement discretion and national-security authority while a sale was negotiated; critics, including some lawmakers, said they exceeded the statute.",
+   "sources": [
+    {
+     "name": "White House (June 2025 order)",
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/06/further-extending-the-tiktok-enforcement-delay/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/06/18/nx-s1-5430884/trump-tiktok-ban-third-extension"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-extends-tiktok-deadline-another-75-days-as-search-for-a-deal-continues"
+    }
+   ]
+  },
+  {
+   "id": "gppatriot",
+   "area": "recent",
+   "level": "congress",
+   "title": "USA PATRIOT Act enacted six weeks after 9/11",
+   "grade": "lw",
+   "date": "October 24–26, 2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "The House passed the USA PATRIOT Act 357–66 and the Senate 98–1 (Sen. Russ Feingold dissenting); President Bush signed it October 26, 2001. It expanded surveillance powers, including Section 215 orders for business records and broader National Security Letter authority, and amended FISA. Many provisions were set to sunset in 2005; Congress extended most in 2006.",
+   "response": "Supporters said it gave investigators tools to prevent terrorism; civil-liberties groups said it allowed overbroad surveillance with little oversight.",
+   "sources": [
+    {
+     "name": "House History",
+     "url": "https://history.house.gov/Historical-Highlights/2000-/2001_10_24_PatriotAct/"
+    },
+    {
+     "name": "EPIC",
+     "url": "https://epic.org/issues/surveillance-oversight/patriot-act/"
+    }
+   ]
+  },
+  {
+   "id": "gpnsl2007",
+   "area": "recent",
+   "level": "executive",
+   "title": "Justice Department inspector general finds 'widespread and serious misuse' of FBI National Security Letters",
+   "grade": "g2",
+   "date": "March 9, 2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Inspector General Glenn Fine reported that the FBI misused its National Security Letter authority expanded by the PATRIOT Act, violating NSL statutes, attorney general guidelines or internal policy, and underreported NSL use to Congress. The review also found the FBI used 'exigent letters' instead of NSLs or legal process to obtain telephone records, bypassing statutory requirements.",
+   "response": "Attorney General Alberto Gonzales and FBI Director Robert Mueller acknowledged the failures and announced corrective measures.",
+   "sources": [
+    {
+     "name": "DOJ OIG testimony",
+     "url": "https://oig.justice.gov/news/testimony/statement-glenn-fine-inspector-general-us-department-justice-house-committee-3"
+    },
+    {
+     "name": "Justice Department press release",
+     "url": "https://www.justice.gov/archive/opa/pr/2007/March/07_ag_139.html"
+    }
+   ]
+  },
+  {
+   "id": "gpnsl2008",
+   "area": "recent",
+   "level": "executive",
+   "title": "Inspector general follow-up: FBI made 'significant progress' on National Security Letter reforms",
+   "grade": "nf",
+   "date": "March 2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Justice Department inspector general's March 2008 follow-up report found the FBI and the department had made significant progress implementing the 2007 recommendations and adopting corrective measures. The OIG later said neither the 2007 nor 2008 report examined exigent letters in depth, which led to a separate review.",
+   "response": "The FBI cited new compliance offices and NSL tracking systems.",
+   "sources": [
+    {
+     "name": "DOJ OIG testimony (Senate)",
+     "url": "https://oig.justice.gov/news/testimony/statement-glenn-fine-inspector-general-us-department-justice-senate-committee"
+    },
+    {
+     "name": "UNT archive of OIG testimony",
+     "url": "https://webarchive.library.unt.edu/web/20080919231821/http:/www.usdoj.gov/oig/testimony/t0804/final.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gpexigent",
+   "area": "recent",
+   "level": "executive",
+   "title": "Inspector general details FBI's use of 'exigent letters' to get phone records without legal process",
+   "grade": "g2",
+   "date": "April 14, 2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "A 2010 Justice Department inspector general report reviewed the FBI's practice, mainly from 2003 to 2006, of obtaining telephone records from providers through 'exigent letters' and other informal requests rather than National Security Letters or other legal process. The report found the practice violated the Electronic Communications Privacy Act's requirements and FBI policy. The conduct occurred under the Bush administration; the report was released under Obama.",
+   "response": "The FBI said it had ended the practice and taken corrective steps.",
+   "sources": [
+    {
+     "name": "DOJ OIG summary",
+     "url": "https://oig.justice.gov/archives/press/2014/s1408-summary.pdf"
+    },
+    {
+     "name": "House hearing record",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg55939/html/CHRG-111hhrg55939.htm"
+    }
+   ]
+  },
+  {
+   "id": "gpnslgag",
+   "area": "recent",
+   "level": "courts",
+   "title": "John Doe, Inc. v. Mukasey: appeals court rules National Security Letter gag rules violate the First Amendment without judicial review",
+   "grade": "g2",
+   "date": "December 15, 2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Second Circuit held that the National Security Letter statute's nondisclosure provisions violated the First Amendment to the extent they let the FBI gag recipients without meaningful judicial review and placed the burden on recipients. The court did not strike the NSL authority itself and required the government to justify gag orders in court.",
+   "response": "The Justice Department defended the gag provisions as necessary to protect investigations.",
+   "sources": [
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/national-security/court-rules-patriot-acts-national-security-letter-gag-provisions-unconstitutional"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/john-doe-inc-v-mukasey/"
+    }
+   ]
+  },
+  {
+   "id": "gpusafreedom",
+   "area": "recent",
+   "level": "congress",
+   "title": "USA Freedom Act replaces NSA bulk phone-records collection after PATRIOT provisions lapse",
+   "grade": "lw",
+   "date": "June 2, 2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Several PATRIOT Act provisions, including Section 215, expired June 1, 2015. The USA Freedom Act, signed June 2, 2015, reenacted them through 2019 while ending the NSA's bulk collection of phone records in favor of targeted requests to providers.",
+   "response": "Supporters called it the first major surveillance rollback since 1978; some critics said it did not go far enough, while others said it weakened counterterrorism tools.",
+   "sources": [
+    {
+     "name": "EPIC",
+     "url": "https://epic.org/issues/surveillance-oversight/patriot-act/"
+    }
+   ]
+  },
+  {
+   "id": "gpdhsact",
+   "area": "recent",
+   "level": "congress",
+   "title": "Homeland Security Act of 2002 creates DHS from 22 agencies",
+   "grade": "lw",
+   "date": "November 25, 2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "President Bush signed the Homeland Security Act (Pub. L. 107-296) after the Senate passed it 90–9. It merged 22 agencies and about 170,000 employees, including the Coast Guard, Secret Service, FEMA, customs and immigration functions, into the Department of Homeland Security, the largest federal reorganization since the Defense Department's creation. DHS opened March 1, 2003.",
+   "response": "Bush said the department would improve protection against terrorism; critics warned of management problems and civil-service rollbacks.",
+   "sources": [
+    {
+     "name": "American Presidency Project",
+     "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-homeland-security-act-2002"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/politics-july-dec02-homeland_11-25"
+    },
+    {
+     "name": "CBP history",
+     "url": "https://www.cbp.gov/about/history/timeline/timeline-date/november-25-2002"
+    }
+   ]
+  },
+  {
+   "id": "gpdhsrgv",
+   "area": "trump1",
+   "level": "executive",
+   "title": "DHS inspector general finds 'dangerous overcrowding' and prolonged detention of children at Border Patrol sites",
+   "grade": "g2",
+   "date": "July 2, 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DHS inspector general management alert OIG-19-51 reported that inspectors visiting five Border Patrol facilities and two ports of entry in Texas's Rio Grande Valley in June 2019 found serious overcrowding and detention beyond the 72-hour standard, including children held more than a week. A May 2019 alert described similar conditions in El Paso.",
+   "response": "DHS leadership called the border situation 'an acute and worsening crisis' and cited new CBP measures and its request for emergency funding.",
+   "sources": [
+    {
+     "name": "DHS OIG report (oversight.gov)",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/OIG-19-51-Jul19_.pdf"
+    },
+    {
+     "name": "NPR (MPR News)",
+     "url": "https://www.mprnews.org/story/2019/07/02/npr-dhs-inspector-general-finds-dangerous-overcrowding-in-border-patrol-facilities"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2019/07/02/tensions-rising-overcrowded-texas-migrant-facilities-report-says"
+    }
+   ]
+  },
+  {
+   "id": "gpdhstexts",
+   "area": "biden",
+   "level": "executive",
+   "title": "Secret Service texts from January 5–6, 2021 erased; DHS inspector general delayed telling Congress",
+   "grade": "g4",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In July 2022, DHS Inspector General Joseph Cuffari told Congress that Secret Service text messages from January 5–6, 2021 had been erased during a device-replacement program after records were requested. House committee chairs said his office had known since May 2021, and the Project on Government Oversight reported that a drafted 2022 alert to Congress was never sent. The erasures occurred at the end of the Trump administration; the dispute over disclosure arose under Biden.",
+   "response": "The Secret Service denied any malicious deletion and said no texts relevant to the investigation were lost; Cuffari's office defended its handling and said its concerns were validated by the Secret Service's response to the January 6 committee's subpoena.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/07/14/1111618620/secret-service-erased-texts-from-two-day-period-spanning-jan-6-attack-watchdog-s"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/07/26/1113824089/secret-service-texts-investigation"
+    },
+    {
+     "name": "POGO",
+     "url": "https://www.pogo.org/investigates/dhs-watchdog-nixed-alert-to-congress-about-purged-january-6-texts-new-docs-show"
+    }
+   ]
+  },
+  {
+   "id": "gplaoswar",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Secret war in Laos: CIA-run ground war and U.S. bombing kept from most of Congress and the public",
+   "grade": "g4",
+   "date": "1964–1973",
+   "year": 1969,
+   "president": "Lyndon B. Johnson / Richard Nixon",
+   "party": "Both",
+   "finding": "Under Presidents Kennedy, Johnson and Nixon, the CIA ran a covert ground war in Laos with local irregular forces while U.S. aircraft bombed the country, despite Laos's formal neutrality under the 1962 Geneva accords. A Senate Foreign Relations Committee document states that before the 1969 Symington subcommittee hearings the war in northern Laos was 'a tightly held secret from most of the Congress'; declassified CIA and State Department records confirm the CIA role and the executive's fight over declassifying the hearings. Confirmed by congressional records and declassified documents.",
+   "response": "Officials argued Laos's neutrality required secrecy and that key members were briefed; a former CIA station chief later said 67 senators were briefed between 1963 and 1969, a claim disputed by committee records.",
+   "sources": [
+    {
+     "name": "CIA Reading Room (Symington letter)",
+     "url": "https://www.cia.gov/readingroom/node/725481"
+    },
+    {
+     "name": "State Department FRUS",
+     "url": "https://history.state.gov/historicaldocuments/frus1969-76v20/d36"
+    },
+    {
+     "name": "CIA Reading Room (1970 Congressional Record, CIA in Laos)",
+     "url": "https://www.cia.gov/readingroom/node/1305391"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "gpsymington",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Symington subcommittee exposes U.S. commitments and the war in Laos",
+   "grade": "ac",
+   "date": "1969–1971",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Sen. Stuart Symington (D-MO), heading a Foreign Relations subcommittee on U.S. security agreements abroad created in 1969, announced in September 1969 an inquiry into the 'cloak of secrecy' over Laos and took testimony including CIA Director Richard Helms on October 28, 1969. After a long dispute with the executive, sanitized hearings were released, and in August 1971 Symington entered a declassified staff report on Laos into the Congressional Record.",
+   "response": "The Nixon administration resisted declassifying the hearings, citing diplomatic and security concerns.",
+   "sources": [
+    {
+     "name": "CIA Reading Room (point paper)",
+     "url": "https://www.cia.gov/readingroom/docs/point%20paper%20for%20the%20direc%5B15391018%5D.pdf"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2009/apr/28/janus-faced-flashback/"
+    }
+   ]
+  },
+  {
+   "id": "gplaosbomb",
+   "area": "watergate",
+   "level": "executive",
+   "title": "U.S. flew over 580,000 bombing missions over Laos; unexploded bombs still kill and maim",
+   "grade": "dt",
+   "date": "1964–1973; aftermath",
+   "year": 1973,
+   "president": "Lyndon B. Johnson / Richard Nixon",
+   "party": "Both",
+   "finding": "The U.S. flew more than 580,000 bombing missions over Laos from 1964 to 1973, dropping about 2 million tons of ordnance, making it per capita among the most heavily bombed countries. Roughly a third of the munitions did not explode; unexploded ordnance has killed or injured about 20,000 people since the war, about 40% of them children. In 2016 President Obama pledged $90 million over three years for clearance, calling it a 'moral obligation'; he did not apologize.",
+   "response": "U.S. officials have funded clearance since the 1990s; the government has not issued a formal apology.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/parallels/2016/09/06/492783813/obama-pledges-to-help-heal-laos-decades-after-u-s-bombings"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/bombing-laos-numbers/story?id=41890565+"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/decades-millions-unexploded-american-bombs-still-kill-maim-laos"
+    }
+   ]
+  },
+  {
+   "id": "gpcasechurch",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Case–Church Amendment cuts off funds for combat in or over Laos, Cambodia and Vietnam",
+   "grade": "lw",
+   "date": "July 1, 1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "Section 307 of Pub. L. 93-50, sponsored by Sens. Clifford Case (R-NJ) and Frank Church (D-ID), barred funds for combat activities 'in or over Cambodia, Laos, North Vietnam, and South Vietnam' after August 15, 1973. Nixon signed it July 1, 1973; U.S. bombing of Cambodia, the last U.S. combat action in Indochina, ended on the deadline. A 1972 version had failed in the Senate 48–42.",
+   "response": "The Nixon administration opposed the cutoff but accepted the August 15 date as a compromise; aid and airlifts continued.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/case-church-amendment"
+    },
+    {
+     "name": "CRS RL33803 (EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/reports/RL33803.html"
+    }
+   ]
+  },
+  {
+   "id": "gpreynolds1792",
+   "area": "founding",
+   "level": "congress",
+   "title": "Monroe, Muhlenberg and Venable confront Treasury Secretary Hamilton over payments to James Reynolds; drop the matter",
+   "grade": "nf",
+   "date": "December 1792",
+   "year": 1792,
+   "president": "George Washington",
+   "party": "Both",
+   "finding": "Rep. Frederick Muhlenberg, Sen. James Monroe and Rep. Abraham Venable obtained papers suggesting Treasury Secretary Alexander Hamilton was paying James Reynolds, then jailed in a fraud case, and suspected illicit speculation. At a December 1792 meeting Hamilton showed them letters indicating the payments were blackmail over an affair with Reynolds's wife, not official misconduct. They took no further action; their December 13, 1792 statements were kept privately.",
+   "response": "Hamilton told the three that the payments involved private conduct and no public funds or speculation.",
+   "sources": [
+    {
+     "name": "Founders Online (Hamilton to Monroe, Muhlenberg, Venable, Dec. 1792)",
+     "url": "https://founders.archives.gov/documents/Hamilton/01-13-02-0165"
+    },
+    {
+     "name": "Founders Online (Madison Papers note)",
+     "url": "https://founders.archives.gov/documents/Madison/01-17-02-0039"
+    }
+   ]
+  },
+  {
+   "id": "gpreynolds",
+   "area": "founding",
+   "level": "executive",
+   "title": "Hamilton's 'Reynolds Pamphlet' admits affair and blackmail payments, denies Treasury speculation",
+   "grade": "g4",
+   "date": "1791–1797",
+   "year": 1797,
+   "president": "John Adams",
+   "party": "Federalist",
+   "finding": "In 1797 journalist James Callender published the 1792 documents, reviving charges that Hamilton, Treasury secretary from 1789 to 1795, had speculated in collusion with James Reynolds. Hamilton responded with a pamphlet dated August 25, 1797, admitting a 1791–92 affair with Reynolds's wife and payments to Reynolds, and denying any speculation or misuse of public funds. No official body found that he misused Treasury funds. He accused Monroe of leaking the papers, which Monroe denied.",
+   "response": "Monroe and Muhlenberg denied leaking the documents; Callender maintained the speculation charge.",
+   "sources": [
+    {
+     "name": "Founders Online (Reynolds Pamphlet)",
+     "url": "https://founders.archives.gov/documents/Hamilton/01-21-02-0138-0001"
+    },
+    {
+     "name": "Founders Online (Monroe and Muhlenberg to Hamilton, July 1797)",
+     "url": "https://founders.archives.gov/documents/Hamilton/01-21-02-0100"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "gpkosovo",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "The Kosovo campaign ran past the 60-day clock set by the 1973 War Powers Resolution."
+  },
+  {
+   "from": "gpkosovo",
+   "to": "gpkosovovote",
+   "type": "s",
+   "why": "The air campaign prompted the April 1999 House votes on authorization, war and withdrawal."
+  },
+  {
+   "from": "gpkosovo",
+   "to": "gpcampbell",
+   "type": "s",
+   "why": "Members sued after the bombing continued without House authorization."
+  },
+  {
+   "from": "gpkosovovote",
+   "to": "gpcampbell",
+   "type": "s",
+   "why": "The plaintiffs cited the failed 213–213 authorization vote."
+  },
+  {
+   "from": "gpkosovovote",
+   "to": "gpolckosovo",
+   "type": "s",
+   "why": "OLC relied on the Kosovo supplemental appropriation Congress passed in 1999."
+  },
+  {
+   "from": "gpkosovo",
+   "to": "gpolckosovo",
+   "type": "s",
+   "why": "OLC's 2000 opinion justified continuing the Kosovo hostilities past 60 days."
+  },
+  {
+   "from": "gpolckosovo",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "The opinion read around the Resolution's Section 8(a) bar on inferring authorization from appropriations."
+  },
+  {
+   "from": "gpkosovo",
+   "to": "plibya",
+   "type": "t",
+   "why": "Both presidents continued air campaigns past the 60-day limit without authorization."
+  },
+  {
+   "from": "gpolckosovo",
+   "to": "coboatolc",
+   "type": "t",
+   "why": "Both are Justice Department opinions supplying legal grounds for uses of force Congress did not authorize."
+  },
+  {
+   "from": "gpcampbell",
+   "to": "iran",
+   "type": "t",
+   "why": "Courts' refusal to hear members' war-powers suits leaves disputes like the 2026 Iran war to the political branches."
+  },
+  {
+   "from": "gpkosovo",
+   "to": "venezuela",
+   "type": "t",
+   "why": "Both involve sustained military action without congressional authorization."
+  },
+  {
+   "from": "gpdtasign",
+   "to": "gpabatask",
+   "type": "s",
+   "why": "Bush's signing statements, including on the detainee-treatment ban, led the ABA to form its 2006 task force."
+  },
+  {
+   "from": "gpabatask",
+   "to": "gpobamasign",
+   "type": "s",
+   "why": "Obama's 2009 memo responded to public criticism of Bush-era signing statements."
+  },
+  {
+   "from": "gpgaosign",
+   "to": "gpobamasign",
+   "type": "t",
+   "why": "GAO's findings on agency noncompliance preceded Obama's review of signing statements."
+  },
+  {
+   "from": "gpdtasign",
+   "to": "gpgaosign",
+   "type": "t",
+   "why": "GAO tested whether objections in Bush's signing statements were followed by noncompliance."
+  },
+  {
+   "from": "gpdtasign",
+   "to": "ptorturememo",
+   "type": "t",
+   "why": "The signing statement reserved authority over interrogation limits while OLC memos had authorized harsh methods."
+  },
+  {
+   "from": "gpdtasign",
+   "to": "pciatorture",
+   "type": "t",
+   "why": "The detainee-treatment ban and its signing statement came during the CIA interrogation program."
+  },
+  {
+   "from": "gpobamasign",
+   "to": "gptrumpsign",
+   "type": "t",
+   "why": "Trump continued and expanded the signing-statement practice."
+  },
+  {
+   "from": "gptrumpsign",
+   "to": "impound",
+   "type": "t",
+   "why": "Both assert presidential authority not to carry out parts of laws Congress passed."
+  },
+  {
+   "from": "gptiktok2020",
+   "to": "tnpafaca",
+   "type": "t",
+   "why": "After courts blocked the IEEPA-based ban, Congress passed a statute forcing divestiture."
+  },
+  {
+   "from": "tnpafaca",
+   "to": "gptiktokeo",
+   "type": "s",
+   "why": "Trump ordered non-enforcement of the law the Supreme Court had just upheld."
+  },
+  {
+   "from": "gptiktokeo",
+   "to": "tntiktoknonenf",
+   "type": "s",
+   "why": "The non-enforcement orders underpinned the attorney general's letters assuring companies they would not be penalized."
+  },
+  {
+   "from": "gptiktokeo",
+   "to": "tntiktokjv",
+   "type": "s",
+   "why": "The repeated delays kept TikTok operating until the U.S. joint venture closed."
+  },
+  {
+   "from": "gptiktokeo",
+   "to": "impound",
+   "type": "t",
+   "why": "Both involve declining to execute statutes as Congress wrote them."
+  },
+  {
+   "from": "gppatriot",
+   "to": "gpnsl2007",
+   "type": "s",
+   "why": "The PATRIOT Act expanded the NSL authority the inspector general found misused."
+  },
+  {
+   "from": "gpnsl2007",
+   "to": "gpnsl2008",
+   "type": "s",
+   "why": "The 2008 report followed up on the 2007 recommendations."
+  },
+  {
+   "from": "gpnsl2007",
+   "to": "gpexigent",
+   "type": "s",
+   "why": "The 2007 report first identified exigent letters, leading to the 2010 review."
+  },
+  {
+   "from": "gppatriot",
+   "to": "gpnslgag",
+   "type": "s",
+   "why": "The challenged gag provisions were part of the NSL statute as amended by the PATRIOT Act and its 2006 reauthorization."
+  },
+  {
+   "from": "gppatriot",
+   "to": "pgbulk215",
+   "type": "s",
+   "why": "The NSA bulk phone-records program was approved under PATRIOT Act Section 215."
+  },
+  {
+   "from": "gppatriot",
+   "to": "pibulk215",
+   "type": "s",
+   "why": "ACLU v. Clapper held Section 215 never authorized bulk collection."
+  },
+  {
+   "from": "pibulk215",
+   "to": "gpusafreedom",
+   "type": "s",
+   "why": "Weeks after the ruling, Congress ended bulk collection in the USA Freedom Act."
+  },
+  {
+   "from": "gppatriot",
+   "to": "gpusafreedom",
+   "type": "s",
+   "why": "The USA Freedom Act reenacted and modified lapsed PATRIOT provisions."
+  },
+  {
+   "from": "gppatriot",
+   "to": "wfisa",
+   "type": "s",
+   "why": "The PATRIOT Act amended the 1978 FISA framework."
+  },
+  {
+   "from": "gpnsl2007",
+   "to": "wigact",
+   "type": "s",
+   "why": "The inspector-general system begun in 1978 (extended to Justice in 1988) produced the NSL findings."
+  },
+  {
+   "from": "gpdhsact",
+   "to": "gpdhsrgv",
+   "type": "s",
+   "why": "The Act created DHS and its inspector general, which reported on Border Patrol overcrowding."
+  },
+  {
+   "from": "gpdhsact",
+   "to": "ymayorkas",
+   "type": "s",
+   "why": "The Act created the secretary's post whose holder was impeached in 2024."
+  },
+  {
+   "from": "gpdhsact",
+   "to": "piwolfgao",
+   "type": "s",
+   "why": "GAO's ruling turned on DHS succession rules under the Homeland Security Act and Vacancies Act."
+  },
+  {
+   "from": "gpdhsact",
+   "to": "gckatrinanobid",
+   "type": "s",
+   "why": "The Act moved FEMA into DHS, whose inspector general reviewed Katrina contracts."
+  },
+  {
+   "from": "gpdhsact",
+   "to": "gpdhstexts",
+   "type": "s",
+   "why": "The Act moved the Secret Service into DHS under the DHS inspector general's oversight."
+  },
+  {
+   "from": "gpdhsrgv",
+   "to": "pfamsep",
+   "type": "t",
+   "why": "The overcrowding findings came during the same period of border detention policies."
+  },
+  {
+   "from": "gpdhsrgv",
+   "to": "deaths",
+   "type": "t",
+   "why": "Both document conditions in immigration custody."
+  },
+  {
+   "from": "gpdhstexts",
+   "to": "igs",
+   "type": "t",
+   "why": "Both raise questions about inspector-general independence and effectiveness."
+  },
+  {
+   "from": "gplaoswar",
+   "to": "gpsymington",
+   "type": "s",
+   "why": "The Symington subcommittee's hearings exposed the extent of the Laos war to Congress."
+  },
+  {
+   "from": "gplaoswar",
+   "to": "gplaosbomb",
+   "type": "s",
+   "why": "The covert war included the bombing campaign whose ordnance still causes casualties."
+  },
+  {
+   "from": "gpsymington",
+   "to": "gpcasechurch",
+   "type": "t",
+   "why": "After the Laos disclosures, Congress cut off funds for combat in Laos and the rest of Indochina."
+  },
+  {
+   "from": "gplaoswar",
+   "to": "cucambodia",
+   "type": "t",
+   "why": "Both were secret U.S. bombing campaigns in neutral countries kept from Congress."
+  },
+  {
+   "from": "gplaoswar",
+   "to": "wtonkin",
+   "type": "t",
+   "why": "The Tonkin Resolution was cited as authority for operations across Southeast Asia."
+  },
+  {
+   "from": "gplaoswar",
+   "to": "wchurch",
+   "type": "t",
+   "why": "The Church Committee later examined CIA covert operations, including paramilitary programs."
+  },
+  {
+   "from": "gpcasechurch",
+   "to": "wwarpowers",
+   "type": "t",
+   "why": "Both 1973 measures reasserted congressional control over war."
+  },
+  {
+   "from": "gpcasechurch",
+   "to": "kapprops",
+   "type": "s",
+   "why": "Case–Church used Congress's appropriations power to end combat funding."
+  },
+  {
+   "from": "gpreynolds1792",
+   "to": "gpreynolds",
+   "type": "s",
+   "why": "Callender's 1797 publication of the 1792 documents prompted Hamilton's pamphlet."
+  },
+  {
+   "from": "gpreynolds",
+   "to": "hfirstparties",
+   "type": "t",
+   "why": "The fight pitted Federalist Hamilton against Democratic-Republican Monroe during early party conflict."
+  }
+ ]
+}

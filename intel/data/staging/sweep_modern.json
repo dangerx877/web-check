@@ -123,6 +123,220 @@
      "url": "https://www.jurist.org/news/2023/04/us-investigative-agency-says-cabinet-secretary-violated-federal-political-activity-law"
     }
    ]
+  },
+  {
+   "id": "fmdeltorohatch",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel finds Navy Secretary Carlos Del Toro violated the Hatch Act",
+   "grade": "g2",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On September 5, 2024 the Office of Special Counsel reported to President Biden that Navy Secretary Carlos Del Toro violated the Hatch Act by advocating for and against presidential candidates while appearing in his official capacity during a January 2024 trip to the United Kingdom, including encouraging a vote for Biden in a BBC interview. OSC noted he had received at least three Hatch Act briefings, and Special Counsel Hampton Dellinger called his initial refusal to take responsibility 'troubling.' Discipline rested with the president; none was reported.",
+   "response": "Del Toro's lawyer first called the finding a mechanical application of the rules and noted he had self-reported; on September 14 Del Toro said he took responsibility and apologized.",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2024-09-05/osc-announces-hatch-act-enforcement-decisions/"
+    },
+    {
+     "name": "USNI News",
+     "url": "https://news.usni.org/2024/09/14/secnav-del-toro-apologizes-for-comments-behind-hatch-act-violations"
+    }
+   ]
+  },
+  {
+   "id": "fmfisaig",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Inspector general finds 17 significant errors in FBI's Carter Page surveillance applications; FBI lawyer later pleads guilty",
+   "grade": "g2",
+   "date": "2016–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Justice Department Inspector General Michael Horowitz's December 2019 report found 17 significant errors or omissions in the four FISA applications to surveil former Trump campaign adviser Carter Page, filed from October 2016 (Obama administration) through June 2017 (Trump administration), and said the FBI team failed to ensure they were accurate and complete. It found the Crossfire Hurricane investigation had adequate predication and no documentary or testimonial evidence that political bias drove the decision to seek surveillance. FBI lawyer Kevin Clinesmith, referred by the inspector general, pleaded guilty in 2020 to altering a CIA email to say Page was 'not a source.'",
+   "response": "Attorney General Barr accepted the criticism of the surveillance process but rejected the finding that the investigation was adequately predicated; the FBI announced corrective actions.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/785525132"
+    },
+    {
+     "name": "Senate Judiciary: Horowitz testimony",
+     "url": "https://www.judiciary.senate.gov/download/horowitz-testimony?download=1"
+    }
+   ]
+  },
+  {
+   "id": "fmdurham",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel Durham faults FBI's Trump-Russia probe; his two trials end in acquittals",
+   "grade": "g4",
+   "date": "2019–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Special Counsel John Durham's May 15, 2023 report concluded the FBI opened the full Crossfire Hurricane investigation in 2016 on 'raw, unanalyzed, and uncorroborated intelligence' and that its handling of important aspects was 'seriously deficient.' It recommended no new charges. Durham's prosecution produced one guilty plea (FBI lawyer Kevin Clinesmith), and juries acquitted both defendants he took to trial, lawyer Michael Sussmann and analyst Igor Danchenko. The report did not disturb findings that Russia interfered in the 2016 election.",
+   "response": "The FBI said it had already addressed the missteps and that the senior officials involved had left; the inspector general had found the probe adequately predicated, which Durham disputed. Trump said the report showed he was 'scammed.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/05/15/1176219884/trump-russia-investigation-durham"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/special-counsel-issues-report-criticizing-fbi-launching-trump-russia-i-rcna84465"
+    }
+   ]
+  },
+  {
+   "id": "fmmccabe",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Inspector general finds FBI Deputy Director Andrew McCabe 'lacked candor'; firing later rescinded in settlement",
+   "grade": "g2",
+   "date": "2016–2022",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "In April 2018 Justice Department Inspector General Michael Horowitz found that FBI Deputy Director Andrew McCabe lacked candor, three times under oath, about his role in authorizing a 2016 disclosure to the Wall Street Journal. Attorney General Jeff Sessions had fired him in March 2018, hours before he could retire with a full pension; prosecutors later declined to charge him. In a 2021–2022 settlement of his lawsuit, the Justice Department rescinded the firing and restored his pension, without altering the inspector general's finding.",
+   "response": "McCabe disputed the findings and called the process a pretext to fire him because of Trump's attacks; Horowitz said the settlement did not change his findings.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/04/13/602331134/justice-department-details-case-against-fired-deputy-fbi-director-mccabe"
+    },
+    {
+     "name": "NPR (settlement)",
+     "url": "https://www.npr.org/2021/10/14/1039690679/andrew-mccabe-lawsuit-trump-fbi"
+    }
+   ]
+  },
+  {
+   "id": "fmcomeyig",
+   "area": "trump1",
+   "level": "executive",
+   "title": "Inspector general finds FBI Director James Comey broke Justice policy in Clinton probe and with his Trump memos",
+   "grade": "g2",
+   "date": "2016–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A June 2018 Justice Department inspector general review found Comey's July 2016 announcement on the Clinton email case was 'inconsistent with Department policy,' departed from practice by criticizing uncharged conduct, and was insubordinate; it found no evidence that political bias affected the decision not to charge Clinton. An August 2019 report found Comey violated Justice and FBI policies on retention, handling and dissemination of FBI records by keeping memos of his conversations with President Trump and having one shared with a reporter. Prosecutors declined to charge him over the memos.",
+   "response": "Comey said nothing in the 2018 report made him think 'we did the wrong thing' and noted the 2019 report found no classified information was leaked to the media.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-the-inspector-general-report-reveals-about-comey-and-the-clinton-probe"
+    },
+    {
+     "name": "DOJ Inspector General report (2019)",
+     "url": "https://oig.justice.gov/reports/2019/o1902.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmblackwater",
+   "area": "recent",
+   "level": "business",
+   "title": "Blackwater guards convicted for 2007 Nisour Square killings in Baghdad; Trump pardons them",
+   "grade": "g1",
+   "date": "2007–2020",
+   "year": 2014,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "On September 16, 2007 Blackwater Worldwide guards escorting a State Department convoy opened fire in Baghdad's Nisour Square, killing 14 Iraqi civilians, at least two of them children, by the U.S. count. A federal jury in 2014 convicted Nicholas Slatten of first-degree murder (he received life) and Paul Slough, Evan Liberty and Dustin Heard of manslaughter; after appeals and retrials the convictions stood. President Trump granted all four full pardons on December 22, 2020.",
+   "response": "Defense lawyers argued the guards fired in self-defense believing they were under attack and welcomed the pardons; Iraqi officials and a retired U.S. general condemned the pardons.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/949679837"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-pardons-security-contractors-involved-in-baghdad-massacre"
+    }
+   ]
+  },
+  {
+   "id": "fmkerik",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "Ex-NYPD Commissioner and Bush Homeland Security nominee Bernard Kerik pleads guilty to eight felonies",
+   "grade": "g1",
+   "date": "2004–2020",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Bernard Kerik, New York City police commissioner on 9/11 and President Bush's withdrawn 2004 nominee for Homeland Security secretary, pleaded guilty in November 2009 to eight felonies including tax fraud and lying to White House officials vetting him for the cabinet post. In February 2010 a judge sentenced him to four years, above the guideline range, plus about $188,000 in restitution; he served about three years. President Trump granted him a full pardon on February 18, 2020.",
+   "response": "Kerik apologized at sentencing; after the pardon he said Trump had told him to 'move on' and called it a second chance.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/trump-pardons-bernard-kerik-why-former-n-y-police-commissioner-n1138236"
+    },
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/amp/newyork/news/trump-pardons-former-nypd-commissioner-bernard-kerik-commutes-sentence-of-illinois-gov-blagojevich/"
+    }
+   ]
+  },
+  {
+   "id": "fmtomprice",
+   "area": "trump1",
+   "level": "executive",
+   "title": "HHS inspector general: Secretary Tom Price's travel wasted at least $341,000 and broke federal rules",
+   "grade": "g2",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Health and Human Services Secretary Tom Price resigned in September 2017 after reports of his use of private charter jets. The HHS inspector general reported in July 2018 that 20 of 21 trips reviewed, including 12 charter flights, violated federal travel regulations, wasting at least $341,000, and recommended the department seek repayment. Price had repaid about $59,000 for his own and his wife's seats.",
+   "response": "Price's spokesman said the report showed paperwork and regulatory issues that were good-faith mistakes by staff.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2018/07/13/628849448/hhs-all-but-one-of-tom-prices-plane-trips-broke-federal-rules"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/agency-watchdog-slams-former-hhs-chief-tom-price-on-costly-travel"
+    }
+   ]
+  },
+  {
+   "id": "fmcuomonursing",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "Comptroller audit: Cuomo administration undercounted nursing-home COVID deaths by about 4,100 and misled the public",
+   "grade": "g4",
+   "date": "2020–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "A January 2021 report by Attorney General Letitia James found the state Health Department undercounted nursing-home resident COVID deaths by as much as 50 percent by excluding residents who died in hospitals. State Comptroller Thomas DiNapoli's March 2022 audit confirmed that about 4,100 deaths (13,147 actual versus 9,076 reported) went unreported from April 2020 to February 2021 and said the public was 'misled by those at the highest level of state government through distortion and suppression of the facts.' The audits did not establish who personally directed the reporting, and no one was charged.",
+   "response": "Cuomo's spokesperson said the audit 'smacks of politics' and that the counting method did not change total deaths, since all deaths were reported somewhere.",
+   "sources": [
+    {
+     "name": "NY State Comptroller",
+     "url": "https://www.osc.ny.gov/press/releases/2022/03/dinapoli-states-pandemic-response-nursing-homes-hindered-ill-prepared-state-agency"
+    },
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/cuomo-covid-nursing-home-deaths-undercounted"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/03/16/cuomo-ny-health-agency-nursing-home-covid-deaths-report"
+    }
+   ]
   }
  ],
  "links": []
