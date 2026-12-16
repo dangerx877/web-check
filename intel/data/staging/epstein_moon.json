@@ -261,7 +261,338 @@
      "url": "https://abcnews.com/Politics/judge-press-doj-explain-epstein-files-redactions-withheld/story?id=135613140"
     }
    ]
+  },
+  {
+   "id": "ap11",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Apollo 11: first crewed Moon landing",
+   "grade": "ac",
+   "date": "1969-07-16 to 1969-07-24; landing 1969-07-20",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "NASA's Apollo 11 landed Neil Armstrong and Buzz Aldrin at Tranquility Base on July 20, 1969 while Michael Collins orbited in the command module; the crew returned about 21.5 kg of lunar samples and left a laser retroreflector and other experiments. It met the goal President Kennedy set in 1961 and was followed by five more successful landings through Apollo 17 in 1972. NASA's Lunar Reconnaissance Orbiter later photographed the descent stage and hardware left at the site.",
+   "response": "None needed; the landings are documented by NASA records, returned samples studied by laboratories worldwide, and independent observation.",
+   "sources": [
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/31052/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna31966131"
+    }
+   ]
+  },
+  {
+   "id": "aphoax",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Claim that the Apollo Moon landings were faked",
+   "grade": "g6",
+   "date": "1976–present",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "None",
+   "finding": "Popularized by Bill Kaysing's 1976 self-published book and later TV programs, the claim that NASA staged the landings is false. It is contradicted by the retroreflectors Apollo crews left, which observatories still range with lasers; by 382 kg of lunar samples studied by scientists in many countries; by the Soviet Union, which tracked the missions during the space race and never disputed them; and by Lunar Reconnaissance Orbiter photographs (2009, 2011) showing descent stages, rovers and astronauts' foot tracks at the landing sites. No official record supports the hoax claim.",
+   "response": "Proponents dismiss the LRO images as fabricated; commentators note that faking them would require generating new images matching changing sun angles on every pass over six sites.",
+   "sources": [
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/10818/"
+    },
+    {
+     "name": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/no-lro-wont-convince-the-apollo-deniers-21474"
+    },
+    {
+     "name": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/3172"
+    }
+   ]
+  },
+  {
+   "id": "aplro",
+   "area": "recent",
+   "level": "executive",
+   "title": "NASA's Lunar Reconnaissance Orbiter photographs Apollo landing sites",
+   "grade": "dt",
+   "date": "2009-07 first images; 2011-09 lower-orbit images",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In July 2009 LRO imaged five Apollo landing sites, showing lunar module descent stages and their shadows. In September 2011, from a lower orbit, it returned sharper images of the Apollo 12, 14 and 17 sites showing rover tracks, equipment and the paths astronauts walked. The images are independent physical evidence of the landings.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna31966131"
+    },
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/10818/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/photo/astronauts-tracks-trash-show-moon-photos-flna6c10402780"
+    }
+   ]
+  },
+  {
+   "id": "ap1fire",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Apollo 1 fire kills three astronauts; NASA review board faults design, workmanship and oversight",
+   "grade": "g2",
+   "date": "1967-01-27 fire; 1967-04-05 board report",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "During a ground test at Cape Kennedy on Jan. 27, 1967, a fire in the pure-oxygen command module killed Gus Grissom, Ed White and Roger Chaffee. The Apollo 204 Review Board, established by Administrator James Webb, found the probable ignition source was an electrical arc in damaged wiring and cited flammable cabin materials, a high-pressure oxygen atmosphere, an inward-opening hatch that could not be opened quickly, and deficiencies in design, workmanship and quality control by prime contractor North American Aviation, along with inadequate NASA oversight. NASA redesigned the spacecraft before resuming crewed flights in 1968.",
+   "response": "North American's president told the Senate the company regarded the board's report as thorough and professional. NASA accepted the findings and made the recommended changes.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/"
+    },
+    {
+     "name": "NASA (board findings)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6890258/space-blind-spot"
+    }
+   ]
+  },
+  {
+   "id": "ap1senate",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate space committee reviews Apollo 1 fire, NASA stewardship and North American Aviation's performance",
+   "grade": "g4",
+   "date": "1967-02 to 1968-01",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "The Senate Committee on Aeronautical and Space Sciences held hearings on the review board's report, NASA's stewardship of Apollo, and North American Aviation's performance as prime contractor for the command module. NASA Deputy Administrator Robert Seamans testified that North American had not always shown sufficient dedication to engineering design or workmanship and had not properly trained, supervised or inspected its personnel. On May 4, 1967 the committee questioned company officials about management, design, workmanship and quality control. The committee published its report on the accident in 1968.",
+   "response": "North American accepted the board's report; NASA kept the company as contractor and reorganized its own management of the program.",
+   "sources": [
+    {
+     "name": "NASA (Senate committee report)",
+     "url": "https://nasa.gov/wp-content/uploads/static/history/as204_senate_956.pdf"
+    },
+    {
+     "name": "GovInfo (Senate hearing)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-90shrg74521Op5/pdf/CHRG-90shrg74521Op5.pdf"
+    }
+   ]
+  },
+  {
+   "id": "apphillips",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NASA's 1965 Phillips Report on North American Aviation's Apollo schedule and quality problems",
+   "grade": "g4",
+   "date": "1965-12 review; disclosed to Congress 1967",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "A NASA review team led by Apollo Program Director Gen. Samuel Phillips examined North American Aviation in late 1965 and reported schedule slips, cost growth and deficiencies in quality and management on the command module and Saturn S-II stage. After the Apollo 1 fire, members of Congress learned of the report and pressed NASA for it; its existence and NASA's initial reluctance to provide it became an issue in the oversight hearings. The record documents contractor problems known to NASA before the fire; no finding of illegality was made.",
+   "response": "NASA said the review was an internal management tool and that North American had taken corrective steps.",
+   "sources": [
+    {
+     "name": "NASA History (Phillips Report)",
+     "url": "https://www.nasa.gov/history/Apollo204/phillip1.html"
+    },
+    {
+     "name": "NASA History (Phillips Report, part 2)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/phillip2.html"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "efbinders",
+   "to": "epmemo",
+   "type": "s",
+   "why": "DOJ's July 2025 memo found no 'client list,' contradicting Bondi's February claim and the 'Phase 1' rollout."
+  },
+  {
+   "from": "efbinders",
+   "to": "epsteinDOJ",
+   "type": "s",
+   "why": "The binder rollout began DOJ's shifting public handling of the files."
+  },
+  {
+   "from": "efflagtrump",
+   "to": "epmemo",
+   "type": "t",
+   "why": "The alleged March 2025 review, with Trump mentions flagged, preceded the memo closing further disclosure."
+  },
+  {
+   "from": "efflagtrump",
+   "to": "epsteinT",
+   "type": "a",
+   "why": "The whistleblower claim alleges Trump-related material was singled out; no official finding confirms why."
+  },
+  {
+   "from": "epmemo",
+   "to": "efgrandjury",
+   "type": "s",
+   "why": "After the memo backlash, DOJ asked courts to unseal grand-jury records, and three judges refused."
+  },
+  {
+   "from": "efgrandjury",
+   "to": "epsdny",
+   "type": "s",
+   "why": "Judge Berman's denial concerned the grand-jury record of the 2019 SDNY Epstein indictment."
+  },
+  {
+   "from": "efgrandjury",
+   "to": "epmaxwellconv",
+   "type": "s",
+   "why": "Judge Engelmayer denied release of grand-jury records from Maxwell's prosecution."
+  },
+  {
+   "from": "efmaxtranscript",
+   "to": "maxwell",
+   "type": "s",
+   "why": "The transcript release followed the July 2025 Blanche–Maxwell interview and her prison transfer."
+  },
+  {
+   "from": "efmaxtranscript",
+   "to": "epsteinT",
+   "type": "t",
+   "why": "Maxwell's unchallenged statements about Trump were released while questions about his Epstein ties were at a peak."
+  },
+  {
+   "from": "epmemo",
+   "to": "efoversight",
+   "type": "s",
+   "why": "The memo backlash prompted Chairman Comer's August 2025 subpoenas to DOJ and the estate."
+  },
+  {
+   "from": "efoversight",
+   "to": "epbirthdaybook",
+   "type": "s",
+   "why": "The estate subpoena produced the 2003 birthday book that the committee released Sept. 8."
+  },
+  {
+   "from": "efoversight",
+   "to": "efdememails",
+   "type": "s",
+   "why": "The November emails came from estate documents produced under the committee subpoena."
+  },
+  {
+   "from": "efdememails",
+   "to": "eptrumpprobe",
+   "type": "s",
+   "why": "Two days after the emails were released, Trump asked DOJ to investigate Epstein's ties to Clinton and others."
+  },
+  {
+   "from": "efdememails",
+   "to": "epsteinT",
+   "type": "t",
+   "why": "The emails mention Trump; he has not been charged and denies wrongdoing."
+  },
+  {
+   "from": "efdischarge",
+   "to": "epefta",
+   "type": "s",
+   "why": "The petition's 218th signature forced the floor vote that passed the Transparency Act 427–1."
+  },
+  {
+   "from": "efdememails",
+   "to": "efdischarge",
+   "type": "t",
+   "why": "The emails were released the same day the petition reached 218 signatures."
+  },
+  {
+   "from": "epefta",
+   "to": "efdeadline",
+   "type": "s",
+   "why": "The Act's 30-day deadline fell on Dec. 19, 2025, and DOJ missed it."
+  },
+  {
+   "from": "efdeadline",
+   "to": "epdojdump",
+   "type": "s",
+   "why": "After the missed deadline, DOJ released about 3 million pages on Jan. 30, 2026."
+  },
+  {
+   "from": "efdeadline",
+   "to": "efoigaudit",
+   "type": "s",
+   "why": "The partial releases led senators to ask the Inspector General for a chain-of-custody audit."
+  },
+  {
+   "from": "epefta",
+   "to": "efsullivan",
+   "type": "s",
+   "why": "Judge Sullivan enforced the Act's release and redaction-log requirements in Phang v. DOJ."
+  },
+  {
+   "from": "epdojdump",
+   "to": "efsullivan",
+   "type": "s",
+   "why": "Redactions and withholdings in the 2026 releases were the subject of the June 2026 injunction."
+  },
+  {
+   "from": "efsullivan",
+   "to": "epsteinDOJ",
+   "type": "s",
+   "why": "The ruling is the first judicial finding that DOJ's handling likely fell short of the Act."
+  },
+  {
+   "from": "ap1fire",
+   "to": "ap1senate",
+   "type": "s",
+   "why": "The fire and board report led to the Senate committee's review of NASA and North American."
+  },
+  {
+   "from": "apphillips",
+   "to": "ap1senate",
+   "type": "s",
+   "why": "The 1965 Phillips Report became an issue in the 1967 oversight hearings."
+  },
+  {
+   "from": "apphillips",
+   "to": "ap1fire",
+   "type": "t",
+   "why": "The report documented problems at North American, the contractor whose workmanship the fire board later faulted."
+  },
+  {
+   "from": "ap1fire",
+   "to": "ap11",
+   "type": "s",
+   "why": "The post-fire redesign of the command module carried Apollo 11's crew."
+  },
+  {
+   "from": "ap11",
+   "to": "aphoax",
+   "type": "s",
+   "why": "The hoax claim targets the 1969 landing, which the physical record refutes."
+  },
+  {
+   "from": "aplro",
+   "to": "aphoax",
+   "type": "s",
+   "why": "LRO photographs of the landing sites directly contradict the hoax claim."
+  },
+  {
+   "from": "ap11",
+   "to": "aplro",
+   "type": "s",
+   "why": "LRO imaged the hardware Apollo 11 and later missions left on the surface."
+  },
+  {
+   "from": "jlmissilegap",
+   "to": "ap11",
+   "type": "t",
+   "why": "Apollo grew out of the Kennedy-era Cold War race with the Soviet Union."
+  }
+ ]
 }

@@ -462,6 +462,162 @@
    "to": "ycheneytf",
    "type": "t",
    "why": "Cheney is the shared actor: his former company Halliburton won no-bid Iraq work while he held deferred compensation, and his energy task force fought disclosure of industry participation."
+  },
+  {
+   "from": "pmorrison",
+   "to": "docs",
+   "type": "t",
+   "why": "Morrison upheld court-appointed independent counsels; after that law lapsed, Judge Cannon dismissed Trump's documents case over the attorney-general-appointed special counsel's appointment."
+  },
+  {
+   "from": "wtrainnyc",
+   "to": "impound",
+   "type": "t",
+   "why": "The Supreme Court held Nixon could not impound Clean Water Act money; in 2026 GAO again found withholding of appropriated funds unlawful."
+  },
+  {
+   "from": "himpound1803",
+   "to": "wica",
+   "type": "t",
+   "why": "Jefferson's deferral of gunboat money, cited as the first impoundment, is the practice the 1974 Impoundment Control Act brought under congressional control."
+  },
+  {
+   "from": "kpra",
+   "to": "yrncemail",
+   "type": "s",
+   "why": "The Presidential Records Act made White House records public property, which is why Bush aides' use of RNC email accounts and missing emails drew suits and a House probe."
+  },
+  {
+   "from": "wfeca",
+   "to": "cbuckley",
+   "type": "s",
+   "why": "Buckley v. Valeo reviewed the 1974 FECA amendments, upholding contribution limits and striking spending limits."
+  },
+  {
+   "from": "fsoftmoney",
+   "to": "cbcra",
+   "type": "s",
+   "why": "Soft money's growth to $495 million by 2000 led to McCain-Feingold's ban on party soft money in 2002."
+  },
+  {
+   "from": "cbcra",
+   "to": "fmcconnell",
+   "type": "s",
+   "why": "McConnell v. FEC upheld the two core parts of McCain-Feingold 5–4."
+  },
+  {
+   "from": "fmcconnell",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Citizens United overruled part of McConnell, the decision that had upheld McCain-Feingold's limits."
+  },
+  {
+   "from": "gtillman",
+   "to": "ccitizensu",
+   "type": "t",
+   "why": "The 1907 Tillman ban on corporate contributions to candidates survives, but Citizens United freed corporations' independent spending."
+  },
+  {
+   "from": "cspeechnow",
+   "to": "fmagainc",
+   "type": "s",
+   "why": "MAGA Inc., a super PAC of the type SpeechNow created, took about $410.5M in 2024, including from a federal contractor's subsidiary."
+  },
+  {
+   "from": "cspeechnow",
+   "to": "muamericapac",
+   "type": "s",
+   "why": "Musk's roughly $239M to America PAC was possible because SpeechNow allowed unlimited gifts to independent-expenditure-only committees."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "fdarkmoney24",
+   "type": "s",
+   "why": "Since Citizens United, dark-money groups have spent at least $4.3 billion on federal races, a record $1.9 billion in 2024."
+  },
+  {
+   "from": "fcorp72",
+   "to": "wfeca",
+   "type": "s",
+   "why": "Secret corporate cash to Nixon's 1972 campaign is what led Congress to cap contributions and create the FEC in the 1974 FECA amendments."
+  },
+  {
+   "from": "gtillman",
+   "to": "fcorp72",
+   "type": "s",
+   "why": "About 18 to 21 corporations were convicted of violating the Tillman Act's corporate contribution ban by giving to Nixon's 1972 campaign."
+  },
+  {
+   "from": "gpublicity",
+   "to": "cfcpa1925",
+   "type": "s",
+   "why": "The 1910–11 Publicity Act's disclosure rules were replaced by the 1925 Corrupt Practices Act after Newberry struck its primary limits and Teapot Dome."
+  },
+  {
+   "from": "clda",
+   "to": "pabramoff",
+   "type": "t",
+   "why": "The 1995 Lobbying Disclosure Act was the law in force during the Abramoff scandal."
+  },
+  {
+   "from": "pabramoff",
+   "to": "chloga",
+   "type": "s",
+   "why": "HLOGA, passed after the Abramoff scandal, banned lobbyist gifts and travel and lengthened cooling-off periods."
+  },
+  {
+   "from": "pabramoff",
+   "to": "xoce2008",
+   "type": "s",
+   "why": "The House created the independent Office of Congressional Ethics in 2008 after the Abramoff, Cunningham and Ney cases."
+  },
+  {
+   "from": "kfoia74",
+   "to": "mufoia",
+   "type": "s",
+   "why": "FOIA's judicial-review and fee provisions strengthened in 1974 underpin CREW's suit, in which Judge Cooper found DOGE likely an agency subject to FOIA."
+  },
+  {
+   "from": "kantidefic",
+   "to": "ybergdahl",
+   "type": "s",
+   "why": "GAO found the Bergdahl swap violated the Antideficiency Act by spending funds Congress had barred."
+  },
+  {
+   "from": "wbreakin",
+   "to": "weiga",
+   "type": "s",
+   "why": "The Watergate break-in and cover-up led to the 1978 Ethics in Government Act's independent counsel and disclosure rules."
+  },
+  {
+   "from": "wkleindienst",
+   "to": "citt",
+   "type": "s",
+   "why": "Kleindienst's guilty plea arose from his false Senate testimony about White House pressure in the ITT antitrust case."
+  },
+  {
+   "from": "fmilkfund",
+   "to": "wconnally",
+   "type": "s",
+   "why": "Connally was tried, and acquitted, for allegedly taking $10,000 from AMPI's lawyer for urging the 1971 milk price-support increase."
+  },
+  {
+   "from": "wfeca",
+   "to": "fsoftmoney",
+   "type": "t",
+   "why": "FECA's limits applied to federal 'hard money'; unlimited party soft money then grew elevenfold to $495 million by 2000."
+  },
+  {
+   "from": "xstevens",
+   "to": "cstockact",
+   "type": "t",
+   "why": "Both 2008–2012 episodes exposed gaps in congressional ethics: Stevens' gift case collapsed over prosecutors' misconduct, and the STOCK Act tightened member trading rules."
+  },
+  {
+   "from": "gcearmarkreturn",
+   "to": "gcearmarkdisc",
+   "type": "s",
+   "why": "The 2021 return of earmarks kept the 2007 disclosure and no-financial-interest certification rules adopted after Cunningham and Abramoff."
   }
  ]
 }

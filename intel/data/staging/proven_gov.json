@@ -533,6 +533,132 @@
     }
    ],
    "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgfreedomact",
+   "area": "recent",
+   "level": "congress",
+   "title": "USA Freedom Act ends NSA bulk collection of Americans' phone records",
+   "grade": "lw",
+   "date": "June 2, 2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "After the Second Circuit ruled the bulk program unlawful and Section 215 briefly lapsed, Congress passed the USA Freedom Act, signed by President Obama on June 2, 2015. It barred bulk collection of call records, required the government to request specific records held by phone companies using a 'specific selection term,' and added a panel of outside advocates at the FISA court. The successor call-records program was later shut down by NSA after compliance problems, and the authority expired in 2020.",
+   "response": "Passed with bipartisan majorities; some members opposed it as too weak and others as hampering counterterrorism.",
+   "sources": [
+    {
+     "name": "ACLU v. Clapper summary (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/ACLU_v._Clapper"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/aclu-v-clapper/"
+    }
+   ]
+  },
+  {
+   "id": "pgclapper",
+   "area": "recent",
+   "level": "executive",
+   "title": "DNI Clapper tells Senate NSA does 'not wittingly' collect data on millions of Americans",
+   "grade": "g6",
+   "date": "March 12, 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Asked by Sen. Ron Wyden at a March 12, 2013 hearing whether the NSA collects any type of data on millions or hundreds of millions of Americans, Director of National Intelligence James Clapper answered 'No, sir... not wittingly.' Documents leaked by Snowden in June 2013 showed the NSA was collecting nearly all Americans' phone records. Clapper later called the answer the 'least untruthful' one he could give in open session and, in a letter to the committee, 'clearly erroneous'; Wyden had sent the question a day ahead and offered him a chance to correct it.",
+   "response": "Clapper apologized and said he had misunderstood the question; the White House defended him and no charges were brought.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/07/02/198118060/clapper-apologizes-for-answer-on-nsas-data-collection"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://politifact.com/article/2014/mar/11/james-clappers-testimony-one-year-later/"
+    },
+    {
+     "name": "Federation of American Scientists",
+     "url": "https://fas.org/publication/clapper-ssci/"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgtapes",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA destroys 92 videotapes of harsh interrogations despite requests to preserve them",
+   "grade": "g4",
+   "date": "November 2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In November 2005, CIA clandestine service chief Jose Rodriguez ordered the destruction of 92 videotapes showing interrogations of detainees Abu Zubaydah and Abd al-Rashim al-Nashiri, including waterboarding, though White House and congressional officials had advised against it and courts and the 9/11 Commission had sought such records. The destruction was disclosed in December 2007. Special prosecutor John Durham, appointed in 2008, closed the inquiry in November 2010 without charges.",
+   "response": "Rodriguez said he acted to protect officers' identities and had legal approval; he was not disciplined. The CIA said the tapes were no longer of intelligence value.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/11/09/131184938/no-charges-in-destruction-of-cia-interrogation-tapes"
+    },
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/department-justice-statement-investigation-destruction-videotapes-cia-personnel"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2005_CIA_interrogation_videotapes_destruction"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgsenatespy",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA inspector general finds agency staff improperly searched Senate Intelligence Committee computers",
+   "grade": "g2",
+   "date": "January–July 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "While Senate Intelligence Committee staff were writing the torture report, CIA employees searched the computer network the agency had set up for the committee. In July 2014, the CIA inspector general found that five employees, two lawyers and three IT specialists, improperly accessed committee files, and that some showed a lack of candor. Chair Dianne Feinstein had accused the agency publicly in March 2014; Director John Brennan had earlier denied that CIA hacked the committee.",
+   "response": "Brennan apologized to Feinstein and Vice Chair Chambliss; the Justice Department declined to prosecute, and a CIA accountability board later cleared the employees.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/cia-director-apologizes-senate-computer-searches"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/USA/Latest-News-Wires/2014/0801/CIA-s-John-Brennan-apologizes-for-Senate-spying"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgcrossfire",
+   "area": "recent",
+   "level": "executive",
+   "title": "Justice inspector general finds 17 significant errors in FBI's Carter Page surveillance applications, but no bias in opening Crossfire Hurricane",
+   "grade": "g2",
+   "date": "2016–2017 (report December 2019)",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Inspector General Michael Horowitz's December 9, 2019 report found that the FBI opened the Crossfire Hurricane investigation of Russian contacts with the Trump campaign with adequate predication and found no documentary or testimonial evidence that political bias influenced the decision to open it. It also found 17 significant errors and omissions across the four FISA applications to surveil former campaign adviser Carter Page (one filed in October 2016, three renewals in 2017), including information that undercut the Steele dossier. FBI lawyer Kevin Clinesmith later pleaded guilty to altering an email used in a renewal. The report did not find that the errors were part of a plan to target the campaign; Horowitz said he did not receive satisfactory explanations for them.",
+   "response": "FBI Director Christopher Wray accepted the findings and ordered more than 40 corrective steps; Attorney General Barr and U.S. Attorney John Durham disputed the predication finding. The FISA court later found two of the Page warrants lacked probable cause.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inspector_General_report_on_the_Crossfire_Hurricane_investigation"
+    },
+    {
+     "name": "National Review",
+     "url": "https://www.nationalreview.com/news/doj-ig-report-finds-russia-probe-wasnt-politically-motivated-but-suffered-from-serious-performance-failures/amp/"
+    }
+   ]
   }
  ],
  "links": [
@@ -709,6 +835,60 @@
    "to": "wfisa",
    "type": "s",
    "why": "Courts ruled the program exceeded the authority Congress granted under FISA's business-records provision."
+  },
+  {
+   "from": "pgbulk215",
+   "to": "pgfreedomact",
+   "type": "s",
+   "why": "The Snowden disclosures and the Second Circuit ruling led Congress to end bulk collection in the USA Freedom Act."
+  },
+  {
+   "from": "pgfreedomact",
+   "to": "wfisa",
+   "type": "s",
+   "why": "The USA Freedom Act amended FISA's business-records provision and the FISA court's procedures."
+  },
+  {
+   "from": "pgclapper",
+   "to": "pgbulk215",
+   "type": "s",
+   "why": "Clapper's denial concerned the bulk phone-records program revealed three months later."
+  },
+  {
+   "from": "pgtapes",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "The destroyed tapes recorded interrogations later examined in the Senate torture report."
+  },
+  {
+   "from": "pgtapes",
+   "to": "ptorturememo",
+   "type": "t",
+   "why": "The taped waterboarding was carried out under the legal authority claimed in the OLC memos."
+  },
+  {
+   "from": "pgmkdestroy",
+   "to": "pgtapes",
+   "type": "t",
+   "why": "In both cases CIA officials destroyed records of a controversial program before outside review; no one was charged either time."
+  },
+  {
+   "from": "pgsenatespy",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "The CIA searched committee computers during a dispute over documents used in the torture report."
+  },
+  {
+   "from": "pgcrossfire",
+   "to": "wfisa",
+   "type": "s",
+   "why": "The Page warrants were obtained under FISA, and the errors prompted reforms to FISA application procedures."
+  },
+  {
+   "from": "pgcrossfire",
+   "to": "pflynn",
+   "type": "t",
+   "why": "Flynn was among the campaign figures examined in the Crossfire Hurricane investigation."
   }
  ]
 }

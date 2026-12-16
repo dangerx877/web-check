@@ -2088,7 +2088,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "pircpardons",
@@ -5653,7 +5654,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "candersen",
@@ -5795,7 +5797,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "cboeing",
@@ -7006,7 +7009,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "wmkultra",
@@ -7110,7 +7114,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "wusvnixon",
@@ -7456,7 +7461,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "wsenethics",
@@ -7530,7 +7536,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "weiga",
@@ -9524,7 +9531,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "civilwar"
+   "era": "civilwar",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "gwhiskey",
@@ -9550,7 +9558,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "civilwar"
+   "era": "civilwar",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "gbabcock",
@@ -10154,7 +10163,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "gilded"
+   "era": "gilded",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "gdoheny",
@@ -12303,7 +12313,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "begrrcpa",
@@ -26438,7 +26449,8 @@
    "level": "business",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "cftobaccocut",
@@ -26650,7 +26662,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "cigmignition",
@@ -26676,7 +26689,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "citoyota",
@@ -26702,7 +26716,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "citakata",
@@ -26728,7 +26743,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "civaldez",
@@ -27736,7 +27752,8 @@
    "level": "business",
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "cfbinance",
@@ -29886,7 +29903,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "cibroilercivil",
@@ -35631,6 +35649,1632 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2"
+  },
+  {
+   "id": "pcleaded",
+   "area": "gilded",
+   "level": "business",
+   "title": "Ethyl Corp. and industry-paid toxicologist Robert Kehoe defend leaded gasoline for five decades",
+   "grade": "g4",
+   "date": "1924–1986",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "None",
+   "finding": "GM, DuPont and Standard Oil of New Jersey marketed tetraethyl lead through their joint Ethyl Corporation from 1924, after worker deaths at refineries. Ethyl's medical adviser Robert Kehoe ran the laboratory that dominated lead-safety research for decades, insisting harm must be proven before regulation. EPA moved to phase lead out in 1972–73; Ethyl sued, the D.C. Circuit upheld EPA, and leaded gasoline was largely gone from U.S. pumps by 1986, with blood-lead levels falling sharply. No court found a criminal conspiracy; the record is one of industry-funded science and slow federal action (a 1925 Surgeon General conference let sales resume).",
+   "response": "Ethyl and Kehoe maintained for decades that no harm had been shown at normal exposure levels.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/leaded-gasoline-ban"
+    },
+    {
+     "name": "Wikipedia: Robert A. Kehoe",
+     "url": "https://Www.Wikipedia.org/wiki/Robert_A._Kehoe"
+    },
+    {
+     "name": "The Nation: lead timeline",
+     "url": "https://thenation.com/article/archive/timeline"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "pcsugar",
+   "area": "watergate",
+   "level": "business",
+   "title": "Sugar Research Foundation secretly paid Harvard scientists for 1967 review blaming fat, not sugar",
+   "grade": "g4",
+   "date": "1965–1967 (revealed 2016)",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "Internal Sugar Research Foundation documents, analyzed by Kearns, Schmidt and Glantz in JAMA Internal Medicine in September 2016, show the trade group commissioned Harvard nutritionists Mark Hegsted, Robert McGandy and Fredrick Stare to review sucrose and heart disease and paid them about $6,500 (roughly $48,000 in 2016 dollars). Their 1967 New England Journal of Medicine review called the sugar link 'limited' and pointed to fat; the funding was never disclosed (the journal did not then require it). The documents show the industry set the review's objective; they do not show it edited the text. Hegsted later helped draft federal dietary goals at USDA.",
+   "response": "The Sugar Association said the foundation 'should have exercised greater transparency' but that funding disclosure norms differed then.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/09/13/493739074/50-years-ago-sugar-industry-quietly-paid-scientists-to-point-blame-at-fat"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/sugar-industry-secretly-paid-for-favorable-harvard-research/"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2016/09/12/sugar-industry-harvard-research/?s_campaign=tw"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pcasbestos",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Sumner Simpson papers: Johns-Manville and Raybestos-Manhattan suppressed asbestos danger",
+   "grade": "g2",
+   "date": "1930s–1988",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "Letters between Raybestos-Manhattan president Sumner Simpson and Johns-Manville counsel Vandiver Brown, found in litigation in 1977 and aired in 1978, show the companies knew from the 1930s that asbestos sickened workers and agreed that 'the less said about asbestos, the better'. Courts used the papers to impose punitive damages; facing tens of thousands of suits, Johns-Manville filed for Chapter 11 in 1982 and in 1988 created the Manville Personal Injury Settlement Trust, which has paid billions to over a million claimants. Congress copied the trust model into the 1994 Bankruptcy Reform Act. Federal regulators set no comprehensive asbestos limits until OSHA's 1971 standard.",
+   "response": "Manville argued the dangers to insulation workers were not understood until the 1960s; the company emerged from bankruptcy in 1988.",
+   "sources": [
+    {
+     "name": "Multinational Monitor (1987)",
+     "url": "https://multinationalmonitor.org/hyper/issues/1987/04/asbestos.html"
+    },
+    {
+     "name": "Senate Judiciary Committee hearing (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-107shrg88289/html/CHRG-107shrg88289.htm"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2019/12/20/552568.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pcfrankstmt",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'A Frank Statement to Cigarette Smokers': tobacco makers launch joint doubt campaign",
+   "grade": "g2",
+   "date": "January 4, 1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Philip Morris, R.J. Reynolds, Brown & Williamson, Lorillard, American Tobacco and others ran a full-page ad, drafted with PR firm Hill & Knowlton, in 448 newspapers disputing studies linking smoking to lung cancer and creating the Tobacco Industry Research Committee. Internal documents later produced in litigation show industry scientists accepted the hazards while the committee funded doubt. In 2006 Judge Gladys Kessler (U.S. v. Philip Morris) found the companies had run a decades-long fraud under RICO beginning with this campaign. Congress did not require warning labels until 1965.",
+   "response": "The companies said at the time they accepted 'interest in people's health as a basic responsibility'; they contested the RICO case and lost on appeal in 2009.",
+   "sources": [
+    {
+     "name": "Duke University Libraries exhibit",
+     "url": "https://exhibits.library.duke.edu/items/show/11866"
+    },
+    {
+     "name": "Tobacco Control (BMJ)",
+     "url": "https://tobaccocontrol.bmj.com/node/136264"
+    },
+    {
+     "name": "University of Michigan School of Public Health",
+     "url": "https://sph.umich.edu/pursuit/2018posts/smoking-truth-to-smoking-powers.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pcstreetcar",
+   "area": "newdeal",
+   "level": "business",
+   "title": "GM, Firestone, Standard Oil of California convicted in National City Lines bus-supply conspiracy",
+   "grade": "g1",
+   "date": "1947–1951",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "None",
+   "finding": "A 1947 Sherman Act indictment named National City Lines, General Motors, Firestone, Standard Oil of California, Phillips Petroleum and others, which had financed NCL's purchase of city transit systems that then converted streetcars to buses. In 1949 a Chicago federal jury acquitted them of conspiring to monopolize the transit companies but convicted them of conspiring to monopolize sales of buses, tires and fuel to NCL-owned lines; GM was fined $5,000. What is proven is the supply conspiracy; the popular claim that the companies single-handedly killed America's streetcars was not the charge and is disputed by historians who cite costs, auto adoption and regulation.",
+   "response": "The companies said they invested in transit that was already failing; the convictions were upheld on appeal in 1951.",
+   "sources": [
+    {
+     "name": "Wikipedia: General Motors streetcar conspiracy",
+     "url": "https://en.wikipedia.org/wiki/General_Motors_streetcar_conspiracy"
+    },
+    {
+     "name": "Planetizen",
+     "url": "https://planetizen.com/node/76622"
+    },
+    {
+     "name": "Journal of Economic History (Cambridge)",
+     "url": "https://resolve.cambridge.org/core/journals/journal-of-economic-history/article/motorization-and-decline-of-urban-public-transit-19351950/5CC4060411BDC7E78BA1D07D67324073"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pcphoebus",
+   "area": "gilded",
+   "level": "business",
+   "title": "Phoebus cartel: Osram, Philips, GE affiliates and others fix light-bulb life at 1,000 hours",
+   "grade": "g2",
+   "date": "1924–1940",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "None",
+   "finding": "In December 1924 the world's main lamp makers, including Osram, Philips, Associated Electrical Industries, Tokyo Electric and GE affiliates, formed Phoebus S.A. in Geneva to divide markets and cut standard bulb life to 1,000 hours, testing members' bulbs in a Swiss lab and fining those that lasted too long. Average life of members' reference bulbs fell from about 1,800 to 1,205 hours by 1933–34. The arrangement collapsed in 1940; U.S. antitrust litigation against GE in the 1940s (decided 1949) and UK competition authorities examined it, and original cartel records were later found in Osram's archives. Historians debate whether shorter life was purely profit-driven, since efficiency also improved.",
+   "response": "Members described the standard as a quality and efficiency measure.",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy"
+    },
+    {
+     "name": "Wikipedia: Phoebus cartel",
+     "url": "https://en.wikipedia.org/wiki/Phoebus_cartel"
+    },
+    {
+     "name": "EC&M",
+     "url": "https://www.ecmweb.com/lighting-control/lightbulb-cartel-dark-spot-lighting-history"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "pcpinto",
+   "area": "watergate",
+   "level": "business",
+   "title": "Ford Pinto fuel tank: Grimshaw jury finds malice; Indiana reckless-homicide trial ends in acquittal",
+   "grade": "g2",
+   "date": "1971–1980",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "Internal Ford crash-test records produced in litigation showed the Pinto's rear fuel tank could rupture in low-speed rear impacts and that cheap fixes were known. In Grimshaw v. Ford (1978) a California jury awarded $125 million in punitive damages, cut to $3.5 million and upheld on appeal in 1981, finding conscious disregard of safety. Indiana prosecuted Ford for reckless homicide in 1980 over three deaths, the first criminal case against a car maker, and a jury acquitted. The often-cited cost-benefit memo was a Ford submission to NHTSA on fuel-system rules generally; Ford lobbied for years to delay the federal rear-impact standard, and NHTSA pushed the 1978 recall of 1.5 million Pintos.",
+   "response": "Ford maintained the Pinto met all federal standards of its time and won the criminal case.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/court-finds-ford-ignored-pintos-safety-problems"
+    },
+    {
+     "name": "Time (1980)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,921861,00.html"
+    },
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/this-day-in-history/fatal-ford-pinto-crash-in-indiana"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pclibor",
+   "area": "recent",
+   "level": "business",
+   "title": "LIBOR rigging: Barclays, UBS, RBS and others admit manipulating benchmark rates",
+   "grade": "g1",
+   "date": "2005–2015",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Traders and rate submitters at major banks manipulated the London Interbank Offered Rate, the benchmark for trillions of dollars in loans and derivatives, through coordinated false submissions. Barclays settled with U.S. and UK authorities in June 2012 under a non-prosecution agreement; UBS's Japanese unit pleaded guilty in December 2012, and in May 2015 UBS's parent pleaded guilty to wire fraud and paid a $203 million penalty for breaching its agreement. RBS's Japanese unit also pleaded guilty, and banks paid billions to U.S. and UK regulators. Critics noted regulators were warned as early as 2008 and that few senior executives faced charges.",
+   "response": "The banks admitted the conduct in their settlements and blamed groups of traders.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (2015)",
+     "url": "https://www.justice.gov/opa/pr/five-major-banks-agree-parent-level-guilty-pleas"
+    },
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/news/stories/five-major-banks-agree-to-plead-guilty-to-felony-charges"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcforex",
+   "area": "recent",
+   "level": "business",
+   "title": "Citicorp, JPMorgan, Barclays and RBS plead guilty to rigging currency markets as 'The Cartel'",
+   "grade": "g1",
+   "date": "2007–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "On May 20, 2015, the parent companies of Citicorp, JPMorgan Chase, Barclays and Royal Bank of Scotland agreed to plead guilty to conspiring to fix euro-dollar exchange rates; traders calling themselves 'The Cartel' coordinated through a private chat room from December 2007 to January 2013. The four paid about $2.5 billion in criminal fines, and the Federal Reserve added more than $1.6 billion in penalties across five banks. It was a rare parent-level guilty plea; the SEC granted waivers that let the banks keep operating normally.",
+   "response": "The banks said the conduct was confined to a small number of traders and that they had strengthened controls.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/five-major-banks-agree-parent-level-guilty-pleas"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/05/20/408215382/big-banks-pay-5-6-billion-plead-guilty-to-felonies-over-currency-fixing-scheme"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcelectrical",
+   "area": "watergate",
+   "level": "business",
+   "title": "Great Electrical Conspiracy: GE, Westinghouse and 27 firms plead to price-fixing; seven executives jailed",
+   "grade": "g1",
+   "date": "1950s–1961",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "None",
+   "finding": "Executives of 29 makers of heavy electrical equipment, led by General Electric and Westinghouse, met secretly for years to rig bids and fix prices on turbines, switchgear and transformers sold largely to public utilities and government agencies. On February 6, 1961, Judge J. Cullen Ganey in Philadelphia sentenced seven executives to 30 days in jail, gave 23 suspended sentences, and fined the firms nearly $2 million. The case, brought by the Eisenhower Justice Department after a Tennessee Valley Authority complaint about identical bids, was the first in decades to jail executives for price-fixing and triggered treble-damage suits costing the firms hundreds of millions.",
+   "response": "GE said its leadership had not known and forced out the indicted executives; Westinghouse kept its executives on.",
+   "sources": [
+    {
+     "name": "Time (1961)",
+     "url": "https://time.com/archive/6623046/corporations-the-great-conspiracy"
+    },
+    {
+     "name": "Reason (1972)",
+     "url": "https://reason.com/1972/03/01/the-great-electrical-equipment/"
+    },
+    {
+     "name": "SAGE Encyclopedia of White-Collar and Corporate Crime",
+     "url": "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/great-electrical-equipment-conspiracy"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pcdupontc8",
+   "area": "recent",
+   "level": "business",
+   "title": "DuPont pays then-record EPA penalty for hiding PFOA (C8) risk data since 1981",
+   "grade": "g2",
+   "date": "1981–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "EPA charged in 2004 that DuPont violated the Toxic Substances Control Act by withholding 1981 data showing PFOA (C8) crossed the placenta in pregnant workers and by not reporting PFOA in drinking water near its Parkersburg, West Virginia, plant. In December 2005 DuPont agreed to $10.25 million in civil penalties plus $6.25 million in environmental projects, which EPA called the largest civil administrative penalty it had obtained under any environmental statute; DuPont admitted no liability. The underlying documents surfaced through landowner and class-action litigation by attorney Rob Bilott. Critics noted the fine was small next to C8 sales, and EPA set no enforceable drinking-water limit until 2024.",
+   "response": "DuPont settled without admitting it had violated the law and said PFOA posed no health risk at the levels found.",
+   "sources": [
+    {
+     "name": "EPA enforcement: DuPont PFOA complaints",
+     "url": "https://www.epa.gov/enforcement/2004-complaints-and-2005-prehearing-exchange-ei-dupont-de-nemours-and-company"
+    },
+    {
+     "name": "EPA: DuPont and Chemours PFOA settlements",
+     "url": "https://epa.gov/enforcement/ei-dupont-de-nemours-and-company-and-chemours-company-pfoa-settlements"
+    },
+    {
+     "name": "DuPont 2006 Form 10-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000030554/000089322007000464/w26090e10vk.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcmonsanto",
+   "area": "recent",
+   "level": "business",
+   "title": "Jury finds Monsanto hid decades of PCB poisoning in Anniston, Alabama; $700 million settlement",
+   "grade": "g2",
+   "date": "1929–2003",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Monsanto made PCBs in Anniston from 1929 to 1971; internal documents, some marked 'CONFIDENTIAL: Read and Destroy', showed the company knew by the 1960s that PCBs were toxic and were contaminating local creeks and fish but did not tell residents. On February 22, 2002, a Gadsden, Alabama, jury found Monsanto and successor Solutia liable on all counts, including suppression of the truth and the rare tort of 'outrage'. In 2003 the companies agreed to pay $700 million to settle claims by about 20,000 residents and to court-supervised cleanup under an EPA consent decree. Congress banned PCB production in the 1976 Toxic Substances Control Act.",
+   "response": "Solutia said Monsanto acted responsibly by the standards of the time and closed the plant before the federal ban.",
+   "sources": [
+    {
+     "name": "EHS Today",
+     "url": "https://www.ehstoday.com/news/ehs_imp_35208"
+    },
+    {
+     "name": "Seattle Times (Washington Post report)",
+     "url": "https://archive.seattletimes.com/archive/20020106/monsanto06/the-dirty-secret-that-poisoned-a-town"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/monsanto-loses-pcb-suit"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pc3mpfas",
+   "area": "trump1",
+   "level": "business",
+   "title": "3M internal records show it knew PFOS and PFOA were toxic by the 1970s; Minnesota settles for $850 million",
+   "grade": "g4",
+   "date": "1970s–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Internal 3M studies and memos released by the Minnesota Attorney General's office in 2018, after the state's lawsuit over Twin Cities groundwater, show the company knew by the 1970s that its fluorochemicals accumulated in human blood and that a 1979 internal report found PFOS 'certainly more toxic than anticipated'. Minnesota settled in February 2018 for $850 million without a liability finding. 3M agreed with EPA in 2000 to phase out PFOS; a 2023 peer-reviewed UCSF analysis of 3M and DuPont documents concluded the industry hid PFAS dangers. In 2023 3M agreed to pay up to $10.3 billion to U.S. water systems.",
+   "response": "3M said the documents told an 'incomplete and misleading story' and that it acted responsibly with the science available.",
+   "sources": [
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2018/07/31/3m-pfas-minnesota-pfoa-pfos/"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/3m-forever-chemicals-pfas-pfos-inside-story"
+    },
+    {
+     "name": "Minnesota Reformer",
+     "url": "https://minnesotareformer.com/2022/12/15/toxic-3m-knew-its-chemicals-were-harmful-decades-ago/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pcpayfordelay",
+   "area": "recent",
+   "level": "courts",
+   "title": "FTC v. Actavis: Supreme Court opens 'pay-for-delay' drug deals to antitrust suits",
+   "grade": "lw",
+   "date": "June 17, 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Brand-name drug makers paid generic rivals to drop patent challenges and delay cheaper versions; the FTC estimated in 2010 that such deals cost purchasers about $3.5 billion a year. In a 5–3 decision by Justice Breyer over the AndroGel deal, the Supreme Court held reverse-payment settlements are subject to antitrust scrutiny under the rule of reason, rejecting the industry's claim of immunity but declining to declare them presumptively illegal. The ruling followed years in which Congress failed to pass bills banning the deals; many states and the FTC later won settlements.",
+   "response": "Actavis said the decision preserved 'a lawful and legitimate pathway' for resolving patent disputes; the industry disputed the FTC's cost estimate.",
+   "sources": [
+    {
+     "name": "FTC statement",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2013/06/statement-ftc-chairwoman-edith-ramirez-us-supreme-courts-decision-ftc-v-actavis-inc"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2013/06/opinion-recap-pay-to-delay-in-deep-trouble/"
+    },
+    {
+     "name": "Supreme Court opinion (FTC copy)",
+     "url": "https://www.ftc.gov/system/files/documents/cases/130617actavisopinion.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcadmlysine",
+   "area": "modern",
+   "level": "business",
+   "title": "ADM pleads guilty to lysine and citric-acid price-fixing after FBI informant tapes cartel meetings",
+   "grade": "g1",
+   "date": "1992–1999",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Archer Daniels Midland executive Mark Whitacre secretly recorded meetings for the FBI from 1992 in which ADM and Asian producers fixed global lysine prices ('the competitor is our friend, the customer is our enemy'). In October 1996 ADM pleaded guilty and paid a $100 million fine, then the largest criminal antitrust fine; vice chairman Michael Andreas and executive Terrance Wilson were convicted in 1998 and imprisoned. ADM was a leading political donor to both parties and beneficiary of federal ethanol subsidies, which drew scrutiny during the case. Whitacre was himself imprisoned for embezzling $9.5 million.",
+   "response": "ADM accepted the plea; its executives contested the charges at trial and lost.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (1996)",
+     "url": "https://www.justice.gov/archive/opa/pr/1996/Oct96/508at.htm"
+    },
+    {
+     "name": "Purdue University agricultural economics",
+     "url": "https://ag.purdue.edu/commercialag/home/paer-article/lysine-a-case-study-in-international-price-fixing/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/guilty-verdicts-in-adm-trial"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pcvitamins",
+   "area": "modern",
+   "level": "business",
+   "title": "Vitamin cartel: Hoffmann-La Roche pays record $500 million, BASF $225 million; Roche executive jailed",
+   "grade": "g1",
+   "date": "1990–1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "From 1990 to February 1999 Roche, BASF, Rhône-Poulenc and others secretly fixed prices and divided global markets for vitamins A, B2, B5, C, E and beta carotene used in food, feed and supplements. On May 20, 1999, Roche agreed to plead guilty and pay a $500 million criminal fine, then the largest ever, and BASF $225 million; Roche marketing chief Kuno Sommer pleaded guilty and was sentenced to four months in prison. Antitrust chief Joel Klein called it 'the most pervasive and harmful criminal antitrust conspiracy ever uncovered'. Rhône-Poulenc avoided prosecution by cooperating under the leniency program; the EU later fined the firms separately.",
+   "response": "The companies accepted the pleas and paid civil settlements to buyers.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (1999)",
+     "url": "https://www.justice.gov/archive/opa/pr/1999/May/196at.htm"
+    },
+    {
+     "name": "CNN Money",
+     "url": "https://money.cnn.com/1999/05/20/worldbiz/vitamin/"
+    },
+    {
+     "name": "Attorney General remarks",
+     "url": "https://www.justice.gov/archive/ag/speeches/1999/vitaminsettlement.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pcteva",
+   "area": "biden",
+   "level": "business",
+   "title": "Teva admits generic-drug price-fixing, pays record $225 million under deferred prosecution",
+   "grade": "g2",
+   "date": "2013–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On August 21, 2023, Teva Pharmaceuticals USA admitted joining three conspiracies with competitors, including Sandoz, to raise prices, rig bids and allocate customers for generic drugs such as the cholesterol drug pravastatin and cystic fibrosis drug tobramycin. Under a deferred prosecution agreement it agreed to a $225 million criminal penalty, the largest for a domestic antitrust cartel, to divest pravastatin and donate $50 million of drugs; Glenmark paid $30 million. The agreement let Teva avoid mandatory exclusion from Medicare and Medicaid, a point critics said blunted the penalty. State attorneys general continue a parallel civil case against dozens of generic makers.",
+   "response": "Teva said the agreement resolved the matter and that it had strengthened its compliance program.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/archives/opa/pr/major-generic-drug-companies-pay-over-quarter-billion-dollars-resolve-price-fixing-charges"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2023/08/21/teva-glenmark-enter-deferred-prosecution-deal-with-doj-over-price-fixing.html"
+    },
+    {
+     "name": "Teva Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/818686/000119312523219539/d479429dex991.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pcnovartis",
+   "area": "trump1",
+   "level": "business",
+   "title": "Novartis pays $678 million over sham speaker programs that paid doctors to prescribe",
+   "grade": "g4",
+   "date": "2002–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Federal prosecutors in Manhattan alleged that from 2002 to 2011 Novartis spent hundreds of millions of dollars on 'speaker programs', often lavish dinners with little or no education, as kickbacks to induce doctors to prescribe its cardiovascular and diabetes drugs, billing Medicare and Medicaid. On July 1, 2020, Novartis settled the whistleblower-initiated False Claims Act and Anti-Kickback Statute case for $678 million with extensive factual admissions and a five-year corporate integrity agreement; it paid another $51 million in Boston over Medicare co-pay charities. It was Novartis's second kickback settlement in a decade.",
+   "response": "Novartis said the conduct was historical and that it had overhauled its speaker programs.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, S.D.N.Y.",
+     "url": "https://www.justice.gov/usao-sdny/pr/acting-manhattan-us-attorney-announces-678-million-settlement-fraud-lawsuit-against"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/pharmalot/2020/07/01/novartis-bribes-kickbacks-settlement/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2020/07/02/novartis-pays-729-million-to-settle-us-kickback-charges.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pcleadpaint",
+   "area": "recent",
+   "level": "business",
+   "title": "California court finds Sherwin-Williams, NL and ConAgra knowingly marketed toxic lead paint; $305 million settlement",
+   "grade": "g2",
+   "date": "2000–2019",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Santa Clara County and other California governments sued paint makers in 2000 under public-nuisance law. In 2014 the trial court found Sherwin-Williams, NL Industries and ConAgra Grocery Products liable for promoting lead paint for home use while knowing it was toxic, citing industry records from the early 20th century; a 2017 appeals ruling affirmed liability but limited cleanup to homes built before 1951, and the Supreme Court declined review. In July 2019 the companies agreed to pay $305 million over seven years without admitting wrongdoing. Federal law banned residential lead paint only in 1978.",
+   "response": "Sherwin-Williams called the litigation 'unfair, unwarranted and unwise' and said its paints met government specifications of the time.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/lead-paint-suppliers-to-pay-305-million-to-settle-california-lawsuit"
+    },
+    {
+     "name": "San Francisco City Attorney",
+     "url": "https://www.sf.gov/news-california-cities-and-counties-announce-groundbreaking-305-million-settlement-of-landmark-lead-paint-litigation"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/west/2019/07/18/532643.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pcfirestone",
+   "area": "modern",
+   "level": "business",
+   "title": "Firestone recalls 14.4 million tires after Explorer rollover deaths; hearings show overseas replacements hidden from U.S. regulators",
+   "grade": "g4",
+   "date": "1990s–2001",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Tread separations on Firestone ATX and Wilderness tires, mostly on Ford Explorers, were linked to more than 100 U.S. deaths by late 2000. Bridgestone/Firestone began recalling 6.5 million tires in August 2000, later about 14.4 million. Senate and House hearings in September 2000 showed Ford had replaced the same tires in Saudi Arabia, Venezuela and elsewhere in 1999 without notifying NHTSA, which had no rule requiring foreign defect reports, and that warranty-claim data had pointed to the problem for years. Ford and Firestone blamed each other; no criminal charges were filed.",
+   "response": "Firestone blamed Explorer design and low recommended inflation; Ford blamed the tires.",
+   "sources": [
+    {
+     "name": "Senate Commerce hearing (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-106shrg85219/html/CHRG-106shrg85219.htm"
+    },
+    {
+     "name": "Congressional Research Service RL30710",
+     "url": "https://www.everycrsreport.com/reports/RL30710.html"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/history/bridgestonefirestone-announces-massive-recall"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pcpintoind",
+   "area": "watergate",
+   "level": "business",
+   "title": "Indiana prosecutes Ford for reckless homicide over Pinto deaths; jury acquits",
+   "grade": "g3",
+   "date": "1978–1980",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "After three teenagers died when their 1973 Pinto burst into flames in an August 1978 rear-end crash, an Elkhart County grand jury indicted Ford Motor Co. on three counts of reckless homicide under a new Indiana law allowing corporations to be charged. It was the first criminal prosecution of a U.S. automaker for a defective product. After a trial moved to Winamac, the jury acquitted Ford on March 13, 1980, saying the state had not proved its case; the judge had limited evidence about Ford's pre-production knowledge.",
+   "response": "Ford argued that the car had been recalled and that the crash was too severe for any small car to survive.",
+   "sources": [
+    {
+     "name": "Time (1980)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,921861,00.html"
+    },
+    {
+     "name": "WRTV Indianapolis",
+     "url": "https://www.wrtv.com/lifestyle/history/1980-indiana-prosecutor-charges-ford-with-reckless-homicide-following-deadly-pinto-crash"
+    },
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/this-day-in-history/fatal-ford-pinto-crash-in-indiana"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pcadmexec",
+   "area": "modern",
+   "level": "business",
+   "title": "ADM vice chairman Michael Andreas and executive Terrance Wilson convicted in lysine cartel",
+   "grade": "g1",
+   "date": "1998–1999",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "In September 1998 a Chicago federal jury convicted ADM vice chairman Michael Andreas, son of chairman Dwayne Andreas, and division head Terrance Wilson of conspiring to fix worldwide lysine prices, based largely on FBI audio and video of cartel meetings. Each was sentenced to two years in prison, increased on appeal to about three years. Informant Mark Whitacre was acquitted on that count but separately imprisoned for embezzlement. Dwayne Andreas, a major donor to both parties, was not charged.",
+   "response": "The defendants argued the meetings were legitimate trade-association business and that Whitacre was not credible.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/guilty-verdicts-in-adm-trial"
+    },
+    {
+     "name": "Wikipedia: Lysine price-fixing conspiracy",
+     "url": "https://en.wikipedia.org/wiki/Lysine_price-fixing_conspiracy"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pcmanville",
+   "area": "modern",
+   "level": "congress",
+   "title": "Congress writes the Manville asbestos trust model into the 1994 Bankruptcy Reform Act",
+   "grade": "lw",
+   "date": "1982–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Johns-Manville's 1982 bankruptcy produced a trust that would pay all asbestos victims, present and future, while a 'channeling injunction' barred suits against the reorganized company. The Bankruptcy Reform Act of 1994 (section 524(g)) codified that mechanism, letting other companies facing mass injury claims shift liability into trusts. Dozens of asbestos defendants later used it; supporters say it ensures payment, critics say it lets firms limit liability for concealed hazards. The same approach underlies later fights over Purdue and Johnson & Johnson bankruptcies.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Senate Judiciary Committee hearing (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-107shrg88289/html/CHRG-107shrg88289.htm"
+    },
+    {
+     "name": "Senate Judiciary: responses to questions for the record",
+     "url": "https://www.judiciary.senate.gov/download/responses-to-questions-for-the-record-maclay?download=1"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pcleadphase",
+   "area": "watergate",
+   "level": "executive",
+   "title": "EPA orders leaded gasoline phased out; courts uphold rule over Ethyl's challenge",
+   "grade": "ac",
+   "date": "1973–1986",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Under the 1970 Clean Air Act, EPA in 1973 issued rules to phase down lead in gasoline and require unleaded fuel for cars with catalytic converters. Ethyl Corporation and other lead-additive makers sued; the D.C. Circuit upheld EPA in Ethyl Corp. v. EPA (1976), ruling the agency could act on evidence of risk without proof of harm, and the Supreme Court declined review. EPA reported that lead used in gasoline fell 50 percent from 1976 to 1980 while average blood-lead levels fell 37 percent; leaded fuel was largely gone from U.S. pumps by 1986.",
+   "response": "Ethyl argued EPA lacked proof that gasoline lead harmed health.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/leaded-gasoline-ban"
+    },
+    {
+     "name": "The Nation: lead timeline",
+     "url": "https://thenation.com/article/archive/timeline"
+    },
+    {
+     "name": "Wikipedia: Leaded fuel",
+     "url": "https://www.Wikipedia.org/wiki/Leaded_fuel"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pctread",
+   "area": "modern",
+   "level": "congress",
+   "title": "TREAD Act requires automakers to report foreign recalls and early-warning data after Firestone deaths",
+   "grade": "lw",
+   "date": "November 1, 2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "After hearings revealed that Ford and Firestone had replaced tires abroad without telling U.S. regulators, Congress passed the Transportation Recall Enhancement, Accountability and Documentation Act in October 2000 and President Clinton signed it on November 1 (Public Law 106-414). It requires manufacturers to report foreign safety recalls and early-warning data such as claims and injury reports to NHTSA, mandated tire-pressure monitors, and created criminal penalties for misleading regulators about defects causing death. Safety advocates said automaker lobbying weakened the criminal provisions; the law's reporting rules were later central to the GM ignition-switch and Takata cases.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Congressional Research Service RL30710",
+     "url": "https://www.everycrsreport.com/reports/RL30710.html"
+    },
+    {
+     "name": "Wikipedia: TREAD Act",
+     "url": "https://www.wikipedia.org/wiki/Transportation_Recall_Enhancement,_Accountability_and_Documentation_Act"
+    },
+    {
+     "name": "Public Citizen",
+     "url": "https://www.citizen.org/article/firestone-tire-defect-and-ford-explorer-rollovers-testimony-of-public-citizens-president-joan-claybrook-to-the-committee-on-co/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "nnattacks",
+   "area": "recent",
+   "level": "executive",
+   "title": "September 11 attacks: al-Qaeda hijackers kill nearly 3,000 people",
+   "grade": "dt",
+   "date": "Sept. 11, 2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Nineteen al-Qaeda hijackers, 15 of them Saudi citizens, seized four airliners and crashed them into the World Trade Center, the Pentagon and a field near Shanksville, Pennsylvania. Nearly 3,000 people were killed. The 9/11 Commission traced the plot to Osama bin Laden and Khalid Sheikh Mohammed.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnjointinq",
+   "area": "recent",
+   "level": "congress",
+   "title": "Joint Congressional Inquiry finds systemic intelligence failures before 9/11",
+   "grade": "g2",
+   "date": "2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The House and Senate intelligence committees' 2002 Joint Inquiry, co-chaired by Sen. Bob Graham and Rep. Porter Goss, documented missed warnings and poor information-sharing between the CIA and FBI, including on future hijackers Khalid al-Mihdhar and Nawaf al-Hazmi. Its December 2002 report recommended a cabinet-level Director of National Intelligence. A 28-page final section on possible foreign support was kept classified.",
+   "response": "The CIA and FBI acknowledged information-sharing problems but disputed some characterizations of specific missed opportunities.",
+   "sources": [
+    {
+     "name": "FAS: Joint Inquiry staff statement, Sept. 2002",
+     "url": "https://irp.fas.org/congress/2002_hr/092002hill.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nn28pages",
+   "area": "recent",
+   "level": "executive",
+   "title": "Classified '28 pages' on possible Saudi government links to hijackers released after 13 years",
+   "grade": "g5",
+   "date": "2002–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The final section of the 2002 Joint Inquiry report, classified by the Bush administration, described circumstantial evidence that some hijackers received support from individuals connected to the Saudi government. The Obama administration declassified it with redactions on July 15, 2016. The pages contained leads, not proof; the 9/11 Commission had found 'no evidence that the Saudi government as an institution or senior Saudi officials individually funded' al-Qaeda, though it did not rule out lower-level support.",
+   "response": "Saudi Foreign Minister Adel al-Jubeir welcomed the release and said it should put questions about Saudi Arabia's role to rest. Former Sen. Bob Graham said the pages 'point a very strong finger' at Saudi Arabia.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/13-year-wait-28-pages-911-inquiry-will-released"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/ncna610286"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2016/07/16/declassified-911-report-saudi-ties/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnfbicia2005",
+   "area": "recent",
+   "level": "executive",
+   "title": "2005 joint FBI-CIA review finds no evidence of Saudi government involvement in 9/11",
+   "grade": "nf",
+   "date": "2005 (released 2016)",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "A 2005 joint CIA-FBI assessment, released alongside the 28 pages in 2016 (the 'File 17' material), found no evidence that the Saudi government or members of the royal family knowingly supported the attacks. It noted support by Saudi officials and entities for individuals tied to terrorist organizations more broadly.",
+   "response": "Saudi Arabia cited the finding as confirming it had no role.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (File 17)",
+     "url": "https://www.pbs.org/newshour/politics/u-s-declassifies-file-17-offering-clues-into-secret-pages-of-911-report"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/ncna610286"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nncommission",
+   "area": "recent",
+   "level": "congress",
+   "title": "9/11 Commission Report: 'failure of imagination' and ten missed operational opportunities",
+   "grade": "g2",
+   "date": "2002–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The bipartisan National Commission on Terrorist Attacks, chaired by Thomas Kean and Lee Hamilton, issued its final report in July 2004. It found failures of imagination, policy, capabilities and management across the CIA, FBI, FAA and NORAD, and listed ten operational opportunities to disrupt the plot, eight involving al-Mihdhar and al-Hazmi. It recommended a National Intelligence Director and a National Counterterrorism Center.",
+   "response": "The Bush administration initially opposed creating the commission and resisted testimony by National Security Adviser Condoleezza Rice before agreeing; it later backed most recommendations.",
+   "sources": [
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2004/jul/23/report-lists-missed-chances-to-derail-plot"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnmihdhar",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA failed to tell FBI or watchlist future hijackers al-Mihdhar and al-Hazmi",
+   "grade": "g2",
+   "date": "2000–2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The CIA tracked al-Mihdhar and al-Hazmi to an al-Qaeda meeting in Kuala Lumpur in January 2000 and knew al-Mihdhar held a U.S. visa, but the 9/11 Commission found it did not pass this to the FBI or place them on a watchlist until late August 2001, after both were in the United States. The Justice Department inspector general found five points at which the FBI learned, or could have learned, more about the two men.",
+   "response": "CIA officials disputed the Commission's conclusion that the FBI was never told.",
+   "sources": [
+    {
+     "name": "DOJ Inspector General, ch. 5",
+     "url": "https://oig.justice.gov/special/s0606/chapter5.htm"
+    },
+    {
+     "name": "9/11 Commission staff statement 2 (FAS)",
+     "url": "https://irp.fas.org/congress/2004_rpt/staff_statement_2.pdf"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2004/jul/23/report-lists-missed-chances-to-derail-plot"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnpdb",
+   "area": "recent",
+   "level": "president",
+   "title": "August 6, 2001 President's Daily Brief: 'Bin Ladin Determined To Strike in US'",
+   "grade": "g4",
+   "date": "Aug. 6, 2001 (declassified Apr. 2004)",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Five weeks before the attacks, President Bush received a CIA brief titled 'Bin Ladin Determined To Strike in US,' citing reporting on bin Laden's intent to attack inside the U.S., FBI observations of suspicious activity consistent with hijacking preparations, and a May 2001 threat call. The White House declassified it on April 10, 2004 under pressure from the 9/11 Commission, which found the government's response to the summer 2001 threat surge inadequate.",
+   "response": "The White House said the brief was historical, prepared in response to the President's own questions, and contained no specific warning of time, place or method.",
+   "sources": [
+    {
+     "name": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/node/2068570"
+    },
+    {
+     "name": "White House fact sheet, 2004",
+     "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/text/20040410-5.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2004/04/11/1832767/white-house-releases-qaeda-briefing"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnnorad",
+   "area": "recent",
+   "level": "executive",
+   "title": "9/11 Commission weighed DOJ referral over inaccurate NORAD and FAA testimony",
+   "grade": "g2",
+   "date": "2003–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Commission staff concluded that NORAD and FAA accounts of the air-defense response were inaccurate; a NORAD officer's 2003 testimony put notification about United 93 at 9:16 a.m., while the Commission found the military was not notified until 10:07 a.m. The Commission considered a criminal referral but sent the matter to the Defense and Transportation inspectors general. The DoD IG found DoD did not accurately report to the Commission; the DOT IG found no knowing false statements by FAA officials but that three executives failed to correct an inaccurate timeline and recommended administrative action.",
+   "response": "NORAD and FAA officials said the errors came from confusion and faulty records, not intent to deceive.",
+   "sources": [
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/08/911-panel-weighed-asking-doj-to-probe"
+    },
+    {
+     "name": "DOT Inspector General report (archived)",
+     "url": "https://webarchive.library.unt.edu/web/20161103193523/https://www.oig.dot.gov/sites/default/files/cc2006085.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/9-11-commissioners-expose-obstructions/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nntapes",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA destroys interrogation videotapes after withholding them from 9/11 Commission; no charges",
+   "grade": "nf",
+   "date": "2005–2010",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On November 9, 2005, CIA clandestine service chief Jose Rodriguez ordered the destruction of 92 videotapes of the interrogations of Abu Zubaydah and Abd al-Rahim al-Nashiri. The tapes' existence had not been disclosed to the 9/11 Commission, which had sought interrogation records; documents released in ACLU litigation confirmed the destruction. Special prosecutor John Durham investigated whether the destruction was meant to conceal evidence from Congress, the courts and the Commission, and in November 2010 declined to bring charges.",
+   "response": "The CIA said the tapes were destroyed to protect the identities of interrogators. Commission co-chairs Kean and Hamilton said the agency had impeded their investigation.",
+   "sources": [
+    {
+     "name": "Justice Department statement",
+     "url": "https://www.justice.gov/archives/opa/pr/department-justice-statement-investigation-destruction-videotapes-cia-personnel"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/11/09/131184938/no-charges-in-destruction-of-cia-interrogation-tapes"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2010/11/no-charges-to-be-filed-in-cia-videotape-destruction-case/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnencore",
+   "area": "biden",
+   "level": "executive",
+   "title": "FBI 'Operation Encore' records on Saudi officials' contacts with hijackers withheld, then released",
+   "grade": "g5",
+   "date": "2007–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The FBI's Operation Encore investigated whether Saudi nationals, including Omar al-Bayoumi and consular official Fahad al-Thumairy, knowingly helped al-Mihdhar and al-Hazmi in San Diego and Los Angeles. For years the Justice Department told the court in the families' lawsuit that key documents could not be disclosed; in September 2021 the FBI released a declassified April 2016 Encore summary describing Bayoumi's contacts with the hijackers and links to Saudi government officials, without final conclusions.",
+   "response": "Bayoumi and al-Thumairy denied any role. The Saudi embassy said 'any allegation that Saudi Arabia is complicit in the September 11 attacks is categorically false.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/09/12/1036389448/biden-declassifies-secret-fbi-report-detailing-saudi-nationals-connections-to-9"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/declassifying-the-9-11-investigation"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/investigations/feds-closed-probe-three-saudi-nationals-suspected-helping-911-hijacker-rcna4488"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "nnbideneo",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden orders declassification review of FBI 9/11 investigation records",
+   "grade": "ac",
+   "date": "Sept. 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Facing pressure from 9/11 families who said they would oppose his attendance at 20th-anniversary events, President Biden issued an executive order on September 3, 2021 directing the Justice Department and other agencies to review FBI 9/11 investigation records for declassification within six months. The first document was released on September 11, 2021, followed by hundreds of pages of further records.",
+   "response": "Families welcomed the releases but said material on Saudi government ties remained redacted.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/09/12/1036389448/biden-declassifies-secret-fbi-report-detailing-saudi-nationals-connections-to-9"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/fbi-september-11-hijackers-record-declassified"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "nnjasta",
+   "area": "recent",
+   "level": "congress",
+   "title": "JASTA lets 9/11 families sue Saudi Arabia; Congress overrides Obama's only successful veto",
+   "grade": "lw",
+   "date": "Sept. 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The Justice Against Sponsors of Terrorism Act narrowed foreign sovereign immunity so U.S. victims of terrorism could sue foreign governments for supporting attacks on U.S. soil. President Obama vetoed it, warning of exposure of U.S. officials abroad; on September 28, 2016 the Senate voted 97–1 and the House 348–77 to override, the only override of his presidency.",
+   "response": "Obama called the override a 'mistake' and a dangerous precedent; Saudi Arabia lobbied against the law.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2016/09/28/495709481/sept-11-lawsuits-vote-today-could-be-first-reversal-of-an-obama-veto"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-overrides-obamas-veto-911-bill"
+    },
+    {
+     "name": "ASIL",
+     "url": "https://www.asil.org/blogs/us-congress-votes-override-veto-911-victims-bill-september-28-2016"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnsaudisuit",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge lets 9/11 families' suit against Saudi Arabia proceed, citing 'reasonable evidence' on two Saudi officials",
+   "grade": "g5",
+   "date": "Aug. 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In August 2025 Judge George Daniels of the Southern District of New York denied Saudi Arabia's motion to dismiss under JASTA, finding plaintiffs had offered reasonable evidence that Omar al-Bayoumi and Fahad al-Thumairy were directed by Saudi officials to assist the hijackers. The ruling concerned jurisdiction, not the merits. He dismissed claims against two Saudi banks and a construction company tied to the bin Laden family. Daniels had dismissed the families' claims on sovereign-immunity grounds in 2015, before JASTA.",
+   "response": "Saudi Arabia 'categorically denies' the allegations and argued sovereign immunity.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-families-911-victims-sue-saudi-arabia-over-hijackers"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/federal-judge-ny-allows-families-911-victims-sue-saudi-arabia-alleged-supported-al-qaeda/17677566/"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/saudi-arabia-september-11-lawsuit-trial-qaida"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "nnsaddamlink",
+   "area": "recent",
+   "level": "president",
+   "title": "Bush administration claims of a Saddam Hussein–al-Qaeda link contradicted by 9/11 Commission and Senate",
+   "grade": "g6",
+   "date": "2002–2006",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "President Bush and Vice President Cheney repeatedly asserted ties between Saddam Hussein's Iraq and al-Qaeda while making the case for war. The 9/11 Commission found 'no evidence' that contacts 'developed into a collaborative operational relationship' and 'no credible evidence that Iraq and al Qaeda cooperated on attacks against the United States.' The Senate Intelligence Committee's September 2006 report disclosed the CIA's conclusion that Saddam's government did not harbor or turn a blind eye to Abu Musab al-Zarqawi.",
+   "response": "Cheney disputed the findings, saying the administration had seen evidence of contacts and pointing to Zarqawi's presence in Baghdad; the Commission said it had seen the same information.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/9-11-panel-no-qaeda-iraq-link/"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2004/06/bush-contradicted-on-iraq-al-qaeda"
+    },
+    {
+     "name": "Congressional Record, Sept. 8, 2006",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2006-09-08/html/CREC-2006-09-08-pt1-PgS9243.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnirtpa",
+   "area": "recent",
+   "level": "congress",
+   "title": "Intelligence Reform Act of 2004 creates Director of National Intelligence and counterterrorism center",
+   "grade": "lw",
+   "date": "Dec. 2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Acting on the 9/11 Commission's recommendations, Congress passed the Intelligence Reform and Terrorism Prevention Act, signed December 17, 2004. It created the Office of the Director of National Intelligence to head the intelligence community, the National Counterterrorism Center and the Privacy and Civil Liberties Oversight Board, the largest overhaul since the National Security Act of 1947.",
+   "response": "Some Pentagon allies in Congress resisted ceding control of intelligence budgets; critics later said the DNI lacked full authority.",
+   "sources": [
+    {
+     "name": "ODNI history",
+     "url": "https://archive.dni.gov/index.php/who-we-are/history"
+    },
+    {
+     "name": "CIA Studies in Intelligence: IRTPA",
+     "url": "https://www.cia.gov/resources/csi/static/2-IRTPA-Creating-the-Legislation.pdf"
+    },
+    {
+     "name": "FAS: IRTPA text",
+     "url": "https://irp.fas.org/dni/reform-ocr.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnzadroga",
+   "area": "recent",
+   "level": "congress",
+   "title": "Zadroga Act funds care for sick 9/11 responders; WTC Health Program extended to 2090",
+   "grade": "ac",
+   "date": "2010–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The James Zadroga 9/11 Health and Compensation Act of 2010 created the World Trade Center Health Program for responders and survivors exposed to Ground Zero toxins and reopened the Victim Compensation Fund. In December 2015 Congress reauthorized the health program for 75 years, through 2090, and the VCF for five years.",
+   "response": "Supporters, including responders and comedian Jon Stewart, campaigned for years against lapses; some members opposed the cost.",
+   "sources": [
+    {
+     "name": "CDC WTC Health Program laws",
+     "url": "https://www.cdc.gov/WTC/laws.html"
+    },
+    {
+     "name": "CDC WTC history",
+     "url": "https://www.cdc.gov/WTC/history.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnvcf2019",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Never Forget the Heroes Act funds the 9/11 Victim Compensation Fund through 2090",
+   "grade": "ac",
+   "date": "July 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "After the Victim Compensation Fund announced cuts to awards as claims for cancers and other illnesses rose, Congress passed the Never Forget the Heroes Act, signed in July 2019, extending the VCF's claim deadline to October 2090 and funding it fully.",
+   "response": "Sen. Rand Paul and Sen. Mike Lee briefly held up the bill over spending offsets.",
+   "sources": [
+    {
+     "name": "Congressional Record, July 12, 2019",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2019-07-12/html/CREC-2019-07-12-pt1-PgH5743-2.htm"
+    },
+    {
+     "name": "CDC WTC Health Program laws",
+     "url": "https://www.cdc.gov/WTC/laws.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "nnliv",
+   "area": "biden",
+   "level": "business",
+   "title": "9/11 families protest Saudi-funded LIV Golf tournament at Trump's Bedminster club",
+   "grade": "g4",
+   "date": "July 2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump's Bedminster, N.J., club hosted a tournament of LIV Golf, funded by Saudi Arabia's Public Investment Fund, July 29–31, 2022. Groups of 9/11 families, including 9/11 Justice and 9/11 Families United, asked him to cancel it, citing the declassified FBI records on Saudi links to the hijackers, and protested near the club. Trump publicly encouraged golfers to take LIV's money.",
+   "response": "Trump said 'nobody's gotten to the bottom of 9/11' and defended the event; LIV said the families had its 'deepest sympathy' and that golf is 'a force for good.' Saudi Arabia denies any role in 9/11.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2022/07/18/9/11-families-slam-trump-for-hosting-saudi-funded-liv-golf-tournament.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/07/18/911-families-trump-saudi-arabia-liv-golf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-liv-golf-tournament-saudi-arabia-9-11-families"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "nnnist",
+   "area": "recent",
+   "level": "executive",
+   "title": "Official investigations reject 'inside job' and controlled-demolition claims",
+   "grade": "g6",
+   "date": "2004–2008",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The 9/11 Commission attributed the attacks to al-Qaeda. The National Institute of Standards and Technology's investigations of the Twin Towers (2005) and WTC 7 (2008) found the collapses resulted from aircraft impact damage and fires, and NIST stated it found no corroborating evidence for claims that the buildings were brought down by pre-planted explosives. No official investigation has supported 'inside job' theories.",
+   "response": "Advocacy groups dispute NIST's analysis; NIST published detailed FAQs answering their claims.",
+   "sources": [
+    {
+     "name": "NIST: FAQs on WTC towers investigation",
+     "url": "https://www.nist.gov/el/faqs-nist-wtc-towers-investigation"
+    },
+    {
+     "name": "NIST: WTC 7 investigation FAQ",
+     "url": "https://nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+    },
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "nnksmplea",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Appeals court lets Pentagon cancel plea deals for Khalid Sheikh Mohammed and two co-defendants",
+   "grade": "wn",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Military prosecutors in 2024 reached plea deals letting Khalid Sheikh Mohammed and two co-defendants plead guilty in exchange for life sentences without the death penalty, after years of pretrial litigation over evidence obtained by CIA torture. Defense Secretary Lloyd Austin withdrew the deals days later; a military judge and military appeals court said he could not. On July 11, 2025 a divided D.C. Circuit panel ruled Austin had authority to withdraw, voiding the deals.",
+   "response": "Many 9/11 families opposed the deals; others favored them to end the case. Defense lawyers weighed further appeals.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/11/nx-s1-5464835/guantanamo-gitmo-9-11-plea-deal-ruling"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/appeals-court-throws-out-plea-deal-for-alleged-mastermind-behind-9-11-attacks"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/u.s.-court-of-appeals-allows-withdrawal-from-9-11-pleas"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "a5u2found",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA builds the Groom Lake test site (Area 51) for the U-2 spy plane",
+   "grade": "dt",
+   "date": "1955",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "The CIA, with the Air Force and Lockheed, set up a secret test base at Groom Lake, Nevada, in 1955 to develop the U-2 high-altitude reconnaissance plane. The CIA's own declassified U-2 history records the first U-2 test flight there on Aug. 4, 1955, followed by years of pilot training at the site. The base's existence was classified from the start. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The government did not acknowledge the site publicly at the time; the CIA history released in 2013 describes it as an aircraft test base.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/sciencemain/area-51-its-purpose-declassified-no-ufos-lots-u-2-6C10931555"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/08/16/212582182/did-you-know-area-51-nearly-killed-4-important-visitors"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "a5oxcart",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA tests the A-12 OXCART supersonic spy plane at Area 51",
+   "grade": "dt",
+   "date": "1959–1968",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The CIA contracted Lockheed in 1959 for the A-12 OXCART, the U-2's successor, and CIA histories record its first flight at Area 51 on April 26, 1962. Its only operational use, BLACK SHIELD, flew 29 missions over East Asia from Kadena, Okinawa, in 1967–68. President Johnson ordered the A-12 retired in 1968 in favor of the Air Force SR-71. CIA later declassified about 1,500 pages on the program along with an official history.",
+   "response": "The CIA has since published its own histories ('The Oxcart Story', 'Archangel') and displays an A-12 at Langley.",
+   "sources": [
+    {
+     "name": "CIA – The Oxcart Story",
+     "url": "https://www.cia.gov/resources/csi/static/The-Oxcart-Story.pdf"
+    },
+    {
+     "name": "CIA – Archangel (Robarge)",
+     "url": "https://www.cia.gov/resources/csi/static/b45f5f8f5e4937963d9e9931313d84a4/Archangel-CIAs-Supersonic-A-12-Reconnaissance-Aircraft.pdf"
+    },
+    {
+     "name": "CIA – About the A-12 OXCART",
+     "url": "https://www.cia.gov/legacy/museum/exhibit/a-12-oxcart/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "a5stealth",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Area 51 hosts stealth prototypes and secret tests of Soviet MiGs",
+   "grade": "dt",
+   "date": "1960s–1980s",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Declassified documents compiled by the National Security Archive in October 2013 show Area 51 was used to test captured Soviet MiG fighters and stealth programs including the HAVE BLUE prototype that led to the F-117. These records confirm aircraft and weapons testing, the documented reason for the site's secrecy. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The Air Force and CIA released these records only decades later, many with redactions.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2013-10-29/area-51-file-secret-aircraft-soviet-migs"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "a5denial",
+   "area": "recent",
+   "level": "executive",
+   "title": "Government refuses for decades to acknowledge Area 51; CIA blacks out every mention in 2002",
+   "grade": "g4",
+   "tag": "proven_conspiracy",
+   "date": "1955–2013",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "For nearly 60 years federal agencies would not officially name or acknowledge the Groom Lake base, calling it at most an 'operating location near Groom Lake' in official papers. When researcher Jeffrey Richelson obtained the CIA's U-2 history under FOIA in 2002, every reference to Area 51 had been redacted; earlier U-2 releases contained none. The CIA's 2013 re-release, naming the site repeatedly and including a map, confirmed that the concealment was deliberate official policy. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The government said secrecy protected classified aircraft programs. Richelson said the 2013 release 'marks an end of official secrecy about the facts of Area 51.'",
+   "sources": [
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/2013/aug/15/government-acknowledges-area-51-declassified-spy-p/"
+    },
+    {
+     "name": "MPR News (AP)",
+     "url": "https://www.mprnews.org/story/2013/08/16/cia-acknowledges-area-51-in-declassified-documents"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "a5lazar",
+   "area": "modern",
+   "level": "executive",
+   "title": "Bob Lazar claims he reverse-engineered alien craft at Area 51's 'S-4'",
+   "grade": "g5",
+   "date": "1989–present",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "In 1989 Bob Lazar told a Las Vegas TV station he had worked on recovered alien spacecraft at a site called S-4 near Groom Lake. No official record confirms his account. His claimed MIT and Caltech degrees could not be found by researchers, including UFO researcher Stanton Friedman, and a professor he named reportedly taught at a junior college, not Caltech. Some documentation links him to Los Alamos in a minor capacity, which doesn't confirm the S-4 story.",
+   "response": "The government has never confirmed any part of Lazar's S-4 account. Declassified CIA records describe Area 51 as an aircraft test base. Lazar maintains his story.",
+   "sources": [
+    {
+     "name": "Skeptic",
+     "url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/"
+    },
+    {
+     "name": "Wikipedia – Bob Lazar",
+     "url": "https://en.wikipedia.org/wiki/Bob_Lazar"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "a5burnsuits",
+   "area": "modern",
+   "level": "courts",
+   "title": "Area 51 workers and widows sue over open-pit burning of hazardous waste (Frost v. Perry, Kasza v. Browner)",
+   "grade": "g5",
+   "date": "1994–1998",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In 1994 law professor Jonathan Turley sued for former Groom Lake workers and widows, among them the widow of sheet-metal worker Robert Frost. They said classified materials were burned in open trenches and that this caused illness and deaths. Frost v. Perry (against the Pentagon) and Kasza v. Browner (against EPA) sought hazardous-waste inventories and disclosure under RCRA, plus an end to the burning, not personal damages. No court ever ruled on the health claims, because the government invoked the state-secrets privilege.",
+   "response": "The Air Force invoked the state-secrets privilege and for years would not confirm in court that the base existed. Turley later called the denial 'always absurd.'",
+   "sources": [
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/1997/nov/03/area-51-saga-heads-to-federal-court/"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/area-51-workers-toxic-waste-lawsuits-1826593"
+    },
+    {
+     "name": "Jonathan Turley",
+     "url": "https://jonathanturley.org/2013/08/21/the-truth-is-out-there-the-real-cover-up-at-area-51/amp/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "a5pd9545",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton exempts the Groom Lake 'operating location' from hazardous-waste disclosure (Presidential Determination 95-45)",
+   "grade": "dt",
+   "date": "Sept. 29, 1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Using RCRA section 6001(a), President Clinton exempted the Air Force's operating location near Groom Lake, Nevada, from any hazardous and solid waste law requirement that would disclose classified information. The determination named the pending Kasza and Frost lawsuits. It was published at 60 Fed. Reg. 52823 (Oct. 10, 1995). It did not name 'Area 51.'",
+   "response": "In a Jan. 30, 1996 letter to Congress, Clinton said the determination did not imply RCRA otherwise requires disclosing classified information. He said it was meant to remove uncertainty created by the pending litigation.",
+   "sources": [
+    {
+     "name": "Federal Register (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-1995-10-10/html/95-25244.htm"
+    },
+    {
+     "name": "American Presidency Project – letter to Congress",
+     "url": "https://www.presidency.ucsb.edu/documents/letter-congressional-leaders-the-united-states-air-force-operating-location-near-groom"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "a5renewals",
+   "area": "modern",
+   "level": "president",
+   "title": "Annual presidential renewals keep the Groom Lake environmental-disclosure exemption in force",
+   "grade": "dt",
+   "date": "1996–2000s",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "RCRA exemptions last one year, so Clinton renewed the Groom Lake determination each September: No. 96-54 (1996), 97-35 (1997), 98-36 (1998), 99-37 (1999), and another in 2000. Each blocked disclosure of classified information about waste handling at the site.",
+   "response": "The White House described each renewal as necessary to protect classified national security information.",
+   "sources": [
+    {
+     "name": "Public Papers of the Presidents 1996 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1996-book1/html/PPP-1996-book1-doc-pg117.htm"
+    },
+    {
+     "name": "Federal Register 1998 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-1998-10-23/pdf/98-28349.pdf"
+    },
+    {
+     "name": "Public Papers 1999 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1999-book1/html/PPP-1999-book1-doc-pg131.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "a5kasza",
+   "area": "modern",
+   "level": "courts",
+   "title": "Ninth Circuit upholds state-secrets dismissal of Area 51 waste suits (Kasza v. Browner); Supreme Court declines review",
+   "grade": "wn",
+   "date": "1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In Kasza v. Browner, 133 F.3d 1159 (9th Cir. 1998), the court held that the Air Force Secretary's state-secrets claim barred discovery and trial. Under a 'mosaic' theory, the court said even whether hazardous waste existed at the site was protected national-security information. It affirmed summary judgment for the government in Frost and treated the EPA claims as moot after the presidential exemption. The Supreme Court denied review in November 1998.",
+   "response": "The administration said disclosure would harm national security. Plaintiffs' lawyer Turley said the ruling left workers unable to learn what they had been exposed to.",
+   "sources": [
+    {
+     "name": "Justia (133 F.3d 1159)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F3/133/1159/590114/"
+    },
+    {
+     "name": "Reporters Committee",
+     "url": "https://www.rcfp.org/high-court-wont-review-state-secrets-privilege-area-51-case/"
+    },
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/1998/jan/08/toxic-data-at-area-51-ruled-confidential/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "a5cia2013",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA officially acknowledges Area 51 in declassified U-2 history released via GWU National Security Archive FOIA",
+   "grade": "ac",
+   "tag": "proven_conspiracy",
+   "date": "Aug. 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In August 2013 George Washington University's National Security Archive published the CIA's history of the U-2 program, obtained through a FOIA request filed in 2005. It names Area 51 and Groom Lake repeatedly and includes a map. This was the first official acknowledgment of the base, confirming decades of deliberate government non-acknowledgment. The history describes an aircraft test site: no UFOs and no alien technology. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The CIA released the history without comment beyond the documents. The Air Force still refers to the area as part of the Nevada Test and Training Range, and current activities remain classified.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/area-51s-existence-acknowledged-by-cia-in-declassified-documents"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/sciencemain/area-51-its-purpose-declassified-no-ufos-lots-u-2-6C10931555"
+    },
+    {
+     "name": "POGO",
+     "url": "https://www.pogo.org/analysis/government-confirms-area-51-but-answers-still-secret"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "a5storm",
+   "area": "trump1",
+   "level": "executive",
+   "title": "'Storm Area 51' joke draws 2 million online RSVPs; Air Force warns, about 75–150 reach the gates",
+   "grade": "dt",
+   "date": "June–Sept. 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A June 2019 Facebook post inviting people to 'storm Area 51' on Sept. 20 drew more than 2 million RSVPs. Local officials in Rachel and Hiko, Nevada, prepared for up to 15,000 visitors, and the FAA closed nearby airspace. About 75 to 150 people went to the base gates, and at least two were detained. Related festivals drew about 1,500 people.",
+   "response": "The Air Force warned the public not to approach the Nevada Test and Training Range, calling it an open training range for U.S. forces. Reports said lethal force was authorized against intruders.",
+   "sources": [
+    {
+     "name": "ABC7 (AP)",
+     "url": "https://abc7chicago.com/post/about-75-people-gather-at-area-51-gate-2-people-detained/5555439/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2019/07/18/storm-area-51-event-air-force-response/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/area-51-hoax-morphs-into-weekend-music-festival"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
   }
  ],
  "links": [
@@ -47127,6 +48771,601 @@
    "to": "jfhsca",
    "type": "timing_or_shared_actors",
    "why": "The permanent intelligence committees and the HSCA both grew out of the Church-era revelations."
+  },
+  {
+   "id": "L1643",
+   "from": "pcfrankstmt",
+   "to": "cftobaccorico",
+   "type": "documented_sequence",
+   "why": "Judge Kessler's 2006 RICO ruling traced the industry fraud to the 1953–54 Frank Statement campaign."
+  },
+  {
+   "id": "L1644",
+   "from": "pcfrankstmt",
+   "to": "cftobaccoceos",
+   "type": "documented_sequence",
+   "why": "The 1994 CEO testimony continued the denial strategy launched by the Frank Statement."
+  },
+  {
+   "id": "L1645",
+   "from": "pcstreetcar",
+   "to": "gsherman",
+   "type": "documented_sequence",
+   "why": "The 1949 convictions were obtained under the Sherman Antitrust Act."
+  },
+  {
+   "id": "L1646",
+   "from": "pcasbestos",
+   "to": "pcfrankstmt",
+   "type": "timing_or_shared_actors",
+   "why": "Both are early cases of industries hiding known health hazards later exposed by internal documents in litigation."
+  },
+  {
+   "id": "L1647",
+   "from": "pcelectrical",
+   "to": "gsherman",
+   "type": "documented_sequence",
+   "why": "The 1961 pleas were for criminal violations of the Sherman Act."
+  },
+  {
+   "id": "L1648",
+   "from": "pcforex",
+   "to": "pclibor",
+   "type": "documented_sequence",
+   "why": "Barclays and UBS lost the protection of their LIBOR agreements because of the currency-rigging conduct."
+  },
+  {
+   "id": "L1649",
+   "from": "pclibor",
+   "to": "bdoddfrank",
+   "type": "timing_or_shared_actors",
+   "why": "The LIBOR scandal broke as Dodd-Frank rules were being written and fed demands for benchmark oversight."
+  },
+  {
+   "id": "L1650",
+   "from": "pcphoebus",
+   "to": "gsherman",
+   "type": "documented_sequence",
+   "why": "U.S. antitrust suits against GE under the Sherman Act examined the cartel's arrangements."
+  },
+  {
+   "id": "L1651",
+   "from": "pcpinto",
+   "to": "cigmignition",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve automakers' internal knowledge of deadly defects exposed in litigation."
+  },
+  {
+   "id": "L1652",
+   "from": "pcdupontc8",
+   "to": "cipfaswater",
+   "type": "documented_sequence",
+   "why": "Withheld PFOA data and the Parkersburg litigation led to the multi-billion-dollar PFAS water settlements of 2023."
+  },
+  {
+   "id": "L1653",
+   "from": "pc3mpfas",
+   "to": "cipfaswater",
+   "type": "documented_sequence",
+   "why": "3M's documented knowledge underpinned the water-system suits it settled in 2023."
+  },
+  {
+   "id": "L1654",
+   "from": "pc3mpfas",
+   "to": "pcdupontc8",
+   "type": "timing_or_shared_actors",
+   "why": "3M supplied PFOA to DuPont; both companies' internal records were analyzed together in the 2023 UCSF study."
+  },
+  {
+   "id": "L1655",
+   "from": "pcmonsanto",
+   "to": "ciroundup",
+   "type": "timing_or_shared_actors",
+   "why": "Bayer's 2018 purchase of Monsanto brought both PCB and Roundup liabilities."
+  },
+  {
+   "id": "L1656",
+   "from": "pcpayfordelay",
+   "to": "bpartd",
+   "type": "timing_or_shared_actors",
+   "why": "Delayed generics raised drug costs for Medicare Part D, which cannot negotiate most prices."
+  },
+  {
+   "id": "L1657",
+   "from": "pcadmlysine",
+   "to": "gsherman",
+   "type": "documented_sequence",
+   "why": "ADM's pleas and the executives' convictions were under Sherman Act section 1."
+  },
+  {
+   "id": "L1658",
+   "from": "pcvitamins",
+   "to": "pcadmlysine",
+   "type": "timing_or_shared_actors",
+   "why": "Both international food-ingredient cartels were exposed by the same 1990s Justice Department cartel push and leniency program."
+  },
+  {
+   "id": "L1659",
+   "from": "pcvitamins",
+   "to": "gsherman",
+   "type": "documented_sequence",
+   "why": "Roche and BASF pleaded guilty to Sherman Act conspiracy."
+  },
+  {
+   "id": "L1660",
+   "from": "pcteva",
+   "to": "cipilgrims",
+   "type": "timing_or_shared_actors",
+   "why": "Both are modern criminal price-fixing cases in essential consumer goods, drugs and chicken."
+  },
+  {
+   "id": "L1661",
+   "from": "pcteva",
+   "to": "pcpayfordelay",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern generic-drug competition being suppressed to keep prices high."
+  },
+  {
+   "id": "L1662",
+   "from": "pcnovartis",
+   "to": "zhca",
+   "type": "timing_or_shared_actors",
+   "why": "Both are among the largest Medicare kickback and fraud resolutions."
+  },
+  {
+   "id": "L1663",
+   "from": "pcnovartis",
+   "to": "kmedicare",
+   "type": "timing_or_shared_actors",
+   "why": "The kickbacks were paid to induce prescriptions billed to Medicare and Medicaid."
+  },
+  {
+   "id": "L1664",
+   "from": "pcleadpaint",
+   "to": "pcleaded",
+   "type": "timing_or_shared_actors",
+   "why": "Lead pigment and leaded gasoline were the two main sources of U.S. childhood lead exposure."
+  },
+  {
+   "id": "L1665",
+   "from": "pcfirestone",
+   "to": "pcstreetcar",
+   "type": "timing_or_shared_actors",
+   "why": "Firestone was also a defendant convicted in the 1949 National City Lines conspiracy."
+  },
+  {
+   "id": "L1666",
+   "from": "pcpinto",
+   "to": "pcpintoind",
+   "type": "documented_sequence",
+   "why": "Pinto fire deaths and the documents from civil suits led Indiana to bring the first corporate homicide prosecution."
+  },
+  {
+   "id": "L1667",
+   "from": "pcadmlysine",
+   "to": "pcadmexec",
+   "type": "documented_sequence",
+   "why": "The company's 1996 plea was followed by the 1998 trial and conviction of its executives."
+  },
+  {
+   "id": "L1668",
+   "from": "pcasbestos",
+   "to": "pcmanville",
+   "type": "documented_sequence",
+   "why": "Manville's asbestos bankruptcy trust became the model Congress codified in 1994."
+  },
+  {
+   "id": "L1669",
+   "from": "pcmanville",
+   "to": "cpurdue",
+   "type": "documented_sequence",
+   "why": "Purdue's bankruptcy used the trust-and-release approach that grew from the Manville model."
+  },
+  {
+   "id": "L1670",
+   "from": "pcmanville",
+   "to": "cfjjtalc",
+   "type": "documented_sequence",
+   "why": "J&J's talc bankruptcy attempts relied on asbestos-trust provisions descended from Manville."
+  },
+  {
+   "id": "L1671",
+   "from": "pcleaded",
+   "to": "pcleadphase",
+   "type": "documented_sequence",
+   "why": "Decades of industry-backed lead science ended when EPA ordered the phase-out and won in court against Ethyl."
+  },
+  {
+   "id": "L1672",
+   "from": "pcfirestone",
+   "to": "pctread",
+   "type": "documented_sequence",
+   "why": "The Firestone hearings led Congress to pass the TREAD Act within weeks."
+  },
+  {
+   "id": "L1673",
+   "from": "pctread",
+   "to": "cigmignition",
+   "type": "documented_sequence",
+   "why": "TREAD Act early-warning and reporting duties were central to the GM ignition-switch case."
+  },
+  {
+   "id": "L1674",
+   "from": "pctread",
+   "to": "citakata",
+   "type": "documented_sequence",
+   "why": "Takata's prosecution for misleading regulators relied on post-TREAD reporting duties."
+  },
+  {
+   "id": "L1675",
+   "from": "pcfirestone",
+   "to": "pcpinto",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve Ford products whose known hazards were litigated and then prompted federal safety action."
+  },
+  {
+   "id": "L1676",
+   "from": "pcfrankstmt",
+   "to": "cftobaccomsa",
+   "type": "documented_sequence",
+   "why": "Internal documents contradicting the Frank Statement's promises drove the state suits settled in the 1998 MSA."
+  },
+  {
+   "id": "L1677",
+   "from": "pcleaded",
+   "to": "ciexxonclimate",
+   "type": "timing_or_shared_actors",
+   "why": "Standard Oil of New Jersey, now Exxon, co-owned Ethyl; both cases feature company-backed science disputing known hazards."
+  },
+  {
+   "id": "L1678",
+   "from": "pcsugar",
+   "to": "pcfrankstmt",
+   "type": "timing_or_shared_actors",
+   "why": "Both are industry-funded research campaigns to shift blame from their product, exposed by internal documents analyzed at UCSF."
+  },
+  {
+   "id": "L1679",
+   "from": "pcmonsanto",
+   "to": "cidurnell",
+   "type": "timing_or_shared_actors",
+   "why": "Monsanto's PCB cover-up verdict preceded its Roundup litigation, cut back by the 2026 Durnell ruling."
+  },
+  {
+   "id": "L1680",
+   "from": "pcforex",
+   "to": "bjpm13",
+   "type": "timing_or_shared_actors",
+   "why": "JPMorgan's currency plea followed its record 2013 mortgage-securities settlement."
+  },
+  {
+   "id": "L1681",
+   "from": "nnattacks",
+   "to": "nnjointinq",
+   "type": "documented_sequence",
+   "why": "The attacks prompted the House and Senate intelligence committees' 2002 Joint Inquiry."
+  },
+  {
+   "id": "L1682",
+   "from": "nnattacks",
+   "to": "nncommission",
+   "type": "documented_sequence",
+   "why": "Congress created the 9/11 Commission in 2002 to investigate the attacks."
+  },
+  {
+   "id": "L1683",
+   "from": "nnjointinq",
+   "to": "nn28pages",
+   "type": "documented_sequence",
+   "why": "The 28 pages were the classified final section of the Joint Inquiry report."
+  },
+  {
+   "id": "L1684",
+   "from": "nn28pages",
+   "to": "nnfbicia2005",
+   "type": "timing_or_shared_actors",
+   "why": "The 2005 FBI-CIA review of the 28 pages' leads was released the same day as the pages."
+  },
+  {
+   "id": "L1685",
+   "from": "nn28pages",
+   "to": "nnjasta",
+   "type": "timing_or_shared_actors",
+   "why": "The July 2016 release fed the push that produced JASTA's veto override two months later."
+  },
+  {
+   "id": "L1686",
+   "from": "nnjointinq",
+   "to": "nnmihdhar",
+   "type": "documented_sequence",
+   "why": "The Joint Inquiry first documented the CIA-FBI failure to share information on al-Mihdhar and al-Hazmi."
+  },
+  {
+   "id": "L1687",
+   "from": "nncommission",
+   "to": "nnmihdhar",
+   "type": "documented_sequence",
+   "why": "The Commission found eight of its ten missed operational opportunities involved the two hijackers."
+  },
+  {
+   "id": "L1688",
+   "from": "nncommission",
+   "to": "nnpdb",
+   "type": "documented_sequence",
+   "why": "Commission pressure led the White House to declassify the August 6, 2001 brief."
+  },
+  {
+   "id": "L1689",
+   "from": "nncommission",
+   "to": "nnnorad",
+   "type": "documented_sequence",
+   "why": "Commission staff identified the inaccurate NORAD and FAA accounts and referred them to inspectors general."
+  },
+  {
+   "id": "L1690",
+   "from": "nncommission",
+   "to": "nntapes",
+   "type": "documented_sequence",
+   "why": "The CIA did not disclose interrogation tapes to the Commission and later destroyed them."
+  },
+  {
+   "id": "L1691",
+   "from": "nntapes",
+   "to": "pciatorture",
+   "type": "documented_sequence",
+   "why": "The destroyed tapes recorded interrogations later documented in the Senate report on the CIA program."
+  },
+  {
+   "id": "L1692",
+   "from": "nntapes",
+   "to": "ptorturememo",
+   "type": "timing_or_shared_actors",
+   "why": "The taped interrogations used techniques the OLC memos authorized."
+  },
+  {
+   "id": "L1693",
+   "from": "nncommission",
+   "to": "nnirtpa",
+   "type": "documented_sequence",
+   "why": "IRTPA enacted the Commission's recommendation for a national intelligence director and counterterrorism center."
+  },
+  {
+   "id": "L1694",
+   "from": "nnjointinq",
+   "to": "nnirtpa",
+   "type": "documented_sequence",
+   "why": "The Joint Inquiry first recommended a cabinet-level Director of National Intelligence."
+  },
+  {
+   "id": "L1695",
+   "from": "nncommission",
+   "to": "nnsaddamlink",
+   "type": "documented_sequence",
+   "why": "The Commission's finding of no collaborative operational relationship contradicted administration claims."
+  },
+  {
+   "id": "L1696",
+   "from": "nnsaddamlink",
+   "to": "piraqwmd",
+   "type": "timing_or_shared_actors",
+   "why": "The al-Qaeda link claim was made alongside the unsubstantiated WMD claims in the case for the Iraq war."
+  },
+  {
+   "id": "L1697",
+   "from": "nnmihdhar",
+   "to": "nnencore",
+   "type": "documented_sequence",
+   "why": "Operation Encore investigated who helped al-Mihdhar and al-Hazmi after they arrived in California."
+  },
+  {
+   "id": "L1698",
+   "from": "nnencore",
+   "to": "nnbideneo",
+   "type": "documented_sequence",
+   "why": "Biden's order led to the September 2021 release of the Encore summary."
+  },
+  {
+   "id": "L1699",
+   "from": "nnbideneo",
+   "to": "nnsaudisuit",
+   "type": "documented_sequence",
+   "why": "Declassified FBI records were used as evidence in the families' case against Saudi Arabia."
+  },
+  {
+   "id": "L1700",
+   "from": "nnjasta",
+   "to": "nnsaudisuit",
+   "type": "documented_sequence",
+   "why": "JASTA supplied the jurisdiction the court relied on in letting the suit proceed."
+  },
+  {
+   "id": "L1701",
+   "from": "nnfbicia2005",
+   "to": "nnsaudisuit",
+   "type": "timing_or_shared_actors",
+   "why": "Saudi Arabia cited official findings of no institutional involvement while the court found evidence on two officials sufficient for jurisdiction."
+  },
+  {
+   "id": "L1702",
+   "from": "nnencore",
+   "to": "nnliv",
+   "type": "documented_sequence",
+   "why": "Families cited the declassified FBI records on Saudi links when protesting LIV Golf at Trump's club."
+  },
+  {
+   "id": "L1703",
+   "from": "nnliv",
+   "to": "fopifaffinity",
+   "type": "timing_or_shared_actors",
+   "why": "The Saudi Public Investment Fund funded both LIV Golf and Kushner's Affinity Partners."
+  },
+  {
+   "id": "L1704",
+   "from": "nnliv",
+   "to": "fosaudihotel",
+   "type": "timing_or_shared_actors",
+   "why": "Both items record Saudi-linked money flowing to Trump properties."
+  },
+  {
+   "id": "L1705",
+   "from": "nnliv",
+   "to": "comaldives",
+   "type": "timing_or_shared_actors",
+   "why": "Trump business ties with Saudi partners continued after the LIV events."
+  },
+  {
+   "id": "L1706",
+   "from": "nnliv",
+   "to": "fokhashoggi",
+   "type": "timing_or_shared_actors",
+   "why": "Families and critics cited the Khashoggi killing alongside 9/11 in objecting to Saudi sportswashing."
+  },
+  {
+   "id": "L1707",
+   "from": "nnliv",
+   "to": "t911",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Trump's public statements about 9/11."
+  },
+  {
+   "id": "L1708",
+   "from": "nnattacks",
+   "to": "nnzadroga",
+   "type": "documented_sequence",
+   "why": "Illnesses among responders exposed to Ground Zero dust led to the Zadroga Act."
+  },
+  {
+   "id": "L1709",
+   "from": "nnzadroga",
+   "to": "nnvcf2019",
+   "type": "documented_sequence",
+   "why": "The 2019 law extended the compensation fund that Zadroga reopened and the 2015 reauthorization left short-funded."
+  },
+  {
+   "id": "L1710",
+   "from": "nnattacks",
+   "to": "nnnist",
+   "type": "documented_sequence",
+   "why": "NIST's building investigations examined the collapses caused by the attacks."
+  },
+  {
+   "id": "L1711",
+   "from": "nnattacks",
+   "to": "nnksmplea",
+   "type": "documented_sequence",
+   "why": "The plea deals concerned the accused planners of the attacks."
+  },
+  {
+   "id": "L1712",
+   "from": "nnksmplea",
+   "to": "pciatorture",
+   "type": "documented_sequence",
+   "why": "Evidence from CIA torture of the defendants complicated their prosecution for years."
+  },
+  {
+   "id": "L1713",
+   "from": "nnirtpa",
+   "to": "pnsawiretap",
+   "type": "timing_or_shared_actors",
+   "why": "Post-9/11 intelligence expansion included both the DNI structure and warrantless NSA surveillance."
+  },
+  {
+   "id": "L1714",
+   "from": "a5u2found",
+   "to": "a5oxcart",
+   "type": "documented_sequence",
+   "why": "The CIA reused the U-2 test base to develop and fly the A-12 OXCART."
+  },
+  {
+   "id": "L1715",
+   "from": "a5oxcart",
+   "to": "a5stealth",
+   "type": "documented_sequence",
+   "why": "After OXCART the site went on to host foreign-aircraft and stealth testing."
+  },
+  {
+   "id": "L1716",
+   "from": "a5u2found",
+   "to": "a5denial",
+   "type": "documented_sequence",
+   "why": "Classified at its founding, the base was then officially unacknowledged for decades."
+  },
+  {
+   "id": "L1717",
+   "from": "a5denial",
+   "to": "a5cia2013",
+   "type": "documented_sequence",
+   "why": "The 2013 release of the unredacted U-2 history ended the official non-acknowledgment."
+  },
+  {
+   "id": "L1718",
+   "from": "kfoia66",
+   "to": "a5cia2013",
+   "type": "documented_sequence",
+   "why": "The 2013 acknowledgment came through a FOIA request under the 1966 Freedom of Information Act."
+  },
+  {
+   "id": "L1719",
+   "from": "kfoia74",
+   "to": "a5cia2013",
+   "type": "timing_or_shared_actors",
+   "why": "The 1974 FOIA amendments let requesters challenge classified withholdings, the route used for the U-2 history."
+  },
+  {
+   "id": "L1720",
+   "from": "a5burnsuits",
+   "to": "a5pd9545",
+   "type": "documented_sequence",
+   "why": "Clinton's 1995 determination expressly cited the pending Kasza and Frost lawsuits."
+  },
+  {
+   "id": "L1721",
+   "from": "a5pd9545",
+   "to": "a5kasza",
+   "type": "documented_sequence",
+   "why": "The Ninth Circuit treated the EPA claims as moot because of the presidential exemption."
+  },
+  {
+   "id": "L1722",
+   "from": "a5burnsuits",
+   "to": "a5kasza",
+   "type": "documented_sequence",
+   "why": "The workers' suits ended when the Ninth Circuit upheld the state-secrets dismissal."
+  },
+  {
+   "id": "L1723",
+   "from": "a5pd9545",
+   "to": "a5renewals",
+   "type": "documented_sequence",
+   "why": "The one-year exemption was renewed by presidential determination every year after 1995."
+  },
+  {
+   "id": "L1724",
+   "from": "a5kasza",
+   "to": "a5renewals",
+   "type": "timing_or_shared_actors",
+   "why": "Renewals continued during and after the appeals that ended in 1998."
+  },
+  {
+   "id": "L1725",
+   "from": "a5denial",
+   "to": "a5lazar",
+   "type": "timing_or_shared_actors",
+   "why": "Official silence about the base left room for unverified claims like Lazar's."
+  },
+  {
+   "id": "L1726",
+   "from": "a5lazar",
+   "to": "a5storm",
+   "type": "timing_or_shared_actors",
+   "why": "Lazar's 2019 Joe Rogan interview was widely reported as the inspiration for the Storm Area 51 post."
+  },
+  {
+   "id": "L1727",
+   "from": "a5cia2013",
+   "to": "a5storm",
+   "type": "timing_or_shared_actors",
+   "why": "Public fascination continued after the CIA confirmed the base's real purpose."
   }
  ],
  "threads": [

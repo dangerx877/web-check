@@ -479,6 +479,133 @@
      "url": "https://law.com/therecorder/2020/02/28/ninth-circuit-upholds-nationwide-injunction-blocking-trump-asylum-changes"
     }
    ]
+  },
+  {
+   "id": "piknight",
+   "area": "trump1",
+   "level": "president",
+   "title": "Knight Institute v. Trump: blocking critics on Twitter violated the First Amendment (later vacated as moot)",
+   "grade": "g2",
+   "date": "2017–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "President Trump blocked users who criticized him from his @realDonaldTrump account, which he used for official announcements. A district court and then, on July 9, 2019, the Second Circuit held the account's interactive space was a public forum and blocking critics was unconstitutional viewpoint discrimination. After Trump left office and Twitter banned him, the Supreme Court in April 2021 vacated the ruling as moot.",
+   "response": "The Justice Department argued the account was personal and blocking was a private act; Justice Thomas wrote a concurrence questioning platforms' power.",
+   "sources": [
+    {
+     "name": "Knight First Amendment Institute: Knight Institute v. Trump",
+     "url": "https://knightcolumbia.org/litigation/knight-institute-v-trump"
+    },
+    {
+     "name": "CNBC: Supreme Court erases lower court ruling against Trump over Twitter account",
+     "url": "https://www.cnbc.com/2021/04/05/supreme-court-erases-lower-court-ruling-against-trump-over-his-twitter-account.html"
+    }
+   ]
+  },
+  {
+   "id": "piwolfgao",
+   "area": "trump1",
+   "level": "president",
+   "title": "GAO: Trump's acting DHS chiefs Chad Wolf and Ken Cuccinelli were serving under an invalid succession",
+   "grade": "g2",
+   "date": "2019–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump filled the top Homeland Security posts with acting officials rather than Senate-confirmed nominees. On August 14, 2020, GAO concluded that Kevin McAleenan had no authority to change the order of succession, so Chad Wolf's service as Acting Secretary and Ken Cuccinelli's as acting deputy were invalid under the Federal Vacancies Reform Act. Separately, a federal judge had ruled Cuccinelli unlawfully appointed to lead USCIS, and several courts later set aside DHS rules issued under Wolf.",
+   "response": "DHS called the GAO opinion 'baseless' and said it would not change course; Trump then formally nominated Wolf.",
+   "sources": [
+    {
+     "name": "Government Executive: Top two Homeland Security officials are serving illegally, GAO rules",
+     "url": "https://www.govexec.com/management/2020/08/top-two-homeland-security-officials-are-serving-illegally-gao-rules/167714/"
+    },
+    {
+     "name": "PBS NewsHour: Homeland Security officials were wrongly appointed, watchdog says",
+     "url": "https://www.pbs.org/newshour/politics/homeland-security-officials-were-wrongly-appointed-watchdog-says"
+    },
+    {
+     "name": "Lawfare: Top Homeland Security officials invalidly appointed, GAO rules",
+     "url": "https://www.lawfaremedia.org/article/top-homeland-security-officials-were-invalidly-appointed-gao-rules"
+    }
+   ]
+  },
+  {
+   "id": "picontractor",
+   "area": "biden",
+   "level": "president",
+   "title": "Georgia v. President: Biden's federal-contractor vaccine mandate blocked as beyond his Procurement Act power",
+   "grade": "g2",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Executive Order 14042 (September 2021) required employees of federal contractors to be vaccinated against COVID-19. A Georgia district court issued a nationwide injunction in December 2021, and on August 26, 2022, the Eleventh Circuit held the President likely exceeded his authority under the Federal Property and Administrative Services Act, while narrowing the injunction to the plaintiff states and a contractors' trade group. The administration later ended the requirement in 2023.",
+   "response": "The administration argued vaccinated workforces made contractors more efficient, a proper procurement goal, and stopped enforcing the mandate where enjoined.",
+   "sources": [
+    {
+     "name": "Justia: State of Georgia v. President of the United States, No. 21-14269 (11th Cir. 2022)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca11/21-14269/21-14269-2022-08-26.html"
+    },
+    {
+     "name": "Mayer Brown: Eleventh Circuit affirms injunction against contractor vaccine mandate",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2022/08/us-eleventh-circuit-affirms-injunction-against-federal-contractor-vaccine-mandates-but-limits-previously-nationwide-scope"
+    }
+   ]
+  },
+  {
+   "id": "pisave",
+   "area": "biden",
+   "level": "president",
+   "title": "Missouri v. Biden: Eighth Circuit blocks Biden's SAVE student-loan repayment plan",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After Biden v. Nebraska voided his first loan forgiveness plan in 2023, the Biden Education Department created the SAVE income-driven repayment plan, estimated to cost hundreds of billions of dollars. Republican-led states sued; the Eighth Circuit blocked it in 2024 and, on February 18, 2025, held that Secretary Cardona had likely 'gone well beyond' his authority, extending the injunction to forgiveness under the REPAYE plan. The Trump administration later agreed in a settlement with Missouri to end SAVE.",
+   "response": "The Biden administration said the Higher Education Act authorized income-driven repayment and that SAVE lowered payments for millions of borrowers.",
+   "sources": [
+    {
+     "name": "JURIST: US appeals court blocks Biden student debt relief plan",
+     "url": "https://www.jurist.org/news/2025/02/us-appeals-court-blocks-biden-administration-student-debt-relief-plan/"
+    },
+    {
+     "name": "ABA Journal: 8th Circuit blocks Biden's student loan repayment plan",
+     "url": "https://abajournal.com/syndicated/article/8th-circuit-blocks-bidens-student-loan-repayment-plan"
+    },
+    {
+     "name": "Missouri Attorney General: Eighth Circuit blocks plan",
+     "url": "https://ago.mo.gov/eighth-circuit-sides-with-attorney-general-bailey-blocks-biden-harris-illegal-student-loan-scheme"
+    }
+   ]
+  },
+  {
+   "id": "pilawfirms",
+   "area": "trump2",
+   "level": "president",
+   "title": "Judges strike down Trump's executive orders punishing law firms",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March–April 2025 Trump issued orders against Perkins Coie, Jenner & Block, WilmerHale and Susman Godfrey, firms tied to his opponents or the Mueller inquiry, suspending security clearances, restricting access to federal buildings and threatening clients' government contracts. Four different federal judges, including two Bush appointees, permanently blocked all four between May and June 2025, finding violations of the First and Fifth Amendments; Judge Beryl Howell called the Perkins Coie order an unprecedented attack. Nine other firms avoided orders by pledging about $940 million in free legal work.",
+   "response": "The White House said the firms had 'weaponized' the legal system and appealed the rulings.",
+   "sources": [
+    {
+     "name": "NPR: A fourth judge blocks a Trump order targeting a law firm",
+     "url": "https://www.npr.org/2025/06/27/g-s1-70443/trump-law-firm-susman-godfrey-ruling"
+    },
+    {
+     "name": "PBS NewsHour: Judge blocks Trump order targeting Perkins Coie",
+     "url": "https://www.pbs.org/newshour/politics/judge-blocks-trump-executive-order-targeting-elite-law-firm-perkins-coie"
+    },
+    {
+     "name": "EFF: Judges stand with law firms against Trump's executive orders",
+     "url": "https://eff.org/deeplinks/2025/06/judges-stand-law-firms-and-eff-against-trumps-executive-orders"
+    }
+   ]
   }
  ],
  "links": []

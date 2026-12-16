@@ -538,7 +538,7 @@
    "year": 2015,
    "president": "Barack Obama",
    "party": "Democratic",
-   "finding": "Twitter media-partnerships manager Ahmad Abouammo accessed private data on accounts critical of the Saudi government, including identifying information, and passed it to an aide of Crown Prince Mohammed bin Salman in exchange for a luxury watch and at least $300,000. A jury convicted him in August 2022 of acting as an unregistered agent of Saudi Arabia, money laundering, fraud and falsifying records; he was sentenced in December 2022 to 42 months. A second Twitter employee, Ali Alzabarah, fled to Saudi Arabia before charges.",
+   "finding": "Twitter media-partnerships manager Ahmad Abouammo accessed private data on accounts critical of the Saudi government, including identifying information, and passed it to an aide of Crown Prince Mohammed bin Salman in exchange for a luxury watch and cash, including at least $100,000 wired to a relative's account; the court ordered forfeiture of $242,000. A jury convicted him in August 2022 of acting as an unregistered agent of Saudi Arabia, money laundering, fraud and falsifying records; he was sentenced in December 2022 to 42 months. A second Twitter employee, Ali Alzabarah, fled to Saudi Arabia before charges.",
    "response": "Abouammo's defense argued the payments were consulting fees and that prosecutors failed to prove a conspiracy. Saudi Arabia did not respond to the charges.",
    "sources": [
     {
@@ -630,5 +630,270 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "cuiran53cia",
+   "to": "niran53",
+   "type": "s",
+   "why": "The CIA's declassified internal history is the official record confirming the 1953 coup's planning and execution."
+  },
+  {
+   "from": "niran53",
+   "to": "iran",
+   "type": "t",
+   "why": "Iranian leaders cite the 1953 coup as a root of hostility that runs through the 2026 Iran war."
+  },
+  {
+   "from": "cuguatapology",
+   "to": "nguat54",
+   "type": "s",
+   "why": "Clinton's 1999 apology followed the truth commission's account of the war that grew out of the 1954 coup."
+  },
+  {
+   "from": "nunitedfruit",
+   "to": "nguat54",
+   "type": "t",
+   "why": "United Fruit's lobbying and the CIA operation shared actors and aims in Guatemala."
+  },
+  {
+   "from": "culumumba",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Lumumba poison plot was one of the cases documented in the Church Committee's assassination report."
+  },
+  {
+   "from": "cutrujillo",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Trujillo case was documented in the Church Committee's assassination report."
+  },
+  {
+   "from": "cudiem",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Diem coup was examined in the Church Committee's assassination report."
+  },
+  {
+   "from": "cuschneider",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Schneider killing was documented in the Church Committee's assassination report and later in the 2000 Hinchey report."
+  },
+  {
+   "from": "wchurch",
+   "to": "wssci",
+   "type": "s",
+   "why": "Church Committee revelations about covert action led to permanent intelligence oversight committees."
+  },
+  {
+   "from": "cudiem",
+   "to": "jlpentpapers",
+   "type": "s",
+   "why": "The Pentagon Papers documented Kennedy-era encouragement of the Diem coup."
+  },
+  {
+   "from": "jlbayofpigs",
+   "to": "cutrujillo",
+   "type": "t",
+   "why": "The Trujillo weapons decision and the Bay of Pigs came from the same 1961 Kennedy national-security team and CIA covert-action apparatus."
+  },
+  {
+   "from": "jlmongoose",
+   "to": "culumumba",
+   "type": "t",
+   "why": "Both the Castro and Lumumba plots were run through the CIA's covert-action program and later exposed together by the Church Committee."
+  },
+  {
+   "from": "cutonkinnsa",
+   "to": "wtonkin",
+   "type": "s",
+   "why": "The NSA history shows the second attack cited to win the Tonkin Resolution did not occur."
+  },
+  {
+   "from": "wtonkin",
+   "to": "wtonkinrepeal",
+   "type": "s",
+   "why": "Congress repealed the resolution in 1970 after doubts about the incident and the war grew."
+  },
+  {
+   "from": "cutonkinnsa",
+   "to": "piraqwmd",
+   "type": "t",
+   "why": "Both cases involve intelligence presented to Congress to authorize war that later official reviews found unsupported."
+  },
+  {
+   "from": "cucambodia",
+   "to": "wwarpowers",
+   "type": "s",
+   "why": "The 1973 exposure of the secret Cambodia bombing fed the push that produced the War Powers Resolution that year."
+  },
+  {
+   "from": "cucambodia",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "An impeachment article on the secret Cambodia bombing was proposed and rejected by the Judiciary Committee in 1974."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "plibya",
+   "type": "s",
+   "why": "The Libya campaign tested the War Powers Resolution's 60-day limit."
+  },
+  {
+   "from": "wwarpowers",
+   "to": "iran",
+   "type": "s",
+   "why": "The 2026 Iran war again tests the War Powers Resolution's limits on unauthorized hostilities."
+  },
+  {
+   "from": "cuschneider",
+   "to": "cuchile73",
+   "type": "s",
+   "why": "The failed 1970 Track II plot was followed by three years of CIA funding of Allende's opponents before the 1973 coup."
+  },
+  {
+   "from": "witt",
+   "to": "cuschneider",
+   "type": "t",
+   "why": "ITT offered the CIA money to block Allende in 1970, the same period as Track II; the ITT affair was investigated separately."
+  },
+  {
+   "from": "cuchile73",
+   "to": "cucondor",
+   "type": "s",
+   "why": "The Pinochet regime and its DINA, which the CIA supported, founded and led Operation Condor in 1975."
+  },
+  {
+   "from": "cucondor",
+   "to": "culetelier",
+   "type": "s",
+   "why": "The Letelier bombing was a Condor-linked DINA operation carried out the day after a U.S. warning was rescinded."
+  },
+  {
+   "from": "culetelier",
+   "to": "cuchinapolice",
+   "type": "t",
+   "why": "Both are foreign-government operations against exiles on U.S. soil, an early and a recent form of transnational repression."
+  },
+  {
+   "from": "cubrazil64",
+   "to": "cucondor",
+   "type": "t",
+   "why": "Brazil's 1964 military regime later joined the Condor network."
+  },
+  {
+   "from": "cuindonesia",
+   "to": "jlpentpapers",
+   "type": "t",
+   "why": "Both involve Johnson-era policy whose full record emerged only through later disclosure."
+  },
+  {
+   "from": "cunicicj",
+   "to": "piracontra",
+   "type": "s",
+   "why": "The ICJ case concerned the Contra war whose secret funding became the Iran-Contra scandal."
+  },
+  {
+   "from": "coisraeliran",
+   "to": "cunicicj",
+   "type": "t",
+   "why": "Arms sales to Iran financed the Contra operations the World Court ruled unlawful in the same year the scandal broke."
+  },
+  {
+   "from": "cunicicj",
+   "to": "yreagandenial",
+   "type": "t",
+   "why": "The Reagan administration rejected the court's jurisdiction while publicly denying the covert arms dealings later confirmed."
+  },
+  {
+   "from": "cunoriega",
+   "to": "piracontra",
+   "type": "t",
+   "why": "Noriega's intelligence relationship overlapped with U.S. support for the Contras in the 1980s."
+  },
+  {
+   "from": "cunoriega",
+   "to": "cujustcause",
+   "type": "s",
+   "why": "Noriega's 1988 indictment and defiance led to the 1989 invasion that captured him."
+  },
+  {
+   "from": "cujustcause",
+   "to": "plibya",
+   "type": "t",
+   "why": "Both are presidential military actions launched without a congressional declaration of war."
+  },
+  {
+   "from": "cupanama1903",
+   "to": "cujustcause",
+   "type": "t",
+   "why": "The canal treaties that began in 1903 were among Bush's stated grounds for the 1989 invasion."
+  },
+  {
+   "from": "cubanana",
+   "to": "cupanama1903",
+   "type": "t",
+   "why": "Both reflect the early 20th-century U.S. policy of intervention in the Caribbean basin."
+  },
+  {
+   "from": "cuphilwar",
+   "to": "pciatorture",
+   "type": "t",
+   "why": "The 1902 'water cure' testimony is the earliest congressional record of U.S. water torture, an antecedent cited in the CIA torture report debate."
+  },
+  {
+   "from": "cuinfektion",
+   "to": "foira",
+   "type": "t",
+   "why": "Russia's 2016 social-media operation used active-measures techniques descended from Soviet disinformation campaigns like Operation Denver."
+  },
+  {
+   "from": "cuillegals",
+   "to": "foira",
+   "type": "t",
+   "why": "Both are Russian intelligence operations to influence or penetrate U.S. politics, prosecuted under foreign-agent laws."
+  },
+  {
+   "from": "cuillegals",
+   "to": "nfara",
+   "type": "s",
+   "why": "The illegals pleaded guilty to conspiring to act as unregistered foreign agents, a charge rooted in foreign-agent registration law."
+  },
+  {
+   "from": "cusauditwitter",
+   "to": "fokhashoggi",
+   "type": "t",
+   "why": "The Twitter data theft targeted Saudi dissidents in the same campaign against critics that culminated in Khashoggi's 2018 killing."
+  },
+  {
+   "from": "cusauditwitter",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "The same Saudi crown prince's circle was behind the spying and later the $2 billion investment in Kushner's fund."
+  },
+  {
+   "from": "cuiranplot",
+   "to": "psoleimani",
+   "type": "s",
+   "why": "Prosecutors say the IRGC tasked the plot against Trump as revenge for the 2020 Soleimani strike."
+  },
+  {
+   "from": "cuiranplot",
+   "to": "foiranhack",
+   "type": "t",
+   "why": "Both are 2024 Iranian operations aimed at Trump, one hacking his campaign and one plotting to kill him."
+  },
+  {
+   "from": "cupannun",
+   "to": "foadani",
+   "type": "t",
+   "why": "Both are U.S. prosecutions touching India's government-linked figures that strained U.S.-India relations."
+  },
+  {
+   "from": "cuchinapolice",
+   "to": "nfara",
+   "type": "s",
+   "why": "Prosecutors charged the outpost's operators as unregistered agents of China, applying foreign-agent law."
+  }
+ ]
 }

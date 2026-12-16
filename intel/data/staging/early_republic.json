@@ -381,7 +381,7 @@
    "year": 1808,
    "president": "Thomas Jefferson",
    "party": "Democratic-Republican",
-   "finding": "To enforce the Embargo, Jefferson and Treasury Secretary Gallatin told port collectors to detain any ship carrying provisions, including coastal voyages the statute allowed. When the Charleston collector refused clearance to Adam Gilchrist's ship, Justice William Johnson, a Jefferson appointee sitting on circuit, issued a writ of mandamus in May 1808. He held that the law gave the clearance decision to the collector, not the President, and that Gallatin's directive was not legally binding. Attorney General Caesar Rodney publicly disputed the ruling, and Congress then gave the President the power by statute in the 1809 Enforcement Act.",
+   "finding": "To enforce the Embargo, Jefferson and Treasury Secretary Gallatin told port collectors to detain any ship carrying provisions, including coastal voyages the statute allowed. When the Charleston collector refused clearance to Adam Gilchrist's ship, Justice William Johnson, a Jefferson appointee sitting on circuit, issued a writ of mandamus in May 1808. He held that the law gave the clearance decision to the collector, not the President, and that Gallatin's directive was not legally binding. Attorney General Caesar Rodney publicly disputed the ruling, and Congress widened enforcement powers in the January 1809 Enforcement Act.",
    "response": "Jefferson's Attorney General Rodney argued in published letters that the court had no power to issue mandamus to an executive officer. Johnson defended the ruling in Charleston newspapers.",
    "sources": [
     {
@@ -483,6 +483,121 @@
     {
      "name": "EBSCO Research Starters: Ableman v. Booth",
      "url": "https://ebsco.com/research-starters/law/ableman-v-booth"
+    }
+   ]
+  },
+  {
+   "id": "erfraudact1853",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1853 Act to Prevent Frauds upon the Treasury bars officials from pressing claims and criminalizes bribing members of Congress",
+   "grade": "lw",
+   "date": "1853",
+   "year": 1853,
+   "president": "Millard Fillmore",
+   "party": "Both",
+   "finding": "After the Galphin affair (1850), in which War Secretary George Crawford collected a large interest payment on a claim he had represented, and the Gardiner fraudulent-claim scandal, Congress passed the act of February 26, 1853 (10 Stat. 170). It barred federal officers and members of Congress from acting as agents for claims against the United States. It voided assignments of claims made before allowance, and made it a crime to bribe or offer to bribe a member of Congress. Its claims rules became sec. 3477 of the Revised Statutes, and the officer and member bans survive in the federal conflict-of-interest and bribery laws (18 U.S.C. 201, 203, 205).",
+   "response": "The Supreme Court in United States v. Gillis (1877) read the act to cover 'every claim against the government, however arising.'",
+   "sources": [
+    {
+     "name": "Justia: United States v. Gillis, 95 U.S. 407 (1877)",
+     "url": "https://supreme.justia.com/cases/federal/us/95/407"
+    }
+   ]
+  },
+  {
+   "id": "ercourtclaims",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Congress creates the Court of Claims (1855) to take private claims out of lobbying and logrolling",
+   "grade": "ac",
+   "date": "1855",
+   "year": 1855,
+   "president": "Franklin Pierce",
+   "party": "Both",
+   "finding": "Private claims against the government had been decided by private bills in Congress, which invited claim agents, contingency lobbying and scandals such as Galphin and Gardiner. The act of February 24, 1855 (10 Stat. 612) created a Court of Claims to hear money claims and report to Congress. Payment still required an appropriation, and the court got power to issue binding judgments in 1863 and 1866. It is the ancestor of today's U.S. Court of Federal Claims.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Court of Claims, 1855–1982",
+     "url": "https://www.fjc.gov/history/courts/court-claims-1855-1982"
+    },
+    {
+     "name": "Annenberg Classroom: Congress creates Court of Claims",
+     "url": "https://www.annenbergclassroom.org/timeline_event/congress-creates-court-claims/"
+    }
+   ]
+  },
+  {
+   "id": "erindtreasury",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Independent Treasury Act takes federal money out of politically chosen 'pet banks'",
+   "grade": "ac",
+   "date": "1840–1846",
+   "year": 1846,
+   "president": "James K. Polk",
+   "party": "Democratic",
+   "finding": "After Jackson put federal deposits in state 'pet banks' and the Panic of 1837 hit, Van Buren proposed that the government keep its own money in Treasury vaults and subtreasuries. Congress passed the Independent Treasury Act on June 30, 1840. The Whigs repealed it in 1841, and it was restored under Polk on August 6, 1846. It required collectors to deposit public money promptly and in specie, and it governed federal funds until the Federal Reserve was created in 1913.",
+   "response": "Whigs called it a 'divorce' of government from business that would starve credit.",
+   "sources": [
+    {
+     "name": "Miller Center: Independent Treasury Act",
+     "url": "https://millercenter.org/node/64811"
+    },
+    {
+     "name": "Miller Center: Martin Van Buren, Domestic Affairs",
+     "url": "https://millercenter.org/president/vanburen/domestic-affairs"
+    }
+   ]
+  },
+  {
+   "id": "erpetbanks",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Jackson administration moves federal deposits into politically connected 'pet banks'",
+   "grade": "g4",
+   "date": "1833–1837",
+   "year": 1833,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "After two Treasury secretaries refused, Roger Taney began moving federal deposits out of the Second Bank in September 1833 and into selected state banks, many run by Jackson allies. The 'pet banks' (about 90 by 1836) used the money to expand credit and land speculation. The Specie Circular of 1836 and the Panic of 1837 followed, and several depositories suspended payments, putting public money at risk. The Senate censured Jackson in 1834 for the removal.",
+   "response": "Jackson said the Bank was a corrupt monopoly and that the state banks were chosen for soundness. Taney's nomination as Treasury Secretary was rejected by the Senate in 1834.",
+   "sources": [
+    {
+     "name": "Miller Center: Martin Van Buren, Domestic Affairs",
+     "url": "https://millercenter.org/president/vanburen/domestic-affairs"
+    },
+    {
+     "name": "EBSCO Research Starters: Establishment of Independent U.S. Treasury",
+     "url": "https://ebsco.com/research-starters/history/establishment-independent-us-treasury"
+    }
+   ]
+  },
+  {
+   "id": "erlecompton",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Buchanan administration uses patronage and printing money to push the pro-slavery Lecompton constitution through Congress",
+   "grade": "g4",
+   "date": "1857–1860",
+   "year": 1858,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "Buchanan backed the Lecompton constitution, written by a pro-slavery convention in Kansas after elections marked by fraud, and asked Congress to admit Kansas under it. Covode Committee testimony in 1860 showed the administration offered jobs, contracts and cash to win House votes. Printer Cornelius Wendell testified that a fund of about $100,000 a year from executive printing profits went to party purposes, and that money went to secure Lecompton votes. The Senate passed Lecompton, but the House forced a resubmission (the English bill), and Kansans rejected it in August 1858.",
+   "response": "Buchanan sent Congress a protest calling the Covode inquiry unconstitutional and partisan. Historians accept much of the patronage evidence.",
+   "sources": [
+    {
+     "name": "House Divided: Meerse, 'Buchanan, the Patronage, and the Lecompton Constitution'",
+     "url": "https://hd.housedivided.dickinson.edu/node/15765"
+    },
+    {
+     "name": "Bedford Inquirer, April 20, 1860 (Wendell testimony)",
+     "url": "https://panewsarchive.psu.edu/lccn/sn83032006/1860-04-20/ed-1/seq-1/ocr/"
+    },
+    {
+     "name": "History, Art & Archives: John Covode",
+     "url": "https://history.house.gov/People/Detail/11480"
     }
    ]
   }
@@ -685,6 +800,78 @@
    "to": "scdugan",
    "type": "t",
    "why": "Both cases arose from local officials interfering with federal custody of people pursued under federal law."
+  },
+  {
+   "from": "hgalphin",
+   "to": "erfraudact1853",
+   "type": "s",
+   "why": "The Galphin claim scandal prompted the 1853 ban on officials pressing claims against the government."
+  },
+  {
+   "from": "hgardiner",
+   "to": "erfraudact1853",
+   "type": "s",
+   "why": "The Gardiner fake-claim fraud was a direct target of the 1853 act's claims rules."
+  },
+  {
+   "from": "erfraudact1853",
+   "to": "gfca1863",
+   "type": "s",
+   "why": "The 1863 False Claims Act built on the 1853 claims-fraud statute."
+  },
+  {
+   "from": "erfraudact1853",
+   "to": "er1857bribe",
+   "type": "t",
+   "why": "The 1857 House inquiry examined vote-buying shortly after the 1853 act made bribing members a crime."
+  },
+  {
+   "from": "hgalphin",
+   "to": "ercourtclaims",
+   "type": "s",
+   "why": "Claims scandals settled by private bills led Congress to create a court for claims."
+  },
+  {
+   "from": "hswartwout",
+   "to": "erindtreasury",
+   "type": "s",
+   "why": "Collectors' defaults like Swartwout's were cited to require prompt deposit of public money in Treasury vaults."
+  },
+  {
+   "from": "erpetbanks",
+   "to": "erindtreasury",
+   "type": "s",
+   "why": "Losses and suspensions at pet banks in 1837 led Van Buren to propose the Independent Treasury."
+  },
+  {
+   "from": "erpetbanks",
+   "to": "hbankwar",
+   "type": "s",
+   "why": "Removing the deposits to pet banks was how Jackson carried out the Bank War."
+  },
+  {
+   "from": "erpetbanks",
+   "to": "hcensure",
+   "type": "s",
+   "why": "The Senate's 1834 censure was over the deposit removal."
+  },
+  {
+   "from": "erlecompton",
+   "to": "hcovode",
+   "type": "s",
+   "why": "The Covode Committee was created to investigate bribery used to pass Lecompton."
+  },
+  {
+   "from": "erlecompton",
+   "to": "hkansasneb",
+   "type": "s",
+   "why": "Lecompton came out of the popular-sovereignty fight that Kansas-Nebraska opened."
+  },
+  {
+   "from": "erlecompton",
+   "to": "hbuchscott",
+   "type": "t",
+   "why": "Buchanan's Dred Scott lobbying and his Lecompton push were both efforts to settle territorial slavery in the South's favor."
   }
  ]
 }
