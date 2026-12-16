@@ -58,3 +58,7 @@ Write exactly one JSON file at the path your task gives you:
 - Aim for 40–55 items and 35–60 links. Validate the JSON parses before finishing (`python3 -c "import json;json.load(open(PATH))"`).
 - **Save as you go.** Write the file after every 10 items (valid JSON each time), so an interruption never loses work. If the file already exists when you start, load it and continue from it rather than starting over.
 - Return a short summary (under 150 words): counts, notable items, gaps. Do not return the JSON in your reply.
+
+## Proven conspiracies and cover-ups (added 2026-12-16)
+If an item is a secret plan or cover-up by officials or companies that was later CONFIRMED by an official record, add `"tag": "proven_conspiracy"`. Official records include congressional investigations (Church, Pike, Rockefeller Commission, Kerry), declassified documents, inspector-general reports, court verdicts or pleas, and a company's own internal documents produced in litigation. In the finding, say which record confirmed it.
+Never tag or include theories that no official record confirmed. If a claim is partly confirmed, describe only the confirmed part, and say what remains unproven.
