@@ -201,6 +201,279 @@
      "url": "https://www.cia.gov/readingroom/node/1008763"
     }
    ]
+  },
+  {
+   "id": "bbhelms",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Ex-CIA Director Richard Helms pleads no contest to misleading Senate about Chile",
+   "grade": "g1",
+   "date": "1973–1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "Testifying to the Senate Foreign Relations Committee in February 1973 during the ITT inquiry, Helms denied the CIA had tried to overthrow Allende or funneled money to his opponents. In November 1977 he pleaded nolo contendere to two misdemeanor counts of failing to testify fully to Congress; he received a $2,000 fine and a suspended two-year sentence under a deal in which the Justice Department recommended no prison term.",
+   "response": "Helms said he had been bound by his secrecy oath and would wear the conviction 'as a badge of honor'; former CIA employees paid his fine. Critics including the Harvard Crimson called the plea deal a miscarriage of justice.",
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,912005-1,00.html"
+    },
+    {
+     "name": "CIA Reading Room ($2,000 fine)",
+     "url": "https://cia.gov/readingroom/document/cia-rdp88-01315r000200140001-0"
+    },
+    {
+     "name": "Harvard Crimson",
+     "url": "https://thecrimson.com/article/1977/11/8/justice-miscarried-pbtbhe-justice-department-had"
+    }
+   ]
+  },
+  {
+   "id": "bbittperjury",
+   "area": "watergate",
+   "level": "business",
+   "title": "Two ITT officials charged with perjury over Chile testimony",
+   "grade": "g3",
+   "date": "1978–1979",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "In 1978 the Justice Department accused ITT senior vice president Edward J. Gerrity Jr. and former ITT public-relations official Robert Berrellez of perjury in their 1973 Senate testimony about ITT's role in Chile's 1970 presidential election. The cases did not reach a verdict; prosecutors dropped them after defense demands to use classified CIA material at trial, an early example of what critics called 'graymail.'",
+   "response": "The defendants said they had been asked by the CIA to keep its role secret; ITT denied wrongdoing.",
+   "sources": [
+    {
+     "name": "CIA Reading Room (NYT clipping)",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp09t00207r001000030072-3"
+    }
+   ]
+  },
+  {
+   "id": "bbaramco",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "'Golden gimmick': Treasury lets Aramco credit Saudi payments against U.S. taxes (1950)",
+   "grade": "g4",
+   "date": "1950–1953",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In 1950 Saudi Arabia enacted an income tax that, with royalties, gave it a 50–50 split of Aramco's net profits. With State Department backing, the U.S. allowed Aramco's owners (Standard of California, Texaco, Exxon and Mobil predecessors) to treat the Saudi payments as foreign income taxes creditable against U.S. tax, shifting tens of millions a year from the U.S. Treasury to the Saudi government as a tool of Cold War oil diplomacy without a vote of Congress. State Department records show Treasury was reluctant and sought clearance from congressional leaders; the arrangement drew criticism when exposed in later Senate hearings (Church multinational subcommittee, 1974).",
+   "response": "State Department officials argued the subsidy kept Saudi Arabia stable and pro-American without a foreign-aid appropriation; the companies said the payments were legitimate taxes under U.S. law.",
+   "sources": [
+    {
+     "name": "FRUS 1951 vol. V (State Dept.)",
+     "url": "https://history.state.gov/historicaldocuments/frus1951v05/d107"
+    },
+    {
+     "name": "FRUS 1952–54 vol. IX",
+     "url": "https://history.state.gov/historicaldocuments/frus1952-54v09p1/d284"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/mining-and-mineral-resources/saudi-aramco"
+    }
+   ]
+  },
+  {
+   "id": "bbpowell",
+   "area": "watergate",
+   "level": "business",
+   "title": "Powell Memo urges the Chamber of Commerce to mobilize business politically (1971)",
+   "grade": "dt",
+   "date": "August 23, 1971",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Corporate lawyer Lewis F. Powell Jr. sent a confidential memorandum, 'Attack on American Free Enterprise System,' to the U.S. Chamber of Commerce's education committee urging business to organize, fund think tanks, litigate and press campaigns on campuses, media and courts. Two months later Nixon nominated Powell to the Supreme Court; the memo was not public until columnist Jack Anderson reported it in September 1972. The Chamber formed a task force on its recommendations in 1973, and Chamber membership roughly doubled from 1974 to 1980.",
+   "response": "Powell's office confirmed he wrote it at the Chamber's request; defenders call it a reasonable response to the consumer and environmental movements. Historians dispute how much later business mobilization the memo itself caused.",
+   "sources": [
+    {
+     "name": "Washington and Lee Law (Powell archive)",
+     "url": "https://scholarlycommons.law.wlu.edu/powellmemo"
+    },
+    {
+     "name": "USC Scalar: Growing Apart",
+     "url": "https://scalar.usc.edu/works/growing-apart-a-political-history-of-american-inequality/the-powell-memorandum"
+    },
+    {
+     "name": "Virginia Business",
+     "url": "https://virginiabusiness.com/article/confidential-memorandum-attack-on-american-free-enterprise-system/"
+    }
+   ]
+  },
+  {
+   "id": "bbroundtable",
+   "area": "watergate",
+   "level": "business",
+   "title": "Business Roundtable formed as CEO-only lobby (1972)",
+   "grade": "dt",
+   "date": "1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "In 1972 three business groups merged to form the Business Roundtable, the first association limited to chief executives of major corporations, who lobbied personally. In the late 1970s it helped defeat a federal consumer-protection agency and the 1978 labor-law reform bill, and it later backed the 1986 and 2017 tax overhauls. Its creation is part of a documented surge in corporate Washington offices and political action committees during the 1970s.",
+   "response": "The Roundtable describes itself as promoting policies for a strong economy; in 2019 it issued a statement redefining corporate purpose to include stakeholders beyond shareholders.",
+   "sources": [
+    {
+     "name": "BillMoyers.com",
+     "url": "https://billmoyers.com/content/the-powell-memo-a-call-to-arms-for-corporations/2"
+    }
+   ]
+  },
+  {
+   "id": "bbchamberlobby",
+   "area": "biden",
+   "level": "business",
+   "title": "U.S. Chamber of Commerce: largest single federal lobbying spender",
+   "grade": "dt",
+   "date": "1998–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lobbying Disclosure Act filings compiled by OpenSecrets show the U.S. Chamber of Commerce as the top lobbying client in most years since 1998, with cumulative spending well over $1.5 billion. It reported $69 million in 2023, ahead of the National Association of Realtors at $52 million, in a year when total federal lobbying reached a record $4.2 billion (passing $4.4 billion in 2024). The Chamber, founded in 1912 at the Taft administration's urging, also spends heavily on elections.",
+   "response": "The Chamber says it represents businesses of all sizes and that its advocacy creates jobs; it does not disclose most donors.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/investigations/lobbyists-spent-record-42-billion-2023-federal-lawmakers-rcna135943"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/U.S._Chamber_of_Commerce"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/politics/3320366/federal-lobbying-hit-record-4-4-billion-in-2024/"
+    }
+   ]
+  },
+  {
+   "id": "bbalec",
+   "area": "trump1",
+   "level": "business",
+   "title": "Model bills: at least 10,000 copied bills, about 2,900 from ALEC templates",
+   "grade": "dt",
+   "date": "2010–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A 2019 USA Today, Arizona Republic and Center for Public Integrity investigation compared nearly one million state bills and found at least 10,000 bills introduced over eight years copied almost entirely from model legislation written by special interests; more than 2,100 became law. The American Legislative Exchange Council, funded by corporations and the Koch network, was the largest source, with nearly 2,900 bills from 2010 to 2018 and about a 21% enactment rate. ALEC models include 'stand your ground,' right-to-work and voter-ID bills.",
+   "response": "ALEC says model policies are drafted with legislators and voted on openly by members, and that copying good ideas is normal; some progressive groups also write model bills that the investigation counted.",
+   "sources": [
+    {
+     "name": "Center for Public Integrity",
+     "url": "https://publicintegrity.org/state-politics/copy-paste-legislate/you-elected-them-to-write-new-laws-theyre-letting-corporations-do-it-instead"
+    },
+    {
+     "name": "Center for Public Integrity (5 model bills)",
+     "url": "https://publicintegrity.org/politics/state-politics/copy-paste-legislate/stand-your-ground-right-to-work-and-bathroom-bills-5-model-bills-that-spark-controversy/"
+    },
+    {
+     "name": "ASU Morrison Institute",
+     "url": "https://morrisoninstitute.asu.edu/blog/az-among-top-states-passing-copycat-bills-written-national-partisan-industry-groups"
+    }
+   ]
+  },
+  {
+   "id": "bbaigcp",
+   "area": "recent",
+   "level": "business",
+   "title": "AIG rescue pays banks 100 cents on the dollar: $62.1 billion to counterparties",
+   "grade": "g4",
+   "date": "2008–2010",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "In November 2008 the New York Fed, led by Timothy Geithner, created Maiden Lane III to buy CDOs on which AIG had sold credit-default swaps, effectively paying counterparties including Goldman Sachs, Société Générale, Deutsche Bank and Merrill Lynch about full face value. The Special Inspector General for TARP (Neil Barofsky) reported in November 2009 that the Fed made only limited efforts to obtain discounts and that the $62.1 billion in payments was a 'backdoor bailout' of the banks. The Fed did not initially disclose the counterparties' names.",
+   "response": "The Fed and Geithner said it lacked leverage to force haircuts and that imposing losses would have harmed AIG's credit; Goldman said it was hedged and would not have lost money. Maiden Lane III was later repaid with a profit.",
+   "sources": [
+    {
+     "name": "SIGTARP report (FRASER)",
+     "url": "https://fraser.stlouisfed.org/title/factors-affecting-efforts-limit-payments-aig-counterparties-5111/fulltext"
+    },
+    {
+     "name": "House Oversight staff report",
+     "url": "https://oversight.house.gov/wp-content/uploads/2012/01/20100125aigstaffreportwithcover.pdf"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/business-july-dec09-aig_11-17"
+    }
+   ]
+  },
+  {
+   "id": "bbholder",
+   "area": "recent",
+   "level": "executive",
+   "title": "Attorney General Holder testifies big banks' size makes them 'difficult to prosecute' (2013)",
+   "grade": "dt",
+   "date": "March 6 and May 15, 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Asked by Sen. Chuck Grassley (R-IA) about the 2012 HSBC deferred prosecution, Holder told the Senate Judiciary Committee that some institutions are so large that criminal charges could hurt the economy, so 'it does become difficult for us to prosecute them,' and that size had 'an inhibiting influence.' No senior executive of a major bank was criminally charged over the 2008 crisis.",
+   "response": "On May 15, 2013 Holder told the House Judiciary Committee his remark was misunderstood and that 'banks are not too big to jail.' Sen. Elizabeth Warren said 'too big to fail' had become 'too big for trial.'",
+   "sources": [
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/holder-big-banks-clout-has-an-inhibiting-impact-on-prosecutions"
+    },
+    {
+     "name": "PBS Frontline (walk-back)",
+     "url": "https://www.pbs.org/wgbh/frontline/article/eric-holder-backtracks-remarks-on-too-big-to-jail"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/2013-03-06/too-big-to-fail-banks-limit-prosecutor-options-holder-testifies.html"
+    }
+   ]
+  },
+  {
+   "id": "bbtbtjreport",
+   "area": "recent",
+   "level": "congress",
+   "title": "House Republican staff report: DOJ leaders overruled prosecutors on charging HSBC",
+   "grade": "g4",
+   "date": "July 11, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "The House Financial Services Committee Republican staff report 'Too Big to Jail' (July 2016) cited internal Treasury documents to say Justice Department leadership, including Holder, rejected the Asset Forfeiture and Money Laundering Section's recommendation to criminally charge HSBC over cartel money laundering, partly after Britain's Financial Services Authority and Chancellor George Osborne warned of financial instability. HSBC instead paid $1.9 billion under a 2012 deferred prosecution agreement. The report also said Holder's 'not too big to jail' testimony misled Congress.",
+   "response": "It was a majority staff report, not adopted by the full committee. The Justice Department defended the HSBC agreement as a record penalty with strict monitoring; Holder said decisions were based on evidence.",
+   "sources": [
+    {
+     "name": "House Financial Services Committee (report)",
+     "url": "https://financialservices.house.gov/UploadedFiles/07072016_oi_tbtj_sr.pdf"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2016/07/12/eric-holders-longtime-excuse-for-not-prosecuting-banks-just-crashed-and-burned/"
+    }
+   ]
+  },
+  {
+   "id": "bbbuybacks",
+   "area": "trump1",
+   "level": "business",
+   "title": "After 2017 tax cut, S&P 500 buybacks hit record $806 billion in 2018",
+   "grade": "dt",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "S&P Dow Jones Indices reported S&P 500 companies repurchased a record $806.4 billion of their own stock in 2018, up 55% from 2017 and 37% above the 2007 record; Apple alone spent $74.2 billion. The surge followed the Tax Cuts and Jobs Act's cut in the corporate rate from 35% to 21% and a low one-time tax on overseas profits; buybacks exceeded capital spending for only the second time.",
+   "response": "The administration said the tax cut would raise wages and investment, and business investment did rise in early 2018 before slowing. Critics including Sens. Schumer and Sanders proposed limits; the 2022 Inflation Reduction Act imposed a 1% buyback excise tax.",
+   "sources": [
+    {
+     "name": "S&P Dow Jones Indices",
+     "url": "https://www.spglobal.com/spdji/en/corporate-news/article/sp-500-q4-2018-buybacks-set-4th-consecutive-quarterly-record-at-223-billion-2018-sets-record-806-billion"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2019/03/26/stock-buybacks-increased-2018-apple"
+    }
+   ]
   }
  ],
  "links": [
@@ -269,6 +542,102 @@
    "to": "bbittchile",
    "type": "t",
    "why": "Both cases show a U.S. company with property at risk lobbying for covert U.S. action against an elected Latin American government."
+  },
+  {
+   "from": "bbittchile",
+   "to": "bbhelms",
+   "type": "s",
+   "why": "Helms's misleading 1973 testimony was given in the Senate inquiry into ITT's Chile dealings."
+  },
+  {
+   "from": "bbittchile",
+   "to": "bbittperjury",
+   "type": "s",
+   "why": "The ITT officials were charged over their 1973 testimony about the Chile offers."
+  },
+  {
+   "from": "bbhelms",
+   "to": "bbittperjury",
+   "type": "t",
+   "why": "Both Chile perjury cases ran in 1977–78 and both ended without trial amid classified-information concerns."
+  },
+  {
+   "from": "niran53",
+   "to": "bbaramco",
+   "type": "t",
+   "why": "Both reflect early Cold War policy of securing Middle East oil for U.S. and allied companies."
+  },
+  {
+   "from": "bbpowell",
+   "to": "bbroundtable",
+   "type": "t",
+   "why": "The Roundtable formed a year after the memo in the same wave of business mobilization; commentators, not documents, tie the two causally."
+  },
+  {
+   "from": "bbpowell",
+   "to": "bbchamberlobby",
+   "type": "s",
+   "why": "The memo was addressed to the Chamber, which adopted a task force on its recommendations and expanded its lobbying."
+  },
+  {
+   "from": "bbpowell",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Justice Powell's Bellotti opinion on corporate speech, written after the memo, was a key precedent cited in Citizens United."
+  },
+  {
+   "from": "bbchamberlobby",
+   "to": "clda",
+   "type": "s",
+   "why": "The Chamber's spending totals are known because of filings required by the 1995 Lobbying Disclosure Act."
+  },
+  {
+   "from": "bbalec",
+   "to": "fafp",
+   "type": "t",
+   "why": "The Koch network funds both ALEC and Americans for Prosperity, sharing donors and state agendas."
+  },
+  {
+   "from": "ptarp",
+   "to": "bbaigcp",
+   "type": "m",
+   "why": "TARP put about $70 billion into AIG on top of Fed loans, money that flowed through to the counterparties."
+  },
+  {
+   "from": "baig",
+   "to": "bbaigcp",
+   "type": "m",
+   "why": "The Fed's AIG rescue funded the Maiden Lane III purchases that paid counterparties at par."
+  },
+  {
+   "from": "bhsbc",
+   "to": "bbholder",
+   "type": "s",
+   "why": "Holder's 'difficult to prosecute' remark came in response to questions about the HSBC deferred prosecution."
+  },
+  {
+   "from": "bhsbc",
+   "to": "bbtbtjreport",
+   "type": "s",
+   "why": "The 2016 report reconstructed how DOJ decided not to charge HSBC in 2012."
+  },
+  {
+   "from": "bbholder",
+   "to": "bbtbtjreport",
+   "type": "s",
+   "why": "The report accused Holder of misleading Congress with his 2013 testimony."
+  },
+  {
+   "from": "ptcja",
+   "to": "bbbuybacks",
+   "type": "s",
+   "why": "Corporate tax savings from the 2017 law were spent heavily on record buybacks in 2018."
+  },
+  {
+   "from": "bbbuybacks",
+   "to": "pira",
+   "type": "s",
+   "why": "The 2022 Inflation Reduction Act added a 1% excise tax on buybacks, a response to the post-2017 surge."
   }
  ]
 }

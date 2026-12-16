@@ -1,0 +1,634 @@
+{
+ "items": [
+  {
+   "id": "cupanama1903",
+   "area": "gilded",
+   "level": "president",
+   "title": "Roosevelt backs Panama's 1903 secession and gets the Canal Zone on U.S. terms",
+   "grade": "g4",
+   "date": "1903",
+   "year": 1903,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "After Colombia's Senate rejected the Hay-Herrán canal treaty, a Panamanian junta financed in part by French canal promoter Philippe Bunau-Varilla declared independence on November 3, 1903, while U.S. warships kept Colombian troops from suppressing the revolt. Within weeks Secretary of State John Hay and Bunau-Varilla, who was not Panamanian, signed the Hay-Bunau-Varilla Treaty giving the U.S. a 10-mile zone in perpetuity for a $10 million payment and $250,000 a year. The State Department's own history records the sequence; how far Washington instigated the revolt is debated by historians.",
+   "response": "Roosevelt defended the action as lawful under an 1846 treaty and later said 'I took the Isthmus.' The U.S. paid Colombia $25 million under a 1921 treaty, and the 1977 Torrijos-Carter Treaties ended the 1903 treaty and returned the canal to Panama in 1999.",
+   "sources": [
+    {
+     "name": "U.S. State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1899-1913/panama-canal"
+    },
+    {
+     "name": "Avalon Project (Yale): 1903 treaty text",
+     "url": "https://avalon.law.yale.edu/20th_century/pan001.asp"
+    },
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/encyclopedia/foreign-affairs/panama-canal-treaty/"
+    }
+   ]
+  },
+  {
+   "id": "cuphilwar",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Philippine-American War atrocities, including the 'water cure,' aired in 1902 Senate hearings",
+   "grade": "g4",
+   "date": "1899–1902",
+   "year": 1902,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "The Senate Committee on the Philippines under Henry Cabot Lodge held hearings from January 31 to June 28, 1902, where soldiers such as Sgt. Charles Riley testified under oath to the 'water cure' torture of Filipino prisoners and other abuses during the counterinsurgency. Gen. Jacob Smith, who ordered Samar turned into a 'howling wilderness,' was court-martialed and forced to retire. The committee issued no findings of wrongdoing, and few soldiers were punished.",
+   "response": "Roosevelt and War Secretary Elihu Root called the abuses isolated and declared the war won in July 1902; pro-administration senators closed the hearings. Anti-imperialists called the probe a whitewash.",
+   "sources": [
+    {
+     "name": "TIME: torture report history in the Philippines",
+     "url": "https://time.com/3653711/torture-report-history-philippines"
+    },
+    {
+     "name": "Asia-Pacific Journal: The Water Cure",
+     "url": "https://apjjf.org/?p=25366"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cubanana",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Banana Wars: U.S. Marines occupy Haiti, Nicaragua and the Dominican Republic; Gen. Smedley Butler later calls it a racket",
+   "grade": "dt",
+   "date": "1912–1934",
+   "year": 1915,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "U.S. Marines occupied Nicaragua (1912–1933, with a break), Haiti (1915–1934) and the Dominican Republic (1916–1924), took over customs houses and fought local insurgents such as Haiti's Cacos and Nicaragua's Sandino. Marine Maj. Gen. Smedley Butler, twice awarded the Medal of Honor, wrote in 'War Is a Racket' (1935) and speeches that he had served as 'a gangster for capitalism,' helping banks and fruit and sugar companies. The occupations spanned Taft, Wilson, Harding, Coolidge and Hoover.",
+   "response": "Administrations justified the landings as protecting American lives, restoring order and collecting debts; Franklin Roosevelt's 'Good Neighbor' policy ended the occupations by 1934.",
+   "sources": [
+    {
+     "name": "FAS: Smedley Butler on Interventionism",
+     "url": "https://man.fas.org/smedley.htm"
+    },
+    {
+     "name": "EBSCO Research Starters: Smedley Butler",
+     "url": "https://ebsco.com/research-starters/history/smedley-butler"
+    }
+   ]
+  },
+  {
+   "id": "cuiran53cia",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA's own history, released 2013 and 2017, confirms it planned and executed the 1953 Iran coup",
+   "grade": "g4",
+   "date": "1953 (confirmed 2013–2017)",
+   "year": 1953,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "An internal CIA history declassified through the National Security Archive in August 2013 states that the coup against Prime Minister Mohammad Mossadegh 'was carried out under CIA direction as an act of U.S. foreign policy,' with British intelligence participation. A 2017 State Department FRUS volume released further operational records (TPAJAX). The declassified records confirm the U.S. role; Iranian domestic actors, including clerics and army officers, also played major parts.",
+   "response": "President Obama said in Cairo in 2009 that the U.S. 'played a role in the overthrow of a democratically elected Iranian government.' The CIA said some records from 1953 had been destroyed in the 1960s.",
+   "sources": [
+    {
+     "name": "National Security Archive: CIA Confirms Role in 1953 Iran Coup",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2013/09/01/217976304/declassified-documents-reveal-cia-role-in-1953-iranian-coup"
+    },
+    {
+     "name": "Foreign Policy (2017 release)",
+     "url": "https://foreignpolicy.com/2017/06/20/64-years-later-cia-finally-releases-details-of-iranian-coup-ir"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuguatapology",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton says U.S. support for Guatemala's repressive forces was 'wrong' after UN truth commission",
+   "grade": "ac",
+   "date": "1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The UN-backed Historical Clarification Commission reported in February 1999 that the Guatemalan state committed most of the abuses of the 36-year civil war that followed the 1954 CIA-backed coup, including acts of genocide, and that U.S. training and support had aided the counterinsurgency. The U.S. declassified thousands of documents at the commission's request. On March 10, 1999, Clinton said in Guatemala City that 'support for military forces or intelligence units which engaged in violent and widespread repression ... was wrong.'",
+   "response": "Human-rights groups welcomed the statement; Human Rights Watch said the United States 'owes Guatemala more,' including fuller declassification.",
+   "sources": [
+    {
+     "name": "Human Rights Watch (1999)",
+     "url": "https://www.hrw.org/legacy/press/1999/may/guat520.htm"
+    },
+    {
+     "name": "Clinton White House archive: remarks",
+     "url": "https://clintonwhitehouse6.archives.gov/1999/03/1999-03-10-remarks-by-the-president-in-roundtable-in-guatemala.html"
+    }
+   ]
+  },
+  {
+   "id": "culumumba",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Church Committee: CIA plotted to poison Congo's Patrice Lumumba",
+   "grade": "g2",
+   "date": "1960–1961",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "The Senate Church Committee's 1975 report on alleged assassination plots found that the CIA, after Director Allen Dulles cabled that Lumumba's removal was an 'urgent and prime objective,' sent scientist Sidney Gottlieb to the Congo with poisons to kill him in 1960. The poison was never used. Lumumba was killed in January 1961 by Congolese rivals and Katangan forces with Belgian involvement; the committee found no evidence the CIA carried out the killing, and found it could not establish clearly whether Eisenhower personally ordered the plot.",
+   "response": "Former officials testified that the plot was authorized at a high level; the Ford White House objected to publication of the report. Belgium apologized in 2002 for its 'moral responsibility.'",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465 (Alleged Assassination Plots)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report findings",
+     "url": "https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cutrujillo",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee: U.S. officials armed dissidents who killed Dominican dictator Trujillo",
+   "grade": "g2",
+   "date": "1960–1961",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The Church Committee found that U.S. officials encouraged Dominican dissidents plotting to overthrow Rafael Trujillo and that the CIA passed them three pistols and three carbines; Trujillo was shot dead on May 30, 1961. The committee found no direct U.S. role in the killing itself, and that the Kennedy White House had cooled on the plot shortly before it occurred.",
+   "response": "Officials testified the weapons were meant for self-defense and that Washington had sought to call off the assassination at the last moment.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report contents",
+     "url": "https://aarclibrary.org/publib/church/reports/ir/contents.htm"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cudiem",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Kennedy administration encouraged the 1963 generals' coup against South Vietnam's Diem",
+   "grade": "g4",
+   "date": "August–November 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "State Department cable 243 of August 24, 1963 told Ambassador Henry Cabot Lodge that the U.S. would not oppose a coup if Ngo Dinh Diem did not remove his brother Nhu, and CIA officer Lucien Conein kept contact with the plotting generals and passed them cash on the day of the November 1, 1963 coup. Diem and Nhu were killed the next day. The Church Committee and the Pentagon Papers documented U.S. encouragement but found no evidence that Americans planned or wanted the killings.",
+   "response": "Kennedy was recorded days later regretting the cable; officials said the U.S. had sought guarantees of Diem's safety.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report findings",
+     "url": "https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cubrazil64",
+   "area": "watergate",
+   "level": "president",
+   "title": "Johnson administration readies 'Operation Brother Sam' naval support for Brazil's 1964 coup",
+   "grade": "g4",
+   "date": "1961–1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Declassified records, including a taped call in which Johnson tells aides 'we ought to take every step that we can' against President João Goulart, show the U.S. positioned a Navy carrier task force, tankers and arms shipments (code-named Brother Sam) to back the Brazilian military if fighting broke out. Goulart fell on April 1, 1964 without a fight, so the force was recalled, and a 21-year military dictatorship followed. CIA funding of anti-Goulart politicians from 1962 is also documented; much CIA destabilization material remains classified.",
+   "response": "U.S. officials at the time denied involvement; Washington recognized the new government within hours. Ambassador Lincoln Gordon long minimized the U.S. role.",
+   "sources": [
+    {
+     "name": "National Security Archive: Brazil Marks 40th Anniversary of Military Coup",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB118/index.htm"
+    },
+    {
+     "name": "FRUS 1964–68 vol. XXXI, Brazil",
+     "url": "https://history.state.gov/historicaldocuments/frus1964-68v31/ch5"
+    },
+    {
+     "name": "CIA Reading Room: 'U.S. forces stood ready to aid '64 Brazil coup'",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp91-00901r000700060125-0"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuindonesia",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Declassified Jakarta embassy files show U.S. tracked and backed Indonesia's 1965–66 mass killings",
+   "grade": "dt",
+   "date": "1965–1966 (released 2017)",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Nearly 30,000 pages of U.S. Embassy Jakarta records released by the National Declassification Center in October 2017 show American diplomats tracked the Indonesian army's killing of suspected communists in detail, knew confessions were fabricated, and supported the army's campaign against the PKI and leftist unions. Estimates of the dead range from about 500,000 to 1 million. Earlier releases showed the embassy gave the army lists of PKI officials; CIA files on the period remain classified.",
+   "response": "The State Department said it supported the release. Indonesia's government has never officially accounted for the killings.",
+   "sources": [
+    {
+     "name": "National Security Archive (2017)",
+     "url": "https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/10/18/558509184/declassified-files-lay-bare-u-s-knowledge-of-mass-murders-in-indonesia"
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2017/10/18/indonesia-us-documents-released-1965-66-massacres"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cutonkinnsa",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NSA's declassified history: the August 4, 1964 Gulf of Tonkin attack did not happen",
+   "grade": "g6",
+   "date": "1964 (released 2005)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "An internal study by NSA historian Robert Hanyok, released in November 2005 after a FOIA request, concluded that the second reported North Vietnamese attack on U.S. destroyers on August 4, 1964, which Johnson cited to win the Gulf of Tonkin Resolution, did not occur, and that signals intelligence was presented in a way that made it appear to support an attack. Hanyok found no proof of a deliberate high-level cover-up. The August 2 attack did occur.",
+   "response": "NSA attached a disclaimer that the views are the author's, and a companion NSA article disputes that the intercepts were mishandled, calling them 'at best, inconclusive.'",
+   "sources": [
+    {
+     "name": "National Security Archive (2005)",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm"
+    },
+    {
+     "name": "NSA: Gulf of Tonkin declassified documents",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/gulf-of-tonkin/"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuschneider",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon orders CIA 'Track II' coup plot in Chile; army chief Schneider killed",
+   "grade": "g4",
+   "date": "1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After Salvador Allende won Chile's 1970 election, Nixon ordered CIA Director Richard Helms to prevent his inauguration (Helms's notes: 'make the economy scream'). Under 'Track II' the CIA contacted coup plotters and supplied weapons and money to one group; another group it had earlier backed killed Army commander Gen. René Schneider in a botched kidnapping in October 1970. The Church Committee and the CIA's 2000 report to Congress under the Hinchey Amendment confirmed the operation and that the CIA later paid $35,000 to members of the group involved.",
+   "response": "Kissinger said Track II was turned off before the Schneider attack; the CIA's 2000 report said it did not intend Schneider's death. Schneider's family's U.S. lawsuit against Kissinger was dismissed under the political-question doctrine.",
+   "sources": [
+    {
+     "name": "CIA 2000 report 'CIA Activities in Chile' (FAS)",
+     "url": "https://irp.fas.org/cia/product/chile/"
+    },
+    {
+     "name": "National Security Archive: CIA Acknowledges",
+     "url": "https://nsarchive2.gwu.edu/news/20000919/index.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cia-reveals-covert-acts-in-chile"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuchile73",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Hinchey report: CIA funded Allende's opponents, backed the junta and paid DINA chief Contreras",
+   "grade": "g4",
+   "date": "1970–1990 (reported 2000)",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The CIA's September 2000 report to Congress, required by Rep. Maurice Hinchey's amendment, confirmed the agency spent millions funding opposition parties and media against Allende from 1970 to 1973, was aware of coup plotting, and after the September 11, 1973 coup supported the Pinochet junta despite knowing of its abuses. It acknowledged that DINA chief Manuel Contreras was a CIA contact and received a one-time payment in 1975. The report said the CIA found no evidence it instigated or directly took part in the 1973 coup.",
+   "response": "The CIA called the report a good-faith effort, not a definitive history; the National Security Archive called it a step that 'did not end the cover-up.'",
+   "sources": [
+    {
+     "name": "CIA 2000 report 'CIA Activities in Chile' (FAS)",
+     "url": "https://irp.fas.org/cia/product/chile/"
+    },
+    {
+     "name": "TNI: Hinchey Report on CIA Activities in Chile",
+     "url": "https://www.tni.org/en/article/hinchey-report-on-cia-activities-in-chile"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cucondor",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Declassified cables: U.S. knew of Operation Condor's cross-border murder plans and rescinded a warning",
+   "grade": "g4",
+   "date": "1975–1980",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "Operation Condor was a 1975 pact among the military regimes of Chile, Argentina, Uruguay, Paraguay, Bolivia and Brazil to hunt and kill exiled opponents. Declassified State Department and CIA records show the U.S. learned of Condor's 'murder operations' by mid-1976, that Kissinger was briefed on August 5, 1976, and that an instructed démarche warning the regimes was called off on September 20, 1976, the day before the Letelier bombing in Washington. Argentine courts convicted former officers for Condor crimes in 2016.",
+   "response": "Kissinger denied any responsibility and said the U.S. opposed assassinations; his defenders note the cable was not the only warning channel.",
+   "sources": [
+    {
+     "name": "National Security Archive: Operation Condor at 50",
+     "url": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2025-11-26/operation-condor-network-transnational-repression-50-years"
+    },
+    {
+     "name": "National Security Archive: Condor and the Letelier case (2004)",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB125/"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "culetelier",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Chilean secret police assassinate Orlando Letelier and Ronni Moffitt with a car bomb in Washington",
+   "grade": "g1",
+   "date": "September 21, 1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "A bomb planted by DINA agent Michael Townley and anti-Castro Cuban exiles killed former Chilean ambassador Orlando Letelier and his American colleague Ronni Karpen Moffitt on Sheridan Circle, the most serious act of foreign state terrorism in the capital until then. Townley pleaded guilty in the U.S. and testified that his orders came from DINA; DINA chief Manuel Contreras was convicted in Chile in 1993. Records released by the U.S. in 2015 included intelligence that Pinochet personally ordered the killing; Pinochet died in 2006 without being tried for it.",
+   "response": "Pinochet's government denied involvement and refused to extradite Contreras; Secretary of State Kerry gave Chile 282 newly declassified Letelier documents in 2015.",
+   "sources": [
+    {
+     "name": "National Security Archive: Letelier-Moffitt Assassination Papers",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB532-The-Letelier-Moffitt-Assassination-Papers/"
+    },
+    {
+     "name": "National Security Archive: Pinochet Regime Declassified",
+     "url": "https://nsarchive.gwu.edu/briefing-book/chile/2024-06-18/pinochet-regime-declassified"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cucambodia",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Secret B-52 bombing of Cambodia hidden with falsified records",
+   "grade": "g4",
+   "date": "1969–1970 (exposed 1973)",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Operation Menu sent B-52s against targets in neutral Cambodia from March 1969 to May 1970 while official reports listed targets in South Vietnam and the true strike records were destroyed. Retired Maj. Hal Knight told the Senate Armed Services Committee in July 1973 that he helped falsify the records. A proposed impeachment article on the secret bombing was rejected by the House Judiciary Committee 26–12 in 1974.",
+   "response": "Nixon said the bombing was kept secret to protect Cambodia's Prince Sihanouk; Defense Secretary Laird and Kissinger denied knowing records were falsified, though a 1969 memo released by the committee suggested otherwise.",
+   "sources": [
+    {
+     "name": "Air & Space Forces Magazine: The Shadow War in Cambodia",
+     "url": "https://www.airandspaceforces.com/article/the-shadow-war-in-cambodia/"
+    },
+    {
+     "name": "Encyclopedia.com: Cambodia, Bombing of",
+     "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/cambodia-bombing"
+    },
+    {
+     "name": "American Heritage: 'Not Frivolous, Mr. Chairman'",
+     "url": "https://www.americanheritage.com/not-frivolous-mr-chairman"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cunicicj",
+   "area": "modern",
+   "level": "executive",
+   "title": "World Court rules U.S. broke international law by backing the Contras and mining Nicaragua's harbors",
+   "grade": "g2",
+   "date": "1984–1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "On June 27, 1986, the International Court of Justice ruled in Nicaragua v. United States that the U.S. violated international law by training, arming and financing the Contras and by the CIA's 1984 mining of Nicaraguan harbors, and ordered reparations. The court rejected the U.S. collective self-defense argument. The mining, run directly by the CIA, had drawn bipartisan anger in Congress, which tightened the Boland Amendment cutoff of Contra aid.",
+   "response": "The U.S. walked out of the case in January 1985, saying the court lacked jurisdiction, ended its acceptance of the court's compulsory jurisdiction, and vetoed a Security Council resolution calling for compliance. No reparations were paid; Nicaragua's later government dropped the claim in 1991–92.",
+   "sources": [
+    {
+     "name": "International Court of Justice: case page",
+     "url": "https://www.icj-cij.org/en/case/70"
+    },
+    {
+     "name": "ICJ judgment of 27 June 1986 (PDF)",
+     "url": "https://api.icj-cij.org/sites/default/files/case-related/70/9973.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuinfektion",
+   "area": "modern",
+   "level": "executive",
+   "title": "KGB 'Operation Denver' plants the claim that the U.S. Army created AIDS",
+   "grade": "dt",
+   "date": "1983–1987",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Soviet and East German intelligence ran an 'active measures' campaign, seeded in a 1983 Indian newspaper and amplified worldwide, claiming the Pentagon engineered HIV at Fort Detrick. A September 1985 KGB cable to Bulgarian state security, found in Bulgarian archives, confirms the KGB launched and directed it. The theory still circulates in the United States, and later Russian state media reused the method.",
+   "response": "The State Department rebutted the claims in reports to Congress, and Soviet officials dropped the campaign in 1987 under U.S. pressure; in 1992 Russian foreign intelligence chief Yevgeny Primakov acknowledged the KGB's role.",
+   "sources": [
+    {
+     "name": "CIA Studies in Intelligence: Operation INFEKTION (Boghardt)",
+     "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    },
+    {
+     "name": "Wilson Center: Operation 'Denver'",
+     "url": "https://www.wilsoncenter.org/blog-post/operation-denver-kgb-and-stasi-disinformation-regarding-aids"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cunoriega",
+   "area": "modern",
+   "level": "executive",
+   "title": "Noriega, a paid CIA asset for years, ousted by U.S. invasion and convicted of drug trafficking",
+   "grade": "g1",
+   "date": "1967–1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Panamanian military chief Manuel Noriega worked with U.S. intelligence for decades, and at his Miami trial the government acknowledged paying him about $322,000 in cash and gifts. He was indicted in Florida in 1988 for drug trafficking while still a former ally, captured after the December 1989 U.S. invasion, and convicted on April 9, 1992 of eight drug, racketeering and money-laundering counts; his 40-year sentence was later reduced. The judge barred most details of his CIA work as irrelevant to the charges.",
+   "response": "Noriega's defense said he had been a valued U.S. ally; U.S. officials said the relationship ended once his drug ties were clear. He died in Panama in 2017.",
+   "sources": [
+    {
+     "name": "NPR obituary (2017)",
+     "url": "https://npr.org/sections/thetwo-way/2017/05/30/530666952/former-panamanian-dictator-manuel-noriega-dies-at-83"
+    },
+    {
+     "name": "HISTORY: U.S. invasion of Panama and Noriega",
+     "url": "https://www.history.com/articles/us-invasion-of-panama-noriega"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cujustcause",
+   "area": "modern",
+   "level": "president",
+   "title": "Operation Just Cause: Bush orders invasion of Panama; UN General Assembly condemns it",
+   "grade": "g2",
+   "date": "December 20, 1989 – January 1990",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "About 27,000 U.S. troops invaded Panama to capture Noriega and install the elected government of Guillermo Endara. Panamanian civilian deaths are disputed, with estimates from about 200 to several thousand; 23 U.S. service members died. The UN General Assembly voted 75–20 on December 29, 1989 to deplore the invasion as a 'flagrant violation of international law'; a Security Council resolution was vetoed by the U.S., Britain and France.",
+   "response": "Bush cited protecting Americans, defending democracy, fighting drug trafficking and the canal treaties; Noriega surrendered January 3, 1990.",
+   "sources": [
+    {
+     "name": "HISTORY: The U.S. invades Panama",
+     "url": "https://www.history.com/this-day-in-history/the-u-s-invades-panama"
+    },
+    {
+     "name": "EBSCO Research Starters: Panama occupation",
+     "url": "https://ebsco.com/research-starters/history/panama-occupation"
+    }
+   ]
+  },
+  {
+   "id": "cuillegals",
+   "area": "recent",
+   "level": "executive",
+   "title": "Ten Russian 'illegals' living under cover in U.S. suburbs plead guilty and are swapped",
+   "grade": "g1",
+   "date": "2000s–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After a decade-long FBI investigation (Operation Ghost Stories), ten deep-cover agents of Russia's SVR, including Anna Chapman, were arrested in June 2010 for trying to cultivate policy contacts in the U.S. All ten pleaded guilty on July 8, 2010 to conspiring to act as unregistered agents of a foreign government and were deported the same day in exchange for four people imprisoned in Russia.",
+   "response": "Russia at first denied the charges, then acknowledged the agents were its citizens and welcomed them home.",
+   "sources": [
+    {
+     "name": "Justice Department (2010)",
+     "url": "https://www.justice.gov/opa/pr/2010/July/10-ag-787.html"
+    },
+    {
+     "name": "FBI: Operation Ghost Stories",
+     "url": "https://www.fbi.gov/history/artifacts/laptop-from-operation-ghost-stories"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/07/08/128378783/guilty-pleas-push-russia-u-s-spy-swap-forward"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cusauditwitter",
+   "area": "recent",
+   "level": "executive",
+   "title": "Ex-Twitter employee convicted of spying on Saudi critics' accounts for the Saudi royal court",
+   "grade": "g1",
+   "date": "2014–2022",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Twitter media-partnerships manager Ahmad Abouammo accessed private data on accounts critical of the Saudi government, including identifying information, and passed it to an aide of Crown Prince Mohammed bin Salman in exchange for a luxury watch and at least $300,000. A jury convicted him in August 2022 of acting as an unregistered agent of Saudi Arabia, money laundering, fraud and falsifying records; he was sentenced in December 2022 to 42 months. A second Twitter employee, Ali Alzabarah, fled to Saudi Arabia before charges.",
+   "response": "Abouammo's defense argued the payments were consulting fees and that prosecutors failed to prove a conspiracy. Saudi Arabia did not respond to the charges.",
+   "sources": [
+    {
+     "name": "Justice Department: sentencing",
+     "url": "https://www.justice.gov/opa/pr/former-twitter-employee-sentenced-42-months-federal-prison-acting-foreign-agent"
+    },
+    {
+     "name": "Justice Department: guilty verdict",
+     "url": "https://www.justice.gov/archives/opa/pr/former-twitter-employee-found-guilty-acting-agent-foreign-government-and-unlawfully-sharing"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2022/12/16/ex-twitter-employee-sentenced-to-over-3-years-in-prison-for-spying-for-saudi-arabia.html"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "cuchinapolice",
+   "area": "biden",
+   "level": "executive",
+   "title": "Two men charged with running an undeclared Chinese police station in Manhattan",
+   "grade": "g5",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In April 2023 federal prosecutors in Brooklyn charged Lu Jianwang and Chen Jinping with conspiring to act as agents of China's Ministry of Public Security and obstruction of justice for operating a covert police outpost in Manhattan's Chinatown, which they allegedly used to help locate a pro-democracy dissident and then deleted messages once the FBI investigated. The same day prosecutors charged 34 Ministry of Public Security officers with running a 'troll farm' to harass dissidents online. The outpost closed in fall 2022.",
+   "response": "China's embassy called the charges fabricated and said the sites were volunteer service centers helping citizens renew driver's licenses.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/two-arrested-operating-illegal-overseas-police-station-chinese-government"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/04/17/1170571626/fbi-arrests-2-on-charges-tied-to-chinese-outpost-in-new-york-city"
+    }
+   ]
+  },
+  {
+   "id": "cupannun",
+   "area": "biden",
+   "level": "executive",
+   "title": "Indian government officer charged with directing a plot to murder Sikh activist Pannun in New York",
+   "grade": "g5",
+   "date": "2023–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In November 2023 prosecutors charged Indian national Nikhil Gupta with murder-for-hire for allegedly hiring a hitman, who was actually a DEA informant, for $100,000 to kill a U.S. citizen identified by news reports as Sikh separatist Gurpatwant Singh Pannun. Gupta was arrested in the Czech Republic and extradited in 2024. In October 2024 the Justice Department charged Vikash Yadav, described as a senior field officer of India's intelligence service, with directing the plot; he remains at large.",
+   "response": "India denied any government policy of targeted killings, set up a high-level inquiry, and said Yadav was no longer a government employee. Gupta pleaded not guilty after extradition.",
+   "sources": [
+    {
+     "name": "Justice Department: charges against Indian government employee",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-charges-against-indian-government-employee-connection-foiled"
+    },
+    {
+     "name": "Justice Department: charges against Gupta",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-charges-connection-foiled-plot-assassinate-us-citizen-new-york"
+    },
+    {
+     "name": "NPR (2024)",
+     "url": "https://www.npr.org/2024/10/17/g-s1-28835/justice-department-charges-sikh-separatist-assassination-plot"
+    }
+   ]
+  },
+  {
+   "id": "cuiranplot",
+   "area": "biden",
+   "level": "executive",
+   "title": "Justice Department charges IRGC-tasked plot to kill Trump and journalist Masih Alinejad",
+   "grade": "g5",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A complaint unsealed November 8, 2024 in Manhattan charged Farhad Shakeri, an Afghan national living in Iran, with being tasked by Iran's Revolutionary Guard to surveil and kill President-elect Trump in revenge for the 2020 killing of Qassem Soleimani, and charged two New York men, Carlisle Rivera and Jonathan Loadholt, with plotting with him to kill Iranian-American journalist Masih Alinejad. Shakeri remains in Iran. Earlier Iranian plots against Alinejad produced separate kidnapping (2021) and murder-for-hire (2023) charges.",
+   "response": "Iran's foreign ministry called the allegations 'totally unfounded.' Rivera and Loadholt pleaded not guilty.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/11/08/nx-s1-5184549/iran-donald-trump-murder-for-hire-plot-justice-department"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/justice-department-brings-charges-thwarted-iranian-plot-assassinate-tr-rcna179342"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

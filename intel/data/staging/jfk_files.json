@@ -87,7 +87,7 @@
    "president": "Jimmy Carter",
    "party": "Democratic",
    "finding": "The HSCA agreed that Oswald fired the shots that killed Kennedy but concluded he was 'probably assassinated as a result of a conspiracy,' based largely on acoustic analysis of a Dallas police Dictabelt said to show a fourth shot from the grassy knoll. It could not identify any other gunman or the extent of a conspiracy, and found the Soviet and Cuban governments, organized crime as a group and the CIA, FBI and Secret Service as agencies were not involved. Graded as an unproven finding: a 1982 National Academy of Sciences panel rejected the acoustic evidence it rested on.",
-   "response": "Four committee members dissented on the acoustics. The Justice Department in 1988 said it found no persuasive evidence of a conspiracy and closed the matter.",
+   "response": "Several committee members filed dissents on the acoustic evidence. The Justice Department in 1988 said it found no persuasive evidence of a conspiracy and closed the matter.",
    "sources": [
     {
      "name": "National Archives (HSCA report)",
@@ -121,7 +121,653 @@
      "url": "https://www.nap.edu/catalog/10264.html"
     }
    ]
+  },
+  {
+   "id": "jfjoannides",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA hides that its liaison to the House assassinations committee, George Joannides, ran the anti-Castro group Oswald dealt with in 1963",
+   "grade": "g4",
+   "date": "1978–2025",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "In 1978 the CIA assigned officer George Joannides as liaison to the HSCA without disclosing that in 1963 he had been the case officer funding and handling the DRE, a Cuban exile student group that had public run-ins with Oswald in New Orleans. HSCA chief counsel G. Robert Blakey later said Joannides would not have stayed liaison had he known; the CIA gave Joannides a career medal in 1981 partly for the liaison work. CIA records released through 2025 confirmed his role, which the agency had denied or withheld for decades. Confirmed: concealment from congressional investigators. Unproven: any CIA role in the assassination.",
+   "response": "The CIA rated his liaison performance 'outstanding' and long resisted releasing his files in litigation; the 2025 releases came under the Trump executive order.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/07/05/cia-agent-oswald-kennedy-assassination"
+    },
+    {
+     "name": "House Oversight (Morley testimony)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2025/04/Morley-Written-Testimony.pdf"
+    },
+    {
+     "name": "Mary Ferrell Foundation",
+     "url": "https://www.maryferrell.org/pages/George_Joannides.html"
+    }
+   ]
+  },
+  {
+   "id": "jfrecordsact",
+   "area": "modern",
+   "level": "congress",
+   "title": "JFK Assassination Records Collection Act requires release of all assassination records by 2017",
+   "grade": "lw",
+   "date": "October 1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "Passed after renewed public pressure, the 1992 Act gathered all federal assassination records at the National Archives, presumed their disclosure, required agencies to show 'clear and convincing evidence' of harm to postpone release, and set a 25-year deadline (October 26, 2017) unless the president certified continued postponement. It created the independent Assassination Records Review Board.",
+   "response": "Signed by President Bush; agencies kept the ability to seek presidential postponement, which every president from Trump to Biden used.",
+   "sources": [
+    {
+     "name": "National Archives (ARRB)",
+     "url": "https://www.archives.gov/research/jfk/review-board"
+    },
+    {
+     "name": "ARRB Final Report",
+     "url": "https://www.archives.gov/files/research/jfk/review-board/report/arrb-final-report.txt"
+    }
+   ]
+  },
+  {
+   "id": "jfarrb",
+   "area": "modern",
+   "level": "executive",
+   "title": "Assassination Records Review Board declassifies and collects millions of pages before closing",
+   "grade": "ac",
+   "date": "1994–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The five-member independent board reviewed agency records from 1994 to September 30, 1998, overruled many agency requests to keep material secret, and moved its records to the National Archives, whose JFK collection grew to about five million pages.",
+   "response": "The board's final report said government secrecy about the records had eroded public confidence, and recommended limits on future postponements.",
+   "sources": [
+    {
+     "name": "ARRB Final Report",
+     "url": "https://www.archives.gov/research/jfk/review-board/report/"
+    },
+    {
+     "name": "FAS (ARRB report)",
+     "url": "https://sgp.fas.org/advisory/arrb98/index.html"
+    }
+   ]
+  },
+  {
+   "id": "jftrump2017",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump postpones part of the JFK files at the 2017 deadline, then again in 2018, at CIA and FBI request",
+   "grade": "dt",
+   "date": "October 2017–April 2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "At the Act's October 26, 2017 deadline Trump released about 2,800 records but, deferring to the CIA and FBI, gave agencies six months to justify further withholding. On April 26, 2018 the Archives posted about 19,000 more documents in redacted form and Trump set a new review date of October 26, 2021 for the rest.",
+   "response": "Trump had tweeted he would allow the files to be opened; his memo said he had 'no choice' but to accept the agencies' redactions rather than allow 'potentially irreversible harm' to national security.",
+   "sources": [
+    {
+     "name": "Federal Register / GovInfo (2017 memo)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-201700789/html/DCPD-201700789.htm"
+    },
+    {
+     "name": "National Archives press release",
+     "url": "https://www.archives.gov/press/press-releases/nr18-45"
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://dallasnews.com/news/politics/2017/10/26/deferring-to-cia-and-fbi-trump-delays-release-of-jfk-files"
+    }
+   ]
+  },
+  {
+   "id": "jfbidendelay",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden postpones remaining JFK redactions in 2021, 2022 and 2023",
+   "grade": "dt",
+   "date": "October 2021–June 2023",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden delayed the October 2021 deadline citing COVID-19 slowdowns, ordering an interim release that December and more in December 2022. A June 30, 2023 memorandum released further material but certified continued withholding of some redacted information under agency 'transparency plans', leaving several thousand records partly redacted.",
+   "response": "The White House said postponement was needed 'to protect against identifiable harm' to defense, intelligence and foreign relations. Some Kennedy relatives and researchers criticized the delays.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jfk-assassination-files-release-delayed-white-house"
+    },
+    {
+     "name": "American Presidency Project (2022 memo)",
+     "url": "https://www.presidency.ucsb.edu/documents/memorandum-certification-regarding-disclosure-information-certain-records-related-the"
+    },
+    {
+     "name": "GovInfo (2023 memo)",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202300592/html/DCPD-202300592.htm"
+    }
+   ]
+  },
+  {
+   "id": "jfeo2025",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump orders full declassification of the JFK, RFK and MLK assassination files",
+   "grade": "ac",
+   "date": "January 23, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Days after his second inauguration Trump signed an executive order directing the Director of National Intelligence and the attorney general to plan full release of the remaining JFK records within 15 days and of the RFK and MLK assassination records within 45 days, saying continued withholding was not in the public interest.",
+   "response": "Trump said at the signing that 'everything will be revealed'; DNI Tulsi Gabbard oversaw the releases.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/amp/news/trump-jfk-assassination-files-released-2025"
+    },
+    {
+     "name": "ODNI",
+     "url": "https://www.odni.gov/3528/pr-06-25/"
+    }
+   ]
+  },
+  {
+   "id": "jfmar2025",
+   "area": "trump2",
+   "level": "executive",
+   "title": "March 2025 JFK release: about 80,000 pages, mostly unredacted versions of known records",
+   "grade": "dt",
+   "date": "March 18–26, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The National Archives posted about 2,200 files (roughly 63,000 pages on the first day, about 80,000 in all) on March 18, 2025, with later additions. Most were previously released documents now without redactions; they disclosed details on CIA stations, cover arrangements and Cold War operations but historians said nothing in them overturned the official finding that Oswald fired the shots or proved a broader plot.",
+   "response": "The White House called it fulfilling a campaign promise. Researchers said some records, such as tax and grand jury material, were not part of the release.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/jfk-assassination-documents-release-rcna196808"
+    },
+    {
+     "name": "WJLA / Sinclair",
+     "url": "https://wjla.com/news/nation-world/80000-pages-of-jfk-files-released-as-trump-fulfills-promise-john-f-kennedy-dallas-assassination-lee-harvey-oswald-conspiracy-theories-texas-cia"
+    }
+   ]
+  },
+  {
+   "id": "jfssnleak",
+   "area": "trump2",
+   "level": "executive",
+   "title": "JFK file release exposes Social Security numbers of hundreds of living people",
+   "grade": "g4",
+   "date": "March 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Because the March 2025 records were posted without privacy review, they included Social Security numbers and other personal data of living people, an estimated 200 to 400, many of them former congressional staffers who worked on the 1970s investigations, such as Joseph diGenova and Christopher Pyle. Legality under the Privacy Act was disputed and not adjudicated.",
+   "response": "The National Archives acknowledged the records were released without redactions; the White House said numbers would be shared with the Social Security Administration to issue new ones and offered credit monitoring. DiGenova said he planned to sue.",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/world/jfk-docs-include-social-security-numbers-1.7489049?cmp=rss"
+    },
+    {
+     "name": "Dallas Morning News / AP",
+     "url": "https://dallasnews.com/news/national/2025/03/20/people-named-in-jfk-assassination-documents-angry-their-personal-info-released"
+    }
+   ]
+  },
+  {
+   "id": "jfrfkfiles",
+   "area": "trump2",
+   "level": "executive",
+   "title": "Archives releases RFK assassination files, many never digitized; 50,000 more pages found in warehouses",
+   "grade": "dt",
+   "date": "April–June 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The National Archives posted 10,185 pages on April 18, 2025, then 64,686 on May 7 and 9,653 on June 12. ODNI said about 50,000 additional pages had been found in FBI and CIA storage. The records covered the 1968 investigation and Sirhan Sirhan; they did not establish a second gunman.",
+   "response": "Health Secretary Robert F. Kennedy Jr., who has said he doubts Sirhan acted alone, praised the release; most of RFK's other children had opposed Sirhan's parole in 2021.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/nation/national-archives-releases-10000-pages-of-records-related-to-1968-assassination-of-robert-f-kennedy"
+    },
+    {
+     "name": "National Archives (RFK records)",
+     "url": "https://www.archives.gov/research/rfk"
+    }
+   ]
+  },
+  {
+   "id": "jfmlkfiles",
+   "area": "trump2",
+   "level": "executive",
+   "title": "MLK assassination files released over King family objections",
+   "grade": "dt",
+   "date": "July 21, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "ODNI and the National Archives released more than 230,000 pages on King's assassination and James Earl Ray, posted together online with minimal redactions for the first time. FBI surveillance tapes held under a 1977 court seal until 2027 were not part of it.",
+   "response": "Martin Luther King III and Bernice King asked the public to view the files in context and condemned any attempt to misuse them, citing the FBI's 'invasive, predatory' campaign against their father; Alveda King supported the release.",
+   "sources": [
+    {
+     "name": "National Archives News",
+     "url": "https://www.archives.gov/news/articles/nara-releases-230k-mlk-assassination-files"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/21/nx-s1-5475234/martin-luther-king-jr-records"
+    },
+    {
+     "name": "CTV News / AP",
+     "url": "https://www.ctvnews.ca/world/article/trump-administration-released-fbi-records-on-mlk-jr-despite-his-familys-opposition/"
+    }
+   ]
+  },
+  {
+   "id": "jfkingletter",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI mails Martin Luther King an anonymous letter urging suicide, with surveillance tape",
+   "grade": "g2",
+   "date": "November 1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "In November 1964 the FBI anonymously sent King a package with a recording from its bugging of his hotel rooms and a letter that implied he should kill himself before receiving the Nobel Peace Prize. The Church Committee's 1976 Book III documented the FBI's campaign to 'neutralize' King, including the letter, a draft of which Senate investigators found in the files of Assistant Director William Sullivan. An unredacted copy was found in the National Archives in 2014.",
+   "response": "Sullivan claimed the draft was planted and later blamed Hoover. FBI Director James Comey said in 2014 he kept Hoover's King wiretap request on his desk as a reminder of past abuses. The Church Committee found no evidence the FBI was involved in King's assassination.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee (Church reports)",
+     "url": "https://www.intelligence.senate.gov/resources/intelligence-related-commissions/"
+    },
+    {
+     "name": "Snopes",
+     "url": "https://www.snopes.com/fact-check/mlk-fbi-letter-kill-himself/"
+    },
+    {
+     "name": "History.com",
+     "url": "https://history.com/news/martin-luther-king-jr-fbi-j-edgar-hoover-communism"
+    }
+   ]
+  },
+  {
+   "id": "jfrayplea",
+   "area": "watergate",
+   "level": "courts",
+   "title": "James Earl Ray pleads guilty to killing Martin Luther King Jr., then recants",
+   "grade": "g1",
+   "date": "March 1969",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Ray, an escaped convict arrested in London two months after the April 4, 1968 shooting in Memphis, pleaded guilty and was sentenced to 99 years. Within days he recanted and spent the rest of his life seeking a trial, which courts refused; he died in prison in 1998.",
+   "response": "Ray said he was framed by a man he called 'Raoul.' The King family came to support his request for a trial.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (2000 review)",
+     "url": "https://www.justice.gov/crt/about/crm/mlk/part1.php"
+    }
+   ]
+  },
+  {
+   "id": "jfhscaking",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House assassinations committee finds Ray killed King, 'likely' with help; clears federal agencies",
+   "grade": "g5",
+   "date": "1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "The HSCA concluded Ray fired the shot that killed King and that there was a 'likelihood' he acted with others, pointing to a reported St. Louis bounty offer, but identified no co-conspirators. It found no evidence that the FBI or other federal agencies took part, while criticizing the FBI's earlier campaign against King as 'grossly improper.'",
+   "response": "The conspiracy element was never confirmed; the Justice Department did not reopen the case on this basis.",
+   "sources": [
+    {
+     "name": "National Archives (HSCA report)",
+     "url": "https://www.archives.gov/research/jfk/select-committee-report/part-2e.html"
+    }
+   ]
+  },
+  {
+   "id": "jfjowers",
+   "area": "modern",
+   "level": "courts",
+   "title": "Memphis civil jury finds Loyd Jowers and 'others, including governmental agencies' conspired to kill King",
+   "grade": "g5",
+   "date": "December 8, 1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "In a wrongful-death suit brought by the King family against Memphis restaurant owner Loyd Jowers, a jury found after a four-week trial that Jowers and others, including government agencies, took part in a conspiracy; the family sought $100. The defense largely did not contest the family's evidence, Jowers did not testify, and no government agency was a party. Graded as unproven: a 2000 Justice Department review found no reliable evidence for the claims.",
+   "response": "The King family said the verdict vindicated their belief that Ray was a scapegoat. The Justice Department rejected the conspiracy claims (see the 2000 review).",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mlks-family-feels-vindicated"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/crt/about/crm/mlk/part1.php"
+    }
+   ]
+  },
+  {
+   "id": "jfdojking",
+   "area": "modern",
+   "level": "executive",
+   "title": "Justice Department review finds no reliable evidence for the Jowers conspiracy claims",
+   "grade": "nf",
+   "date": "June 2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Ordered by Attorney General Janet Reno, the Civil Rights Division examined Jowers' claims and those of former FBI agent Donald Wilson. It concluded there was 'no reliable evidence to support the allegations' of a conspiracy involving the Mafia, government agencies or King's associates, noted Jowers had never made his claims under oath and had contradicted himself, and said no further investigation was warranted.",
+   "response": "The King family and their lawyer William Pepper rejected the review and stood by the civil verdict.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (report)",
+     "url": "https://www.justice.gov/crt/about/crm/mlk/part1.php"
+    },
+    {
+     "name": "DOJ Civil Rights Division",
+     "url": "https://www.justice.gov/hatecrimes/resource/department-justices-investigation-allegations-regarding-assassination-dr-martin"
+    }
+   ]
+  },
+  {
+   "id": "jfsirhan",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Sirhan Sirhan convicted of murdering Robert F. Kennedy",
+   "grade": "g1",
+   "date": "April 1969",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Sirhan shot Kennedy at the Ambassador Hotel in Los Angeles on June 5, 1968, after the California primary; Kennedy died the next day. A Los Angeles jury convicted him of first-degree murder in April 1969 and he was sentenced to death, commuted to life when California's Supreme Court struck down the death penalty in 1972.",
+   "response": "Sirhan has said he does not remember the shooting. Some, including Robert F. Kennedy Jr., argue a second gunman was involved; no court or official body has found so.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/robert-f-kennedy-assassin-sirhan-sirhan-returns-to-16th-parole-hearing"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2023/3/2/california-panel-rejects-parole-again-for-robert-kennedy-assassin"
+    }
+   ]
+  },
+  {
+   "id": "jfsirhanparole",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Newsom overrules Sirhan parole grant (2022); California board denies parole again (2023)",
+   "grade": "dt",
+   "date": "January 2022–March 2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A two-member California panel recommended parole for Sirhan in 2021; Gov. Gavin Newsom (D) reversed it on January 13, 2022, saying he remained a public-safety risk and lacked insight. At his 16th hearing on March 1, 2023 the board denied parole for three years, saying he still lacked insight into the crime.",
+   "response": "Sirhan's lawyer Angela Berry challenged Newsom's decision in court. Six of Robert Kennedy's children opposed release; Robert F. Kennedy Jr. and Douglas Kennedy supported it.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/sacramento/news/rfk-assassin-sirhan-sirhan-parole-denied-gavin-newsom"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2023/3/2/california-panel-rejects-parole-again-for-robert-kennedy-assassin"
+    }
+   ]
+  },
+  {
+   "id": "jfoversight25",
+   "area": "trump2",
+   "level": "congress",
+   "title": "House Oversight task force holds hearings on the JFK files and CIA secrecy",
+   "grade": "g5",
+   "date": "April–May 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The House Oversight Committee's Task Force on the Declassification of Federal Secrets, chaired by Rep. Anna Paulina Luna (R-FL), heard from journalists and researchers including Jefferson Morley, who testified on the CIA's handling of Joannides and Oswald files and urged release of remaining records. The task force made no formal finding on the assassination.",
+   "response": "Democratic members said the hearings aired theories without new evidence; the CIA said it was complying with the executive order.",
+   "sources": [
+    {
+     "name": "House Oversight (Morley testimony)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2025/04/Morley-Written-Testimony.pdf"
+    },
+    {
+     "name": "House Oversight (Hardway testimony)",
+     "url": "https://oversight.house.gov/wp-content/uploads/2025/05/Hardway-Written-Testimony.pdf"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "jlwarren",
+   "to": "jfciawithhold",
+   "type": "s",
+   "why": "The CIA's concealment of the Castro plots kept key context from the Warren Commission's 1964 inquiry."
+  },
+  {
+   "from": "jlwarren",
+   "to": "jfhostynote",
+   "type": "s",
+   "why": "The FBI did not tell the Warren Commission that its agent had destroyed a note from Oswald."
+  },
+  {
+   "from": "jlmongoose",
+   "to": "jfciawithhold",
+   "type": "s",
+   "why": "Operation Mongoose and the related Castro plots were the operations the CIA withheld from the commission."
+  },
+  {
+   "from": "wassassplots",
+   "to": "jfciawithhold",
+   "type": "s",
+   "why": "The Church Committee's 1975 assassination-plots report first exposed the Castro plots the CIA had kept from the Warren Commission."
+  },
+  {
+   "from": "jfciawithhold",
+   "to": "jfschweiker",
+   "type": "s",
+   "why": "The Schweiker–Hart report documented the CIA's failure to tell the Warren Commission about the Castro plots."
+  },
+  {
+   "from": "jfhostynote",
+   "to": "jfschweiker",
+   "type": "s",
+   "why": "The 1975 disclosure of the destroyed Oswald note fed the Church Committee's review of FBI performance."
+  },
+  {
+   "from": "wchurch",
+   "to": "jfschweiker",
+   "type": "s",
+   "why": "Book V was one volume of the Church Committee's 1976 final report."
+  },
+  {
+   "from": "jfschweiker",
+   "to": "jfhsca",
+   "type": "s",
+   "why": "The Schweiker–Hart findings led the House to create the Select Committee on Assassinations in 1976."
+  },
+  {
+   "from": "jfhsca",
+   "to": "jlwarren",
+   "type": "s",
+   "why": "The HSCA reexamined and partly disputed the Warren Commission's lone-gunman conclusion."
+  },
+  {
+   "from": "jfhsca",
+   "to": "jfnasacoustics",
+   "type": "s",
+   "why": "The NAS panel was convened to review the acoustic evidence on which the HSCA's conspiracy finding rested."
+  },
+  {
+   "from": "jfjoannides",
+   "to": "jfhsca",
+   "type": "s",
+   "why": "The CIA's undisclosed liaison handled the HSCA's requests for agency records."
+  },
+  {
+   "from": "jfhsca",
+   "to": "jfhscaking",
+   "type": "t",
+   "why": "The same House committee investigated both the Kennedy and King assassinations."
+  },
+  {
+   "from": "jfhsca",
+   "to": "jfrecordsact",
+   "type": "s",
+   "why": "Lingering doubts after the HSCA and the release of HSCA records were central to the 1992 Records Act."
+  },
+  {
+   "from": "jfrecordsact",
+   "to": "jfarrb",
+   "type": "s",
+   "why": "The Act created the Assassination Records Review Board."
+  },
+  {
+   "from": "jfrecordsact",
+   "to": "jftrump2017",
+   "type": "s",
+   "why": "The Act's October 2017 deadline forced Trump's release-or-certify decision."
+  },
+  {
+   "from": "jftrump2017",
+   "to": "jfbidendelay",
+   "type": "s",
+   "why": "Trump's 2018 certification set the October 2021 review date that Biden then postponed."
+  },
+  {
+   "from": "jfbidendelay",
+   "to": "jfeo2025",
+   "type": "s",
+   "why": "Records still withheld after Biden's 2023 certification were the target of Trump's 2025 order."
+  },
+  {
+   "from": "jfeo2025",
+   "to": "jfmar2025",
+   "type": "s",
+   "why": "The March 2025 JFK release carried out the January executive order."
+  },
+  {
+   "from": "jfeo2025",
+   "to": "jfrfkfiles",
+   "type": "s",
+   "why": "The order directed release of the RFK assassination records."
+  },
+  {
+   "from": "jfeo2025",
+   "to": "jfmlkfiles",
+   "type": "s",
+   "why": "The order directed release of the MLK assassination records."
+  },
+  {
+   "from": "jfmar2025",
+   "to": "jfssnleak",
+   "type": "s",
+   "why": "Posting the March records without privacy review exposed living people's Social Security numbers."
+  },
+  {
+   "from": "jfssnleak",
+   "to": "epdojdump",
+   "type": "t",
+   "why": "Both bulk releases of investigative files exposed private personal data and forced remediation."
+  },
+  {
+   "from": "jfmar2025",
+   "to": "jfjoannides",
+   "type": "s",
+   "why": "Records released under the 2025 order confirmed Joannides' 1963 role the CIA had withheld."
+  },
+  {
+   "from": "jfmar2025",
+   "to": "jfoversight25",
+   "type": "s",
+   "why": "House Oversight's declassification task force held hearings after the March 2025 release."
+  },
+  {
+   "from": "jfoversight25",
+   "to": "jfjoannides",
+   "type": "s",
+   "why": "Testimony to the task force focused on the CIA's handling of Joannides records."
+  },
+  {
+   "from": "jfrecordsact",
+   "to": "epefta",
+   "type": "t",
+   "why": "Both laws used congressional mandates to force release of investigative files over agency objections."
+  },
+  {
+   "from": "jlkingwiretap",
+   "to": "jfkingletter",
+   "type": "s",
+   "why": "The FBI wiretaps on King authorized in 1963 produced the recordings mailed with the anonymous letter."
+  },
+  {
+   "from": "jfkingletter",
+   "to": "wcointelpro",
+   "type": "s",
+   "why": "The letter was part of the FBI's broader covert campaign against civil rights leaders."
+  },
+  {
+   "from": "wchurch",
+   "to": "jfkingletter",
+   "type": "s",
+   "why": "The Church Committee's Book III documented the FBI's anonymous letter to King."
+  },
+  {
+   "from": "jfrayplea",
+   "to": "jfhscaking",
+   "type": "s",
+   "why": "The HSCA reviewed Ray's guilt and found he fired the fatal shot."
+  },
+  {
+   "from": "jfrayplea",
+   "to": "jfjowers",
+   "type": "s",
+   "why": "Ray's recantation and claims of a frame-up underlay the King family's civil suit."
+  },
+  {
+   "from": "jfjowers",
+   "to": "jfdojking",
+   "type": "s",
+   "why": "Reno ordered the Justice Department review in response to the Jowers verdict."
+  },
+  {
+   "from": "jfkingletter",
+   "to": "jfmlkfiles",
+   "type": "t",
+   "why": "The King family's objection to the 2025 release cited the FBI's past surveillance campaign."
+  },
+  {
+   "from": "jfsirhan",
+   "to": "jfsirhanparole",
+   "type": "s",
+   "why": "Sirhan's 1969 conviction and commuted sentence led to the parole hearings."
+  },
+  {
+   "from": "jfsirhan",
+   "to": "jfrfkfiles",
+   "type": "s",
+   "why": "The 2025 RFK files cover the 1968 investigation of Sirhan."
+  },
+  {
+   "from": "wssci",
+   "to": "jfhsca",
+   "type": "t",
+   "why": "The permanent intelligence committees and the HSCA both grew out of the Church-era revelations."
+  }
+ ]
 }

@@ -1,0 +1,714 @@
+{
+ "items": [
+  {
+   "id": "pgnorthwoods",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Operation Northwoods: Joint Chiefs propose staged 'pretext' attacks to justify invading Cuba (rejected, never carried out)",
+   "grade": "g4",
+   "date": "March 1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On March 13, 1962, the Joint Chiefs of Staff under Gen. Lyman Lemnitzer sent Defense Secretary McNamara a planning memo proposing staged incidents, including fake attacks blamed on Cuba, to build public support for military action against Castro. The proposal was rejected by the civilian leadership and was never carried out. It became public when the Assassination Records Review Board declassified it in November 1997; the National Security Archive published it in 1998 and 2001.",
+   "response": "Kennedy administration civilian leadership did not approve the plan; no Northwoods operation was implemented. Lemnitzer was not reappointed as chairman later in 1962.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/news/20010430"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Northwoods"
+    },
+    {
+     "name": "Mary Ferrell Foundation",
+     "url": "https://maryferrell.org/pages/Operation_Northwoods.html"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgmockingbird",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA 'Project MOCKINGBIRD' wiretaps two Washington columnists (1963)",
+   "grade": "g4",
+   "date": "1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The CIA's own 1973 'Family Jewels' compilation records Project MOCKINGBIRD, a 1963 operation that wiretapped the phones of syndicated columnists Robert Allen and Paul Scott to find their sources for national-security leaks. That wiretap is confirmed by the agency's records. Broader claims of a single, named 'Operation Mockingbird' that controlled U.S. news media are not established by the Family Jewels or the Church Committee; what was confirmed about wider CIA-press ties is recorded separately.",
+   "response": "The CIA listed the wiretap among questionable activities in 1973 and released the Family Jewels in 2007.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Mockingbird"
+    },
+    {
+     "name": "Wikipedia: Family Jewels",
+     "url": "https://en.wikipedia.org/wiki/Family_Jewels_(CIA)"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgciajourn",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee confirms CIA had secret relationships with about 50 U.S. journalists",
+   "grade": "g4",
+   "date": "1950s–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "The Church Committee's 1976 final report found that the CIA had maintained covert relationships with roughly 50 American journalists or employees of U.S. media organizations, and that news organizations had provided cover for CIA officers. It also found the CIA placed material in foreign media that could flow back to U.S. audiences. The committee did not name the individuals; later press accounts with larger numbers (such as Carl Bernstein's 1977 article) go beyond what the committee confirmed.",
+   "response": "In February 1976 CIA Director George H. W. Bush announced the agency would no longer enter paid or contractual relationships with accredited U.S. news correspondents.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Mockingbird"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgpaperclip",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Paperclip brings about 1,600 German scientists, some with Nazi records, to the U.S.",
+   "grade": "g4",
+   "date": "1945–1959",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Beginning in 1945, the U.S. military's Joint Intelligence Objectives Agency recruited roughly 1,500–1,600 German and Austrian scientists, engineers and technicians, including former Nazi Party and SS members such as rocket engineer Wernher von Braun, for U.S. weapons and space programs. Records held by the National Archives show security dossiers were handled so that applicants with Nazi pasts could be admitted despite Truman's order excluding active Nazis. The program is documented in declassified personnel files released by the National Archives' Interagency Working Group.",
+   "response": "The government defended the program as denying German expertise to the Soviet Union; no U.S. agency has publicly reviewed its vetting.",
+   "sources": [
+    {
+     "name": "National Archives (IWG)",
+     "url": "https://www.archives.gov/iwg/declassified-records/rg-330-defense-secretary/index.html"
+    },
+    {
+     "name": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/operation-paperclip"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/news/what-was-operation-paperclip"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgshamrock",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Project SHAMROCK: telegraph companies secretly give NSA copies of international cables for 30 years",
+   "grade": "g2",
+   "date": "1945–1975",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From 1945 until 1975, RCA Global, ITT World Communications and Western Union gave the Army Security Agency and then the NSA copies of most international telegrams leaving the U.S., without warrants. The Church Committee exposed the program in 1975 and described it as probably the largest government interception program affecting Americans ever undertaken. It had never before been disclosed to the public.",
+   "response": "NSA ended SHAMROCK in May 1975 as the investigations began; the Justice Department did not prosecute. The findings led to the Foreign Intelligence Surveillance Act of 1978.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Project_SHAMROCK"
+    },
+    {
+     "name": "CIA Studies in Intelligence",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-43-no-3/recollections-of-the-church-committees-investigation-of-nsa"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgminaret",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project MINARET: NSA watch lists of Americans including King, Ali and two senators",
+   "grade": "g2",
+   "date": "1967–1973",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Under MINARET, the NSA intercepted international communications of Americans placed on watch lists supplied by the FBI, CIA, Secret Service and other agencies; from 1967 the lists added antiwar activists, and under Nixon they grew to include civil rights leaders, journalists and Senators Frank Church and Howard Baker. Roughly 1,600–1,700 Americans and U.S. organizations were listed between 1967 and 1973. The Church Committee documented the program in 1975–76; NSA had kept reports from it unattributed to hide the source.",
+   "response": "NSA ended the watch-list program in 1973 after Attorney General Elliot Richardson questioned its legality; no one was prosecuted.",
+   "sources": [
+    {
+     "name": "Church Committee Book III (AARC)",
+     "url": "https://aarclibrary.org/publib/church/reports/book3/pdf/ChurchB3_10_NSA.pdf"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "NSA history (Time of Investigations)",
+     "url": "https://media.defense.gov/2021/Jun/29/2002751997/-1/-1/0/TIME_OF_INVESTIGATIONS_PART_1.PDF"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgchaos",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Operation CHAOS spies on U.S. antiwar and dissident groups, beyond its legal charter",
+   "grade": "g2",
+   "date": "1967–1974",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Started in 1967 at President Johnson's urging and expanded under Nixon, the CIA's Operation CHAOS sought foreign links to the domestic antiwar movement, building an index of about 300,000 names and files on some 7,200 Americans. The Rockefeller Commission (June 1975) found that the operation exceeded the CIA's statutory authority, which bars internal-security functions, and the Church Committee confirmed the findings. No significant foreign direction of the protest movement was found.",
+   "response": "The CIA ended CHAOS in 1974; President Ford created the Rockefeller Commission and issued Executive Order 11905 restricting intelligence activities in 1976.",
+   "sources": [
+    {
+     "name": "Ford Library: Rockefeller Commission Report",
+     "url": "https://www.fordlibrarymuseum.gov/rockefeller-commission-report-june-1975"
+    },
+    {
+     "name": "CIA Reading Room: Report to the President",
+     "url": "https://www.cia.gov/readingroom/document/02330017"
+    },
+    {
+     "name": "China Daily (AP)",
+     "url": "https://www.chinadaily.com.cn/world/2007-06/27/content_903554.htm"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgfamilyjewels",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA's 'Family Jewels' internal report lists 25 years of illegal domestic activities",
+   "grade": "g4",
+   "date": "1973 (released 2007)",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In May 1973, CIA Director James Schlesinger ordered employees to report activities that might fall outside the agency's charter; the resulting 693-page compilation, known as the 'Family Jewels,' listed wiretaps of journalists, mail opening, surveillance of dissidents, Operation CHAOS, drug testing and assassination plotting. Seymour Hersh's December 1974 New York Times report on domestic spying drew on this material and prompted the Rockefeller Commission and Church Committee. The CIA declassified the document in June 2007.",
+   "response": "Director William Colby briefed the Justice Department and later Congress; the CIA said in 2007 the activities were long past and reforms had followed.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Family_Jewels_(CIA)"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB522-Church-Committee-Faced-White-House-Attempts-to-Curb-CIA-Probe"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgrockcomm",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Ford's Rockefeller Commission investigates CIA domestic abuses",
+   "grade": "ac",
+   "date": "January–June 1975",
+   "year": 1975,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "President Ford created the Commission on CIA Activities within the United States by Executive Order 11828 on January 4, 1975, chaired by Vice President Nelson Rockefeller. Its June 1975 report documented mail opening, Operation CHAOS and other domestic activities exceeding CIA authority, and disclosed the drug-testing program in which Army scientist Frank Olson died. Critics said its scope was narrow; the White House withheld its assassination material, which the Church Committee then took up.",
+   "response": "Ford released the report and followed with Executive Order 11905 (1976), including a ban on political assassination.",
+   "sources": [
+    {
+     "name": "Ford Library",
+     "url": "https://www.fordlibrarymuseum.gov/rockefeller-commission-report-june-1975"
+    },
+    {
+     "name": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/document/02330017"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rockefeller_Commission"
+    }
+   ]
+  },
+  {
+   "id": "pghtlingual",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA's HTLINGUAL mail-opening program reads 215,000 letters over 21 years",
+   "grade": "g2",
+   "date": "1952–1973",
+   "year": 1952,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From 1952 to 1973, the CIA (with FBI participation) screened more than 2.7 million letters passing through New York to and from the Soviet Union and opened over 215,000, including mail of prominent Americans, without warrants and without telling the Postmaster General what was being done. The Church Committee held hearings in 1975 and found the program illegal; the Rockefeller Commission also documented it.",
+   "response": "The CIA said it stopped opening mail in the U.S. in February 1973. Former CIA counterintelligence chief James Angleton defended the program in testimony.",
+   "sources": [
+    {
+     "name": "Senate Intelligence (Church hearings vol. IV)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94intelligence_activities_IV.pdf"
+    },
+    {
+     "name": "CIA Studies in Intelligence",
+     "url": "https://www.cia.gov/resources/csi/static/Article-Evolution-of-Surveillance-Policies-1.pdf"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_Committee"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pghuston",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon approves the Huston Plan for break-ins and mail opening, then revokes it after five days",
+   "grade": "g2",
+   "date": "June–July 1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In July 1970, President Nixon approved a plan drafted by aide Tom Charles Huston with the FBI, CIA, NSA and military intelligence to expand domestic surveillance, including surreptitious entry, mail opening and electronic monitoring of Americans. Nixon revoked approval within about five days after FBI Director Hoover and Attorney General Mitchell objected. The Church Committee (1975) found parts of the plan clearly unconstitutional or illegal, and found that agencies already performed some of these activities and continued them after the revocation.",
+   "response": "Nixon later defended the plan as a response to bombings and unrest; Huston testified that he had warned break-ins were illegal.",
+   "sources": [
+    {
+     "name": "Church Committee vol. II (AARC)",
+     "url": "https://www.aarclibrary.org/publib/church/reports/vol2/pdf/ChurchV2_1_Huston.pdf"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_Committee"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgmkdestroy",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Director Helms orders MKUltra files destroyed before leaving office",
+   "grade": "g4",
+   "date": "January 1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Shortly before he left the CIA in January 1973, Director Richard Helms ordered MKUltra and related drug-research files destroyed; the official in charge, Sidney Gottlieb, carried out the order, and CIA records note the destruction of the files around January 30, 1973 over at least one official's objection. About 20,000 surviving financial documents were found in 1977, leading to the August 3, 1977 Senate hearing at which Director Stansfield Turner said no further records or recollection could be produced.",
+   "response": "Helms said the files were destroyed to protect researchers and because the program was over; no one was charged.",
+   "sources": [
+    {
+     "name": "CIA Reading Room: Destruction of Drug and Toxin Related Files",
+     "url": "https://www.cia.gov/readingroom/document/00146170"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2026-06-29/mkultra-declassification-task-force-should-focus-real-secrets"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/MKUltra"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgtuskapology",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton apologizes for the Tuskegee syphilis study",
+   "grade": "ac",
+   "date": "May 16, 1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "On May 16, 1997, President Clinton formally apologized at the White House to survivors of the Public Health Service study that withheld treatment from hundreds of Black men with syphilis in Macon County, Alabama, from 1932 to 1972. He said the federal government 'orchestrated a study so clearly racist.' He announced a bioethics center at Tuskegee University and measures to strengthen research protections.",
+   "response": "Survivors and the Tuskegee Syphilis Study Legacy Committee had urged the apology; a 1974 class-action settlement had paid about $10 million.",
+   "sources": [
+    {
+     "name": "Clinton White House archive",
+     "url": "https://clintonwhitehouse4.archives.gov/New/Remarks/Fri/19970516-898.html"
+    },
+    {
+     "name": "GovInfo: Public Papers 1997",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1997-book1/html/PPP-1997-book1-doc-pg607.htm"
+    }
+   ]
+  },
+  {
+   "id": "pgguatemala",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Public Health Service researchers deliberately infect Guatemalans with syphilis and gonorrhea",
+   "grade": "dt",
+   "date": "1946–1948",
+   "year": 1946,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "U.S. Public Health Service researchers, including John Cutler, deliberately exposed about 1,300 Guatemalan prisoners, soldiers, psychiatric patients and sex workers to syphilis, gonorrhea and chancroid without consent; at least 83 subjects died during or after the experiments. The work was never published and stayed hidden until historian Susan Reverby found Cutler's papers in 2010. The Presidential Commission for the Study of Bioethical Issues' 2011 report, 'Ethically Impossible,' found the experiments involved unconscionable ethical violations that researchers knew were wrong at the time.",
+   "response": "Secretary of State Clinton and HHS Secretary Sebelius apologized in October 2010 and President Obama called Guatemala's president. A lawsuit by victims against the U.S. government was dismissed on sovereign-immunity grounds.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/health/us-apologizes-for-60-year-old-unethical-syphilis-study-in-guatemala"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/blogs/health/2010/10/01/130266301/u-s-apologizes-for-medical-research-that-infected-guatemalans-with-syphilis"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/482148a"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgradiation",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Government-sponsored human radiation experiments, including plutonium injections of unknowing patients",
+   "grade": "dt",
+   "date": "1944–1974",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "The Advisory Committee on Human Radiation Experiments, appointed by President Clinton in January 1994, reported in October 1995 that federal agencies sponsored thousands of human radiation experiments from 1944 to 1974, mostly low-dose, but including the injection of 18 hospital patients with plutonium without their informed consent and other experiments on prisoners, children and the terminally ill. Much of the work was kept secret partly to avoid embarrassment and legal liability. The committee found no evidence that the plutonium injections themselves harmed the patients, but found the government wronged subjects who were not told.",
+   "response": "Energy Secretary Hazel O'Leary opened the records in 1993 after Eileen Welsome's reporting; President Clinton apologized on October 3, 1995, and the government paid settlements to some families.",
+   "sources": [
+    {
+     "name": "DOE: ACHRE executive summary",
+     "url": "https://ehss.energy.gov/ohre/roadmap/whitehouse/exesum.pdf"
+    },
+    {
+     "name": "AIP FYI",
+     "url": "https://www.aip.org/fyi/1995/panel-releases-report-human-radiation-experiments"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Advisory_Committee_on_Human_Radiation_Experiments"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgseaspray",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Sea-Spray: military secretly sprays bacteria over San Francisco",
+   "grade": "dt",
+   "date": "September 20–27, 1950",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In September 1950, the U.S. military released Serratia marcescens and Bacillus globigii bacteria from a ship off San Francisco to test how a biological attack would spread; Army monitoring concluded nearly all of the city's 800,000 residents inhaled the particles. Days later 11 patients at Stanford hospital developed rare Serratia infections and one, Edward Nevin, died, though a causal link was never proven. The Army disclosed the test and other open-air trials at 1977 Senate subcommittee hearings.",
+   "response": "The Army said the bacteria were considered harmless and the hospital cases coincidental. A wrongful-death suit by Nevin's family failed, and the Supreme Court declined to hear it.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/history/when-us-army-secretly-tested-biological-weapons-san-francisco-180955819/"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgbizplot",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'Business Plot': House committee finds evidence of an attempt to form a fascist veterans' group against FDR",
+   "grade": "g4",
+   "date": "1933–1935",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "In November 1934, retired Marine Gen. Smedley Butler testified to the House McCormack–Dickstein committee that bond salesman Gerald MacGuire had recruited him to lead a veterans' organization to pressure or supplant President Roosevelt. The committee's February 1935 report stated that evidence showed 'certain persons had made an attempt to establish a fascist organization in this country' and that it verified Butler's account of MacGuire's statements. It did not establish that the plan went beyond talk or that the wealthy financiers named were involved; no one was prosecuted.",
+   "response": "The businessmen named, and much of the press at the time, dismissed the story as a hoax; MacGuire denied it.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Business_Plot"
+    },
+    {
+     "name": "Internet Archive: committee material",
+     "url": "https://archive.org/details/McCormackDicksteinCommittee"
+    },
+    {
+     "name": "Libertarianism.org",
+     "url": "https://www.libertarianism.org/essays/smedley-butler-business-plot-part-ii"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgtonkinnsa",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NSA history confirms the second Gulf of Tonkin attack never happened and intelligence was skewed",
+   "grade": "g6",
+   "date": "August 1964 (declassified 2005)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "An internal NSA study by historian Robert Hanyok, written around 2001 and declassified in November 2005, concluded that no North Vietnamese attack on U.S. destroyers occurred on August 4, 1964, the incident cited for retaliatory strikes and the Gulf of Tonkin Resolution. Hanyok found NSA officials mishandled the signals intelligence and gave policymakers a skewed set of intercepts supporting an attack, while omitting most that contradicted it. He found no 'smoking gun' proving a deliberate conspiracy; what is confirmed is that the attack did not occur and the reporting was distorted.",
+   "response": "NSA had maintained for decades that the attack happened. A 2006 NSA monograph disputed parts of Hanyok's analysis.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm"
+    },
+    {
+     "name": "Naval History and Heritage Command",
+     "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/skunks-bogies-silent-hounds-flying-fish.html"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgcontracoke",
+   "area": "modern",
+   "level": "executive",
+   "title": "Kerry Committee and CIA inspector general confirm U.S. worked with Contra suppliers tied to drug trafficking",
+   "grade": "g4",
+   "date": "1980s (reports 1989, 1998)",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The Senate subcommittee chaired by John Kerry reported in April 1989 that individuals in the Contra supply network were involved in drug trafficking, that U.S. officials knew of it, and that the State Department paid about $806,000 for Contra humanitarian aid to four companies owned or run by drug traffickers. CIA Inspector General Frederick Hitz's 1998 report found the CIA had worked with dozens of people and companies it knew or suspected were involved in drug trafficking and often did not report or act on the allegations. Neither report found that the CIA conspired to bring cocaine into the U.S. or targeted U.S. cities, as alleged in the 1996 'Dark Alliance' series; that claim remains unproven.",
+   "response": "The Reagan administration disputed the Kerry findings; the CIA said it did not condone trafficking. A 1982 Justice–CIA memorandum had relieved the agency of a duty to report drug crimes by non-employee assets.",
+   "sources": [
+    {
+     "name": "Wikipedia: Kerry Committee",
+     "url": "https://en.wikipedia.org/wiki/Kerry_Committee"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/cia.html"
+    },
+    {
+     "name": "Wikisource: Hitz statement 1998",
+     "url": "https://en.wikisource.org/wiki/Statement_of_CIA_Inspector_General_to_The_House_Committee_On_Intelligence_-_March_16,_1998"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgbulk215",
+   "area": "recent",
+   "level": "executive",
+   "title": "NSA secretly collects nearly all Americans' phone records; two appeals courts rule it unlawful",
+   "grade": "g2",
+   "date": "2001–2015",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Starting after 9/11 and under Section 215 court orders from 2006, the NSA collected the call-detail records of nearly all U.S. phone calls; the program continued under Obama and was revealed by Edward Snowden's leaks in June 2013. In ACLU v. Clapper (May 2015), the Second Circuit held the program exceeded what Section 215 authorized. In United States v. Moalin (September 2020), the Ninth Circuit held the collection violated FISA and may have been unconstitutional, while upholding the defendants' convictions.",
+   "response": "Officials said the program was approved by the FISA court and briefed to Congress and helped stop plots; a 2014 Privacy and Civil Liberties Oversight Board review found it had not been essential to preventing any attack. Snowden was charged under the Espionage Act.",
+   "sources": [
+    {
+     "name": "Justia: ACLU v. Clapper (2d Cir. 2015)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/14-42/14-42-2015-05-07.html"
+    },
+    {
+     "name": "Justia: U.S. v. Moalin (9th Cir. 2020)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/13-50572/13-50572-2020-09-02.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/09/02/federal-court-nsa-phone-data-collection-illegal"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  }
+ ],
+ "links": [
+  {
+   "from": "pgnorthwoods",
+   "to": "jlmongoose",
+   "type": "t",
+   "why": "Northwoods was drafted by the Joint Chiefs in the same months as the Kennedy-authorized Mongoose campaign against Castro."
+  },
+  {
+   "from": "pgnorthwoods",
+   "to": "jlbayofpigs",
+   "type": "t",
+   "why": "The Joint Chiefs proposed Northwoods a year after the failed Bay of Pigs invasion, seeking a pretext for direct U.S. intervention."
+  },
+  {
+   "from": "pgmockingbird",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Mockingbird wiretap was among the CIA abuses listed in the Family Jewels that the Church Committee later examined."
+  },
+  {
+   "from": "pgciajourn",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The finding on CIA ties to journalists is part of the Church Committee's 1976 final report."
+  },
+  {
+   "from": "pgshamrock",
+   "to": "wfisa",
+   "type": "s",
+   "why": "Church Committee disclosures of SHAMROCK and other NSA programs led Congress to pass FISA in 1978."
+  },
+  {
+   "from": "pgshamrock",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee exposed SHAMROCK in 1975."
+  },
+  {
+   "from": "pgshamrock",
+   "to": "pgminaret",
+   "type": "s",
+   "why": "MINARET was SHAMROCK's sister program; intercepted traffic fed the NSA watch lists."
+  },
+  {
+   "from": "pgminaret",
+   "to": "wfisa",
+   "type": "s",
+   "why": "Watch-listing of Americans without warrants was a central abuse FISA was written to prevent."
+  },
+  {
+   "from": "pgminaret",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "The FBI supplied many MINARET watch-list names from the same targets as COINTELPRO."
+  },
+  {
+   "from": "pgchaos",
+   "to": "pgfamilyjewels",
+   "type": "s",
+   "why": "Operation CHAOS was among the activities listed in the 1973 Family Jewels compilation."
+  },
+  {
+   "from": "pgfamilyjewels",
+   "to": "pgrockcomm",
+   "type": "s",
+   "why": "Hersh's 1974 reporting on the abuses listed in the Family Jewels led Ford to create the Rockefeller Commission."
+  },
+  {
+   "from": "pgrockcomm",
+   "to": "wmkultra",
+   "type": "s",
+   "why": "The Rockefeller report disclosed CIA drug testing, prompting the 1977 MKUltra hearings."
+  },
+  {
+   "from": "pgrockcomm",
+   "to": "wchurch",
+   "type": "t",
+   "why": "The commission and the Church Committee investigated the same CIA abuses in 1975; the Senate took up the assassination material the commission set aside."
+  },
+  {
+   "from": "pgfamilyjewels",
+   "to": "wassassplots",
+   "type": "s",
+   "why": "The Family Jewels listed CIA assassination plotting that the Church Committee then documented."
+  },
+  {
+   "from": "pghtlingual",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee held hearings on the CIA mail-opening program in 1975."
+  },
+  {
+   "from": "pghuston",
+   "to": "pghtlingual",
+   "type": "t",
+   "why": "The Huston Plan proposed starting mail opening that the CIA's HTLINGUAL program was already doing in secret."
+  },
+  {
+   "from": "pghuston",
+   "to": "wbreakin",
+   "type": "t",
+   "why": "After the Huston Plan was revoked, the Nixon White House formed its own 'Plumbers' unit, whose members later carried out the Watergate burglary."
+  },
+  {
+   "from": "pghuston",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee held hearings on the Huston Plan in September 1975."
+  },
+  {
+   "from": "pgmkdestroy",
+   "to": "wmkultra",
+   "type": "s",
+   "why": "Helms's 1973 order destroyed most MKUltra records, limiting what the 1977 inquiry could reconstruct."
+  },
+  {
+   "from": "pgtuskapology",
+   "to": "wtuskegee",
+   "type": "s",
+   "why": "Clinton's 1997 apology addressed the study exposed and ended in 1972."
+  },
+  {
+   "from": "pgguatemala",
+   "to": "wtuskegee",
+   "type": "t",
+   "why": "PHS researcher John Cutler worked on both the Guatemala experiments and the Tuskegee study."
+  },
+  {
+   "from": "pgseaspray",
+   "to": "wmkultra",
+   "type": "t",
+   "why": "Both programs were disclosed in 1977 Senate health subcommittee hearings on government testing on unwitting citizens."
+  },
+  {
+   "from": "pgbizplot",
+   "to": "khuac",
+   "type": "s",
+   "why": "The McCormack–Dickstein committee that heard Butler was a forerunner of the House Un-American Activities Committee."
+  },
+  {
+   "from": "pgtonkinnsa",
+   "to": "wtonkin",
+   "type": "s",
+   "why": "The intelligence on the August 4 attack that NSA later found never occurred was the basis for the Gulf of Tonkin Resolution."
+  },
+  {
+   "from": "pgtonkinnsa",
+   "to": "wtonkinrepeal",
+   "type": "t",
+   "why": "Doubts about the August 4 incident fed the Senate's 1970 repeal; NSA's own confirmation came decades later."
+  },
+  {
+   "from": "pgcontracoke",
+   "to": "piracontra",
+   "type": "t",
+   "why": "The Contra supply network examined by the Kerry subcommittee overlapped with the Iran-Contra operation."
+  },
+  {
+   "from": "pgcontracoke",
+   "to": "coisraeliran",
+   "type": "t",
+   "why": "Both involve covert support for the Contras during the Reagan administration."
+  },
+  {
+   "from": "pgbulk215",
+   "to": "pnsawiretap",
+   "type": "s",
+   "why": "Bulk phone-records collection began as part of the post-9/11 warrantless surveillance program before moving under FISA court orders."
+  },
+  {
+   "from": "pgbulk215",
+   "to": "wfisa",
+   "type": "s",
+   "why": "Courts ruled the program exceeded the authority Congress granted under FISA's business-records provision."
+  }
+ ]
+}

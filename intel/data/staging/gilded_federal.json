@@ -1,0 +1,876 @@
+{
+ "items": [
+  {
+   "id": "gfsanborn",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Sanborn contracts: Treasury lets a Massachusetts politician keep half of taxes he collects; Secretary Richardson resigns",
+   "grade": "g4",
+   "date": "1872–1874",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "In 1872 Acting Treasury Secretary William A. Richardson approved a moiety contract letting John D. Sanborn, a Massachusetts Republican associate of Rep. Benjamin Butler, collect delinquent taxes from distillers and other firms and keep 50 percent. Sanborn collected about $427,000, much of it taxes the Internal Revenue Bureau would have collected anyway. Sanborn was indicted for revenue fraud in 1874 and acquitted because he had acted under contract. A House Ways and Means investigation condemned the arrangement; Richardson was not shown to have profited but resigned in 1874.",
+   "response": "Richardson said the contracts were authorized by an 1872 law; Grant accepted his resignation and appointed him to the Court of Claims.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanborn_incident"
+    },
+    {
+     "name": "U.S. Treasury (archived)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20080916070654/http://ustreas.gov/education/history/secretaries/warichardson.shtml"
+    }
+   ]
+  },
+  {
+   "id": "gfmoiety",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Anti-Moiety Act of 1874 ends bounty contracts for tax and customs collectors",
+   "grade": "ac",
+   "date": "1874",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "After the Sanborn contracts, Congress abolished the moiety system that paid informers and collectors a share of the taxes and customs penalties they recovered. Grant signed the law on June 22, 1874. Collection officials were moved to fixed salaries.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anti-Moiety_Acts"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanborn_incident"
+    }
+   ]
+  },
+  {
+   "id": "gfsalarygrab",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Salary Grab Act: lame-duck Congress gives itself a retroactive 50 percent raise",
+   "grade": "g4",
+   "date": "1873",
+   "year": 1873,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "On March 3, 1873, the last day of the 42nd Congress, Congress raised members' pay from $5,000 to $7,500 and made the raise retroactive to the start of that Congress, a $5,000 'back pay' bonus for outgoing members, including those defeated in 1872. The bill also doubled the president's salary to $50,000 and raised Supreme Court pay. It passed as a rider in the same session that censured members over Crédit Mobilier. The law was lawful, but the retroactive bonus caused a national backlash; several members returned the money.",
+   "response": "Supporters said congressional pay had not risen since 1866 and lagged inflation. Ohio's legislature ratified the pending congressional-pay amendment (later the 27th Amendment) in protest.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Salary_Grab_Act"
+    },
+    {
+     "name": "Statutes at Large, vol. 17 (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-17/pdf/STATUTE-17-Pg61.pdf"
+    },
+    {
+     "name": "Northwestern IPR working paper",
+     "url": "https://www.ipr.northwestern.edu/documents/working-papers/2005/IPR-WP-05-07.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gfsalaryrepeal",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Congress repeals the Salary Grab in January 1874",
+   "grade": "ac",
+   "date": "1874",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "At the start of the 43rd Congress, after many members were attacked over the back pay, Congress repealed the 1873 increase for members on January 20, 1874. The raises for the president and Supreme Court justices were kept. Economists studying the episode describe it as an early case of voters punishing members for self-dealing.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Salary_Grab_Act"
+    },
+    {
+     "name": "NBER working paper",
+     "url": "https://nber.org/system/files/working_papers/w11908/w11908.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gfsafeburglary",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Safe Burglary Conspiracy: Secret Service chief and D.C. officials tried for framing a reform witness",
+   "grade": "g3",
+   "date": "1874–1876",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "In 1874 taxpayer Columbus Alexander was pressing corruption charges against District of Columbia territorial officials, including the Board of Public Works run by Alexander 'Boss' Shepherd. Men working with Secret Service chief Hiram C. Whitley staged a burglary of the U.S. attorney's safe to plant evidence implicating Alexander. Whitley, assistant D.C. district attorney Richard Harrington and lawyer Arthur B. Williams were tried for conspiracy in November 1874; the jury did not convict. Grant's secretary Orville Babcock was indicted in the case in 1876 and acquitted.",
+   "response": "The defendants denied the charges; Babcock was acquitted and Grant kept him in a federal post.",
+   "sources": [
+    {
+     "name": "Berkeley Law catalog (trial argument, 1874)",
+     "url": "https://lawcat.berkeley.edu/record/414888"
+    },
+    {
+     "name": "East Carolina University Library catalog",
+     "url": "https://lib.ecu.edu/catalog-preview/catalog/1287645"
+    }
+   ]
+  },
+  {
+   "id": "gfalaska",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Alaska purchase: Russian minister's money reaches lobbyists as House delays payment",
+   "grade": "g4",
+   "date": "1867–1869",
+   "year": 1868,
+   "president": "Andrew Johnson",
+   "party": "Republican",
+   "finding": "The House delayed the $7.2 million Alaska appropriation for over a year, then passed it on July 14, 1868. A House inquiry in 1868–69 found that Russian minister Eduard de Stoeckl had retained former Treasury Secretary Robert J. Walker and paid lobbyists and journalists from the purchase money. Johnson's private notes record Secretary of State Seward saying money went to Walker, an editor and members including Thaddeus Stevens and Nathaniel Banks; that claim was never proven and the inquiry charged no member.",
+   "response": "Seward denied bribery; historian Stephen Haycox concludes he did no more than wine and dine colleagues.",
+   "sources": [
+    {
+     "name": "Alaska Historical Society",
+     "url": "https://alaskahistoricalsociety.org/william-h-seward-political-fixer/"
+    },
+    {
+     "name": "Library of Congress",
+     "url": "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/alaska/the-alaska-purchase/"
+    },
+    {
+     "name": "National Archives, Prologue",
+     "url": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check"
+    }
+   ]
+  },
+  {
+   "id": "gfdelano",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Interior Secretary Columbus Delano resigns amid Indian Office fraud and his son's surveying partnerships",
+   "grade": "g4",
+   "date": "1870–1875",
+   "year": 1875,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Under Delano the Interior Department's Indian Office was riddled with contractor and agent fraud. A House committee found that Surveyor General Silas Reed handed surveying contracts at the legal maximum to partnerships that included Delano's son John and the president's brother Orvil Grant, who did no work. Delano resigned under pressure in 1875 and was never charged.",
+   "response": "Delano called the arrangement open and consistent with his duty and blamed the department's size and scattered offices.",
+   "sources": [
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/711"
+    },
+    {
+     "name": "National Park Service history",
+     "url": "https://www.nps.gov/parkhistory/online_books/utley-mackintosh/interior5.htm"
+    }
+   ]
+  },
+  {
+   "id": "gfindianring",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "'Indian Ring': agents and suppliers skim treaty rations and annuities",
+   "grade": "dt",
+   "date": "1865–1876",
+   "year": 1872,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Contractors and Indian agents in the West shortweighted beef, flour and blankets owed under treaties and resold goods, a network critics called the Indian Ring. The Interior Department's own historians say corruption in the Indian Service reached new heights in the early 1870s. Few prosecutions followed; the trading-post kickbacks were exposed with Secretary Belknap's 1876 impeachment.",
+   "response": "The administration answered with the Peace Policy, church-nominated agents and a Board of Indian Commissioners to audit purchases.",
+   "sources": [
+    {
+     "name": "National Park Service history",
+     "url": "https://www.nps.gov/parkhistory/online_books/utley-mackintosh/interior5.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://www.wikipedia.org/wiki/Reforms_of_the_Ulysses_S._Grant_administration"
+    }
+   ]
+  },
+  {
+   "id": "gfpeacepolicy",
+   "area": "civilwar",
+   "level": "president",
+   "title": "Grant's Peace Policy and civilian Board of Indian Commissioners",
+   "grade": "ac",
+   "date": "1869",
+   "year": 1869,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "In 1869 Grant created an unpaid Board of Indian Commissioners to inspect agencies and audit purchases, and turned many agency appointments over to religious denominations to cut patronage fraud. Ely Parker, a Seneca, became the first Native commissioner of Indian Affairs. The reforms reduced but did not end fraud, and church-run agencies also pursued forced assimilation.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://www.wikipedia.org/wiki/Reforms_of_the_Ulysses_S._Grant_administration"
+    },
+    {
+     "name": "National Park Service history",
+     "url": "https://www.nps.gov/parkhistory/online_books/utley-mackintosh/interior5.htm"
+    }
+   ]
+  },
+  {
+   "id": "gffreedmansbank",
+   "area": "civilwar",
+   "level": "business",
+   "title": "Freedman's Savings Bank collapses, wiping out Black depositors",
+   "grade": "dt",
+   "date": "1874–1876",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "None",
+   "finding": "Congress chartered the Freedman's Savings and Trust Company in 1865 for formerly enslaved people. After an 1870 charter change, trustees made speculative and insider loans, including to firms tied to Jay Cooke's circle and the D.C. Board of Public Works. The bank closed in June 1874 with about 61,000 depositors; many recovered only part of their savings years later. An 1876 House select committee report called the management fraudulent; no officer was convicted.",
+   "response": "Frederick Douglass, made president weeks before the failure, said he had been deceived about its condition.",
+   "sources": [
+    {
+     "name": "FRASER, 1876 House committee report",
+     "url": "https://fraser.stlouisfed.org/files/docs/historical/congressional/1876hr_CommitteeReport_FreedmansBank.pdf"
+    },
+    {
+     "name": "Duke University Libraries",
+     "url": "https://archives.lib.duke.edu/catalog/freedmansreports"
+    }
+   ]
+  },
+  {
+   "id": "gfreturningboards",
+   "area": "civilwar",
+   "level": "state",
+   "title": "Republican returning boards throw out Democratic votes to give Hayes Louisiana, Florida and South Carolina",
+   "grade": "g4",
+   "date": "1876–1877",
+   "year": 1876,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Republican-controlled returning boards in the three disputed states rejected returns from parishes and counties citing intimidation of Black voters, turning Tilden pluralities into Hayes majorities. A Democratic House committee in 1877 called the Louisiana board's action arbitrary and illegal; the Electoral Commission voted 8–7 not to look behind the certified returns. Violence against Republican voters was also widespread and documented.",
+   "response": "Republicans said the boards lawfully excluded districts where Democrats had suppressed Black votes by terror.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://www.wikipedia.org/wiki/Electoral_Commission_(US)"
+    },
+    {
+     "name": "Florida Historical Quarterly",
+     "url": "https://stars.library.ucf.edu/fhq/vol61/iss3/5"
+    }
+   ],
+   "state": "LA"
+  },
+  {
+   "id": "gfpotter",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Potter Committee: cipher telegrams show Tilden aides offered to buy 1876 returning boards",
+   "grade": "g4",
+   "date": "1878–1879",
+   "year": 1878,
+   "president": "Rutherford B. Hayes",
+   "party": "Democratic",
+   "finding": "In 1878 the New York Tribune decoded telegrams between Tilden's nephew William T. Pelton, Manton Marble and others showing offers to pay South Carolina and Florida canvassers for electoral votes. Pelton and operative Smith Weed admitted their roles before the House's Potter Committee. No money changed hands and no one was charged. The committee's Democratic majority cleared Tilden and said he should have won; the Republican minority said Hayes was vindicated.",
+   "response": "Tilden testified voluntarily that he knew nothing of the offers.",
+   "sources": [
+    {
+     "name": "Florida Historical Quarterly",
+     "url": "https://stars.library.ucf.edu/fhq/vol61/iss3/5"
+    },
+    {
+     "name": "Hayes Presidential Center",
+     "url": "https://www.rbhayes.org/collection-items/gilded-age-collections/parris-edward-louden/"
+    }
+   ]
+  },
+  {
+   "id": "gfjaycomm",
+   "area": "gilded",
+   "level": "president",
+   "title": "Hayes's Jay Commission and removal of Collector Chester Arthur from the New York Custom House",
+   "grade": "ac",
+   "date": "1877–1878",
+   "year": 1878,
+   "president": "Rutherford B. Hayes",
+   "party": "Republican",
+   "finding": "Hayes appointed the Jay Commission, which found the New York Custom House overstaffed and run as a patronage machine for Sen. Roscoe Conkling. Hayes's 1877 orders barred federal officers from managing party organizations and from paying forced political assessments. When the Senate blocked replacements, Hayes suspended Collector Chester A. Arthur and naval officer Alonzo Cornell in July 1878.",
+   "response": "Conkling called reformers 'snivel service' men and the Senate initially refused Hayes's nominees.",
+   "sources": [
+    {
+     "name": "Miller Center",
+     "url": "https://millercenter.org/node/65716"
+    },
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/000/the-remarkable-roscoe-part-ii.htm"
+    }
+   ]
+  },
+  {
+   "id": "gfpostal1903",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Post Office scandal: Machen and other officials convicted of contract kickbacks",
+   "grade": "g1",
+   "date": "1903–1904",
+   "year": 1904,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Fourth Assistant Postmaster General Joseph Bristow's 1903 investigation found bribery, contract kickbacks and theft in the Post Office Department. August W. Machen, head of free rural delivery, was removed, indicted many times and convicted in 1904 with associates over a mail-box fastener contract. George W. Beavers, superintendent of salaries and allowances, resigned and was later convicted. Dozens of officials were dismissed.",
+   "response": "Roosevelt wrote that 'the toleration of the wrong, not the exposure of the wrong, is the real offense' and backed the prosecutions.",
+   "sources": [
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/digital-library/o308257/"
+    },
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/subject/machen-august-w-august-william-1861-1919/"
+    }
+   ]
+  },
+  {
+   "id": "gfembalmed",
+   "area": "gilded",
+   "level": "executive",
+   "title": "'Embalmed beef': Commissary General Eagan court-martialed after Army beef scandal",
+   "grade": "g2",
+   "date": "1898–1899",
+   "year": 1899,
+   "president": "William McKinley",
+   "party": "Republican",
+   "finding": "Gen. Nelson Miles charged that Army refrigerated and canned beef supplied in the Spanish–American War was chemically treated and made troops sick. The Dodge Commission and a later Army court found most of the beef sound but faulted Commissary General Charles P. Eagan for buying untested canned beef. Eagan, who publicly called Miles a liar, was convicted by court-martial of conduct unbecoming an officer; McKinley commuted dismissal to a six-year suspension.",
+   "response": "The packers and War Secretary Russell Alger denied the meat was adulterated; Alger resigned in 1899 amid criticism of war management.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/United_States_Army_beef_scandal"
+    },
+    {
+     "name": "American Heritage",
+     "url": "https://www.americanheritage.com/mckinley-and-mismanagement-spanish-american-war"
+    }
+   ]
+  },
+  {
+   "id": "gfsugar",
+   "area": "gilded",
+   "level": "business",
+   "title": "Sugar Trust weighing frauds: American Sugar Refining employees convicted of cheating customs",
+   "grade": "g1",
+   "date": "1907–1910",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "None",
+   "finding": "Investigators found American Sugar Refining Company scales at its Brooklyn docks rigged to under-weigh imported sugar for years. In 1909 the New York collector ordered the company to repay about $1.24 million in evaded duties, with a further $2.25 million claimed. Employees of the company were convicted of conspiracy to defraud the government; Taft released one checker who agreed to confess the scheme.",
+   "response": "The company paid the duties and said low-level employees were responsible.",
+   "sources": [
+    {
+     "name": "Dominion (Papers Past), 1909",
+     "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19090621.2.46"
+    },
+    {
+     "name": "NZ Herald (Papers Past), 1909",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19091122.2.59"
+    }
+   ]
+  },
+  {
+   "id": "gfballinger",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Ballinger–Pinchot affair: Interior Secretary accused of favoring Alaska coal claims; committee clears him on party lines",
+   "grade": "g4",
+   "date": "1909–1911",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "Republican",
+   "finding": "Land office investigator Louis Glavis charged that Interior Secretary Richard Ballinger had helped the Cunningham coal claims in Alaska, linked to Morgan–Guggenheim interests, and obstructed his inquiry. Taft cleared Ballinger and fired Glavis for insubordination in 1909. A joint congressional committee held hearings in 1910, where lawyer Louis Brandeis showed a key exoneration memo had been backdated, and its Republican majority cleared Ballinger. Ballinger resigned in 1911; the claims were later canceled.",
+   "response": "Ballinger said he had followed the law and was the victim of a smear; the committee majority agreed.",
+   "sources": [
+    {
+     "name": "University of Louisville, Brandeis Collection",
+     "url": "https://louisville.edu/law/library/special-collections/the-louis-d.-brandeis-collection/synopsis-of-the-ballinger-pinchot-affair"
+    },
+    {
+     "name": "National Park Service history",
+     "url": "https://www.nps.gov/parkhistory/online_books/utley-mackintosh/interior6.htm"
+    }
+   ]
+  },
+  {
+   "id": "gfpinchotfired",
+   "area": "gilded",
+   "level": "president",
+   "title": "Taft fires Forester Gifford Pinchot and admits ordering a backdated memo",
+   "grade": "g4",
+   "date": "1910",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "Republican",
+   "finding": "After Gifford Pinchot publicly backed Glavis in a letter read in the Senate, Taft fired him as chief of the Forest Service on January 7, 1910. In the hearings it emerged that Attorney General Wickersham's summary clearing Ballinger had been written after Taft's decision and dated earlier; Taft then took responsibility for ordering it. The affair split Taft from Theodore Roosevelt and the progressives.",
+   "response": "Taft said Pinchot's public letter was insubordination he could not tolerate.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pinchot%E2%80%93Ballinger_controversy"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/November-13/ballinger-pinchot-scandal-erupts"
+    }
+   ]
+  },
+  {
+   "id": "gflobby1913",
+   "area": "gilded",
+   "level": "business",
+   "title": "Wilson denounces an 'insidious' tariff lobby; probes expose NAM lobbyist Martin Mulhall",
+   "grade": "g4",
+   "date": "1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "None",
+   "finding": "On May 26, 1913 Wilson charged that an insidious lobby was working against tariff reduction. The Senate made members disclose their business interests under oath, the first such disclosure. Martin Mulhall, a former lobbyist for the National Association of Manufacturers, then said the NAM had paid members, staff and a House page for information and help. House and Senate committees confirmed much of the lobbying but found few direct payoffs to members; a House report rebuked Rep. James McDermott.",
+   "response": "NAM leaders called Mulhall unreliable and said they had dismissed him; a later scholarly study found the NAM suppressed evidence.",
+   "sources": [
+    {
+     "name": "American Presidency Project",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-the-tariff-lobby"
+    },
+    {
+     "name": "Senate Historical Office",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Senators_Disclose_Finances.htm"
+    },
+    {
+     "name": "Business History Review",
+     "url": "https://www.cambridge.org/core/journals/business-history-review/article/nam-and-the-congressional-investigations-of-1913-a-case-study-in-the-suppression-of-evidence/9344CA9EB7B97F9D9715ACC237F2A4AA"
+    }
+   ]
+  },
+  {
+   "id": "gfaircraft",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Hughes aircraft investigation finds wartime waste and officers' conflicts of interest",
+   "grade": "g4",
+   "date": "1918",
+   "year": 1918,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "After the World War I aircraft program spent hundreds of millions of dollars and delivered few combat planes, Wilson had Charles Evans Hughes investigate. Hughes's October 1918 report found serious early mismanagement and wasted millions but no theft. He found that officers including Col. Edward Deeds had acted for firms in which they had interests and recommended prosecution of some and court-martial of Deeds.",
+   "response": "The War Department disputed the findings on Deeds, and an Army review declined to court-martial him.",
+   "sources": [
+    {
+     "name": "UNT Monthly Catalog",
+     "url": "https://mocat.library.unt.edu/catalog/296-ch198"
+    },
+    {
+     "name": "Press (Papers Past), 1918",
+     "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19181102.2.58"
+    }
+   ]
+  },
+  {
+   "id": "gfmixterpardon",
+   "area": "gilded",
+   "level": "president",
+   "title": "Wilson pardons two officers the Hughes report found broke the conflict-of-interest law",
+   "grade": "g4",
+   "date": "1918",
+   "year": 1918,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "On December 3, 1918, before any trial, Wilson pardoned Lt. Cols. George W. Mixter and Jesse G. Vincent, aircraft officials Hughes found technically guilty under section 41 of the Criminal Code for dealing with companies in which they had interests.",
+   "response": "Wilson said he believed the officers were innocent of any wrongful intent.",
+   "sources": [
+    {
+     "name": "President Wilson House",
+     "url": "https://presidentwilson.org/items/show/34301"
+    }
+   ]
+  },
+  {
+   "id": "gfpost",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Assistant Labor Secretary Louis Post cancels most Palmer Raid deportation warrants",
+   "grade": "ac",
+   "date": "1920",
+   "year": 1920,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "As acting labor secretary in 1920, Louis F. Post reviewed deportation cases from the Palmer Raids and canceled warrants where the evidence was thin or arrests were illegal, freeing many detainees. Rep. Homer Hoch sought his impeachment; Post defended his rulings before the House Rules Committee in May 1920, and the committee took no action.",
+   "response": "Attorney General Palmer accused Post of coddling revolutionaries.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Louis_F._Post"
+    },
+    {
+     "name": "Saturday Evening Post",
+     "url": "https://www.saturdayeveningpost.com/2025/05/100-years-ago-the-man-who-singlehandedly-stopped-thousands-of-illegal-deportations/"
+    }
+   ]
+  },
+  {
+   "id": "gfprohibition",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Prohibition Bureau corruption: hundreds of agents fired, many prosecuted",
+   "grade": "dt",
+   "date": "1920–1933",
+   "year": 1927,
+   "president": "Calvin Coolidge",
+   "party": "Republican",
+   "finding": "Prohibition agents were exempt from civil service and largely patronage hires. Between 1920 and 1930 the Prohibition Unit and its successor appointed nearly 18,000 agents for field posts that never exceeded about 2,300, reflecting high turnover. Hundreds were dismissed for bribery, extortion and collusion with bootleggers, and many were prosecuted.",
+   "response": "Treasury officials blamed political hiring and low pay and backed civil-service coverage in 1927.",
+   "sources": [
+    {
+     "name": "Mob Museum",
+     "url": "https://prohibition.themobmuseum.org/the-history/enforcing-the-prohibition-laws/"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/law/educational-magazines/police-seize-illegal-brewery-detroit"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bureau_of_Prohibition"
+    }
+   ]
+  },
+  {
+   "id": "gfprohibreorg",
+   "area": "gilded",
+   "level": "congress",
+   "title": "1927 law makes the Bureau of Prohibition a separate agency under civil service",
+   "grade": "ac",
+   "date": "1927",
+   "year": 1927,
+   "president": "Calvin Coolidge",
+   "party": "Both",
+   "finding": "Congress made the Bureau of Prohibition a separate Treasury bureau in 1927 and required agents to pass civil service exams; many incumbents failed. Corruption persisted, and enforcement moved to the Justice Department in 1930.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "ATF history",
+     "url": "https://www.atf.gov/our-history/historical-articles/bureau-prohibition-us-department-treasury-1927-1930"
+    },
+    {
+     "name": "Cato Institute",
+     "url": "https://cato.org/policy-analysis/alcohol-prohibition-was-failure"
+    }
+   ]
+  },
+  {
+   "id": "gfsiu",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Treasury's Special Intelligence Unit created to police tax-bureau corruption",
+   "grade": "ac",
+   "date": "1919",
+   "year": 1919,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "In 1919 the Bureau of Internal Revenue created a Special Intelligence Unit under Elmer Irey to investigate tax fraud and corruption inside the bureau and its Prohibition Unit. Its early cases removed corrupt revenue and dry agents; it later built the 1931 tax case that convicted Al Capone.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Mob Museum",
+     "url": "https://prohibition.themobmuseum.org/the-history/enforcing-the-prohibition-laws/prohibition-mob-bosses-tripped-tax-laws/"
+    }
+   ]
+  },
+  {
+   "id": "gfwickersham",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Wickersham Commission documents police 'third degree' torture",
+   "grade": "dt",
+   "date": "1931",
+   "year": 1931,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "Hoover's National Commission on Law Observance and Enforcement issued Report No. 11, Lawlessness in Law Enforcement, in 1931. Studying 15 cities, it found that the 'third degree', beatings and prolonged questioning to force confessions, was widely practiced by police, along with illegal detention. The commission also reported Prohibition enforcement was failing.",
+   "response": "Some police chiefs called the third degree a myth; the report spurred reforms in several cities.",
+   "sources": [
+    {
+     "name": "Office of Justice Programs",
+     "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/us-national-commission-law-observance-and-enforcement-report-no-11"
+    },
+    {
+     "name": "National Archives",
+     "url": "https://text-message.blogs.archives.gov/2021/05/04/the-national-commission-on-law-observance-and-enforcements-report-on-lawlessness-in-law-enforcement"
+    }
+   ]
+  },
+  {
+   "id": "gfmellon",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Rep. Patman seeks impeachment of Treasury Secretary Mellon over conflicts; Hoover moves him to London",
+   "grade": "g5",
+   "date": "1932",
+   "year": 1932,
+   "president": "Herbert Hoover",
+   "party": "Republican",
+   "finding": "On January 6, 1932 Rep. Wright Patman (D-TX) introduced articles charging that Treasury Secretary Andrew Mellon kept interests in businesses, including Gulf Oil and Alcoa, that benefited from Treasury actions and tax refunds, in violation of a 1789 law. The House Judiciary Committee held hearings; the matter ended when Hoover named Mellon ambassador to Britain in February. No finding was made.",
+   "response": "Mellon's counsel said he had divested his formal holdings and that refunds were set by law and staff.",
+   "sources": [
+    {
+     "name": "Deschler's Precedents (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V3/html/GPO-HPREC-DESCHLERS-V3-5-5-1.htm"
+    },
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,742975,00.html"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "gfsanborn",
+   "to": "gfmoiety",
+   "type": "s",
+   "why": "The Sanborn exposure led Congress to abolish moiety contracts in 1874."
+  },
+  {
+   "from": "gfsanborn",
+   "to": "gwhiskey",
+   "type": "t",
+   "why": "Both were Treasury excise-tax scandals of 1874–75; Richardson's successor Bristow broke the Whiskey Ring."
+  },
+  {
+   "from": "gfsalarygrab",
+   "to": "gfsalaryrepeal",
+   "type": "s",
+   "why": "Voter backlash against the retroactive raise forced repeal ten months later."
+  },
+  {
+   "from": "gfsalarygrab",
+   "to": "gcreditmob",
+   "type": "t",
+   "why": "The raise passed in the same 1873 lame-duck session that handled Crédit Mobilier."
+  },
+  {
+   "from": "gfsafeburglary",
+   "to": "gbabcock",
+   "type": "t",
+   "why": "Babcock was indicted in the safe-burglary case as well as the Whiskey Ring."
+  },
+  {
+   "from": "gfsafeburglary",
+   "to": "gwhiskey",
+   "type": "t",
+   "why": "Both cases put Grant's secretary Babcock on trial in 1876."
+  },
+  {
+   "from": "gfalaska",
+   "to": "gajimpeach",
+   "type": "t",
+   "why": "The House delayed the Alaska money during the 1868 impeachment fight."
+  },
+  {
+   "from": "gfdelano",
+   "to": "gfindianring",
+   "type": "t",
+   "why": "Indian Service fraud peaked under Delano's Interior Department."
+  },
+  {
+   "from": "gfindianring",
+   "to": "gbelknap",
+   "type": "s",
+   "why": "Trading-post kickbacks in the Indian country led to Belknap's 1876 impeachment."
+  },
+  {
+   "from": "gfpeacepolicy",
+   "to": "gfindianring",
+   "type": "s",
+   "why": "Grant created the Board of Indian Commissioners to curb agency fraud."
+  },
+  {
+   "from": "gfdelano",
+   "to": "gteapot",
+   "type": "t",
+   "why": "Interior Department resource favoritism recurred under Secretary Fall."
+  },
+  {
+   "from": "gfdelano",
+   "to": "tczinkeig",
+   "type": "t",
+   "why": "Interior secretaries faced ethics findings across eras, from Delano to Zinke."
+  },
+  {
+   "from": "gffreedmansbank",
+   "to": "gfsafeburglary",
+   "type": "t",
+   "why": "Both involved the D.C. Board of Public Works circle of the early 1870s."
+  },
+  {
+   "from": "gfreturningboards",
+   "to": "gcomp1877",
+   "type": "s",
+   "why": "The boards' disputed certifications created the dispute settled by the Electoral Commission."
+  },
+  {
+   "from": "gfpotter",
+   "to": "gcomp1877",
+   "type": "s",
+   "why": "The committee reinvestigated the 1876 count that the Compromise settled."
+  },
+  {
+   "from": "gfpotter",
+   "to": "gfreturningboards",
+   "type": "s",
+   "why": "The telegrams showed Democrats seeking to buy the same returning boards."
+  },
+  {
+   "from": "gfreturningboards",
+   "to": "geca1887",
+   "type": "s",
+   "why": "Competing electoral certificates from 1876 led to the Electoral Count Act."
+  },
+  {
+   "from": "gfjaycomm",
+   "to": "gpendleton",
+   "type": "s",
+   "why": "Hayes's custom-house fight laid groundwork for the 1883 merit system."
+  },
+  {
+   "from": "gfjaycomm",
+   "to": "ggarfield",
+   "type": "t",
+   "why": "Arthur, removed by Hayes, became vice president and then president after Garfield's murder."
+  },
+  {
+   "from": "gfpostal1903",
+   "to": "gstarroute",
+   "type": "t",
+   "why": "Both were Post Office contract frauds two decades apart."
+  },
+  {
+   "from": "gfembalmed",
+   "to": "gpurefood",
+   "type": "a",
+   "why": "The 1898 beef outcry fed the public demand behind the 1906 meat and food laws."
+  },
+  {
+   "from": "gfsugar",
+   "to": "tariffs",
+   "type": "t",
+   "why": "Customs evasion cases show how tariff collection depends on enforcement, an issue in today's tariff fights."
+  },
+  {
+   "from": "gfballinger",
+   "to": "gfpinchotfired",
+   "type": "s",
+   "why": "Pinchot's defense of Glavis led to his firing."
+  },
+  {
+   "from": "gfballinger",
+   "to": "gteapot",
+   "type": "t",
+   "why": "Both concerned Interior control of resource lands granted to favored interests."
+  },
+  {
+   "from": "gfballinger",
+   "to": "gantiquities",
+   "type": "t",
+   "why": "The fight pitted Roosevelt-era conservation policy against Taft's Interior Department."
+  },
+  {
+   "from": "gfpinchotfired",
+   "to": "igs",
+   "type": "t",
+   "why": "Officials who exposed internal wrongdoing were fired then, as inspectors general were in 2025."
+  },
+  {
+   "from": "gflobby1913",
+   "to": "hamcdermott",
+   "type": "s",
+   "why": "The Mulhall testimony produced the rebuke recommendation against McDermott."
+  },
+  {
+   "from": "gflobby1913",
+   "to": "clda",
+   "type": "a",
+   "why": "Lobbying probes from 1913 onward built the case for federal lobbying disclosure."
+  },
+  {
+   "from": "gflobby1913",
+   "to": "flobby24",
+   "type": "t",
+   "why": "Tariff lobbying then compares with record lobbying spending today."
+  },
+  {
+   "from": "gfaircraft",
+   "to": "gfmixterpardon",
+   "type": "s",
+   "why": "Wilson pardoned officers the Hughes report found had broken the law."
+  },
+  {
+   "from": "gfmixterpardon",
+   "to": "ppreemptive",
+   "type": "t",
+   "why": "Both are pardons granted before any charge or trial."
+  },
+  {
+   "from": "gfpost",
+   "to": "gpalmer",
+   "type": "s",
+   "why": "Post's reviews undid many arrests made in the Palmer Raids."
+  },
+  {
+   "from": "gfpost",
+   "to": "aea",
+   "type": "t",
+   "why": "Executive deportation power and its review were tested in 1920 and again in 2026."
+  },
+  {
+   "from": "gfprohibition",
+   "to": "gfprohibreorg",
+   "type": "s",
+   "why": "Agent corruption led Congress to put the bureau under civil service in 1927."
+  },
+  {
+   "from": "gfprohibition",
+   "to": "halangley",
+   "type": "t",
+   "why": "A congressman was also convicted of conspiring to violate Prohibition."
+  },
+  {
+   "from": "gfprohibreorg",
+   "to": "gpendleton",
+   "type": "s",
+   "why": "The 1927 law extended the Pendleton merit system to dry agents."
+  },
+  {
+   "from": "gfsiu",
+   "to": "gfprohibition",
+   "type": "s",
+   "why": "The Special Intelligence Unit investigated corrupt revenue and dry agents."
+  },
+  {
+   "from": "gfprohibition",
+   "to": "gfwickersham",
+   "type": "s",
+   "why": "Hoover's commission studied failing Prohibition enforcement and police lawlessness."
+  },
+  {
+   "from": "gfmellon",
+   "to": "ksmoot",
+   "type": "t",
+   "why": "Mellon ran Treasury during the tariff and tax fights of 1929–32."
+  },
+  {
+   "from": "gfmellon",
+   "to": "ptrumpforeign",
+   "type": "t",
+   "why": "Both raise a senior official's business holdings benefiting from government action."
+  }
+ ]
+}

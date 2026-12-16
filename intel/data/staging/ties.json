@@ -108,6 +108,360 @@
    "to": "ccasada",
    "type": "t",
    "why": "Trump pardoned two Tennessee Republican legislators convicted in separate campaign-money schemes in 2025, Kelsey in March and Casada in November."
+  },
+  {
+   "from": "gmcdpardon",
+   "to": "czpardon",
+   "type": "t",
+   "why": "Grant pardoned a Whiskey Ring convict months into his sentence; Trump pardoned Binance's Zhao after his guilty plea, after Binance-linked activity boosted the family's World Liberty."
+  },
+  {
+   "from": "hwhiskeypardon",
+   "to": "yfaln",
+   "type": "t",
+   "why": "Both are clemency for people convicted in politically motivated revolts against federal authority, granted on condition (loyalty pledge in 1795, renouncing violence in 1999)."
+  },
+  {
+   "from": "pircpardons",
+   "to": "plibby",
+   "type": "t",
+   "why": "Two Republican presidents relieved senior national-security aides convicted or charged with lying to investigators: Weinberger (pardoned pre-trial) and Libby (commuted, later pardoned)."
+  },
+  {
+   "from": "sncurley",
+   "to": "snkilpatrick",
+   "type": "t",
+   "why": "Truman commuted Boston Mayor Curley's mail-fraud sentence and Trump commuted Detroit Mayor Kilpatrick's racketeering sentence; both mayors had steered contracts to cronies."
+  },
+  {
+   "from": "s2mccray",
+   "to": "cblago",
+   "type": "t",
+   "why": "Hoover pardoned an Indiana governor convicted of fraud and Trump pardoned an Illinois governor convicted of corruption, each after prison time served."
+  },
+  {
+   "from": "xrenzi",
+   "to": "xtrump2025members",
+   "type": "t",
+   "why": "Trump's January 2021 pardon of ex-Rep. Renzi (extortion) foreshadowed his 2025 clemency for ex-Reps. Grimm, Santos and Cuellar."
+  },
+  {
+   "from": "s2sorenson",
+   "to": "s3kelsey",
+   "type": "t",
+   "why": "Both are state Republican legislators' federal campaign-finance cases in which Trump granted pardons: to Paul aide Jesse Benton (2020) and to Sen. Kelsey (2025)."
+  },
+  {
+   "from": "kpardonclause",
+   "to": "fojohpardon",
+   "type": "s",
+   "why": "The Pardon Clause let Trump free a former foreign head of state convicted in a U.S. court of drug trafficking."
+  },
+  {
+   "from": "fbroidy",
+   "to": "fojholow",
+   "type": "s",
+   "why": "Broidy pleaded guilty to taking millions to lobby the administration to drop the 1MDB investigation of Jho Low."
+  },
+  {
+   "from": "hfranklinbox",
+   "to": "jet",
+   "type": "t",
+   "why": "Franklin put Louis XVI's diamond portrait before Congress for consent; Trump accepted Qatar's $400M jet without a vote, which many experts call an Emoluments Clause problem."
+  },
+  {
+   "from": "foxyz",
+   "to": "kkoreagate",
+   "type": "t",
+   "why": "Foreign governments sought to buy influence over U.S. policy in both: France's agents demanded a bribe from U.S. envoys, South Korean intelligence paid members of Congress."
+  },
+  {
+   "from": "kkoreagate",
+   "to": "pjohnnychung",
+   "type": "t",
+   "why": "Foreign-government-linked cash reached U.S. politicians in both: Korean intelligence via Tongsun Park, and money Chung said came from a Chinese military officer."
+  },
+  {
+   "from": "pjohnnychung",
+   "to": "fmichel",
+   "type": "t",
+   "why": "Foreign money was routed through straw donors into Democratic presidential campaigns in 1996 (Chung, Huang, Trie) and 2012 (Jho Low via Michel)."
+  },
+  {
+   "from": "kbillycarter",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "Close relatives of presidents took money from foreign governments: Billy Carter $220,000 from Libya, Jared Kushner $2 billion from Saudi Arabia's PIF after leaving office."
+  },
+  {
+   "from": "kbillycarter",
+   "to": "pbidenfamily",
+   "type": "t",
+   "why": "A president's relative's paid foreign dealings (Billy Carter with Libya; Hunter Biden with Burisma and China) became a political scandal for the administration."
+  },
+  {
+   "from": "pclintonfdn",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "Foreign governments gave large sums to entities tied to a senior official's family: the Clinton Foundation and Kushner's Affinity Partners."
+  },
+  {
+   "from": "pclintonfdn",
+   "to": "ptrumpforeign",
+   "type": "t",
+   "why": "Both record foreign-government money flowing to entities linked to national leaders, with no court finding of influence on policy."
+  },
+  {
+   "from": "pjohnnychung",
+   "to": "pclintonfdn",
+   "type": "t",
+   "why": "Foreign-linked money around the Clintons recurred: illegal 1996 donations and foreign-government gifts to the foundation while Hillary Clinton was secretary of state."
+  },
+  {
+   "from": "tczuberi",
+   "to": "foolson",
+   "type": "t",
+   "why": "Ex-ambassador Olson pleaded guilty to helping Qatar's lobbying while working for Zuberi, the Trump inaugural donor later sentenced for illegal foreign lobbying."
+  },
+  {
+   "from": "fmenendez",
+   "to": "ccuellar",
+   "type": "t",
+   "why": "Two Democratic lawmakers were charged with acting for foreign interests (Egypt; an Azerbaijani state oil company); Menendez was convicted, Cuellar pardoned before trial."
+  },
+  {
+   "from": "kkoreagate",
+   "to": "fmenendez",
+   "type": "t",
+   "why": "Foreign governments paying members of Congress for influence recurs from South Korea in the 1970s to Egypt in the Menendez case."
+  },
+  {
+   "from": "cfcpa",
+   "to": "fofcpapause",
+   "type": "s",
+   "why": "Executive Order 14209 halted new enforcement of the 1977 FCPA for 180 days and required attorney-general sign-off for future cases."
+  },
+  {
+   "from": "fosiemens",
+   "to": "fofcpapause",
+   "type": "t",
+   "why": "Siemens' record FCPA penalty showed the law's reach over foreign companies; the 2025 order paused new enforcement of the same law."
+  },
+  {
+   "from": "fozarrab",
+   "to": "fohalkdpa",
+   "type": "t",
+   "why": "Zarrab testified Turkish officials were bribed in Halkbank's Iran scheme; in 2026 DOJ ended the bank's prosecution with no fine or admission."
+  },
+  {
+   "from": "nfara",
+   "to": "fotenet",
+   "type": "s",
+   "why": "RT employees were charged with FARA conspiracy for secretly funding a U.S. influencer company, the 1938 law applied to online propaganda."
+  },
+  {
+   "from": "hemolclause",
+   "to": "licensing",
+   "type": "t",
+   "why": "Over 60% of Trump's rising foreign licensing income came from Gulf firms tied to states, the kind of foreign payment the Emoluments Clause addresses."
+  },
+  {
+   "from": "fmichel",
+   "to": "memecoin",
+   "type": "t",
+   "why": "Foreign money seeking access to a president: Jho Low funds routed to Obama 2012 via straw donors, and a memecoin dinner where Bloomberg found 19 of the top 25 wallets almost certainly foreign."
+  },
+  {
+   "from": "hsedition",
+   "to": "gsedition",
+   "type": "t",
+   "why": "Both Sedition Acts (1798 and 1918) made criticism of the government a crime and were repealed or expired soon after, though the Espionage Act remains."
+  },
+  {
+   "from": "gpalmer",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "J. Edgar Hoover organized intelligence for the 1920 Palmer Raids and later ran COINTELPRO from 1956 to 1971."
+  },
+  {
+   "from": "gpalmer",
+   "to": "kfbiterm",
+   "type": "t",
+   "why": "Hoover's role from the Palmer Raids through 48 years as FBI director is the tenure the 1976 ten-year term limit was written to prevent."
+  },
+  {
+   "from": "khuac",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "Postwar anti-Communist targeting ran from HUAC's 1947 Hollywood hearings to the FBI's COINTELPRO operations against the Communist Party from 1956."
+  },
+  {
+   "from": "jl64convention",
+   "to": "wenemies",
+   "type": "t",
+   "why": "Presidents turned federal agencies on political rivals: Johnson used an FBI squad for 1964 convention intelligence, and Nixon's aides sought IRS audits of opponents."
+  },
+  {
+   "from": "jlchennault",
+   "to": "wenemies",
+   "type": "t",
+   "why": "Johnson had the FBI wiretap and tail a Nixon-campaign intermediary in 1968; Nixon's White House then used agencies against its own enemies list."
+  },
+  {
+   "from": "wenemies",
+   "to": "comeyjames",
+   "type": "t",
+   "why": "Using federal power against named opponents, the core of Nixon's Article II, recurs as Trump publicly demanded the prosecutions of Comey and Letitia James."
+  },
+  {
+   "from": "wenemies",
+   "to": "pulte",
+   "type": "t",
+   "why": "Nixon aides sought IRS audits of political opponents; FHFA's Pulte generated mortgage-fraud referrals against James, Schiff and Fed Governor Cook."
+  },
+  {
+   "from": "kprivacy",
+   "to": "muhollander",
+   "type": "t",
+   "why": "The Privacy Act limits how agencies share personal records; Judge Hollander limited DOGE to anonymized Social Security data, calling its demand a 'fishing expedition'."
+  },
+  {
+   "from": "kprivacy",
+   "to": "munlrb",
+   "type": "t",
+   "why": "The post-COINTELPRO Privacy Act limits agency handling of personal data; an NLRB whistleblower said DOGE pulled 10+ GB of case data with logging disabled."
+  },
+  {
+   "from": "wchurch",
+   "to": "kprivacy",
+   "type": "t",
+   "why": "The Church Committee's findings and the 1974 Privacy Act both answered the illegal surveillance exposed after Watergate and COINTELPRO."
+  },
+  {
+   "from": "pnsawiretap",
+   "to": "wchurch",
+   "type": "t",
+   "why": "Church Committee found NSA intercepted Americans' telegrams; three decades later NSA again intercepted communications in the U.S. without FISA warrants."
+  },
+  {
+   "from": "yfilegate",
+   "to": "kprivacy",
+   "type": "t",
+   "why": "The White House obtained some 900 FBI background files on former staff, the kind of improper record access the 1974 Privacy Act was meant to stop; no senior involvement was found."
+  },
+  {
+   "from": "nincarceration",
+   "to": "aea",
+   "type": "t",
+   "why": "Alien Enemies Act arrests in 1941 laid the groundwork for EO 9066; the same 1798 law was invoked in 2025 for CECOT flights, and the Supreme Court required due process."
+  },
+  {
+   "from": "tnpalantirice",
+   "to": "kprivacy",
+   "type": "t",
+   "why": "ICE's ImmigrationOS platform to target and track people relies on aggregating personal records, the activity the Privacy Act regulates across agencies."
+  },
+  {
+   "from": "gfca1863",
+   "to": "bfca1986",
+   "type": "s",
+   "why": "The 1986 amendments revived the 1863 Lincoln Law's qui tam suits, raising damages to triple amid defense-procurement scandals."
+  },
+  {
+   "from": "gwarprofit",
+   "to": "ntrumancomm",
+   "type": "t",
+   "why": "Wartime contractor fraud prompted congressional inquiries in both the Civil War and World War II, the second led by the Truman Committee."
+  },
+  {
+   "from": "gcvanwyck",
+   "to": "ntrumancomm",
+   "type": "t",
+   "why": "The Van Wyck Committee in 1861 and the Truman Committee in 1941 are Congress's two model wartime contract investigations."
+  },
+  {
+   "from": "gteapot",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Public resources went to connected firms without competition: naval oil leases with no competitive bidding (1922) and no-bid Iraq contracts to Cheney's former company (2003–04)."
+  },
+  {
+   "from": "jlrmk",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Two wars, two cost-plus contracts for Texas contractors tied to the sitting president or vice president; auditors faulted billing and no investigation found political favoritism in awards."
+  },
+  {
+   "from": "jlbrownroot",
+   "to": "phalliburton",
+   "type": "t",
+   "why": "Contractor ties to a top official recur: IRS found Brown & Root bonuses routed to Johnson's 1941 campaign; Cheney held Halliburton deferred compensation while KBR won Iraq work."
+  },
+  {
+   "from": "gcndaa847",
+   "to": "gcpogobrass",
+   "type": "t",
+   "why": "After the 2008 law required ethics opinions for ex-officials joining contractors, POGO's 2018 study found hundreds still moving to top contractors, with no newer government-wide data."
+  },
+  {
+   "from": "bdruyun",
+   "to": "gcndaa847",
+   "type": "t",
+   "why": "Druyun's job talks with Boeing while overseeing its tanker lease are the type of conduct the 2008 written-ethics-opinion rule addresses."
+  },
+  {
+   "from": "btauzin",
+   "to": "frevolving",
+   "type": "t",
+   "why": "Tauzin's move from writing the 2003 Medicare drug law to leading PhRMA is a leading case of the lawmaker-to-lobbyist revolving door Public Citizen measured."
+  },
+  {
+   "from": "bmic",
+   "to": "billwind",
+   "type": "t",
+   "why": "Eisenhower's 'military-industrial complex' warning became the standard frame for later scandals such as Ill Wind's bribery for Pentagon bid data."
+  },
+  {
+   "from": "nmic",
+   "to": "gcspareparts",
+   "type": "t",
+   "why": "The $435 hammer and $600 toilet seat became symbols of defense waste during the Reagan buildup, 25 years after Eisenhower's warning."
+  },
+  {
+   "from": "gcfuentes",
+   "to": "gccampeast",
+   "type": "t",
+   "why": "Newly formed or inexperienced firms won large federal contracts with limited competition: Fuentes' 11-day-old mask company and a small firm's $1.2B Fort Bliss camp."
+  },
+  {
+   "from": "gcfisher",
+   "to": "gccampeast",
+   "type": "t",
+   "why": "Both big immigration-related contracts drew scrutiny over how the winner was chosen: Trump publicly urged Fisher's hiring; Camp East Montana went to a firm with no detention record."
+  },
+  {
+   "from": "zeo14006",
+   "to": "zobbbadet",
+   "type": "t",
+   "why": "Biden's order ended DOJ private-prison contracts but spared ICE; the 2025 budget law then gave ICE $45 billion for detention that benefits private jailers."
+  },
+  {
+   "from": "mucontracts38b",
+   "to": "tnpalantirarmy",
+   "type": "t",
+   "why": "Founder-led tech firms close to the administration (Musk's companies, Thiel's Palantir) hold or gained very large federal contracts in 2025."
+  },
+  {
+   "from": "gcppp",
+   "to": "gcfca2025",
+   "type": "t",
+   "why": "Pandemic-loan fraud estimated at over $200 billion fed the record $6.8 billion in False Claims Act recoveries in fiscal 2025."
+  },
+  {
+   "from": "phalliburton",
+   "to": "ycheneytf",
+   "type": "t",
+   "why": "Cheney is the shared actor: Halliburton's former CEO held deferred compensation while its subsidiary won Iraq work, and his energy task force fought disclosure of industry contacts."
   }
  ]
 }

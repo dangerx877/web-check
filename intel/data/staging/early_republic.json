@@ -128,6 +128,363 @@
      "url": "https://founders.archives.gov/documents/Washington/05-18-02-0373"
     }
    ]
+  },
+  {
+   "id": "erwatkins",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Ex-Fourth Auditor of the Treasury Tobias Watkins convicted of defrauding the government",
+   "grade": "g1",
+   "date": "1829–1830",
+   "year": 1829,
+   "president": "Andrew Jackson",
+   "party": "Democratic-Republican",
+   "finding": "Tobias Watkins, an Adams appointee, was Fourth Auditor of the Treasury, the officer who audited Navy accounts. Jackson replaced him with Amos Kendall in 1829, and Kendall found Watkins had taken about $3,050 of public money. Prosecuted by Attorney General John Berrien in the D.C. circuit court, Watkins was convicted and sentenced to nine months and a fine equal to the money taken. He was held longer because he could not pay, and the Supreme Court refused his habeas petition in Ex parte Watkins (1830).",
+   "response": "Adams supporters called the prosecution partisan. Jackson cited it as proof that rotation in office would root out corruption.",
+   "sources": [
+    {
+     "name": "Wikipedia: Tobias Watkins",
+     "url": "https://en.wikipedia.org/wiki/Tobias_Watkins"
+    },
+    {
+     "name": "GovInfo: Ex parte Watkins, 28 U.S. 193",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-28/USREPORTS-28-193"
+    }
+   ]
+  },
+  {
+   "id": "erbarrypo",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Jackson's Post Office under William T. Barry: congressional probes find overpaid contractors and mounting debt",
+   "grade": "g4",
+   "date": "1834–1835",
+   "year": 1834,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "In Postmaster General William T. Barry's push for faster mail, the Post Office paid favored stage contractors extra allowances and ran deep into debt. A Senate committee in 1834 and a House select committee in 1835 investigated mail contracts and the department's finances and reported abuses. Barry left office in April 1835, and Jackson named him minister to Spain. He died on the way there. Congress then reorganized the department in 1836.",
+   "response": "Barry said the inquiry was driven by anti-Jackson partisanship.",
+   "sources": [
+    {
+     "name": "Senate.gov: Mail contracts investigation",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/mail-contracts.htm"
+    },
+    {
+     "name": "USPS Historian: Postmaster General Barry",
+     "url": "https://about.usps.com/who/profile/history/pdf/pmg-barry.pdf"
+    },
+    {
+     "name": "Miller Center: William T. Barry",
+     "url": "https://millercenter.org/node/567"
+    }
+   ]
+  },
+  {
+   "id": "ernewechota",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Treaty of New Echota signed with an unauthorized Cherokee faction and ratified by one vote despite a 15,000-signature protest",
+   "grade": "g4",
+   "date": "1835–1838",
+   "year": 1835,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "On December 29, 1835, Jackson's commissioner John Schermerhorn signed a removal treaty with the Treaty Party, a minority faction led by Major Ridge, Elias Boudinot and John Ridge, while Principal Chief John Ross was in Washington. No official of the Cherokee government signed it. Ross sent Congress a protest petition with more than 15,000 signatures. The Senate ratified the treaty on May 17, 1836, by one vote. It became the legal basis for the forced 1838 removal known as the Trail of Tears.",
+   "response": "The Jackson and Van Buren administrations treated the treaty as binding. Treaty Party leaders said removal was the only way to save the nation.",
+   "sources": [
+    {
+     "name": "NPS: Protest against the Treaty of New Echota",
+     "url": "https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm"
+    },
+    {
+     "name": "National Archives DocsTeach: Cherokee petition protesting New Echota",
+     "url": "https://docsteach.org/documents/document/cherokee-petition-protest-new-echota-treaty"
+    },
+    {
+     "name": "NPS Fort Smith: Cherokee relations before removal",
+     "url": "https://www.nps.gov/fosm/learn/historyculture/cherokee-relations-with-us-government-before-removal.htm"
+    }
+   ]
+  },
+  {
+   "id": "erwebster",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Sen. Daniel Webster on the Second Bank's legal retainer and branch board while leading its recharter fight",
+   "grade": "g4",
+   "date": "1820s–1834",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Whig",
+   "finding": "Daniel Webster served as legal counsel to the Second Bank of the United States on retainer and as a director of its Boston branch. He also corresponded with and borrowed through the bank while leading the 1832 recharter effort in the Senate with Henry Clay. His letters to Nicholas Biddle ask for his retainer and fees to be paid. No law then barred a sitting senator from such paid work, and no body ever ruled on it.",
+   "response": "Webster and his defenders said private legal practice was normal for senators of the time.",
+   "sources": [
+    {
+     "name": "Early America Review: Daniel Webster and the War on the Second Bank, Part 2",
+     "url": "https://www.varsitytutors.com/earlyamerica/early-america-review/volume-8/part-2-of-daniel-webster-and-the-war-on-the-second-bank"
+    },
+    {
+     "name": "Minneapolis Fed: The rise and fall of Nicholas Biddle",
+     "url": "https://www.minneapolisfed.org/article/2008/the-rise-and-fall-of-nicholas-biddle"
+    }
+   ]
+  },
+  {
+   "id": "erbiddle",
+   "area": "antebellum",
+   "level": "business",
+   "title": "Bank president Nicholas Biddle extends credit to editors and politicians, then contracts loans to force recharter",
+   "grade": "g4",
+   "date": "1830–1834",
+   "year": 1833,
+   "president": "Andrew Jackson",
+   "party": "None",
+   "finding": "During the Bank War, the Second Bank of the United States, led by Nicholas Biddle, made loans to newspaper editors and members of Congress and paid for pro-Bank publicity. After Jackson removed federal deposits in 1833, Biddle deliberately cut back the bank's lending to cause a credit squeeze and pressure Congress to recharter it. Business leaders turned against him, and the bank lost its federal charter in 1836. Biddle was later charged in Pennsylvania after the bank failed in 1841, but the charges were dropped.",
+   "response": "Biddle said the contraction was a prudent response to losing the deposits, and that the loans were ordinary bank business.",
+   "sources": [
+    {
+     "name": "Minneapolis Fed: The rise and fall of Nicholas Biddle",
+     "url": "https://www.minneapolisfed.org/article/2008/the-rise-and-fall-of-nicholas-biddle"
+    },
+    {
+     "name": "Philadelphia Fed: The Second Bank of the United States",
+     "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/Education/Publications/second-bank-of-the-united-states.pdf"
+    }
+   ]
+  },
+  {
+   "id": "erwalker",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Pierce recognizes filibuster William Walker's Nicaraguan regime despite the Neutrality Act",
+   "grade": "g4",
+   "date": "1855–1857",
+   "year": 1856,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "Tennessee-born adventurer William Walker led private armed expeditions from the United States, which the Neutrality Act of 1818 forbade, and in 1855 he seized control of Nicaragua. Federal officials made few serious efforts to stop recruitment in San Francisco and New Orleans. On May 20, 1856, President Pierce received Walker's envoy and recognized the Rivas–Walker government. Walker made himself president in July 1856 and reintroduced slavery. A Central American coalition forced him out on May 1, 1857.",
+   "response": "Pierce said he recognized the government in power. He had earlier issued proclamations warning Americans against joining filibusters.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters: William Walker invades Nicaragua",
+     "url": "https://www.ebsco.com/research-starters/history/william-walker-invades-nicaragua"
+    },
+    {
+     "name": "Office of the Historian: Territorial expansion 1830–1860",
+     "url": "https://history.state.gov/milestones/1830-1860/territorial-expansion"
+    }
+   ]
+  },
+  {
+   "id": "erpaulding",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Commodore Paulding arrests Walker's second expedition; Buchanan calls the arrest an error and Walker goes free",
+   "grade": "g4",
+   "date": "1857–1858",
+   "year": 1857,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "In December 1857, Commodore Hiram Paulding landed Marines at Greytown, Nicaragua, and forced William Walker's second illegal expedition to surrender. Paulding sent Walker back to the United States. President Buchanan told Congress that Paulding had committed a 'grave error' by acting on foreign soil and relieved him of command. Walker was released without trial and launched more expeditions until Honduras executed him in 1860.",
+   "response": "Buchanan said he opposed filibustering but that Paulding had exceeded his authority by landing in a foreign country.",
+   "sources": [
+    {
+     "name": "U.S. Naval Institute Proceedings: The Navy and filibustering in the fifties",
+     "url": "https://cdn08.usni.org/magazines/proceedings/1918/august/navy-and-filibustering-fifties-continued"
+    },
+    {
+     "name": "Wikipedia: William Walker (filibuster)",
+     "url": "https://en.wikipedia.org/wiki/William_Walker_(filibuster)"
+    }
+   ]
+  },
+  {
+   "id": "erostend",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Ostend Manifesto: Pierce's envoys urge buying Cuba or 'wresting' it from Spain",
+   "grade": "g4",
+   "date": "1854",
+   "year": 1854,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "In October 1854, U.S. ministers James Buchanan (Britain), John Mason (France) and Pierre Soulé (Spain) met at Ostend and Aix-la-Chapelle. They sent Secretary of State Marcy a confidential dispatch saying the U.S. should buy Cuba, and if Spain refused, would be justified in 'wresting' it by force. The document was published in 1855 and caused an uproar in the North as a plan to add slave territory. The administration repudiated it, and Soulé resigned.",
+   "response": "Secretary Marcy rejected the recommendation. The State Department's historian says publication 'proved embarrassing for the Pierce Administration.'",
+   "sources": [
+    {
+     "name": "Office of the Historian: Territorial expansion 1830–1860",
+     "url": "https://history.state.gov/milestones/1830-1860/territorial-expansion"
+    },
+    {
+     "name": "Teaching American History: The Ostend Manifesto",
+     "url": "https://teachingamericanhistory.org/document/the-ostend-manifesto/"
+    }
+   ]
+  },
+  {
+   "id": "er1857bribe",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1857 House bribery inquiry: Reps. Gilbert, Edwards and Matteson recommended for expulsion over paid votes on land bills",
+   "grade": "g2",
+   "date": "1857",
+   "year": 1857,
+   "president": "Franklin Pierce",
+   "party": "None",
+   "finding": "After a New York Times editorial charged that members were selling votes on land-grant bills, the House set up a select committee. On February 19, 1857, it recommended expelling Reps. William Gilbert (NY), Francis Edwards (NY) and Orsamus Matteson (NY) for corrupt bargains, including taking money to support a Minnesota land bill. Gilbert and Edwards resigned before the House acted. Matteson also resigned, and the House voted 145–17 to condemn his conduct (the Ethics Committee chart lists it as a censure) and tabled his expulsion. All three were elected as anti-Nebraska Opposition or American Party members. The House found too little evidence against Rep. William Welch, 119–42.",
+   "response": "The accused members denied taking bribes, and some called the committee's process unfair.",
+   "sources": [
+    {
+     "name": "House Ethics Committee: Historical summary of conduct cases",
+     "url": "https://ethics.house.gov/wp-content/uploads/2024/01/Historical_Chart_Final_Version-in-Word_0.pdf"
+    },
+    {
+     "name": "House Divided (Dickinson): NYT 'Corruption in Congress,' Feb. 17, 1857",
+     "url": "https://hd.housedivided.dickinson.edu/node/350"
+    }
+   ]
+  },
+  {
+   "id": "ercontempt1857",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1857 criminal contempt of Congress statute, now 2 U.S.C. 192",
+   "grade": "lw",
+   "date": "1857",
+   "year": 1857,
+   "president": "Franklin Pierce",
+   "party": "Both",
+   "finding": "During the 1857 bribery investigation, New York Times reporter James Simonton refused to name the members who had offered him bribes, and the House held him in custody. The act of January 24, 1857, which passed during that fight, made it a federal misdemeanor to refuse to appear or answer pertinent questions before Congress. Previously the House could only jail a witness itself until the session ended. Reenacted almost unchanged, the law is now 2 U.S.C. 192 and was used to prosecute Harry Sinclair, the Hollywood Ten, Steve Bannon and Peter Navarro.",
+   "response": "Congress's own precedents (Deschler's) describe the 1857 law as filling the need for 'more effective sanctions.'",
+   "sources": [
+    {
+     "name": "GovInfo: 2 U.S.C. 192 (2024 Code, with 1857 derivation)",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap6-sec192.htm"
+    },
+    {
+     "name": "Deschler's Precedents: Contempt",
+     "url": "https://www.gpo.gov/fdsys/pkg/GPO-HPREC-DESCHLERS-V4/html/GPO-HPREC-DESCHLERS-V4-1-5-1.htm"
+    },
+    {
+     "name": "Hinds' Precedents Vol. 3 (Simonton case)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V3/html/GPO-HPREC-HINDS-V3-2.htm"
+    }
+   ]
+  },
+  {
+   "id": "ergilchrist",
+   "area": "founding",
+   "level": "courts",
+   "title": "Gilchrist v. Collector of Charleston: Justice Johnson rules Jefferson's embargo instructions exceeded the statute",
+   "grade": "g2",
+   "date": "1808",
+   "year": 1808,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "To enforce the Embargo, Jefferson and Treasury Secretary Gallatin told port collectors to detain any ship carrying provisions, including coastal voyages the statute allowed. When the Charleston collector refused clearance to Adam Gilchrist's ship, Justice William Johnson, a Jefferson appointee sitting on circuit, issued a writ of mandamus in May 1808. He held that the law gave the clearance decision to the collector, not the President, and that Gallatin's directive was not legally binding. Attorney General Caesar Rodney publicly disputed the ruling, and Congress then gave the President the power by statute in the 1809 Enforcement Act.",
+   "response": "Jefferson's Attorney General Rodney argued in published letters that the court had no power to issue mandamus to an executive officer. Johnson defended the ruling in Charleston newspapers.",
+   "sources": [
+    {
+     "name": "Wikipedia: William Johnson (judge)",
+     "url": "https://en.wikipedia.org/wiki/William_Johnson_(judge)"
+    },
+    {
+     "name": "Founders Online: Jefferson to Charles Pinckney, 18 July 1808",
+     "url": "https://founders.archives.gov/documents/Jefferson/99-01-02-8354"
+    }
+   ]
+  },
+  {
+   "id": "erseminole",
+   "area": "founding",
+   "level": "executive",
+   "title": "Gen. Andrew Jackson invades Spanish Florida and executes two British subjects; House committee criticizes, censure fails",
+   "grade": "g4",
+   "date": "1818–1819",
+   "year": 1818,
+   "president": "James Monroe",
+   "party": "Democratic-Republican",
+   "finding": "In the First Seminole War, Gen. Andrew Jackson went beyond his orders and seized Spanish posts at St. Marks and Pensacola without a declaration of war. He had British traders Alexander Arbuthnot and Robert Ambrister executed after a military tribunal, reinstating Ambrister's death sentence after the court had reduced it. In early 1819, House and Senate committee reports faulted his conduct, and a House report called the execution 'an unnecessary act of severity.' The House rejected every censure resolution. The Monroe administration then used the seizures as leverage to buy Florida in the 1819 Adams–Onís Treaty.",
+   "response": "Jackson and Secretary of State John Quincy Adams argued that the invasion was self-defense against Seminole raids that Spain could not control.",
+   "sources": [
+    {
+     "name": "Wikipedia: Arbuthnot and Ambrister incident",
+     "url": "https://en.wikipedia.org/wiki/Arbuthnot_and_Ambrister_incident"
+    },
+    {
+     "name": "GovInfo Serial Set: 1819 House resolution on the Seminole war",
+     "url": "https://www.govinfo.gov/content/pkg/SERIALSET-00020_00_00-034-0082-0000/pdf/SERIALSET-00020_00_00-034-0082-0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ertenure1820",
+   "area": "founding",
+   "level": "congress",
+   "title": "Tenure of Office Act of 1820 ('Four Years' Law') sets fixed terms that feed patronage politics",
+   "grade": "lw",
+   "date": "1820",
+   "year": 1820,
+   "president": "James Monroe",
+   "party": "Both",
+   "finding": "Drafted by Treasury Secretary William Crawford and passed May 15, 1820, the law limited district attorneys, customs collectors, land officers and other financial officers to four-year terms, so each post came open for reappointment. Critics said Crawford used the turnover to build support for his 1824 presidential bid. Jackson later used the expiring terms to carry out 'rotation in office.' It is seen as a forerunner of the spoils system that the 1883 Pendleton Act reformed.",
+   "response": "Madison wrote Monroe that the law was unconstitutional because tenure 'is the pleasure of the P. alone.' Jefferson warned that the same principle would allow one-year limits.",
+   "sources": [
+    {
+     "name": "Founders Online: Madison to Monroe, 28 Dec 1820",
+     "url": "https://founders.archives.gov/documents/Madison/04-02-02-0162"
+    },
+    {
+     "name": "Wikipedia: Tenure of Office Act (1820)",
+     "url": "https://en.wikipedia.org/wiki/Tenure_of_Office_Act_(1820)"
+    }
+   ]
+  },
+  {
+   "id": "erprigg",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Prigg v. Pennsylvania: federal fugitive-slave power is exclusive, but states need not enforce it",
+   "grade": "lw",
+   "date": "1842",
+   "year": 1842,
+   "president": "John Tyler",
+   "party": "Both",
+   "finding": "The Supreme Court, in an opinion by Justice Joseph Story, overturned the conviction of slave catcher Edward Prigg under Pennsylvania's personal-liberty law. It held that the Fugitive Slave Act of 1793 overrode state laws. Story also wrote that states could not be compelled to have their officials enforce the federal law. Northern states then passed laws barring their officials from helping, which led slaveholders to demand the federally enforced 1850 Act. The anti-commandeering principle is still cited today by states that limit cooperation with federal immigration enforcement.",
+   "response": "Chief Justice Taney concurred but disputed that states could refuse to help. Justice McLean dissented.",
+   "sources": [
+    {
+     "name": "Justia: Prigg v. Pennsylvania, 41 U.S. 539 (1842)",
+     "url": "https://supreme.justia.com/cases/federal/us/41/539/case.html"
+    },
+    {
+     "name": "FindLaw: Prigg v. Pennsylvania",
+     "url": "https://caselaw.findlaw.com/us-supreme-court/41/539.html"
+    }
+   ]
+  },
+  {
+   "id": "erableman",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Ableman v. Booth: state courts cannot free prisoners held under federal law",
+   "grade": "lw",
+   "date": "1854–1859",
+   "year": 1859,
+   "president": "James Buchanan",
+   "party": "Both",
+   "finding": "Abolitionist editor Sherman Booth was charged under the 1850 Fugitive Slave Act for helping a mob free Joshua Glover from a Milwaukee jail in 1854. The Wisconsin Supreme Court freed him twice and declared the Act unconstitutional. In 1859 Chief Justice Taney's unanimous opinion held that state courts cannot use habeas corpus to free prisoners in federal custody and upheld the Act. Wisconsin's legislature responded with a resolution claiming the right to resist, and Booth was rearrested in 1860.",
+   "response": "Wisconsin officials called the ruling federal overreach. Later courts rely more on Tarble's Case (1872) for the same rule.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Ableman v. Booth",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/ableman-v-booth"
+    },
+    {
+     "name": "EBSCO Research Starters: Ableman v. Booth",
+     "url": "https://ebsco.com/research-starters/law/ableman-v-booth"
+    }
+   ]
   }
  ],
  "links": [
@@ -160,6 +517,174 @@
    "to": "hfirstparties",
    "type": "t",
    "why": "Randolph's fall came during the Jay Treaty fight that hardened Federalist–Republican lines."
+  },
+  {
+   "from": "erwatkins",
+   "to": "hspoils",
+   "type": "s",
+   "why": "Jackson's first rotation appointees uncovered Watkins's fraud, which Jackson cited to justify rotation."
+  },
+  {
+   "from": "erbarrypo",
+   "to": "hspoils",
+   "type": "s",
+   "why": "The Post Office was the largest patronage agency, and the contract abuses grew out of political management."
+  },
+  {
+   "from": "ernewechota",
+   "to": "hindianremoval",
+   "type": "s",
+   "why": "The treaty was the legal instrument used to carry out the Removal Act against the Cherokee in 1838."
+  },
+  {
+   "from": "ernewechota",
+   "to": "hworcester",
+   "type": "s",
+   "why": "After Worcester went unenforced, the administration pursued a removal treaty instead of complying."
+  },
+  {
+   "from": "erwebster",
+   "to": "erbiddle",
+   "type": "m",
+   "why": "Webster received retainer payments from Biddle's bank while advocating its recharter."
+  },
+  {
+   "from": "erbiddle",
+   "to": "hbankwar",
+   "type": "s",
+   "why": "Biddle's political lending and credit contraction were his side of Jackson's Bank War."
+  },
+  {
+   "from": "erbiddle",
+   "to": "hcensure",
+   "type": "t",
+   "why": "The Senate censured Jackson in 1834 at the height of Biddle's contraction campaign."
+  },
+  {
+   "from": "erpaulding",
+   "to": "erwalker",
+   "type": "s",
+   "why": "Paulding's arrest ended Walker's second expedition, launched after the first collapsed."
+  },
+  {
+   "from": "erostend",
+   "to": "erwalker",
+   "type": "t",
+   "why": "Both were parts of the 1850s Southern push to add Caribbean slave territory under Pierce."
+  },
+  {
+   "from": "erostend",
+   "to": "hkansasneb",
+   "type": "t",
+   "why": "The Ostend uproar came in the same year as Kansas-Nebraska and fed Northern fears of slave expansion."
+  },
+  {
+   "from": "erwalker",
+   "to": "hmexwar",
+   "type": "t",
+   "why": "Walker's filibusters continued the expansionism of the Mexican War era."
+  },
+  {
+   "from": "er1857bribe",
+   "to": "ercontempt1857",
+   "type": "s",
+   "why": "Simonton's refusal to testify in the 1857 bribery inquiry led directly to the criminal contempt statute."
+  },
+  {
+   "from": "ercontempt1857",
+   "to": "gdoheny",
+   "type": "s",
+   "why": "Harry Sinclair was jailed under the 1857 contempt statute for refusing to answer Senate questions on Teapot Dome."
+  },
+  {
+   "from": "ercontempt1857",
+   "to": "khuac",
+   "type": "s",
+   "why": "The Hollywood Ten were convicted under the same 1857 statute."
+  },
+  {
+   "from": "ercontempt1857",
+   "to": "tcbannon",
+   "type": "s",
+   "why": "Bannon's 2022 conviction was under 2 U.S.C. 192, the 1857 statute."
+  },
+  {
+   "from": "ercontempt1857",
+   "to": "tcnavarro",
+   "type": "s",
+   "why": "Navarro's 2023 conviction was under 2 U.S.C. 192, the 1857 statute."
+  },
+  {
+   "from": "ercontempt1857",
+   "to": "epclinton",
+   "type": "t",
+   "why": "House Oversight's 2026 contempt threat relies on the same statutory referral path."
+  },
+  {
+   "from": "ergilchrist",
+   "to": "hbarreme",
+   "type": "t",
+   "why": "Both early rulings held that the executive went beyond what Congress authorized in enforcing trade or war measures."
+  },
+  {
+   "from": "ergilchrist",
+   "to": "tariffs",
+   "type": "t",
+   "why": "A court checking a President who stretched a trade statute is an early version of the 2026 IEEPA tariff ruling."
+  },
+  {
+   "from": "erseminole",
+   "to": "hwarclause",
+   "type": "t",
+   "why": "Jackson's undeclared invasion of Spanish territory tested the Declare War Clause."
+  },
+  {
+   "from": "erseminole",
+   "to": "hcensure",
+   "type": "t",
+   "why": "Congress declined to censure Jackson in 1819 but did censure him as president in 1834."
+  },
+  {
+   "from": "ertenure1820",
+   "to": "hspoils",
+   "type": "s",
+   "why": "The four-year terms made the posts that Jackson rotated after 1829 come open."
+  },
+  {
+   "from": "ertenure1820",
+   "to": "gpendleton",
+   "type": "s",
+   "why": "The patronage turnover that began with fixed terms was what the Pendleton Act reformed."
+  },
+  {
+   "from": "ertenure1820",
+   "to": "hcorruptbargain",
+   "type": "t",
+   "why": "Crawford's alleged use of the law for patronage was part of the bitter 1824 contest."
+  },
+  {
+   "from": "erprigg",
+   "to": "hfugitive",
+   "type": "s",
+   "why": "Prigg's holding that states need not help led slaveholders to demand the federally enforced 1850 Act."
+  },
+  {
+   "from": "erableman",
+   "to": "hfugitive",
+   "type": "s",
+   "why": "Ableman upheld the 1850 Fugitive Slave Act against Wisconsin's challenge."
+  },
+  {
+   "from": "erableman",
+   "to": "hdredscott",
+   "type": "t",
+   "why": "Taney wrote both rulings, which enforced federal protection of slavery against free states."
+  },
+  {
+   "from": "erableman",
+   "to": "scdugan",
+   "type": "t",
+   "why": "Both cases arose from local officials interfering with federal custody of people pursued under federal law."
   }
  ]
 }

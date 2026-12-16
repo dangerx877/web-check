@@ -1,0 +1,366 @@
+{
+ "items": [
+  {
+   "id": "pigilchrist",
+   "area": "founding",
+   "level": "president",
+   "title": "Gilchrist v. Collector: Justice Johnson rules Jefferson's embargo instructions exceeded the law",
+   "grade": "g2",
+   "date": "1808",
+   "year": 1808,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "To enforce the 1807–1808 embargo, Jefferson's Treasury told port collectors to detain coastal cargo ships the law did not cover. Riding circuit in Charleston, Justice William Johnson, a Jefferson appointee, ordered the collector by mandamus to clear the ship Resource, holding that the embargo law gave discretion to collectors, not to the President or Treasury Secretary. It is an early ruling that a president's orders cannot go beyond what Congress authorized.",
+   "response": "Attorney General Caesar Rodney publicly disputed the court's power; collectors were told to keep following the President's instructions. Jefferson discussed the 'proceedings of the court on the Mandamus' in letters.",
+   "sources": [
+    {
+     "name": "Founders Online (National Archives): Jefferson to Charles Pinckney, 18 July 1808",
+     "url": "https://founders.archives.gov/documents/Jefferson/99-01-02-8354"
+    },
+    {
+     "name": "Gilchrist v. Collector of Charleston (text)",
+     "url": "https://app.midpage.ai/document/gilchrist-v-collector-of-charleston-8631617"
+    }
+   ]
+  },
+  {
+   "id": "pikendall",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Kendall v. United States ex rel. Stokes: Van Buren's Postmaster General must pay what Congress ordered",
+   "grade": "g2",
+   "date": "1837–1838",
+   "year": 1838,
+   "president": "Martin Van Buren",
+   "party": "Democratic",
+   "finding": "Postmaster General Amos Kendall, a Jackson loyalist kept on by Van Buren, refused to credit mail contractors Stockton and Stokes with sums a special act of Congress directed him to pay. The Supreme Court held in 1838 that a federal court could order an executive officer by mandamus to perform a purely ministerial duty fixed by law, rejecting the argument that the officer answered only to the President.",
+   "response": "The administration argued that executive officers were subject only to the President's direction and that courts could not command them.",
+   "sources": [
+    {
+     "name": "Library of Congress: Kendall v. United States ex rel. Stokes, 37 U.S. 524",
+     "url": "https://www.loc.gov/item/usrep037524"
+    },
+    {
+     "name": "EBSCO Research Starters: Kendall v. United States ex rel. Stokes",
+     "url": "https://www.ebsco.com/research-starters/law/kendall-v-united-states-ex-rel-stokes"
+    }
+   ]
+  },
+  {
+   "id": "pinira",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Panama Refining and Schechter: Supreme Court voids FDR's NIRA orders and codes",
+   "grade": "g2",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In January 1935 (Panama Refining v. Ryan) the Supreme Court struck down Roosevelt's 'hot oil' order under the National Industrial Recovery Act, and in May 1935 (A.L.A. Schechter Poultry v. United States) it unanimously invalidated the 'codes of fair competition' the President approved. The Court held Congress had delegated lawmaking power to the President without standards, and in Schechter that the codes reached purely local commerce. They remain the only two cases in which the Court struck down a law on nondelegation grounds.",
+   "response": "Roosevelt called Schechter a return to the 'horse-and-buggy definition of interstate commerce'; the rulings fed his 1937 court-packing plan.",
+   "sources": [
+    {
+     "name": "Ballotpedia: A.L.A. Schechter Poultry Corp. v. United States",
+     "url": "https://ballotpedia.org/A.L.A._Schechter_Poultry_Corp._v._United_States"
+    },
+    {
+     "name": "Ballotpedia: Panama Refining Co. v. Ryan (1935)",
+     "url": "https://ballotpedia.org/PANAMA_REFINING_CO._et_al._v._RYAN_et_al._(1935)"
+    },
+    {
+     "name": "GovInfo: 295 U.S. 495",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-295/pdf/USREPORTS-295-495.pdf"
+    }
+   ]
+  },
+  {
+   "id": "piendo",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Ex parte Endo: Court rules the government cannot detain a loyal Japanese American citizen",
+   "grade": "g2",
+   "date": "1942–1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Mitsuye Endo, a U.S. citizen whose loyalty the government conceded, was held in War Relocation Authority camps under the program flowing from Roosevelt's Executive Order 9066. On December 18, 1944, the same day it upheld exclusion in Korematsu, a unanimous Court (Justice Douglas) held the government had no authority to keep detaining concededly loyal citizens. The ruling led to the reopening of the West Coast and the closing of the camps.",
+   "response": "The administration announced the end of the exclusion orders the day before the decision was released.",
+   "sources": [
+    {
+     "name": "Library of Congress: Ex parte Endo, 323 U.S. 283",
+     "url": "https://www.loc.gov/item/usrep323283"
+    },
+    {
+     "name": "Densho Encyclopedia: Ex parte Mitsuye Endo (1944)",
+     "url": "https://encyclopedia.densho.org/Ex parte Mitsuye Endo (1944)"
+    }
+   ]
+  },
+  {
+   "id": "picwric",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Wartime commission finds FDR's Japanese American incarceration unjustified ('Personal Justice Denied')",
+   "grade": "g2",
+   "date": "1942–1983",
+   "year": 1983,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "The Commission on Wartime Relocation and Internment of Civilians, created by Congress in 1980, reported in 1982–1983 that the removal and incarceration of about 120,000 people of Japanese ancestry under Executive Order 9066 was not justified by military necessity and resulted from 'race prejudice, war hysteria and a failure of political leadership.' It recommended an official apology and $20,000 in redress to each survivor. Federal courts later vacated the wartime convictions of Fred Korematsu (1983) and Gordon Hirabayashi on coram nobis petitions.",
+   "response": "Roosevelt-era officials defended the orders as military necessity; the government conceded no error at the time. The commission's findings were adopted in the Civil Liberties Act of 1988.",
+   "sources": [
+    {
+     "name": "National Archives: Personal Justice Denied",
+     "url": "https://www.archives.gov/research/japanese-americans/justice-denied/"
+    },
+    {
+     "name": "Wikipedia: Commission on Wartime Relocation and Internment of Civilians",
+     "url": "https://en.wikipedia.org/wiki/Commission_on_Wartime_Relocation_and_Internment_of_Civilians"
+    }
+   ]
+  },
+  {
+   "id": "picla1988",
+   "area": "modern",
+   "level": "president",
+   "title": "Civil Liberties Act of 1988: Reagan signs apology and $20,000 redress for Japanese American incarceration",
+   "grade": "lw",
+   "date": "1988",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Acting on the wartime commission's findings, Congress passed Public Law 100-383 and President Reagan signed it on August 10, 1988. It formally apologized for the incarceration under Executive Order 9066 and paid $20,000 to each surviving incarcerated U.S. citizen or legal resident of Japanese ancestry, about 82,000 people in all. It is the main official repudiation of a presidential order of the 20th century.",
+   "response": "Reagan at signing: 'here we admit a wrong.' Some officials had opposed redress on cost grounds.",
+   "sources": [
+    {
+     "name": "Densho Encyclopedia: Civil Liberties Act of 1988",
+     "url": "https://encyclopedia.densho.org/Civil Liberties Act of 1988/"
+    },
+    {
+     "name": "National Archives: Personal Justice Denied, Part 2 Recommendations (PDF)",
+     "url": "https://www.archives.gov/files/research/japanese-americans/justice-denied/part-2-recommendations.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pikeith",
+   "area": "watergate",
+   "level": "president",
+   "title": "Keith case: Supreme Court rejects Nixon's warrantless domestic-security wiretaps",
+   "grade": "g2",
+   "date": "1971–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The Nixon Justice Department, under Attorney General John Mitchell, claimed the President could wiretap domestic groups deemed security threats without a warrant, and admitted tapping a defendant charged in the bombing of a CIA office in Ann Arbor. Judge Damon Keith ordered disclosure, and on June 19, 1972, the Supreme Court ruled 8–0 (United States v. U.S. District Court) that the Fourth Amendment requires prior judicial approval for such surveillance. The decision helped lead to the 1978 FISA warrant system.",
+   "response": "The administration argued the President's inherent power to protect national security permitted the taps; the Court left foreign-intelligence surveillance open.",
+   "sources": [
+    {
+     "name": "Justia: United States v. U.S. District Court, 407 U.S. 297 (1972)",
+     "url": "https://supreme.justia.com/cases/federal/us/407/297/case.html"
+    },
+    {
+     "name": "Cornell LII: 407 U.S. 297",
+     "url": "https://law.cornell.edu/supremecourt/text/407/297"
+    }
+   ]
+  },
+  {
+   "id": "picoxfiring",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nader v. Bork: judge rules the 'Saturday Night Massacre' firing of prosecutor Cox illegal",
+   "grade": "g2",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On October 20, 1973, Nixon ordered Watergate Special Prosecutor Archibald Cox fired; Attorney General Richardson and his deputy resigned rather than comply, and Acting Attorney General Robert Bork carried out the order. On November 14, 1973, Judge Gerhard Gesell ruled the dismissal illegal because Justice Department regulations allowed removal only for 'extraordinary improprieties,' which no one had found. He declined to reinstate Cox or block his successor, Leon Jaworski.",
+   "response": "The Justice Department argued the case was moot; Bork later said he acted to keep the department functioning.",
+   "sources": [
+    {
+     "name": "Justia: Nader v. Bork, 366 F. Supp. 104 (D.D.C. 1973)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/366/104/1502657/"
+    },
+    {
+     "name": "Public Citizen: role in obtaining the Watergate tapes",
+     "url": "https://www.citizen.org/news/public-citizens-role-in-obtaining-nixon-watergate-tapes/"
+    }
+   ]
+  },
+  {
+   "id": "pipocketveto",
+   "area": "watergate",
+   "level": "president",
+   "title": "Kennedy v. Sampson: appeals court voids Nixon's pocket veto during a short recess",
+   "grade": "g2",
+   "date": "1970–1976",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Nixon claimed to pocket-veto the Family Practice of Medicine Act during Congress's five-day 1970 Christmas recess. Sen. Edward Kennedy sued, and on August 14, 1974, the D.C. Circuit held the pocket veto invalid because Congress had agents available to receive a veto message, so the bill had become law. The government did not appeal, and after a 1976 consent judgment (Kennedy v. Jones) President Ford agreed to use return vetoes during short recesses.",
+   "response": "Later administrations have argued the decision was wrongly decided and continue to assert pocket-veto power during adjournments.",
+   "sources": [
+    {
+     "name": "Wilson Center: President's disputed pocket veto",
+     "url": "https://www.wilsoncenter.org/publication/presidents-disputed-pocket-veto-yields-quick-compromise"
+    },
+    {
+     "name": "Justia: Kennedy v. Sampson, 364 F. Supp. 1075 (D.D.C. 1973)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/364/1075/2259266/"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated: the veto power",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-1%E2%80%933/the-veto-power"
+    }
+   ]
+  },
+  {
+   "id": "piboland",
+   "area": "modern",
+   "level": "president",
+   "title": "Congressional Iran-Contra committees: NSC staff evaded the Boland ban and 'ultimate responsibility' rests with Reagan",
+   "grade": "g2",
+   "date": "1984–1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The Boland Amendments (1982–1984) barred agencies involved in intelligence from spending funds to support the Nicaraguan Contras. The joint House and Senate Iran-Contra committees reported on November 18, 1987, that the NSC staff 'secretly achieved what Congress had openly disapproved': an extensive program of military support for the Contras, funded partly by arms sales to Iran. The majority concluded 'the ultimate responsibility for events in the Iran-Contra Affair must rest with the President.' Independent Counsel Walsh later said he could not prove Reagan knew of criminal acts.",
+   "response": "Reagan dismissed the report: 'Maybe they labored and brought forth a mouse.' The Republican minority report called the majority's conclusions partisan and argued Boland did not bind the NSC.",
+   "sources": [
+    {
+     "name": "Brown University: Understanding the Iran-Contra Affair, the majority report",
+     "url": "https://webhelper.brown.edu/cheit/Understanding_the_Iran_Contra_Affair/h-themajorityreport.php"
+    },
+    {
+     "name": "HISTORY.com: Congress issues final report on Iran-Contra",
+     "url": "https://www.history.com/this-day-in-history/November-18/congress-issues-final-report-on-iran-contra-scandal"
+    },
+    {
+     "name": "FAS: Walsh Iran-Contra report, executive summary",
+     "url": "https://irp.fas.org/offdocs/walsh/execsum.htm"
+    }
+   ]
+  },
+  {
+   "id": "pilineitem",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton v. City of New York: Supreme Court strikes down Clinton's line-item vetoes",
+   "grade": "g2",
+   "date": "1997–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Under the 1996 Line Item Veto Act, President Clinton cancelled 82 items in 11 laws in 1997, including a Medicaid provision benefiting New York City and a tax break for food processors. On June 25, 1998, the Supreme Court ruled 6–3 (Justice Stevens) that the Act violated the Presentment Clause, because the Constitution requires the President to approve or reject a bill as a whole. The cancelled items were restored.",
+   "response": "Clinton said the decision was 'a defeat for all Americans' and deprived the President of a tool against wasteful spending; Justices Scalia, O'Connor and Breyer dissented in part.",
+   "sources": [
+    {
+     "name": "Cornell LII: Clinton v. City of New York (97-1374)",
+     "url": "https://law.cornell.edu/supremecourt/text/97-1374"
+    },
+    {
+     "name": "GovInfo: 524 U.S. 417",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-524/pdf/USREPORTS-524-417.pdf"
+    },
+    {
+     "name": "EveryCRSReport: Line Item Veto Act Unconstitutional",
+     "url": "https://www.everycrsreport.com/reports/98-690.html"
+    }
+   ]
+  },
+  {
+   "id": "pirasul",
+   "area": "recent",
+   "level": "president",
+   "title": "Rasul v. Bush: Court rejects Bush claim that Guantanamo detainees cannot reach U.S. courts",
+   "grade": "g2",
+   "date": "2002–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Bush administration held foreign detainees at Guantanamo Bay on the theory that U.S. courts had no jurisdiction there. On June 28, 2004, the Supreme Court ruled 6–3 that the federal habeas statute extends to Guantanamo, so detainees could challenge their detention. The Pentagon responded by creating Combatant Status Review Tribunals, and Congress later tried to strip jurisdiction in the 2005 Detainee Treatment Act.",
+   "response": "The administration argued Guantanamo was outside U.S. sovereignty and that wartime detention decisions belonged to the President.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations: Judging Guantanamo",
+     "url": "https://www.cfr.org/backgrounders/judging-guantanamo-court-congress-and-white-house"
+    },
+    {
+     "name": "EveryCRSReport: Enemy Combatant Detainees, Habeas Corpus Challenges",
+     "url": "https://www.everycrsreport.com/files/20100405_RL33180_edbe28f043fea3c1e324f31c71d5dea94c76b5c8.html"
+    }
+   ]
+  },
+  {
+   "id": "pihamdi",
+   "area": "recent",
+   "level": "president",
+   "title": "Hamdi v. Rumsfeld: a U.S. citizen held as an 'enemy combatant' must get a hearing",
+   "grade": "g2",
+   "date": "2001–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Yaser Esam Hamdi, a U.S. citizen captured in Afghanistan, was held in Navy brigs without charge or access to a lawyer on the President's designation as an enemy combatant. On June 28, 2004, the Supreme Court held that detention was authorized in principle but that due process required giving him a meaningful chance to contest the factual basis before a neutral decision-maker. Justice O'Connor wrote that 'a state of war is not a blank check for the President.' Hamdi was released to Saudi Arabia later in 2004.",
+   "response": "The administration argued courts should defer to the military's designation; it chose to release Hamdi rather than hold a hearing.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations: Judging Guantanamo",
+     "url": "https://www.cfr.org/backgrounders/judging-guantanamo-court-congress-and-white-house"
+    },
+    {
+     "name": "EveryCRSReport: Justice Stevens's opinions on wartime detention",
+     "url": "https://www.everycrsreport.com/files/20100513_R41238_c5328a42810b4012e8a783286931c69d39da03f9.html"
+    }
+   ]
+  },
+  {
+   "id": "pihamdan",
+   "area": "recent",
+   "level": "president",
+   "title": "Hamdan v. Rumsfeld: Bush's Guantanamo military commissions ruled unlawful",
+   "grade": "g2",
+   "date": "2001–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Bush's November 2001 military order created military commissions to try non-citizen terrorism suspects. On June 29, 2006, the Supreme Court ruled 5–3 that the commissions, as structured, violated the Uniform Code of Military Justice and Common Article 3 of the Geneva Conventions, which the administration had said did not apply to al-Qaeda. Congress responded with the Military Commissions Act of 2006.",
+   "response": "The administration said the ruling would not force the release of detainees and asked Congress to authorize the commissions, which it did within months.",
+   "sources": [
+    {
+     "name": "National Constitution Center: Hamdan v. Rumsfeld",
+     "url": "https://constitutioncenter.org/amp/blog/hamdan-v-rumsfeld-applying-the-constitution-to-guantanamo-prisoners"
+    },
+    {
+     "name": "ACLU: Hamdan, the Military Commissions Act and Boumediene",
+     "url": "https://aclu.org/2007/07/27/guantanamo-the-road-to-closure-part-ii"
+    }
+   ]
+  },
+  {
+   "id": "piboumediene",
+   "area": "recent",
+   "level": "president",
+   "title": "Boumediene v. Bush: Guantanamo detainees have a constitutional right to habeas corpus",
+   "grade": "g2",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Military Commissions Act of 2006, sought by the Bush administration after Hamdan, stripped courts of jurisdiction over Guantanamo detainees' habeas petitions. On June 12, 2008, the Supreme Court ruled 5–4 (Justice Kennedy) that detainees have the constitutional privilege of habeas corpus and that the Act's substitute review process was inadequate, striking down that provision as an unconstitutional suspension of the writ.",
+   "response": "Bush said he strongly disagreed with the ruling; Justice Scalia's dissent warned it would 'almost certainly cause more Americans to be killed.'",
+   "sources": [
+    {
+     "name": "Cornell LII: Boumediene v. Bush; Al Odah v. United States",
+     "url": "https://www.law.cornell.edu/supct/cert/06-1195"
+    },
+    {
+     "name": "ASIL Insights: Boumediene v. Bush",
+     "url": "https://asil.org/insights/volume-12-issue-13/"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
