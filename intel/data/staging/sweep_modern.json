@@ -1,0 +1,129 @@
+{
+ "items": [
+  {
+   "id": "fmbcci",
+   "area": "modern",
+   "level": "business",
+   "title": "BCCI pleads guilty to racketeering and forfeits $550 million in U.S. assets",
+   "grade": "g1",
+   "date": "1991–1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "The Bank of Credit and Commerce International pleaded guilty to federal racketeering charges; the plea was announced in December 1991 and accepted by a federal judge on January 24, 1992, with forfeiture of all $550 million of its U.S. assets, then the largest criminal payment on record. BCCI admitted secretly acquiring control of First American Bank of Washington, D.C., the Independence Bank of Encino and the National Bank of Georgia. The confirming record is the plea itself, Federal Reserve enforcement actions and the 1992 Senate Foreign Relations subcommittee report (Kerry–Brown), which found First American's executives withheld information that hid BCCI's ownership. It also paid a $10 million fine to settle New York charges.",
+   "response": "First American chairman Clark Clifford and president Robert Altman denied knowing BCCI secretly controlled the bank; Altman was acquitted in New York in 1993 and charges against Clifford were dropped because of his health.",
+   "sources": [
+    {
+     "name": "UPI (1991)",
+     "url": "https://www.upi.com/Archives/1991/12/19/BCCI-forfeits-all-US-assets/3108693118800/"
+    },
+    {
+     "name": "Senate BCCI report (FAS archive)",
+     "url": "https://irp.fas.org/congress/1992_rpt/bcci/12reg.htm"
+    },
+    {
+     "name": "Deseret News (1992)",
+     "url": "https://www.deseret.com/1992/1/24/18963827/judge-accepts-bcci-plea-orders-assets-forfeited/"
+    }
+   ]
+  },
+  {
+   "id": "fmrobbsilberman",
+   "area": "recent",
+   "level": "executive",
+   "title": "Robb-Silberman commission: prewar Iraq WMD intelligence 'dead wrong'",
+   "grade": "g2",
+   "date": "2004–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The presidential Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction, chaired by former Sen. Charles Robb and Judge Laurence Silberman, reported on March 31, 2005 that the intelligence community was 'dead wrong' in almost all of its prewar judgments about Iraq's weapons, calling it a major intelligence failure. It found the president's daily briefings overstated the case through attention-grabbing headlines and repetition of questionable data, and that analysts presumed Iraq was hiding weapons. Its mandate did not allow it to examine how policymakers used the intelligence.",
+   "response": "Bush appointed the commission and in June 2005 accepted 69 of its 74 recommendations; critics said the excluded question of policymakers' use of intelligence was the central one.",
+   "sources": [
+    {
+     "name": "White House archives: transmittal letter",
+     "url": "https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html"
+    },
+    {
+     "name": "Arms Control Association",
+     "url": "https://armscontrol.org/act/2005-05/commission-slams-wmd-intelligence"
+    }
+   ]
+  },
+  {
+   "id": "fmssciphase2",
+   "area": "recent",
+   "level": "executive",
+   "title": "Senate Intelligence Phase II: some prewar Iraq statements by Bush officials not supported by intelligence",
+   "grade": "g2",
+   "date": "2002–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On June 5, 2008 the Senate Intelligence Committee released its final Phase II reports, approved 10–5, on whether public statements by the president, vice president, secretary of state and other officials in 2002–2003 were substantiated by intelligence. Chairman Jay Rockefeller said several conclusions found statements were not supported, notably on links between Iraq and al-Qaeda, while many other statements on weapons programs were found to reflect the intelligence of the time. A companion report examined the Pentagon policy office's intelligence activities.",
+   "response": "Vice Chairman Kit Bond and the Republican minority disputed the conclusions, saying the intelligence supported most statements and that Democrats' own prewar statements should also have been reviewed.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna24994710"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB254/index.htm"
+    }
+   ]
+  },
+  {
+   "id": "fmconwayhatch",
+   "area": "trump1",
+   "level": "president",
+   "title": "Special Counsel recommends firing White House counselor Kellyanne Conway for repeated Hatch Act violations",
+   "grade": "g2",
+   "date": "2017–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On June 13, 2019 the Office of Special Counsel reported to President Trump that counselor Kellyanne Conway violated the Hatch Act on numerous occasions by disparaging Democratic presidential candidates while speaking in her official capacity on television and social media, calling the violations 'persistent, notorious, and deliberate.' It recommended her removal from federal service, reportedly the first such recommendation for a White House official; a March 2018 OSC finding had already found violations in the 2017 Alabama Senate race. The president did not discipline her.",
+   "response": "The White House called the findings 'deeply flawed' and a violation of Conway's free-speech and due-process rights; Conway had dismissed the law in a May 2019 interview.",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2019-06-13/osc-finds-kellyanne-conway-repeatedly-violated-the-hatch-act-recommends-removal-from-federal-service/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/06/13/732359174/kellyanne-conway-should-be-fired-for-violating-ethics-law-oversight-office-says"
+    }
+   ]
+  },
+  {
+   "id": "fmbecerrahatch",
+   "area": "biden",
+   "level": "executive",
+   "title": "Special Counsel finds HHS Secretary Xavier Becerra violated the Hatch Act",
+   "grade": "g2",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On April 18, 2023 the Office of Special Counsel sent President Biden a report finding that Health and Human Services Secretary Xavier Becerra violated the Hatch Act by expressing support for Sen. Alex Padilla's reelection while speaking in his official capacity at a 2022 event. Discipline of a Senate-confirmed appointee rests with the president; no discipline was reported.",
+   "response": "Becerra called it an 'inadvertent violation.'",
+   "sources": [
+    {
+     "name": "U.S. Office of Special Counsel",
+     "url": "https://osc.gov/news/2023-04-18/osc-issues-report-to-the-president-finding-hhs-secretary-xavier-becerra-violated-the-hatch-act/"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2023/04/us-investigative-agency-says-cabinet-secretary-violated-federal-political-activity-law"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

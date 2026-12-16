@@ -68,12 +68,20 @@
    "title": "Trump Organization tax fraud",
    "grade": "g1",
    "date": "2022",
-   "finding": "Two Trump entities convicted on 17 counts, about $1.6M fine; CFO Weisselberg pleaded guilty. Trump was not charged.",
-   "response": "None retrieved.",
+   "finding": "On December 6, 2022 a Manhattan jury convicted two Trump Organization entities, Trump Corp. and Trump Payroll Corp., on all 17 counts, including scheming to defraud, conspiracy, criminal tax fraud and falsifying business records, over a 13-year scheme giving executives untaxed perks. On January 13, 2023 they were fined about $1.6 million, the legal maximum. Former CFO Allen Weisselberg pleaded guilty and testified. Donald Trump was not personally charged.",
+   "response": "The company said: 'We did nothing wrong and we will appeal this verdict.'",
    "sources": [
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/The_Trump_Organization#Legal_issues"
+    },
+    {
+     "name": "PBS NewsHour: Donald Trump's company found guilty of tax fraud",
+     "url": "https://www.pbs.org/newshour/politics/donald-trumps-company-found-guilty-of-tax-fraud-in-scheme-hatched-by-top-executives"
+    },
+    {
+     "name": "CBS News: Trump Organization ordered to pay $1.6 million fine for criminal tax fraud",
+     "url": "https://www.cbsnews.com/amp/news/trump-organization-sentence-criminal-tax-fraud"
     }
    ],
    "hub": false,
@@ -137,12 +145,20 @@
    "title": "Trump Foundation misuse",
    "grade": "g2",
    "date": "2019",
-   "finding": "Ordered to pay $2M for misusing charity funds, including for the 2016 campaign; foundation dissolved.",
+   "finding": "On November 7, 2019 New York Justice Saliann Scarpulla ruled that Trump breached his fiduciary duty to the Trump Foundation by letting his 2016 campaign direct a veterans' fundraiser before the Iowa caucuses, and ordered him to pay $2 million to charities (the attorney general sought $2.8 million). The judge declined to add penalty damages. The foundation was dissolved and its remaining $1.7 million went to charity.",
    "response": "None retrieved.",
    "sources": [
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Donald_J._Trump_Foundation"
+    },
+    {
+     "name": "NPR: Judge says Trump must pay $2 million over misuse of foundation funds",
+     "url": "https://www.npr.org/2019/11/07/777287610/florida-judge-approves-2-million-settlement-in-trump-foundation-case"
+    },
+    {
+     "name": "PBS NewsHour: Judge orders Trump to pay $2 million for misusing his charitable foundation",
+     "url": "https://www.pbs.org/newshour/politics/judge-orders-trump-to-pay-2-million-for-misusing-his-charitable-foundation"
     }
    ],
    "hub": false,
@@ -189,6 +205,14 @@
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(classified_documents_case)"
+    },
+    {
+     "name": "NPR: Judge dismisses Trump documents case over special counsel appointment",
+     "url": "https://www.npr.org/2024/07/15/g-s1-10379/trump-documents-case-dismissed"
+    },
+    {
+     "name": "NPR: Special counsel Jack Smith appeals ruling tossing Trump's classified documents case",
+     "url": "https://www.npr.org/2024/08/26/g-s1-19642/special-counsel-jack-smith-judge-cannon-appeal-trump-classified-documents"
     }
    ],
    "hub": false,
@@ -212,6 +236,14 @@
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Federal_prosecution_of_Donald_Trump_(2020_election_obstruction_case)"
+    },
+    {
+     "name": "NPR: Special counsel Jack Smith says evidence against Trump was enough to convict him",
+     "url": "https://npr.org/2025/01/14/g-s1-42358/trump-jack-smith-election-report"
+    },
+    {
+     "name": "Lawfare: Justice Dept. releases first volume of Special Counsel Smith's final report",
+     "url": "https://www.lawfaremedia.org/article/justice-dept.-releases-first-volume-of-special-counsel-smith-s-final-report"
     }
    ],
    "hub": false,
@@ -2211,6 +2243,18 @@
     {
      "name": "Wikipedia, Wedtech scandal",
      "url": "https://en.wikipedia.org/wiki/Wedtech_scandal"
+    },
+    {
+     "name": "Reagan Library: Wedtech topic guide",
+     "url": "https://www.reaganlibrary.gov/archives/topic-guide/wedtech"
+    },
+    {
+     "name": "Harvard Crimson (1988): Independent counsel releases report on attorney general",
+     "url": "https://thecrimson.com/article/1988/7/19/independent-counsel-releases-report-pwashington-attorney-general"
+    },
+    {
+     "name": "UPI (1988): Ex-Congressman Biaggi ordered imprisoned",
+     "url": "https://www.upi.com/Archives/1988/11/19/Ex-Congressman-Biaggi-ordered-imprisoned/4874595918800/"
     }
    ],
    "subject": "us-presidency",
@@ -5624,6 +5668,14 @@
     {
      "name": "Encyclopedia.com",
      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/itt-affair"
+    },
+    {
+     "name": "Nixon Library: tape subject log, Apr. 19, 1971 (Nixon to Kleindienst on ITT appeal)",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/forresearchers/find/tapes/finding_aids/tapesubjectlogs/wh002002.pdf"
+    },
+    {
+     "name": "TIME archive: Reopening ITT",
+     "url": "https://time.com/archive/6877759/the-nation-reopening-itt"
     }
    ],
    "subject": "us-presidency",
@@ -7273,6 +7325,14 @@
     {
      "name": "George Mason Law Review: Revisiting the ITT Affair",
      "url": "https://lawreview.gmu.edu/forum/politics-policy-and-antitrust-revisiting-the-itt-affair"
+    },
+    {
+     "name": "Nixon Library: tape subject log, Apr. 19, 1971 (Nixon to Kleindienst on ITT appeal)",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/forresearchers/find/tapes/finding_aids/tapesubjectlogs/wh002002.pdf"
+    },
+    {
+     "name": "TIME archive: Reopening ITT",
+     "url": "https://time.com/archive/6877759/the-nation-reopening-itt"
     }
    ],
    "subject": "us-presidency",
@@ -7751,6 +7811,18 @@
     {
      "name": "Time: The ITT controversy revisited",
      "url": "https://content.time.com/time/magazine/article/0,9171,907661,00.html"
+    },
+    {
+     "name": "Michigan Daily (Bentley Library digital archive), May 1974: Kleindienst pleads guilty",
+     "url": "https://digital.bentley.umich.edu/midaily/mdp.39015071754571/103"
+    },
+    {
+     "name": "Encyclopedia.com: Kleindienst, Richard Gordon",
+     "url": "https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/kleindienst-richard-gordon"
+    },
+    {
+     "name": "Nixon Library: tape subject log, Apr. 19, 1971",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/forresearchers/find/tapes/finding_aids/tapesubjectlogs/wh002002.pdf"
     }
    ],
    "subject": "us-presidency",
@@ -15945,12 +16017,16 @@
    "year": 1997,
    "president": "Bill Clinton",
    "party": "Republican",
-   "finding": "Oregon Rep. Wes Cooley was convicted in 1997 of falsely claiming Korean War service in the state's official voters' pamphlet. He had dropped his 1996 re-election bid as the claims unraveled and was sentenced to probation and a fine.",
+   "finding": "Oregon Rep. Wes Cooley was indicted in December 1996 for lying about his military service (claimed Korean War service) in the 1994 state voters' pamphlet. He had dropped his 1996 re-election bid as the claims unraveled. In March 1997 he accepted a plea agreement, was convicted of lying in an official document, and was sentenced to probation, community service and a fine.",
    "response": "Cooley maintained he had served in Korea on classified duty; the Army found no record.",
    "sources": [
     {
      "name": "Fox News, congressmen convicted",
      "url": "https://www.foxnews.com/story/other-congressmen-convicted-of-crimes"
+    },
+    {
+     "name": "Wikipedia: Wes Cooley (politician)",
+     "url": "https://en.wikipedia.org/wiki/Wes_Cooley_(politician)"
     }
    ],
    "subject": "us-presidency",
@@ -19819,12 +19895,20 @@
    "year": 1865,
    "president": "Andrew Johnson",
    "party": "Democratic",
-   "finding": "While still a sitting member, Harris was tried by a military commission for giving money to paroled Confederate soldiers and sentenced to prison; President Johnson remitted the sentence.",
+   "finding": "In May 1865 the Army tried sitting Maryland Rep. Benjamin G. Harris before a military commission for aiding two paroled Confederate soldiers near Leonardtown, Maryland, in April 1865. He was convicted, sentenced to three years in prison, and barred forever from federal office. President Johnson later remitted the sentence.",
    "response": "Harris called the trial an unconstitutional military prosecution of a civilian.",
    "sources": [
     {
      "name": "Downfall Dictionary",
      "url": "https://downfalldictionary.blogspot.com/2010/06/benjamin-g-harris-two-dollar-treason.html"
+    },
+    {
+     "name": "Kastenberg, A Confederate in Congress: The Civil War Treason Trial of Benjamin Gwinn Harris (UNM Law)",
+     "url": "https://digitalrepository.unm.edu/law_facbookdisplay/58"
+    },
+    {
+     "name": "Voteview: HARRIS, Benjamin Gwinn (1805-1895)",
+     "url": "https://voteview.com/person/4096/benjamin-gwinn-harris"
     }
    ],
    "subject": "us-presidency",
@@ -20481,18 +20565,26 @@
    "id": "hasnow",
    "area": "newdeal",
    "level": "congress",
-   "title": "Former Rep. Donald F. Snow (R-ME) convicted of bribery",
+   "title": "Former Rep. Donald F. Snow (R-ME) imprisoned for embezzling estate funds; pardoned",
    "grade": "g1",
    "date": "1935",
    "year": 1935,
    "president": "Franklin D. Roosevelt",
    "party": "Republican",
-   "finding": "Snow, who served in the House 1929–1933, is recorded as convicted of bribery in 1935.",
+   "finding": "Snow, who served in the House 1929–1933, was sentenced in April 1935 to two to four years in Maine State Prison for converting to his own use funds of two estates for which he was executor. Maine Gov. Louis J. Brann pardoned him on December 19, 1935.",
    "response": "None found.",
    "sources": [
     {
      "name": "Wikipedia: federal politicians convicted of crimes",
      "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    },
+    {
+     "name": "History, Art & Archives, U.S. House: SNOW, Donald Francis",
+     "url": "https://history.house.gov/People/Detail/21949"
+    },
+    {
+     "name": "Wikipedia: Donald F. Snow",
+     "url": "https://en.wikipedia.org/wiki/Donald_F._Snow"
     }
    ],
    "subject": "us-presidency",
@@ -22445,6 +22537,14 @@
     {
      "name": "Wikipedia: List of American federal politicians convicted of crimes",
      "url": "https://Www.wikipedia.org/wiki/List_of_American_federal_politicians_convicted_of_crimes"
+    },
+    {
+     "name": "Roll Call: Ex-Rep. Lukens dies at 79",
+     "url": "https://rollcall.com/2010/05/23/ex-rep-lukens-dies-at-79/"
+    },
+    {
+     "name": "Spokesman-Review (1996): Lukens convicted of taking bribes",
+     "url": "https://www.spokesman.com/stories/1996/mar/16/lukens-convicted-of-taking-bribes"
     }
    ],
    "subject": "us-presidency",
@@ -31022,6 +31122,10 @@
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/BRISPEC_sting_operation"
+    },
+    {
+     "name": "CalMatters: Trump pardon closes book on Shrimpgate scandal",
+     "url": "https://calmatters.org/commentary/2019/05/trump-pardon-closes-book-on-shrimpgate-scandal/"
     }
    ],
    "subject": "us-presidency",
@@ -31039,12 +31143,20 @@
    "year": 1994,
    "president": "Bill Clinton",
    "party": "Republican",
-   "finding": "Nolan, a former Assembly Republican leader, pleaded guilty to a federal racketeering charge arising from the FBI's Shrimpscam sting and served a prison term. He later became a prison-reform advocate. President Trump granted him a full pardon on May 15, 2019.",
-   "response": "None found.",
+   "finding": "Nolan, a former Assembly Republican leader, was charged in 1993 after being videotaped accepting $10,000 in checks from an undercover FBI agent in the Shrimpscam sting. He pleaded guilty to one federal racketeering count (1994, per the White House) and served about two years in prison. He later became a prison-reform advocate. President Trump granted him a full pardon on May 15, 2019.",
+   "response": "Nolan maintained his innocence and said he pleaded guilty to protect his family; the White House cited his reform work.",
    "sources": [
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/BRISPEC_sting_operation"
+    },
+    {
+     "name": "Trump White House archives: Statement regarding executive clemency for Patrick Nolan",
+     "url": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-clemency-patrick-nolan"
+    },
+    {
+     "name": "CalMatters: Trump pardon closes book on Shrimpgate scandal",
+     "url": "https://calmatters.org/commentary/2019/05/trump-pardon-closes-book-on-shrimpgate-scandal/"
     }
    ],
    "subject": "us-presidency",
@@ -34439,7 +34551,7 @@
    "year": 1874,
    "president": "Ulysses S. Grant",
    "party": "Republican",
-   "finding": "In 1874 taxpayer Columbus Alexander was pressing corruption charges against District of Columbia territorial officials, including the Board of Public Works run by Alexander 'Boss' Shepherd. Men working with Secret Service chief Hiram C. Whitley staged a burglary of the U.S. attorney's safe to plant evidence implicating Alexander. Whitley, assistant D.C. district attorney Richard Harrington and lawyer Arthur B. Williams were tried for conspiracy in November 1874; the jury did not convict. Grant's secretary Orville Babcock was indicted in the case in 1876 and acquitted.",
+   "finding": "In 1874 taxpayer Columbus Alexander was pressing corruption charges against District of Columbia territorial officials, including the Board of Public Works run by Alexander 'Boss' Shepherd. Men working with Secret Service chief Hiram C. Whitley staged a burglary of the safe in assistant D.C. district attorney Richard Harrington's office to plant evidence implicating Alexander. Whitley, Harrington and lawyer Arthur B. Williams were tried for conspiracy in November 1874; no one was convicted (contemporary reports say Williams was acquitted and the jury could not agree on Whitley and Harrington), and the case was later dropped after a D.C. court found the jury had been illegally drawn. Grant's secretary Orville Babcock was indicted in the case shortly after his December 1875 Whiskey Ring indictment and was acquitted in 1876.",
    "response": "The defendants denied the charges; Babcock was acquitted and Grant kept him in a federal post.",
    "sources": [
     {
@@ -34449,6 +34561,18 @@
     {
      "name": "East Carolina University Library catalog",
      "url": "https://lib.ecu.edu/catalog-preview/catalog/1287645"
+    },
+    {
+     "name": "History News Network: The last high White House official indicted while in office (Orville Babcock)",
+     "url": "https://www.hnn.us/article/the-last-high-white-house-official-indicted-while-"
+    },
+    {
+     "name": "Library of Congress, Chronicling America: New-York Daily Tribune, Dec. 19, 1874 (safe burglary case)",
+     "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_hugo_ver02/data/sn83030214/00206531198/1874121901/0696.pdf"
+    },
+    {
+     "name": "History.com: The Whiskey Ring and America's first special prosecutor",
+     "url": "https://history.com/news/the-whiskey-ring-and-americas-first-special-prosecutor"
     }
    ],
    "subject": "us-presidency",
@@ -37540,12 +37664,20 @@
    "year": 1978,
    "president": "Jimmy Carter",
    "party": "None",
-   "finding": "In 1978 the Justice Department accused ITT senior vice president Edward J. Gerrity Jr. and former ITT public-relations official Robert Berrellez of perjury in their 1973 Senate testimony about ITT's role in Chile's 1970 presidential election. The cases did not reach a verdict; prosecutors dropped them after defense demands to use classified CIA material at trial, an early example of what critics called 'graymail.'",
+   "finding": "In 1978 the Justice Department charged ITT senior vice president Edward J. Gerrity Jr. and former ITT public-relations official Robert Berrellez with perjury, obstruction and false statements in their 1973 Senate testimony about ITT's role in Chile's 1970 election. In August 1978 the department dropped three of Gerrity's six counts rather than disclose classified material, and in February 1979 it dropped the charges against Berrellez. The defense tactic of demanding classified CIA material, which a Senate Intelligence Committee report called 'graymail,' led to the 1980 Classified Information Procedures Act. The sources found do not confirm how Gerrity's remaining counts ended; neither man was convicted.",
    "response": "The defendants said they had been asked by the CIA to keep its role secret; ITT denied wrongdoing.",
    "sources": [
     {
      "name": "CIA Reading Room (NYT clipping)",
      "url": "https://www.cia.gov/readingroom/document/cia-rdp09t00207r001000030072-3"
+    },
+    {
+     "name": "CIA Reading Room: 3 charges dropped against ITT executive (Washington Star, Aug. 1978)",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp09t00207r001000030079-6"
+    },
+    {
+     "name": "CIA Reading Room: The black art of graymail",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp91-00561r000100070074-3"
     }
    ],
    "subject": "us-presidency",
@@ -57017,6 +57149,13 @@
    "to": "crangel",
    "type": "documented_sequence",
    "why": "The House ethics committee and conduct code created in 1967–68 are the process under which Rangel was censured in 2010."
+  },
+  {
+   "id": "L2163",
+   "from": "witt",
+   "to": "citt",
+   "type": "timing_or_shared_actors",
+   "why": "Same 1971–72 ITT antitrust settlement and convention-pledge affair, filed under the executive and business lanes."
   }
  ],
  "threads": [

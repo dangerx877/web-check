@@ -1,0 +1,282 @@
+{
+ "items": [
+  {
+   "id": "feshad",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project SHAD: Navy ships sprayed with nerve agents and biological simulants; Pentagon denied for decades",
+   "grade": "dt",
+   "date": "1962–1973 (disclosed 2000–2002)",
+   "year": 1964,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "Under Project 112 and its shipboard component SHAD (Shipboard Hazard and Defense), the Defense Department ran chemical and biological warfare tests from 1962 to 1973 involving about 6,000 service members, mostly Navy and Marine Corps. The department first described the tests as simulant-only; declassified fact sheets released from 2000 to May 2002 confirmed that several Pacific tests from 1964 to 1968 used live agents such as sarin and VX. Many participants were not told what they were exposed to. The confirmed record is the Defense Department's own declassified fact sheets and 2002 Senate testimony; long-term health effects studied by the National Academies remain disputed.",
+   "response": "The Defense Department said the tests were defensive, aimed at protecting ships against attack, and released fact sheets so the VA could contact veterans. The tests spanned the Kennedy, Johnson and Nixon administrations.",
+   "sources": [
+    {
+     "name": "VA Public Health: Project 112/SHAD",
+     "url": "https://www.publichealth.va.gov/exposures/shad/basics.asp"
+    },
+    {
+     "name": "Senate Hearing 107-861 (2002)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-107shrg84856/html/CHRG-107shrg84856.htm"
+    },
+    {
+     "name": "DoD release, May 23, 2002 (FAS)",
+     "url": "https://sgp.fas.org/news/2002/05/dod052302.html"
+    }
+   ]
+  },
+  {
+   "id": "fehiss",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Former State Department official Alger Hiss convicted of perjury over Soviet espionage denials",
+   "grade": "g1",
+   "date": "1948–1950",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "After former Communist courier Whittaker Chambers told the House Un-American Activities Committee in 1948 that Hiss had passed State Department documents to Soviet intelligence in the 1930s, Hiss was indicted for perjury because the espionage statute of limitations had run. The first trial ended in a hung jury in July 1949; the second jury convicted him on two counts on January 21, 1950, and he was sentenced to five years.",
+   "response": "Hiss maintained his innocence until his death in 1996. Historians still debate parts of the case, though later releases such as the Venona decrypts are cited by many as supporting Chambers; Truman had called the HUAC probe a 'red herring.'",
+   "sources": [
+    {
+     "name": "FBI History: Alger Hiss",
+     "url": "https://www.fbi.gov/history/famous-cases/alger-hiss"
+    },
+    {
+     "name": "House History: HUAC and Hiss",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/35392?ret=True"
+    },
+    {
+     "name": "Teaching American History",
+     "url": "https://teachingamericanhistory.org/the-long-controversy-over-alger-hiss/"
+    }
+   ]
+  },
+  {
+   "id": "feamerasia",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Amerasia case: 1,700 classified documents found at magazine; espionage charges collapse into minor pleas",
+   "grade": "g1",
+   "date": "1945–1950",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In June 1945 agents raided the offices of Amerasia magazine and found about 1,700 classified State Department, Navy, OSS and Office of War Information documents; six people, including State Department diplomat John S. Service, were arrested. A grand jury declined to indict Service and others; editor Philip Jaffe pleaded guilty and another defendant pleaded no contest to unauthorized possession of government documents, and both received fines. Evidence from warrantless FBI break-ins weakened the prosecution.",
+   "response": "Defendants said the documents were used for journalism, not espionage. Republicans later charged a cover-up; a 1950 Senate (Tydings) subcommittee found no cover-up, a finding Sen. Joseph McCarthy disputed.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Amerasia Case",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/amerasia-case"
+    },
+    {
+     "name": "TIME: The Strange Case of Amerasia",
+     "url": "https://content.time.com/time/magazine/article/0,9171,812633,00.html"
+    }
+   ]
+  },
+  {
+   "id": "feinsull",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Utility magnate Samuel Insull acquitted of mail fraud after his holding-company empire collapses",
+   "grade": "g3",
+   "date": "1932–1935",
+   "year": 1934,
+   "party": "None",
+   "finding": "Samuel Insull's pyramid of utility holding companies, which controlled more than 85 corporations, collapsed in 1932, wiping out the savings of hundreds of thousands of small investors. Insull fled to Europe, was extradited from Turkey, and in 1934 was tried with his son and 15 others for using the mails to defraud; the jury acquitted all defendants. He was also acquitted on separate embezzlement and bankruptcy charges.",
+   "response": "Insull said his companies failed because of the Depression, not fraud, and testified that he had lost his own fortune.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Samuel Insull Trial 1934",
+     "url": "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934"
+    },
+    {
+     "name": "Encyclopedia of Chicago",
+     "url": "https://encyclopedia.chicagohistory.org/pages/2407.html"
+    },
+    {
+     "name": "American Heritage: The Fall of Samuel Insull",
+     "url": "https://americanheritage.com/fall-samuel-insull"
+    }
+   ]
+  },
+  {
+   "id": "fepuhca",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Public Utility Holding Company Act of 1935 breaks up utility pyramids after the Insull crash",
+   "grade": "lw",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Congress passed the Public Utility Holding Company Act in 1935, including a 'death sentence' clause letting the SEC dissolve holding companies more than twice removed from operating utilities. The collapse of the Insull empire was central to the case for the law. It was repealed by the Energy Policy Act of 2005.",
+   "response": "Utility companies lobbied heavily against it, and a Senate probe exposed a utility-funded campaign of fake telegrams to Congress.",
+   "sources": [
+    {
+     "name": "EBSCO: Insull collapse prompts new federal regulation",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/insull-utilities-trusts-collapse-prompts-new-federal"
+    },
+    {
+     "name": "PBS: Electric Nation",
+     "url": "https://www.pbs.org/greatprojects/tour/electricnation_11.html"
+    }
+   ]
+  },
+  {
+   "id": "fefielding",
+   "area": "watergate",
+   "level": "president",
+   "title": "White House 'Plumbers' break into Ellsberg's psychiatrist's office; Ehrlichman, Liddy and two burglars convicted",
+   "grade": "g1",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "tag": "proven_conspiracy",
+   "finding": "In September 1971 the White House Special Investigations Unit ('Plumbers') burglarized the Beverly Hills office of Daniel Ellsberg's psychiatrist seeking material to discredit the Pentagon Papers leaker. In July 1974 a federal jury convicted domestic adviser John Ehrlichman, G. Gordon Liddy, Bernard Barker and Eugenio Martinez of conspiring to violate the psychiatrist's civil rights (18 U.S.C. 241); Ehrlichman was also convicted of perjury and sentenced to 20 months to five years. The D.C. Circuit affirmed in 1976. The break-in's disclosure in 1973 led the judge to dismiss the Espionage Act case against Ellsberg.",
+   "response": "Ehrlichman said he approved only a 'covert' operation to obtain the files, not a burglary, and acted in good faith for national security; the appeals court ruled good-faith belief in legality was no defense. Nixon called the Plumbers a national-security response to leaks.",
+   "sources": [
+    {
+     "name": "United States v. Ehrlichman, 546 F.2d 910 (Justia)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/546/910/204358/"
+    },
+    {
+     "name": "Nixon Library: Fielding break-in 50th anniversary",
+     "url": "https://nixonlibrary.gov/news/fielding-break-50th-anniversary"
+    }
+   ]
+  },
+  {
+   "id": "fehughesrebozo",
+   "area": "watergate",
+   "level": "president",
+   "title": "Howard Hughes's $100,000 cash to Nixon friend Bebe Rebozo, held three years and returned",
+   "grade": "g4",
+   "date": "1969–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Billionaire Howard Hughes's aides delivered $100,000 in cash to Nixon confidant Charles 'Bebe' Rebozo in 1969–1970, while Hughes had antitrust and other matters before the administration. Rebozo said he kept the money in a safe-deposit box and returned it in 1973; Nixon lawyer Herbert Kalmbach testified Rebozo told him some had gone to Nixon's brothers and secretary. The Senate Watergate Committee investigated in a dedicated hearing series and the special prosecutor's task force probed it; no one was charged.",
+   "response": "Rebozo said the cash was a campaign contribution held untouched and returned; Nixon denied any of it was used for his benefit.",
+   "sources": [
+    {
+     "name": "National Archives: Hughes-Rebozo investigation records",
+     "url": "https://www.archives.gov/research/investigations/watergate/hughes-investigation.html"
+    },
+    {
+     "name": "TIME: The $100,000 Misunderstanding",
+     "url": "https://content.time.com/time/magazine/article/0,9171,943658,00.html"
+    }
+   ]
+  },
+  {
+   "id": "fecorpgifts",
+   "area": "watergate",
+   "level": "business",
+   "title": "Gulf Oil, American Airlines, Goodyear and other firms plead guilty to illegal corporate gifts to Nixon's 1972 campaign",
+   "grade": "g1",
+   "date": "1973–1975",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Watergate Special Prosecutor Archibald Cox's office charged corporations and executives with violating the federal ban on corporate campaign contributions; Gulf Oil ($100,000), American Airlines ($55,000), Goodyear ($40,000), Braniff and others pleaded guilty in 1973, followed by more firms through 1975. Fines were small, typically $5,000 per company and $1,000 per officer. Follow-on SEC enforcement uncovered corporate slush funds and foreign bribes, feeding into the 1976 SEC report on questionable payments.",
+   "response": "Several companies said they were solicited by Nixon fund-raisers and feared consequences if they refused; American Airlines disclosed its gift voluntarily.",
+   "sources": [
+    {
+     "name": "TIME: Two Kinds of Losers (1973)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,907765,00.html"
+    },
+    {
+     "name": "SEC Historical Society: Watergate and enforcement",
+     "url": "https://www.sechistorical.org/museum/galleries/enf/enf04c_watergate.php"
+    },
+    {
+     "name": "National Archives: Campaign contributions task force",
+     "url": "https://www.archives.gov/research/investigations/watergate/campaign-contributions.html"
+    }
+   ]
+  },
+  {
+   "id": "fenixontax",
+   "area": "watergate",
+   "level": "president",
+   "title": "Joint tax committee finds Nixon's papers deduction improper; he pays about $465,000 in back taxes and interest",
+   "grade": "g2",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After reports that Nixon paid very little income tax in 1970–1971, he asked Congress's Joint Committee on Internal Revenue Taxation to review his returns. In April 1974 the committee and the IRS found that a deduction of about $576,000 for donating his vice-presidential papers was improper (the deed was backdated after the deadline) and that some income went unreported; the IRS assessed a deficiency of $432,787 plus interest. The committee made no finding of fraud; a White House aide and a lawyer were later charged over the backdated deed.",
+   "response": "Nixon said he relied on his advisers, had asked for the review himself, and agreed to pay the full amount.",
+   "sources": [
+    {
+     "name": "National Archives: Nixon taxes investigation",
+     "url": "https://www.archives.gov/research/investigations/watergate/nixon-taxes.html"
+    },
+    {
+     "name": "American Presidency Project: White House statement on tax returns",
+     "url": "https://www.presidency.ucsb.edu/documents/white-house-statement-about-the-presidents-income-tax-returns"
+    }
+   ]
+  },
+  {
+   "id": "feblaine",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Mulligan letters: Speaker James G. Blaine (R-ME) accused of favors for a railroad; House probe fades",
+   "grade": "g4",
+   "date": "1876–1884",
+   "year": 1876,
+   "party": "Republican",
+   "finding": "In 1876 a House committee investigated whether Blaine, while Speaker, had used his office to help the Little Rock and Fort Smith Railroad in exchange for profitable bond deals. Bookkeeper James Mulligan testified he held Blaine's letters to Boston businessman Warren Fisher; Blaine obtained them and read selected passages on the House floor on June 5, 1876. The inquiry ended without findings after Blaine moved to the Senate; more letters ('Burn this letter') resurfaced in 1884 and hurt his presidential campaign.",
+   "response": "Blaine denied wrongdoing and said the letters showed only ordinary business dealings.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Mulligan Letters",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/mulligan-letters"
+    },
+    {
+     "name": "House History: James G. Blaine",
+     "url": "https://history.house.gov/People/Detail/9445"
+    },
+    {
+     "name": "HarpWeek: 1884 election overview",
+     "url": "https://elections.harpweek.com/1884/Overview-1884-4.asp"
+    }
+   ]
+  },
+  {
+   "id": "fesandcreek",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Sand Creek massacre: congressional committee condemns Col. Chivington; no one tried",
+   "grade": "g2",
+   "date": "1864–1865",
+   "year": 1864,
+   "president": "Abraham Lincoln",
+   "party": "None",
+   "finding": "On November 29, 1864, Colorado volunteer troops under Col. John Chivington attacked a Cheyenne and Arapaho camp at Sand Creek that believed it was under U.S. protection, killing more than 150 people, mostly women, children and elderly. The Joint Committee on the Conduct of the War's January 1865 report called it a deliberately planned 'foul and dastardly massacre' and urged removal of territorial Governor John Evans, who was forced to resign; an Army commission also condemned it. Chivington had left the service and was never court-martialed. The 1865 Little Arkansas Treaty acknowledged U.S. responsibility and promised reparations.",
+   "response": "Chivington testified that the camp was hostile and that he fought a legitimate battle; the committee rejected his account.",
+   "sources": [
+    {
+     "name": "National Park Service: John Chivington",
+     "url": "https://www.nps.gov/people/john-chivington.htm"
+    },
+    {
+     "name": "Joint Committee report, Massacre of Cheyenne Indians (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01277_00_00-021-0026-0000/pdf/SERIALSET-01277_00_00-021-0026-0000.pdf"
+    },
+    {
+     "name": "Northwestern University John Evans Study Committee report",
+     "url": "https://www.northwestern.edu/faculty-senate/documents/faculty-assembly/Assembly_2014_June_2_14/FULL%20REPORT%20John%20Evans%20Committee%20Report%20Sand%20Creek%20Massacre.pdf"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

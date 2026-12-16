@@ -773,7 +773,7 @@
 <node id="hamichaelson"><data key="title">Rep. M. Alfred Michaelson (R-IL) indicted over liquor in his trunks; cleared</data><data key="grade">Charged, then dropped</data><data key="area">gilded</data></node>
 <node id="hashoemaker"><data key="title">Rep. Francis Shoemaker (Farmer-Labor-MN) elected after Leavenworth term</data><data key="grade">Criminal conviction</data><data key="area">gilded</data></node>
 <node id="harowbottom"><data key="title">Rep. Harry Rowbottom (R-IN) convicted of taking bribes for post office jobs</data><data key="grade">Criminal conviction</data><data key="area">gilded</data></node>
-<node id="hasnow"><data key="title">Former Rep. Donald F. Snow (R-ME) convicted of bribery</data><data key="grade">Criminal conviction</data><data key="area">newdeal</data></node>
+<node id="hasnow"><data key="title">Former Rep. Donald F. Snow (R-ME) imprisoned for embezzling estate funds; pardoned</data><data key="grade">Criminal conviction</data><data key="area">newdeal</data></node>
 <node id="hahoeppel"><data key="title">Rep. John H. Hoeppel (D-CA) convicted of conspiring to sell a West Point appointment</data><data key="grade">Criminal conviction</data><data key="area">newdeal</data></node>
 <node id="scfortas"><data key="title">Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal</data><data key="grade">Documented conflict, legality disputed</data><data key="area">watergate</data></node>
 <node id="schaynsworth"><data key="title">Senate rejects Nixon nominee Clement Haynsworth over stock-holding conflicts</data><data key="grade">Court or GAO ruled against him or found the act unlawful</data><data key="area">watergate</data></node>
@@ -3711,5 +3711,6 @@
 <edge id="L2160" source="ggarfield" target="fpendleton"><data key="type">documented_sequence</data><data key="why">Garfield's assassination by a disappointed office-seeker led to the Pendleton Act's merit hiring.</data></edge>
 <edge id="L2161" source="wsenethics" target="seensign"><data key="type">documented_sequence</data><data key="why">The Senate ethics committee created after the Bobby Baker case found 'substantial credible evidence' against Ensign in 2011 and referred him to the Justice Department.</data></edge>
 <edge id="L2162" source="hmhousecode" target="crangel"><data key="type">documented_sequence</data><data key="why">The House ethics committee and conduct code created in 1967–68 are the process under which Rangel was censured in 2010.</data></edge>
+<edge id="L2163" source="witt" target="citt"><data key="type">timing_or_shared_actors</data><data key="why">Same 1971–72 ITT antitrust settlement and convention-pledge affair, filed under the executive and business lanes.</data></edge>
 </graph>
 </graphml>
