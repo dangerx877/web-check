@@ -539,7 +539,7 @@
    "president": "Donald Trump",
    "party": "Republican",
    "finding": "The House Oversight Committee's Task Force on the Declassification of Federal Secrets, chaired by Rep. Anna Paulina Luna (R-FL), heard from journalists and researchers including Jefferson Morley, who testified on the CIA's handling of Joannides and Oswald files and urged release of remaining records. The task force made no formal finding on the assassination.",
-   "response": "Democratic members said the hearings aired theories without new evidence; the CIA said it was complying with the executive order.",
+   "response": "None found.",
    "sources": [
     {
      "name": "House Oversight (Morley testimony)",
@@ -628,8 +628,8 @@
   {
    "from": "jfhsca",
    "to": "jfrecordsact",
-   "type": "s",
-   "why": "Lingering doubts after the HSCA and the release of HSCA records were central to the 1992 Records Act."
+   "type": "t",
+   "why": "Public doubt left by the HSCA's 'probable conspiracy' finding and the sealing of its records formed the backdrop to the 1992 Act."
   },
   {
    "from": "jfrecordsact",

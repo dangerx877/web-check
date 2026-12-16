@@ -1,0 +1,709 @@
+{
+ "items": [
+  {
+   "id": "nnattacks",
+   "area": "recent",
+   "level": "executive",
+   "title": "September 11 attacks: al-Qaeda hijackers kill nearly 3,000 people",
+   "grade": "dt",
+   "date": "Sept. 11, 2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Nineteen al-Qaeda hijackers, 15 of them Saudi citizens, seized four airliners and crashed them into the World Trade Center, the Pentagon and a field near Shanksville, Pennsylvania. Nearly 3,000 people were killed. The 9/11 Commission traced the plot to Osama bin Laden and Khalid Sheikh Mohammed.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nnjointinq",
+   "area": "recent",
+   "level": "congress",
+   "title": "Joint Congressional Inquiry finds systemic intelligence failures before 9/11",
+   "grade": "g2",
+   "date": "2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The House and Senate intelligence committees' 2002 Joint Inquiry, co-chaired by Sen. Bob Graham and Rep. Porter Goss, documented missed warnings and poor information-sharing between the CIA and FBI, including on future hijackers Khalid al-Mihdhar and Nawaf al-Hazmi. Its December 2002 report recommended a cabinet-level Director of National Intelligence. A 28-page final section on possible foreign support was kept classified.",
+   "response": "The CIA and FBI acknowledged information-sharing problems but disputed some characterizations of specific missed opportunities.",
+   "sources": [
+    {
+     "name": "FAS: Joint Inquiry staff statement, Sept. 2002",
+     "url": "https://irp.fas.org/congress/2002_hr/092002hill.html"
+    }
+   ]
+  },
+  {
+   "id": "nn28pages",
+   "area": "recent",
+   "level": "executive",
+   "title": "Classified '28 pages' on possible Saudi government links to hijackers released after 13 years",
+   "grade": "g5",
+   "date": "2002–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The final section of the 2002 Joint Inquiry report, classified by the Bush administration, described circumstantial evidence that some hijackers received support from individuals connected to the Saudi government. The Obama administration declassified it with redactions on July 15, 2016. The pages contained leads, not proof; the 9/11 Commission had found 'no evidence that the Saudi government as an institution or senior Saudi officials individually funded' al-Qaeda, though it did not rule out lower-level support.",
+   "response": "Saudi Foreign Minister Adel al-Jubeir welcomed the release and said it should put questions about Saudi Arabia's role to rest. Former Sen. Bob Graham said the pages 'point a very strong finger' at Saudi Arabia.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/13-year-wait-28-pages-911-inquiry-will-released"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/ncna610286"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2016/07/16/declassified-911-report-saudi-ties/"
+    }
+   ]
+  },
+  {
+   "id": "nnfbicia2005",
+   "area": "recent",
+   "level": "executive",
+   "title": "2005 joint FBI-CIA review finds no evidence of Saudi government involvement in 9/11",
+   "grade": "nf",
+   "date": "2005 (released 2016)",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "A 2005 joint CIA-FBI assessment, released alongside the 28 pages in 2016 (the 'File 17' material), found no evidence that the Saudi government or members of the royal family knowingly supported the attacks. It noted support by Saudi officials and entities for individuals tied to terrorist organizations more broadly.",
+   "response": "Saudi Arabia cited the finding as confirming it had no role.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (File 17)",
+     "url": "https://www.pbs.org/newshour/politics/u-s-declassifies-file-17-offering-clues-into-secret-pages-of-911-report"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/ncna610286"
+    }
+   ]
+  },
+  {
+   "id": "nncommission",
+   "area": "recent",
+   "level": "congress",
+   "title": "9/11 Commission Report: 'failure of imagination' and ten missed operational opportunities",
+   "grade": "g2",
+   "date": "2002–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The bipartisan National Commission on Terrorist Attacks, chaired by Thomas Kean and Lee Hamilton, issued its final report in July 2004. It found failures of imagination, policy, capabilities and management across the CIA, FBI, FAA and NORAD, and listed ten operational opportunities to disrupt the plot, eight involving al-Mihdhar and al-Hazmi. It recommended a National Intelligence Director and a National Counterterrorism Center.",
+   "response": "The Bush administration initially opposed creating the commission and resisted testimony by National Security Adviser Condoleezza Rice before agreeing; it later backed most recommendations.",
+   "sources": [
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2004/jul/23/report-lists-missed-chances-to-derail-plot"
+    }
+   ]
+  },
+  {
+   "id": "nnmihdhar",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA failed to tell FBI or watchlist future hijackers al-Mihdhar and al-Hazmi",
+   "grade": "g2",
+   "date": "2000–2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The CIA tracked al-Mihdhar and al-Hazmi to an al-Qaeda meeting in Kuala Lumpur in January 2000 and knew al-Mihdhar held a U.S. visa, but the 9/11 Commission found it did not pass this to the FBI or place them on a watchlist until late August 2001, after both were in the United States. The Justice Department inspector general found five points at which the FBI learned, or could have learned, more about the two men.",
+   "response": "CIA officials disputed the Commission's conclusion that the FBI was never told.",
+   "sources": [
+    {
+     "name": "DOJ Inspector General, ch. 5",
+     "url": "https://oig.justice.gov/special/s0606/chapter5.htm"
+    },
+    {
+     "name": "9/11 Commission staff statement 2 (FAS)",
+     "url": "https://irp.fas.org/congress/2004_rpt/staff_statement_2.pdf"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2004/jul/23/report-lists-missed-chances-to-derail-plot"
+    }
+   ]
+  },
+  {
+   "id": "nnpdb",
+   "area": "recent",
+   "level": "president",
+   "title": "August 6, 2001 President's Daily Brief: 'Bin Ladin Determined To Strike in US'",
+   "grade": "g4",
+   "date": "Aug. 6, 2001 (declassified Apr. 2004)",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Five weeks before the attacks, President Bush received a CIA brief titled 'Bin Ladin Determined To Strike in US,' citing reporting on bin Laden's intent to attack inside the U.S., FBI observations of suspicious activity consistent with hijacking preparations, and a May 2001 threat call. The White House declassified it on April 10, 2004 under pressure from the 9/11 Commission, which found the government's response to the summer 2001 threat surge inadequate.",
+   "response": "The White House said the brief was historical, prepared in response to the President's own questions, and contained no specific warning of time, place or method.",
+   "sources": [
+    {
+     "name": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/node/2068570"
+    },
+    {
+     "name": "White House fact sheet, 2004",
+     "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/text/20040410-5.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2004/04/11/1832767/white-house-releases-qaeda-briefing"
+    }
+   ]
+  },
+  {
+   "id": "nnnorad",
+   "area": "recent",
+   "level": "executive",
+   "title": "9/11 Commission weighed DOJ referral over inaccurate NORAD and FAA testimony",
+   "grade": "g2",
+   "date": "2003–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Commission staff concluded that NORAD and FAA accounts of the air-defense response were inaccurate; a NORAD officer's 2003 testimony put notification about United 93 at 9:16 a.m., while the Commission found the military was not notified until 10:07 a.m. The Commission considered a criminal referral but sent the matter to the Defense and Transportation inspectors general. The DoD IG found DoD did not accurately report to the Commission; the DOT IG found no knowing false statements by FAA officials but that three executives failed to correct an inaccurate timeline and recommended administrative action.",
+   "response": "NORAD and FAA officials said the errors came from confusion and faulty records, not intent to deceive.",
+   "sources": [
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2006/08/911-panel-weighed-asking-doj-to-probe"
+    },
+    {
+     "name": "DOT Inspector General report (archived)",
+     "url": "https://webarchive.library.unt.edu/web/20161103193523/https://www.oig.dot.gov/sites/default/files/cc2006085.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/9-11-commissioners-expose-obstructions/"
+    }
+   ]
+  },
+  {
+   "id": "nntapes",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA destroys interrogation videotapes after withholding them from 9/11 Commission; no charges",
+   "grade": "nf",
+   "date": "2005–2010",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On November 9, 2005, CIA clandestine service chief Jose Rodriguez ordered the destruction of 92 videotapes of the interrogations of Abu Zubaydah and Abd al-Rahim al-Nashiri. The tapes' existence had not been disclosed to the 9/11 Commission, which had sought interrogation records; documents released in ACLU litigation confirmed the destruction. Special prosecutor John Durham investigated whether the destruction was meant to conceal evidence from Congress, the courts and the Commission, and in November 2010 declined to bring charges.",
+   "response": "The CIA said the tapes were destroyed to protect the identities of interrogators. Commission co-chairs Kean and Hamilton said the agency had impeded their investigation.",
+   "sources": [
+    {
+     "name": "Justice Department statement",
+     "url": "https://www.justice.gov/archives/opa/pr/department-justice-statement-investigation-destruction-videotapes-cia-personnel"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/11/09/131184938/no-charges-in-destruction-of-cia-interrogation-tapes"
+    },
+    {
+     "name": "JURIST",
+     "url": "https://www.jurist.org/news/2010/11/no-charges-to-be-filed-in-cia-videotape-destruction-case/"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "nnencore",
+   "area": "biden",
+   "level": "executive",
+   "title": "FBI 'Operation Encore' records on Saudi officials' contacts with hijackers withheld, then released",
+   "grade": "g5",
+   "date": "2007–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The FBI's Operation Encore investigated whether Saudi nationals, including Omar al-Bayoumi and consular official Fahad al-Thumairy, knowingly helped al-Mihdhar and al-Hazmi in San Diego and Los Angeles. For years the Justice Department told the court in the families' lawsuit that key documents could not be disclosed; in September 2021 the FBI released a declassified April 2016 Encore summary describing Bayoumi's contacts with the hijackers and links to Saudi government officials, without final conclusions.",
+   "response": "Bayoumi and al-Thumairy denied any role. The Saudi embassy said 'any allegation that Saudi Arabia is complicit in the September 11 attacks is categorically false.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/09/12/1036389448/biden-declassifies-secret-fbi-report-detailing-saudi-nationals-connections-to-9"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/declassifying-the-9-11-investigation"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/investigations/feds-closed-probe-three-saudi-nationals-suspected-helping-911-hijacker-rcna4488"
+    }
+   ]
+  },
+  {
+   "id": "nnbideneo",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden orders declassification review of FBI 9/11 investigation records",
+   "grade": "ac",
+   "date": "Sept. 2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Facing pressure from 9/11 families who said they would oppose his attendance at 20th-anniversary events, President Biden issued an executive order on September 3, 2021 directing the Justice Department and other agencies to review FBI 9/11 investigation records for declassification within six months. The first document was released on September 11, 2021, followed by hundreds of pages of further records.",
+   "response": "Families welcomed the releases but said material on Saudi government ties remained redacted.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2021/09/12/1036389448/biden-declassifies-secret-fbi-report-detailing-saudi-nationals-connections-to-9"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/fbi-september-11-hijackers-record-declassified"
+    }
+   ]
+  },
+  {
+   "id": "nnjasta",
+   "area": "recent",
+   "level": "congress",
+   "title": "JASTA lets 9/11 families sue Saudi Arabia; Congress overrides Obama's only successful veto",
+   "grade": "lw",
+   "date": "Sept. 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The Justice Against Sponsors of Terrorism Act narrowed foreign sovereign immunity so U.S. victims of terrorism could sue foreign governments for supporting attacks on U.S. soil. President Obama vetoed it, warning of exposure of U.S. officials abroad; on September 28, 2016 the Senate voted 97–1 and the House 348–77 to override, the only override of his presidency.",
+   "response": "Obama called the override a 'mistake' and a dangerous precedent; Saudi Arabia lobbied against the law.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2016/09/28/495709481/sept-11-lawsuits-vote-today-could-be-first-reversal-of-an-obama-veto"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/senate-overrides-obamas-veto-911-bill"
+    },
+    {
+     "name": "ASIL",
+     "url": "https://www.asil.org/blogs/us-congress-votes-override-veto-911-victims-bill-september-28-2016"
+    }
+   ]
+  },
+  {
+   "id": "nnsaudisuit",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Judge lets 9/11 families' suit against Saudi Arabia proceed, citing 'reasonable evidence' on two Saudi officials",
+   "grade": "g5",
+   "date": "Aug. 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In August 2025 Judge George Daniels of the Southern District of New York denied Saudi Arabia's motion to dismiss under JASTA, finding plaintiffs had offered reasonable evidence that Omar al-Bayoumi and Fahad al-Thumairy were directed by Saudi officials to assist the hijackers. The ruling concerned jurisdiction, not the merits. He dismissed claims against two Saudi banks and a construction company tied to the bin Laden family. Daniels had dismissed the families' claims on sovereign-immunity grounds in 2015, before JASTA.",
+   "response": "Saudi Arabia 'categorically denies' the allegations and argued sovereign immunity.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-families-911-victims-sue-saudi-arabia-over-hijackers"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/federal-judge-ny-allows-families-911-victims-sue-saudi-arabia-alleged-supported-al-qaeda/17677566/"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/saudi-arabia-september-11-lawsuit-trial-qaida"
+    }
+   ]
+  },
+  {
+   "id": "nnsaddamlink",
+   "area": "recent",
+   "level": "president",
+   "title": "Bush administration claims of a Saddam Hussein–al-Qaeda link contradicted by 9/11 Commission and Senate",
+   "grade": "g6",
+   "date": "2002–2006",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "President Bush and Vice President Cheney repeatedly asserted ties between Saddam Hussein's Iraq and al-Qaeda while making the case for war. The 9/11 Commission found 'no evidence' that contacts 'developed into a collaborative operational relationship' and 'no credible evidence that Iraq and al Qaeda cooperated on attacks against the United States.' The Senate Intelligence Committee's September 2006 report disclosed the CIA's conclusion that Saddam's government did not harbor or turn a blind eye to Abu Musab al-Zarqawi.",
+   "response": "Cheney disputed the findings, saying the administration had seen evidence of contacts and pointing to Zarqawi's presence in Baghdad; the Commission said it had seen the same information.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/9-11-panel-no-qaeda-iraq-link/"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2004/06/bush-contradicted-on-iraq-al-qaeda"
+    },
+    {
+     "name": "Congressional Record, Sept. 8, 2006",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2006-09-08/html/CREC-2006-09-08-pt1-PgS9243.htm"
+    }
+   ]
+  },
+  {
+   "id": "nnirtpa",
+   "area": "recent",
+   "level": "congress",
+   "title": "Intelligence Reform Act of 2004 creates Director of National Intelligence and counterterrorism center",
+   "grade": "lw",
+   "date": "Dec. 2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Acting on the 9/11 Commission's recommendations, Congress passed the Intelligence Reform and Terrorism Prevention Act, signed December 17, 2004. It created the Office of the Director of National Intelligence to head the intelligence community, the National Counterterrorism Center and the Privacy and Civil Liberties Oversight Board, the largest overhaul since the National Security Act of 1947.",
+   "response": "Some Pentagon allies in Congress resisted ceding control of intelligence budgets; critics later said the DNI lacked full authority.",
+   "sources": [
+    {
+     "name": "ODNI history",
+     "url": "https://archive.dni.gov/index.php/who-we-are/history"
+    },
+    {
+     "name": "CIA Studies in Intelligence: IRTPA",
+     "url": "https://www.cia.gov/resources/csi/static/2-IRTPA-Creating-the-Legislation.pdf"
+    },
+    {
+     "name": "FAS: IRTPA text",
+     "url": "https://irp.fas.org/dni/reform-ocr.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nnzadroga",
+   "area": "recent",
+   "level": "congress",
+   "title": "Zadroga Act funds care for sick 9/11 responders; WTC Health Program extended to 2090",
+   "grade": "ac",
+   "date": "2010–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The James Zadroga 9/11 Health and Compensation Act of 2010 created the World Trade Center Health Program for responders and survivors exposed to Ground Zero toxins and reopened the Victim Compensation Fund. In December 2015 Congress reauthorized the health program for 75 years, through 2090, and the VCF for five years.",
+   "response": "Supporters, including responders and comedian Jon Stewart, campaigned for years against lapses; some members opposed the cost.",
+   "sources": [
+    {
+     "name": "CDC WTC Health Program laws",
+     "url": "https://www.cdc.gov/WTC/laws.html"
+    },
+    {
+     "name": "CDC WTC history",
+     "url": "https://www.cdc.gov/WTC/history.html"
+    }
+   ]
+  },
+  {
+   "id": "nnvcf2019",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Never Forget the Heroes Act funds the 9/11 Victim Compensation Fund through 2090",
+   "grade": "ac",
+   "date": "July 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "After the Victim Compensation Fund announced cuts to awards as claims for cancers and other illnesses rose, Congress passed the Never Forget the Heroes Act, signed in July 2019, extending the VCF's claim deadline to October 2090 and funding it fully.",
+   "response": "Sen. Rand Paul and Sen. Mike Lee briefly held up the bill over spending offsets.",
+   "sources": [
+    {
+     "name": "Congressional Record, July 12, 2019",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2019-07-12/html/CREC-2019-07-12-pt1-PgH5743-2.htm"
+    },
+    {
+     "name": "CDC WTC Health Program laws",
+     "url": "https://www.cdc.gov/WTC/laws.html"
+    }
+   ]
+  },
+  {
+   "id": "nnliv",
+   "area": "biden",
+   "level": "business",
+   "title": "9/11 families protest Saudi-funded LIV Golf tournament at Trump's Bedminster club",
+   "grade": "g4",
+   "date": "July 2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump's Bedminster, N.J., club hosted a tournament of LIV Golf, funded by Saudi Arabia's Public Investment Fund, July 29–31, 2022. Groups of 9/11 families, including 9/11 Justice and 9/11 Families United, asked him to cancel it, citing the declassified FBI records on Saudi links to the hijackers, and protested near the club. Trump publicly encouraged golfers to take LIV's money.",
+   "response": "Trump said 'nobody's gotten to the bottom of 9/11' and defended the event; LIV said the families had its 'deepest sympathy' and that golf is 'a force for good.' Saudi Arabia denies any role in 9/11.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2022/07/18/9/11-families-slam-trump-for-hosting-saudi-funded-liv-golf-tournament.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/07/18/911-families-trump-saudi-arabia-liv-golf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-liv-golf-tournament-saudi-arabia-9-11-families"
+    }
+   ]
+  },
+  {
+   "id": "nnnist",
+   "area": "recent",
+   "level": "executive",
+   "title": "Official investigations reject 'inside job' and controlled-demolition claims",
+   "grade": "g6",
+   "date": "2004–2008",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The 9/11 Commission attributed the attacks to al-Qaeda. The National Institute of Standards and Technology's investigations of the Twin Towers (2005) and WTC 7 (2008) found the collapses resulted from aircraft impact damage and fires, and NIST stated it found no corroborating evidence for claims that the buildings were brought down by pre-planted explosives. No official investigation has supported 'inside job' theories.",
+   "response": "Advocacy groups dispute NIST's analysis; NIST published detailed FAQs answering their claims.",
+   "sources": [
+    {
+     "name": "NIST: FAQs on WTC towers investigation",
+     "url": "https://www.nist.gov/el/faqs-nist-wtc-towers-investigation"
+    },
+    {
+     "name": "NIST: WTC 7 investigation FAQ",
+     "url": "https://nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+    },
+    {
+     "name": "9/11 Commission Report (Yale Avalon)",
+     "url": "https://avalon.law.yale.edu/sept11/911Report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nnksmplea",
+   "area": "trump2",
+   "level": "courts",
+   "title": "Appeals court lets Pentagon cancel plea deals for Khalid Sheikh Mohammed and two co-defendants",
+   "grade": "wn",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Military prosecutors in 2024 reached plea deals letting Khalid Sheikh Mohammed and two co-defendants plead guilty in exchange for life sentences without the death penalty, after years of pretrial litigation over evidence obtained by CIA torture. Defense Secretary Lloyd Austin withdrew the deals days later; a military judge and military appeals court said he could not. On July 11, 2025 a divided D.C. Circuit panel ruled Austin had authority to withdraw, voiding the deals.",
+   "response": "Many 9/11 families opposed the deals; others favored them to end the case. Defense lawyers weighed further appeals.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/11/nx-s1-5464835/guantanamo-gitmo-9-11-plea-deal-ruling"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/appeals-court-throws-out-plea-deal-for-alleged-mastermind-behind-9-11-attacks"
+    },
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/u.s.-court-of-appeals-allows-withdrawal-from-9-11-pleas"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "nnattacks",
+   "to": "nnjointinq",
+   "type": "s",
+   "why": "The attacks prompted the House and Senate intelligence committees' 2002 Joint Inquiry."
+  },
+  {
+   "from": "nnattacks",
+   "to": "nncommission",
+   "type": "s",
+   "why": "Congress created the 9/11 Commission in 2002 to investigate the attacks."
+  },
+  {
+   "from": "nnjointinq",
+   "to": "nn28pages",
+   "type": "s",
+   "why": "The 28 pages were the classified final section of the Joint Inquiry report."
+  },
+  {
+   "from": "nn28pages",
+   "to": "nnfbicia2005",
+   "type": "t",
+   "why": "The 2005 FBI-CIA review of the 28 pages' leads was released the same day as the pages."
+  },
+  {
+   "from": "nn28pages",
+   "to": "nnjasta",
+   "type": "t",
+   "why": "The July 2016 release fed the push that produced JASTA's veto override two months later."
+  },
+  {
+   "from": "nnjointinq",
+   "to": "nnmihdhar",
+   "type": "s",
+   "why": "The Joint Inquiry first documented the CIA-FBI failure to share information on al-Mihdhar and al-Hazmi."
+  },
+  {
+   "from": "nncommission",
+   "to": "nnmihdhar",
+   "type": "s",
+   "why": "The Commission found eight of its ten missed operational opportunities involved the two hijackers."
+  },
+  {
+   "from": "nncommission",
+   "to": "nnpdb",
+   "type": "s",
+   "why": "Commission pressure led the White House to declassify the August 6, 2001 brief."
+  },
+  {
+   "from": "nncommission",
+   "to": "nnnorad",
+   "type": "s",
+   "why": "Commission staff identified the inaccurate NORAD and FAA accounts and referred them to inspectors general."
+  },
+  {
+   "from": "nncommission",
+   "to": "nntapes",
+   "type": "s",
+   "why": "The CIA did not disclose interrogation tapes to the Commission and later destroyed them."
+  },
+  {
+   "from": "nntapes",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "The destroyed tapes recorded interrogations later documented in the Senate report on the CIA program."
+  },
+  {
+   "from": "nntapes",
+   "to": "ptorturememo",
+   "type": "t",
+   "why": "The taped interrogations used techniques the OLC memos authorized."
+  },
+  {
+   "from": "nncommission",
+   "to": "nnirtpa",
+   "type": "s",
+   "why": "IRTPA enacted the Commission's recommendation for a national intelligence director and counterterrorism center."
+  },
+  {
+   "from": "nnjointinq",
+   "to": "nnirtpa",
+   "type": "s",
+   "why": "The Joint Inquiry first recommended a cabinet-level Director of National Intelligence."
+  },
+  {
+   "from": "nncommission",
+   "to": "nnsaddamlink",
+   "type": "s",
+   "why": "The Commission's finding of no collaborative operational relationship contradicted administration claims."
+  },
+  {
+   "from": "nnsaddamlink",
+   "to": "piraqwmd",
+   "type": "t",
+   "why": "The al-Qaeda link claim was made alongside the unsubstantiated WMD claims in the case for the Iraq war."
+  },
+  {
+   "from": "nnmihdhar",
+   "to": "nnencore",
+   "type": "s",
+   "why": "Operation Encore investigated who helped al-Mihdhar and al-Hazmi after they arrived in California."
+  },
+  {
+   "from": "nnencore",
+   "to": "nnbideneo",
+   "type": "s",
+   "why": "Biden's order led to the September 2021 release of the Encore summary."
+  },
+  {
+   "from": "nnbideneo",
+   "to": "nnsaudisuit",
+   "type": "s",
+   "why": "Declassified FBI records were used as evidence in the families' case against Saudi Arabia."
+  },
+  {
+   "from": "nnjasta",
+   "to": "nnsaudisuit",
+   "type": "s",
+   "why": "JASTA supplied the jurisdiction the court relied on in letting the suit proceed."
+  },
+  {
+   "from": "nnfbicia2005",
+   "to": "nnsaudisuit",
+   "type": "t",
+   "why": "Saudi Arabia cited official findings of no institutional involvement while the court found evidence on two officials sufficient for jurisdiction."
+  },
+  {
+   "from": "nnencore",
+   "to": "nnliv",
+   "type": "s",
+   "why": "Families cited the declassified FBI records on Saudi links when protesting LIV Golf at Trump's club."
+  },
+  {
+   "from": "nnliv",
+   "to": "fopifaffinity",
+   "type": "t",
+   "why": "The Saudi Public Investment Fund funded both LIV Golf and Kushner's Affinity Partners."
+  },
+  {
+   "from": "nnliv",
+   "to": "fosaudihotel",
+   "type": "t",
+   "why": "Both items record Saudi-linked money flowing to Trump properties."
+  },
+  {
+   "from": "nnliv",
+   "to": "comaldives",
+   "type": "t",
+   "why": "Trump business ties with Saudi partners continued after the LIV events."
+  },
+  {
+   "from": "nnliv",
+   "to": "fokhashoggi",
+   "type": "t",
+   "why": "Families and critics cited the Khashoggi killing alongside 9/11 in objecting to Saudi sportswashing."
+  },
+  {
+   "from": "nnliv",
+   "to": "t911",
+   "type": "t",
+   "why": "Both concern Trump's public statements about 9/11."
+  },
+  {
+   "from": "nnattacks",
+   "to": "nnzadroga",
+   "type": "s",
+   "why": "Illnesses among responders exposed to Ground Zero dust led to the Zadroga Act."
+  },
+  {
+   "from": "nnzadroga",
+   "to": "nnvcf2019",
+   "type": "s",
+   "why": "The 2019 law extended the compensation fund that Zadroga reopened and the 2015 reauthorization left short-funded."
+  },
+  {
+   "from": "nnattacks",
+   "to": "nnnist",
+   "type": "s",
+   "why": "NIST's building investigations examined the collapses caused by the attacks."
+  },
+  {
+   "from": "nnattacks",
+   "to": "nnksmplea",
+   "type": "s",
+   "why": "The plea deals concerned the accused planners of the attacks."
+  },
+  {
+   "from": "nnksmplea",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "Evidence from CIA torture of the defendants complicated their prosecution for years."
+  },
+  {
+   "from": "nnirtpa",
+   "to": "pnsawiretap",
+   "type": "t",
+   "why": "Post-9/11 intelligence expansion included both the DNI structure and warrantless NSA surveillance."
+  }
+ ]
+}

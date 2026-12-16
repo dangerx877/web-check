@@ -360,6 +360,125 @@
      "url": "https://asil.org/insights/volume-12-issue-13/"
     }
    ]
+  },
+  {
+   "id": "pibulk215",
+   "area": "recent",
+   "level": "president",
+   "title": "ACLU v. Clapper: appeals court rules NSA bulk phone-records program was never authorized by law",
+   "grade": "g2",
+   "date": "2001–2015",
+   "year": 2015,
+   "president": "George W. Bush; Barack Obama",
+   "party": "Both",
+   "finding": "The NSA's collection of nearly all Americans' phone call records began under Bush and continued under Obama with secret FISA court orders under Section 215 of the Patriot Act; it was revealed by Edward Snowden in 2013. On May 7, 2015, the Second Circuit held the program exceeded what Section 215 authorizes, because the records were not 'relevant to an authorized investigation.' Weeks later Congress passed the USA Freedom Act, ending government bulk collection of call records.",
+   "response": "Both administrations defended the program as lawful and approved by the FISA court; the Obama administration backed the reforms in the USA Freedom Act.",
+   "sources": [
+    {
+     "name": "Justia: ACLU v. Clapper, No. 14-42 (2d Cir. 2015)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/14-42/14-42-2015-05-07.html"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression: ACLU v. Clapper",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/aclu-v-clapper/"
+    }
+   ]
+  },
+  {
+   "id": "piburwell",
+   "area": "recent",
+   "level": "president",
+   "title": "House v. Burwell: judge finds Obama administration paid ACA cost-sharing subsidies without an appropriation",
+   "grade": "g2",
+   "date": "2014–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Affordable Care Act authorized cost-sharing reduction payments to insurers, but Congress never appropriated money for them; the administration paid them anyway from a permanent tax-credit appropriation. On May 12, 2016, Judge Rosemary Collyer granted summary judgment to the House, holding the payments violated the Constitution's Appropriations Clause. She stayed her ruling pending appeal, and the payments continued until the Trump administration ended them in October 2017.",
+   "response": "The Obama administration said the law permitted the payments and appealed; it called the suit a political attack on the ACA.",
+   "sources": [
+    {
+     "name": "SCOTUSblog: Judge says billions spent illegally on ACA benefits",
+     "url": "https://www.scotusblog.com/2016/05/judge-billions-spent-illegally-on-aca-benefits/"
+    },
+    {
+     "name": "Senate Republican Policy Committee: Court strikes down Obamacare payments",
+     "url": "https://www.rpc.senate.gov/policy-papers/court-strikes-down-obamacare-payments"
+    },
+    {
+     "name": "Health Affairs: analysis of House v. Burwell ruling",
+     "url": "https://www.healthaffairs.org/do/10.1377/forefront.20160512.054852/full/"
+    }
+   ]
+  },
+  {
+   "id": "pitravel1",
+   "area": "trump1",
+   "level": "president",
+   "title": "Washington v. Trump: courts block Trump's first travel ban",
+   "grade": "g2",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Executive Order 13769 (January 27, 2017) suspended entry from seven majority-Muslim countries and paused refugee admissions, causing airport detentions nationwide. A Seattle federal judge issued a nationwide temporary restraining order, and on February 9, 2017, a Ninth Circuit panel unanimously refused to reinstate the order, finding the government unlikely to succeed on due-process claims. The administration replaced it with a revised order; a third version was upheld by the Supreme Court in 2018 (Trump v. Hawaii).",
+   "response": "Trump tweeted 'SEE YOU IN COURT, THE SECURITY OF OUR NATION IS AT STAKE!' and attacked the 'so-called judge.'",
+   "sources": [
+    {
+     "name": "Ninth Circuit order, Feb. 9, 2017 (DocumentCloud)",
+     "url": "https://assets.documentcloud.org/documents/3457907/Wash-v-Trump-Ninth-Circuit-Feb-9-Order.pdf"
+    },
+    {
+     "name": "California Lawyers Association: the travel ban and Washington v. Trump",
+     "url": "https://calawyers.org/publications/international-law-immigration/ca-intl-law-journal-vol-25-no-1-fall-2017-the-travel-ban-and-the-ninth-circuits-holding-in-state-of-washington-v-trump/"
+    }
+   ]
+  },
+  {
+   "id": "pisanctuary",
+   "area": "trump1",
+   "level": "president",
+   "title": "Santa Clara and San Francisco v. Trump: order to defund 'sanctuary' jurisdictions ruled unconstitutional",
+   "grade": "g2",
+   "date": "2017–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Section 9(a) of Executive Order 13768 (January 25, 2017) directed that 'sanctuary jurisdictions' be cut off from federal grants. Santa Clara County and San Francisco sued; a district judge permanently enjoined the section in November 2017, and in August 2018 the Ninth Circuit held that the President could not withhold funds Congress had appropriated without its authorization, a separation-of-powers violation (it narrowed the nationwide scope). Other courts separately struck down the Justice Department's grant conditions.",
+   "response": "The administration argued the order only applied to grants already conditioned by law and called the rulings judicial overreach.",
+   "sources": [
+    {
+     "name": "Civil Rights Litigation Clearinghouse: County of Santa Clara v. Trump",
+     "url": "https://clearinghouse.net/case/15622"
+    },
+    {
+     "name": "Civil Rights Litigation Clearinghouse: City and County of San Francisco v. Trump",
+     "url": "https://www.clearinghouse.net/case/15608/"
+    }
+   ]
+  },
+  {
+   "id": "piasylum18",
+   "area": "trump1",
+   "level": "president",
+   "title": "East Bay Sanctuary Covenant v. Trump: proclamation barring asylum for border crossers ruled contrary to law",
+   "grade": "g2",
+   "date": "2018–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A November 2018 presidential proclamation and rule barred asylum for migrants who crossed the southern border between ports of entry. A federal judge enjoined it within weeks, the Supreme Court declined to let it take effect in December 2018, and in February 2020 the Ninth Circuit upheld the injunction, finding the rule conflicted with the Immigration and Nationality Act, which allows asylum regardless of where a migrant entered.",
+   "response": "The administration said the measure was needed to channel asylum claims to ports of entry amid a border crisis.",
+   "sources": [
+    {
+     "name": "Civil Rights Litigation Clearinghouse: East Bay Sanctuary Covenant v. Trump",
+     "url": "https://clearinghouse.net/case/16861/"
+    },
+    {
+     "name": "Law.com: Ninth Circuit upholds injunctions blocking Trump asylum changes",
+     "url": "https://law.com/therecorder/2020/02/28/ninth-circuit-upholds-nationwide-injunction-blocking-trump-asylum-changes"
+    }
+   ]
   }
  ],
  "links": []

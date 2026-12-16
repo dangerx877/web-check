@@ -877,6 +877,36 @@
    "to": "pcpinto",
    "type": "t",
    "why": "Both involve Ford products whose known hazards were litigated and then prompted federal safety action."
+  },
+  {
+   "from": "pcfrankstmt",
+   "to": "cftobaccomsa",
+   "type": "s",
+   "why": "Internal documents contradicting the Frank Statement's promises drove the state suits settled in the 1998 MSA."
+  },
+  {
+   "from": "pcleaded",
+   "to": "ciexxonclimate",
+   "type": "t",
+   "why": "Standard Oil of New Jersey, now Exxon, co-owned Ethyl; both cases feature company-backed science disputing known hazards."
+  },
+  {
+   "from": "pcsugar",
+   "to": "pcfrankstmt",
+   "type": "t",
+   "why": "Both are industry-funded research campaigns to shift blame from their product, exposed by internal documents analyzed at UCSF."
+  },
+  {
+   "from": "pcmonsanto",
+   "to": "cidurnell",
+   "type": "t",
+   "why": "Monsanto's PCB cover-up verdict preceded its Roundup litigation, cut back by the 2026 Durnell ruling."
+  },
+  {
+   "from": "pcforex",
+   "to": "bjpm13",
+   "type": "t",
+   "why": "JPMorgan's currency plea followed its record 2013 mortgage-securities settlement."
   }
  ]
 }
