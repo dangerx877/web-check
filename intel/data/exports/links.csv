@@ -2278,3 +2278,47 @@ L2276,pkeating5,fmneilbush,timing_or_shared_actors,Both are 1991 official findin
 L2277,fmbcci,bhsbc,timing_or_shared_actors,Both are major banks penalized for laundering illicit money through the U.S. financial system.
 L2278,fmrajaratnam,ccollins,timing_or_shared_actors,Both are insider-trading convictions passing boardroom information to traders.
 L2279,fmpetraeus,pclintonemail,timing_or_shared_actors,Both cases about senior officials' handling of classified information were frequently compared for consistency of charging decisions.
+L2280,wbreakin,wghushmoney,documented_sequence,Payments to the convicted burglars were made to keep them silent about who ordered the break-in.
+L2281,wbreakin,wgsmokinggun,documented_sequence,Six days after the break-in Nixon approved using the CIA to halt the FBI's investigation of it.
+L2282,wgtaping,wgsirica,documented_sequence,Disclosure of the taping system led to the grand jury subpoena enforced in Nixon v. Sirica.
+L2283,wgtaping,wgsenatesuit,documented_sequence,"The Senate committee subpoenaed tapes after Butterfield revealed them, leading to its lawsuit."
+L2284,wgsirica,picoxfiring,documented_sequence,Nixon's refusal to comply fully with Nixon v. Sirica led to the firing of Cox.
+L2285,wgcox,picoxfiring,documented_sequence,"The prosecutor appointed under Order 518-73 was fired in the Saturday Night Massacre, which a court held illegal."
+L2286,wgcox,weiga,documented_sequence,The Watergate special prosecutor model shaped the independent counsel provisions of the 1978 Ethics in Government Act.
+L2287,wgsirica,wusvnixon,documented_sequence,The 'presumptive privilege' framework of Nixon v. Sirica was applied by the Supreme Court in United States v. Nixon.
+L2288,wusvnixon,wgsmokinggun,documented_sequence,"The Supreme Court ruling forced release of the June 23, 1972 tape."
+L2289,wgsmokinggun,wnixonimpeach,documented_sequence,Release of the smoking-gun tape collapsed Republican support and Nixon resigned facing certain impeachment.
+L2290,wgsmokinggun,wgdenials,documented_sequence,"The tape contradicted Nixon's prior public denials, which he conceded on August 5, 1974."
+L2291,wgsmokinggun,wggray,timing_or_shared_actors,"The CIA plan targeted acting FBI Director Gray's investigation, and Gray also destroyed Hunt's files."
+L2292,wghushmoney,wwatergateaides,documented_sequence,"Hush-money payments were part of the cover-up for which Mitchell, Haldeman and Ehrlichman were convicted."
+L2293,wghushmoney,fkalmbach,proven_money_flow,Kalmbach raised and delivered cash used for payments to the Watergate defendants.
+L2294,wgdean,wghushmoney,documented_sequence,"Dean's March 21, 1973 warning and testimony exposed the payments to Hunt."
+L2295,wgdean,wwatergateaides,documented_sequence,Dean was the prosecution's chief witness at the 1974 cover-up trial.
+L2296,wgmagruder,wbreakin,documented_sequence,Magruder approved the Liddy intelligence plan that produced the break-in and lied at the first trial.
+L2297,wgcolson,fefielding,documented_sequence,"Colson's plea concerned the campaign to discredit Ellsberg, the target of the Plumbers' Fielding break-in."
+L2298,wgcolson,wenemies,timing_or_shared_actors,Colson's office helped compile the enemies list.
+L2299,wgsegretti,wgchapin,documented_sequence,Chapin hired Segretti and was convicted of lying to the grand jury about it.
+L2300,fkalmbach,wgsegretti,proven_money_flow,Kalmbach paid Segretti from leftover campaign funds.
+L2301,wgsegretti,wgervinreport,documented_sequence,The Ervin Committee investigated and reported on the dirty-tricks operation.
+L2302,wgervinreport,wfeca,documented_sequence,The committee's findings on illegal fund-raising fed the 1974 FECA amendments.
+L2303,wgervinreport,weiga,documented_sequence,The committee recommended an independent public prosecutor and disclosure rules later enacted in 1978.
+L2304,wgtaping,wgervinreport,timing_or_shared_actors,Butterfield's disclosure came in staff interviews and public testimony before the Ervin Committee.
+L2305,wgcoconspirator,wgroadmap,timing_or_shared_actors,The same grand jury that named Nixon sent its evidence 'road map' to the House.
+L2306,wgroadmap,wnixonimpeach,documented_sequence,The House Judiciary Committee used the grand jury's report in drafting impeachment articles.
+L2307,wgroadmap,pmueller,documented_sequence,The 2018 release was cited as precedent for sending special counsel grand jury material to Congress.
+L2308,wgcoconspirator,wnixonpardon,documented_sequence,Ford's pardon foreclosed any prosecution of the president the grand jury had named.
+L2309,wgcoconspirator,sctrumpvus,timing_or_shared_actors,Jaworski's decision not to indict a sitting president is part of the history weighed in the 2024 presidential immunity ruling.
+L2310,wgtranscripts,wnixonimpeach,documented_sequence,Defiance of Judiciary Committee subpoenas became Article III.
+L2311,wggap,wgcoconspirator,timing_or_shared_actors,"The erased June 20, 1972 tape was investigated by the same grand jury."
+L2312,wgprmpa,knixongsa,documented_sequence,Nixon's challenge to the 1974 act was rejected in Nixon v. Administrator of General Services.
+L2313,wgprmpa,kpra,documented_sequence,The Nixon-only 1974 law was extended to all presidents by the Presidential Records Act of 1978.
+L2314,wgprmpa,wgkutler,documented_sequence,The Kutler suit enforced the 1974 act's public-release mandate.
+L2315,wgfrost,sctrumpvus,timing_or_shared_actors,Nixon's claim that presidential acts are not illegal is a recurring reference point in the 2024 immunity decision debate.
+L2316,wgfrost,wnixonfitz,timing_or_shared_actors,Nixon's view of presidential power was argued in court as civil immunity in Nixon v. Fitzgerald.
+L2317,wgapril30,wgdean,documented_sequence,"Dean was fired the day Haldeman and Ehrlichman resigned, and then testified against them."
+L2318,wgapril30,wkleindienst,timing_or_shared_actors,Attorney General Kleindienst resigned on the same day.
+L2319,wgapril30,wgcox,documented_sequence,The April 30 shake-up and Richardson's nomination led to the special prosecutor's appointment.
+L2320,wgfelt,wgsmokinggun,timing_or_shared_actors,Felt leaked FBI findings while the White House was trying to curb the Bureau's investigation.
+L2321,wgfelt,wcointelpro,timing_or_shared_actors,Felt's conviction for warrantless break-ins arose from the FBI's domestic surveillance practices.
+L2322,wgdenials,wgcrook,timing_or_shared_actors,The 'not a crook' remark was among the public denials later undercut by the tapes.
+L2323,wnixonpardon,pmuellerpardon,timing_or_shared_actors,The Nixon pardon is the leading precedent cited in debates over pardons of investigation figures.

@@ -247,7 +247,7 @@
    "title": "El-Masri: European court finds CIA rendition team tortured a German citizen seized by mistaken identity",
    "grade": "g2",
    "date": "2003–2012",
-   "year": 2012,
+   "year": 2003,
    "president": "George W. Bush",
    "party": "Both",
    "finding": "Khaled El-Masri, a German citizen, was detained by Macedonian agents in December 2003, held 23 days, then handed to a CIA rendition team and flown to a CIA-run prison in Afghanistan, where he was held about four months before being released in Albania. On December 13, 2012 the Grand Chamber of the European Court of Human Rights unanimously found that the CIA team's treatment at Skopje airport amounted to torture, held Macedonia responsible and awarded €60,000. U.S. courts had dismissed his suit against the CIA in 2006–2007 under the state-secrets privilege.",
@@ -388,7 +388,7 @@
    "president": "George H. W. Bush",
    "party": "Republican",
    "finding": "In August 1992 a standoff at Randy Weaver's Idaho cabin, after he missed a court date on a federal gun charge, left a deputy U.S. marshal, Weaver's 14-year-old son and his wife Vicki dead; an FBI sniper shot Vicki Weaver while she held her baby. A Justice Department task force report found the special rules of engagement, which allowed agents to shoot armed adult males on sight, violated the Constitution and FBI deadly-force policy. A jury acquitted Weaver of the murder charges in 1993; the government settled with the family for $3.1 million in 1995, and a Senate Judiciary subcommittee held hearings that year. FBI Director Freeh disciplined 12 agents in 1995.",
-   "response": "The government admitted no wrongdoing in the settlement. Federal prosecutors declined to charge the sniper; a 1997 state manslaughter charge was dismissed under federal immunity.",
+   "response": "The government admitted no wrongdoing in the settlement. Federal prosecutors declined to charge the sniper; an Idaho county manslaughter charge filed against him in 1997 was dropped in 2001.",
    "sources": [
     {
      "name": "Justice Department Ruby Ridge task force report",
@@ -403,6 +403,136 @@
      "url": "https://spokesman.com/stories/1995/jan/07/fbi-punishes-12-agents-but-sharpshooter-who"
     }
    ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agkahoe",
+   "area": "modern",
+   "level": "executive",
+   "title": "FBI violent-crimes chief Michael Kahoe pleads guilty to destroying the Bureau's internal Ruby Ridge critique",
+   "grade": "g1",
+   "date": "1993–1997",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Michael Kahoe, former head of the FBI's violent crimes section, pleaded guilty in October 1996 to obstruction of justice for destroying an internal FBI 'after-action critique' of the Ruby Ridge siege in early 1993 so it would not be turned over to prosecutors and defense lawyers in the Boise trial of Randy Weaver and Kevin Harris. A special prosecutor, U.S. Attorney Michael Stiles, brought the case. Kahoe was sentenced in 1997 to 18 months in prison and fined $4,000. Other senior FBI officials investigated in the cover-up inquiry, including former deputy director Larry Potts, were not charged.",
+   "response": "Kahoe admitted the destruction and cooperated with prosecutors. The FBI said it had reformed its deadly-force and crisis-response rules after Ruby Ridge and Waco.",
+   "sources": [
+    {
+     "name": "Spokesman-Review (1996)",
+     "url": "https://www.spokesman.com/stories/1996/oct/31/fbi-official-pleads-guilty-to-cover-up-former"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/federal-news/1996/10/fbi-official-cuts-plea-deal/1034/"
+    },
+    {
+     "name": "Spokesman-Review (1997)",
+     "url": "https://www.spokesman.com/stories/1997/jun/20/official-who-destroyed-weaver-report-faces-prison"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agwaco",
+   "area": "modern",
+   "level": "executive",
+   "title": "Waco: Special Counsel Danforth clears agents of starting the fire but faults FBI's six-year concealment of pyrotechnic tear gas",
+   "grade": "nf",
+   "date": "1993–2000",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "An ATF raid on the Branch Davidian compound near Waco, Texas on February 28, 1993 left four agents and six Davidians dead; on April 19, after a 51-day FBI siege, fire destroyed the compound as the FBI inserted tear gas, and about 76 people died, including some 25 children. In 1999 the FBI admitted that agents had fired a few pyrotechnic tear-gas rounds that morning, contradicting six years of denials. Special Counsel John Danforth's 2000 reports found the Davidians started the fires and shot at agents, that government agents did not start the fire, shoot into the building or improperly use the military, and that the pyrotechnic rounds were fired hours earlier and did not cause the fire; he faulted the concealment, which he said badly damaged public trust, and brought no prosecutions.",
+   "response": "Attorney General Reno said she had been misled about the pyrotechnic rounds. A 2000 civil jury in Waco also found the government not liable for the deaths. Critics dispute Danforth's conclusions, but no official body has found the government started the fire.",
+   "sources": [
+    {
+     "name": "Danforth final report (2000)",
+     "url": "https://www.policinginstitute.org/wp-content/uploads/2018/02/Danforth-Report-Waco-1993-Incident_11-8-2000.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/independent-waco-probe-clears-feds"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2000/07/21/1079815/waco-report"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agpclob215",
+   "area": "recent",
+   "level": "executive",
+   "title": "Privacy oversight board finds NSA phone-records program exceeded the law and never alone stopped a terror attack",
+   "grade": "g2",
+   "date": "January 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "On January 23, 2014 the Privacy and Civil Liberties Oversight Board, an independent executive-branch agency, concluded 3–2 that the NSA's bulk collection of Americans' telephone records under Section 215 of the PATRIOT Act was not authorized by the statute, raised serious constitutional concerns, and should end. The Board found no instance in which the program made a concrete difference in a counterterrorism investigation or disrupted an attack. Congress ended the bulk program in the 2015 USA Freedom Act, as the Board had urged.",
+   "response": "The Obama administration disagreed with the Board's legal conclusion, citing repeated FISA court approvals, but agreed to restructure the program. Two dissenting members said the program was lawful.",
+   "sources": [
+    {
+     "name": "PCLOB chair Medine testimony, Feb. 2014 (FAS)",
+     "url": "https://irp.fas.org/congress/2014_hr/020414medine.pdf"
+    },
+    {
+     "name": "PCLOB recommendations assessment (2016)",
+     "url": "https://documents.pclob.gov/prod/Documents/EventsAndPress/d8648f62-714f-4e14-9aad-5895122c5e61/Recommendations_Assessment_Report_20160205 - Completed 508 - 10252022.pdf"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agprism",
+   "area": "recent",
+   "level": "executive",
+   "title": "Snowden discloses NSA's PRISM and upstream internet collection; oversight board finds Section 702 lawful but flags Americans' data",
+   "grade": "g4",
+   "date": "2007–2014",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In June 2013 documents leaked by NSA contractor Edward Snowden revealed PRISM, under which the NSA obtains communications of foreign targets from U.S. internet companies, and 'upstream' collection from the internet backbone, both under Section 702 of the 2008 FISA Amendments Act. The Justice Department charged Snowden under the Espionage Act in June 2013; he has remained in Russia. The Privacy and Civil Liberties Oversight Board's July 2014 report unanimously found the program statutorily authorized, valuable and targeted rather than bulk, but said aspects such as 'about' collection and searches for Americans' data push close to the line of constitutional reasonableness.",
+   "response": "The administration said Section 702 was authorized by Congress, approved by the FISA court and vital against terrorism. Civil-liberties groups called the Board's report legally flawed and incomplete.",
+   "sources": [
+    {
+     "name": "PCLOB Section 702 report (NSA.gov)",
+     "url": "https://www.nsa.gov/about/civil-liberties/resources/assets/files/pclob_section_702_report.pdf"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/documents/pclob-report-surveillance-pursuant-section-702"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agbates2011",
+   "area": "recent",
+   "level": "courts",
+   "title": "FISA court finds NSA misrepresented the scope of upstream collection for years and part of it violated the Fourth Amendment",
+   "grade": "g2",
+   "date": "2006–2017",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In an October 3, 2011 opinion, declassified in 2013, FISA Court Judge John Bates found that NSA upstream collection acquired tens of thousands of wholly domestic communications each year in 'multi-communication transactions,' contrary to what the government had told the court since 2006, and that the minimization rules for that portion were inconsistent with FISA and the Fourth Amendment. Bates noted it was the third instance in less than three years of the government disclosing a substantial misrepresentation about a major collection program. He approved amended rules in November 2011. In 2016–2017 the NSA reported it had still not complied with the court's restrictions and in April 2017 stopped 'about' collection altogether.",
+   "response": "The government corrected its procedures and said the errors were not intentional. NSA said in 2017 it ended 'about' collection because it could not technically meet the court's rules.",
+   "sources": [
+    {
+     "name": "FISC opinion, Oct. 3, 2011 (FAS)",
+     "url": "https://irp.fas.org/agency/doj/fisa/fisc100311.pdf"
+    },
+    {
+     "name": "NSA statement, April 2017",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1618699/nsa-stops-certain-section-702-upstream-activities/"
+    }
+   ],
+   "tag": "proven_conspiracy",
    "collection": "agencies"
   }
  ],

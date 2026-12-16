@@ -601,5 +601,270 @@
    "collection": "watergate"
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "wbreakin",
+   "to": "wghushmoney",
+   "type": "s",
+   "why": "Payments to the convicted burglars were made to keep them silent about who ordered the break-in."
+  },
+  {
+   "from": "wbreakin",
+   "to": "wgsmokinggun",
+   "type": "s",
+   "why": "Six days after the break-in Nixon approved using the CIA to halt the FBI's investigation of it."
+  },
+  {
+   "from": "wgtaping",
+   "to": "wgsirica",
+   "type": "s",
+   "why": "Disclosure of the taping system led to the grand jury subpoena enforced in Nixon v. Sirica."
+  },
+  {
+   "from": "wgtaping",
+   "to": "wgsenatesuit",
+   "type": "s",
+   "why": "The Senate committee subpoenaed tapes after Butterfield revealed them, leading to its lawsuit."
+  },
+  {
+   "from": "wgsirica",
+   "to": "picoxfiring",
+   "type": "s",
+   "why": "Nixon's refusal to comply fully with Nixon v. Sirica led to the firing of Cox."
+  },
+  {
+   "from": "wgcox",
+   "to": "picoxfiring",
+   "type": "s",
+   "why": "The prosecutor appointed under Order 518-73 was fired in the Saturday Night Massacre, which a court held illegal."
+  },
+  {
+   "from": "wgcox",
+   "to": "weiga",
+   "type": "s",
+   "why": "The Watergate special prosecutor model shaped the independent counsel provisions of the 1978 Ethics in Government Act."
+  },
+  {
+   "from": "wgsirica",
+   "to": "wusvnixon",
+   "type": "s",
+   "why": "The 'presumptive privilege' framework of Nixon v. Sirica was applied by the Supreme Court in United States v. Nixon."
+  },
+  {
+   "from": "wusvnixon",
+   "to": "wgsmokinggun",
+   "type": "s",
+   "why": "The Supreme Court ruling forced release of the June 23, 1972 tape."
+  },
+  {
+   "from": "wgsmokinggun",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "Release of the smoking-gun tape collapsed Republican support and Nixon resigned facing certain impeachment."
+  },
+  {
+   "from": "wgsmokinggun",
+   "to": "wgdenials",
+   "type": "s",
+   "why": "The tape contradicted Nixon's prior public denials, which he conceded on August 5, 1974."
+  },
+  {
+   "from": "wgsmokinggun",
+   "to": "wggray",
+   "type": "t",
+   "why": "The CIA plan targeted acting FBI Director Gray's investigation, and Gray also destroyed Hunt's files."
+  },
+  {
+   "from": "wghushmoney",
+   "to": "wwatergateaides",
+   "type": "s",
+   "why": "Hush-money payments were part of the cover-up for which Mitchell, Haldeman and Ehrlichman were convicted."
+  },
+  {
+   "from": "wghushmoney",
+   "to": "fkalmbach",
+   "type": "m",
+   "why": "Kalmbach raised and delivered cash used for payments to the Watergate defendants."
+  },
+  {
+   "from": "wgdean",
+   "to": "wghushmoney",
+   "type": "s",
+   "why": "Dean's March 21, 1973 warning and testimony exposed the payments to Hunt."
+  },
+  {
+   "from": "wgdean",
+   "to": "wwatergateaides",
+   "type": "s",
+   "why": "Dean was the prosecution's chief witness at the 1974 cover-up trial."
+  },
+  {
+   "from": "wgmagruder",
+   "to": "wbreakin",
+   "type": "s",
+   "why": "Magruder approved the Liddy intelligence plan that produced the break-in and lied at the first trial."
+  },
+  {
+   "from": "wgcolson",
+   "to": "fefielding",
+   "type": "s",
+   "why": "Colson's plea concerned the campaign to discredit Ellsberg, the target of the Plumbers' Fielding break-in."
+  },
+  {
+   "from": "wgcolson",
+   "to": "wenemies",
+   "type": "t",
+   "why": "Colson's office helped compile the enemies list."
+  },
+  {
+   "from": "wgsegretti",
+   "to": "wgchapin",
+   "type": "s",
+   "why": "Chapin hired Segretti and was convicted of lying to the grand jury about it."
+  },
+  {
+   "from": "fkalmbach",
+   "to": "wgsegretti",
+   "type": "m",
+   "why": "Kalmbach paid Segretti from leftover campaign funds."
+  },
+  {
+   "from": "wgsegretti",
+   "to": "wgervinreport",
+   "type": "s",
+   "why": "The Ervin Committee investigated and reported on the dirty-tricks operation."
+  },
+  {
+   "from": "wgervinreport",
+   "to": "wfeca",
+   "type": "s",
+   "why": "The committee's findings on illegal fund-raising fed the 1974 FECA amendments."
+  },
+  {
+   "from": "wgervinreport",
+   "to": "weiga",
+   "type": "s",
+   "why": "The committee recommended an independent public prosecutor and disclosure rules later enacted in 1978."
+  },
+  {
+   "from": "wgtaping",
+   "to": "wgervinreport",
+   "type": "t",
+   "why": "Butterfield's disclosure came in staff interviews and public testimony before the Ervin Committee."
+  },
+  {
+   "from": "wgcoconspirator",
+   "to": "wgroadmap",
+   "type": "t",
+   "why": "The same grand jury that named Nixon sent its evidence 'road map' to the House."
+  },
+  {
+   "from": "wgroadmap",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "The House Judiciary Committee used the grand jury's report in drafting impeachment articles."
+  },
+  {
+   "from": "wgroadmap",
+   "to": "pmueller",
+   "type": "s",
+   "why": "The 2018 release was cited as precedent for sending special counsel grand jury material to Congress."
+  },
+  {
+   "from": "wgcoconspirator",
+   "to": "wnixonpardon",
+   "type": "s",
+   "why": "Ford's pardon foreclosed any prosecution of the president the grand jury had named."
+  },
+  {
+   "from": "wgcoconspirator",
+   "to": "sctrumpvus",
+   "type": "t",
+   "why": "Jaworski's decision not to indict a sitting president is part of the history weighed in the 2024 presidential immunity ruling."
+  },
+  {
+   "from": "wgtranscripts",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "Defiance of Judiciary Committee subpoenas became Article III."
+  },
+  {
+   "from": "wggap",
+   "to": "wgcoconspirator",
+   "type": "t",
+   "why": "The erased June 20, 1972 tape was investigated by the same grand jury."
+  },
+  {
+   "from": "wgprmpa",
+   "to": "knixongsa",
+   "type": "s",
+   "why": "Nixon's challenge to the 1974 act was rejected in Nixon v. Administrator of General Services."
+  },
+  {
+   "from": "wgprmpa",
+   "to": "kpra",
+   "type": "s",
+   "why": "The Nixon-only 1974 law was extended to all presidents by the Presidential Records Act of 1978."
+  },
+  {
+   "from": "wgprmpa",
+   "to": "wgkutler",
+   "type": "s",
+   "why": "The Kutler suit enforced the 1974 act's public-release mandate."
+  },
+  {
+   "from": "wgfrost",
+   "to": "sctrumpvus",
+   "type": "t",
+   "why": "Nixon's claim that presidential acts are not illegal is a recurring reference point in the 2024 immunity decision debate."
+  },
+  {
+   "from": "wgfrost",
+   "to": "wnixonfitz",
+   "type": "t",
+   "why": "Nixon's view of presidential power was argued in court as civil immunity in Nixon v. Fitzgerald."
+  },
+  {
+   "from": "wgapril30",
+   "to": "wgdean",
+   "type": "s",
+   "why": "Dean was fired the day Haldeman and Ehrlichman resigned, and then testified against them."
+  },
+  {
+   "from": "wgapril30",
+   "to": "wkleindienst",
+   "type": "t",
+   "why": "Attorney General Kleindienst resigned on the same day."
+  },
+  {
+   "from": "wgapril30",
+   "to": "wgcox",
+   "type": "s",
+   "why": "The April 30 shake-up and Richardson's nomination led to the special prosecutor's appointment."
+  },
+  {
+   "from": "wgfelt",
+   "to": "wgsmokinggun",
+   "type": "t",
+   "why": "Felt leaked FBI findings while the White House was trying to curb the Bureau's investigation."
+  },
+  {
+   "from": "wgfelt",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "Felt's conviction for warrantless break-ins arose from the FBI's domestic surveillance practices."
+  },
+  {
+   "from": "wgdenials",
+   "to": "wgcrook",
+   "type": "t",
+   "why": "The 'not a crook' remark was among the public denials later undercut by the tapes."
+  },
+  {
+   "from": "wnixonpardon",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "The Nixon pardon is the leading precedent cited in debates over pardons of investigation figures."
+  }
+ ]
 }
