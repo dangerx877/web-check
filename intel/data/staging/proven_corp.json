@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "id": "pcleaded",
+   "area": "gilded",
+   "level": "business",
+   "title": "Ethyl Corp. and industry-paid toxicologist Robert Kehoe defend leaded gasoline for five decades",
+   "grade": "g4",
+   "date": "1924–1986",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "None",
+   "finding": "GM, DuPont and Standard Oil of New Jersey marketed tetraethyl lead through their joint Ethyl Corporation from 1924, after worker deaths at refineries. Ethyl's medical adviser Robert Kehoe ran the laboratory that dominated lead-safety research for decades, insisting harm must be proven before regulation. EPA moved to phase lead out in 1972–73; Ethyl sued, the D.C. Circuit upheld EPA, and leaded gasoline was largely gone from U.S. pumps by 1986, with blood-lead levels falling sharply. No court found a criminal conspiracy; the record is one of industry-funded science and slow federal action (a 1925 Surgeon General conference let sales resume).",
+   "response": "Ethyl and Kehoe maintained for decades that no harm had been shown at normal exposure levels.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/leaded-gasoline-ban"
+    },
+    {
+     "name": "Wikipedia: Robert A. Kehoe",
+     "url": "https://Www.Wikipedia.org/wiki/Robert_A._Kehoe"
+    },
+    {
+     "name": "The Nation: lead timeline",
+     "url": "https://thenation.com/article/archive/timeline"
+    }
+   ]
+  },
+  {
+   "id": "pcsugar",
+   "area": "watergate",
+   "level": "business",
+   "title": "Sugar Research Foundation secretly paid Harvard scientists for 1967 review blaming fat, not sugar",
+   "grade": "g4",
+   "date": "1965–1967 (revealed 2016)",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "Internal Sugar Research Foundation documents, analyzed by Kearns, Schmidt and Glantz in JAMA Internal Medicine in September 2016, show the trade group commissioned Harvard nutritionists Mark Hegsted, Robert McGandy and Fredrick Stare to review sucrose and heart disease and paid them about $6,500 (roughly $48,000 in 2016 dollars). Their 1967 New England Journal of Medicine review called the sugar link 'limited' and pointed to fat; the funding was never disclosed (the journal did not then require it). The documents show the industry set the review's objective; they do not show it edited the text. Hegsted later helped draft federal dietary goals at USDA.",
+   "response": "The Sugar Association said the foundation 'should have exercised greater transparency' but that funding disclosure norms differed then.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/09/13/493739074/50-years-ago-sugar-industry-quietly-paid-scientists-to-point-blame-at-fat"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/sugar-industry-secretly-paid-for-favorable-harvard-research/"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2016/09/12/sugar-industry-harvard-research/?s_campaign=tw"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcasbestos",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Sumner Simpson papers: Johns-Manville and Raybestos-Manhattan suppressed asbestos danger",
+   "grade": "g2",
+   "date": "1930s–1988",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "Letters between Raybestos-Manhattan president Sumner Simpson and Johns-Manville counsel Vandiver Brown, found in litigation in 1977 and aired in 1978, show the companies knew from the 1930s that asbestos sickened workers and agreed that 'the less said about asbestos, the better'. Courts used the papers to impose punitive damages; facing tens of thousands of suits, Johns-Manville filed for Chapter 11 in 1982 and in 1988 created the Manville Personal Injury Settlement Trust, which has paid billions to over a million claimants. Congress copied the trust model into the 1994 Bankruptcy Reform Act. Federal regulators set no comprehensive asbestos limits until OSHA's 1971 standard.",
+   "response": "Manville argued the dangers to insulation workers were not understood until the 1960s; the company emerged from bankruptcy in 1988.",
+   "sources": [
+    {
+     "name": "Multinational Monitor (1987)",
+     "url": "https://multinationalmonitor.org/hyper/issues/1987/04/asbestos.html"
+    },
+    {
+     "name": "Senate Judiciary Committee hearing (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-107shrg88289/html/CHRG-107shrg88289.htm"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2019/12/20/552568.htm"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcfrankstmt",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'A Frank Statement to Cigarette Smokers': tobacco makers launch joint doubt campaign",
+   "grade": "g2",
+   "date": "January 4, 1954",
+   "year": 1954,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Philip Morris, R.J. Reynolds, Brown & Williamson, Lorillard, American Tobacco and others ran a full-page ad, drafted with PR firm Hill & Knowlton, in 448 newspapers disputing studies linking smoking to lung cancer and creating the Tobacco Industry Research Committee. Internal documents later produced in litigation show industry scientists accepted the hazards while the committee funded doubt. In 2006 Judge Gladys Kessler (U.S. v. Philip Morris) found the companies had run a decades-long fraud under RICO beginning with this campaign. Congress did not require warning labels until 1965.",
+   "response": "The companies said at the time they accepted 'interest in people's health as a basic responsibility'; they contested the RICO case and lost on appeal in 2009.",
+   "sources": [
+    {
+     "name": "Duke University Libraries exhibit",
+     "url": "https://exhibits.library.duke.edu/items/show/11866"
+    },
+    {
+     "name": "Tobacco Control (BMJ)",
+     "url": "https://tobaccocontrol.bmj.com/node/136264"
+    },
+    {
+     "name": "University of Michigan School of Public Health",
+     "url": "https://sph.umich.edu/pursuit/2018posts/smoking-truth-to-smoking-powers.html"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcstreetcar",
+   "area": "newdeal",
+   "level": "business",
+   "title": "GM, Firestone, Standard Oil of California convicted in National City Lines bus-supply conspiracy",
+   "grade": "g1",
+   "date": "1947–1951",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "None",
+   "finding": "A 1947 Sherman Act indictment named National City Lines, General Motors, Firestone, Standard Oil of California, Phillips Petroleum and others, which had financed NCL's purchase of city transit systems that then converted streetcars to buses. In 1949 a Chicago federal jury acquitted them of conspiring to monopolize the transit companies but convicted them of conspiring to monopolize sales of buses, tires and fuel to NCL-owned lines; GM was fined $5,000. What is proven is the supply conspiracy; the popular claim that the companies single-handedly killed America's streetcars was not the charge and is disputed by historians who cite costs, auto adoption and regulation.",
+   "response": "The companies said they invested in transit that was already failing; the convictions were upheld on appeal in 1951.",
+   "sources": [
+    {
+     "name": "Wikipedia: General Motors streetcar conspiracy",
+     "url": "https://en.wikipedia.org/wiki/General_Motors_streetcar_conspiracy"
+    },
+    {
+     "name": "Planetizen",
+     "url": "https://planetizen.com/node/76622"
+    },
+    {
+     "name": "Journal of Economic History (Cambridge)",
+     "url": "https://resolve.cambridge.org/core/journals/journal-of-economic-history/article/motorization-and-decline-of-urban-public-transit-19351950/5CC4060411BDC7E78BA1D07D67324073"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  }
+ ],
+ "links": [
+  {
+   "from": "pcfrankstmt",
+   "to": "cftobaccorico",
+   "type": "s",
+   "why": "Judge Kessler's 2006 RICO ruling traced the industry fraud to the 1953–54 Frank Statement campaign."
+  },
+  {
+   "from": "pcfrankstmt",
+   "to": "cftobaccoceos",
+   "type": "s",
+   "why": "The 1994 CEO testimony continued the denial strategy launched by the Frank Statement."
+  },
+  {
+   "from": "pcstreetcar",
+   "to": "gsherman",
+   "type": "s",
+   "why": "The 1949 convictions were obtained under the Sherman Antitrust Act."
+  },
+  {
+   "from": "pcasbestos",
+   "to": "pcfrankstmt",
+   "type": "t",
+   "why": "Both are early cases of industries hiding known health hazards later exposed by internal documents in litigation."
+  }
+ ]
+}
