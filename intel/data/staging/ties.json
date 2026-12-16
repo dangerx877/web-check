@@ -870,6 +870,96 @@
    "to": "ballroom",
    "type": "t",
    "why": "Lockheed, which admitted bribing foreign officials in the 1970s after a federal loan guarantee, gave $10M to the White House ballroom."
+  },
+  {
+   "from": "sun",
+   "to": "czpardon",
+   "type": "t",
+   "why": "Two crypto figures tied to World Liberty got federal relief in 2025–26: Sun, who bought $75M of WLF tokens, saw his SEC case dismissed, and Zhao was pardoned."
+  },
+  {
+   "from": "kbillycarter",
+   "to": "kushner",
+   "type": "t",
+   "why": "A president's relative and foreign-government money recur: Billy Carter took $220,000 from Libya; Kushner's Affinity holds Saudi, UAE and Qatar-linked money while he serves as envoy."
+  },
+  {
+   "from": "wpike",
+   "to": "pnsawiretap",
+   "type": "t",
+   "why": "The Pike Committee examined NSA activities in 1975–76; NSA's post-9/11 warrantless program again intercepted communications of people in the U.S."
+  },
+  {
+   "from": "jlchennault",
+   "to": "wfisa",
+   "type": "t",
+   "why": "Johnson's 1968 FBI wiretap of the South Vietnamese embassy came a decade before FISA required court warrants for national-security wiretaps in the U.S."
+  },
+  {
+   "from": "billwind",
+   "to": "cfatleonard",
+   "type": "t",
+   "why": "Bribing defense officials for contract advantage recurs: Ill Wind consultants bought bid data in the 1980s; Fat Leonard bribed 30+ Navy officials for port contracts."
+  },
+  {
+   "from": "gcspareparts",
+   "to": "gcbooz",
+   "type": "t",
+   "why": "Pentagon overbilling persists from the 1980s spare-parts scandal to Booz Allen's $377 million settlement for charging commercial costs to government contracts."
+  },
+  {
+   "from": "gcvanwyck",
+   "to": "gcsigar",
+   "type": "t",
+   "why": "Congressional and inspector-general oversight of war contracting runs from the 1861 Van Wyck report to SIGAR's 2025 finding of $26–29 billion lost in Afghanistan."
+  },
+  {
+   "from": "ntrumancomm",
+   "to": "gcsigir",
+   "type": "t",
+   "why": "The Truman Committee policed World War II contractor waste; SIGIR did the same for Iraq reconstruction, finding at least $8 billion wasted."
+  },
+  {
+   "from": "cfcpa1925",
+   "to": "gteapot",
+   "type": "s",
+   "why": "The Federal Corrupt Practices Act of 1925 was passed after the Teapot Dome scandal."
+  },
+  {
+   "from": "kprivacy",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "The Privacy Act was passed in response to illegal surveillance exposed in Watergate, months after the impeachment articles that cited misuse of the FBI, CIA and IRS."
+  },
+  {
+   "from": "kfoia74",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "Congress strengthened FOIA after Watergate, overriding Ford's veto in November 1974, three months after Nixon resigned."
+  },
+  {
+   "from": "hspoils",
+   "to": "gpendleton",
+   "type": "s",
+   "why": "Jackson's spoils system was the patronage regime that the 1883 Pendleton Act began replacing with merit hiring."
+  },
+  {
+   "from": "ggarfield",
+   "to": "fpendleton",
+   "type": "s",
+   "why": "Garfield's assassination by a disappointed office-seeker led to the Pendleton Act's merit hiring."
+  },
+  {
+   "from": "wsenethics",
+   "to": "seensign",
+   "type": "s",
+   "why": "The Senate ethics committee created after the Bobby Baker case found 'substantial credible evidence' against Ensign in 2011 and referred him to the Justice Department."
+  },
+  {
+   "from": "hmhousecode",
+   "to": "crangel",
+   "type": "s",
+   "why": "The House ethics committee and conduct code created in 1967–68 are the process under which Rangel was censured in 2010."
   }
  ]
 }

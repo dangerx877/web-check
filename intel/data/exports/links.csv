@@ -2001,3 +2001,163 @@ L1999,pilawfirms,univ,timing_or_shared_actors,The law-firm orders and the univer
 L2000,pislaughter,khumphrey,documented_sequence,"Trump v. Slaughter overruled what remained of Humphrey's Executor, the 1935 precedent protecting FTC commissioners from at-will removal."
 L2001,gmyers,pislaughter,documented_sequence,The Slaughter majority relied on Myers v. United States's view of presidential removal power.
 L2002,pislaughter,cook,timing_or_shared_actors,"Decided the same day, the Court carved out the Federal Reserve and let Lisa Cook stay in office pending her case."
+L2003,gmcdpardon,pmuellerpardon,timing_or_shared_actors,Grant pardoned a Whiskey Ring leader convicted in his own administration's scandal; Trump pardoned four people convicted in the investigation of his own campaign.
+L2004,pircpardons,pmuellerpardon,timing_or_shared_actors,"Bush pardoned Iran-Contra figures before trial, which Walsh called completing a cover-up; Trump pardoned Mueller defendants who did not cooperate, which critics said rewarded silence."
+L2005,fsteinbrenner,cfmilkenpardon,timing_or_shared_actors,"Reagan pardoned Nixon donor Steinbrenner and Trump pardoned Milken, both wealthy businessmen with felony pleas who had high-level backers."
+L2006,yrodham,pardonstats,timing_or_shared_actors,"Hugh Rodham was paid about $400,000 to seek Clinton clemency; Reuters found 290 advocates behind 197 Trump grants, most outside DOJ guidelines."
+L2007,swblanton,s3bevinpardons,timing_or_shared_actors,"Two governors issued waves of last-days clemency after losing power, with money allegedly behind some grants: Blanton's aides were convicted, Bevin drew an FBI probe."
+L2008,xclintonmembers,xtrump2025members,timing_or_shared_actors,Clinton granted clemency to ex-Reps. Rostenkowski and Reynolds (D); Trump granted clemency to ex-Reps. Grimm and Santos (R) and Cuellar (D).
+L2009,xclintonmembers,xdec2020clemency,timing_or_shared_actors,Both outgoing presidents used end-of-term clemency for convicted former House members of their own party.
+L2010,csymington,s1ctrowlandpardon,timing_or_shared_actors,"Clinton (D) pardoned Republican Gov. Symington and Trump (R) pardoned Republican Gov. Rowland, both convicted governors."
+L2011,s2mccray,csymington,timing_or_shared_actors,"Hoover pardoned Gov. McCray and Clinton pardoned Gov. Symington, both governors convicted of fraud tied to personal finances."
+L2012,snmandel,s1ctrowlandpardon,timing_or_shared_actors,Reagan commuted ex-Gov. Mandel's corruption sentence in 1981; Trump pardoned twice-convicted ex-Gov. Rowland in 2025.
+L2013,sncurley,xrostenkowski,timing_or_shared_actors,"Truman pardoned Boston Mayor Curley and Clinton pardoned Rep. Rostenkowski, both Democrats convicted of mail fraud."
+L2014,plibby,pmuellerpardon,timing_or_shared_actors,"Trump pardoned Libby (2018), convicted of perjury and obstruction in a leak probe, and then Mueller defendants convicted of lying to investigators (2020)."
+L2015,s5mays,donorpardons,timing_or_shared_actors,Roosevelt alleged Taft's pardons of Oregon land-fraud convicts were part of a political deal; donor-linked pardons in 2026 also carry an unproven quid pro quo allegation.
+L2016,phunterpardon,ppreemptive,timing_or_shared_actors,Biden pardoned his son in December 2024 and five more family members preemptively in his final hours.
+L2017,yfaln,j6pardons,timing_or_shared_actors,Clinton's clemency for FALN bombers and Trump's January 6 grants both covered politically motivated violence and were opposed by law enforcement or condemned in Congress.
+L2018,s3hayes,xdec2020clemency,timing_or_shared_actors,"Both belong to Trump's end-of-term clemency for Republican officials convicted in corruption cases (Collins, Hunter, Stockman, Hayes)."
+L2019,ycommute,restitution,timing_or_shared_actors,Biden's clemency included kickback judge Conahan; Trump's grants erased about $1.7B in restitution: both drew fire for relief to people convicted of financial crimes.
+L2020,s3kelsey,ccasada,timing_or_shared_actors,"Trump pardoned two Tennessee Republican legislators convicted in separate campaign-money schemes in 2025, Kelsey in March and Casada in November."
+L2021,gmcdpardon,czpardon,timing_or_shared_actors,"Grant pardoned a Whiskey Ring convict months into his sentence; Trump pardoned Binance's Zhao after his guilty plea, after Binance-linked activity boosted the family's World Liberty."
+L2022,hwhiskeypardon,yfaln,timing_or_shared_actors,"Both are clemency for people convicted in politically motivated revolts against federal authority, granted on condition (loyalty pledge in 1795, renouncing violence in 1999)."
+L2023,pircpardons,plibby,timing_or_shared_actors,"Two Republican presidents relieved senior national-security aides convicted or charged with lying to investigators: Weinberger (pardoned pre-trial) and Libby (commuted, later pardoned)."
+L2024,sncurley,snkilpatrick,timing_or_shared_actors,Truman commuted Boston Mayor Curley's mail-fraud sentence and Trump commuted Detroit Mayor Kilpatrick's racketeering sentence; both mayors had steered contracts to cronies.
+L2025,s2mccray,cblago,timing_or_shared_actors,"Hoover pardoned an Indiana governor convicted of fraud and Trump pardoned an Illinois governor convicted of corruption, each after prison time served."
+L2026,xrenzi,xtrump2025members,timing_or_shared_actors,"Trump's January 2021 pardon of ex-Rep. Renzi (extortion) foreshadowed his 2025 clemency for ex-Reps. Grimm, Santos and Cuellar."
+L2027,s2sorenson,s3kelsey,timing_or_shared_actors,Both are state Republican legislators' federal campaign-finance cases in which Trump granted pardons: to Paul aide Jesse Benton (2020) and to Sen. Kelsey (2025).
+L2028,kpardonclause,fojohpardon,documented_sequence,The Pardon Clause let Trump free a former foreign head of state convicted in a U.S. court of drug trafficking.
+L2029,fbroidy,fojholow,documented_sequence,Broidy pleaded guilty to taking millions to lobby the administration to drop the 1MDB investigation of Jho Low.
+L2030,hfranklinbox,jet,timing_or_shared_actors,"Franklin put Louis XVI's diamond portrait before Congress for consent; Trump accepted Qatar's $400M jet without a vote, which many experts call an Emoluments Clause problem."
+L2031,foxyz,kkoreagate,timing_or_shared_actors,"Foreign governments sought to buy influence over U.S. policy in both: France's agents demanded a bribe from U.S. envoys, South Korean intelligence paid members of Congress."
+L2032,kkoreagate,pjohnnychung,timing_or_shared_actors,"Foreign-government-linked cash reached U.S. politicians in both: Korean intelligence via Tongsun Park, and money Chung said came from a Chinese military officer."
+L2033,pjohnnychung,fmichel,timing_or_shared_actors,"Foreign money was routed through straw donors into Democratic presidential campaigns in 1996 (Chung, Huang, Trie) and 2012 (Jho Low via Michel)."
+L2034,kbillycarter,fopifaffinity,timing_or_shared_actors,"Close relatives of presidents took money from foreign governments: Billy Carter $220,000 from Libya, Jared Kushner $2 billion from Saudi Arabia's PIF after leaving office."
+L2035,kbillycarter,pbidenfamily,timing_or_shared_actors,A president's relative's paid foreign dealings (Billy Carter with Libya; Hunter Biden with Burisma and China) became a political scandal for the administration.
+L2036,pclintonfdn,fopifaffinity,timing_or_shared_actors,Foreign governments gave large sums to entities tied to a senior official's family: the Clinton Foundation and Kushner's Affinity Partners.
+L2037,pclintonfdn,ptrumpforeign,timing_or_shared_actors,"Both record foreign-government money flowing to entities linked to national leaders, with no court finding of influence on policy."
+L2038,pjohnnychung,pclintonfdn,timing_or_shared_actors,Foreign-linked money around the Clintons recurred: illegal 1996 donations and foreign-government gifts to the foundation while Hillary Clinton was secretary of state.
+L2039,tczuberi,foolson,timing_or_shared_actors,"Ex-ambassador Olson pleaded guilty to helping Qatar's lobbying while working for Zuberi, the Trump inaugural donor later sentenced for illegal foreign lobbying."
+L2040,fmenendez,ccuellar,timing_or_shared_actors,"Two Democratic lawmakers were charged with acting for foreign interests (Egypt; an Azerbaijani state oil company); Menendez was convicted, Cuellar pardoned before trial."
+L2041,kkoreagate,fmenendez,timing_or_shared_actors,Foreign governments paying members of Congress for influence recurs from South Korea in the 1970s to Egypt in the Menendez case.
+L2042,cfcpa,fofcpapause,documented_sequence,Executive Order 14209 halted new enforcement of the 1977 FCPA for 180 days and required attorney-general sign-off for future cases.
+L2043,fosiemens,fofcpapause,timing_or_shared_actors,Siemens' record FCPA penalty showed the law's reach over foreign companies; the 2025 order paused new enforcement of the same law.
+L2044,fozarrab,fohalkdpa,timing_or_shared_actors,Zarrab testified Turkish officials were bribed in Halkbank's Iran scheme; in 2026 DOJ ended the bank's prosecution with no fine or admission.
+L2045,nfara,fotenet,documented_sequence,"RT employees were charged with FARA conspiracy for secretly funding a U.S. influencer company, the 1938 law applied to online propaganda."
+L2046,hemolclause,licensing,timing_or_shared_actors,"Over 60% of Trump's rising foreign licensing income came from Gulf firms tied to states, the kind of foreign payment the Emoluments Clause addresses."
+L2047,fmichel,memecoin,timing_or_shared_actors,"Foreign money seeking access to a president: Jho Low funds routed to Obama 2012 via straw donors, and a memecoin dinner where Bloomberg found 19 of the top 25 wallets almost certainly foreign."
+L2048,hsedition,gsedition,timing_or_shared_actors,"Both Sedition Acts (1798 and 1918) made criticism of the government a crime and were repealed or expired soon after, though the Espionage Act remains."
+L2049,gpalmer,wcointelpro,timing_or_shared_actors,J. Edgar Hoover organized intelligence for the 1920 Palmer Raids and later ran COINTELPRO from 1956 to 1971.
+L2050,gpalmer,kfbiterm,timing_or_shared_actors,Hoover's role from the Palmer Raids through 48 years as FBI director is the tenure the 1976 ten-year term limit was written to prevent.
+L2051,khuac,wcointelpro,timing_or_shared_actors,Postwar anti-Communist targeting ran from HUAC's 1947 Hollywood hearings to the FBI's COINTELPRO operations against the Communist Party from 1956.
+L2052,jl64convention,wenemies,timing_or_shared_actors,"Presidents turned federal agencies on political rivals: Johnson used an FBI squad for 1964 convention intelligence, and Nixon's aides sought IRS audits of opponents."
+L2053,jlchennault,wenemies,timing_or_shared_actors,Johnson had the FBI wiretap and tail a Nixon-campaign intermediary in 1968; Nixon's White House then used agencies against its own enemies list.
+L2054,wenemies,comeyjames,timing_or_shared_actors,"Using federal power against named opponents, the core of Nixon's Article II, recurs as Trump publicly demanded the prosecutions of Comey and Letitia James."
+L2055,wenemies,pulte,timing_or_shared_actors,"Nixon aides sought IRS audits of political opponents; FHFA's Pulte generated mortgage-fraud referrals against James, Schiff and Fed Governor Cook."
+L2056,kprivacy,muhollander,timing_or_shared_actors,"The Privacy Act limits how agencies share personal records; Judge Hollander limited DOGE to anonymized Social Security data, calling its demand a 'fishing expedition'."
+L2057,kprivacy,munlrb,timing_or_shared_actors,The post-COINTELPRO Privacy Act limits agency handling of personal data; an NLRB whistleblower said DOGE pulled 10+ GB of case data with logging disabled.
+L2058,wchurch,kprivacy,timing_or_shared_actors,The Church Committee's findings and the 1974 Privacy Act both answered the illegal surveillance exposed after Watergate and COINTELPRO.
+L2059,pnsawiretap,wchurch,timing_or_shared_actors,Church Committee found NSA intercepted Americans' telegrams; three decades later NSA again intercepted communications in the U.S. without FISA warrants.
+L2060,yfilegate,kprivacy,timing_or_shared_actors,"The White House obtained some 900 FBI background files on former staff, the kind of improper record access the 1974 Privacy Act was meant to stop; no senior involvement was found."
+L2061,nincarceration,aea,timing_or_shared_actors,"Alien Enemies Act arrests in 1941 laid the groundwork for EO 9066; the same 1798 law was invoked in 2025 for CECOT flights, and the Supreme Court required due process."
+L2062,tnpalantirice,kprivacy,timing_or_shared_actors,"ICE's ImmigrationOS platform to target and track people relies on aggregating personal records, the activity the Privacy Act regulates across agencies."
+L2063,gfca1863,bfca1986,documented_sequence,"The 1986 amendments revived the 1863 Lincoln Law's qui tam suits, raising damages to triple amid defense-procurement scandals."
+L2064,gwarprofit,ntrumancomm,timing_or_shared_actors,"Wartime contractor fraud prompted congressional inquiries in both the Civil War and World War II, the second led by the Truman Committee."
+L2065,gcvanwyck,ntrumancomm,timing_or_shared_actors,The Van Wyck Committee in 1861 and the Truman Committee in 1941 are Congress's two model wartime contract investigations.
+L2066,gteapot,phalliburton,timing_or_shared_actors,Public resources went to connected firms without competition: naval oil leases with no competitive bidding (1922) and no-bid Iraq contracts to Cheney's former company (2003–04).
+L2067,jlrmk,phalliburton,timing_or_shared_actors,"Two wars, two cost-plus contracts for Texas contractors tied to the sitting president or vice president; auditors faulted billing and no investigation found political favoritism in awards."
+L2068,jlbrownroot,phalliburton,timing_or_shared_actors,Contractor ties to a top official recur: IRS found Brown & Root bonuses routed to Johnson's 1941 campaign; Cheney held Halliburton deferred compensation while KBR won Iraq work.
+L2069,gcndaa847,gcpogobrass,timing_or_shared_actors,"After the 2008 law required ethics opinions for ex-officials joining contractors, POGO's 2018 study found hundreds still moving to top contractors, with no newer government-wide data."
+L2070,bdruyun,gcndaa847,timing_or_shared_actors,Druyun's job talks with Boeing while overseeing its tanker lease are the type of conduct the 2008 written-ethics-opinion rule addresses.
+L2071,btauzin,frevolving,timing_or_shared_actors,Tauzin's move from writing the 2003 Medicare drug law to leading PhRMA is a leading case of the lawmaker-to-lobbyist revolving door Public Citizen measured.
+L2072,bmic,billwind,timing_or_shared_actors,Eisenhower's 'military-industrial complex' warning became the standard frame for later scandals such as Ill Wind's bribery for Pentagon bid data.
+L2073,nmic,gcspareparts,timing_or_shared_actors,"The $435 hammer and $600 toilet seat became symbols of defense waste during the Reagan buildup, 25 years after Eisenhower's warning."
+L2074,gcfuentes,gccampeast,timing_or_shared_actors,Newly formed or inexperienced firms won large federal contracts with limited competition: Fuentes' 11-day-old mask company and a small firm's $1.2B Fort Bliss camp.
+L2075,gcfisher,gccampeast,timing_or_shared_actors,Both big immigration-related contracts drew scrutiny over how the winner was chosen: Trump publicly urged Fisher's hiring; Camp East Montana went to a firm with no detention record.
+L2076,zeo14006,zobbbadet,timing_or_shared_actors,Biden's order ended DOJ private-prison contracts but spared ICE; the 2025 budget law then gave ICE $45 billion for detention that benefits private jailers.
+L2077,mucontracts38b,tnpalantirarmy,timing_or_shared_actors,"Founder-led tech firms close to the administration (Musk's companies, Thiel's Palantir) hold or gained very large federal contracts in 2025."
+L2078,gcppp,gcfca2025,timing_or_shared_actors,"The SBA inspector general put potentially fraudulent pandemic aid above $200 billion; the False Claims Act, the main civil tool against such fraud, set a record $6.8 billion in FY2025 recoveries."
+L2079,phalliburton,ycheneytf,timing_or_shared_actors,"Cheney is the shared actor: his former company Halliburton won no-bid Iraq work while he held deferred compensation, and his energy task force fought disclosure of industry participation."
+L2080,pmorrison,docs,timing_or_shared_actors,"Morrison upheld court-appointed independent counsels; after that law lapsed, Judge Cannon dismissed Trump's documents case over the attorney-general-appointed special counsel's appointment."
+L2081,wtrainnyc,impound,timing_or_shared_actors,The Supreme Court held Nixon could not impound Clean Water Act money; in 2026 GAO again found withholding of appropriated funds unlawful.
+L2082,himpound1803,wica,timing_or_shared_actors,"Jefferson's deferral of gunboat money, cited as the first impoundment, is the practice the 1974 Impoundment Control Act brought under congressional control."
+L2083,kpra,yrncemail,documented_sequence,"The Presidential Records Act made White House records public property, which is why Bush aides' use of RNC email accounts and missing emails drew suits and a House probe."
+L2084,wfeca,cbuckley,documented_sequence,"Buckley v. Valeo reviewed the 1974 FECA amendments, upholding contribution limits and striking spending limits."
+L2085,fsoftmoney,cbcra,documented_sequence,Soft money's growth to $495 million by 2000 led to McCain-Feingold's ban on party soft money in 2002.
+L2086,cbcra,fmcconnell,documented_sequence,McConnell v. FEC upheld the two core parts of McCain-Feingold 5–4.
+L2087,fmcconnell,ccitizensu,documented_sequence,"Citizens United overruled part of McConnell, the decision that had upheld McCain-Feingold's limits."
+L2088,gtillman,ccitizensu,timing_or_shared_actors,"The 1907 Tillman ban on corporate contributions to candidates survives, but Citizens United freed corporations' independent spending."
+L2089,cspeechnow,fmagainc,documented_sequence,"MAGA Inc., a super PAC of the type SpeechNow created, took about $410.5M in 2024, including from a federal contractor's subsidiary."
+L2090,cspeechnow,muamericapac,documented_sequence,Musk's roughly $239M to America PAC was possible because SpeechNow allowed unlimited gifts to independent-expenditure-only committees.
+L2091,ccitizensu,fdarkmoney24,documented_sequence,"Since Citizens United, dark-money groups have spent at least $4.3 billion on federal races, a record $1.9 billion in 2024."
+L2092,fcorp72,wfeca,documented_sequence,Secret corporate cash to Nixon's 1972 campaign is what led Congress to cap contributions and create the FEC in the 1974 FECA amendments.
+L2093,gtillman,fcorp72,documented_sequence,About 18 to 21 corporations were convicted of violating the Tillman Act's corporate contribution ban by giving to Nixon's 1972 campaign.
+L2094,gpublicity,cfcpa1925,documented_sequence,The 1910–11 Publicity Act's disclosure rules were replaced by the 1925 Corrupt Practices Act after Newberry struck its primary limits and Teapot Dome.
+L2095,clda,pabramoff,timing_or_shared_actors,The 1995 Lobbying Disclosure Act was the law in force during the Abramoff scandal.
+L2096,pabramoff,chloga,documented_sequence,"HLOGA, passed after the Abramoff scandal, banned lobbyist gifts and travel and lengthened cooling-off periods."
+L2097,pabramoff,xoce2008,documented_sequence,"The House created the independent Office of Congressional Ethics in 2008 after the Abramoff, Cunningham and Ney cases."
+L2098,kfoia74,mufoia,documented_sequence,"FOIA's judicial-review and fee provisions strengthened in 1974 underpin CREW's suit, in which Judge Cooper found DOGE likely an agency subject to FOIA."
+L2099,kantidefic,ybergdahl,documented_sequence,GAO found the Bergdahl swap violated the Antideficiency Act by spending funds Congress had barred.
+L2100,wbreakin,weiga,documented_sequence,The Watergate break-in and cover-up led to the 1978 Ethics in Government Act's independent counsel and disclosure rules.
+L2101,wkleindienst,citt,documented_sequence,Kleindienst's guilty plea arose from his false Senate testimony about White House pressure in the ITT antitrust case.
+L2102,fmilkfund,wconnally,documented_sequence,"Connally was tried, and acquitted, for allegedly taking $10,000 from AMPI's lawyer for urging the 1971 milk price-support increase."
+L2103,wfeca,fsoftmoney,timing_or_shared_actors,FECA's limits applied to federal 'hard money'; unlimited party soft money then grew elevenfold to $495 million by 2000.
+L2104,gcearmarkreturn,gcearmarkdisc,documented_sequence,The 2021 return of earmarks kept the 2007 disclosure and no-financial-interest certification rules adopted after Cunningham and Abramoff.
+L2105,cbribery201,cqpqtrend,timing_or_shared_actors,Sun-Diamond's requirement that a gratuity be tied to a specific official act was an early step in the line of rulings that raised the federal quid-pro-quo bar.
+L2106,chobbsact,cqpqtrend,timing_or_shared_actors,"Hobbs Act extortion is one of the statutes covered by McDonnell's 'official act' limit, part of the cumulative narrowing the trend item describes."
+L2107,cqpqtrend,s2sittenfeld,timing_or_shared_actors,"Under the raised quid-pro-quo bar, the Sixth Circuit upheld Sittenfeld's conviction for PAC checks in 2025 while expressing doubts; Trump then pardoned him."
+L2108,cqpqtrend,memecoin,timing_or_shared_actors,"The rulings leave access-for-money generally outside federal criminal law, the category a paid dinner with the President for top token holders falls into."
+L2109,cqpqtrend,cmenendez,timing_or_shared_actors,"Menendez was convicted of bribery and acting as Egypt's agent in 2024 even under the raised quid-pro-quo bar, for gold bars, cash and a car from businessmen."
+L2110,cskilling,ccasada,timing_or_shared_actors,"Casada's scheme was charged as bribery and kickbacks, the core that Skilling left inside the honest-services statute."
+L2111,snmandel,cskilling,timing_or_shared_actors,"Honest-services convictions were undone twice by Supreme Court narrowing: Mandel's after McNally (1987), others' after Skilling (2010)."
+L2112,wusvnixon,sctrumpvus,timing_or_shared_actors,United States v. Nixon made a president yield evidence to a criminal process; fifty years later Trump v. United States gave presidents immunity for official acts.
+L2113,yclintonjones,sctrumpvus,timing_or_shared_actors,Clinton v. Jones let a sitting president be sued over private conduct; Trump v. United States drew the line at immunity for official acts.
+L2114,cigmignition,cboeing,timing_or_shared_actors,"Both companies took deferred prosecution deals for misleading safety regulators (NHTSA, FAA) about defects tied to deaths; Boeing's later plea was dropped in 2025."
+L2115,citakata,cigmignition,timing_or_shared_actors,"Auto-safety concealment cases of the 2010s: Takata pleaded guilty to airbag test fraud, GM admitted hiding an ignition-switch defect."
+L2116,cicummins,cihino,timing_or_shared_actors,Diesel engine makers cheated emissions rules after VW: Cummins paid a record civil penalty in 2024 and Toyota's Hino pleaded guilty in 2025.
+L2117,civwdiesel,cicummins,timing_or_shared_actors,VW's defeat-device case was followed by Cummins' record $1.675 billion Clean Air Act penalty for defeat devices on Ram trucks.
+L2118,civaldez,ciexxonclimate,timing_or_shared_actors,"Exxon reappears: guilty pleas over the 1989 Valdez spill, then state probes over whether it misled the public about climate risks its own scientists studied."
+L2119,cftobaccoceos,ciexxonclimate,timing_or_shared_actors,"Industries' public denials were contradicted by their own internal documents: tobacco on nicotine addiction, Exxon on climate risk."
+L2120,cftobaccomsa,cpurdue,timing_or_shared_actors,"State attorneys general pursued mass product-harm settlements, from the 1998 tobacco MSA to the Purdue/Sackler opioid deal."
+L2121,ciwalmartopioid,cfdistrib,timing_or_shared_actors,Walmart's dispensing case and the distributors' $26 billion deal are parallel opioid-supply-chain suits.
+L2122,cfmckinsey,cfdistrib,timing_or_shared_actors,McKinsey's consulting for Purdue and the distributors' supply of opioids were both pursued as contributors to the epidemic.
+L2123,cftobaccocut,cboeing,timing_or_shared_actors,"DOJ leadership softened remedies against a corporation mid-case twice: the tobacco demand cut from $130B to $10B over its expert's advice (2005), and Boeing's guilty plea dropped (2025)."
+L2124,ciexxonbaker,cidurnell,timing_or_shared_actors,The Supreme Court limited corporate liability for harm in both: capping Valdez punitive damages and barring state Roundup warning suits.
+L2125,ciroundup,ciexxonbaker,timing_or_shared_actors,Mass-tort exposure was cut back: Bayer settled Roundup claims for up to $10.9B and the Court capped Exxon's Valdez punitive award.
+L2126,ciubersullivan,cifb5b,timing_or_shared_actors,"Both cases turned on deceiving the FTC: Uber's security chief hid a breach during an FTC probe, and Facebook violated a 2012 FTC order."
+L2127,ylavelle,s4robinson,timing_or_shared_actors,EPA's Superfund program was politically manipulated in the 1980s and targeted by bribes in Alabama in 2017 to block a site's listing.
+L2128,cfvioxx,bpfizer,timing_or_shared_actors,"Drugmakers pleaded guilty to misbranding painkillers (Merck's Vioxx, Pfizer's Bextra) and paid civil claims over false safety and off-label marketing."
+L2129,nunitedfruit,cichiquita,timing_or_shared_actors,"U.S. banana companies' ties to Latin American political violence recur: United Fruit lobbied for the 1954 Guatemala coup, Chiquita paid Colombia's AUC."
+L2130,cfmadoffsec,cftheranos,timing_or_shared_actors,"Investor frauds that ran for years despite warnings: the SEC missed Madoff five times, and Theranos misled investors about its technology."
+L2131,tcohn,narmymcc,timing_or_shared_actors,"Roy Cohn, McCarthy's aide at the center of the 1954 Army-McCarthy hearings, became Trump's lawyer and mentor in 1973."
+L2132,nmccensure,tcohn,timing_or_shared_actors,"After McCarthy's 1954 censure, his counsel Roy Cohn went on to represent and advise Donald Trump from 1973."
+L2133,tcbannon,tcbannonwall,timing_or_shared_actors,Bannon was convicted of contempt of Congress in 2022 and pleaded guilty in the state 'We Build the Wall' case in 2025.
+L2134,copollard,cohuckpollard,timing_or_shared_actors,"Pollard, sentenced to life in 1987 for spying for Israel, was hosted off-schedule by the U.S. ambassador at the Jerusalem embassy in 2025."
+L2135,phalliburton,plibby,timing_or_shared_actors,Both belong to Vice President Cheney's orbit: his former company's Iraq contracts and his chief of staff's leak-case conviction.
+L2136,tcgiulibar,cfmilkenpardon,timing_or_shared_actors,"Giuliani prosecuted Milken as U.S. attorney, urged his 2020 pardon, and was disbarred in 2024 for false 2020 election claims."
+L2137,cfmilkenpardon,coadelson,timing_or_shared_actors,"Sheldon Adelson, who urged Milken's pardon, also pressed for the Jerusalem embassy move and offered to help pay for it."
+L2138,bdruyun,cboeing,timing_or_shared_actors,"Boeing recurs: its CFO was jailed over hiring Druyun (2004–06), and its 737 MAX fraud case ended with the plea dropped in 2025."
+L2139,fohalkbolton,bolton,timing_or_shared_actors,"John Bolton, whose memoir described Trump promising Erdogan to handle the Halkbank case, later pleaded guilty to mishandling classified information."
+L2140,fvesco,wwatergateaides,timing_or_shared_actors,John Mitchell was acquitted in the Vesco cash-gift case in 1974 and convicted in the Watergate cover-up in 1975.
+L2141,thousing73,tfredtax,timing_or_shared_actors,Fred and Donald Trump appear together in the 1973 housing suit and in the Times' account of $413 million moving from father to son.
+L2142,pbidenfamily,phunterconv,timing_or_shared_actors,"Hunter Biden's business ties drew congressional scrutiny; separately, special counsel Weiss won his gun conviction and tax plea in 2024."
+L2143,snhevesi,ccuomo,timing_or_shared_actors,"Andrew Cuomo, who as attorney general investigated the Hevesi pension pay-to-play, resigned as governor in 2021 after an attorney general's report."
+L2144,jlkingwiretap,gpalmer,timing_or_shared_actors,J. Edgar Hoover links them: he organized intelligence for the 1920 Palmer Raids and requested the 1963 wiretaps on King.
+L2145,jlktbc,jlbrownroot,timing_or_shared_actors,Both are Lyndon Johnson's 1940s business-and-politics ties: KTBC's favorable FCC rulings and Brown & Root bonuses routed to his 1941 campaign.
+L2146,tnthielvance,tnpalantirarmy,timing_or_shared_actors,"Peter Thiel recurs: he funded Vance's 2022 super PAC, and Palantir, which he co-founded, won an Army deal worth up to $10 billion."
+L2147,wlockheed,ballroom,timing_or_shared_actors,"Lockheed, which admitted bribing foreign officials in the 1970s after a federal loan guarantee, gave $10M to the White House ballroom."
+L2148,sun,czpardon,timing_or_shared_actors,"Two crypto figures tied to World Liberty got federal relief in 2025–26: Sun, who bought $75M of WLF tokens, saw his SEC case dismissed, and Zhao was pardoned."
+L2149,kbillycarter,kushner,timing_or_shared_actors,"A president's relative and foreign-government money recur: Billy Carter took $220,000 from Libya; Kushner's Affinity holds Saudi, UAE and Qatar-linked money while he serves as envoy."
+L2150,wpike,pnsawiretap,timing_or_shared_actors,The Pike Committee examined NSA activities in 1975–76; NSA's post-9/11 warrantless program again intercepted communications of people in the U.S.
+L2151,jlchennault,wfisa,timing_or_shared_actors,Johnson's 1968 FBI wiretap of the South Vietnamese embassy came a decade before FISA required court warrants for national-security wiretaps in the U.S.
+L2152,billwind,cfatleonard,timing_or_shared_actors,Bribing defense officials for contract advantage recurs: Ill Wind consultants bought bid data in the 1980s; Fat Leonard bribed 30+ Navy officials for port contracts.
+L2153,gcspareparts,gcbooz,timing_or_shared_actors,Pentagon overbilling persists from the 1980s spare-parts scandal to Booz Allen's $377 million settlement for charging commercial costs to government contracts.
+L2154,gcvanwyck,gcsigar,timing_or_shared_actors,Congressional and inspector-general oversight of war contracting runs from the 1861 Van Wyck report to SIGAR's 2025 finding of $26–29 billion lost in Afghanistan.
+L2155,ntrumancomm,gcsigir,timing_or_shared_actors,"The Truman Committee policed World War II contractor waste; SIGIR did the same for Iraq reconstruction, finding at least $8 billion wasted."
+L2156,cfcpa1925,gteapot,documented_sequence,The Federal Corrupt Practices Act of 1925 was passed after the Teapot Dome scandal.
+L2157,kprivacy,wnixonimpeach,documented_sequence,"The Privacy Act was passed in response to illegal surveillance exposed in Watergate, months after the impeachment articles that cited misuse of the FBI, CIA and IRS."
+L2158,kfoia74,wnixonimpeach,documented_sequence,"Congress strengthened FOIA after Watergate, overriding Ford's veto in November 1974, three months after Nixon resigned."
+L2159,hspoils,gpendleton,documented_sequence,Jackson's spoils system was the patronage regime that the 1883 Pendleton Act began replacing with merit hiring.
+L2160,ggarfield,fpendleton,documented_sequence,Garfield's assassination by a disappointed office-seeker led to the Pendleton Act's merit hiring.
+L2161,wsenethics,seensign,documented_sequence,The Senate ethics committee created after the Bobby Baker case found 'substantial credible evidence' against Ensign in 2011 and referred him to the Justice Department.
+L2162,hmhousecode,crangel,documented_sequence,The House ethics committee and conduct code created in 1967–68 are the process under which Rangel was censured in 2010.
