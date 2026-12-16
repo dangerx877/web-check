@@ -1,0 +1,365 @@
+{
+ "items": [
+  {
+   "id": "a5u2found",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA builds the Groom Lake test site (Area 51) for the U-2 spy plane",
+   "grade": "dt",
+   "date": "1955",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "The CIA, with the Air Force and Lockheed, set up a secret test base at Groom Lake, Nevada, in 1955 to develop the U-2 high-altitude reconnaissance plane. The CIA's own declassified U-2 history records the first U-2 test flight there on Aug. 4, 1955, followed by years of pilot training at the site. The base's existence was classified from the start. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The government did not acknowledge the site publicly at the time; the CIA history released in 2013 describes it as an aircraft test base.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/sciencemain/area-51-its-purpose-declassified-no-ufos-lots-u-2-6C10931555"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/08/16/212582182/did-you-know-area-51-nearly-killed-4-important-visitors"
+    }
+   ]
+  },
+  {
+   "id": "a5oxcart",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA tests the A-12 OXCART supersonic spy plane at Area 51",
+   "grade": "dt",
+   "date": "1959–1968",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The CIA contracted Lockheed in 1959 for the A-12 OXCART, the U-2's successor, and CIA histories record its first flight at Area 51 on April 26, 1962. Its only operational use, BLACK SHIELD, flew 29 missions over East Asia from Kadena, Okinawa, in 1967–68. President Johnson ordered the A-12 retired in 1968 in favor of the Air Force SR-71. CIA declassified about 1,500 pages on the program in 2007, along with an official history.",
+   "response": "The CIA has since published its own histories ('The Oxcart Story', 'Archangel') and displays an A-12 at Langley.",
+   "sources": [
+    {
+     "name": "CIA – The Oxcart Story",
+     "url": "https://www.cia.gov/resources/csi/static/The-Oxcart-Story.pdf"
+    },
+    {
+     "name": "CIA – Archangel (Robarge)",
+     "url": "https://www.cia.gov/resources/csi/static/b45f5f8f5e4937963d9e9931313d84a4/Archangel-CIAs-Supersonic-A-12-Reconnaissance-Aircraft.pdf"
+    },
+    {
+     "name": "CIA – About the A-12 OXCART",
+     "url": "https://www.cia.gov/legacy/museum/exhibit/a-12-oxcart/"
+    }
+   ]
+  },
+  {
+   "id": "a5stealth",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Area 51 hosts stealth prototypes and secret tests of Soviet MiGs",
+   "grade": "dt",
+   "date": "1960s–1980s",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "Declassified documents compiled by the National Security Archive in October 2013 show Area 51 was used to test captured Soviet MiG fighters and stealth programs including the HAVE BLUE prototype that led to the F-117. These records confirm aircraft and weapons testing, the documented reason for the site's secrecy. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The Air Force and CIA released these records only decades later, many with redactions.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2013-10-29/area-51-file-secret-aircraft-soviet-migs"
+    }
+   ]
+  },
+  {
+   "id": "a5denial",
+   "area": "recent",
+   "level": "executive",
+   "title": "Government refuses for decades to acknowledge Area 51; CIA blacks out every mention in 2002",
+   "grade": "g4",
+   "tag": "proven_conspiracy",
+   "date": "1955–2013",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "For nearly 60 years federal agencies would not officially name or acknowledge the Groom Lake base, calling it at most an 'operating location near Groom Lake' in official papers. When researcher Jeffrey Richelson obtained the CIA's U-2 history under FOIA in 2002, every reference to Area 51 had been redacted; earlier U-2 releases contained none. The CIA's 2013 re-release, naming the site repeatedly and including a map, confirmed that the concealment was deliberate official policy. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The government said secrecy protected classified aircraft programs. Richelson said the 2013 release 'marks an end of official secrecy about the facts of Area 51.'",
+   "sources": [
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/2013/aug/15/government-acknowledges-area-51-declassified-spy-p/"
+    },
+    {
+     "name": "MPR News (AP)",
+     "url": "https://www.mprnews.org/story/2013/08/16/cia-acknowledges-area-51-in-declassified-documents"
+    }
+   ]
+  },
+  {
+   "id": "a5lazar",
+   "area": "modern",
+   "level": "executive",
+   "title": "Bob Lazar claims he reverse-engineered alien craft at Area 51's 'S-4'",
+   "grade": "g5",
+   "date": "1989–present",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "In 1989 Bob Lazar told a Las Vegas TV station he had worked on recovered alien spacecraft at a site called S-4 near Groom Lake. No official record confirms his account. His claimed MIT and Caltech degrees could not be found by researchers, including UFO researcher Stanton Friedman, and a professor he named reportedly taught at a junior college, not Caltech. Some documentation links him to Los Alamos in a minor capacity, which doesn't confirm the S-4 story.",
+   "response": "The government has never confirmed any part of Lazar's S-4 account. Declassified CIA records describe Area 51 as an aircraft test base. Lazar maintains his story.",
+   "sources": [
+    {
+     "name": "Skeptic",
+     "url": "https://www.skeptic.com/article/the-strange-case-of-bob-lazar/"
+    },
+    {
+     "name": "Wikipedia – Bob Lazar",
+     "url": "https://en.wikipedia.org/wiki/Bob_Lazar"
+    }
+   ]
+  },
+  {
+   "id": "a5burnsuits",
+   "area": "modern",
+   "level": "courts",
+   "title": "Area 51 workers and widows sue over open-pit burning of hazardous waste (Frost v. Perry, Kasza v. Browner)",
+   "grade": "g5",
+   "date": "1994–1998",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In 1994 law professor Jonathan Turley sued for former Groom Lake workers and widows, among them the widow of sheet-metal worker Robert Frost. They said classified materials were burned in open trenches and that this caused illness and deaths. Frost v. Perry (against the Pentagon) and Kasza v. Browner (against EPA) sought hazardous-waste inventories and disclosure under RCRA, plus an end to the burning, not personal damages. No court ever ruled on the health claims, because the government invoked the state-secrets privilege.",
+   "response": "The Air Force invoked the state-secrets privilege and for years would not confirm in court that the base existed. Turley later called the denial 'always absurd.'",
+   "sources": [
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/1997/nov/03/area-51-saga-heads-to-federal-court/"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/area-51-workers-toxic-waste-lawsuits-1826593"
+    },
+    {
+     "name": "Jonathan Turley",
+     "url": "https://jonathanturley.org/2013/08/21/the-truth-is-out-there-the-real-cover-up-at-area-51/amp/"
+    }
+   ]
+  },
+  {
+   "id": "a5pd9545",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton exempts the Groom Lake 'operating location' from hazardous-waste disclosure (Presidential Determination 95-45)",
+   "grade": "dt",
+   "date": "Sept. 29, 1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Using RCRA section 6001(a), President Clinton exempted the Air Force's operating location near Groom Lake, Nevada, from any hazardous and solid waste law requirement that would disclose classified information. The determination named the pending Kasza and Frost lawsuits. It was published at 60 Fed. Reg. 52823 (Oct. 10, 1995). It did not name 'Area 51.'",
+   "response": "In a Jan. 30, 1996 letter to Congress, Clinton said the determination did not imply RCRA otherwise requires disclosing classified information. He said it was meant to remove uncertainty created by the pending litigation.",
+   "sources": [
+    {
+     "name": "Federal Register (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-1995-10-10/html/95-25244.htm"
+    },
+    {
+     "name": "American Presidency Project – letter to Congress",
+     "url": "https://www.presidency.ucsb.edu/documents/letter-congressional-leaders-the-united-states-air-force-operating-location-near-groom"
+    }
+   ]
+  },
+  {
+   "id": "a5renewals",
+   "area": "modern",
+   "level": "president",
+   "title": "Annual presidential renewals keep the Groom Lake environmental-disclosure exemption in force",
+   "grade": "dt",
+   "date": "1996–2000s",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "RCRA exemptions last one year, so Clinton renewed the Groom Lake determination each September: No. 96-54 (1996), 97-35 (1997), 98-36 (1998), 99-37 (1999), and another in 2000. Each blocked disclosure of classified information about waste handling at the site.",
+   "response": "The White House described each renewal as necessary to protect classified national security information.",
+   "sources": [
+    {
+     "name": "Public Papers of the Presidents 1996 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1996-book1/html/PPP-1996-book1-doc-pg117.htm"
+    },
+    {
+     "name": "Federal Register 1998 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-1998-10-23/pdf/98-28349.pdf"
+    },
+    {
+     "name": "Public Papers 1999 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1999-book1/html/PPP-1999-book1-doc-pg131.htm"
+    }
+   ]
+  },
+  {
+   "id": "a5kasza",
+   "area": "modern",
+   "level": "courts",
+   "title": "Ninth Circuit upholds state-secrets dismissal of Area 51 waste suits (Kasza v. Browner); Supreme Court declines review",
+   "grade": "wn",
+   "date": "1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In Kasza v. Browner, 133 F.3d 1159 (9th Cir. 1998), the court held that the Air Force Secretary's state-secrets claim barred discovery and trial. Under a 'mosaic' theory, the court said even whether hazardous waste existed at the site was protected national-security information. It affirmed summary judgment for the government in Frost and treated the EPA claims as moot after the presidential exemption. The Supreme Court denied review in November 1998.",
+   "response": "The administration said disclosure would harm national security. Plaintiffs' lawyer Turley said the ruling left workers unable to learn what they had been exposed to.",
+   "sources": [
+    {
+     "name": "Justia (133 F.3d 1159)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F3/133/1159/590114/"
+    },
+    {
+     "name": "Reporters Committee",
+     "url": "https://www.rcfp.org/high-court-wont-review-state-secrets-privilege-area-51-case/"
+    },
+    {
+     "name": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/1998/jan/08/toxic-data-at-area-51-ruled-confidential/"
+    }
+   ]
+  },
+  {
+   "id": "a5cia2013",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA officially acknowledges Area 51 in declassified U-2 history released via GWU National Security Archive FOIA",
+   "grade": "ac",
+   "tag": "proven_conspiracy",
+   "date": "Aug. 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In August 2013 George Washington University's National Security Archive published the CIA's history of the U-2 program, obtained through a FOIA request filed in 2005. It names Area 51 and Groom Lake repeatedly and includes a map. This was the first official acknowledgment of the base, confirming decades of deliberate government non-acknowledgment. The history describes an aircraft test site: no UFOs and no alien technology. No declassified record or court filing shows alien technology at Area 51.",
+   "response": "The CIA released the history without comment beyond the documents. The Air Force still refers to the area as part of the Nevada Test and Training Range, and current activities remain classified.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/area-51s-existence-acknowledged-by-cia-in-declassified-documents"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/sciencemain/area-51-its-purpose-declassified-no-ufos-lots-u-2-6C10931555"
+    },
+    {
+     "name": "POGO",
+     "url": "https://www.pogo.org/analysis/government-confirms-area-51-but-answers-still-secret"
+    }
+   ]
+  },
+  {
+   "id": "a5storm",
+   "area": "trump1",
+   "level": "executive",
+   "title": "'Storm Area 51' joke draws 2 million online RSVPs; Air Force warns, about 75–150 reach the gates",
+   "grade": "dt",
+   "date": "June–Sept. 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A June 2019 Facebook post inviting people to 'storm Area 51' on Sept. 20 drew more than 2 million RSVPs. Local officials in Rachel and Hiko, Nevada, prepared for up to 15,000 visitors, and the FAA closed nearby airspace. About 75 to 150 people went to the base gates, and at least two were detained. Related festivals drew about 1,500 people.",
+   "response": "The Air Force warned the public not to approach the Nevada Test and Training Range, calling it an open training range for U.S. forces. Reports said lethal force was authorized against intruders.",
+   "sources": [
+    {
+     "name": "ABC7 (AP)",
+     "url": "https://abc7chicago.com/post/about-75-people-gather-at-area-51-gate-2-people-detained/5555439/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2019/07/18/storm-area-51-event-air-force-response/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/area-51-hoax-morphs-into-weekend-music-festival"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "a5u2found",
+   "to": "a5oxcart",
+   "type": "s",
+   "why": "The CIA reused the U-2 test base to develop and fly the A-12 OXCART."
+  },
+  {
+   "from": "a5oxcart",
+   "to": "a5stealth",
+   "type": "s",
+   "why": "After OXCART the site went on to host foreign-aircraft and stealth testing."
+  },
+  {
+   "from": "a5u2found",
+   "to": "a5denial",
+   "type": "s",
+   "why": "Classified at its founding, the base was then officially unacknowledged for decades."
+  },
+  {
+   "from": "a5denial",
+   "to": "a5cia2013",
+   "type": "s",
+   "why": "The 2013 release of the unredacted U-2 history ended the official non-acknowledgment."
+  },
+  {
+   "from": "kfoia66",
+   "to": "a5cia2013",
+   "type": "s",
+   "why": "The 2013 acknowledgment came through a FOIA request under the 1966 Freedom of Information Act."
+  },
+  {
+   "from": "kfoia74",
+   "to": "a5cia2013",
+   "type": "t",
+   "why": "The 1974 FOIA amendments let requesters challenge classified withholdings, the route used for the U-2 history."
+  },
+  {
+   "from": "a5burnsuits",
+   "to": "a5pd9545",
+   "type": "s",
+   "why": "Clinton's 1995 determination expressly cited the pending Kasza and Frost lawsuits."
+  },
+  {
+   "from": "a5pd9545",
+   "to": "a5kasza",
+   "type": "s",
+   "why": "The Ninth Circuit treated the EPA claims as moot because of the presidential exemption."
+  },
+  {
+   "from": "a5burnsuits",
+   "to": "a5kasza",
+   "type": "s",
+   "why": "The workers' suits ended when the Ninth Circuit upheld the state-secrets dismissal."
+  },
+  {
+   "from": "a5pd9545",
+   "to": "a5renewals",
+   "type": "s",
+   "why": "The one-year exemption was renewed by presidential determination every year after 1995."
+  },
+  {
+   "from": "a5kasza",
+   "to": "a5renewals",
+   "type": "t",
+   "why": "Renewals continued during and after the appeals that ended in 1998."
+  },
+  {
+   "from": "a5denial",
+   "to": "a5lazar",
+   "type": "t",
+   "why": "Official silence about the base left room for unverified claims like Lazar's."
+  },
+  {
+   "from": "a5lazar",
+   "to": "a5storm",
+   "type": "t",
+   "why": "Lazar's 2019 Joe Rogan interview was widely reported as the inspiration for the Storm Area 51 post."
+  },
+  {
+   "from": "a5cia2013",
+   "to": "a5storm",
+   "type": "t",
+   "why": "Public fascination continued after the CIA confirmed the base's real purpose."
+  }
+ ]
+}

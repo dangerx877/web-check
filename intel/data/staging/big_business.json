@@ -474,6 +474,164 @@
      "url": "https://www.axios.com/2019/03/26/stock-buybacks-increased-2018-apple"
     }
    ]
+  },
+  {
+   "id": "bbecknight",
+   "area": "gilded",
+   "level": "courts",
+   "title": "United States v. E.C. Knight: Supreme Court lets the sugar trust stand (1895)",
+   "grade": "lw",
+   "date": "January 21, 1895",
+   "year": 1895,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "American Sugar Refining Company bought four Philadelphia refineries in 1892, giving it control of about 98% of U.S. sugar refining. In the first Sherman Act case to reach the Supreme Court, the Court ruled 8–1 (Chief Justice Fuller) that manufacturing was local, not interstate commerce, so the Act did not reach the purchase. The ruling crippled federal antitrust enforcement until Northern Securities (1904) and Swift (1905) revived it.",
+   "response": "Justice John Marshall Harlan dissented, arguing that the trust's control of a national market was plainly a restraint on interstate commerce.",
+   "sources": [
+    {
+     "name": "Supreme Court Historical Society",
+     "url": "https://civics.supremecourthistory.org/article/united-states-v-e-c-knight-company/"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/united-states-v-e-c-knight-co"
+    },
+    {
+     "name": "Wikisource (156 U.S. 1)",
+     "url": "https://en.wikisource.org/wiki/156_U.S._1"
+    }
+   ]
+  },
+  {
+   "id": "bbbusinessplot",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'Business Plot': Gen. Smedley Butler testifies he was recruited for a march on Washington (1934)",
+   "grade": "g5",
+   "date": "1934–1935",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "Retired Marine Gen. Smedley Butler testified to the House McCormack–Dickstein committee in November 1934 that bond salesman Gerald MacGuire, linked to wealthy American Liberty League figures, tried to recruit him to lead a veterans' organization to pressure or displace Roosevelt. The committee's February 1935 report said evidence showed 'certain persons had made an attempt to establish a fascist organization' and that Butler's statements were verified, but it did not call the businessmen named, and no one was prosecuted. Whether any plan to seize power existed beyond talk remains unproven.",
+   "response": "Those named, including J.P. Morgan partner Thomas Lamont and Gen. Douglas MacArthur, denied it; the New York Times called the story a 'gigantic hoax' and Time described a 'plot without plotters.'",
+   "sources": [
+    {
+     "name": "TIME archive",
+     "url": "https://time.com/archive/6863220/national-affairs-plot-without-plotters"
+    },
+    {
+     "name": "University of Chicago thesis",
+     "url": "https://knowledge.uchicago.edu/record/3259/files/Stone_MAPSS_Thesis_Final.pdf"
+    },
+    {
+     "name": "Internet Archive (committee hearings)",
+     "url": "https://archive.org/details/McCormackDicksteinCommittee"
+    }
+   ]
+  },
+  {
+   "id": "bbbellotti",
+   "area": "watergate",
+   "level": "courts",
+   "title": "First National Bank of Boston v. Bellotti: corporations may spend on ballot measures (1978)",
+   "grade": "lw",
+   "date": "April 26, 1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "The Supreme Court struck down 5–4 a Massachusetts law barring banks and corporations from spending to influence ballot questions not materially affecting their business. Justice Lewis Powell, author of the 1971 Chamber of Commerce memo, wrote that speech does not lose First Amendment protection because a corporation is the speaker. Bellotti became a central precedent for Citizens United v. FEC (2010).",
+   "response": "Justice Byron White's dissent warned that corporate wealth could dominate the electoral process; Justice Rehnquist dissented that corporations have only the rights their charters require.",
+   "sources": [
+    {
+     "name": "Justia (435 U.S. 765)",
+     "url": "https://supreme.justia.com/cases/federal/us/435/765/"
+    },
+    {
+     "name": "FEC",
+     "url": "https://www.fec.gov/legal-resources/court-cases/first-national-bank-of-boston-v-bellotti"
+    },
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/first-national-bank-of-boston-v-bellotti-1978"
+    }
+   ]
+  },
+  {
+   "id": "bbkoch",
+   "area": "recent",
+   "level": "business",
+   "title": "Koch donor network budgets $889 million for the 2016 cycle",
+   "grade": "dt",
+   "date": "January 2015 – 2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "At its January 2015 Freedom Partners donor summit in Palm Springs, attended by about 450 donors, the network led by Charles and David Koch announced a $889 million budget for the 2016 cycle, more than double the $404 million the RNC spent in 2012. The network said it spent almost $400 million in 2015; its groups include Americans for Prosperity, and it backed ALEC and state policy groups. Later reports put the target at $750 million, and the network sat out the Trump presidential race.",
+   "response": "Koch officials said most money funds policy, research and grassroots organizing rather than candidates; critics called it a private political party with undisclosed donors.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/itsallpolitics/2015/01/27/381954047/koch-brothers-put-price-tag-on-2016-889-million"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/elections/reports-koch-network-eyes-spending-889-million-2016-n293986"
+    }
+   ]
+  },
+  {
+   "id": "bbautobailout",
+   "area": "recent",
+   "level": "executive",
+   "title": "Bush and Obama rescue GM and Chrysler with about $80 billion; taxpayers lose about $9–10 billion",
+   "grade": "dt",
+   "date": "December 2008 – December 2014",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "After Congress refused an auto rescue bill, President Bush used TARP in December 2008 to lend to GM and Chrysler; the Obama administration's auto task force then put both through managed bankruptcies in 2009. Treasury invested about $80 billion through the Automotive Industry Financing Program, closed in December 2014, and reports a net cost of about $9.3 billion; press accounts of the final GM sale in 2013 put the GM loss near $10.5 billion.",
+   "response": "Treasury and the Center for Automotive Research argued the rescue avoided far larger losses in jobs and tax revenue; critics, including many Republicans, objected to using TARP for industrial companies and to bondholder treatment in the bankruptcies.",
+   "sources": [
+    {
+     "name": "U.S. Treasury",
+     "url": "https://home.treasury.gov/data/troubled-assets-relief-program/automotive-programs/overview"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/12/09/249815202/government-sells-last-shares-in-gm-loses-10-billion"
+    },
+    {
+     "name": "Congressional Oversight Panel (GovInfo)",
+     "url": "https://govinfo.gov/content/pkg/CPRT-112JPRT63381/pdf/CPRT-112JPRT63381.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bbpharmalobby",
+   "area": "biden",
+   "level": "business",
+   "title": "Drug industry: top-spending lobby, with PhRMA records in 2018 and 2025",
+   "grade": "dt",
+   "date": "2009–2025",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lobbying disclosures compiled by OpenSecrets show the pharmaceutical and health-products industry as the largest-spending industry in most years, including more than $373.7 million in 2022 as Congress passed Medicare drug-price negotiation. Its trade group PhRMA reported a then-record $27.5 million in 2018 (passing its 2009 peak during the Affordable Care Act fight); a report citing OpenSecrets puts PhRMA at a record $38.2 million in 2025, second only to the Chamber of Commerce.",
+   "response": "PhRMA says it advocates for policies that support medical innovation and patient access, and has sued to block the Inflation Reduction Act's price negotiation.",
+   "sources": [
+    {
+     "name": "STAT News",
+     "url": "https://www.statnews.com/2019/01/22/phrma-spent-a-record-breaking-27-5-million-on-lobbying-in-2018-new-filings-show/"
+    },
+    {
+     "name": "Citeline",
+     "url": "https://insights.citeline.com/PS148131/Pharma-Spent-Record-Amount-on-Lobbying-in-2022/link-JDZRCNKOIBGDTGBXDETPYZMEIM"
+    },
+    {
+     "name": "Truthout (OpenSecrets data)",
+     "url": "https://truthout.org/articles/drug-companies-boosted-lobbying-by-23-percent-ahead-of-trumprx-launch/"
+    }
+   ]
   }
  ],
  "links": [
@@ -638,6 +796,126 @@
    "to": "pira",
    "type": "s",
    "why": "The 2022 Inflation Reduction Act added a 1% excise tax on buybacks, a response to the post-2017 surge."
+  },
+  {
+   "from": "gsherman",
+   "to": "bbecknight",
+   "type": "s",
+   "why": "E.C. Knight was the first Supreme Court test of the Sherman Act and sharply narrowed it."
+  },
+  {
+   "from": "bbecknight",
+   "to": "bnorsec",
+   "type": "s",
+   "why": "Northern Securities (1904) distinguished E.C. Knight and revived Sherman Act enforcement against holding companies."
+  },
+  {
+   "from": "bbecknight",
+   "to": "bbgold1895",
+   "type": "t",
+   "why": "Both came in early 1895, as courts and bankers showed the limits of federal power over big business in the depression."
+  },
+  {
+   "from": "bbecknight",
+   "to": "bdebs",
+   "type": "t",
+   "why": "In 1895 the Court narrowed antitrust law against a trust while upholding an injunction against striking workers in In re Debs."
+  },
+  {
+   "from": "bbbusinessplot",
+   "to": "bnye",
+   "type": "t",
+   "why": "Both 1934 congressional inquiries scrutinized Wall Street and corporate influence on war and politics."
+  },
+  {
+   "from": "bbpowell",
+   "to": "bbbellotti",
+   "type": "s",
+   "why": "Powell, who urged business political mobilization in 1971, wrote the Bellotti opinion protecting corporate political spending."
+  },
+  {
+   "from": "bbbellotti",
+   "to": "ccitizensu",
+   "type": "s",
+   "why": "Citizens United relied on Bellotti's holding that corporate speakers keep First Amendment protection."
+  },
+  {
+   "from": "ctillman",
+   "to": "bbbellotti",
+   "type": "t",
+   "why": "Bellotti dealt with ballot measures only, leaving the Tillman Act's ban on direct corporate contributions to candidates intact."
+  },
+  {
+   "from": "bbkoch",
+   "to": "fafp",
+   "type": "t",
+   "why": "Americans for Prosperity, the network's main arm in 2016, later backed Haley in 2024."
+  },
+  {
+   "from": "bbkoch",
+   "to": "bbalec",
+   "type": "t",
+   "why": "The Koch network is a long-time funder of ALEC's model-bill program."
+  },
+  {
+   "from": "ccitizensu",
+   "to": "bbkoch",
+   "type": "s",
+   "why": "Citizens United and later rulings allowed the unlimited outside spending that made the $889 million plan possible."
+  },
+  {
+   "from": "ptarp",
+   "to": "bbautobailout",
+   "type": "m",
+   "why": "Bush and Obama financed the GM and Chrysler loans from TARP funds after Congress rejected a separate auto bill."
+  },
+  {
+   "from": "blockloan",
+   "to": "bbautobailout",
+   "type": "s",
+   "why": "The 1971 Lockheed and 1979 Chrysler guarantees were the precedents for federal rescues of industrial companies."
+  },
+  {
+   "from": "bpartd",
+   "to": "bbpharmalobby",
+   "type": "s",
+   "why": "The 2003 ban on Medicare price negotiation was a central industry lobbying goal that it spent heavily to keep."
+  },
+  {
+   "from": "btauzin",
+   "to": "bbpharmalobby",
+   "type": "t",
+   "why": "Tauzin moved from writing the Medicare drug law to running PhRMA, whose lobbying budget then hit its 2009 peak."
+  },
+  {
+   "from": "pira",
+   "to": "bbpharmalobby",
+   "type": "s",
+   "why": "Industry lobbying set records in 2022 as the IRA's drug-price negotiation passed, and PhRMA then sued over it."
+  },
+  {
+   "from": "frevolving",
+   "to": "bbpharmalobby",
+   "type": "t",
+   "why": "The revolving door of former members and aides into lobbying supplies much of the industry's influence."
+  },
+  {
+   "from": "gcgaorevolving",
+   "to": "bbittchile",
+   "type": "t",
+   "why": "Both show corporate access to national-security officials: ITT hired ex-CIA director John McCone as a director, and defense contractors hire former Pentagon officials."
+  },
+  {
+   "from": "bmic",
+   "to": "bbroundtable",
+   "type": "t",
+   "why": "Eisenhower's warning about concentrated industrial influence anticipated the organized corporate lobbying that grew in the 1970s."
+  },
+  {
+   "from": "bbludlow",
+   "to": "bbclayton",
+   "type": "t",
+   "why": "The Ludlow strike came the same year as the Clayton Act's labor clauses limiting antitrust use against unions."
   }
  ]
 }
