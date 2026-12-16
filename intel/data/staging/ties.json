@@ -1,0 +1,113 @@
+{
+ "items": [],
+ "links": [
+  {
+   "from": "gmcdpardon",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Grant pardoned a Whiskey Ring leader convicted in his own administration's scandal; Trump pardoned four people convicted in the investigation of his own campaign."
+  },
+  {
+   "from": "pircpardons",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Bush pardoned Iran-Contra figures before trial, which Walsh called completing a cover-up; Trump pardoned Mueller defendants who did not cooperate, which critics said rewarded silence."
+  },
+  {
+   "from": "fsteinbrenner",
+   "to": "cfmilkenpardon",
+   "type": "t",
+   "why": "Reagan pardoned Nixon donor Steinbrenner and Trump pardoned Milken, both wealthy businessmen with felony pleas who had high-level backers."
+  },
+  {
+   "from": "yrodham",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Hugh Rodham was paid about $400,000 to seek Clinton clemency; Reuters found 290 advocates behind 197 Trump grants, most outside DOJ guidelines."
+  },
+  {
+   "from": "swblanton",
+   "to": "s3bevinpardons",
+   "type": "t",
+   "why": "Two governors issued waves of last-days clemency after losing power, with money allegedly behind some grants: Blanton's aides were convicted, Bevin drew an FBI probe."
+  },
+  {
+   "from": "xclintonmembers",
+   "to": "xtrump2025members",
+   "type": "t",
+   "why": "Clinton granted clemency to ex-Reps. Rostenkowski and Reynolds (D); Trump granted clemency to ex-Reps. Grimm and Santos (R) and Cuellar (D)."
+  },
+  {
+   "from": "xclintonmembers",
+   "to": "xdec2020clemency",
+   "type": "t",
+   "why": "Both outgoing presidents used end-of-term clemency for convicted former House members of their own party."
+  },
+  {
+   "from": "csymington",
+   "to": "s1ctrowlandpardon",
+   "type": "t",
+   "why": "Clinton (D) pardoned Republican Gov. Symington and Trump (R) pardoned Republican Gov. Rowland, both convicted governors."
+  },
+  {
+   "from": "s2mccray",
+   "to": "csymington",
+   "type": "t",
+   "why": "Hoover pardoned Gov. McCray and Clinton pardoned Gov. Symington, both governors convicted of fraud tied to personal finances."
+  },
+  {
+   "from": "snmandel",
+   "to": "s1ctrowlandpardon",
+   "type": "t",
+   "why": "Reagan commuted ex-Gov. Mandel's corruption sentence in 1981; Trump pardoned twice-convicted ex-Gov. Rowland in 2025."
+  },
+  {
+   "from": "sncurley",
+   "to": "xrostenkowski",
+   "type": "t",
+   "why": "Truman pardoned Boston Mayor Curley and Clinton pardoned Rep. Rostenkowski, both Democrats convicted of mail fraud."
+  },
+  {
+   "from": "plibby",
+   "to": "pmuellerpardon",
+   "type": "t",
+   "why": "Trump pardoned Libby (2018), convicted of perjury and obstruction in a leak probe, and then Mueller defendants convicted of lying to investigators (2020)."
+  },
+  {
+   "from": "s5mays",
+   "to": "donorpardons",
+   "type": "t",
+   "why": "Roosevelt alleged Taft's pardons of Oregon land-fraud convicts were part of a political deal; donor-linked pardons in 2026 also carry an unproven quid pro quo allegation."
+  },
+  {
+   "from": "phunterpardon",
+   "to": "ppreemptive",
+   "type": "t",
+   "why": "Biden pardoned his son in December 2024 and five more family members preemptively in his final hours."
+  },
+  {
+   "from": "yfaln",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Clinton's clemency for FALN bombers and Trump's January 6 grants both covered politically motivated violence and were opposed by law enforcement or condemned in Congress."
+  },
+  {
+   "from": "s3hayes",
+   "to": "xdec2020clemency",
+   "type": "t",
+   "why": "Both belong to Trump's end-of-term clemency for Republican officials convicted in corruption cases (Collins, Hunter, Stockman, Hayes)."
+  },
+  {
+   "from": "ycommute",
+   "to": "restitution",
+   "type": "t",
+   "why": "Biden's clemency included kickback judge Conahan; Trump's grants erased about $1.7B in restitution: both drew fire for relief to people convicted of financial crimes."
+  },
+  {
+   "from": "s3kelsey",
+   "to": "ccasada",
+   "type": "t",
+   "why": "Trump pardoned two Tennessee Republican legislators convicted in separate campaign-money schemes in 2025, Kelsey in March and Casada in November."
+  }
+ ]
+}

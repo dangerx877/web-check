@@ -1,0 +1,127 @@
+{
+ "items": [
+  {
+   "id": "jfciawithhold",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA withholds its Castro assassination plots from the Warren Commission",
+   "grade": "g4",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "CIA Director John McCone and deputy Richard Helms did not tell the Warren Commission about the agency's plots, some using Mafia figures, to kill Fidel Castro, though the plots bore on a possible Cuban motive. The Church Committee's 1976 Book V (Schweiker–Hart report) documented the omission, and a 2013 internal CIA history by David Robarge, declassified in 2014, called it a 'benign cover-up' and said CIA support for the commission was 'passive, reactive, and selective.' Confirmed: concealment from investigators. Unproven: that the withheld material would have changed the finding that Oswald fired the shots.",
+   "response": "Robarge wrote that McCone aimed to keep the commission on what the CIA believed was the 'best truth' and that the omission does not negate the commission's basic findings. Warren Commission staff said in the 1970s they would have investigated the Cuba angle harder had they known.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee (Book V)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94755_V.pdf"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2015/10/13/CIA-director-withheld-information-about-JFK-assassination/4701444710907/?sl=7"
+    }
+   ]
+  },
+  {
+   "id": "jfhostynote",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI agent destroys Oswald's handwritten note after the assassination; concealed until 1975",
+   "grade": "g4",
+   "date": "1963–1975",
+   "year": 1963,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "Weeks before the assassination Oswald left a note for FBI agent James Hosty at the Dallas field office. Hosty testified in 1975 that after Oswald was killed his supervisor, Gordon Shanklin, ordered him to destroy it, and he flushed it; the Warren Commission was never told. The destruction became public in 1975 and was examined in hearings by Rep. Don Edwards' House Judiciary subcommittee (FBI Deputy Associate Director James Adams testified Oct. 21; Hosty on Dec. 12). Confirmed: destruction and concealment of evidence from the commission. Unproven: the note's exact contents and whether Hoover ordered the destruction.",
+   "response": "Shanklin denied knowing of the note before 1975; FBI official William Sullivan recalled the incident. A Justice Department review found no criminal prosecution appropriate.",
+   "sources": [
+    {
+     "name": "Mary Ferrell Foundation",
+     "url": "https://www.maryferrell.org/pages/Destruction_of_the_Oswald_Note.html"
+    },
+    {
+     "name": "National Archives (Hosty papers)",
+     "url": "https://www.archives.gov/research/jfk/finding-aids/hosty-papers.html"
+    },
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/magazine/article/0,9171,913611,00.html"
+    }
+   ]
+  },
+  {
+   "id": "jfschweiker",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Church Committee's Schweiker–Hart report faults CIA and FBI performance in the Kennedy investigation",
+   "grade": "g2",
+   "date": "May 1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "Book V of the Church Committee report, by Sens. Richard Schweiker (R-PA) and Gary Hart (D-CO), found that senior CIA and FBI officials did not give the Warren Commission information bearing on the investigation, including the Castro plots and the AMLASH operation, and that the agencies' own investigations were deficient. It did not conclude that anyone other than Oswald was involved. The committee voted 9–2 to release it (Tower and Goldwater opposed).",
+   "response": "Sens. John Tower and Barry Goldwater voted against releasing the report. The findings led to the House assassinations committee (1976–79).",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94755_V.pdf"
+    },
+    {
+     "name": "AARC Library (Book V contents)",
+     "url": "https://aarclibrary.org/publib/church/reports/book5/contents.htm"
+    }
+   ]
+  },
+  {
+   "id": "jfhsca",
+   "area": "watergate",
+   "level": "congress",
+   "title": "House Select Committee on Assassinations says Kennedy was 'probably' killed in a conspiracy",
+   "grade": "g5",
+   "date": "1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "The HSCA agreed that Oswald fired the shots that killed Kennedy but concluded he was 'probably assassinated as a result of a conspiracy,' based largely on acoustic analysis of a Dallas police Dictabelt said to show a fourth shot from the grassy knoll. It could not identify any other gunman or the extent of a conspiracy, and found the Soviet and Cuban governments, organized crime as a group and the CIA, FBI and Secret Service as agencies were not involved. Graded as an unproven finding: a 1982 National Academy of Sciences panel rejected the acoustic evidence it rested on.",
+   "response": "Four committee members dissented on the acoustics. The Justice Department in 1988 said it found no persuasive evidence of a conspiracy and closed the matter.",
+   "sources": [
+    {
+     "name": "National Archives (HSCA report)",
+     "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1c.html"
+    },
+    {
+     "name": "National Archives (HSCA table of contents)",
+     "url": "https://www.archives.gov/research/jfk/select-committee-report"
+    }
+   ]
+  },
+  {
+   "id": "jfnasacoustics",
+   "area": "modern",
+   "level": "executive",
+   "title": "National Academy of Sciences panel rejects the acoustic evidence behind the 'probable conspiracy' finding",
+   "grade": "g6",
+   "date": "1982",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The National Research Council's Committee on Ballistic Acoustics, reviewing the HSCA's evidence at the Justice Department's request, concluded the acoustic analyses 'do not demonstrate that there was a grassy knoll shot' and that there was 'no acoustic basis' for the 95% probability claimed. It found the impulses were recorded about a minute after the shooting. The HSCA's conspiracy finding thus lost its main evidentiary basis.",
+   "response": "Some researchers continue to defend the acoustic analysis; the NAS panel also noted the Dictabelt was distorted and deteriorated.",
+   "sources": [
+    {
+     "name": "National Academies Press",
+     "url": "https://www.nationalacademies.org/read/10264/chapter/2"
+    },
+    {
+     "name": "National Academies (full report)",
+     "url": "https://www.nap.edu/catalog/10264.html"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
