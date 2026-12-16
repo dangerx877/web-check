@@ -606,7 +606,335 @@
      "url": "https://eff.org/deeplinks/2025/06/judges-stand-law-firms-and-eff-against-trumps-executive-orders"
     }
    ]
+  },
+  {
+   "id": "pislaughter",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump v. Slaughter: Supreme Court upholds Trump's firing of FTC commissioner, overruling Humphrey's Executor",
+   "grade": "wn",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump removed Democratic FTC Commissioner Rebecca Kelly Slaughter in March 2025 without the cause the FTC Act required; a lower court ruled the removal unlawful and ordered her reinstated. On June 29, 2026, the Supreme Court ruled 6–3 (Chief Justice Roberts) that the firing was lawful and that 'if anything more is left of Humphrey's, we overrule it,' while saying the ruling does not reach the Federal Reserve. The same day, in a 5–4 order, it let Fed Governor Lisa Cook stay in office while her case proceeds.",
+   "response": "Justice Sotomayor's dissent called the majority's conclusion 'grievously wrong.' The White House called it a victory for the President's constitutional authority over the executive branch.",
+   "sources": [
+    {
+     "name": "NPR: Supreme Court cements Trump's power over agencies long considered independent",
+     "url": "https://www.npr.org/2026/06/29/NX-S1-5816232/supreme-court-ftc-independent-agencies-humphreys-executor"
+    },
+    {
+     "name": "Ballotpedia News: Supreme Court rules 6-3 for presidential removal of commissioners",
+     "url": "https://news.ballotpedia.org/2026/07/01/u-s-supreme-court-rules-6-3-for-presidential-removal-of-independent-agency-commissioners/"
+    },
+    {
+     "name": "CBS News: Supreme Court, Trump, FTC and Humphrey's Executor",
+     "url": "https://cbsnews.com/news/supreme-court-trump-ftc-slaughter-humphreys-executor"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "hbarreme",
+   "to": "pigilchrist",
+   "type": "t",
+   "why": "Both early rulings hold that a president's orders cannot go beyond what Congress authorized, Barreme for Adams's naval seizure and Gilchrist for Jefferson's embargo enforcement."
+  },
+  {
+   "from": "pigilchrist",
+   "to": "tariffs",
+   "type": "t",
+   "why": "The principle that an executive order cannot reach past its statute, first applied to Jefferson's embargo, was tested again when courts reviewed tariffs imposed under IEEPA."
+  },
+  {
+   "from": "hbankwar",
+   "to": "pikendall",
+   "type": "t",
+   "why": "Amos Kendall, the Jackson adviser who helped plan the removal of the Bank deposits, was the Postmaster General ordered to obey Congress in Kendall v. United States."
+  },
+  {
+   "from": "hcensure",
+   "to": "pikendall",
+   "type": "t",
+   "why": "Both clashes came out of Jacksonian claims that executive officers answer only to the President, rejected by the Senate in 1834 and by the Court in 1838."
+  },
+  {
+   "from": "hmarbury",
+   "to": "pikendall",
+   "type": "s",
+   "why": "Kendall applied Marbury's distinction between discretionary and ministerial duties and actually issued the mandamus Marbury had withheld."
+  },
+  {
+   "from": "pinira",
+   "to": "ncourtpack",
+   "type": "s",
+   "why": "The 1935 rulings voiding New Deal measures such as the NIRA codes drove Roosevelt to propose expanding the Court in 1937."
+  },
+  {
+   "from": "pinira",
+   "to": "khumphrey",
+   "type": "t",
+   "why": "Schechter and Humphrey's Executor were both decided on May 27, 1935, 'Black Monday' for Roosevelt's administration."
+  },
+  {
+   "from": "nincarceration",
+   "to": "piendo",
+   "type": "s",
+   "why": "Endo's petition challenged detention under the program created by Executive Order 9066 and led to the camps' closing."
+  },
+  {
+   "from": "nkorematsu",
+   "to": "piendo",
+   "type": "t",
+   "why": "Endo and Korematsu were decided the same day: the Court upheld exclusion but barred detaining loyal citizens."
+  },
+  {
+   "from": "nincarceration",
+   "to": "picwric",
+   "type": "s",
+   "why": "The congressional commission reviewed Executive Order 9066 and found the incarceration was not justified by military necessity."
+  },
+  {
+   "from": "picwric",
+   "to": "picla1988",
+   "type": "s",
+   "why": "The Civil Liberties Act of 1988 enacted the commission's recommended apology and $20,000 redress payments."
+  },
+  {
+   "from": "picwric",
+   "to": "nkorematsu",
+   "type": "s",
+   "why": "Evidence the commission and researchers uncovered supported the 1983 coram nobis ruling vacating Korematsu's conviction."
+  },
+  {
+   "from": "picla1988",
+   "to": "ptravelban",
+   "type": "t",
+   "why": "In upholding the third travel ban, Trump v. Hawaii declared Korematsu 'gravely wrong,' the repudiation the 1988 Act had already made in law."
+  },
+  {
+   "from": "pikeith",
+   "to": "wfisa",
+   "type": "s",
+   "why": "Keith required warrants for domestic security wiretaps and left foreign intelligence open, which Congress addressed with FISA in 1978."
+  },
+  {
+   "from": "pikeith",
+   "to": "wchurch",
+   "type": "t",
+   "why": "The Church Committee documented the warrantless surveillance practices the Keith decision rejected."
+  },
+  {
+   "from": "pikeith",
+   "to": "pnsawiretap",
+   "type": "s",
+   "why": "Bush's warrantless NSA program revived the claim of inherent presidential surveillance power that Keith had limited for domestic cases."
+  },
+  {
+   "from": "picoxfiring",
+   "to": "wusvnixon",
+   "type": "s",
+   "why": "After the Cox firing, his successor Jaworski pursued the tapes subpoena to the Supreme Court in United States v. Nixon."
+  },
+  {
+   "from": "picoxfiring",
+   "to": "wnixonimpeach",
+   "type": "s",
+   "why": "Public outrage over the Saturday Night Massacre prompted the House Judiciary Committee's impeachment inquiry."
+  },
+  {
+   "from": "picoxfiring",
+   "to": "weiga",
+   "type": "s",
+   "why": "The firing of Cox led Congress to create a statutory independent counsel in the Ethics in Government Act of 1978."
+  },
+  {
+   "from": "pipocketveto",
+   "to": "wtrainnyc",
+   "type": "t",
+   "why": "Both rulings rejected Nixon's attempts to nullify laws Congress had passed, by pocket veto and by impoundment."
+  },
+  {
+   "from": "pipocketveto",
+   "to": "wica",
+   "type": "t",
+   "why": "Congress pushed back on Nixon's ways of avoiding enacted laws in the same period through the courts and the 1974 Impoundment Control Act."
+  },
+  {
+   "from": "piboland",
+   "to": "piracontra",
+   "type": "s",
+   "why": "The Boland violations the committees found were part of the conduct for which Iran-Contra officials were later prosecuted."
+  },
+  {
+   "from": "piboland",
+   "to": "yreagandenial",
+   "type": "t",
+   "why": "The committees' report and Reagan's public denials address the same arms-for-hostages and Contra funding operation."
+  },
+  {
+   "from": "piboland",
+   "to": "pircpardons",
+   "type": "s",
+   "why": "Bush's 1992 pardons ended the cases against officials involved in the activities the committees described."
+  },
+  {
+   "from": "piboland",
+   "to": "kapprops",
+   "type": "s",
+   "why": "Boland was an exercise of Congress's power of the purse, which the NSC staff evaded by finding outside money."
+  },
+  {
+   "from": "pilineitem",
+   "to": "wica",
+   "type": "t",
+   "why": "Both the 1974 Impoundment Act and the line-item veto dealt with presidential power to cancel spending; the Court held only Congress can repeal enacted items."
+  },
+  {
+   "from": "pilineitem",
+   "to": "impound",
+   "type": "t",
+   "why": "Clinton v. City of New York is cited against claims that a president can unilaterally cancel appropriated funds, at issue in the 2025–2026 withholding fights."
+  },
+  {
+   "from": "gmerryman",
+   "to": "piboumediene",
+   "type": "t",
+   "why": "Boumediene is the modern ruling on habeas suspension, the power Lincoln claimed and Taney disputed in Merryman."
+  },
+  {
+   "from": "gmilligan",
+   "to": "pihamdan",
+   "type": "t",
+   "why": "Hamdan, like Milligan, limited military trials ordered by the executive in wartime."
+  },
+  {
+   "from": "pirasul",
+   "to": "pihamdan",
+   "type": "s",
+   "why": "After Rasul opened federal courts to Guantanamo detainees, Hamdan's habeas petition challenged the military commissions."
+  },
+  {
+   "from": "pihamdan",
+   "to": "piboumediene",
+   "type": "s",
+   "why": "Congress answered Hamdan with the Military Commissions Act of 2006, whose habeas-stripping provision Boumediene struck down."
+  },
+  {
+   "from": "pihamdi",
+   "to": "nyoungstown",
+   "type": "t",
+   "why": "Hamdi's 'blank check' line and its limits on the President in wartime draw on Youngstown's framework for presidential power."
+  },
+  {
+   "from": "pihamdan",
+   "to": "ptorturememo",
+   "type": "t",
+   "why": "The administration's position that Geneva Common Article 3 did not apply, rejected in Hamdan, was the premise of the OLC interrogation memos."
+  },
+  {
+   "from": "pihamdan",
+   "to": "pciatorture",
+   "type": "t",
+   "why": "Hamdan's holding that Common Article 3 applies to al-Qaeda detainees bore on the CIA interrogation program the Senate later documented."
+  },
+  {
+   "from": "pnsawiretap",
+   "to": "pibulk215",
+   "type": "t",
+   "why": "Bulk call-records collection grew out of the post-9/11 NSA programs and was moved under FISA court orders, as the wiretapping was."
+  },
+  {
+   "from": "pibulk215",
+   "to": "wfisa",
+   "type": "s",
+   "why": "The Second Circuit read the FISA business-records provision narrowly, and Congress rewrote it in the USA Freedom Act."
+  },
+  {
+   "from": "piburwell",
+   "to": "kapprops",
+   "type": "s",
+   "why": "The court held the cost-sharing payments violated the Appropriations Clause's rule that no money be drawn without a law."
+  },
+  {
+   "from": "piburwell",
+   "to": "impound",
+   "type": "t",
+   "why": "Both concern the power of the purse: Obama spent money Congress had not appropriated, while the 2025–2026 cases involve withholding money it had."
+  },
+  {
+   "from": "pitravel1",
+   "to": "ptravelban",
+   "type": "s",
+   "why": "After courts blocked the first order, the administration issued revised versions, and the third was upheld in Trump v. Hawaii."
+  },
+  {
+   "from": "pisanctuary",
+   "to": "impound",
+   "type": "t",
+   "why": "The Ninth Circuit's holding that a president cannot withhold appropriated grants without Congress anticipates the 2025–2026 funding-withholding rulings."
+  },
+  {
+   "from": "pisanctuary",
+   "to": "pborderwall",
+   "type": "t",
+   "why": "Both Ninth Circuit rulings held that Trump could not redirect or condition federal funds beyond what Congress authorized."
+  },
+  {
+   "from": "piasylum18",
+   "to": "aea",
+   "type": "t",
+   "why": "Both are attempts to bar or remove migrants by presidential proclamation that courts found conflicted with immigration statutes."
+  },
+  {
+   "from": "piwolfgao",
+   "to": "igs",
+   "type": "t",
+   "why": "Both concern Trump's use of acting officials and removals to control oversight and agency leadership while avoiding Senate confirmation."
+  },
+  {
+   "from": "picontractor",
+   "to": "poshamandate",
+   "type": "t",
+   "why": "Both Biden COVID vaccine requirements, for large employers and federal contractors, were blocked as beyond statutory authority."
+  },
+  {
+   "from": "pisave",
+   "to": "pstudentloans",
+   "type": "s",
+   "why": "SAVE followed the Court's rejection of Biden's first forgiveness plan, and the Eighth Circuit relied on Biden v. Nebraska to block it."
+  },
+  {
+   "from": "pilawfirms",
+   "to": "univ",
+   "type": "t",
+   "why": "The law-firm orders and the university funding cuts were parallel 2025 pressure campaigns that courts found violated the First Amendment."
+  },
+  {
+   "from": "pislaughter",
+   "to": "khumphrey",
+   "type": "s",
+   "why": "Trump v. Slaughter overruled what remained of Humphrey's Executor, the 1935 precedent protecting FTC commissioners from at-will removal."
+  },
+  {
+   "from": "gmyers",
+   "to": "pislaughter",
+   "type": "s",
+   "why": "The Slaughter majority relied on Myers v. United States's view of presidential removal power."
+  },
+  {
+   "from": "pislaughter",
+   "to": "cook",
+   "type": "t",
+   "why": "Decided the same day, the Court carved out the Federal Reserve and let Lisa Cook stay in office pending her case."
+  },
+  {
+   "from": "gajimpeach",
+   "to": "gmyers",
+   "type": "s",
+   "why": "Myers declared invalid the kind of removal restriction (the Tenure of Office Act) that Andrew Johnson was impeached for violating."
+  }
+ ]
 }
