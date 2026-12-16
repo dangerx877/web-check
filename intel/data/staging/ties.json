@@ -612,6 +612,264 @@
    "to": "gcearmarkdisc",
    "type": "s",
    "why": "The 2021 return of earmarks kept the 2007 disclosure and no-financial-interest certification rules adopted after Cunningham and Abramoff."
+  },
+  {
+   "from": "cbribery201",
+   "to": "cqpqtrend",
+   "type": "t",
+   "why": "Sun-Diamond's requirement that a gratuity be tied to a specific official act was an early step in the line of rulings that raised the federal quid-pro-quo bar."
+  },
+  {
+   "from": "chobbsact",
+   "to": "cqpqtrend",
+   "type": "t",
+   "why": "Hobbs Act extortion is one of the statutes covered by McDonnell's 'official act' limit, part of the cumulative narrowing the trend item describes."
+  },
+  {
+   "from": "cqpqtrend",
+   "to": "s2sittenfeld",
+   "type": "t",
+   "why": "Under the raised quid-pro-quo bar, the Sixth Circuit upheld Sittenfeld's conviction for PAC checks in 2025 while expressing doubts; Trump then pardoned him."
+  },
+  {
+   "from": "cqpqtrend",
+   "to": "memecoin",
+   "type": "t",
+   "why": "The rulings leave access-for-money generally outside federal criminal law, the category a paid dinner with the President for top token holders falls into."
+  },
+  {
+   "from": "cqpqtrend",
+   "to": "cmenendez",
+   "type": "t",
+   "why": "Menendez was convicted of bribery and acting as Egypt's agent in 2024 even under the raised quid-pro-quo bar, for gold bars, cash and a car from businessmen."
+  },
+  {
+   "from": "cskilling",
+   "to": "ccasada",
+   "type": "t",
+   "why": "Casada's scheme was charged as bribery and kickbacks, the core that Skilling left inside the honest-services statute."
+  },
+  {
+   "from": "snmandel",
+   "to": "cskilling",
+   "type": "t",
+   "why": "Honest-services convictions were undone twice by Supreme Court narrowing: Mandel's after McNally (1987), others' after Skilling (2010)."
+  },
+  {
+   "from": "wusvnixon",
+   "to": "sctrumpvus",
+   "type": "t",
+   "why": "United States v. Nixon made a president yield evidence to a criminal process; fifty years later Trump v. United States gave presidents immunity for official acts."
+  },
+  {
+   "from": "yclintonjones",
+   "to": "sctrumpvus",
+   "type": "t",
+   "why": "Clinton v. Jones let a sitting president be sued over private conduct; Trump v. United States drew the line at immunity for official acts."
+  },
+  {
+   "from": "cigmignition",
+   "to": "cboeing",
+   "type": "t",
+   "why": "Both companies took deferred prosecution deals for misleading safety regulators (NHTSA, FAA) about defects tied to deaths; Boeing's later plea was dropped in 2025."
+  },
+  {
+   "from": "citakata",
+   "to": "cigmignition",
+   "type": "t",
+   "why": "Auto-safety concealment cases of the 2010s: Takata pleaded guilty to airbag test fraud, GM admitted hiding an ignition-switch defect."
+  },
+  {
+   "from": "cicummins",
+   "to": "cihino",
+   "type": "t",
+   "why": "Diesel engine makers cheated emissions rules after VW: Cummins paid a record civil penalty in 2024 and Toyota's Hino pleaded guilty in 2025."
+  },
+  {
+   "from": "civwdiesel",
+   "to": "cicummins",
+   "type": "t",
+   "why": "VW's defeat-device case was followed by Cummins' record $1.675 billion Clean Air Act penalty for defeat devices on Ram trucks."
+  },
+  {
+   "from": "civaldez",
+   "to": "ciexxonclimate",
+   "type": "t",
+   "why": "Exxon reappears: guilty pleas over the 1989 Valdez spill, then state probes over whether it misled the public about climate risks its own scientists studied."
+  },
+  {
+   "from": "cftobaccoceos",
+   "to": "ciexxonclimate",
+   "type": "t",
+   "why": "Industries' public denials were contradicted by their own internal documents: tobacco on nicotine addiction, Exxon on climate risk."
+  },
+  {
+   "from": "cftobaccomsa",
+   "to": "cpurdue",
+   "type": "t",
+   "why": "State attorneys general pursued mass product-harm settlements, from the 1998 tobacco MSA to the Purdue/Sackler opioid deal."
+  },
+  {
+   "from": "ciwalmartopioid",
+   "to": "cfdistrib",
+   "type": "t",
+   "why": "Walmart's dispensing case and the distributors' $26 billion deal are parallel opioid-supply-chain suits."
+  },
+  {
+   "from": "cfmckinsey",
+   "to": "cfdistrib",
+   "type": "t",
+   "why": "McKinsey's consulting for Purdue and the distributors' supply of opioids were both pursued as contributors to the epidemic."
+  },
+  {
+   "from": "cftobaccocut",
+   "to": "cboeing",
+   "type": "t",
+   "why": "DOJ leadership softened remedies against a corporation mid-case twice: the tobacco demand cut from $130B to $10B over its expert's advice (2005), and Boeing's guilty plea dropped (2025)."
+  },
+  {
+   "from": "ciexxonbaker",
+   "to": "cidurnell",
+   "type": "t",
+   "why": "The Supreme Court limited corporate liability for harm in both: capping Valdez punitive damages and barring state Roundup warning suits."
+  },
+  {
+   "from": "ciroundup",
+   "to": "ciexxonbaker",
+   "type": "t",
+   "why": "Mass-tort exposure was cut back: Bayer settled Roundup claims for up to $10.9B and the Court capped Exxon's Valdez punitive award."
+  },
+  {
+   "from": "ciubersullivan",
+   "to": "cifb5b",
+   "type": "t",
+   "why": "Both cases turned on deceiving the FTC: Uber's security chief hid a breach during an FTC probe, and Facebook violated a 2012 FTC order."
+  },
+  {
+   "from": "ylavelle",
+   "to": "s4robinson",
+   "type": "t",
+   "why": "EPA's Superfund program was politically manipulated in the 1980s and targeted by bribes in Alabama in 2017 to block a site's listing."
+  },
+  {
+   "from": "cfvioxx",
+   "to": "bpfizer",
+   "type": "t",
+   "why": "Drugmakers pleaded guilty to misbranding painkillers (Merck's Vioxx, Pfizer's Bextra) and paid civil claims over false safety and off-label marketing."
+  },
+  {
+   "from": "nunitedfruit",
+   "to": "cichiquita",
+   "type": "t",
+   "why": "U.S. banana companies' ties to Latin American political violence recur: United Fruit lobbied for the 1954 Guatemala coup, Chiquita paid Colombia's AUC."
+  },
+  {
+   "from": "cfmadoffsec",
+   "to": "cftheranos",
+   "type": "t",
+   "why": "Investor frauds that ran for years despite warnings: the SEC missed Madoff five times, and Theranos misled investors about its technology."
+  },
+  {
+   "from": "tcohn",
+   "to": "narmymcc",
+   "type": "t",
+   "why": "Roy Cohn, McCarthy's aide at the center of the 1954 Army-McCarthy hearings, became Trump's lawyer and mentor in 1973."
+  },
+  {
+   "from": "nmccensure",
+   "to": "tcohn",
+   "type": "t",
+   "why": "After McCarthy's 1954 censure, his counsel Roy Cohn went on to represent and advise Donald Trump from 1973."
+  },
+  {
+   "from": "tcbannon",
+   "to": "tcbannonwall",
+   "type": "t",
+   "why": "Bannon was convicted of contempt of Congress in 2022 and pleaded guilty in the state 'We Build the Wall' case in 2025."
+  },
+  {
+   "from": "copollard",
+   "to": "cohuckpollard",
+   "type": "t",
+   "why": "Pollard, sentenced to life in 1987 for spying for Israel, was hosted off-schedule by the U.S. ambassador at the Jerusalem embassy in 2025."
+  },
+  {
+   "from": "phalliburton",
+   "to": "plibby",
+   "type": "t",
+   "why": "Both belong to Vice President Cheney's orbit: his former company's Iraq contracts and his chief of staff's leak-case conviction."
+  },
+  {
+   "from": "tcgiulibar",
+   "to": "cfmilkenpardon",
+   "type": "t",
+   "why": "Giuliani prosecuted Milken as U.S. attorney, urged his 2020 pardon, and was disbarred in 2024 for false 2020 election claims."
+  },
+  {
+   "from": "cfmilkenpardon",
+   "to": "coadelson",
+   "type": "t",
+   "why": "Sheldon Adelson, who urged Milken's pardon, also pressed for the Jerusalem embassy move and offered to help pay for it."
+  },
+  {
+   "from": "bdruyun",
+   "to": "cboeing",
+   "type": "t",
+   "why": "Boeing recurs: its CFO was jailed over hiring Druyun (2004–06), and its 737 MAX fraud case ended with the plea dropped in 2025."
+  },
+  {
+   "from": "fohalkbolton",
+   "to": "bolton",
+   "type": "t",
+   "why": "John Bolton, whose memoir described Trump promising Erdogan to handle the Halkbank case, later pleaded guilty to mishandling classified information."
+  },
+  {
+   "from": "fvesco",
+   "to": "wwatergateaides",
+   "type": "t",
+   "why": "John Mitchell was acquitted in the Vesco cash-gift case in 1974 and convicted in the Watergate cover-up in 1975."
+  },
+  {
+   "from": "thousing73",
+   "to": "tfredtax",
+   "type": "t",
+   "why": "Fred and Donald Trump appear together in the 1973 housing suit and in the Times' account of $413 million moving from father to son."
+  },
+  {
+   "from": "pbidenfamily",
+   "to": "phunterconv",
+   "type": "t",
+   "why": "Hunter Biden's business ties drew congressional scrutiny; separately, special counsel Weiss won his gun conviction and tax plea in 2024."
+  },
+  {
+   "from": "snhevesi",
+   "to": "ccuomo",
+   "type": "t",
+   "why": "Andrew Cuomo, who as attorney general investigated the Hevesi pension pay-to-play, resigned as governor in 2021 after an attorney general's report."
+  },
+  {
+   "from": "jlkingwiretap",
+   "to": "gpalmer",
+   "type": "t",
+   "why": "J. Edgar Hoover links them: he organized intelligence for the 1920 Palmer Raids and requested the 1963 wiretaps on King."
+  },
+  {
+   "from": "jlktbc",
+   "to": "jlbrownroot",
+   "type": "t",
+   "why": "Both are Lyndon Johnson's 1940s business-and-politics ties: KTBC's favorable FCC rulings and Brown & Root bonuses routed to his 1941 campaign."
+  },
+  {
+   "from": "tnthielvance",
+   "to": "tnpalantirarmy",
+   "type": "t",
+   "why": "Peter Thiel recurs: he funded Vance's 2022 super PAC, and Palantir, which he co-founded, won an Army deal worth up to $10 billion."
+  },
+  {
+   "from": "wlockheed",
+   "to": "ballroom",
+   "type": "t",
+   "why": "Lockheed, which admitted bribing foreign officials in the 1970s after a federal loan guarantee, gave $10M to the White House ballroom."
   }
  ]
 }
