@@ -7036,7 +7036,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "wtuskegee",
@@ -7062,7 +7063,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "tag": "proven_conspiracy"
   },
   {
    "id": "wpike",
@@ -39143,6 +39145,1478 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
+  },
+  {
+   "id": "pgnorthwoods",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Operation Northwoods: Joint Chiefs propose staged 'pretext' attacks to justify invading Cuba (rejected, never carried out)",
+   "grade": "g4",
+   "date": "March 1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On March 13, 1962, the Joint Chiefs of Staff under Gen. Lyman Lemnitzer sent Defense Secretary McNamara a planning memo proposing staged incidents, including fake attacks blamed on Cuba, to build public support for military action against Castro. The proposal was rejected by the civilian leadership and was never carried out. It became public when the Assassination Records Review Board declassified it in November 1997; the National Security Archive published it in 1998 and 2001.",
+   "response": "Kennedy administration civilian leadership did not approve the plan; no Northwoods operation was implemented. Lemnitzer was not reappointed as chairman later in 1962.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive2.gwu.edu/news/20010430"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Northwoods"
+    },
+    {
+     "name": "Mary Ferrell Foundation",
+     "url": "https://maryferrell.org/pages/Operation_Northwoods.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgmockingbird",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA 'Project MOCKINGBIRD' wiretaps two Washington columnists (1963)",
+   "grade": "g4",
+   "date": "1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The CIA's own 1973 'Family Jewels' compilation records Project MOCKINGBIRD, a 1963 operation that wiretapped the phones of syndicated columnists Robert Allen and Paul Scott to find their sources for national-security leaks. That wiretap is confirmed by the agency's records. Broader claims of a single, named 'Operation Mockingbird' that controlled U.S. news media are not established by the Family Jewels or the Church Committee; what was confirmed about wider CIA-press ties is recorded separately.",
+   "response": "The CIA listed the wiretap among questionable activities in 1973 and released the Family Jewels in 2007.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Mockingbird"
+    },
+    {
+     "name": "Wikipedia: Family Jewels",
+     "url": "https://en.wikipedia.org/wiki/Family_Jewels_(CIA)"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgciajourn",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee confirms CIA had secret relationships with about 50 U.S. journalists",
+   "grade": "g4",
+   "date": "1950s–1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "The Church Committee's 1976 final report found that the CIA had maintained covert relationships with roughly 50 American journalists or employees of U.S. media organizations, and that news organizations had provided cover for CIA officers. It also found the CIA placed material in foreign media that could flow back to U.S. audiences. The committee did not name the individuals; later press accounts with larger numbers (such as Carl Bernstein's 1977 article) go beyond what the committee confirmed.",
+   "response": "In February 1976 CIA Director George H. W. Bush announced the agency would no longer enter paid or contractual relationships with accredited U.S. news correspondents.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Mockingbird"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgpaperclip",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Paperclip brings about 1,600 German scientists, some with Nazi records, to the U.S.",
+   "grade": "g4",
+   "date": "1945–1959",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "Beginning in 1945, the U.S. military's Joint Intelligence Objectives Agency recruited roughly 1,500–1,600 German and Austrian scientists, engineers and technicians, including former Nazi Party and SS members such as rocket engineer Wernher von Braun, for U.S. weapons and space programs. Records held by the National Archives show security dossiers were handled so that applicants with Nazi pasts could be admitted despite Truman's order excluding active Nazis. The program is documented in declassified personnel files released by the National Archives' Interagency Working Group.",
+   "response": "The government defended the program as denying German expertise to the Soviet Union; no U.S. agency has publicly reviewed its vetting.",
+   "sources": [
+    {
+     "name": "National Archives (IWG)",
+     "url": "https://www.archives.gov/iwg/declassified-records/rg-330-defense-secretary/index.html"
+    },
+    {
+     "name": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/operation-paperclip"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/news/what-was-operation-paperclip"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgshamrock",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Project SHAMROCK: telegraph companies secretly give NSA copies of international cables for 30 years",
+   "grade": "g2",
+   "date": "1945–1975",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From 1945 until 1975, RCA Global, ITT World Communications and Western Union gave the Army Security Agency and then the NSA copies of most international telegrams leaving the U.S., without warrants. The Church Committee exposed the program in 1975 and described it as probably the largest government interception program affecting Americans ever undertaken. It had never before been disclosed to the public.",
+   "response": "NSA ended SHAMROCK in May 1975 as the investigations began; the Justice Department did not prosecute. The findings led to the Foreign Intelligence Surveillance Act of 1978.",
+   "sources": [
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Project_SHAMROCK"
+    },
+    {
+     "name": "CIA Studies in Intelligence",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-43-no-3/recollections-of-the-church-committees-investigation-of-nsa"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgminaret",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project MINARET: NSA watch lists of Americans including King, Ali and two senators",
+   "grade": "g2",
+   "date": "1967–1973",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Under MINARET, the NSA intercepted international communications of Americans placed on watch lists supplied by the FBI, CIA, Secret Service and other agencies; from 1967 the lists added antiwar activists, and under Nixon they grew to include civil rights leaders, journalists and Senators Frank Church and Howard Baker. Roughly 1,600–1,700 Americans and U.S. organizations were listed between 1967 and 1973. The Church Committee documented the program in 1975–76; NSA had kept reports from it unattributed to hide the source.",
+   "response": "NSA ended the watch-list program in 1973 after Attorney General Elliot Richardson questioned its legality; no one was prosecuted.",
+   "sources": [
+    {
+     "name": "Church Committee Book III (AARC)",
+     "url": "https://aarclibrary.org/publib/church/reports/book3/pdf/ChurchB3_10_NSA.pdf"
+    },
+    {
+     "name": "Senate.gov",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "name": "NSA history (Time of Investigations)",
+     "url": "https://media.defense.gov/2021/Jun/29/2002751997/-1/-1/0/TIME_OF_INVESTIGATIONS_PART_1.PDF"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgchaos",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Operation CHAOS spies on U.S. antiwar and dissident groups, beyond its legal charter",
+   "grade": "g2",
+   "date": "1967–1974",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Started in 1967 at President Johnson's urging and expanded under Nixon, the CIA's Operation CHAOS sought foreign links to the domestic antiwar movement, building an index of about 300,000 names and files on some 7,200 Americans. The Rockefeller Commission (June 1975) found that the operation exceeded the CIA's statutory authority, which bars internal-security functions, and the Church Committee confirmed the findings. No significant foreign direction of the protest movement was found.",
+   "response": "The CIA ended CHAOS in 1974; President Ford created the Rockefeller Commission and issued Executive Order 11905 restricting intelligence activities in 1976.",
+   "sources": [
+    {
+     "name": "Ford Library: Rockefeller Commission Report",
+     "url": "https://www.fordlibrarymuseum.gov/rockefeller-commission-report-june-1975"
+    },
+    {
+     "name": "CIA Reading Room: Report to the President",
+     "url": "https://www.cia.gov/readingroom/document/02330017"
+    },
+    {
+     "name": "China Daily (AP)",
+     "url": "https://www.chinadaily.com.cn/world/2007-06/27/content_903554.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgfamilyjewels",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA's 'Family Jewels' internal report lists 25 years of illegal domestic activities",
+   "grade": "g4",
+   "date": "1973 (released 2007)",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In May 1973, CIA Director James Schlesinger ordered employees to report activities that might fall outside the agency's charter; the resulting 693-page compilation, known as the 'Family Jewels,' listed wiretaps of journalists, mail opening, surveillance of dissidents, Operation CHAOS, drug testing and assassination plotting. Seymour Hersh's December 1974 New York Times report on domestic spying drew on this material and prompted the Rockefeller Commission and Church Committee. The CIA declassified the document in June 2007.",
+   "response": "Director William Colby briefed the Justice Department and later Congress; the CIA said in 2007 the activities were long past and reforms had followed.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Family_Jewels_(CIA)"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB522-Church-Committee-Faced-White-House-Attempts-to-Curb-CIA-Probe"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgrockcomm",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Ford's Rockefeller Commission investigates CIA domestic abuses",
+   "grade": "ac",
+   "date": "January–June 1975",
+   "year": 1975,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "President Ford created the Commission on CIA Activities within the United States by Executive Order 11828 on January 4, 1975, chaired by Vice President Nelson Rockefeller. Its June 1975 report documented mail opening, Operation CHAOS and other domestic activities exceeding CIA authority, and disclosed the drug-testing program in which Army scientist Frank Olson died. Critics said its scope was narrow; the White House withheld its assassination material, which the Church Committee then took up.",
+   "response": "Ford released the report and followed with Executive Order 11905 (1976), including a ban on political assassination.",
+   "sources": [
+    {
+     "name": "Ford Library",
+     "url": "https://www.fordlibrarymuseum.gov/rockefeller-commission-report-june-1975"
+    },
+    {
+     "name": "CIA Reading Room",
+     "url": "https://www.cia.gov/readingroom/document/02330017"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rockefeller_Commission"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pghtlingual",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA's HTLINGUAL mail-opening program reads 215,000 letters over 21 years",
+   "grade": "g2",
+   "date": "1952–1973",
+   "year": 1952,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From 1952 to 1973, the CIA (with FBI participation) screened more than 2.7 million letters passing through New York to and from the Soviet Union and opened over 215,000, including mail of prominent Americans, without warrants and without telling the Postmaster General what was being done. The Church Committee held hearings in 1975 and found the program illegal; the Rockefeller Commission also documented it.",
+   "response": "The CIA said it stopped opening mail in the U.S. in February 1973. Former CIA counterintelligence chief James Angleton defended the program in testimony.",
+   "sources": [
+    {
+     "name": "Senate Intelligence (Church hearings vol. IV)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94intelligence_activities_IV.pdf"
+    },
+    {
+     "name": "CIA Studies in Intelligence",
+     "url": "https://www.cia.gov/resources/csi/static/Article-Evolution-of-Surveillance-Policies-1.pdf"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_Committee"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pghuston",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon approves the Huston Plan for break-ins and mail opening, then revokes it after five days",
+   "grade": "g2",
+   "date": "June–July 1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In July 1970, President Nixon approved a plan drafted by aide Tom Charles Huston with the FBI, CIA, NSA and military intelligence to expand domestic surveillance, including surreptitious entry, mail opening and electronic monitoring of Americans. Nixon revoked approval within about five days after FBI Director Hoover and Attorney General Mitchell objected. The Church Committee (1975) found parts of the plan clearly unconstitutional or illegal, and found that agencies already performed some of these activities and continued them after the revocation.",
+   "response": "Nixon later defended the plan as a response to bombings and unrest; Huston testified that he had warned break-ins were illegal.",
+   "sources": [
+    {
+     "name": "Church Committee vol. II (AARC)",
+     "url": "https://www.aarclibrary.org/publib/church/reports/vol2/pdf/ChurchV2_1_Huston.pdf"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_Committee"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgmkdestroy",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Director Helms orders MKUltra files destroyed before leaving office",
+   "grade": "g4",
+   "date": "January 1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Shortly before he left the CIA in January 1973, Director Richard Helms ordered MKUltra and related drug-research files destroyed; the official in charge, Sidney Gottlieb, carried out the order, and CIA records note the destruction of the files around January 30, 1973 over at least one official's objection. About 20,000 surviving financial documents were found in 1977, leading to the August 3, 1977 Senate hearing at which Director Stansfield Turner said no further records or recollection could be produced.",
+   "response": "Helms said the files were destroyed to protect researchers and because the program was over; no one was charged.",
+   "sources": [
+    {
+     "name": "CIA Reading Room: Destruction of Drug and Toxin Related Files",
+     "url": "https://www.cia.gov/readingroom/document/00146170"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2026-06-29/mkultra-declassification-task-force-should-focus-real-secrets"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/MKUltra"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgtuskapology",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton apologizes for the Tuskegee syphilis study",
+   "grade": "ac",
+   "date": "May 16, 1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "On May 16, 1997, President Clinton formally apologized at the White House to survivors of the Public Health Service study that withheld treatment from hundreds of Black men with syphilis in Macon County, Alabama, from 1932 to 1972. He said the federal government 'orchestrated a study so clearly racist.' He announced a bioethics center at Tuskegee University and measures to strengthen research protections.",
+   "response": "Survivors and the Tuskegee Syphilis Study Legacy Committee had urged the apology; a 1974 class-action settlement had paid about $10 million.",
+   "sources": [
+    {
+     "name": "Clinton White House archive",
+     "url": "https://clintonwhitehouse4.archives.gov/New/Remarks/Fri/19970516-898.html"
+    },
+    {
+     "name": "GovInfo: Public Papers 1997",
+     "url": "https://www.govinfo.gov/content/pkg/PPP-1997-book1/html/PPP-1997-book1-doc-pg607.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern",
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pgguatemala",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Public Health Service researchers deliberately infect Guatemalans with syphilis and gonorrhea",
+   "grade": "dt",
+   "date": "1946–1948",
+   "year": 1946,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "U.S. Public Health Service researchers, including John Cutler, deliberately exposed about 1,300 Guatemalan prisoners, soldiers, psychiatric patients and sex workers to syphilis, gonorrhea and chancroid without consent; at least 83 subjects died during or after the experiments. The work was never published and stayed hidden until historian Susan Reverby found Cutler's papers in 2010. The Presidential Commission for the Study of Bioethical Issues' 2011 report, 'Ethically Impossible,' found the experiments involved unconscionable ethical violations that researchers knew were wrong at the time.",
+   "response": "Secretary of State Clinton and HHS Secretary Sebelius apologized in October 2010 and President Obama called Guatemala's president. A lawsuit by victims against the U.S. government was dismissed on sovereign-immunity grounds.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/health/us-apologizes-for-60-year-old-unethical-syphilis-study-in-guatemala"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/blogs/health/2010/10/01/130266301/u-s-apologizes-for-medical-research-that-infected-guatemalans-with-syphilis"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/482148a"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgradiation",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Government-sponsored human radiation experiments, including plutonium injections of unknowing patients",
+   "grade": "dt",
+   "date": "1944–1974",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "The Advisory Committee on Human Radiation Experiments, appointed by President Clinton in January 1994, reported in October 1995 that federal agencies sponsored thousands of human radiation experiments from 1944 to 1974, mostly low-dose, but including the injection of 18 hospital patients with plutonium without their informed consent and other experiments on prisoners, children and the terminally ill. Much of the work was kept secret partly to avoid embarrassment and legal liability. The committee found no evidence that the plutonium injections themselves harmed the patients, but found the government wronged subjects who were not told.",
+   "response": "Energy Secretary Hazel O'Leary opened the records in 1993 after Eileen Welsome's reporting; President Clinton apologized on October 3, 1995, and the government paid settlements to some families.",
+   "sources": [
+    {
+     "name": "DOE: ACHRE executive summary",
+     "url": "https://ehss.energy.gov/ohre/roadmap/whitehouse/exesum.pdf"
+    },
+    {
+     "name": "AIP FYI",
+     "url": "https://www.aip.org/fyi/1995/panel-releases-report-human-radiation-experiments"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Advisory_Committee_on_Human_Radiation_Experiments"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgseaspray",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Sea-Spray: military secretly sprays bacteria over San Francisco",
+   "grade": "dt",
+   "date": "September 20–27, 1950",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In September 1950, the U.S. military released Serratia marcescens and Bacillus globigii bacteria from a ship off San Francisco to test how a biological attack would spread; Army monitoring concluded nearly all of the city's 800,000 residents inhaled the particles. Days later 11 patients at Stanford hospital developed rare Serratia infections and one, Edward Nevin, died, though a causal link was never proven. The Army disclosed the test and other open-air trials at 1977 Senate subcommittee hearings.",
+   "response": "The Army said the bacteria were considered harmless and the hospital cases coincidental. A wrongful-death suit by Nevin's family failed, and the Supreme Court declined to hear it.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+    },
+    {
+     "name": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/history/when-us-army-secretly-tested-biological-weapons-san-francisco-180955819/"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgbizplot",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'Business Plot': House committee finds evidence of an attempt to form a fascist veterans' group against FDR",
+   "grade": "g4",
+   "date": "1933–1935",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "In November 1934, retired Marine Gen. Smedley Butler testified to the House McCormack–Dickstein committee that bond salesman Gerald MacGuire had recruited him to lead a veterans' organization to pressure or supplant President Roosevelt. The committee's February 1935 report stated that evidence showed 'certain persons had made an attempt to establish a fascist organization in this country' and that it verified Butler's account of MacGuire's statements. It did not establish that the plan went beyond talk or that the wealthy financiers named were involved; no one was prosecuted.",
+   "response": "The businessmen named, and much of the press at the time, dismissed the story as a hoax; MacGuire denied it.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Business_Plot"
+    },
+    {
+     "name": "Internet Archive: committee material",
+     "url": "https://archive.org/details/McCormackDicksteinCommittee"
+    },
+    {
+     "name": "Libertarianism.org",
+     "url": "https://www.libertarianism.org/essays/smedley-butler-business-plot-part-ii"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pgtonkinnsa",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NSA history confirms the second Gulf of Tonkin attack never happened and intelligence was skewed",
+   "grade": "g6",
+   "date": "August 1964 (declassified 2005)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "An internal NSA study by historian Robert Hanyok, written around 2001 and declassified in November 2005, concluded that no North Vietnamese attack on U.S. destroyers occurred on August 4, 1964, the incident cited for retaliatory strikes and the Gulf of Tonkin Resolution. Hanyok found NSA officials mishandled the signals intelligence and gave policymakers a skewed set of intercepts supporting an attack, while omitting most that contradicted it. He found no 'smoking gun' proving a deliberate conspiracy; what is confirmed is that the attack did not occur and the reporting was distorted.",
+   "response": "NSA had maintained for decades that the attack happened. A 2006 NSA monograph disputed parts of Hanyok's analysis.",
+   "sources": [
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm"
+    },
+    {
+     "name": "Naval History and Heritage Command",
+     "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/skunks-bogies-silent-hounds-flying-fish.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pgcontracoke",
+   "area": "modern",
+   "level": "executive",
+   "title": "Kerry Committee and CIA inspector general confirm U.S. worked with Contra suppliers tied to drug trafficking",
+   "grade": "g4",
+   "date": "1980s (reports 1989, 1998)",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The Senate subcommittee chaired by John Kerry reported in April 1989 that individuals in the Contra supply network were involved in drug trafficking, that U.S. officials knew of it, and that the State Department paid about $806,000 for Contra humanitarian aid to four companies owned or run by drug traffickers. CIA Inspector General Frederick Hitz's 1998 report found the CIA had worked with dozens of people and companies it knew or suspected were involved in drug trafficking and often did not report or act on the allegations. Neither report found that the CIA conspired to bring cocaine into the U.S. or targeted U.S. cities, as alleged in the 1996 'Dark Alliance' series; that claim remains unproven.",
+   "response": "The Reagan administration disputed the Kerry findings; the CIA said it did not condone trafficking. A 1982 Justice–CIA memorandum had relieved the agency of a duty to report drug crimes by non-employee assets.",
+   "sources": [
+    {
+     "name": "Wikipedia: Kerry Committee",
+     "url": "https://en.wikipedia.org/wiki/Kerry_Committee"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/cia.html"
+    },
+    {
+     "name": "Wikisource: Hitz statement 1998",
+     "url": "https://en.wikisource.org/wiki/Statement_of_CIA_Inspector_General_to_The_House_Committee_On_Intelligence_-_March_16,_1998"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pgbulk215",
+   "area": "recent",
+   "level": "executive",
+   "title": "NSA secretly collects nearly all Americans' phone records; two appeals courts rule it unlawful",
+   "grade": "g2",
+   "date": "2001–2015",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Starting after 9/11 and under Section 215 court orders from 2006, the NSA collected the call-detail records of nearly all U.S. phone calls; the program continued under Obama and was revealed by Edward Snowden's leaks in June 2013. In ACLU v. Clapper (May 2015), the Second Circuit held the program exceeded what Section 215 authorized. In United States v. Moalin (September 2020), the Ninth Circuit held the collection violated FISA and may have been unconstitutional, while upholding the defendants' convictions.",
+   "response": "Officials said the program was approved by the FISA court and briefed to Congress and helped stop plots; a 2014 Privacy and Civil Liberties Oversight Board review found it had not been essential to preventing any attack. Snowden was charged under the Espionage Act.",
+   "sources": [
+    {
+     "name": "Justia: ACLU v. Clapper (2d Cir. 2015)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/14-42/14-42-2015-05-07.html"
+    },
+    {
+     "name": "Justia: U.S. v. Moalin (9th Cir. 2020)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/13-50572/13-50572-2020-09-02.html"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/09/02/federal-court-nsa-phone-data-collection-illegal"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgfreedomact",
+   "area": "recent",
+   "level": "congress",
+   "title": "USA Freedom Act ends NSA bulk collection of Americans' phone records",
+   "grade": "lw",
+   "date": "June 2, 2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "After the Second Circuit ruled the bulk program unlawful and Section 215 briefly lapsed, Congress passed the USA Freedom Act, signed by President Obama on June 2, 2015. It barred bulk collection of call records, required the government to request specific records held by phone companies using a 'specific selection term,' and added a panel of outside advocates at the FISA court. The successor call-records program was later shut down by NSA after compliance problems, and the authority expired in 2020.",
+   "response": "Passed with bipartisan majorities; some members opposed it as too weak and others as hampering counterterrorism.",
+   "sources": [
+    {
+     "name": "ACLU v. Clapper summary (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/ACLU_v._Clapper"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/aclu-v-clapper/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgclapper",
+   "area": "recent",
+   "level": "executive",
+   "title": "DNI Clapper tells Senate NSA does 'not wittingly' collect data on millions of Americans",
+   "grade": "g6",
+   "date": "March 12, 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Asked by Sen. Ron Wyden at a March 12, 2013 hearing whether the NSA collects any type of data on millions or hundreds of millions of Americans, Director of National Intelligence James Clapper answered 'No, sir... not wittingly.' Documents leaked by Snowden in June 2013 showed the NSA was collecting nearly all Americans' phone records. Clapper later called the answer the 'least untruthful' one he could give in open session and, in a letter to the committee, 'clearly erroneous'; Wyden had sent the question a day ahead and offered him a chance to correct it.",
+   "response": "Clapper apologized and said he had misunderstood the question; the White House defended him and no charges were brought.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/07/02/198118060/clapper-apologizes-for-answer-on-nsas-data-collection"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://politifact.com/article/2014/mar/11/james-clappers-testimony-one-year-later/"
+    },
+    {
+     "name": "Federation of American Scientists",
+     "url": "https://fas.org/publication/clapper-ssci/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgtapes",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA destroys 92 videotapes of harsh interrogations despite requests to preserve them",
+   "grade": "g4",
+   "date": "November 2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In November 2005, CIA clandestine service chief Jose Rodriguez ordered the destruction of 92 videotapes showing interrogations of detainees Abu Zubaydah and Abd al-Rashim al-Nashiri, including waterboarding, though White House and congressional officials had advised against it and courts and the 9/11 Commission had sought such records. The destruction was disclosed in December 2007. Special prosecutor John Durham, appointed in 2008, closed the inquiry in November 2010 without charges.",
+   "response": "Rodriguez said he acted to protect officers' identities and had legal approval; he was not disciplined. The CIA said the tapes were no longer of intelligence value.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/11/09/131184938/no-charges-in-destruction-of-cia-interrogation-tapes"
+    },
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/department-justice-statement-investigation-destruction-videotapes-cia-personnel"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2005_CIA_interrogation_videotapes_destruction"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgsenatespy",
+   "area": "recent",
+   "level": "executive",
+   "title": "CIA inspector general finds agency staff improperly searched Senate Intelligence Committee computers",
+   "grade": "g2",
+   "date": "January–July 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "While Senate Intelligence Committee staff were writing the torture report, CIA employees searched the computer network the agency had set up for the committee. In July 2014, the CIA inspector general found that five employees, two lawyers and three IT specialists, improperly accessed committee files, and that some showed a lack of candor. Chair Dianne Feinstein had accused the agency publicly in March 2014; Director John Brennan had earlier denied that CIA hacked the committee.",
+   "response": "Brennan apologized to Feinstein and Vice Chair Chambliss; the Justice Department declined to prosecute, and a CIA accountability board later cleared the employees.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/cia-director-apologizes-senate-computer-searches"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://csmonitor.com/USA/Latest-News-Wires/2014/0801/CIA-s-John-Brennan-apologizes-for-Senate-spying"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgcrossfire",
+   "area": "recent",
+   "level": "executive",
+   "title": "Justice inspector general finds 17 significant errors in FBI's Carter Page surveillance applications, but no bias in opening Crossfire Hurricane",
+   "grade": "g2",
+   "date": "2016–2017 (report December 2019)",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Inspector General Michael Horowitz's December 9, 2019 report found that the FBI opened the Crossfire Hurricane investigation of Russian contacts with the Trump campaign with adequate predication and found no documentary or testimonial evidence that political bias influenced the decision to open it. It also found 17 significant errors and omissions across the four FISA applications to surveil former campaign adviser Carter Page (one filed in October 2016, three renewals in 2017), including information that undercut the Steele dossier. FBI lawyer Kevin Clinesmith later pleaded guilty to altering an email used in a renewal. The report did not find that the errors were part of a plan to target the campaign; Horowitz said he did not receive satisfactory explanations for them.",
+   "response": "FBI Director Christopher Wray accepted the findings and ordered more than 40 corrective steps; Attorney General Barr and U.S. Attorney John Durham disputed the predication finding. The FISA court later found two of the Page warrants lacked probable cause.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inspector_General_report_on_the_Crossfire_Hurricane_investigation"
+    },
+    {
+     "name": "National Review",
+     "url": "https://www.nationalreview.com/news/doj-ig-report-finds-russia-probe-wasnt-politically-motivated-but-suffered-from-serious-performance-failures/amp/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgsscireport",
+   "area": "recent",
+   "level": "executive",
+   "title": "Senate Intelligence Committee: prewar Iraq WMD assessments unsupported, and some official statements went beyond the intelligence",
+   "grade": "g2",
+   "date": "2002–2003 (reports 2004, 2008)",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The committee's bipartisan July 2004 Phase I report found that most key judgments in the October 2002 National Intelligence Estimate on Iraq's weapons of mass destruction were overstated or not supported by the underlying intelligence. The June 2008 Phase II reports, adopted on a divided vote, found that administration statements on Iraq's ties to al-Qaeda and some on its weapons programs were not substantiated by the intelligence, and criticized intelligence activities of the Pentagon policy office under Douglas Feith. The reports document flawed intelligence and overstatement; they did not find that officials pressured analysts to change conclusions.",
+   "response": "Republican committee members dissented from the 2008 findings, saying the intelligence supported most administration statements; the Bush administration said it relied on the intelligence community's judgments.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence"
+    },
+    {
+     "name": "Arms Control Association",
+     "url": "https://www.armscontrol.org/act/2008-08/senate-committee-completes-iraq-intel-probe"
+    },
+    {
+     "name": "NBC News: 2004 conclusions",
+     "url": "https://www.nbcnews.com/news/amp/wbna5403731"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pgtillman",
+   "area": "recent",
+   "level": "executive",
+   "title": "Pentagon inspector general: Army officers misled Pat Tillman's family about his friendly-fire death",
+   "grade": "g2",
+   "date": "April 2004 (report March 2007)",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Former NFL player and Army Ranger Pat Tillman was killed by fellow soldiers in Afghanistan on April 22, 2004; commanders knew within days it was likely friendly fire, but the Army awarded a Silver Star on a citation implying enemy fire and waited more than five weeks to tell his family. The March 2007 Defense Department inspector general report found that nine officers, including four generals, made critical errors and that Lt. Gen. Philip Kensinger misled the family and investigators. The inspector general did not find a deliberate cover-up or criminal wrongdoing, a conclusion the family rejected.",
+   "response": "The Army disciplined several officers; the family called for congressional hearings, which the House Oversight Committee held in April 2007.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2007/03/27/9151817/tillman-probe-hits-army-for-mishandling-details"
+    },
+    {
+     "name": "DoD Inspector General report",
+     "url": "https://media.defense.gov/2018/Aug/16/2001955054/-1/-1/1/TILLMAN_REDACTED_WEB_0307-1.PDF"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/tillman-family-slams-pentagon-probe"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "erwilkinson",
+   "area": "founding",
+   "level": "executive",
+   "title": "Gen. James Wilkinson, the Army's senior officer, secretly paid as Spain's 'Agent 13'",
+   "grade": "g4",
+   "tag": "proven_conspiracy",
+   "date": "1787–1807",
+   "year": 1787,
+   "president": "George Washington",
+   "party": "None",
+   "finding": "Starting in 1787, James Wilkinson swore allegiance to Spain and took secret payments from Spanish Louisiana officials under the code name 'Agent 13'. He kept taking them while he was the U.S. Army's commanding general under Washington, Adams, Jefferson and Madison. He was also tied to Aaron Burr before turning on him. Spanish archival papers found in the 1850s confirmed the payments, including Governor Miró's letters about paying him. Wilkinson was court-martialed and inquired into several times, but he was never convicted.",
+   "response": "Wilkinson denied any Spanish pension all his life, and military courts of inquiry cleared him in 1808 and 1811. Theodore Roosevelt later wrote that 'in all our history there is no more despicable character.'",
+   "sources": [
+    {
+     "name": "Wikipedia: James Wilkinson",
+     "url": "https://en.wikipedia.org/wiki/James_Wilkinson"
+    },
+    {
+     "name": "H.W. Brands: When rumors of a foreign connection",
+     "url": "https://hwbrands.substack.com/p/when-rumors-of-a-foreign-connection"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erarnold",
+   "area": "founding",
+   "level": "executive",
+   "title": "Gen. Benedict Arnold court-martialed for misusing his Philadelphia command, then sells West Point plan to Britain",
+   "grade": "g2",
+   "tag": "proven_conspiracy",
+   "date": "1779–1780",
+   "year": 1780,
+   "president": "None",
+   "party": "None",
+   "finding": "As military commander of Philadelphia in 1778–79, Benedict Arnold was charged with using his post for private gain, including issuing a pass to a ship carrying goods he had an interest in and using public wagons to move private property. A court-martial at Morristown convicted him on two charges in January 1780 and sentenced him to a reprimand, which Washington issued in April 1780. Arnold was already secretly negotiating with the British, and in September 1780 his paid plot to surrender West Point was exposed by the capture of Maj. John André. Captured papers and British payment records confirm the plot.",
+   "response": "Arnold called the charges persecution by Pennsylvania officials. Washington worded the reprimand mildly.",
+   "sources": [
+    {
+     "name": "Founders Online: Washington General Orders, 6 April 1780",
+     "url": "https://founders.archives.gov/documents/Washington/03-25-02-0212"
+    },
+    {
+     "name": "Intel.gov: Benedict Arnold",
+     "url": "https://intel.gov/evolution-of-espionage/revolutionary-war/british-espionage/benedict-arnold"
+    },
+    {
+     "name": "Mount Vernon: Benedict Arnold",
+     "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/benedict-arnold"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erdeane",
+   "area": "founding",
+   "level": "congress",
+   "title": "Silas Deane affair: envoy and partner Robert Morris accused of profiteering on Congress's French supply contracts",
+   "grade": "g4",
+   "date": "1776–1779",
+   "year": 1778,
+   "president": "None",
+   "party": "None",
+   "finding": "Silas Deane bought arms in France for Congress's Secret Committee under contracts that also named Robert Morris's firm, and the two mixed public and private trade. Arthur Lee and Thomas Paine charged that Deane and Morris profited from public business. The charges split Congress into factions in 1778–79. Congress recalled Deane but never settled his accounts. A congressional committee called the earlier audit 'ex parte' and unjust, and Congress paid his heirs in 1842. Morris was cleared by a 1779 committee, but he kept trading privately while serving in public posts.",
+   "response": "Deane and Morris said their private trade was lawful and customary for merchants at the time.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Silas Deane",
+     "url": "https://www.encyclopedia.com/people/history/us-history-biographies/silas-deane"
+    },
+    {
+     "name": "Connecticut Historical Society: Silas Deane papers",
+     "url": "https://chs.org/finding_aides/finding_aids/deans1789.html"
+    },
+    {
+     "name": "Museum of the American Revolution: Financier of the Revolution",
+     "url": "https://www.amrevmuseum.org/read-the-revolution/financier-of-the-revolution"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erduer",
+   "area": "founding",
+   "level": "executive",
+   "title": "Ex-Assistant Treasury Secretary William Duer's insider speculation sets off the Panic of 1792; jailed for debt",
+   "grade": "g2",
+   "date": "1789–1799",
+   "year": 1792,
+   "president": "George Washington",
+   "party": "Federalist",
+   "finding": "William Duer was Hamilton's Assistant Secretary of the Treasury in 1789–90 and speculated in government debt while in and after office. He tried to corner the market in federal securities and Bank of the United States stock with borrowed money, and it collapsed in March 1792. That set off the Panic of 1792. The government also sued him over unbalanced charges in his accounts from his time as secretary to the Board of Treasury. He was jailed for debt on March 23, 1792, and died in debtors' prison in 1799.",
+   "response": "Hamilton had Treasury buy securities to calm the market and refused to rescue Duer personally.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed): Wall Street's first crash",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2014/05/crisis-chronicles-central-bank-crisis-management-during-wall-streets-first-crash-1792"
+    },
+    {
+     "name": "Founders Online: Hamilton Papers note on Duer",
+     "url": "https://founders.archives.gov/documents/Hamilton/01-11-02-0140"
+    },
+    {
+     "name": "American Heritage: The Great Crash of 1792",
+     "url": "https://americanheritage.com/great-crash-1792"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "errandolph",
+   "area": "founding",
+   "level": "executive",
+   "title": "Secretary of State Edmund Randolph resigns after an intercepted French dispatch suggests he sought money",
+   "grade": "nf",
+   "date": "1795",
+   "year": 1795,
+   "president": "George Washington",
+   "party": "None",
+   "finding": "French minister Joseph Fauchet's Dispatch No. 10, intercepted by the British, could be read to mean that Secretary of State Edmund Randolph had asked for money in return for influencing U.S. policy toward France. On August 19, 1795, during the Jay Treaty fight, Washington confronted Randolph with it in front of Pickering and Wolcott, and Randolph resigned that day. No charge was ever brought. The State Department's historian concludes that Randolph was innocent.",
+   "response": "Randolph published 'A Vindication of Mr. Randolph's Resignation' (1795), and Fauchet gave a statement clearing him.",
+   "sources": [
+    {
+     "name": "Office of the Historian: Edmund Randolph",
+     "url": "https://history.state.gov/departmenthistory/people/randolph-edmund-jennings"
+    },
+    {
+     "name": "Founders Online: Washington to Randolph, 20 Aug 1795",
+     "url": "https://founders.archives.gov/documents/Washington/05-18-02-0373"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erwatkins",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Ex-Fourth Auditor of the Treasury Tobias Watkins convicted of defrauding the government",
+   "grade": "g1",
+   "date": "1829–1830",
+   "year": 1829,
+   "president": "Andrew Jackson",
+   "party": "Democratic-Republican",
+   "finding": "Tobias Watkins, an Adams appointee, was Fourth Auditor of the Treasury, the officer who audited Navy accounts. Jackson replaced him with Amos Kendall in 1829, and Kendall found Watkins had taken about $3,050 of public money. Prosecuted by Attorney General John Berrien in the D.C. circuit court, Watkins was convicted and sentenced to nine months and a fine equal to the money taken. He was held longer because he could not pay, and the Supreme Court refused his habeas petition in Ex parte Watkins (1830).",
+   "response": "Adams supporters called the prosecution partisan. Jackson cited it as proof that rotation in office would root out corruption.",
+   "sources": [
+    {
+     "name": "Wikipedia: Tobias Watkins",
+     "url": "https://en.wikipedia.org/wiki/Tobias_Watkins"
+    },
+    {
+     "name": "GovInfo: Ex parte Watkins, 28 U.S. 193",
+     "url": "https://www.govinfo.gov/app/details/USREPORTS-28/USREPORTS-28-193"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erbarrypo",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Jackson's Post Office under William T. Barry: congressional probes find overpaid contractors and mounting debt",
+   "grade": "g4",
+   "date": "1834–1835",
+   "year": 1834,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "In Postmaster General William T. Barry's push for faster mail, the Post Office paid favored stage contractors extra allowances and ran deep into debt. A Senate committee in 1834 and a House select committee in 1835 investigated mail contracts and the department's finances and reported abuses. Barry left office in April 1835, and Jackson named him minister to Spain. He died on the way there. Congress then reorganized the department in 1836.",
+   "response": "Barry said the inquiry was driven by anti-Jackson partisanship.",
+   "sources": [
+    {
+     "name": "Senate.gov: Mail contracts investigation",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/mail-contracts.htm"
+    },
+    {
+     "name": "USPS Historian: Postmaster General Barry",
+     "url": "https://about.usps.com/who/profile/history/pdf/pmg-barry.pdf"
+    },
+    {
+     "name": "Miller Center: William T. Barry",
+     "url": "https://millercenter.org/node/567"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "ernewechota",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Treaty of New Echota signed with an unauthorized Cherokee faction and ratified by one vote despite a 15,000-signature protest",
+   "grade": "g4",
+   "date": "1835–1838",
+   "year": 1835,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "On December 29, 1835, Jackson's commissioner John Schermerhorn signed a removal treaty with the Treaty Party, a minority faction led by Major Ridge, Elias Boudinot and John Ridge, while Principal Chief John Ross was in Washington. No official of the Cherokee government signed it. Ross sent Congress a protest petition with more than 15,000 signatures. The Senate ratified the treaty on May 17, 1836, by one vote. It became the legal basis for the forced 1838 removal known as the Trail of Tears.",
+   "response": "The Jackson and Van Buren administrations treated the treaty as binding. Treaty Party leaders said removal was the only way to save the nation.",
+   "sources": [
+    {
+     "name": "NPS: Protest against the Treaty of New Echota",
+     "url": "https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm"
+    },
+    {
+     "name": "National Archives DocsTeach: Cherokee petition protesting New Echota",
+     "url": "https://docsteach.org/documents/document/cherokee-petition-protest-new-echota-treaty"
+    },
+    {
+     "name": "NPS Fort Smith: Cherokee relations before removal",
+     "url": "https://www.nps.gov/fosm/learn/historyculture/cherokee-relations-with-us-government-before-removal.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erwebster",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Sen. Daniel Webster on the Second Bank's legal retainer and branch board while leading its recharter fight",
+   "grade": "g4",
+   "date": "1820s–1834",
+   "year": 1832,
+   "president": "Andrew Jackson",
+   "party": "Whig",
+   "finding": "Daniel Webster served as legal counsel to the Second Bank of the United States on retainer and as a director of its Boston branch. He also corresponded with and borrowed through the bank while leading the 1832 recharter effort in the Senate with Henry Clay. His letters to Nicholas Biddle ask for his retainer and fees to be paid. No law then barred a sitting senator from such paid work, and no body ever ruled on it.",
+   "response": "Webster and his defenders said private legal practice was normal for senators of the time.",
+   "sources": [
+    {
+     "name": "Early America Review: Daniel Webster and the War on the Second Bank, Part 2",
+     "url": "https://www.varsitytutors.com/earlyamerica/early-america-review/volume-8/part-2-of-daniel-webster-and-the-war-on-the-second-bank"
+    },
+    {
+     "name": "Minneapolis Fed: The rise and fall of Nicholas Biddle",
+     "url": "https://www.minneapolisfed.org/article/2008/the-rise-and-fall-of-nicholas-biddle"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erbiddle",
+   "area": "antebellum",
+   "level": "business",
+   "title": "Bank president Nicholas Biddle extends credit to editors and politicians, then contracts loans to force recharter",
+   "grade": "g4",
+   "date": "1830–1834",
+   "year": 1833,
+   "president": "Andrew Jackson",
+   "party": "None",
+   "finding": "During the Bank War, the Second Bank of the United States, led by Nicholas Biddle, made loans to newspaper editors and members of Congress and paid for pro-Bank publicity. After Jackson removed federal deposits in 1833, Biddle deliberately cut back the bank's lending to cause a credit squeeze and pressure Congress to recharter it. Business leaders turned against him, and the bank lost its federal charter in 1836. Biddle was later charged in Pennsylvania after the bank failed in 1841, but the charges were dropped.",
+   "response": "Biddle said the contraction was a prudent response to losing the deposits, and that the loans were ordinary bank business.",
+   "sources": [
+    {
+     "name": "Minneapolis Fed: The rise and fall of Nicholas Biddle",
+     "url": "https://www.minneapolisfed.org/article/2008/the-rise-and-fall-of-nicholas-biddle"
+    },
+    {
+     "name": "Philadelphia Fed: The Second Bank of the United States",
+     "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/Education/Publications/second-bank-of-the-united-states.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erwalker",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Pierce recognizes filibuster William Walker's Nicaraguan regime despite the Neutrality Act",
+   "grade": "g4",
+   "date": "1855–1857",
+   "year": 1856,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "Tennessee-born adventurer William Walker led private armed expeditions from the United States, which the Neutrality Act of 1818 forbade, and in 1855 he seized control of Nicaragua. Federal officials made few serious efforts to stop recruitment in San Francisco and New Orleans. On May 20, 1856, President Pierce received Walker's envoy and recognized the Rivas–Walker government. Walker made himself president in July 1856 and reintroduced slavery. A Central American coalition forced him out on May 1, 1857.",
+   "response": "Pierce said he recognized the government in power. He had earlier issued proclamations warning Americans against joining filibusters.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters: William Walker invades Nicaragua",
+     "url": "https://www.ebsco.com/research-starters/history/william-walker-invades-nicaragua"
+    },
+    {
+     "name": "Office of the Historian: Territorial expansion 1830–1860",
+     "url": "https://history.state.gov/milestones/1830-1860/territorial-expansion"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erpaulding",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Commodore Paulding arrests Walker's second expedition; Buchanan calls the arrest an error and Walker goes free",
+   "grade": "g4",
+   "date": "1857–1858",
+   "year": 1857,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "In December 1857, Commodore Hiram Paulding landed Marines at Greytown, Nicaragua, and forced William Walker's second illegal expedition to surrender. Paulding sent Walker back to the United States. President Buchanan told Congress that Paulding had committed a 'grave error' by acting on foreign soil and relieved him of command. Walker was released without trial and launched more expeditions until Honduras executed him in 1860.",
+   "response": "Buchanan said he opposed filibustering but that Paulding had exceeded his authority by landing in a foreign country.",
+   "sources": [
+    {
+     "name": "U.S. Naval Institute Proceedings: The Navy and filibustering in the fifties",
+     "url": "https://cdn08.usni.org/magazines/proceedings/1918/august/navy-and-filibustering-fifties-continued"
+    },
+    {
+     "name": "Wikipedia: William Walker (filibuster)",
+     "url": "https://en.wikipedia.org/wiki/William_Walker_(filibuster)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erostend",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Ostend Manifesto: Pierce's envoys urge buying Cuba or 'wresting' it from Spain",
+   "grade": "g4",
+   "date": "1854",
+   "year": 1854,
+   "president": "Franklin Pierce",
+   "party": "Democratic",
+   "finding": "In October 1854, U.S. ministers James Buchanan (Britain), John Mason (France) and Pierre Soulé (Spain) met at Ostend and Aix-la-Chapelle. They sent Secretary of State Marcy a confidential dispatch saying the U.S. should buy Cuba, and if Spain refused, would be justified in 'wresting' it by force. The document was published in 1855 and caused an uproar in the North as a plan to add slave territory. The administration repudiated it, and Soulé resigned.",
+   "response": "Secretary Marcy rejected the recommendation. The State Department's historian says publication 'proved embarrassing for the Pierce Administration.'",
+   "sources": [
+    {
+     "name": "Office of the Historian: Territorial expansion 1830–1860",
+     "url": "https://history.state.gov/milestones/1830-1860/territorial-expansion"
+    },
+    {
+     "name": "Teaching American History: The Ostend Manifesto",
+     "url": "https://teachingamericanhistory.org/document/the-ostend-manifesto/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "er1857bribe",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1857 House bribery inquiry: Reps. Gilbert, Edwards and Matteson recommended for expulsion over paid votes on land bills",
+   "grade": "g2",
+   "date": "1857",
+   "year": 1857,
+   "president": "Franklin Pierce",
+   "party": "None",
+   "finding": "After a New York Times editorial charged that members were selling votes on land-grant bills, the House set up a select committee. On February 19, 1857, it recommended expelling Reps. William Gilbert (NY), Francis Edwards (NY) and Orsamus Matteson (NY) for corrupt bargains, including taking money to support a Minnesota land bill. Gilbert and Edwards resigned before the House acted. Matteson also resigned, and the House voted 145–17 to condemn his conduct (the Ethics Committee chart lists it as a censure) and tabled his expulsion. All three were elected as anti-Nebraska Opposition or American Party members. The House found too little evidence against Rep. William Welch, 119–42.",
+   "response": "The accused members denied taking bribes, and some called the committee's process unfair.",
+   "sources": [
+    {
+     "name": "House Ethics Committee: Historical summary of conduct cases",
+     "url": "https://ethics.house.gov/wp-content/uploads/2024/01/Historical_Chart_Final_Version-in-Word_0.pdf"
+    },
+    {
+     "name": "House Divided (Dickinson): NYT 'Corruption in Congress,' Feb. 17, 1857",
+     "url": "https://hd.housedivided.dickinson.edu/node/350"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "ercontempt1857",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1857 criminal contempt of Congress statute, now 2 U.S.C. 192",
+   "grade": "lw",
+   "date": "1857",
+   "year": 1857,
+   "president": "Franklin Pierce",
+   "party": "Both",
+   "finding": "During the 1857 bribery investigation, New York Times reporter James Simonton refused to name the members who had offered him bribes, and the House held him in custody. The act of January 24, 1857, which passed during that fight, made it a federal misdemeanor to refuse to appear or answer pertinent questions before Congress. Previously the House could only jail a witness itself until the session ended. Reenacted almost unchanged, the law is now 2 U.S.C. 192 and was used to prosecute Harry Sinclair, the Hollywood Ten, Steve Bannon and Peter Navarro.",
+   "response": "Congress's own precedents (Deschler's) describe the 1857 law as filling the need for 'more effective sanctions.'",
+   "sources": [
+    {
+     "name": "GovInfo: 2 U.S.C. 192 (2024 Code, with 1857 derivation)",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap6-sec192.htm"
+    },
+    {
+     "name": "Deschler's Precedents: Contempt",
+     "url": "https://www.gpo.gov/fdsys/pkg/GPO-HPREC-DESCHLERS-V4/html/GPO-HPREC-DESCHLERS-V4-1-5-1.htm"
+    },
+    {
+     "name": "Hinds' Precedents Vol. 3 (Simonton case)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-HPREC-HINDS-V3/html/GPO-HPREC-HINDS-V3-2.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "ergilchrist",
+   "area": "founding",
+   "level": "courts",
+   "title": "Gilchrist v. Collector of Charleston: Justice Johnson rules Jefferson's embargo instructions exceeded the statute",
+   "grade": "g2",
+   "date": "1808",
+   "year": 1808,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "To enforce the Embargo, Jefferson and Treasury Secretary Gallatin told port collectors to detain any ship carrying provisions, including coastal voyages the statute allowed. When the Charleston collector refused clearance to Adam Gilchrist's ship, Justice William Johnson, a Jefferson appointee sitting on circuit, issued a writ of mandamus in May 1808. He held that the law gave the clearance decision to the collector, not the President, and that Gallatin's directive was not legally binding. Attorney General Caesar Rodney publicly disputed the ruling, and Congress widened enforcement powers in the January 1809 Enforcement Act.",
+   "response": "Jefferson's Attorney General Rodney argued in published letters that the court had no power to issue mandamus to an executive officer. Johnson defended the ruling in Charleston newspapers.",
+   "sources": [
+    {
+     "name": "Wikipedia: William Johnson (judge)",
+     "url": "https://en.wikipedia.org/wiki/William_Johnson_(judge)"
+    },
+    {
+     "name": "Founders Online: Jefferson to Charles Pinckney, 18 July 1808",
+     "url": "https://founders.archives.gov/documents/Jefferson/99-01-02-8354"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erseminole",
+   "area": "founding",
+   "level": "executive",
+   "title": "Gen. Andrew Jackson invades Spanish Florida and executes two British subjects; House committee criticizes, censure fails",
+   "grade": "g4",
+   "date": "1818–1819",
+   "year": 1818,
+   "president": "James Monroe",
+   "party": "Democratic-Republican",
+   "finding": "In the First Seminole War, Gen. Andrew Jackson went beyond his orders and seized Spanish posts at St. Marks and Pensacola without a declaration of war. He had British traders Alexander Arbuthnot and Robert Ambrister executed after a military tribunal, reinstating Ambrister's death sentence after the court had reduced it. In early 1819, House and Senate committee reports faulted his conduct, and a House report called the execution 'an unnecessary act of severity.' The House rejected every censure resolution. The Monroe administration then used the seizures as leverage to buy Florida in the 1819 Adams–Onís Treaty.",
+   "response": "Jackson and Secretary of State John Quincy Adams argued that the invasion was self-defense against Seminole raids that Spain could not control.",
+   "sources": [
+    {
+     "name": "Wikipedia: Arbuthnot and Ambrister incident",
+     "url": "https://en.wikipedia.org/wiki/Arbuthnot_and_Ambrister_incident"
+    },
+    {
+     "name": "GovInfo Serial Set: 1819 House resolution on the Seminole war",
+     "url": "https://www.govinfo.gov/content/pkg/SERIALSET-00020_00_00-034-0082-0000/pdf/SERIALSET-00020_00_00-034-0082-0000.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "ertenure1820",
+   "area": "founding",
+   "level": "congress",
+   "title": "Tenure of Office Act of 1820 ('Four Years' Law') sets fixed terms that feed patronage politics",
+   "grade": "lw",
+   "date": "1820",
+   "year": 1820,
+   "president": "James Monroe",
+   "party": "Both",
+   "finding": "Drafted by Treasury Secretary William Crawford and passed May 15, 1820, the law limited district attorneys, customs collectors, land officers and other financial officers to four-year terms, so each post came open for reappointment. Critics said Crawford used the turnover to build support for his 1824 presidential bid. Jackson later used the expiring terms to carry out 'rotation in office.' It is seen as a forerunner of the spoils system that the 1883 Pendleton Act reformed.",
+   "response": "Madison wrote Monroe that the law was unconstitutional because tenure 'is the pleasure of the P. alone.' Jefferson warned that the same principle would allow one-year limits.",
+   "sources": [
+    {
+     "name": "Founders Online: Madison to Monroe, 28 Dec 1820",
+     "url": "https://founders.archives.gov/documents/Madison/04-02-02-0162"
+    },
+    {
+     "name": "Wikipedia: Tenure of Office Act (1820)",
+     "url": "https://en.wikipedia.org/wiki/Tenure_of_Office_Act_(1820)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "erprigg",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Prigg v. Pennsylvania: federal fugitive-slave power is exclusive, but states need not enforce it",
+   "grade": "lw",
+   "date": "1842",
+   "year": 1842,
+   "president": "John Tyler",
+   "party": "Both",
+   "finding": "The Supreme Court, in an opinion by Justice Joseph Story, overturned the conviction of slave catcher Edward Prigg under Pennsylvania's personal-liberty law. It held that the Fugitive Slave Act of 1793 overrode state laws. Story also wrote that states could not be compelled to have their officials enforce the federal law. Northern states then passed laws barring their officials from helping, which led slaveholders to demand the federally enforced 1850 Act. The anti-commandeering principle is still cited today by states that limit cooperation with federal immigration enforcement.",
+   "response": "Chief Justice Taney concurred but disputed that states could refuse to help. Justice McLean dissented.",
+   "sources": [
+    {
+     "name": "Justia: Prigg v. Pennsylvania, 41 U.S. 539 (1842)",
+     "url": "https://supreme.justia.com/cases/federal/us/41/539/case.html"
+    },
+    {
+     "name": "FindLaw: Prigg v. Pennsylvania",
+     "url": "https://caselaw.findlaw.com/us-supreme-court/41/539.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erableman",
+   "area": "antebellum",
+   "level": "courts",
+   "title": "Ableman v. Booth: state courts cannot free prisoners held under federal law",
+   "grade": "lw",
+   "date": "1854–1859",
+   "year": 1859,
+   "president": "James Buchanan",
+   "party": "Both",
+   "finding": "Abolitionist editor Sherman Booth was charged under the 1850 Fugitive Slave Act for helping a mob free Joshua Glover from a Milwaukee jail in 1854. The Wisconsin Supreme Court freed him twice and declared the Act unconstitutional. In 1859 Chief Justice Taney's unanimous opinion held that state courts cannot use habeas corpus to free prisoners in federal custody and upheld the Act. Wisconsin's legislature responded with a resolution claiming the right to resist, and Booth was rearrested in 1860.",
+   "response": "Wisconsin officials called the ruling federal overreach. Later courts rely more on Tarble's Case (1872) for the same rule.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Ableman v. Booth",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/ableman-v-booth"
+    },
+    {
+     "name": "EBSCO Research Starters: Ableman v. Booth",
+     "url": "https://ebsco.com/research-starters/law/ableman-v-booth"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erfraudact1853",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "1853 Act to Prevent Frauds upon the Treasury bars officials from pressing claims and criminalizes bribing members of Congress",
+   "grade": "lw",
+   "date": "1853",
+   "year": 1853,
+   "president": "Millard Fillmore",
+   "party": "Both",
+   "finding": "After the Galphin affair (1850), in which War Secretary George Crawford collected a large interest payment on a claim he had represented, and the Gardiner fraudulent-claim scandal, Congress passed the act of February 26, 1853 (10 Stat. 170). It barred federal officers and members of Congress from acting as agents for claims against the United States. It voided assignments of claims made before allowance, and made it a crime to bribe or offer to bribe a member of Congress. Its claims rules became sec. 3477 of the Revised Statutes, and the officer and member bans survive in the federal conflict-of-interest and bribery laws (18 U.S.C. 201, 203, 205).",
+   "response": "The Supreme Court in United States v. Gillis (1877) read the act to cover 'every claim against the government, however arising.'",
+   "sources": [
+    {
+     "name": "Justia: United States v. Gillis, 95 U.S. 407 (1877)",
+     "url": "https://supreme.justia.com/cases/federal/us/95/407"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "ercourtclaims",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Congress creates the Court of Claims (1855) to take private claims out of lobbying and logrolling",
+   "grade": "ac",
+   "date": "1855",
+   "year": 1855,
+   "president": "Franklin Pierce",
+   "party": "Both",
+   "finding": "Private claims against the government had been decided by private bills in Congress, which invited claim agents, contingency lobbying and scandals such as Galphin and Gardiner. The act of February 24, 1855 (10 Stat. 612) created a Court of Claims to hear money claims and report to Congress. Payment still required an appropriation, and the court got power to issue binding judgments in 1863 and 1866. It is the ancestor of today's U.S. Court of Federal Claims.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Court of Claims, 1855–1982",
+     "url": "https://www.fjc.gov/history/courts/court-claims-1855-1982"
+    },
+    {
+     "name": "Annenberg Classroom: Congress creates Court of Claims",
+     "url": "https://www.annenbergclassroom.org/timeline_event/congress-creates-court-claims/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erindtreasury",
+   "area": "antebellum",
+   "level": "congress",
+   "title": "Independent Treasury Act takes federal money out of politically chosen 'pet banks'",
+   "grade": "ac",
+   "date": "1840–1846",
+   "year": 1846,
+   "president": "James K. Polk",
+   "party": "Democratic",
+   "finding": "After Jackson put federal deposits in state 'pet banks' and the Panic of 1837 hit, Van Buren proposed that the government keep its own money in Treasury vaults and subtreasuries. Congress passed the Independent Treasury Act on June 30, 1840. The Whigs repealed it in 1841, and it was restored under Polk on August 6, 1846. It required collectors to deposit public money promptly and in specie, and it governed federal funds until the Federal Reserve was created in 1913.",
+   "response": "Whigs called it a 'divorce' of government from business that would starve credit.",
+   "sources": [
+    {
+     "name": "Miller Center: Independent Treasury Act",
+     "url": "https://millercenter.org/node/64811"
+    },
+    {
+     "name": "Miller Center: Martin Van Buren, Domestic Affairs",
+     "url": "https://millercenter.org/president/vanburen/domestic-affairs"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erpetbanks",
+   "area": "antebellum",
+   "level": "executive",
+   "title": "Jackson administration moves federal deposits into politically connected 'pet banks'",
+   "grade": "g4",
+   "date": "1833–1837",
+   "year": 1833,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "After two Treasury secretaries refused, Roger Taney began moving federal deposits out of the Second Bank in September 1833 and into selected state banks, many run by Jackson allies. The 'pet banks' (about 90 by 1836) used the money to expand credit and land speculation. The Specie Circular of 1836 and the Panic of 1837 followed, and several depositories suspended payments, putting public money at risk. The Senate censured Jackson in 1834 for the removal.",
+   "response": "Jackson said the Bank was a corrupt monopoly and that the state banks were chosen for soundness. Taney's nomination as Treasury Secretary was rejected by the Senate in 1834.",
+   "sources": [
+    {
+     "name": "Miller Center: Martin Van Buren, Domestic Affairs",
+     "url": "https://millercenter.org/president/vanburen/domestic-affairs"
+    },
+    {
+     "name": "EBSCO Research Starters: Establishment of Independent U.S. Treasury",
+     "url": "https://ebsco.com/research-starters/history/establishment-independent-us-treasury"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "erlecompton",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Buchanan administration uses patronage and printing money to push the pro-slavery Lecompton constitution through Congress",
+   "grade": "g4",
+   "date": "1857–1860",
+   "year": 1858,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "Buchanan backed the Lecompton constitution, written by a pro-slavery convention in Kansas after elections marked by fraud, and asked Congress to admit Kansas under it. Covode Committee testimony in 1860 showed the administration offered jobs, contracts and cash to win House votes. Printer Cornelius Wendell testified that a fund of about $100,000 a year from executive printing profits went to party purposes, and that money went to secure Lecompton votes. The Senate passed Lecompton, but the House forced a resubmission (the English bill), and Kansans rejected it in August 1858.",
+   "response": "Buchanan sent Congress a protest calling the Covode inquiry unconstitutional and partisan. Historians accept much of the patronage evidence.",
+   "sources": [
+    {
+     "name": "House Divided: Meerse, 'Buchanan, the Patronage, and the Lecompton Constitution'",
+     "url": "https://hd.housedivided.dickinson.edu/node/15765"
+    },
+    {
+     "name": "Bedford Inquirer, April 20, 1860 (Wendell testimony)",
+     "url": "https://panewsarchive.psu.edu/lccn/sn83032006/1860-04-20/ed-1/seq-1/ocr/"
+    },
+    {
+     "name": "History, Art & Archives: John Covode",
+     "url": "https://history.house.gov/People/Detail/11480"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
   }
  ],
  "links": [
@@ -52039,6 +53513,608 @@
    "to": "ap11",
    "type": "timing_or_shared_actors",
    "why": "Apollo grew out of the Kennedy-era Cold War race with the Soviet Union."
+  },
+  {
+   "id": "L1843",
+   "from": "pgnorthwoods",
+   "to": "jlmongoose",
+   "type": "timing_or_shared_actors",
+   "why": "Northwoods was drafted by the Joint Chiefs in the same months as the Kennedy-authorized Mongoose campaign against Castro."
+  },
+  {
+   "id": "L1844",
+   "from": "pgnorthwoods",
+   "to": "jlbayofpigs",
+   "type": "timing_or_shared_actors",
+   "why": "The Joint Chiefs proposed Northwoods a year after the failed Bay of Pigs invasion, seeking a pretext for direct U.S. intervention."
+  },
+  {
+   "id": "L1845",
+   "from": "pgmockingbird",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Mockingbird wiretap was among the CIA abuses listed in the Family Jewels that the Church Committee later examined."
+  },
+  {
+   "id": "L1846",
+   "from": "pgciajourn",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The finding on CIA ties to journalists is part of the Church Committee's 1976 final report."
+  },
+  {
+   "id": "L1847",
+   "from": "pgshamrock",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "Church Committee disclosures of SHAMROCK and other NSA programs led Congress to pass FISA in 1978."
+  },
+  {
+   "id": "L1848",
+   "from": "pgshamrock",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee exposed SHAMROCK in 1975."
+  },
+  {
+   "id": "L1849",
+   "from": "pgshamrock",
+   "to": "pgminaret",
+   "type": "documented_sequence",
+   "why": "MINARET was SHAMROCK's sister program; intercepted traffic fed the NSA watch lists."
+  },
+  {
+   "id": "L1850",
+   "from": "pgminaret",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "Watch-listing of Americans without warrants was a central abuse FISA was written to prevent."
+  },
+  {
+   "id": "L1851",
+   "from": "pgminaret",
+   "to": "wcointelpro",
+   "type": "timing_or_shared_actors",
+   "why": "The FBI supplied many MINARET watch-list names from the same targets as COINTELPRO."
+  },
+  {
+   "id": "L1852",
+   "from": "pgchaos",
+   "to": "pgfamilyjewels",
+   "type": "documented_sequence",
+   "why": "Operation CHAOS was among the activities listed in the 1973 Family Jewels compilation."
+  },
+  {
+   "id": "L1853",
+   "from": "pgfamilyjewels",
+   "to": "pgrockcomm",
+   "type": "documented_sequence",
+   "why": "Hersh's 1974 reporting on the abuses listed in the Family Jewels led Ford to create the Rockefeller Commission."
+  },
+  {
+   "id": "L1854",
+   "from": "pgrockcomm",
+   "to": "wmkultra",
+   "type": "documented_sequence",
+   "why": "The Rockefeller report disclosed CIA drug testing, prompting the 1977 MKUltra hearings."
+  },
+  {
+   "id": "L1855",
+   "from": "pgrockcomm",
+   "to": "wchurch",
+   "type": "timing_or_shared_actors",
+   "why": "The commission and the Church Committee investigated the same CIA abuses in 1975; the Senate took up the assassination material the commission set aside."
+  },
+  {
+   "id": "L1856",
+   "from": "pgfamilyjewels",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Family Jewels listed CIA assassination plotting that the Church Committee then documented."
+  },
+  {
+   "id": "L1857",
+   "from": "pghtlingual",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee held hearings on the CIA mail-opening program in 1975."
+  },
+  {
+   "id": "L1858",
+   "from": "pghuston",
+   "to": "pghtlingual",
+   "type": "timing_or_shared_actors",
+   "why": "The Huston Plan proposed starting mail opening that the CIA's HTLINGUAL program was already doing in secret."
+  },
+  {
+   "id": "L1859",
+   "from": "pghuston",
+   "to": "wbreakin",
+   "type": "timing_or_shared_actors",
+   "why": "After the Huston Plan was revoked, the Nixon White House formed its own 'Plumbers' unit, whose members later carried out the Watergate burglary."
+  },
+  {
+   "id": "L1860",
+   "from": "pghuston",
+   "to": "wchurch",
+   "type": "documented_sequence",
+   "why": "The Church Committee held hearings on the Huston Plan in September 1975."
+  },
+  {
+   "id": "L1861",
+   "from": "pgmkdestroy",
+   "to": "wmkultra",
+   "type": "documented_sequence",
+   "why": "Helms's 1973 order destroyed most MKUltra records, limiting what the 1977 inquiry could reconstruct."
+  },
+  {
+   "id": "L1862",
+   "from": "pgtuskapology",
+   "to": "wtuskegee",
+   "type": "documented_sequence",
+   "why": "Clinton's 1997 apology addressed the study exposed and ended in 1972."
+  },
+  {
+   "id": "L1863",
+   "from": "pgguatemala",
+   "to": "wtuskegee",
+   "type": "timing_or_shared_actors",
+   "why": "PHS researcher John Cutler worked on both the Guatemala experiments and the Tuskegee study."
+  },
+  {
+   "id": "L1864",
+   "from": "pgseaspray",
+   "to": "wmkultra",
+   "type": "timing_or_shared_actors",
+   "why": "Both programs were disclosed in 1977 Senate health subcommittee hearings on government testing on unwitting citizens."
+  },
+  {
+   "id": "L1865",
+   "from": "pgbizplot",
+   "to": "khuac",
+   "type": "documented_sequence",
+   "why": "The McCormack–Dickstein committee that heard Butler was a forerunner of the House Un-American Activities Committee."
+  },
+  {
+   "id": "L1866",
+   "from": "pgtonkinnsa",
+   "to": "wtonkin",
+   "type": "documented_sequence",
+   "why": "The intelligence on the August 4 attack that NSA later found never occurred was the basis for the Gulf of Tonkin Resolution."
+  },
+  {
+   "id": "L1867",
+   "from": "pgtonkinnsa",
+   "to": "wtonkinrepeal",
+   "type": "timing_or_shared_actors",
+   "why": "Doubts about the August 4 incident fed the Senate's 1970 repeal; NSA's own confirmation came decades later."
+  },
+  {
+   "id": "L1868",
+   "from": "pgcontracoke",
+   "to": "piracontra",
+   "type": "timing_or_shared_actors",
+   "why": "The Contra supply network examined by the Kerry subcommittee overlapped with the Iran-Contra operation."
+  },
+  {
+   "id": "L1869",
+   "from": "pgcontracoke",
+   "to": "coisraeliran",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve covert support for the Contras during the Reagan administration."
+  },
+  {
+   "id": "L1870",
+   "from": "pgbulk215",
+   "to": "pnsawiretap",
+   "type": "documented_sequence",
+   "why": "Bulk phone-records collection began as part of the post-9/11 warrantless surveillance program before moving under FISA court orders."
+  },
+  {
+   "id": "L1871",
+   "from": "pgbulk215",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "Courts ruled the program exceeded the authority Congress granted under FISA's business-records provision."
+  },
+  {
+   "id": "L1872",
+   "from": "pgbulk215",
+   "to": "pgfreedomact",
+   "type": "documented_sequence",
+   "why": "The Snowden disclosures and the Second Circuit ruling led Congress to end bulk collection in the USA Freedom Act."
+  },
+  {
+   "id": "L1873",
+   "from": "pgfreedomact",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "The USA Freedom Act amended FISA's business-records provision and the FISA court's procedures."
+  },
+  {
+   "id": "L1874",
+   "from": "pgclapper",
+   "to": "pgbulk215",
+   "type": "documented_sequence",
+   "why": "Clapper's denial concerned the bulk phone-records program revealed three months later."
+  },
+  {
+   "id": "L1875",
+   "from": "pgtapes",
+   "to": "pciatorture",
+   "type": "documented_sequence",
+   "why": "The destroyed tapes recorded interrogations later examined in the Senate torture report."
+  },
+  {
+   "id": "L1876",
+   "from": "pgtapes",
+   "to": "ptorturememo",
+   "type": "timing_or_shared_actors",
+   "why": "The taped waterboarding was carried out under the legal authority claimed in the OLC memos."
+  },
+  {
+   "id": "L1877",
+   "from": "pgmkdestroy",
+   "to": "pgtapes",
+   "type": "timing_or_shared_actors",
+   "why": "In both cases CIA officials destroyed records of a controversial program before outside review; no one was charged either time."
+  },
+  {
+   "id": "L1878",
+   "from": "pgsenatespy",
+   "to": "pciatorture",
+   "type": "documented_sequence",
+   "why": "The CIA searched committee computers during a dispute over documents used in the torture report."
+  },
+  {
+   "id": "L1879",
+   "from": "pgcrossfire",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "The Page warrants were obtained under FISA, and the errors prompted reforms to FISA application procedures."
+  },
+  {
+   "id": "L1880",
+   "from": "pgcrossfire",
+   "to": "pflynn",
+   "type": "timing_or_shared_actors",
+   "why": "Flynn was among the campaign figures examined in the Crossfire Hurricane investigation."
+  },
+  {
+   "id": "L1881",
+   "from": "pgsscireport",
+   "to": "piraqwmd",
+   "type": "documented_sequence",
+   "why": "The Senate reports are the official record showing prewar Iraq claims were not substantiated by intelligence."
+  },
+  {
+   "id": "L1882",
+   "from": "pgtonkinnsa",
+   "to": "pgsscireport",
+   "type": "timing_or_shared_actors",
+   "why": "Both are official reviews finding that intelligence used to justify a war was flawed or skewed."
+  },
+  {
+   "id": "L1883",
+   "from": "pgradiation",
+   "to": "pgguatemala",
+   "type": "timing_or_shared_actors",
+   "why": "Both were secret federal human experiments of the 1940s disclosed decades later and followed by official apologies."
+  },
+  {
+   "id": "L1884",
+   "from": "erwilkinson",
+   "to": "hburr",
+   "type": "documented_sequence",
+   "why": "Wilkinson was Burr's co-conspirator, then turned informant and served as chief prosecution witness at Burr's 1807 treason trial."
+  },
+  {
+   "id": "L1885",
+   "from": "erwilkinson",
+   "to": "sejsmith",
+   "type": "timing_or_shared_actors",
+   "why": "Sen. John Smith was indicted in the same Burr–Wilkinson western conspiracy."
+  },
+  {
+   "id": "L1886",
+   "from": "erdeane",
+   "to": "hemolclause",
+   "type": "timing_or_shared_actors",
+   "why": "Fear of foreign influence on envoys like Deane and Franklin shaped the Emoluments Clause."
+  },
+  {
+   "id": "L1887",
+   "from": "erduer",
+   "to": "hfirstparties",
+   "type": "documented_sequence",
+   "why": "The 1792 crash fed Jeffersonian attacks on Hamilton's 'paper' system and helped form the first party split."
+  },
+  {
+   "id": "L1888",
+   "from": "errandolph",
+   "to": "hfirstparties",
+   "type": "timing_or_shared_actors",
+   "why": "Randolph's fall came during the Jay Treaty fight that hardened Federalist–Republican lines."
+  },
+  {
+   "id": "L1889",
+   "from": "erwatkins",
+   "to": "hspoils",
+   "type": "documented_sequence",
+   "why": "Jackson's first rotation appointees uncovered Watkins's fraud, which Jackson cited to justify rotation."
+  },
+  {
+   "id": "L1890",
+   "from": "erbarrypo",
+   "to": "hspoils",
+   "type": "documented_sequence",
+   "why": "The Post Office was the largest patronage agency, and the contract abuses grew out of political management."
+  },
+  {
+   "id": "L1891",
+   "from": "ernewechota",
+   "to": "hindianremoval",
+   "type": "documented_sequence",
+   "why": "The treaty was the legal instrument used to carry out the Removal Act against the Cherokee in 1838."
+  },
+  {
+   "id": "L1892",
+   "from": "ernewechota",
+   "to": "hworcester",
+   "type": "documented_sequence",
+   "why": "After Worcester went unenforced, the administration pursued a removal treaty instead of complying."
+  },
+  {
+   "id": "L1893",
+   "from": "erwebster",
+   "to": "erbiddle",
+   "type": "proven_money_flow",
+   "why": "Webster received retainer payments from Biddle's bank while advocating its recharter."
+  },
+  {
+   "id": "L1894",
+   "from": "erbiddle",
+   "to": "hbankwar",
+   "type": "documented_sequence",
+   "why": "Biddle's political lending and credit contraction were his side of Jackson's Bank War."
+  },
+  {
+   "id": "L1895",
+   "from": "erbiddle",
+   "to": "hcensure",
+   "type": "timing_or_shared_actors",
+   "why": "The Senate censured Jackson in 1834 at the height of Biddle's contraction campaign."
+  },
+  {
+   "id": "L1896",
+   "from": "erpaulding",
+   "to": "erwalker",
+   "type": "documented_sequence",
+   "why": "Paulding's arrest ended Walker's second expedition, launched after the first collapsed."
+  },
+  {
+   "id": "L1897",
+   "from": "erostend",
+   "to": "erwalker",
+   "type": "timing_or_shared_actors",
+   "why": "Both were parts of the 1850s Southern push to add Caribbean slave territory under Pierce."
+  },
+  {
+   "id": "L1898",
+   "from": "erostend",
+   "to": "hkansasneb",
+   "type": "timing_or_shared_actors",
+   "why": "The Ostend uproar came in the same year as Kansas-Nebraska and fed Northern fears of slave expansion."
+  },
+  {
+   "id": "L1899",
+   "from": "erwalker",
+   "to": "hmexwar",
+   "type": "timing_or_shared_actors",
+   "why": "Walker's filibusters continued the expansionism of the Mexican War era."
+  },
+  {
+   "id": "L1900",
+   "from": "er1857bribe",
+   "to": "ercontempt1857",
+   "type": "documented_sequence",
+   "why": "Simonton's refusal to testify in the 1857 bribery inquiry led directly to the criminal contempt statute."
+  },
+  {
+   "id": "L1901",
+   "from": "ercontempt1857",
+   "to": "gdoheny",
+   "type": "documented_sequence",
+   "why": "Harry Sinclair was jailed under the 1857 contempt statute for refusing to answer Senate questions on Teapot Dome."
+  },
+  {
+   "id": "L1902",
+   "from": "ercontempt1857",
+   "to": "khuac",
+   "type": "documented_sequence",
+   "why": "The Hollywood Ten were convicted under the same 1857 statute."
+  },
+  {
+   "id": "L1903",
+   "from": "ercontempt1857",
+   "to": "tcbannon",
+   "type": "documented_sequence",
+   "why": "Bannon's 2022 conviction was under 2 U.S.C. 192, the 1857 statute."
+  },
+  {
+   "id": "L1904",
+   "from": "ercontempt1857",
+   "to": "tcnavarro",
+   "type": "documented_sequence",
+   "why": "Navarro's 2023 conviction was under 2 U.S.C. 192, the 1857 statute."
+  },
+  {
+   "id": "L1905",
+   "from": "ercontempt1857",
+   "to": "epclinton",
+   "type": "timing_or_shared_actors",
+   "why": "House Oversight's 2026 contempt threat relies on the same statutory referral path."
+  },
+  {
+   "id": "L1906",
+   "from": "ergilchrist",
+   "to": "hbarreme",
+   "type": "timing_or_shared_actors",
+   "why": "Both early rulings held that the executive went beyond what Congress authorized in enforcing trade or war measures."
+  },
+  {
+   "id": "L1907",
+   "from": "ergilchrist",
+   "to": "tariffs",
+   "type": "timing_or_shared_actors",
+   "why": "A court checking a President who stretched a trade statute is an early version of the 2026 IEEPA tariff ruling."
+  },
+  {
+   "id": "L1908",
+   "from": "erseminole",
+   "to": "hwarclause",
+   "type": "timing_or_shared_actors",
+   "why": "Jackson's undeclared invasion of Spanish territory tested the Declare War Clause."
+  },
+  {
+   "id": "L1909",
+   "from": "erseminole",
+   "to": "hcensure",
+   "type": "timing_or_shared_actors",
+   "why": "Congress declined to censure Jackson in 1819 but did censure him as president in 1834."
+  },
+  {
+   "id": "L1910",
+   "from": "ertenure1820",
+   "to": "hspoils",
+   "type": "documented_sequence",
+   "why": "The four-year terms made the posts that Jackson rotated after 1829 come open."
+  },
+  {
+   "id": "L1911",
+   "from": "ertenure1820",
+   "to": "gpendleton",
+   "type": "documented_sequence",
+   "why": "The patronage turnover that began with fixed terms was what the Pendleton Act reformed."
+  },
+  {
+   "id": "L1912",
+   "from": "ertenure1820",
+   "to": "hcorruptbargain",
+   "type": "timing_or_shared_actors",
+   "why": "Crawford's alleged use of the law for patronage was part of the bitter 1824 contest."
+  },
+  {
+   "id": "L1913",
+   "from": "erprigg",
+   "to": "hfugitive",
+   "type": "documented_sequence",
+   "why": "Prigg's holding that states need not help led slaveholders to demand the federally enforced 1850 Act."
+  },
+  {
+   "id": "L1914",
+   "from": "erableman",
+   "to": "hfugitive",
+   "type": "documented_sequence",
+   "why": "Ableman upheld the 1850 Fugitive Slave Act against Wisconsin's challenge."
+  },
+  {
+   "id": "L1915",
+   "from": "erableman",
+   "to": "hdredscott",
+   "type": "timing_or_shared_actors",
+   "why": "Taney wrote both rulings, which enforced federal protection of slavery against free states."
+  },
+  {
+   "id": "L1916",
+   "from": "erableman",
+   "to": "scdugan",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases arose from local officials interfering with federal custody of people pursued under federal law."
+  },
+  {
+   "id": "L1917",
+   "from": "hgalphin",
+   "to": "erfraudact1853",
+   "type": "documented_sequence",
+   "why": "The Galphin claim scandal prompted the 1853 ban on officials pressing claims against the government."
+  },
+  {
+   "id": "L1918",
+   "from": "hgardiner",
+   "to": "erfraudact1853",
+   "type": "documented_sequence",
+   "why": "The Gardiner fake-claim fraud was a direct target of the 1853 act's claims rules."
+  },
+  {
+   "id": "L1919",
+   "from": "erfraudact1853",
+   "to": "gfca1863",
+   "type": "documented_sequence",
+   "why": "The 1863 False Claims Act built on the 1853 claims-fraud statute."
+  },
+  {
+   "id": "L1920",
+   "from": "erfraudact1853",
+   "to": "er1857bribe",
+   "type": "timing_or_shared_actors",
+   "why": "The 1857 House inquiry examined vote-buying shortly after the 1853 act made bribing members a crime."
+  },
+  {
+   "id": "L1921",
+   "from": "hgalphin",
+   "to": "ercourtclaims",
+   "type": "documented_sequence",
+   "why": "Claims scandals settled by private bills led Congress to create a court for claims."
+  },
+  {
+   "id": "L1922",
+   "from": "hswartwout",
+   "to": "erindtreasury",
+   "type": "documented_sequence",
+   "why": "Collectors' defaults like Swartwout's were cited to require prompt deposit of public money in Treasury vaults."
+  },
+  {
+   "id": "L1923",
+   "from": "erpetbanks",
+   "to": "erindtreasury",
+   "type": "documented_sequence",
+   "why": "Losses and suspensions at pet banks in 1837 led Van Buren to propose the Independent Treasury."
+  },
+  {
+   "id": "L1924",
+   "from": "erpetbanks",
+   "to": "hbankwar",
+   "type": "documented_sequence",
+   "why": "Removing the deposits to pet banks was how Jackson carried out the Bank War."
+  },
+  {
+   "id": "L1925",
+   "from": "erpetbanks",
+   "to": "hcensure",
+   "type": "documented_sequence",
+   "why": "The Senate's 1834 censure was over the deposit removal."
+  },
+  {
+   "id": "L1926",
+   "from": "erlecompton",
+   "to": "hcovode",
+   "type": "documented_sequence",
+   "why": "The Covode Committee was created to investigate bribery used to pass Lecompton."
+  },
+  {
+   "id": "L1927",
+   "from": "erlecompton",
+   "to": "hkansasneb",
+   "type": "documented_sequence",
+   "why": "Lecompton came out of the popular-sovereignty fight that Kansas-Nebraska opened."
+  },
+  {
+   "id": "L1928",
+   "from": "erlecompton",
+   "to": "hbuchscott",
+   "type": "timing_or_shared_actors",
+   "why": "Buchanan's Dred Scott lobbying and his Lecompton push were both efforts to settle territorial slavery in the South's favor."
   }
  ],
  "threads": [
