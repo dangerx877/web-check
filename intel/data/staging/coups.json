@@ -638,22 +638,10 @@
    "why": "The CIA's declassified internal history is the official record confirming the 1953 coup's planning and execution."
   },
   {
-   "from": "niran53",
-   "to": "iran",
-   "type": "t",
-   "why": "Iranian leaders cite the 1953 coup as a root of hostility that runs through the 2026 Iran war."
-  },
-  {
    "from": "cuguatapology",
    "to": "nguat54",
    "type": "s",
    "why": "Clinton's 1999 apology followed the truth commission's account of the war that grew out of the 1954 coup."
-  },
-  {
-   "from": "nunitedfruit",
-   "to": "nguat54",
-   "type": "t",
-   "why": "United Fruit's lobbying and the CIA operation shared actors and aims in Guatemala."
   },
   {
    "from": "culumumba",
@@ -680,12 +668,6 @@
    "why": "The Schneider killing was documented in the Church Committee's assassination report and later in the 2000 Hinchey report."
   },
   {
-   "from": "wchurch",
-   "to": "wssci",
-   "type": "s",
-   "why": "Church Committee revelations about covert action led to permanent intelligence oversight committees."
-  },
-  {
    "from": "cudiem",
    "to": "jlpentpapers",
    "type": "s",
@@ -710,12 +692,6 @@
    "why": "The NSA history shows the second attack cited to win the Tonkin Resolution did not occur."
   },
   {
-   "from": "wtonkin",
-   "to": "wtonkinrepeal",
-   "type": "s",
-   "why": "Congress repealed the resolution in 1970 after doubts about the incident and the war grew."
-  },
-  {
    "from": "cutonkinnsa",
    "to": "piraqwmd",
    "type": "t",
@@ -732,18 +708,6 @@
    "to": "wnixonimpeach",
    "type": "s",
    "why": "An impeachment article on the secret Cambodia bombing was proposed and rejected by the Judiciary Committee in 1974."
-  },
-  {
-   "from": "wwarpowers",
-   "to": "plibya",
-   "type": "s",
-   "why": "The Libya campaign tested the War Powers Resolution's 60-day limit."
-  },
-  {
-   "from": "wwarpowers",
-   "to": "iran",
-   "type": "s",
-   "why": "The 2026 Iran war again tests the War Powers Resolution's limits on unauthorized hostilities."
   },
   {
    "from": "cuschneider",

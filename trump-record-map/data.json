@@ -37275,6 +37275,1874 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump1"
+  },
+  {
+   "id": "bbgold1895",
+   "area": "gilded",
+   "level": "business",
+   "title": "J.P. Morgan and August Belmont syndicate supplies gold to rescue the Treasury (1895)",
+   "grade": "dt",
+   "date": "February 1895",
+   "year": 1895,
+   "president": "Grover Cleveland",
+   "party": "None",
+   "finding": "With the Treasury's gold reserve fallen far below its $100 million benchmark during the depression after the Panic of 1893, the Cleveland administration contracted on February 8, 1895 with the Morgan and Belmont (Rothschild) banking houses to buy about $62.4 million in 30-year bonds paid in gold, at least half obtained abroad. Gold withdrawals stopped for months. The bankers resold the bonds at a profit, and the deal showed that a private syndicate could decide whether the federal government stayed on gold.",
+   "response": "Cleveland told Congress the contract was the best available way to protect the reserve and the public credit. Populist and silver Democrats attacked it as surrender of public finance to Wall Street; it became a 1896 campaign issue.",
+   "sources": [
+    {
+     "name": "Miller Center (Cleveland message, Feb. 8, 1895)",
+     "url": "https://millercenter.org/the-presidency/presidential-speeches/february-8-1895-announcement-treasury-bond-sale"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/morgan-belmont-agreement"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbjekyll",
+   "area": "gilded",
+   "level": "business",
+   "title": "Secret Jekyll Island meeting of Sen. Aldrich and bankers drafts central-bank plan (1910)",
+   "grade": "g4",
+   "date": "November 1910",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "In November 1910 Sen. Nelson Aldrich (R-RI), Assistant Treasury Secretary A. Piatt Andrew and bankers Henry Davison (J.P. Morgan), Frank Vanderlip (National City), Paul Warburg (Kuhn, Loeb) and aide Arthur Shelton met at the Jekyll Island Club in Georgia under a duck-hunting cover story to draft the Aldrich Plan for banking reform. Participants denied the meeting for about 20 years until Aldrich's 1930 biography; the Federal Reserve's own history confirms the secrecy. Only the secrecy and bankers' drafting role are confirmed: Congress rejected the Aldrich bill, and the 1913 Federal Reserve Act, though similar in structure, was rewritten by Democrats to add public control through a Washington board.",
+   "response": "Participants later said secrecy was needed because a plan known to come from Wall Street bankers would never pass. The Federal Reserve calls claims that the meeting secretly created a private bankers' cartel unfounded.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/jekyll-island-conference"
+    },
+    {
+     "name": "Jekyll Island History",
+     "url": "https://www.jekyllislandhistory.com/federalreserve.shtml"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbclayton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Clayton Antitrust Act of 1914 bans specific monopoly practices and exempts unions",
+   "grade": "lw",
+   "date": "October 15, 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Passed after the Pujo 'money trust' hearings and Standard Oil breakup, the Clayton Act spelled out conduct the Sherman Act left vague: price discrimination, tying contracts, anticompetitive mergers and stock acquisitions, and interlocking directorates among competitors. It allowed private treble-damage suits and declared that human labor is not a commodity, limiting antitrust injunctions against unions. Its merger section (Section 7) remains the basis for DOJ and FTC merger challenges today.",
+   "response": "Business groups argued the vague bans would chill legitimate growth; labor leader Samuel Gompers called the labor clauses labor's 'Magna Carta,' though courts later narrowed them.",
+   "sources": [
+    {
+     "name": "FTC history (origins)",
+     "url": "https://www.ftc.gov/sites/default/files/attachments/federal-trade-commission-history/origins.pdf"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/history/clayton-antitrust-act"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Clayton_Antitrust_Act"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbftcact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Trade Commission Act of 1914 creates the FTC",
+   "grade": "lw",
+   "date": "September 26, 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Signed three weeks before the Clayton Act, the FTC Act created an independent commission to outlaw 'unfair methods of competition' and issue cease-and-desist orders to corporations. Wilson, advised by Louis Brandeis and George Rublee, shifted from a definitions-based bill to backing a strong commission. The FTC's independence (commissioners removable only for cause) was upheld in Humphrey's Executor (1935) and is now contested by Trump's removals of Democratic commissioners.",
+   "response": "Conservatives warned of bureaucratic control of business; some progressives thought the commission too weak. None found from the administration beyond Wilson's support.",
+   "sources": [
+    {
+     "name": "FTC history (origins)",
+     "url": "https://www.ftc.gov/sites/default/files/attachments/federal-trade-commission-history/origins.pdf"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/federal-trade-commission-organized"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbludlow",
+   "area": "gilded",
+   "level": "business",
+   "title": "Ludlow massacre at Rockefeller-controlled Colorado Fuel and Iron strike (1914)",
+   "grade": "dt",
+   "date": "September 1913 – December 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "None",
+   "finding": "On April 20, 1914, Colorado National Guard troops and Colorado Fuel and Iron (CF&I) camp guards attacked a tent colony of about 1,200 striking miners and families at Ludlow; two women and eleven children died in a fire set that evening. CF&I was controlled by John D. Rockefeller Jr., who had refused to meet the United Mine Workers. Total deaths in the 1913–14 Colorado coalfield war are estimated at 69 to 199; Wilson sent federal troops on April 29–30, 1914. The federal Commission on Industrial Relations (1915) sharply criticized Rockefeller's control of the company.",
+   "response": "Rockefeller Jr. defended the company before Congress in 1914, then hired Mackenzie King and Ivy Lee and adopted a company-union 'Rockefeller Plan'; no company official was prosecuted, while union leaders were indicted.",
+   "sources": [
+    {
+     "name": "Library of Congress",
+     "url": "https://guides.loc.gov/chronicling-america-ludlow-massacre"
+    },
+    {
+     "name": "Princeton Industrial Relations Section",
+     "url": "https://irs100.princeton.edu/our-founding-topic-page"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbhawaii",
+   "area": "gilded",
+   "level": "executive",
+   "title": "U.S. Minister John Stevens lands Marines as sugar planters overthrow Hawaii's queen (1893)",
+   "grade": "g2",
+   "date": "January 16–17, 1893",
+   "year": 1893,
+   "president": "Benjamin Harrison",
+   "party": "Republican",
+   "finding": "A Committee of Safety drawn largely from American sugar planters, missionary descendants and financiers deposed Queen Liliuokalani on January 17, 1893, after U.S. Minister John L. Stevens ordered Marines ashore from the USS Boston the day before. The planters, led by Sanford Dole, sought annexation partly to regain U.S. sugar-market access lost under the 1890 McKinley Tariff. President Cleveland's investigator James Blount found the U.S. role improper, and Congress's 1993 Apology Resolution formally acknowledged the overthrow occurred with the active participation of U.S. agents and citizens.",
+   "response": "Stevens said the troops protected American lives and property; the Senate's 1894 Morgan Report exonerated him. Cleveland called the act wrongful and asked to restore the queen, but the Dole government refused; Hawaii was annexed in 1898.",
+   "sources": [
+    {
+     "name": "Public Law 103-150 (Congress.gov)",
+     "url": "https://www.congress.gov/103/bills/sjres19/BILLS-103sjres19enr.htm"
+    },
+    {
+     "name": "White House Historical Association",
+     "url": "https://whitehousehistory.org/hawaii-and-the-white-house"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/history/hawaiis-last-monarch-abdicates"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbapology",
+   "area": "modern",
+   "level": "congress",
+   "title": "Apology Resolution (1993) acknowledges U.S. role in overthrow of Hawaiian Kingdom",
+   "grade": "lw",
+   "date": "November 23, 1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Public Law 103-150, signed November 23, 1993 on the 100th anniversary, apologizes to Native Hawaiians on behalf of the United States for the 1893 overthrow, drawing mainly on the 1893 Blount Report. It states that U.S. agents and citizens actively participated and that Native Hawaiians never directly relinquished sovereignty. In Hawaii v. Office of Hawaiian Affairs (2009) the Supreme Court held the resolution's findings have no binding legal effect on state land.",
+   "response": "Opponents in the Senate, including Slade Gorton (R-WA), warned it could support secession or land claims; the committee report said it changed no law.",
+   "sources": [
+    {
+     "name": "Statutes at Large 107 Stat. 1510 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf"
+    },
+    {
+     "name": "Interior Department reference guide",
+     "url": "https://www.doi.gov/sites/default/files/documents/2026-09/app-e-apology-resolution-doi-hhca-reference-guide-2026.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bbittchile",
+   "area": "watergate",
+   "level": "business",
+   "title": "ITT offers CIA $1 million and funds Allende opponents in Chile (1970)",
+   "grade": "g4",
+   "date": "1970–1973",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "International Telephone and Telegraph, which feared nationalization of its Chilean phone company, offered the CIA up to $1 million in 1970 to block Salvador Allende; the CIA declined that money. The Church Committee's 'Covert Action in Chile, 1963–1973' report found that the CIA advised ITT on how to pass about $350,000 to the campaign of conservative candidate Jorge Alessandri. These dealings, first exposed by Jack Anderson's 1972 columns, were confirmed by the Senate Foreign Relations subcommittee on multinational corporations (1973) and the Church Committee (1975).",
+   "response": "ITT executives first denied offering money to influence the election; two ITT officials were later charged with perjury over that testimony.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee (Church report)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94chile.pdf"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2025-12-04/covert-action-chile-significance-church-committee-report-50"
+    },
+    {
+     "name": "CIA Reading Room: ITT and Chile",
+     "url": "https://www.cia.gov/readingroom/node/1008763"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbhelms",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Ex-CIA Director Richard Helms pleads no contest to misleading Senate about Chile",
+   "grade": "g1",
+   "date": "1973–1977",
+   "year": 1977,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "Testifying to the Senate Foreign Relations Committee in February 1973 during the ITT inquiry, Helms denied the CIA had tried to overthrow Allende or funneled money to his opponents. In November 1977 he pleaded nolo contendere to two misdemeanor counts of failing to testify fully to Congress; he received a $2,000 fine and a suspended two-year sentence under a deal in which the Justice Department recommended no prison term.",
+   "response": "Helms said he had been bound by his secrecy oath and would wear the conviction 'as a badge of honor'; former CIA employees paid his fine. Critics including the Harvard Crimson called the plea deal a miscarriage of justice.",
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,912005-1,00.html"
+    },
+    {
+     "name": "CIA Reading Room ($2,000 fine)",
+     "url": "https://cia.gov/readingroom/document/cia-rdp88-01315r000200140001-0"
+    },
+    {
+     "name": "Harvard Crimson",
+     "url": "https://thecrimson.com/article/1977/11/8/justice-miscarried-pbtbhe-justice-department-had"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbittperjury",
+   "area": "watergate",
+   "level": "business",
+   "title": "Two ITT officials charged with perjury over Chile testimony",
+   "grade": "g3",
+   "date": "1978–1979",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "In 1978 the Justice Department accused ITT senior vice president Edward J. Gerrity Jr. and former ITT public-relations official Robert Berrellez of perjury in their 1973 Senate testimony about ITT's role in Chile's 1970 presidential election. The cases did not reach a verdict; prosecutors dropped them after defense demands to use classified CIA material at trial, an early example of what critics called 'graymail.'",
+   "response": "The defendants said they had been asked by the CIA to keep its role secret; ITT denied wrongdoing.",
+   "sources": [
+    {
+     "name": "CIA Reading Room (NYT clipping)",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp09t00207r001000030072-3"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbaramco",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "'Golden gimmick': Treasury lets Aramco credit Saudi payments against U.S. taxes (1950)",
+   "grade": "g4",
+   "date": "1950–1953",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In 1950 Saudi Arabia enacted an income tax that, with royalties, gave it a 50–50 split of Aramco's net profits. With State Department backing, the U.S. allowed Aramco's owners (Standard of California, Texaco, Exxon and Mobil predecessors) to treat the Saudi payments as foreign income taxes creditable against U.S. tax, shifting tens of millions a year from the U.S. Treasury to the Saudi government as a tool of Cold War oil diplomacy without a vote of Congress. State Department records show Treasury was reluctant and sought clearance from congressional leaders; the arrangement drew criticism when exposed in later Senate hearings (Church multinational subcommittee, 1974).",
+   "response": "State Department officials argued the subsidy kept Saudi Arabia stable and pro-American without a foreign-aid appropriation; the companies said the payments were legitimate taxes under U.S. law.",
+   "sources": [
+    {
+     "name": "FRUS 1951 vol. V (State Dept.)",
+     "url": "https://history.state.gov/historicaldocuments/frus1951v05/d107"
+    },
+    {
+     "name": "FRUS 1952–54 vol. IX",
+     "url": "https://history.state.gov/historicaldocuments/frus1952-54v09p1/d284"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/mining-and-mineral-resources/saudi-aramco"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "bbpowell",
+   "area": "watergate",
+   "level": "business",
+   "title": "Powell Memo urges the Chamber of Commerce to mobilize business politically (1971)",
+   "grade": "dt",
+   "date": "August 23, 1971",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Corporate lawyer Lewis F. Powell Jr. sent a confidential memorandum, 'Attack on American Free Enterprise System,' to the U.S. Chamber of Commerce's education committee urging business to organize, fund think tanks, litigate and press campaigns on campuses, media and courts. Two months later Nixon nominated Powell to the Supreme Court; the memo was not public until columnist Jack Anderson reported it in September 1972. The Chamber formed a task force on its recommendations in 1973, and Chamber membership roughly doubled from 1974 to 1980.",
+   "response": "Powell's office confirmed he wrote it at the Chamber's request; defenders call it a reasonable response to the consumer and environmental movements. Historians dispute how much later business mobilization the memo itself caused.",
+   "sources": [
+    {
+     "name": "Washington and Lee Law (Powell archive)",
+     "url": "https://scholarlycommons.law.wlu.edu/powellmemo"
+    },
+    {
+     "name": "USC Scalar: Growing Apart",
+     "url": "https://scalar.usc.edu/works/growing-apart-a-political-history-of-american-inequality/the-powell-memorandum"
+    },
+    {
+     "name": "Virginia Business",
+     "url": "https://virginiabusiness.com/article/confidential-memorandum-attack-on-american-free-enterprise-system/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbroundtable",
+   "area": "watergate",
+   "level": "business",
+   "title": "Business Roundtable formed as CEO-only lobby (1972)",
+   "grade": "dt",
+   "date": "1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "In 1972 three business groups merged to form the Business Roundtable, the first association limited to chief executives of major corporations, who lobbied personally. In the late 1970s it helped defeat a federal consumer-protection agency and the 1978 labor-law reform bill, and it later backed the 1986 and 2017 tax overhauls. Its creation is part of a documented surge in corporate Washington offices and political action committees during the 1970s.",
+   "response": "The Roundtable describes itself as promoting policies for a strong economy; in 2019 it issued a statement redefining corporate purpose to include stakeholders beyond shareholders.",
+   "sources": [
+    {
+     "name": "BillMoyers.com",
+     "url": "https://billmoyers.com/content/the-powell-memo-a-call-to-arms-for-corporations/2"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbchamberlobby",
+   "area": "biden",
+   "level": "business",
+   "title": "U.S. Chamber of Commerce: largest single federal lobbying spender",
+   "grade": "dt",
+   "date": "1998–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lobbying Disclosure Act filings compiled by OpenSecrets show the U.S. Chamber of Commerce as the top lobbying client in most years since 1998, with cumulative spending well over $1.5 billion. It reported $69 million in 2023, ahead of the National Association of Realtors at $52 million, in a year when total federal lobbying reached a record $4.2 billion (passing $4.4 billion in 2024). The Chamber, founded in 1912 at the Taft administration's urging, also spends heavily on elections.",
+   "response": "The Chamber says it represents businesses of all sizes and that its advocacy creates jobs; it does not disclose most donors.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/investigations/lobbyists-spent-record-42-billion-2023-federal-lawmakers-rcna135943"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/U.S._Chamber_of_Commerce"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/politics/3320366/federal-lobbying-hit-record-4-4-billion-in-2024/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bbalec",
+   "area": "trump1",
+   "level": "business",
+   "title": "Model bills: at least 10,000 copied bills, about 2,900 from ALEC templates",
+   "grade": "dt",
+   "date": "2010–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A 2019 USA Today, Arizona Republic and Center for Public Integrity investigation compared nearly one million state bills and found at least 10,000 bills introduced over eight years copied almost entirely from model legislation written by special interests; more than 2,100 became law. The American Legislative Exchange Council, funded by corporations and the Koch network, was the largest source, with nearly 2,900 bills from 2010 to 2018 and about a 21% enactment rate. ALEC models include 'stand your ground,' right-to-work and voter-ID bills.",
+   "response": "ALEC says model policies are drafted with legislators and voted on openly by members, and that copying good ideas is normal; some progressive groups also write model bills that the investigation counted.",
+   "sources": [
+    {
+     "name": "Center for Public Integrity",
+     "url": "https://publicintegrity.org/state-politics/copy-paste-legislate/you-elected-them-to-write-new-laws-theyre-letting-corporations-do-it-instead"
+    },
+    {
+     "name": "Center for Public Integrity (5 model bills)",
+     "url": "https://publicintegrity.org/politics/state-politics/copy-paste-legislate/stand-your-ground-right-to-work-and-bathroom-bills-5-model-bills-that-spark-controversy/"
+    },
+    {
+     "name": "ASU Morrison Institute",
+     "url": "https://morrisoninstitute.asu.edu/blog/az-among-top-states-passing-copycat-bills-written-national-partisan-industry-groups"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bbaigcp",
+   "area": "recent",
+   "level": "business",
+   "title": "AIG rescue pays banks 100 cents on the dollar: $62.1 billion to counterparties",
+   "grade": "g4",
+   "date": "2008–2010",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "In November 2008 the New York Fed, led by Timothy Geithner, created Maiden Lane III to buy CDOs on which AIG had sold credit-default swaps, effectively paying counterparties including Goldman Sachs, Société Générale, Deutsche Bank and Merrill Lynch about full face value. The Special Inspector General for TARP (Neil Barofsky) reported in November 2009 that the Fed made only limited efforts to obtain discounts and that the $62.1 billion in payments was a 'backdoor bailout' of the banks. The Fed did not initially disclose the counterparties' names.",
+   "response": "The Fed and Geithner said it lacked leverage to force haircuts and that imposing losses would have harmed AIG's credit; Goldman said it was hedged and would not have lost money. Maiden Lane III was later repaid with a profit.",
+   "sources": [
+    {
+     "name": "SIGTARP report (FRASER)",
+     "url": "https://fraser.stlouisfed.org/title/factors-affecting-efforts-limit-payments-aig-counterparties-5111/fulltext"
+    },
+    {
+     "name": "House Oversight staff report",
+     "url": "https://oversight.house.gov/wp-content/uploads/2012/01/20100125aigstaffreportwithcover.pdf"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/economy/business-july-dec09-aig_11-17"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bbholder",
+   "area": "recent",
+   "level": "executive",
+   "title": "Attorney General Holder testifies big banks' size makes them 'difficult to prosecute' (2013)",
+   "grade": "dt",
+   "date": "March 6 and May 15, 2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Asked by Sen. Chuck Grassley (R-IA) about the 2012 HSBC deferred prosecution, Holder told the Senate Judiciary Committee that some institutions are so large that criminal charges could hurt the economy, so 'it does become difficult for us to prosecute them,' and that size had 'an inhibiting influence.' No senior executive of a major bank was criminally charged over the 2008 crisis.",
+   "response": "On May 15, 2013 Holder told the House Judiciary Committee his remark was misunderstood and that 'banks are not too big to jail.' Sen. Elizabeth Warren said 'too big to fail' had become 'too big for trial.'",
+   "sources": [
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/holder-big-banks-clout-has-an-inhibiting-impact-on-prosecutions"
+    },
+    {
+     "name": "PBS Frontline (walk-back)",
+     "url": "https://www.pbs.org/wgbh/frontline/article/eric-holder-backtracks-remarks-on-too-big-to-jail"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/2013-03-06/too-big-to-fail-banks-limit-prosecutor-options-holder-testifies.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bbtbtjreport",
+   "area": "recent",
+   "level": "congress",
+   "title": "House Republican staff report: DOJ leaders overruled prosecutors on charging HSBC",
+   "grade": "g4",
+   "date": "July 11, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "The House Financial Services Committee Republican staff report 'Too Big to Jail' (July 2016) cited internal Treasury documents to say Justice Department leadership, including Holder, rejected the Asset Forfeiture and Money Laundering Section's recommendation to criminally charge HSBC over cartel money laundering, partly after Britain's Financial Services Authority and Chancellor George Osborne warned of financial instability. HSBC instead paid $1.9 billion under a 2012 deferred prosecution agreement. The report also said Holder's 'not too big to jail' testimony misled Congress.",
+   "response": "It was a majority staff report, not adopted by the full committee. The Justice Department defended the HSBC agreement as a record penalty with strict monitoring; Holder said decisions were based on evidence.",
+   "sources": [
+    {
+     "name": "House Financial Services Committee (report)",
+     "url": "https://financialservices.house.gov/UploadedFiles/07072016_oi_tbtj_sr.pdf"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2016/07/12/eric-holders-longtime-excuse-for-not-prosecuting-banks-just-crashed-and-burned/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bbbuybacks",
+   "area": "trump1",
+   "level": "business",
+   "title": "After 2017 tax cut, S&P 500 buybacks hit record $806 billion in 2018",
+   "grade": "dt",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "S&P Dow Jones Indices reported S&P 500 companies repurchased a record $806.4 billion of their own stock in 2018, up 55% from 2017 and 37% above the 2007 record; Apple alone spent $74.2 billion. The surge followed the Tax Cuts and Jobs Act's cut in the corporate rate from 35% to 21% and a low one-time tax on overseas profits; buybacks exceeded capital spending for only the second time.",
+   "response": "The administration said the tax cut would raise wages and investment, and business investment did rise in early 2018 before slowing. Critics including Sens. Schumer and Sanders proposed limits; the 2022 Inflation Reduction Act imposed a 1% buyback excise tax.",
+   "sources": [
+    {
+     "name": "S&P Dow Jones Indices",
+     "url": "https://www.spglobal.com/spdji/en/corporate-news/article/sp-500-q4-2018-buybacks-set-4th-consecutive-quarterly-record-at-223-billion-2018-sets-record-806-billion"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2019/03/26/stock-buybacks-increased-2018-apple"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bbecknight",
+   "area": "gilded",
+   "level": "courts",
+   "title": "United States v. E.C. Knight: Supreme Court lets the sugar trust stand (1895)",
+   "grade": "lw",
+   "date": "January 21, 1895",
+   "year": 1895,
+   "president": "Grover Cleveland",
+   "party": "Both",
+   "finding": "American Sugar Refining Company bought four Philadelphia refineries in 1892, giving it control of about 98% of U.S. sugar refining. In the first Sherman Act case to reach the Supreme Court, the Court ruled 8–1 (Chief Justice Fuller) that manufacturing was local, not interstate commerce, so the Act did not reach the purchase. The ruling crippled federal antitrust enforcement until Northern Securities (1904) and Swift (1905) revived it.",
+   "response": "Justice John Marshall Harlan dissented, arguing that the trust's control of a national market was plainly a restraint on interstate commerce.",
+   "sources": [
+    {
+     "name": "Supreme Court Historical Society",
+     "url": "https://civics.supremecourthistory.org/article/united-states-v-e-c-knight-company/"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/united-states-v-e-c-knight-co"
+    },
+    {
+     "name": "Wikisource (156 U.S. 1)",
+     "url": "https://en.wikisource.org/wiki/156_U.S._1"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bbbusinessplot",
+   "area": "newdeal",
+   "level": "business",
+   "title": "'Business Plot': Gen. Smedley Butler testifies he was recruited for a march on Washington (1934)",
+   "grade": "g5",
+   "date": "1934–1935",
+   "year": 1934,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "Retired Marine Gen. Smedley Butler testified to the House McCormack–Dickstein committee in November 1934 that bond salesman Gerald MacGuire, linked to wealthy American Liberty League figures, tried to recruit him to lead a veterans' organization to pressure or displace Roosevelt. The committee's February 1935 report said evidence showed 'certain persons had made an attempt to establish a fascist organization' and that Butler's statements were verified, but it did not call the businessmen named, and no one was prosecuted. Whether any plan to seize power existed beyond talk remains unproven.",
+   "response": "Those named, including J.P. Morgan partner Thomas Lamont and Gen. Douglas MacArthur, denied it; the New York Times called the story a 'gigantic hoax' and Time described a 'plot without plotters.'",
+   "sources": [
+    {
+     "name": "TIME archive",
+     "url": "https://time.com/archive/6863220/national-affairs-plot-without-plotters"
+    },
+    {
+     "name": "University of Chicago thesis",
+     "url": "https://knowledge.uchicago.edu/record/3259/files/Stone_MAPSS_Thesis_Final.pdf"
+    },
+    {
+     "name": "Internet Archive (committee hearings)",
+     "url": "https://archive.org/details/McCormackDicksteinCommittee"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "bbbellotti",
+   "area": "watergate",
+   "level": "courts",
+   "title": "First National Bank of Boston v. Bellotti: corporations may spend on ballot measures (1978)",
+   "grade": "lw",
+   "date": "April 26, 1978",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "Both",
+   "finding": "The Supreme Court struck down 5–4 a Massachusetts law barring banks and corporations from spending to influence ballot questions not materially affecting their business. Justice Lewis Powell, author of the 1971 Chamber of Commerce memo, wrote that speech does not lose First Amendment protection because a corporation is the speaker. Bellotti became a central precedent for Citizens United v. FEC (2010).",
+   "response": "Justice Byron White's dissent warned that corporate wealth could dominate the electoral process; Justice Rehnquist dissented that corporations have only the rights their charters require.",
+   "sources": [
+    {
+     "name": "Justia (435 U.S. 765)",
+     "url": "https://supreme.justia.com/cases/federal/us/435/765/"
+    },
+    {
+     "name": "FEC",
+     "url": "https://www.fec.gov/legal-resources/court-cases/first-national-bank-of-boston-v-bellotti"
+    },
+    {
+     "name": "Free Speech Center (MTSU)",
+     "url": "https://firstamendment.mtsu.edu/article/first-national-bank-of-boston-v-bellotti-1978"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bbkoch",
+   "area": "recent",
+   "level": "business",
+   "title": "Koch donor network budgets $889 million for the 2016 cycle",
+   "grade": "dt",
+   "date": "January 2015 – 2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "At its January 2015 Freedom Partners donor summit in Palm Springs, attended by about 450 donors, the network led by Charles and David Koch announced a $889 million budget for the 2016 cycle, more than double the $404 million the RNC spent in 2012. The network said it spent almost $400 million in 2015; its groups include Americans for Prosperity, and it backed ALEC and state policy groups. Later reports put the target at $750 million, and the network sat out the Trump presidential race.",
+   "response": "Koch officials said most money funds policy, research and grassroots organizing rather than candidates; critics called it a private political party with undisclosed donors.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/itsallpolitics/2015/01/27/381954047/koch-brothers-put-price-tag-on-2016-889-million"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/elections/reports-koch-network-eyes-spending-889-million-2016-n293986"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bbautobailout",
+   "area": "recent",
+   "level": "executive",
+   "title": "Bush and Obama rescue GM and Chrysler with about $80 billion; taxpayers lose about $9–10 billion",
+   "grade": "dt",
+   "date": "December 2008 – December 2014",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "After Congress refused an auto rescue bill, President Bush used TARP in December 2008 to lend to GM and Chrysler; the Obama administration's auto task force then put both through managed bankruptcies in 2009. Treasury invested about $80 billion through the Automotive Industry Financing Program, closed in December 2014, and reports a net cost of about $9.3 billion; press accounts of the final GM sale in 2013 put the GM loss near $10.5 billion.",
+   "response": "Treasury and the Center for Automotive Research argued the rescue avoided far larger losses in jobs and tax revenue; critics, including many Republicans, objected to using TARP for industrial companies and to bondholder treatment in the bankruptcies.",
+   "sources": [
+    {
+     "name": "U.S. Treasury",
+     "url": "https://home.treasury.gov/data/troubled-assets-relief-program/automotive-programs/overview"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/12/09/249815202/government-sells-last-shares-in-gm-loses-10-billion"
+    },
+    {
+     "name": "Congressional Oversight Panel (GovInfo)",
+     "url": "https://govinfo.gov/content/pkg/CPRT-112JPRT63381/pdf/CPRT-112JPRT63381.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bbpharmalobby",
+   "area": "biden",
+   "level": "business",
+   "title": "Drug industry: top-spending lobby, with PhRMA records in 2018 and 2025",
+   "grade": "dt",
+   "date": "2009–2025",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Lobbying disclosures compiled by OpenSecrets show the pharmaceutical and health-products industry as the largest-spending industry in most years, including more than $373.7 million in 2022 as Congress passed Medicare drug-price negotiation. Its trade group PhRMA reported a then-record $27.5 million in 2018 (passing its 2009 peak during the Affordable Care Act fight); a report citing OpenSecrets puts PhRMA at a record $38.2 million in 2025, second only to the Chamber of Commerce.",
+   "response": "PhRMA says it advocates for policies that support medical innovation and patient access, and has sued to block the Inflation Reduction Act's price negotiation.",
+   "sources": [
+    {
+     "name": "STAT News",
+     "url": "https://www.statnews.com/2019/01/22/phrma-spent-a-record-breaking-27-5-million-on-lobbying-in-2018-new-filings-show/"
+    },
+    {
+     "name": "Citeline",
+     "url": "https://insights.citeline.com/PS148131/Pharma-Spent-Record-Amount-on-Lobbying-in-2022/link-JDZRCNKOIBGDTGBXDETPYZMEIM"
+    },
+    {
+     "name": "Truthout (OpenSecrets data)",
+     "url": "https://truthout.org/articles/drug-companies-boosted-lobbying-by-23-percent-ahead-of-trumprx-launch/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cupanama1903",
+   "area": "gilded",
+   "level": "president",
+   "title": "Roosevelt backs Panama's 1903 secession and gets the Canal Zone on U.S. terms",
+   "grade": "g4",
+   "date": "1903",
+   "year": 1903,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "After Colombia's Senate rejected the Hay-Herrán canal treaty, a Panamanian junta financed in part by French canal promoter Philippe Bunau-Varilla declared independence on November 3, 1903, while U.S. warships kept Colombian troops from suppressing the revolt. Within weeks Secretary of State John Hay and Bunau-Varilla, who was not Panamanian, signed the Hay-Bunau-Varilla Treaty giving the U.S. a 10-mile zone in perpetuity for a $10 million payment and $250,000 a year. The State Department's own history records the sequence; how far Washington instigated the revolt is debated by historians.",
+   "response": "Roosevelt defended the action as lawful under an 1846 treaty and later said 'I took the Isthmus.' The U.S. paid Colombia $25 million under a 1921 treaty, and the 1977 Torrijos-Carter Treaties ended the 1903 treaty and returned the canal to Panama in 1999.",
+   "sources": [
+    {
+     "name": "U.S. State Dept. Office of the Historian",
+     "url": "https://history.state.gov/milestones/1899-1913/panama-canal"
+    },
+    {
+     "name": "Avalon Project (Yale): 1903 treaty text",
+     "url": "https://avalon.law.yale.edu/20th_century/pan001.asp"
+    },
+    {
+     "name": "Theodore Roosevelt Center",
+     "url": "https://www.theodorerooseveltcenter.org/encyclopedia/foreign-affairs/panama-canal-treaty/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "cuphilwar",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Philippine-American War atrocities, including the 'water cure,' aired in 1902 Senate hearings",
+   "grade": "g4",
+   "date": "1899–1902",
+   "year": 1902,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "The Senate Committee on the Philippines under Henry Cabot Lodge held hearings from January 31 to June 28, 1902, where soldiers such as Sgt. Charles Riley testified under oath to the 'water cure' torture of Filipino prisoners and other abuses during the counterinsurgency. Gen. Jacob Smith, who ordered Samar turned into a 'howling wilderness,' was court-martialed and forced to retire. The committee issued no findings of wrongdoing, and few soldiers were punished.",
+   "response": "Roosevelt and War Secretary Elihu Root called the abuses isolated and declared the war won in July 1902; pro-administration senators closed the hearings. Anti-imperialists called the probe a whitewash.",
+   "sources": [
+    {
+     "name": "TIME: torture report history in the Philippines",
+     "url": "https://time.com/3653711/torture-report-history-philippines"
+    },
+    {
+     "name": "Asia-Pacific Journal: The Water Cure",
+     "url": "https://apjjf.org/?p=25366"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "cubanana",
+   "area": "gilded",
+   "level": "executive",
+   "title": "Banana Wars: U.S. Marines occupy Haiti, Nicaragua and the Dominican Republic; Gen. Smedley Butler later calls it a racket",
+   "grade": "dt",
+   "date": "1912–1934",
+   "year": 1915,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "U.S. Marines occupied Nicaragua (1912–1933, with a break), Haiti (1915–1934) and the Dominican Republic (1916–1924), took over customs houses and fought local insurgents such as Haiti's Cacos and Nicaragua's Sandino. Marine Maj. Gen. Smedley Butler, twice awarded the Medal of Honor, wrote in 'War Is a Racket' (1935) and speeches that he had served as 'a gangster for capitalism,' helping banks and fruit and sugar companies. The occupations spanned Taft, Wilson, Harding, Coolidge and Hoover.",
+   "response": "Administrations justified the landings as protecting American lives, restoring order and collecting debts; Franklin Roosevelt's 'Good Neighbor' policy ended the occupations by 1934.",
+   "sources": [
+    {
+     "name": "FAS: Smedley Butler on Interventionism",
+     "url": "https://man.fas.org/smedley.htm"
+    },
+    {
+     "name": "EBSCO Research Starters: Smedley Butler",
+     "url": "https://ebsco.com/research-starters/history/smedley-butler"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "cuiran53cia",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA's own history, released 2013 and 2017, confirms it planned and executed the 1953 Iran coup",
+   "grade": "g4",
+   "date": "1953 (confirmed 2013–2017)",
+   "year": 1953,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "An internal CIA history declassified through the National Security Archive in August 2013 states that the coup against Prime Minister Mohammad Mossadegh 'was carried out under CIA direction as an act of U.S. foreign policy,' with British intelligence participation. A 2017 State Department FRUS volume released further operational records (TPAJAX). The declassified records confirm the U.S. role; Iranian domestic actors, including clerics and army officers, also played major parts.",
+   "response": "President Obama said in Cairo in 2009 that the U.S. 'played a role in the overthrow of a democratically elected Iranian government.' The CIA said some records from 1953 had been destroyed in the 1960s.",
+   "sources": [
+    {
+     "name": "National Security Archive: CIA Confirms Role in 1953 Iran Coup",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2013/09/01/217976304/declassified-documents-reveal-cia-role-in-1953-iranian-coup"
+    },
+    {
+     "name": "Foreign Policy (2017 release)",
+     "url": "https://foreignpolicy.com/2017/06/20/64-years-later-cia-finally-releases-details-of-iranian-coup-ir"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "cuguatapology",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton says U.S. support for Guatemala's repressive forces was 'wrong' after UN truth commission",
+   "grade": "ac",
+   "date": "1999",
+   "year": 1999,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The UN-backed Historical Clarification Commission reported in February 1999 that the Guatemalan state committed most of the abuses of the 36-year civil war that followed the 1954 CIA-backed coup, including acts of genocide, and that U.S. training and support had aided the counterinsurgency. The U.S. declassified thousands of documents at the commission's request. On March 10, 1999, Clinton said in Guatemala City that 'support for military forces or intelligence units which engaged in violent and widespread repression ... was wrong.'",
+   "response": "Human-rights groups welcomed the statement; Human Rights Watch said the United States 'owes Guatemala more,' including fuller declassification.",
+   "sources": [
+    {
+     "name": "Human Rights Watch (1999)",
+     "url": "https://www.hrw.org/legacy/press/1999/may/guat520.htm"
+    },
+    {
+     "name": "Clinton White House archive: remarks",
+     "url": "https://clintonwhitehouse6.archives.gov/1999/03/1999-03-10-remarks-by-the-president-in-roundtable-in-guatemala.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "culumumba",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Church Committee: CIA plotted to poison Congo's Patrice Lumumba",
+   "grade": "g2",
+   "date": "1960–1961",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "The Senate Church Committee's 1975 report on alleged assassination plots found that the CIA, after Director Allen Dulles cabled that Lumumba's removal was an 'urgent and prime objective,' sent scientist Sidney Gottlieb to the Congo with poisons to kill him in 1960. The poison was never used. Lumumba was killed in January 1961 by Congolese rivals and Katangan forces with Belgian involvement; the committee found no evidence the CIA carried out the killing, and found it could not establish clearly whether Eisenhower personally ordered the plot.",
+   "response": "Former officials testified that the plot was authorized at a high level; the Ford White House objected to publication of the report. Belgium apologized in 2002 for its 'moral responsibility.'",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465 (Alleged Assassination Plots)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report findings",
+     "url": "https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "cutrujillo",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Church Committee: U.S. officials armed dissidents who killed Dominican dictator Trujillo",
+   "grade": "g2",
+   "date": "1960–1961",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "The Church Committee found that U.S. officials encouraged Dominican dissidents plotting to overthrow Rafael Trujillo and that the CIA passed them three pistols and three carbines; Trujillo was shot dead on May 30, 1961. The committee found no direct U.S. role in the killing itself, and that the Kennedy White House had cooled on the plot shortly before it occurred.",
+   "response": "Officials testified the weapons were meant for self-defense and that Washington had sought to call off the assassination at the last moment.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report contents",
+     "url": "https://aarclibrary.org/publib/church/reports/ir/contents.htm"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cudiem",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Kennedy administration encouraged the 1963 generals' coup against South Vietnam's Diem",
+   "grade": "g4",
+   "date": "August–November 1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "State Department cable 243 of August 24, 1963 told Ambassador Henry Cabot Lodge that the U.S. would not oppose a coup if Ngo Dinh Diem did not remove his brother Nhu, and CIA officer Lucien Conein kept contact with the plotting generals and passed them cash on the day of the November 1, 1963 coup. Diem and Nhu were killed the next day. The Church Committee and the Pentagon Papers documented U.S. encouragement but found no evidence that Americans planned or wanted the killings.",
+   "response": "Kennedy was recorded days later regretting the cable; officials said the U.S. had sought guarantees of Diem's safety.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee: S. Rept. 94-465",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94465.pdf"
+    },
+    {
+     "name": "AARC: Church interim report findings",
+     "url": "https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cubrazil64",
+   "area": "watergate",
+   "level": "president",
+   "title": "Johnson administration readies 'Operation Brother Sam' naval support for Brazil's 1964 coup",
+   "grade": "g4",
+   "date": "1961–1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Declassified records, including a taped call in which Johnson tells aides 'we ought to take every step that we can' against President João Goulart, show the U.S. positioned a Navy carrier task force, tankers and arms shipments (code-named Brother Sam) to back the Brazilian military if fighting broke out. Goulart fell on April 1, 1964 without a fight, so the force was recalled, and a 21-year military dictatorship followed. CIA funding of anti-Goulart politicians from 1962 is also documented; much CIA destabilization material remains classified.",
+   "response": "U.S. officials at the time denied involvement; Washington recognized the new government within hours. Ambassador Lincoln Gordon long minimized the U.S. role.",
+   "sources": [
+    {
+     "name": "National Security Archive: Brazil Marks 40th Anniversary of Military Coup",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB118/index.htm"
+    },
+    {
+     "name": "FRUS 1964–68 vol. XXXI, Brazil",
+     "url": "https://history.state.gov/historicaldocuments/frus1964-68v31/ch5"
+    },
+    {
+     "name": "CIA Reading Room: 'U.S. forces stood ready to aid '64 Brazil coup'",
+     "url": "https://www.cia.gov/readingroom/document/cia-rdp91-00901r000700060125-0"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cuindonesia",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Declassified Jakarta embassy files show U.S. tracked and backed Indonesia's 1965–66 mass killings",
+   "grade": "dt",
+   "date": "1965–1966 (released 2017)",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Nearly 30,000 pages of U.S. Embassy Jakarta records released by the National Declassification Center in October 2017 show American diplomats tracked the Indonesian army's killing of suspected communists in detail, knew confessions were fabricated, and supported the army's campaign against the PKI and leftist unions. Estimates of the dead range from about 500,000 to 1 million. Earlier releases showed the embassy gave the army lists of PKI officials; CIA files on the period remain classified.",
+   "response": "The State Department said it supported the release. Indonesia's government has never officially accounted for the killings.",
+   "sources": [
+    {
+     "name": "National Security Archive (2017)",
+     "url": "https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/10/18/558509184/declassified-files-lay-bare-u-s-knowledge-of-mass-murders-in-indonesia"
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2017/10/18/indonesia-us-documents-released-1965-66-massacres"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cutonkinnsa",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NSA's declassified history: the August 4, 1964 Gulf of Tonkin attack did not happen",
+   "grade": "g6",
+   "date": "1964 (released 2005)",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "An internal study by NSA historian Robert Hanyok, released in November 2005 after a FOIA request, concluded that the second reported North Vietnamese attack on U.S. destroyers on August 4, 1964, which Johnson cited to win the Gulf of Tonkin Resolution, did not occur, and that signals intelligence was presented in a way that made it appear to support an attack. Hanyok found no proof of a deliberate high-level cover-up. The August 2 attack did occur.",
+   "response": "NSA attached a disclaimer that the views are the author's, and a companion NSA article disputes that the intercepts were mishandled, calling them 'at best, inconclusive.'",
+   "sources": [
+    {
+     "name": "National Security Archive (2005)",
+     "url": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm"
+    },
+    {
+     "name": "NSA: Gulf of Tonkin declassified documents",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/gulf-of-tonkin/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cuschneider",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon orders CIA 'Track II' coup plot in Chile; army chief Schneider killed",
+   "grade": "g4",
+   "date": "1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After Salvador Allende won Chile's 1970 election, Nixon ordered CIA Director Richard Helms to prevent his inauguration (Helms's notes: 'make the economy scream'). Under 'Track II' the CIA contacted coup plotters and supplied weapons and money to one group; another group it had earlier backed killed Army commander Gen. René Schneider in a botched kidnapping in October 1970. The Church Committee and the CIA's 2000 report to Congress under the Hinchey Amendment confirmed the operation and that the CIA later paid $35,000 to members of the group involved.",
+   "response": "Kissinger said Track II was turned off before the Schneider attack; the CIA's 2000 report said it did not intend Schneider's death. Schneider's family's U.S. lawsuit against Kissinger was dismissed under the political-question doctrine.",
+   "sources": [
+    {
+     "name": "CIA 2000 report 'CIA Activities in Chile' (FAS)",
+     "url": "https://irp.fas.org/cia/product/chile/"
+    },
+    {
+     "name": "National Security Archive: CIA Acknowledges",
+     "url": "https://nsarchive2.gwu.edu/news/20000919/index.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cia-reveals-covert-acts-in-chile"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cuchile73",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Hinchey report: CIA funded Allende's opponents, backed the junta and paid DINA chief Contreras",
+   "grade": "g4",
+   "date": "1970–1990 (reported 2000)",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The CIA's September 2000 report to Congress, required by Rep. Maurice Hinchey's amendment, confirmed the agency spent millions funding opposition parties and media against Allende from 1970 to 1973, was aware of coup plotting, and after the September 11, 1973 coup supported the Pinochet junta despite knowing of its abuses. It acknowledged that DINA chief Manuel Contreras was a CIA contact and received a one-time payment in 1975. The report said the CIA found no evidence it instigated or directly took part in the 1973 coup.",
+   "response": "The CIA called the report a good-faith effort, not a definitive history; the National Security Archive called it a step that 'did not end the cover-up.'",
+   "sources": [
+    {
+     "name": "CIA 2000 report 'CIA Activities in Chile' (FAS)",
+     "url": "https://irp.fas.org/cia/product/chile/"
+    },
+    {
+     "name": "TNI: Hinchey Report on CIA Activities in Chile",
+     "url": "https://www.tni.org/en/article/hinchey-report-on-cia-activities-in-chile"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cucondor",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Declassified cables: U.S. knew of Operation Condor's cross-border murder plans and rescinded a warning",
+   "grade": "g4",
+   "date": "1975–1980",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "Operation Condor was a 1975 pact among the military regimes of Chile, Argentina, Uruguay, Paraguay, Bolivia and Brazil to hunt and kill exiled opponents. Declassified State Department and CIA records show the U.S. learned of Condor's 'murder operations' by mid-1976, that Kissinger was briefed on August 5, 1976, and that an instructed démarche warning the regimes was called off on September 20, 1976, the day before the Letelier bombing in Washington. Argentine courts convicted former officers for Condor crimes in 2016.",
+   "response": "Kissinger denied any responsibility and said the U.S. opposed assassinations; his defenders note the cable was not the only warning channel.",
+   "sources": [
+    {
+     "name": "National Security Archive: Operation Condor at 50",
+     "url": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2025-11-26/operation-condor-network-transnational-repression-50-years"
+    },
+    {
+     "name": "National Security Archive: Condor and the Letelier case (2004)",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB125/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "culetelier",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Chilean secret police assassinate Orlando Letelier and Ronni Moffitt with a car bomb in Washington",
+   "grade": "g1",
+   "date": "September 21, 1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Republican",
+   "finding": "A bomb planted by DINA agent Michael Townley and anti-Castro Cuban exiles killed former Chilean ambassador Orlando Letelier and his American colleague Ronni Karpen Moffitt on Sheridan Circle, the most serious act of foreign state terrorism in the capital until then. Townley pleaded guilty in the U.S. and testified that his orders came from DINA; DINA chief Manuel Contreras was convicted in Chile in 1993. Records released by the U.S. in 2015 included intelligence that Pinochet personally ordered the killing; Pinochet died in 2006 without being tried for it.",
+   "response": "Pinochet's government denied involvement and refused to extradite Contreras; Secretary of State Kerry gave Chile 282 newly declassified Letelier documents in 2015.",
+   "sources": [
+    {
+     "name": "National Security Archive: Letelier-Moffitt Assassination Papers",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB532-The-Letelier-Moffitt-Assassination-Papers/"
+    },
+    {
+     "name": "National Security Archive: Pinochet Regime Declassified",
+     "url": "https://nsarchive.gwu.edu/briefing-book/chile/2024-06-18/pinochet-regime-declassified"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cucambodia",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Secret B-52 bombing of Cambodia hidden with falsified records",
+   "grade": "g4",
+   "date": "1969–1970 (exposed 1973)",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Operation Menu sent B-52s against targets in neutral Cambodia from March 1969 to May 1970 while official reports listed targets in South Vietnam and the true strike records were destroyed. Retired Maj. Hal Knight told the Senate Armed Services Committee in July 1973 that he helped falsify the records. A proposed impeachment article on the secret bombing was rejected by the House Judiciary Committee 26–12 in 1974.",
+   "response": "Nixon said the bombing was kept secret to protect Cambodia's Prince Sihanouk; Defense Secretary Laird and Kissinger denied knowing records were falsified, though a 1969 memo released by the committee suggested otherwise.",
+   "sources": [
+    {
+     "name": "Air & Space Forces Magazine: The Shadow War in Cambodia",
+     "url": "https://www.airandspaceforces.com/article/the-shadow-war-in-cambodia/"
+    },
+    {
+     "name": "Encyclopedia.com: Cambodia, Bombing of",
+     "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/cambodia-bombing"
+    },
+    {
+     "name": "American Heritage: 'Not Frivolous, Mr. Chairman'",
+     "url": "https://www.americanheritage.com/not-frivolous-mr-chairman"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "cunicicj",
+   "area": "modern",
+   "level": "executive",
+   "title": "World Court rules U.S. broke international law by backing the Contras and mining Nicaragua's harbors",
+   "grade": "g2",
+   "date": "1984–1986",
+   "year": 1986,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "On June 27, 1986, the International Court of Justice ruled in Nicaragua v. United States that the U.S. violated international law by training, arming and financing the Contras and by the CIA's 1984 mining of Nicaraguan harbors, and ordered reparations. The court rejected the U.S. collective self-defense argument. The mining, run directly by the CIA, had drawn bipartisan anger in Congress, which tightened the Boland Amendment cutoff of Contra aid.",
+   "response": "The U.S. walked out of the case in January 1985, saying the court lacked jurisdiction, ended its acceptance of the court's compulsory jurisdiction, and vetoed a Security Council resolution calling for compliance. No reparations were paid; Nicaragua's later government dropped the claim in 1991–92.",
+   "sources": [
+    {
+     "name": "International Court of Justice: case page",
+     "url": "https://www.icj-cij.org/en/case/70"
+    },
+    {
+     "name": "ICJ judgment of 27 June 1986 (PDF)",
+     "url": "https://api.icj-cij.org/sites/default/files/case-related/70/9973.pdf"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cuinfektion",
+   "area": "modern",
+   "level": "executive",
+   "title": "KGB 'Operation Denver' plants the claim that the U.S. Army created AIDS",
+   "grade": "dt",
+   "date": "1983–1987",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Soviet and East German intelligence ran an 'active measures' campaign, seeded in a 1983 Indian newspaper and amplified worldwide, claiming the Pentagon engineered HIV at Fort Detrick. A September 1985 KGB cable to Bulgarian state security, found in Bulgarian archives, confirms the KGB launched and directed it. The theory still circulates in the United States, and later Russian state media reused the method.",
+   "response": "The State Department rebutted the claims in reports to Congress, and Soviet officials dropped the campaign in 1987 under U.S. pressure; in 1992 Russian foreign intelligence chief Yevgeny Primakov acknowledged the KGB's role.",
+   "sources": [
+    {
+     "name": "CIA Studies in Intelligence: Operation INFEKTION (Boghardt)",
+     "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    },
+    {
+     "name": "Wilson Center: Operation 'Denver'",
+     "url": "https://www.wilsoncenter.org/blog-post/operation-denver-kgb-and-stasi-disinformation-regarding-aids"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cunoriega",
+   "area": "modern",
+   "level": "executive",
+   "title": "Noriega, a paid CIA asset for years, ousted by U.S. invasion and convicted of drug trafficking",
+   "grade": "g1",
+   "date": "1967–1992",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Panamanian military chief Manuel Noriega worked with U.S. intelligence for decades, and at his Miami trial the government acknowledged paying him about $322,000 in cash and gifts. He was indicted in Florida in 1988 for drug trafficking while still a former ally, captured after the December 1989 U.S. invasion, and convicted on April 9, 1992 of eight drug, racketeering and money-laundering counts; his 40-year sentence was later reduced. The judge barred most details of his CIA work as irrelevant to the charges.",
+   "response": "Noriega's defense said he had been a valued U.S. ally; U.S. officials said the relationship ended once his drug ties were clear. He died in Panama in 2017.",
+   "sources": [
+    {
+     "name": "NPR obituary (2017)",
+     "url": "https://npr.org/sections/thetwo-way/2017/05/30/530666952/former-panamanian-dictator-manuel-noriega-dies-at-83"
+    },
+    {
+     "name": "HISTORY: U.S. invasion of Panama and Noriega",
+     "url": "https://www.history.com/articles/us-invasion-of-panama-noriega"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cujustcause",
+   "area": "modern",
+   "level": "president",
+   "title": "Operation Just Cause: Bush orders invasion of Panama; UN General Assembly condemns it",
+   "grade": "g2",
+   "date": "December 20, 1989 – January 1990",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "About 27,000 U.S. troops invaded Panama to capture Noriega and install the elected government of Guillermo Endara. Panamanian civilian deaths are disputed, with estimates from about 200 to several thousand; 23 U.S. service members died. The UN General Assembly voted 75–20 on December 29, 1989 to deplore the invasion as a 'flagrant violation of international law'; a Security Council resolution was vetoed by the U.S., Britain and France.",
+   "response": "Bush cited protecting Americans, defending democracy, fighting drug trafficking and the canal treaties; Noriega surrendered January 3, 1990.",
+   "sources": [
+    {
+     "name": "HISTORY: The U.S. invades Panama",
+     "url": "https://www.history.com/this-day-in-history/the-u-s-invades-panama"
+    },
+    {
+     "name": "EBSCO Research Starters: Panama occupation",
+     "url": "https://ebsco.com/research-starters/history/panama-occupation"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "cuillegals",
+   "area": "recent",
+   "level": "executive",
+   "title": "Ten Russian 'illegals' living under cover in U.S. suburbs plead guilty and are swapped",
+   "grade": "g1",
+   "date": "2000s–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After a decade-long FBI investigation (Operation Ghost Stories), ten deep-cover agents of Russia's SVR, including Anna Chapman, were arrested in June 2010 for trying to cultivate policy contacts in the U.S. All ten pleaded guilty on July 8, 2010 to conspiring to act as unregistered agents of a foreign government and were deported the same day in exchange for four people imprisoned in Russia.",
+   "response": "Russia at first denied the charges, then acknowledged the agents were its citizens and welcomed them home.",
+   "sources": [
+    {
+     "name": "Justice Department (2010)",
+     "url": "https://www.justice.gov/opa/pr/2010/July/10-ag-787.html"
+    },
+    {
+     "name": "FBI: Operation Ghost Stories",
+     "url": "https://www.fbi.gov/history/artifacts/laptop-from-operation-ghost-stories"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2010/07/08/128378783/guilty-pleas-push-russia-u-s-spy-swap-forward"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cusauditwitter",
+   "area": "recent",
+   "level": "executive",
+   "title": "Ex-Twitter employee convicted of spying on Saudi critics' accounts for the Saudi royal court",
+   "grade": "g1",
+   "date": "2014–2022",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Twitter media-partnerships manager Ahmad Abouammo accessed private data on accounts critical of the Saudi government, including identifying information, and passed it to an aide of Crown Prince Mohammed bin Salman in exchange for a luxury watch and cash, including at least $100,000 wired to a relative's account; the court ordered forfeiture of $242,000. A jury convicted him in August 2022 of acting as an unregistered agent of Saudi Arabia, money laundering, fraud and falsifying records; he was sentenced in December 2022 to 42 months. A second Twitter employee, Ali Alzabarah, fled to Saudi Arabia before charges.",
+   "response": "Abouammo's defense argued the payments were consulting fees and that prosecutors failed to prove a conspiracy. Saudi Arabia did not respond to the charges.",
+   "sources": [
+    {
+     "name": "Justice Department: sentencing",
+     "url": "https://www.justice.gov/opa/pr/former-twitter-employee-sentenced-42-months-federal-prison-acting-foreign-agent"
+    },
+    {
+     "name": "Justice Department: guilty verdict",
+     "url": "https://www.justice.gov/archives/opa/pr/former-twitter-employee-found-guilty-acting-agent-foreign-government-and-unlawfully-sharing"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2022/12/16/ex-twitter-employee-sentenced-to-over-3-years-in-prison-for-spying-for-saudi-arabia.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "cuchinapolice",
+   "area": "biden",
+   "level": "executive",
+   "title": "Two men charged with running an undeclared Chinese police station in Manhattan",
+   "grade": "g5",
+   "date": "2022–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In April 2023 federal prosecutors in Brooklyn charged Lu Jianwang and Chen Jinping with conspiring to act as agents of China's Ministry of Public Security and obstruction of justice for operating a covert police outpost in Manhattan's Chinatown, which they allegedly used to help locate a pro-democracy dissident and then deleted messages once the FBI investigated. The same day prosecutors charged 34 Ministry of Public Security officers with running a 'troll farm' to harass dissidents online. The outpost closed in fall 2022.",
+   "response": "China's embassy called the charges fabricated and said the sites were volunteer service centers helping citizens renew driver's licenses.",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/two-arrested-operating-illegal-overseas-police-station-chinese-government"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2023/04/17/1170571626/fbi-arrests-2-on-charges-tied-to-chinese-outpost-in-new-york-city"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cupannun",
+   "area": "biden",
+   "level": "executive",
+   "title": "Indian government officer charged with directing a plot to murder Sikh activist Pannun in New York",
+   "grade": "g5",
+   "date": "2023–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In November 2023 prosecutors charged Indian national Nikhil Gupta with murder-for-hire for allegedly hiring a hitman, who was actually a DEA informant, for $100,000 to kill a U.S. citizen identified by news reports as Sikh separatist Gurpatwant Singh Pannun. Gupta was arrested in the Czech Republic and extradited in 2024. In October 2024 the Justice Department charged Vikash Yadav, described as a senior field officer of India's intelligence service, with directing the plot; he remains at large.",
+   "response": "India denied any government policy of targeted killings, set up a high-level inquiry, and said Yadav was no longer a government employee. Gupta pleaded not guilty after extradition.",
+   "sources": [
+    {
+     "name": "Justice Department: charges against Indian government employee",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-charges-against-indian-government-employee-connection-foiled"
+    },
+    {
+     "name": "Justice Department: charges against Gupta",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-charges-connection-foiled-plot-assassinate-us-citizen-new-york"
+    },
+    {
+     "name": "NPR (2024)",
+     "url": "https://www.npr.org/2024/10/17/g-s1-28835/justice-department-charges-sikh-separatist-assassination-plot"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "cuiranplot",
+   "area": "biden",
+   "level": "executive",
+   "title": "Justice Department charges IRGC-tasked plot to kill Trump and journalist Masih Alinejad",
+   "grade": "g5",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A complaint unsealed November 8, 2024 in Manhattan charged Farhad Shakeri, an Afghan national living in Iran, with being tasked by Iran's Revolutionary Guard to surveil and kill President-elect Trump in revenge for the 2020 killing of Qassem Soleimani, and charged two New York men, Carlisle Rivera and Jonathan Loadholt, with plotting with him to kill Iranian-American journalist Masih Alinejad. Shakeri remains in Iran. Earlier Iranian plots against Alinejad produced separate kidnapping (2021) and murder-for-hire (2023) charges.",
+   "response": "Iran's foreign ministry called the allegations 'totally unfounded.' Rivera and Loadholt pleaded not guilty.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/11/08/nx-s1-5184549/iran-donald-trump-murder-for-hire-plot-justice-department"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/justice-department-brings-charges-thwarted-iranian-plot-assassinate-tr-rcna179342"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "efbinders",
+   "area": "claims",
+   "level": "executive",
+   "title": "AG Bondi's 'Epstein Files: Phase 1' binders for influencers and 'client list on my desk' claim",
+   "grade": "g6",
+   "date": "2025-02-21 interview; 2025-02-27 binders",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In a February 2025 Fox News interview, Attorney General Pam Bondi said an Epstein 'client list' was 'sitting on my desk right now.' On Feb. 27 she gave about 15 pro-Trump influencers at the White House binders labeled 'The Epstein Files: Phase 1,' about 200 pages that were mostly already public: flight logs, a partly redacted contact book and a fully redacted list. DOJ's own July 2025 memo then said there was no incriminating 'client list,' contradicting her earlier statement. Neither Donald Trump nor Bill Clinton has been charged with any Epstein-related crime; appearing in files, logs or photos is not evidence of a crime.",
+   "response": "Bondi later said she meant the Epstein case file in general, not a client list. Some recipients and MAGA commentators criticized the binders as containing nothing new.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/binders-client-list-burn-book-bondis-blunders-epstein/story?id=131662234"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/08/22/nx-s1-5508871/trump-bondi-epstein-files-release-history"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/right-wing-influencers-get-binders-labeled-the-epstein-files-but-downplay-revelations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efflagtrump",
+   "area": "claims",
+   "level": "executive",
+   "title": "Whistleblower allegation, relayed by Sen. Durbin, that FBI staff were told to flag Trump mentions in Epstein files",
+   "grade": "g5",
+   "date": "2025-03 review; 2025-07-18 letters",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Senate Judiciary ranking member Dick Durbin (D-Ill.) wrote to Attorney General Bondi, FBI Director Kash Patel and Deputy Director Dan Bongino that a protected whistleblower disclosure said roughly 1,000 FBI personnel were put on 24-hour shifts in March 2025 to review about 100,000 Epstein-related documents and were told to 'flag' any mention of President Trump. No inspector general or court finding has confirmed the allegation or explained the purpose of any flagging; claims of a spreadsheet of every Trump mention remain unverified. Reporting found a letter from Durbin alone, not a joint letter with Sen. Grassley. Donald Trump has not been charged with any Epstein-related crime, and appearing in Epstein records is not evidence of a crime.",
+   "response": "The FBI said it had 'no comment.' White House press secretary Karoline Leavitt said, 'You would have to ask the FBI.'",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2025/07/18/trump-epstein-fbi-durbin.html"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/7303673/donald-trump-epstein-files-fbi-durbin/"
+    },
+    {
+     "name": "Snopes",
+     "url": "https://www.snopes.com/news/2025/07/22/fbi-trump-epstein-files/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efgrandjury",
+   "area": "claims",
+   "level": "courts",
+   "title": "Three federal judges deny DOJ bids to unseal Epstein and Maxwell grand-jury records",
+   "grade": "g2",
+   "date": "2025-07-23 (Florida); 2025-08 (S.D.N.Y. Maxwell); 2025-08-20 (S.D.N.Y. Epstein)",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After the July 2025 memo backlash, DOJ asked courts to unseal grand-jury materials. In Florida, Judge Robin Rosenberg said grand-jury secrecy rules barred releasing the 2005 and 2007 records. In New York, Judge Paul Engelmayer refused in the Maxwell case and called the request's premise 'demonstrably false,' and Judge Richard Berman refused in the Epstein case. Berman noted the roughly 70 pages contained testimony from a single agent and no victims, and called the request a 'diversion' from the 100,000 pages of files DOJ already held and could release itself.",
+   "response": "DOJ said it sought release in the interest of transparency, subject to protecting victims. Critics said the motions targeted a tiny, low-value record set.",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2025/07/23/epstein-transcripts-florida-judge-justice-department/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2025/08/20/trump-epstein-grand-jury-judge-diversion.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-grand-jury-judge/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efmaxtranscript",
+   "area": "claims",
+   "level": "executive",
+   "title": "DOJ releases transcript and audio of Deputy AG Blanche's interview with Ghislaine Maxwell",
+   "grade": "nf",
+   "date": "2025-07-24 to 25 interview; 2025-08-22 release",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DOJ published what it called the complete transcript and audio of Todd Blanche's two-day interview with Maxwell, who was serving a 20-year sentence and received limited immunity. She said 'there is no list,' described Trump as a 'gentleman in all respects,' and said she never saw Trump or Bill Clinton do anything inappropriate. Days after the interview she was moved to a minimum-security camp in Texas without an official explanation. Her statements were not tested under cross-examination. Neither Donald Trump nor Bill Clinton has been charged with any Epstein-related crime; appearing in files, logs or photos is not evidence of a crime.",
+   "response": "Blanche said the release was 'in the interest of transparency.' Maxwell's lawyer said she told the truth. Virginia Giuffre's family said she was 'never challenged about her court-proven lies.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/08/22/nx-s1-5494553/epstein-maxwell-doj-interview-transcripts"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/ghislaine-maxwell-interview-jeffrey-epstein-doj-transcript"
+    },
+    {
+     "name": "ABC7 News",
+     "url": "https://abc7news.com/post/ghislaine-maxwell-transcripts-doj-releases-jeffrey-epsteins-former-girlfriend-maxwells-interview/17616101/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efoversight",
+   "area": "claims",
+   "level": "congress",
+   "title": "House Oversight subpoenas DOJ and Epstein estate; releases 33,295 DOJ pages and estate records",
+   "grade": "dt",
+   "date": "2025-08-05 DOJ subpoena; 2025-08-25 estate subpoena; 2025-09-02 and 09-08 releases",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "Chairman James Comer (R-Ky.) subpoenaed the Justice Department for Epstein records on Aug. 5, 2025 and the Epstein estate on Aug. 25. The committee released 33,295 pages provided by DOJ on Sept. 2 and the estate's first production, including the 2003 birthday book, on Sept. 8, followed by about 20,000 more estate pages on Nov. 12. Victim information was redacted. Appearing in these records is not evidence of a crime.",
+   "response": "Ranking member Robert Garcia (D-Calif.) said most of the DOJ pages were already public. Comer's office accused Democrats of 'cherry-picking' documents.",
+   "sources": [
+    {
+     "name": "House Oversight Committee",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-epstein-records-provided-by-the-department-of-justice"
+    },
+    {
+     "name": "House Oversight Committee",
+     "url": "https://oversight.house.gov/release/oversight-committee-releases-records-provided-by-the-epstein-estate/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/09/02/house-oversight-redacted-epstein-files"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efdememails",
+   "area": "claims",
+   "level": "congress",
+   "title": "House Oversight Democrats release Epstein emails mentioning Trump; White House calls it a smear",
+   "grade": "nf",
+   "date": "2025-11-12",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Oversight Democrats released three estate emails, including a 2019 Epstein message to author Michael Wolff saying Trump 'knew about the girls as he asked ghislaine to stop,' and a 2011 email to Maxwell saying Trump had 'spent hours' at his house with a victim whose name was redacted. What Epstein meant is unclear. The 2019 line appears to refer to Trump's account that he banned Epstein from Mar-a-Lago. Committee Republicans released about 20,000 more estate pages the same day. Donald Trump has not been charged with any Epstein-related crime, and appearing in Epstein records is not evidence of a crime.",
+   "response": "Karoline Leavitt said Democrats 'selectively leaked emails to the liberal media to create a fake narrative to smear President Trump' and that he had expelled Epstein from his club 'for being a creep.' Trump called the matter a 'hoax.' Republicans accused Democrats of cherry-picking.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/jeffrey-epstein-wrote-trump-knew-girls-referenced-mar-lago-newly-relea-rcna243422"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/11/12/epstein-emails-trump-house-oversight-ghislaine"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-donald-trump-emails-house-oversight"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efdischarge",
+   "area": "claims",
+   "level": "congress",
+   "title": "Massie–Khanna discharge petition reaches 218 signatures after delayed swearing-in of Rep. Grijalva",
+   "grade": "dt",
+   "date": "2025-09 filed; 2025-11-12 218th signature",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "Reps. Thomas Massie (R-Ky.) and Ro Khanna (D-Calif.) used a discharge petition to force a floor vote on releasing DOJ's Epstein files over the objections of House leadership. All Democrats signed, joined by Republicans Massie, Marjorie Taylor Greene, Nancy Mace and Lauren Boebert. The 218th signature came from Rep. Adelita Grijalva (D-Ariz.) moments after she was sworn in on Nov. 12, 2025, about 50 days after winning a special election, a record delay that petition supporters said was meant to stall it. Leadership then brought the bill up, and it passed 427–1.",
+   "response": "Speaker Mike Johnson said the swearing-in delay was due to the government shutdown and that the House was not in regular session.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/rep-grijalva-signs-petition-on-epstein-files-giving-it-the-218th-signature-needed-to-force-house-vote"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-discharge-petition-final-signature-files-adelita-grijalva"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efdeadline",
+   "area": "claims",
+   "level": "executive",
+   "title": "DOJ misses Epstein Files Transparency Act's Dec. 19 deadline; partial, heavily redacted releases",
+   "grade": "g4",
+   "date": "2025-12-19 to 2026-01",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The Act required DOJ to release its unclassified Epstein records by Dec. 19, 2025 and to explain its redactions. DOJ instead released documents in tranches; CBS News found at least 550 fully redacted pages in the first release, and a month after the deadline only a fraction of the records were public. Reps. Massie and Khanna threatened inherent contempt against Attorney General Bondi and asked a federal court in New York to appoint an outside monitor, which it declined to do. Senators asked the DOJ Inspector General to audit the chain of custody of the files.",
+   "response": "DOJ said its redactions were required by law to protect victims and that review of millions of pages took time; it argued the lawmakers lacked standing to seek a monitor.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/12/21/nx-s1-5651323/epstein-files-bondi-justice-department-congress-contempt"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/one-month-epstein-files-deadline-rcna254416"
+    },
+    {
+     "name": "Sen. Blumenthal (letter to DOJ OIG)",
+     "url": "https://www.blumenthal.senate.gov/imo/media/doc/20251224lettertodojoigonepsteinreleasefinal.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efsullivan",
+   "area": "claims",
+   "level": "courts",
+   "title": "Judge Sullivan finds DOJ likely violated the Epstein Files Transparency Act; orders redaction log and disputed records",
+   "grade": "g2",
+   "date": "2026-06-25 preliminary injunction; appeal pending",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In a suit by journalist Katie Phang, U.S. District Judge Emmet Sullivan (D.D.C.) issued a preliminary injunction finding DOJ likely violated the Act. He rejected DOJ's argument that FOIA governed and noted the redaction log the Act required by Dec. 19, 2025 had never been published. He ordered DOJ to publish the log in the Federal Register or show cause, and to produce or justify withholding specific items, including redacted email names, possible co-conspirator names and FBI interview notes, among them notes of an interview with a woman who accused Trump of assault. This is a preliminary ruling on compliance with a disclosure law, not a finding of a criminal cover-up. Donald Trump has not been charged with any Epstein-related crime, and appearing in Epstein records is not evidence of a crime.",
+   "response": "DOJ said it 'has not knowingly violated' the Act, that it had published about 3.5 million pages, and that the withheld material involved victim privacy; a spokesperson called the ruling a 'perverse interpretation.' DOJ declined to turn over several items, setting up an appeal.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/judge-orders-doj-turn-unredacted-epstein-files/story?id=134228532"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-orders-doj-unredact-more-epstein-files-or-explain-why-blanche/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/doj-declines-turn-additional-epstein-files-redactions/story?id=134430675"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "efoigaudit",
+   "area": "claims",
+   "level": "executive",
+   "title": "Senators ask DOJ Inspector General to audit custody of Epstein files; no IG finding located",
+   "grade": "g5",
+   "date": "2025-12-24 letter",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Senate Democrats led by Richard Blumenthal asked the DOJ Office of the Inspector General to audit the chain of custody for all files DOJ must release under the Transparency Act, citing concerns that records could be withheld or altered. As of December 2026 no public inspector-general report on DOJ's compliance with the Act had been located. Compliance has instead been tested in court (see Judge Sullivan's June 2026 ruling).",
+   "response": "DOJ maintained that its releases complied with the Act and that redactions protected victims.",
+   "sources": [
+    {
+     "name": "Sen. Blumenthal (letter to DOJ OIG)",
+     "url": "https://www.blumenthal.senate.gov/imo/media/doc/20251224lettertodojoigonepsteinreleasefinal.pdf"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/judge-press-doj-explain-epstein-files-redactions-withheld/story?id=135613140"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "claims"
+  },
+  {
+   "id": "ap11",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Apollo 11: first crewed Moon landing",
+   "grade": "ac",
+   "date": "1969-07-16 to 1969-07-24; landing 1969-07-20",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "NASA's Apollo 11 landed Neil Armstrong and Buzz Aldrin at Tranquility Base on July 20, 1969 while Michael Collins orbited in the command module; the crew returned about 21.5 kg of lunar samples and left a laser retroreflector and other experiments. It met the goal President Kennedy set in 1961 and was followed by five more successful landings through Apollo 17 in 1972. NASA's Lunar Reconnaissance Orbiter later photographed the descent stage and hardware left at the site.",
+   "response": "None needed; the landings are documented by NASA records, returned samples studied by laboratories worldwide, and independent observation.",
+   "sources": [
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/31052/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna31966131"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "aphoax",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Claim that the Apollo Moon landings were faked",
+   "grade": "g6",
+   "date": "1976–present",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "None",
+   "finding": "Popularized by Bill Kaysing's 1976 self-published book and later TV programs, the claim that NASA staged the landings is false. It is contradicted by the retroreflectors Apollo crews left, which observatories still range with lasers; by 382 kg of lunar samples studied by scientists in many countries; by the Soviet Union, which tracked the missions during the space race and never disputed them; and by Lunar Reconnaissance Orbiter photographs (2009, 2011) showing descent stages, rovers and astronauts' foot tracks at the landing sites. No official record supports the hoax claim.",
+   "response": "Proponents dismiss the LRO images as fabricated; commentators note that faking them would require generating new images matching changing sun angles on every pass over six sites.",
+   "sources": [
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/10818/"
+    },
+    {
+     "name": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/no-lro-wont-convince-the-apollo-deniers-21474"
+    },
+    {
+     "name": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/3172"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "aplro",
+   "area": "recent",
+   "level": "executive",
+   "title": "NASA's Lunar Reconnaissance Orbiter photographs Apollo landing sites",
+   "grade": "dt",
+   "date": "2009-07 first images; 2011-09 lower-orbit images",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In July 2009 LRO imaged five Apollo landing sites, showing lunar module descent stages and their shadows. In September 2011, from a lower orbit, it returned sharper images of the Apollo 12, 14 and 17 sites showing rover tracks, equipment and the paths astronauts walked. The images are independent physical evidence of the landings.",
+   "response": "None found.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna31966131"
+    },
+    {
+     "name": "NASA Scientific Visualization Studio",
+     "url": "https://svs.gsfc.nasa.gov/10818/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/photo/astronauts-tracks-trash-show-moon-photos-flna6c10402780"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "ap1fire",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Apollo 1 fire kills three astronauts; NASA review board faults design, workmanship and oversight",
+   "grade": "g2",
+   "date": "1967-01-27 fire; 1967-04-05 board report",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "During a ground test at Cape Kennedy on Jan. 27, 1967, a fire in the pure-oxygen command module killed Gus Grissom, Ed White and Roger Chaffee. The Apollo 204 Review Board, established by Administrator James Webb, found the probable ignition source was an electrical arc in damaged wiring and cited flammable cabin materials, a high-pressure oxygen atmosphere, an inward-opening hatch that could not be opened quickly, and deficiencies in design, workmanship and quality control by prime contractor North American Aviation, along with inadequate NASA oversight. NASA redesigned the spacecraft before resuming crewed flights in 1968.",
+   "response": "North American's president told the Senate the company regarded the board's report as thorough and professional. NASA accepted the findings and made the recommended changes.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/"
+    },
+    {
+     "name": "NASA (board findings)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/archive/6890258/space-blind-spot"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "ap1senate",
+   "area": "watergate",
+   "level": "congress",
+   "title": "Senate space committee reviews Apollo 1 fire, NASA stewardship and North American Aviation's performance",
+   "grade": "g4",
+   "date": "1967-02 to 1968-01",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "The Senate Committee on Aeronautical and Space Sciences held hearings on the review board's report, NASA's stewardship of Apollo, and North American Aviation's performance as prime contractor for the command module. NASA Deputy Administrator Robert Seamans testified that North American had not always shown sufficient dedication to engineering design or workmanship and had not properly trained, supervised or inspected its personnel. On May 4, 1967 the committee questioned company officials about management, design, workmanship and quality control. The committee published its report on the accident in 1968.",
+   "response": "North American accepted the board's report; NASA kept the company as contractor and reorganized its own management of the program.",
+   "sources": [
+    {
+     "name": "NASA (Senate committee report)",
+     "url": "https://nasa.gov/wp-content/uploads/static/history/as204_senate_956.pdf"
+    },
+    {
+     "name": "GovInfo (Senate hearing)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-90shrg74521Op5/pdf/CHRG-90shrg74521Op5.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "apphillips",
+   "area": "watergate",
+   "level": "executive",
+   "title": "NASA's 1965 Phillips Report on North American Aviation's Apollo schedule and quality problems",
+   "grade": "g4",
+   "date": "1965-12 review; disclosed to Congress 1967",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "A NASA review team led by Apollo Program Director Gen. Samuel Phillips examined North American Aviation in late 1965 and reported schedule slips, cost growth and deficiencies in quality and management on the command module and Saturn S-II stage. After the Apollo 1 fire, members of Congress learned of the report and pressed NASA for it; its existence and NASA's initial reluctance to provide it became an issue in the oversight hearings. The record documents contractor problems known to NASA before the fire; no finding of illegality was made.",
+   "response": "NASA said the review was an internal management tool and that North American had taken corrective steps.",
+   "sources": [
+    {
+     "name": "NASA History (Phillips Report)",
+     "url": "https://www.nasa.gov/history/Apollo204/phillip1.html"
+    },
+    {
+     "name": "NASA History (Phillips Report, part 2)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/phillip2.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
   }
  ],
  "links": [
@@ -49366,6 +51234,811 @@
    "to": "a5storm",
    "type": "timing_or_shared_actors",
    "why": "Public fascination continued after the CIA confirmed the base's real purpose."
+  },
+  {
+   "id": "L1728",
+   "from": "bbgold1895",
+   "to": "bpanic1907",
+   "type": "timing_or_shared_actors",
+   "why": "J.P. Morgan again acted as private lender of last resort in 1907, twelve years after supplying the Treasury's gold."
+  },
+  {
+   "id": "L1729",
+   "from": "bbgold1895",
+   "to": "fhanna",
+   "type": "timing_or_shared_actors",
+   "why": "Morgan-allied banks and corporations funded Hanna's 1896 McKinley campaign against the silver Democrats who denounced the 1895 bond deal."
+  },
+  {
+   "id": "L1730",
+   "from": "bpanic1907",
+   "to": "bbjekyll",
+   "type": "documented_sequence",
+   "why": "The 1907 panic led to the National Monetary Commission chaired by Aldrich, whose plan was drafted at Jekyll Island."
+  },
+  {
+   "id": "L1731",
+   "from": "bbjekyll",
+   "to": "bfedact",
+   "type": "documented_sequence",
+   "why": "The Aldrich Plan drafted at Jekyll Island supplied the reserve-association structure later revised into the 1913 Federal Reserve Act."
+  },
+  {
+   "id": "L1732",
+   "from": "bpujo",
+   "to": "bbclayton",
+   "type": "documented_sequence",
+   "why": "The Pujo Committee's findings on interlocking directorates were written into Section 8 of the Clayton Act."
+  },
+  {
+   "id": "L1733",
+   "from": "gsherman",
+   "to": "bbclayton",
+   "type": "documented_sequence",
+   "why": "The Clayton Act was written to define conduct the Sherman Act left to courts."
+  },
+  {
+   "id": "L1734",
+   "from": "cstdoil",
+   "to": "bbftcact",
+   "type": "documented_sequence",
+   "why": "The 1911 Standard Oil 'rule of reason' decision pushed Congress toward an expert commission to police unfair competition."
+  },
+  {
+   "id": "L1735",
+   "from": "bbclayton",
+   "to": "bbftcact",
+   "type": "timing_or_shared_actors",
+   "why": "Passed weeks apart in 1914 as Wilson's paired antitrust program; the FTC enforces Clayton Act provisions."
+  },
+  {
+   "id": "L1736",
+   "from": "bbhawaii",
+   "to": "bbapology",
+   "type": "documented_sequence",
+   "why": "The 1993 resolution apologized for the 1893 overthrow, relying on the Blount Report's findings about Stevens and the Marines."
+  },
+  {
+   "id": "L1737",
+   "from": "bbittchile",
+   "to": "citt",
+   "type": "timing_or_shared_actors",
+   "why": "The same company and era: ITT's 1972 antitrust settlement scandal ran alongside exposure of its Chile dealings by Jack Anderson."
+  },
+  {
+   "id": "L1738",
+   "from": "nunitedfruit",
+   "to": "bbittchile",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases show a U.S. company with property at risk lobbying for covert U.S. action against an elected Latin American government."
+  },
+  {
+   "id": "L1739",
+   "from": "bbittchile",
+   "to": "bbhelms",
+   "type": "documented_sequence",
+   "why": "Helms's misleading 1973 testimony was given in the Senate inquiry into ITT's Chile dealings."
+  },
+  {
+   "id": "L1740",
+   "from": "bbittchile",
+   "to": "bbittperjury",
+   "type": "documented_sequence",
+   "why": "The ITT officials were charged over their 1973 testimony about the Chile offers."
+  },
+  {
+   "id": "L1741",
+   "from": "bbhelms",
+   "to": "bbittperjury",
+   "type": "timing_or_shared_actors",
+   "why": "Both Chile perjury cases ran in 1977–78 and both ended without trial amid classified-information concerns."
+  },
+  {
+   "id": "L1742",
+   "from": "niran53",
+   "to": "bbaramco",
+   "type": "timing_or_shared_actors",
+   "why": "Both reflect early Cold War policy of securing Middle East oil for U.S. and allied companies."
+  },
+  {
+   "id": "L1743",
+   "from": "bbpowell",
+   "to": "bbroundtable",
+   "type": "timing_or_shared_actors",
+   "why": "The Roundtable formed a year after the memo in the same wave of business mobilization; commentators, not documents, tie the two causally."
+  },
+  {
+   "id": "L1744",
+   "from": "bbpowell",
+   "to": "bbchamberlobby",
+   "type": "documented_sequence",
+   "why": "The memo was addressed to the Chamber, which adopted a task force on its recommendations and expanded its lobbying."
+  },
+  {
+   "id": "L1745",
+   "from": "bbpowell",
+   "to": "ccitizensu",
+   "type": "documented_sequence",
+   "why": "Justice Powell's Bellotti opinion on corporate speech, written after the memo, was a key precedent cited in Citizens United."
+  },
+  {
+   "id": "L1746",
+   "from": "bbchamberlobby",
+   "to": "clda",
+   "type": "documented_sequence",
+   "why": "The Chamber's spending totals are known because of filings required by the 1995 Lobbying Disclosure Act."
+  },
+  {
+   "id": "L1747",
+   "from": "bbalec",
+   "to": "fafp",
+   "type": "timing_or_shared_actors",
+   "why": "The Koch network funds both ALEC and Americans for Prosperity, sharing donors and state agendas."
+  },
+  {
+   "id": "L1748",
+   "from": "ptarp",
+   "to": "bbaigcp",
+   "type": "proven_money_flow",
+   "why": "TARP put about $70 billion into AIG on top of Fed loans, money that flowed through to the counterparties."
+  },
+  {
+   "id": "L1749",
+   "from": "baig",
+   "to": "bbaigcp",
+   "type": "proven_money_flow",
+   "why": "The Fed's AIG rescue funded the Maiden Lane III purchases that paid counterparties at par."
+  },
+  {
+   "id": "L1750",
+   "from": "bhsbc",
+   "to": "bbholder",
+   "type": "documented_sequence",
+   "why": "Holder's 'difficult to prosecute' remark came in response to questions about the HSBC deferred prosecution."
+  },
+  {
+   "id": "L1751",
+   "from": "bhsbc",
+   "to": "bbtbtjreport",
+   "type": "documented_sequence",
+   "why": "The 2016 report reconstructed how DOJ decided not to charge HSBC in 2012."
+  },
+  {
+   "id": "L1752",
+   "from": "bbholder",
+   "to": "bbtbtjreport",
+   "type": "documented_sequence",
+   "why": "The report accused Holder of misleading Congress with his 2013 testimony."
+  },
+  {
+   "id": "L1753",
+   "from": "ptcja",
+   "to": "bbbuybacks",
+   "type": "documented_sequence",
+   "why": "Corporate tax savings from the 2017 law were spent heavily on record buybacks in 2018."
+  },
+  {
+   "id": "L1754",
+   "from": "bbbuybacks",
+   "to": "pira",
+   "type": "documented_sequence",
+   "why": "The 2022 Inflation Reduction Act added a 1% excise tax on buybacks, a response to the post-2017 surge."
+  },
+  {
+   "id": "L1755",
+   "from": "gsherman",
+   "to": "bbecknight",
+   "type": "documented_sequence",
+   "why": "E.C. Knight was the first Supreme Court test of the Sherman Act and sharply narrowed it."
+  },
+  {
+   "id": "L1756",
+   "from": "bbecknight",
+   "to": "bnorsec",
+   "type": "documented_sequence",
+   "why": "Northern Securities (1904) distinguished E.C. Knight and revived Sherman Act enforcement against holding companies."
+  },
+  {
+   "id": "L1757",
+   "from": "bbecknight",
+   "to": "bbgold1895",
+   "type": "timing_or_shared_actors",
+   "why": "Both came in early 1895, as courts and bankers showed the limits of federal power over big business in the depression."
+  },
+  {
+   "id": "L1758",
+   "from": "bbecknight",
+   "to": "bdebs",
+   "type": "timing_or_shared_actors",
+   "why": "In 1895 the Court narrowed antitrust law against a trust while upholding an injunction against striking workers in In re Debs."
+  },
+  {
+   "id": "L1759",
+   "from": "bbbusinessplot",
+   "to": "bnye",
+   "type": "timing_or_shared_actors",
+   "why": "Both 1934 congressional inquiries scrutinized Wall Street and corporate influence on war and politics."
+  },
+  {
+   "id": "L1760",
+   "from": "bbpowell",
+   "to": "bbbellotti",
+   "type": "documented_sequence",
+   "why": "Powell, who urged business political mobilization in 1971, wrote the Bellotti opinion protecting corporate political spending."
+  },
+  {
+   "id": "L1761",
+   "from": "bbbellotti",
+   "to": "ccitizensu",
+   "type": "documented_sequence",
+   "why": "Citizens United relied on Bellotti's holding that corporate speakers keep First Amendment protection."
+  },
+  {
+   "id": "L1762",
+   "from": "ctillman",
+   "to": "bbbellotti",
+   "type": "timing_or_shared_actors",
+   "why": "Bellotti dealt with ballot measures only, leaving the Tillman Act's ban on direct corporate contributions to candidates intact."
+  },
+  {
+   "id": "L1763",
+   "from": "bbkoch",
+   "to": "fafp",
+   "type": "timing_or_shared_actors",
+   "why": "Americans for Prosperity, the network's main arm in 2016, later backed Haley in 2024."
+  },
+  {
+   "id": "L1764",
+   "from": "bbkoch",
+   "to": "bbalec",
+   "type": "timing_or_shared_actors",
+   "why": "The Koch network is a long-time funder of ALEC's model-bill program."
+  },
+  {
+   "id": "L1765",
+   "from": "ccitizensu",
+   "to": "bbkoch",
+   "type": "documented_sequence",
+   "why": "Citizens United and later rulings allowed the unlimited outside spending that made the $889 million plan possible."
+  },
+  {
+   "id": "L1766",
+   "from": "ptarp",
+   "to": "bbautobailout",
+   "type": "proven_money_flow",
+   "why": "Bush and Obama financed the GM and Chrysler loans from TARP funds after Congress rejected a separate auto bill."
+  },
+  {
+   "id": "L1767",
+   "from": "blockloan",
+   "to": "bbautobailout",
+   "type": "documented_sequence",
+   "why": "The 1971 Lockheed and 1979 Chrysler guarantees were the precedents for federal rescues of industrial companies."
+  },
+  {
+   "id": "L1768",
+   "from": "bpartd",
+   "to": "bbpharmalobby",
+   "type": "documented_sequence",
+   "why": "The 2003 ban on Medicare price negotiation was a central industry lobbying goal that it spent heavily to keep."
+  },
+  {
+   "id": "L1769",
+   "from": "btauzin",
+   "to": "bbpharmalobby",
+   "type": "timing_or_shared_actors",
+   "why": "Tauzin moved from writing the Medicare drug law to running PhRMA, whose lobbying budget then hit its 2009 peak."
+  },
+  {
+   "id": "L1770",
+   "from": "pira",
+   "to": "bbpharmalobby",
+   "type": "documented_sequence",
+   "why": "Industry lobbying set records in 2022 as the IRA's drug-price negotiation passed, and PhRMA then sued over it."
+  },
+  {
+   "id": "L1771",
+   "from": "frevolving",
+   "to": "bbpharmalobby",
+   "type": "timing_or_shared_actors",
+   "why": "The revolving door of former members and aides into lobbying supplies much of the industry's influence."
+  },
+  {
+   "id": "L1772",
+   "from": "gcgaorevolving",
+   "to": "bbittchile",
+   "type": "timing_or_shared_actors",
+   "why": "Both show corporate access to national-security officials: ITT hired ex-CIA director John McCone as a director, and defense contractors hire former Pentagon officials."
+  },
+  {
+   "id": "L1773",
+   "from": "bmic",
+   "to": "bbroundtable",
+   "type": "timing_or_shared_actors",
+   "why": "Eisenhower's warning about concentrated industrial influence anticipated the organized corporate lobbying that grew in the 1970s."
+  },
+  {
+   "id": "L1774",
+   "from": "bbludlow",
+   "to": "bbclayton",
+   "type": "timing_or_shared_actors",
+   "why": "The Ludlow strike came the same year as the Clayton Act's labor clauses limiting antitrust use against unions."
+  },
+  {
+   "id": "L1775",
+   "from": "cuiran53cia",
+   "to": "niran53",
+   "type": "documented_sequence",
+   "why": "The CIA's declassified internal history is the official record confirming the 1953 coup's planning and execution."
+  },
+  {
+   "id": "L1776",
+   "from": "cuguatapology",
+   "to": "nguat54",
+   "type": "documented_sequence",
+   "why": "Clinton's 1999 apology followed the truth commission's account of the war that grew out of the 1954 coup."
+  },
+  {
+   "id": "L1777",
+   "from": "culumumba",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Lumumba poison plot was one of the cases documented in the Church Committee's assassination report."
+  },
+  {
+   "id": "L1778",
+   "from": "cutrujillo",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Trujillo case was documented in the Church Committee's assassination report."
+  },
+  {
+   "id": "L1779",
+   "from": "cudiem",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Diem coup was examined in the Church Committee's assassination report."
+  },
+  {
+   "id": "L1780",
+   "from": "cuschneider",
+   "to": "wassassplots",
+   "type": "documented_sequence",
+   "why": "The Schneider killing was documented in the Church Committee's assassination report and later in the 2000 Hinchey report."
+  },
+  {
+   "id": "L1781",
+   "from": "cudiem",
+   "to": "jlpentpapers",
+   "type": "documented_sequence",
+   "why": "The Pentagon Papers documented Kennedy-era encouragement of the Diem coup."
+  },
+  {
+   "id": "L1782",
+   "from": "jlbayofpigs",
+   "to": "cutrujillo",
+   "type": "timing_or_shared_actors",
+   "why": "The Trujillo weapons decision and the Bay of Pigs came from the same 1961 Kennedy national-security team and CIA covert-action apparatus."
+  },
+  {
+   "id": "L1783",
+   "from": "jlmongoose",
+   "to": "culumumba",
+   "type": "timing_or_shared_actors",
+   "why": "Both the Castro and Lumumba plots were run through the CIA's covert-action program and later exposed together by the Church Committee."
+  },
+  {
+   "id": "L1784",
+   "from": "cutonkinnsa",
+   "to": "wtonkin",
+   "type": "documented_sequence",
+   "why": "The NSA history shows the second attack cited to win the Tonkin Resolution did not occur."
+  },
+  {
+   "id": "L1785",
+   "from": "cutonkinnsa",
+   "to": "piraqwmd",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involve intelligence presented to Congress to authorize war that later official reviews found unsupported."
+  },
+  {
+   "id": "L1786",
+   "from": "cucambodia",
+   "to": "wwarpowers",
+   "type": "documented_sequence",
+   "why": "The 1973 exposure of the secret Cambodia bombing fed the push that produced the War Powers Resolution that year."
+  },
+  {
+   "id": "L1787",
+   "from": "cucambodia",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "An impeachment article on the secret Cambodia bombing was proposed and rejected by the Judiciary Committee in 1974."
+  },
+  {
+   "id": "L1788",
+   "from": "cuschneider",
+   "to": "cuchile73",
+   "type": "documented_sequence",
+   "why": "The failed 1970 Track II plot was followed by three years of CIA funding of Allende's opponents before the 1973 coup."
+  },
+  {
+   "id": "L1789",
+   "from": "witt",
+   "to": "cuschneider",
+   "type": "timing_or_shared_actors",
+   "why": "ITT offered the CIA money to block Allende in 1970, the same period as Track II; the ITT affair was investigated separately."
+  },
+  {
+   "id": "L1790",
+   "from": "cuchile73",
+   "to": "cucondor",
+   "type": "documented_sequence",
+   "why": "The Pinochet regime and its DINA, which the CIA supported, founded and led Operation Condor in 1975."
+  },
+  {
+   "id": "L1791",
+   "from": "cucondor",
+   "to": "culetelier",
+   "type": "documented_sequence",
+   "why": "The Letelier bombing was a Condor-linked DINA operation carried out the day after a U.S. warning was rescinded."
+  },
+  {
+   "id": "L1792",
+   "from": "culetelier",
+   "to": "cuchinapolice",
+   "type": "timing_or_shared_actors",
+   "why": "Both are foreign-government operations against exiles on U.S. soil, an early and a recent form of transnational repression."
+  },
+  {
+   "id": "L1793",
+   "from": "cubrazil64",
+   "to": "cucondor",
+   "type": "timing_or_shared_actors",
+   "why": "Brazil's 1964 military regime later joined the Condor network."
+  },
+  {
+   "id": "L1794",
+   "from": "cuindonesia",
+   "to": "jlpentpapers",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve Johnson-era policy whose full record emerged only through later disclosure."
+  },
+  {
+   "id": "L1795",
+   "from": "cunicicj",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "The ICJ case concerned the Contra war whose secret funding became the Iran-Contra scandal."
+  },
+  {
+   "id": "L1796",
+   "from": "coisraeliran",
+   "to": "cunicicj",
+   "type": "timing_or_shared_actors",
+   "why": "Arms sales to Iran financed the Contra operations the World Court ruled unlawful in the same year the scandal broke."
+  },
+  {
+   "id": "L1797",
+   "from": "cunicicj",
+   "to": "yreagandenial",
+   "type": "timing_or_shared_actors",
+   "why": "The Reagan administration rejected the court's jurisdiction while publicly denying the covert arms dealings later confirmed."
+  },
+  {
+   "id": "L1798",
+   "from": "cunoriega",
+   "to": "piracontra",
+   "type": "timing_or_shared_actors",
+   "why": "Noriega's intelligence relationship overlapped with U.S. support for the Contras in the 1980s."
+  },
+  {
+   "id": "L1799",
+   "from": "cunoriega",
+   "to": "cujustcause",
+   "type": "documented_sequence",
+   "why": "Noriega's 1988 indictment and defiance led to the 1989 invasion that captured him."
+  },
+  {
+   "id": "L1800",
+   "from": "cujustcause",
+   "to": "plibya",
+   "type": "timing_or_shared_actors",
+   "why": "Both are presidential military actions launched without a congressional declaration of war."
+  },
+  {
+   "id": "L1801",
+   "from": "cupanama1903",
+   "to": "cujustcause",
+   "type": "timing_or_shared_actors",
+   "why": "The canal treaties that began in 1903 were among Bush's stated grounds for the 1989 invasion."
+  },
+  {
+   "id": "L1802",
+   "from": "cubanana",
+   "to": "cupanama1903",
+   "type": "timing_or_shared_actors",
+   "why": "Both reflect the early 20th-century U.S. policy of intervention in the Caribbean basin."
+  },
+  {
+   "id": "L1803",
+   "from": "cuphilwar",
+   "to": "pciatorture",
+   "type": "timing_or_shared_actors",
+   "why": "The 1902 'water cure' testimony is the earliest congressional record of U.S. water torture, an antecedent cited in the CIA torture report debate."
+  },
+  {
+   "id": "L1804",
+   "from": "cuinfektion",
+   "to": "foira",
+   "type": "timing_or_shared_actors",
+   "why": "Russia's 2016 social-media operation used active-measures techniques descended from Soviet disinformation campaigns like Operation Denver."
+  },
+  {
+   "id": "L1805",
+   "from": "cuillegals",
+   "to": "foira",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Russian intelligence operations to influence or penetrate U.S. politics, prosecuted under foreign-agent laws."
+  },
+  {
+   "id": "L1806",
+   "from": "cuillegals",
+   "to": "nfara",
+   "type": "documented_sequence",
+   "why": "The illegals pleaded guilty to conspiring to act as unregistered foreign agents, a charge rooted in foreign-agent registration law."
+  },
+  {
+   "id": "L1807",
+   "from": "cusauditwitter",
+   "to": "fokhashoggi",
+   "type": "timing_or_shared_actors",
+   "why": "The Twitter data theft targeted Saudi dissidents in the same campaign against critics that culminated in Khashoggi's 2018 killing."
+  },
+  {
+   "id": "L1808",
+   "from": "cusauditwitter",
+   "to": "fopifaffinity",
+   "type": "timing_or_shared_actors",
+   "why": "The same Saudi crown prince's circle was behind the spying and later the $2 billion investment in Kushner's fund."
+  },
+  {
+   "id": "L1809",
+   "from": "cuiranplot",
+   "to": "psoleimani",
+   "type": "documented_sequence",
+   "why": "Prosecutors say the IRGC tasked the plot against Trump as revenge for the 2020 Soleimani strike."
+  },
+  {
+   "id": "L1810",
+   "from": "cuiranplot",
+   "to": "foiranhack",
+   "type": "timing_or_shared_actors",
+   "why": "Both are 2024 Iranian operations aimed at Trump, one hacking his campaign and one plotting to kill him."
+  },
+  {
+   "id": "L1811",
+   "from": "cupannun",
+   "to": "foadani",
+   "type": "timing_or_shared_actors",
+   "why": "Both are U.S. prosecutions touching India's government-linked figures that strained U.S.-India relations."
+  },
+  {
+   "id": "L1812",
+   "from": "cuchinapolice",
+   "to": "nfara",
+   "type": "documented_sequence",
+   "why": "Prosecutors charged the outpost's operators as unregistered agents of China, applying foreign-agent law."
+  },
+  {
+   "id": "L1813",
+   "from": "efbinders",
+   "to": "epmemo",
+   "type": "documented_sequence",
+   "why": "DOJ's July 2025 memo found no 'client list,' contradicting Bondi's February claim and the 'Phase 1' rollout."
+  },
+  {
+   "id": "L1814",
+   "from": "efbinders",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "The binder rollout began DOJ's shifting public handling of the files."
+  },
+  {
+   "id": "L1815",
+   "from": "efflagtrump",
+   "to": "epmemo",
+   "type": "timing_or_shared_actors",
+   "why": "The alleged March 2025 review, with Trump mentions flagged, preceded the memo closing further disclosure."
+  },
+  {
+   "id": "L1816",
+   "from": "efflagtrump",
+   "to": "epsteinT",
+   "type": "alleged_causation",
+   "why": "The whistleblower claim alleges Trump-related material was singled out; no official finding confirms why."
+  },
+  {
+   "id": "L1817",
+   "from": "epmemo",
+   "to": "efgrandjury",
+   "type": "documented_sequence",
+   "why": "After the memo backlash, DOJ asked courts to unseal grand-jury records, and three judges refused."
+  },
+  {
+   "id": "L1818",
+   "from": "efgrandjury",
+   "to": "epsdny",
+   "type": "documented_sequence",
+   "why": "Judge Berman's denial concerned the grand-jury record of the 2019 SDNY Epstein indictment."
+  },
+  {
+   "id": "L1819",
+   "from": "efgrandjury",
+   "to": "epmaxwellconv",
+   "type": "documented_sequence",
+   "why": "Judge Engelmayer denied release of grand-jury records from Maxwell's prosecution."
+  },
+  {
+   "id": "L1820",
+   "from": "efmaxtranscript",
+   "to": "maxwell",
+   "type": "documented_sequence",
+   "why": "The transcript release followed the July 2025 Blanche–Maxwell interview and her prison transfer."
+  },
+  {
+   "id": "L1821",
+   "from": "efmaxtranscript",
+   "to": "epsteinT",
+   "type": "timing_or_shared_actors",
+   "why": "Maxwell's unchallenged statements about Trump were released while questions about his Epstein ties were at a peak."
+  },
+  {
+   "id": "L1822",
+   "from": "epmemo",
+   "to": "efoversight",
+   "type": "documented_sequence",
+   "why": "The memo backlash prompted Chairman Comer's August 2025 subpoenas to DOJ and the estate."
+  },
+  {
+   "id": "L1823",
+   "from": "efoversight",
+   "to": "epbirthdaybook",
+   "type": "documented_sequence",
+   "why": "The estate subpoena produced the 2003 birthday book that the committee released Sept. 8."
+  },
+  {
+   "id": "L1824",
+   "from": "efoversight",
+   "to": "efdememails",
+   "type": "documented_sequence",
+   "why": "The November emails came from estate documents produced under the committee subpoena."
+  },
+  {
+   "id": "L1825",
+   "from": "efdememails",
+   "to": "eptrumpprobe",
+   "type": "documented_sequence",
+   "why": "Two days after the emails were released, Trump asked DOJ to investigate Epstein's ties to Clinton and others."
+  },
+  {
+   "id": "L1826",
+   "from": "efdememails",
+   "to": "epsteinT",
+   "type": "timing_or_shared_actors",
+   "why": "The emails mention Trump; he has not been charged and denies wrongdoing."
+  },
+  {
+   "id": "L1827",
+   "from": "efdischarge",
+   "to": "epefta",
+   "type": "documented_sequence",
+   "why": "The petition's 218th signature forced the floor vote that passed the Transparency Act 427–1."
+  },
+  {
+   "id": "L1828",
+   "from": "efdememails",
+   "to": "efdischarge",
+   "type": "timing_or_shared_actors",
+   "why": "The emails were released the same day the petition reached 218 signatures."
+  },
+  {
+   "id": "L1829",
+   "from": "epefta",
+   "to": "efdeadline",
+   "type": "documented_sequence",
+   "why": "The Act's 30-day deadline fell on Dec. 19, 2025, and DOJ missed it."
+  },
+  {
+   "id": "L1830",
+   "from": "efdeadline",
+   "to": "epdojdump",
+   "type": "documented_sequence",
+   "why": "After the missed deadline, DOJ released about 3 million pages on Jan. 30, 2026."
+  },
+  {
+   "id": "L1831",
+   "from": "efdeadline",
+   "to": "efoigaudit",
+   "type": "documented_sequence",
+   "why": "The partial releases led senators to ask the Inspector General for a chain-of-custody audit."
+  },
+  {
+   "id": "L1832",
+   "from": "epefta",
+   "to": "efsullivan",
+   "type": "documented_sequence",
+   "why": "Judge Sullivan enforced the Act's release and redaction-log requirements in Phang v. DOJ."
+  },
+  {
+   "id": "L1833",
+   "from": "epdojdump",
+   "to": "efsullivan",
+   "type": "documented_sequence",
+   "why": "Redactions and withholdings in the 2026 releases were the subject of the June 2026 injunction."
+  },
+  {
+   "id": "L1834",
+   "from": "efsullivan",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "The ruling is the first judicial finding that DOJ's handling likely fell short of the Act."
+  },
+  {
+   "id": "L1835",
+   "from": "ap1fire",
+   "to": "ap1senate",
+   "type": "documented_sequence",
+   "why": "The fire and board report led to the Senate committee's review of NASA and North American."
+  },
+  {
+   "id": "L1836",
+   "from": "apphillips",
+   "to": "ap1senate",
+   "type": "documented_sequence",
+   "why": "The 1965 Phillips Report became an issue in the 1967 oversight hearings."
+  },
+  {
+   "id": "L1837",
+   "from": "apphillips",
+   "to": "ap1fire",
+   "type": "timing_or_shared_actors",
+   "why": "The report documented problems at North American, the contractor whose workmanship the fire board later faulted."
+  },
+  {
+   "id": "L1838",
+   "from": "ap1fire",
+   "to": "ap11",
+   "type": "documented_sequence",
+   "why": "The post-fire redesign of the command module carried Apollo 11's crew."
+  },
+  {
+   "id": "L1839",
+   "from": "ap11",
+   "to": "aphoax",
+   "type": "documented_sequence",
+   "why": "The hoax claim targets the 1969 landing, which the physical record refutes."
+  },
+  {
+   "id": "L1840",
+   "from": "aplro",
+   "to": "aphoax",
+   "type": "documented_sequence",
+   "why": "LRO photographs of the landing sites directly contradict the hoax claim."
+  },
+  {
+   "id": "L1841",
+   "from": "ap11",
+   "to": "aplro",
+   "type": "documented_sequence",
+   "why": "LRO imaged the hardware Apollo 11 and later missions left on the surface."
+  },
+  {
+   "id": "L1842",
+   "from": "jlmissilegap",
+   "to": "ap11",
+   "type": "timing_or_shared_actors",
+   "why": "Apollo grew out of the Kennedy-era Cold War race with the Soviet Union."
   }
  ],
  "threads": [

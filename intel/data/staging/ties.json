@@ -608,12 +608,6 @@
    "why": "FECA's limits applied to federal 'hard money'; unlimited party soft money then grew elevenfold to $495 million by 2000."
   },
   {
-   "from": "xstevens",
-   "to": "cstockact",
-   "type": "t",
-   "why": "Both 2008–2012 episodes exposed gaps in congressional ethics: Stevens' gift case collapsed over prosecutors' misconduct, and the STOCK Act tightened member trading rules."
-  },
-  {
    "from": "gcearmarkreturn",
    "to": "gcearmarkdisc",
    "type": "s",

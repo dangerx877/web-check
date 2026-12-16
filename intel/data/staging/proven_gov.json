@@ -659,6 +659,60 @@
      "url": "https://www.nationalreview.com/news/doj-ig-report-finds-russia-probe-wasnt-politically-motivated-but-suffered-from-serious-performance-failures/amp/"
     }
    ]
+  },
+  {
+   "id": "pgsscireport",
+   "area": "recent",
+   "level": "executive",
+   "title": "Senate Intelligence Committee: prewar Iraq WMD assessments unsupported, and some official statements went beyond the intelligence",
+   "grade": "g2",
+   "date": "2002–2003 (reports 2004, 2008)",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The committee's bipartisan July 2004 Phase I report found that most key judgments in the October 2002 National Intelligence Estimate on Iraq's weapons of mass destruction were overstated or not supported by the underlying intelligence. The June 2008 Phase II reports, adopted on a divided vote, found that administration statements on Iraq's ties to al-Qaeda and some on its weapons programs were not substantiated by the intelligence, and criticized intelligence activities of the Pentagon policy office under Douglas Feith. The reports document flawed intelligence and overstatement; they did not find that officials pressured analysts to change conclusions.",
+   "response": "Republican committee members dissented from the 2008 findings, saying the intelligence supported most administration statements; the Bush administration said it relied on the intelligence community's judgments.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee",
+     "url": "https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence"
+    },
+    {
+     "name": "Arms Control Association",
+     "url": "https://www.armscontrol.org/act/2008-08/senate-committee-completes-iraq-intel-probe"
+    },
+    {
+     "name": "NBC News: 2004 conclusions",
+     "url": "https://www.nbcnews.com/news/amp/wbna5403731"
+    }
+   ]
+  },
+  {
+   "id": "pgtillman",
+   "area": "recent",
+   "level": "executive",
+   "title": "Pentagon inspector general: Army officers misled Pat Tillman's family about his friendly-fire death",
+   "grade": "g2",
+   "date": "April 2004 (report March 2007)",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Former NFL player and Army Ranger Pat Tillman was killed by fellow soldiers in Afghanistan on April 22, 2004; commanders knew within days it was likely friendly fire, but the Army awarded a Silver Star on a citation implying enemy fire and waited more than five weeks to tell his family. The March 2007 Defense Department inspector general report found that nine officers, including four generals, made critical errors and that Lt. Gen. Philip Kensinger misled the family and investigators. The inspector general did not find a deliberate cover-up or criminal wrongdoing, a conclusion the family rejected.",
+   "response": "The Army disciplined several officers; the family called for congressional hearings, which the House Oversight Committee held in April 2007.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2007/03/27/9151817/tillman-probe-hits-army-for-mishandling-details"
+    },
+    {
+     "name": "DoD Inspector General report",
+     "url": "https://media.defense.gov/2018/Aug/16/2001955054/-1/-1/1/TILLMAN_REDACTED_WEB_0307-1.PDF"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/tillman-family-slams-pentagon-probe"
+    }
+   ]
   }
  ],
  "links": [
@@ -889,6 +943,24 @@
    "to": "pflynn",
    "type": "t",
    "why": "Flynn was among the campaign figures examined in the Crossfire Hurricane investigation."
+  },
+  {
+   "from": "pgsscireport",
+   "to": "piraqwmd",
+   "type": "s",
+   "why": "The Senate reports are the official record showing prewar Iraq claims were not substantiated by intelligence."
+  },
+  {
+   "from": "pgtonkinnsa",
+   "to": "pgsscireport",
+   "type": "t",
+   "why": "Both are official reviews finding that intelligence used to justify a war was flawed or skewed."
+  },
+  {
+   "from": "pgradiation",
+   "to": "pgguatemala",
+   "type": "t",
+   "why": "Both were secret federal human experiments of the 1940s disclosed decades later and followed by official apologies."
   }
  ]
 }
