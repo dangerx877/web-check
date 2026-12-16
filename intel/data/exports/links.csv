@@ -1565,3 +1565,439 @@ L1563,comaldives,earnings,timing_or_shared_actors,The token sale joins the famil
 L1564,cooman,comaldives,timing_or_shared_actors,"Same partner, Dar Global, on both projects."
 L1565,cooman,ptrumpforeign,timing_or_shared_actors,Continues the first-term pattern of foreign-government-linked payments to Trump businesses.
 L1566,coembassy,copollardrel,timing_or_shared_actors,Both were Trump first-term decisions welcomed by Israel's government.
+L1567,gfsanborn,gfmoiety,documented_sequence,The Sanborn exposure led Congress to abolish moiety contracts in 1874.
+L1568,gfsanborn,gwhiskey,timing_or_shared_actors,Both were Treasury excise-tax scandals of 1874–75; Richardson's successor Bristow broke the Whiskey Ring.
+L1569,gfsalarygrab,gfsalaryrepeal,documented_sequence,Voter backlash against the retroactive raise forced repeal ten months later.
+L1570,gfsalarygrab,gcreditmob,timing_or_shared_actors,The raise passed in the same 1873 lame-duck session that handled Crédit Mobilier.
+L1571,gfsafeburglary,gbabcock,timing_or_shared_actors,Babcock was indicted in the safe-burglary case as well as the Whiskey Ring.
+L1572,gfsafeburglary,gwhiskey,timing_or_shared_actors,Both cases put Grant's secretary Babcock on trial in 1876.
+L1573,gfalaska,gajimpeach,timing_or_shared_actors,The House delayed the Alaska money during the 1868 impeachment fight.
+L1574,gfdelano,gfindianring,timing_or_shared_actors,Indian Service fraud peaked under Delano's Interior Department.
+L1575,gfindianring,gbelknap,documented_sequence,Trading-post kickbacks in the Indian country led to Belknap's 1876 impeachment.
+L1576,gfpeacepolicy,gfindianring,documented_sequence,Grant created the Board of Indian Commissioners to curb agency fraud.
+L1577,gfdelano,gteapot,timing_or_shared_actors,Interior Department resource favoritism recurred under Secretary Fall.
+L1578,gfdelano,tczinkeig,timing_or_shared_actors,"Interior secretaries faced ethics findings across eras, from Delano to Zinke."
+L1579,gffreedmansbank,gfsafeburglary,timing_or_shared_actors,Both involved the D.C. Board of Public Works circle of the early 1870s.
+L1580,gfreturningboards,gcomp1877,documented_sequence,The boards' disputed certifications created the dispute settled by the Electoral Commission.
+L1581,gfpotter,gcomp1877,documented_sequence,The committee reinvestigated the 1876 count that the Compromise settled.
+L1582,gfpotter,gfreturningboards,documented_sequence,The telegrams showed Democrats seeking to buy the same returning boards.
+L1583,gfreturningboards,geca1887,documented_sequence,Competing electoral certificates from 1876 led to the Electoral Count Act.
+L1584,gfjaycomm,gpendleton,documented_sequence,Hayes's custom-house fight laid groundwork for the 1883 merit system.
+L1585,gfjaycomm,ggarfield,timing_or_shared_actors,"Arthur, removed by Hayes, became vice president and then president after Garfield's murder."
+L1586,gfpostal1903,gstarroute,timing_or_shared_actors,Both were Post Office contract frauds two decades apart.
+L1587,gfembalmed,gpurefood,alleged_causation,The 1898 beef outcry fed the public demand behind the 1906 meat and food laws.
+L1588,gfsugar,tariffs,timing_or_shared_actors,"Customs evasion cases show how tariff collection depends on enforcement, an issue in today's tariff fights."
+L1589,gfballinger,gfpinchotfired,documented_sequence,Pinchot's defense of Glavis led to his firing.
+L1590,gfballinger,gteapot,timing_or_shared_actors,Both concerned Interior control of resource lands granted to favored interests.
+L1591,gfballinger,gantiquities,timing_or_shared_actors,The fight pitted Roosevelt-era conservation policy against Taft's Interior Department.
+L1592,gfpinchotfired,igs,timing_or_shared_actors,"Officials who exposed internal wrongdoing were fired then, as inspectors general were in 2025."
+L1593,gflobby1913,hamcdermott,documented_sequence,The Mulhall testimony produced the rebuke recommendation against McDermott.
+L1594,gflobby1913,clda,alleged_causation,Lobbying probes from 1913 onward built the case for federal lobbying disclosure.
+L1595,gflobby1913,flobby24,timing_or_shared_actors,Tariff lobbying then compares with record lobbying spending today.
+L1596,gfaircraft,gfmixterpardon,documented_sequence,Wilson pardoned officers the Hughes report found had broken the law.
+L1597,gfmixterpardon,ppreemptive,timing_or_shared_actors,Both are pardons granted before any charge or trial.
+L1598,gfpost,gpalmer,documented_sequence,Post's reviews undid many arrests made in the Palmer Raids.
+L1599,gfpost,aea,timing_or_shared_actors,Executive deportation power and its review were tested in 1920 and again in 2026.
+L1600,gfprohibition,gfprohibreorg,documented_sequence,Agent corruption led Congress to put the bureau under civil service in 1927.
+L1601,gfprohibition,halangley,timing_or_shared_actors,A congressman was also convicted of conspiring to violate Prohibition.
+L1602,gfprohibreorg,gpendleton,documented_sequence,The 1927 law extended the Pendleton merit system to dry agents.
+L1603,gfsiu,gfprohibition,documented_sequence,The Special Intelligence Unit investigated corrupt revenue and dry agents.
+L1604,gfprohibition,gfwickersham,documented_sequence,Hoover's commission studied failing Prohibition enforcement and police lawlessness.
+L1605,gfmellon,ksmoot,timing_or_shared_actors,Mellon ran Treasury during the tariff and tax fights of 1929–32.
+L1606,gfmellon,ptrumpforeign,timing_or_shared_actors,Both raise a senior official's business holdings benefiting from government action.
+L1607,jlwarren,jfciawithhold,documented_sequence,The CIA's concealment of the Castro plots kept key context from the Warren Commission's 1964 inquiry.
+L1608,jlwarren,jfhostynote,documented_sequence,The FBI did not tell the Warren Commission that its agent had destroyed a note from Oswald.
+L1609,jlmongoose,jfciawithhold,documented_sequence,Operation Mongoose and the related Castro plots were the operations the CIA withheld from the commission.
+L1610,wassassplots,jfciawithhold,documented_sequence,The Church Committee's 1975 assassination-plots report first exposed the Castro plots the CIA had kept from the Warren Commission.
+L1611,jfciawithhold,jfschweiker,documented_sequence,The Schweiker–Hart report documented the CIA's failure to tell the Warren Commission about the Castro plots.
+L1612,jfhostynote,jfschweiker,documented_sequence,The 1975 disclosure of the destroyed Oswald note fed the Church Committee's review of FBI performance.
+L1613,wchurch,jfschweiker,documented_sequence,Book V was one volume of the Church Committee's 1976 final report.
+L1614,jfschweiker,jfhsca,documented_sequence,The Schweiker–Hart findings led the House to create the Select Committee on Assassinations in 1976.
+L1615,jfhsca,jlwarren,documented_sequence,The HSCA reexamined and partly disputed the Warren Commission's lone-gunman conclusion.
+L1616,jfhsca,jfnasacoustics,documented_sequence,The NAS panel was convened to review the acoustic evidence on which the HSCA's conspiracy finding rested.
+L1617,jfjoannides,jfhsca,documented_sequence,The CIA's undisclosed liaison handled the HSCA's requests for agency records.
+L1618,jfhsca,jfhscaking,timing_or_shared_actors,The same House committee investigated both the Kennedy and King assassinations.
+L1619,jfhsca,jfrecordsact,timing_or_shared_actors,Public doubt left by the HSCA's 'probable conspiracy' finding and the sealing of its records formed the backdrop to the 1992 Act.
+L1620,jfrecordsact,jfarrb,documented_sequence,The Act created the Assassination Records Review Board.
+L1621,jfrecordsact,jftrump2017,documented_sequence,The Act's October 2017 deadline forced Trump's release-or-certify decision.
+L1622,jftrump2017,jfbidendelay,documented_sequence,Trump's 2018 certification set the October 2021 review date that Biden then postponed.
+L1623,jfbidendelay,jfeo2025,documented_sequence,Records still withheld after Biden's 2023 certification were the target of Trump's 2025 order.
+L1624,jfeo2025,jfmar2025,documented_sequence,The March 2025 JFK release carried out the January executive order.
+L1625,jfeo2025,jfrfkfiles,documented_sequence,The order directed release of the RFK assassination records.
+L1626,jfeo2025,jfmlkfiles,documented_sequence,The order directed release of the MLK assassination records.
+L1627,jfmar2025,jfssnleak,documented_sequence,Posting the March records without privacy review exposed living people's Social Security numbers.
+L1628,jfssnleak,epdojdump,timing_or_shared_actors,Both bulk releases of investigative files exposed private personal data and forced remediation.
+L1629,jfmar2025,jfjoannides,documented_sequence,Records released under the 2025 order confirmed Joannides' 1963 role the CIA had withheld.
+L1630,jfmar2025,jfoversight25,documented_sequence,House Oversight's declassification task force held hearings after the March 2025 release.
+L1631,jfoversight25,jfjoannides,documented_sequence,Testimony to the task force focused on the CIA's handling of Joannides records.
+L1632,jfrecordsact,epefta,timing_or_shared_actors,Both laws used congressional mandates to force release of investigative files over agency objections.
+L1633,jlkingwiretap,jfkingletter,documented_sequence,The FBI wiretaps on King authorized in 1963 produced the recordings mailed with the anonymous letter.
+L1634,jfkingletter,wcointelpro,documented_sequence,The letter was part of the FBI's broader covert campaign against civil rights leaders.
+L1635,wchurch,jfkingletter,documented_sequence,The Church Committee's Book III documented the FBI's anonymous letter to King.
+L1636,jfrayplea,jfhscaking,documented_sequence,The HSCA reviewed Ray's guilt and found he fired the fatal shot.
+L1637,jfrayplea,jfjowers,documented_sequence,Ray's recantation and claims of a frame-up underlay the King family's civil suit.
+L1638,jfjowers,jfdojking,documented_sequence,Reno ordered the Justice Department review in response to the Jowers verdict.
+L1639,jfkingletter,jfmlkfiles,timing_or_shared_actors,The King family's objection to the 2025 release cited the FBI's past surveillance campaign.
+L1640,jfsirhan,jfsirhanparole,documented_sequence,Sirhan's 1969 conviction and commuted sentence led to the parole hearings.
+L1641,jfsirhan,jfrfkfiles,documented_sequence,The 2025 RFK files cover the 1968 investigation of Sirhan.
+L1642,wssci,jfhsca,timing_or_shared_actors,The permanent intelligence committees and the HSCA both grew out of the Church-era revelations.
+L1643,pcfrankstmt,cftobaccorico,documented_sequence,Judge Kessler's 2006 RICO ruling traced the industry fraud to the 1953–54 Frank Statement campaign.
+L1644,pcfrankstmt,cftobaccoceos,documented_sequence,The 1994 CEO testimony continued the denial strategy launched by the Frank Statement.
+L1645,pcstreetcar,gsherman,documented_sequence,The 1949 convictions were obtained under the Sherman Antitrust Act.
+L1646,pcasbestos,pcfrankstmt,timing_or_shared_actors,Both are early cases of industries hiding known health hazards later exposed by internal documents in litigation.
+L1647,pcelectrical,gsherman,documented_sequence,The 1961 pleas were for criminal violations of the Sherman Act.
+L1648,pcforex,pclibor,documented_sequence,Barclays and UBS lost the protection of their LIBOR agreements because of the currency-rigging conduct.
+L1649,pclibor,bdoddfrank,timing_or_shared_actors,The LIBOR scandal broke as Dodd-Frank rules were being written and fed demands for benchmark oversight.
+L1650,pcphoebus,gsherman,documented_sequence,U.S. antitrust suits against GE under the Sherman Act examined the cartel's arrangements.
+L1651,pcpinto,cigmignition,timing_or_shared_actors,Both involve automakers' internal knowledge of deadly defects exposed in litigation.
+L1652,pcdupontc8,cipfaswater,documented_sequence,Withheld PFOA data and the Parkersburg litigation led to the multi-billion-dollar PFAS water settlements of 2023.
+L1653,pc3mpfas,cipfaswater,documented_sequence,3M's documented knowledge underpinned the water-system suits it settled in 2023.
+L1654,pc3mpfas,pcdupontc8,timing_or_shared_actors,3M supplied PFOA to DuPont; both companies' internal records were analyzed together in the 2023 UCSF study.
+L1655,pcmonsanto,ciroundup,timing_or_shared_actors,Bayer's 2018 purchase of Monsanto brought both PCB and Roundup liabilities.
+L1656,pcpayfordelay,bpartd,timing_or_shared_actors,"Delayed generics raised drug costs for Medicare Part D, which cannot negotiate most prices."
+L1657,pcadmlysine,gsherman,documented_sequence,ADM's pleas and the executives' convictions were under Sherman Act section 1.
+L1658,pcvitamins,pcadmlysine,timing_or_shared_actors,Both international food-ingredient cartels were exposed by the same 1990s Justice Department cartel push and leniency program.
+L1659,pcvitamins,gsherman,documented_sequence,Roche and BASF pleaded guilty to Sherman Act conspiracy.
+L1660,pcteva,cipilgrims,timing_or_shared_actors,"Both are modern criminal price-fixing cases in essential consumer goods, drugs and chicken."
+L1661,pcteva,pcpayfordelay,timing_or_shared_actors,Both concern generic-drug competition being suppressed to keep prices high.
+L1662,pcnovartis,zhca,timing_or_shared_actors,Both are among the largest Medicare kickback and fraud resolutions.
+L1663,pcnovartis,kmedicare,timing_or_shared_actors,The kickbacks were paid to induce prescriptions billed to Medicare and Medicaid.
+L1664,pcleadpaint,pcleaded,timing_or_shared_actors,Lead pigment and leaded gasoline were the two main sources of U.S. childhood lead exposure.
+L1665,pcfirestone,pcstreetcar,timing_or_shared_actors,Firestone was also a defendant convicted in the 1949 National City Lines conspiracy.
+L1666,pcpinto,pcpintoind,documented_sequence,Pinto fire deaths and the documents from civil suits led Indiana to bring the first corporate homicide prosecution.
+L1667,pcadmlysine,pcadmexec,documented_sequence,The company's 1996 plea was followed by the 1998 trial and conviction of its executives.
+L1668,pcasbestos,pcmanville,documented_sequence,Manville's asbestos bankruptcy trust became the model Congress codified in 1994.
+L1669,pcmanville,cpurdue,documented_sequence,Purdue's bankruptcy used the trust-and-release approach that grew from the Manville model.
+L1670,pcmanville,cfjjtalc,documented_sequence,J&J's talc bankruptcy attempts relied on asbestos-trust provisions descended from Manville.
+L1671,pcleaded,pcleadphase,documented_sequence,Decades of industry-backed lead science ended when EPA ordered the phase-out and won in court against Ethyl.
+L1672,pcfirestone,pctread,documented_sequence,The Firestone hearings led Congress to pass the TREAD Act within weeks.
+L1673,pctread,cigmignition,documented_sequence,TREAD Act early-warning and reporting duties were central to the GM ignition-switch case.
+L1674,pctread,citakata,documented_sequence,Takata's prosecution for misleading regulators relied on post-TREAD reporting duties.
+L1675,pcfirestone,pcpinto,timing_or_shared_actors,Both involve Ford products whose known hazards were litigated and then prompted federal safety action.
+L1676,pcfrankstmt,cftobaccomsa,documented_sequence,Internal documents contradicting the Frank Statement's promises drove the state suits settled in the 1998 MSA.
+L1677,pcleaded,ciexxonclimate,timing_or_shared_actors,"Standard Oil of New Jersey, now Exxon, co-owned Ethyl; both cases feature company-backed science disputing known hazards."
+L1678,pcsugar,pcfrankstmt,timing_or_shared_actors,"Both are industry-funded research campaigns to shift blame from their product, exposed by internal documents analyzed at UCSF."
+L1679,pcmonsanto,cidurnell,timing_or_shared_actors,"Monsanto's PCB cover-up verdict preceded its Roundup litigation, cut back by the 2026 Durnell ruling."
+L1680,pcforex,bjpm13,timing_or_shared_actors,JPMorgan's currency plea followed its record 2013 mortgage-securities settlement.
+L1681,nnattacks,nnjointinq,documented_sequence,The attacks prompted the House and Senate intelligence committees' 2002 Joint Inquiry.
+L1682,nnattacks,nncommission,documented_sequence,Congress created the 9/11 Commission in 2002 to investigate the attacks.
+L1683,nnjointinq,nn28pages,documented_sequence,The 28 pages were the classified final section of the Joint Inquiry report.
+L1684,nn28pages,nnfbicia2005,timing_or_shared_actors,The 2005 FBI-CIA review of the 28 pages' leads was released the same day as the pages.
+L1685,nn28pages,nnjasta,timing_or_shared_actors,The July 2016 release fed the push that produced JASTA's veto override two months later.
+L1686,nnjointinq,nnmihdhar,documented_sequence,The Joint Inquiry first documented the CIA-FBI failure to share information on al-Mihdhar and al-Hazmi.
+L1687,nncommission,nnmihdhar,documented_sequence,The Commission found eight of its ten missed operational opportunities involved the two hijackers.
+L1688,nncommission,nnpdb,documented_sequence,"Commission pressure led the White House to declassify the August 6, 2001 brief."
+L1689,nncommission,nnnorad,documented_sequence,Commission staff identified the inaccurate NORAD and FAA accounts and referred them to inspectors general.
+L1690,nncommission,nntapes,documented_sequence,The CIA did not disclose interrogation tapes to the Commission and later destroyed them.
+L1691,nntapes,pciatorture,documented_sequence,The destroyed tapes recorded interrogations later documented in the Senate report on the CIA program.
+L1692,nntapes,ptorturememo,timing_or_shared_actors,The taped interrogations used techniques the OLC memos authorized.
+L1693,nncommission,nnirtpa,documented_sequence,IRTPA enacted the Commission's recommendation for a national intelligence director and counterterrorism center.
+L1694,nnjointinq,nnirtpa,documented_sequence,The Joint Inquiry first recommended a cabinet-level Director of National Intelligence.
+L1695,nncommission,nnsaddamlink,documented_sequence,The Commission's finding of no collaborative operational relationship contradicted administration claims.
+L1696,nnsaddamlink,piraqwmd,timing_or_shared_actors,The al-Qaeda link claim was made alongside the unsubstantiated WMD claims in the case for the Iraq war.
+L1697,nnmihdhar,nnencore,documented_sequence,Operation Encore investigated who helped al-Mihdhar and al-Hazmi after they arrived in California.
+L1698,nnencore,nnbideneo,documented_sequence,Biden's order led to the September 2021 release of the Encore summary.
+L1699,nnbideneo,nnsaudisuit,documented_sequence,Declassified FBI records were used as evidence in the families' case against Saudi Arabia.
+L1700,nnjasta,nnsaudisuit,documented_sequence,JASTA supplied the jurisdiction the court relied on in letting the suit proceed.
+L1701,nnfbicia2005,nnsaudisuit,timing_or_shared_actors,Saudi Arabia cited official findings of no institutional involvement while the court found evidence on two officials sufficient for jurisdiction.
+L1702,nnencore,nnliv,documented_sequence,Families cited the declassified FBI records on Saudi links when protesting LIV Golf at Trump's club.
+L1703,nnliv,fopifaffinity,timing_or_shared_actors,The Saudi Public Investment Fund funded both LIV Golf and Kushner's Affinity Partners.
+L1704,nnliv,fosaudihotel,timing_or_shared_actors,Both items record Saudi-linked money flowing to Trump properties.
+L1705,nnliv,comaldives,timing_or_shared_actors,Trump business ties with Saudi partners continued after the LIV events.
+L1706,nnliv,fokhashoggi,timing_or_shared_actors,Families and critics cited the Khashoggi killing alongside 9/11 in objecting to Saudi sportswashing.
+L1707,nnliv,t911,timing_or_shared_actors,Both concern Trump's public statements about 9/11.
+L1708,nnattacks,nnzadroga,documented_sequence,Illnesses among responders exposed to Ground Zero dust led to the Zadroga Act.
+L1709,nnzadroga,nnvcf2019,documented_sequence,The 2019 law extended the compensation fund that Zadroga reopened and the 2015 reauthorization left short-funded.
+L1710,nnattacks,nnnist,documented_sequence,NIST's building investigations examined the collapses caused by the attacks.
+L1711,nnattacks,nnksmplea,documented_sequence,The plea deals concerned the accused planners of the attacks.
+L1712,nnksmplea,pciatorture,documented_sequence,Evidence from CIA torture of the defendants complicated their prosecution for years.
+L1713,nnirtpa,pnsawiretap,timing_or_shared_actors,Post-9/11 intelligence expansion included both the DNI structure and warrantless NSA surveillance.
+L1714,a5u2found,a5oxcart,documented_sequence,The CIA reused the U-2 test base to develop and fly the A-12 OXCART.
+L1715,a5oxcart,a5stealth,documented_sequence,After OXCART the site went on to host foreign-aircraft and stealth testing.
+L1716,a5u2found,a5denial,documented_sequence,"Classified at its founding, the base was then officially unacknowledged for decades."
+L1717,a5denial,a5cia2013,documented_sequence,The 2013 release of the unredacted U-2 history ended the official non-acknowledgment.
+L1718,kfoia66,a5cia2013,documented_sequence,The 2013 acknowledgment came through a FOIA request under the 1966 Freedom of Information Act.
+L1719,kfoia74,a5cia2013,timing_or_shared_actors,"The 1974 FOIA amendments let requesters challenge classified withholdings, the route used for the U-2 history."
+L1720,a5burnsuits,a5pd9545,documented_sequence,Clinton's 1995 determination expressly cited the pending Kasza and Frost lawsuits.
+L1721,a5pd9545,a5kasza,documented_sequence,The Ninth Circuit treated the EPA claims as moot because of the presidential exemption.
+L1722,a5burnsuits,a5kasza,documented_sequence,The workers' suits ended when the Ninth Circuit upheld the state-secrets dismissal.
+L1723,a5pd9545,a5renewals,documented_sequence,The one-year exemption was renewed by presidential determination every year after 1995.
+L1724,a5kasza,a5renewals,timing_or_shared_actors,Renewals continued during and after the appeals that ended in 1998.
+L1725,a5denial,a5lazar,timing_or_shared_actors,Official silence about the base left room for unverified claims like Lazar's.
+L1726,a5lazar,a5storm,timing_or_shared_actors,Lazar's 2019 Joe Rogan interview was widely reported as the inspiration for the Storm Area 51 post.
+L1727,a5cia2013,a5storm,timing_or_shared_actors,Public fascination continued after the CIA confirmed the base's real purpose.
+L1728,bbgold1895,bpanic1907,timing_or_shared_actors,"J.P. Morgan again acted as private lender of last resort in 1907, twelve years after supplying the Treasury's gold."
+L1729,bbgold1895,fhanna,timing_or_shared_actors,Morgan-allied banks and corporations funded Hanna's 1896 McKinley campaign against the silver Democrats who denounced the 1895 bond deal.
+L1730,bpanic1907,bbjekyll,documented_sequence,"The 1907 panic led to the National Monetary Commission chaired by Aldrich, whose plan was drafted at Jekyll Island."
+L1731,bbjekyll,bfedact,documented_sequence,The Aldrich Plan drafted at Jekyll Island supplied the reserve-association structure later revised into the 1913 Federal Reserve Act.
+L1732,bpujo,bbclayton,documented_sequence,The Pujo Committee's findings on interlocking directorates were written into Section 8 of the Clayton Act.
+L1733,gsherman,bbclayton,documented_sequence,The Clayton Act was written to define conduct the Sherman Act left to courts.
+L1734,cstdoil,bbftcact,documented_sequence,The 1911 Standard Oil 'rule of reason' decision pushed Congress toward an expert commission to police unfair competition.
+L1735,bbclayton,bbftcact,timing_or_shared_actors,Passed weeks apart in 1914 as Wilson's paired antitrust program; the FTC enforces Clayton Act provisions.
+L1736,bbhawaii,bbapology,documented_sequence,"The 1993 resolution apologized for the 1893 overthrow, relying on the Blount Report's findings about Stevens and the Marines."
+L1737,bbittchile,citt,timing_or_shared_actors,The same company and era: ITT's 1972 antitrust settlement scandal ran alongside exposure of its Chile dealings by Jack Anderson.
+L1738,nunitedfruit,bbittchile,timing_or_shared_actors,Both cases show a U.S. company with property at risk lobbying for covert U.S. action against an elected Latin American government.
+L1739,bbittchile,bbhelms,documented_sequence,Helms's misleading 1973 testimony was given in the Senate inquiry into ITT's Chile dealings.
+L1740,bbittchile,bbittperjury,documented_sequence,The ITT officials were charged over their 1973 testimony about the Chile offers.
+L1741,bbhelms,bbittperjury,timing_or_shared_actors,Both Chile perjury cases ran in 1977–78 and both ended without trial amid classified-information concerns.
+L1742,niran53,bbaramco,timing_or_shared_actors,Both reflect early Cold War policy of securing Middle East oil for U.S. and allied companies.
+L1743,bbpowell,bbroundtable,timing_or_shared_actors,"The Roundtable formed a year after the memo in the same wave of business mobilization; commentators, not documents, tie the two causally."
+L1744,bbpowell,bbchamberlobby,documented_sequence,"The memo was addressed to the Chamber, which adopted a task force on its recommendations and expanded its lobbying."
+L1745,bbpowell,ccitizensu,documented_sequence,"Justice Powell's Bellotti opinion on corporate speech, written after the memo, was a key precedent cited in Citizens United."
+L1746,bbchamberlobby,clda,documented_sequence,The Chamber's spending totals are known because of filings required by the 1995 Lobbying Disclosure Act.
+L1747,bbalec,fafp,timing_or_shared_actors,"The Koch network funds both ALEC and Americans for Prosperity, sharing donors and state agendas."
+L1748,ptarp,bbaigcp,proven_money_flow,"TARP put about $70 billion into AIG on top of Fed loans, money that flowed through to the counterparties."
+L1749,baig,bbaigcp,proven_money_flow,The Fed's AIG rescue funded the Maiden Lane III purchases that paid counterparties at par.
+L1750,bhsbc,bbholder,documented_sequence,Holder's 'difficult to prosecute' remark came in response to questions about the HSBC deferred prosecution.
+L1751,bhsbc,bbtbtjreport,documented_sequence,The 2016 report reconstructed how DOJ decided not to charge HSBC in 2012.
+L1752,bbholder,bbtbtjreport,documented_sequence,The report accused Holder of misleading Congress with his 2013 testimony.
+L1753,ptcja,bbbuybacks,documented_sequence,Corporate tax savings from the 2017 law were spent heavily on record buybacks in 2018.
+L1754,bbbuybacks,pira,documented_sequence,"The 2022 Inflation Reduction Act added a 1% excise tax on buybacks, a response to the post-2017 surge."
+L1755,gsherman,bbecknight,documented_sequence,E.C. Knight was the first Supreme Court test of the Sherman Act and sharply narrowed it.
+L1756,bbecknight,bnorsec,documented_sequence,Northern Securities (1904) distinguished E.C. Knight and revived Sherman Act enforcement against holding companies.
+L1757,bbecknight,bbgold1895,timing_or_shared_actors,"Both came in early 1895, as courts and bankers showed the limits of federal power over big business in the depression."
+L1758,bbecknight,bdebs,timing_or_shared_actors,In 1895 the Court narrowed antitrust law against a trust while upholding an injunction against striking workers in In re Debs.
+L1759,bbbusinessplot,bnye,timing_or_shared_actors,Both 1934 congressional inquiries scrutinized Wall Street and corporate influence on war and politics.
+L1760,bbpowell,bbbellotti,documented_sequence,"Powell, who urged business political mobilization in 1971, wrote the Bellotti opinion protecting corporate political spending."
+L1761,bbbellotti,ccitizensu,documented_sequence,Citizens United relied on Bellotti's holding that corporate speakers keep First Amendment protection.
+L1762,ctillman,bbbellotti,timing_or_shared_actors,"Bellotti dealt with ballot measures only, leaving the Tillman Act's ban on direct corporate contributions to candidates intact."
+L1763,bbkoch,fafp,timing_or_shared_actors,"Americans for Prosperity, the network's main arm in 2016, later backed Haley in 2024."
+L1764,bbkoch,bbalec,timing_or_shared_actors,The Koch network is a long-time funder of ALEC's model-bill program.
+L1765,ccitizensu,bbkoch,documented_sequence,Citizens United and later rulings allowed the unlimited outside spending that made the $889 million plan possible.
+L1766,ptarp,bbautobailout,proven_money_flow,Bush and Obama financed the GM and Chrysler loans from TARP funds after Congress rejected a separate auto bill.
+L1767,blockloan,bbautobailout,documented_sequence,The 1971 Lockheed and 1979 Chrysler guarantees were the precedents for federal rescues of industrial companies.
+L1768,bpartd,bbpharmalobby,documented_sequence,The 2003 ban on Medicare price negotiation was a central industry lobbying goal that it spent heavily to keep.
+L1769,btauzin,bbpharmalobby,timing_or_shared_actors,"Tauzin moved from writing the Medicare drug law to running PhRMA, whose lobbying budget then hit its 2009 peak."
+L1770,pira,bbpharmalobby,documented_sequence,"Industry lobbying set records in 2022 as the IRA's drug-price negotiation passed, and PhRMA then sued over it."
+L1771,frevolving,bbpharmalobby,timing_or_shared_actors,The revolving door of former members and aides into lobbying supplies much of the industry's influence.
+L1772,gcgaorevolving,bbittchile,timing_or_shared_actors,"Both show corporate access to national-security officials: ITT hired ex-CIA director John McCone as a director, and defense contractors hire former Pentagon officials."
+L1773,bmic,bbroundtable,timing_or_shared_actors,Eisenhower's warning about concentrated industrial influence anticipated the organized corporate lobbying that grew in the 1970s.
+L1774,bbludlow,bbclayton,timing_or_shared_actors,The Ludlow strike came the same year as the Clayton Act's labor clauses limiting antitrust use against unions.
+L1775,cuiran53cia,niran53,documented_sequence,The CIA's declassified internal history is the official record confirming the 1953 coup's planning and execution.
+L1776,cuguatapology,nguat54,documented_sequence,Clinton's 1999 apology followed the truth commission's account of the war that grew out of the 1954 coup.
+L1777,culumumba,wassassplots,documented_sequence,The Lumumba poison plot was one of the cases documented in the Church Committee's assassination report.
+L1778,cutrujillo,wassassplots,documented_sequence,The Trujillo case was documented in the Church Committee's assassination report.
+L1779,cudiem,wassassplots,documented_sequence,The Diem coup was examined in the Church Committee's assassination report.
+L1780,cuschneider,wassassplots,documented_sequence,The Schneider killing was documented in the Church Committee's assassination report and later in the 2000 Hinchey report.
+L1781,cudiem,jlpentpapers,documented_sequence,The Pentagon Papers documented Kennedy-era encouragement of the Diem coup.
+L1782,jlbayofpigs,cutrujillo,timing_or_shared_actors,The Trujillo weapons decision and the Bay of Pigs came from the same 1961 Kennedy national-security team and CIA covert-action apparatus.
+L1783,jlmongoose,culumumba,timing_or_shared_actors,Both the Castro and Lumumba plots were run through the CIA's covert-action program and later exposed together by the Church Committee.
+L1784,cutonkinnsa,wtonkin,documented_sequence,The NSA history shows the second attack cited to win the Tonkin Resolution did not occur.
+L1785,cutonkinnsa,piraqwmd,timing_or_shared_actors,Both cases involve intelligence presented to Congress to authorize war that later official reviews found unsupported.
+L1786,cucambodia,wwarpowers,documented_sequence,The 1973 exposure of the secret Cambodia bombing fed the push that produced the War Powers Resolution that year.
+L1787,cucambodia,wnixonimpeach,documented_sequence,An impeachment article on the secret Cambodia bombing was proposed and rejected by the Judiciary Committee in 1974.
+L1788,cuschneider,cuchile73,documented_sequence,The failed 1970 Track II plot was followed by three years of CIA funding of Allende's opponents before the 1973 coup.
+L1789,witt,cuschneider,timing_or_shared_actors,"ITT offered the CIA money to block Allende in 1970, the same period as Track II; the ITT affair was investigated separately."
+L1790,cuchile73,cucondor,documented_sequence,"The Pinochet regime and its DINA, which the CIA supported, founded and led Operation Condor in 1975."
+L1791,cucondor,culetelier,documented_sequence,The Letelier bombing was a Condor-linked DINA operation carried out the day after a U.S. warning was rescinded.
+L1792,culetelier,cuchinapolice,timing_or_shared_actors,"Both are foreign-government operations against exiles on U.S. soil, an early and a recent form of transnational repression."
+L1793,cubrazil64,cucondor,timing_or_shared_actors,Brazil's 1964 military regime later joined the Condor network.
+L1794,cuindonesia,jlpentpapers,timing_or_shared_actors,Both involve Johnson-era policy whose full record emerged only through later disclosure.
+L1795,cunicicj,piracontra,documented_sequence,The ICJ case concerned the Contra war whose secret funding became the Iran-Contra scandal.
+L1796,coisraeliran,cunicicj,timing_or_shared_actors,Arms sales to Iran financed the Contra operations the World Court ruled unlawful in the same year the scandal broke.
+L1797,cunicicj,yreagandenial,timing_or_shared_actors,The Reagan administration rejected the court's jurisdiction while publicly denying the covert arms dealings later confirmed.
+L1798,cunoriega,piracontra,timing_or_shared_actors,Noriega's intelligence relationship overlapped with U.S. support for the Contras in the 1980s.
+L1799,cunoriega,cujustcause,documented_sequence,Noriega's 1988 indictment and defiance led to the 1989 invasion that captured him.
+L1800,cujustcause,plibya,timing_or_shared_actors,Both are presidential military actions launched without a congressional declaration of war.
+L1801,cupanama1903,cujustcause,timing_or_shared_actors,The canal treaties that began in 1903 were among Bush's stated grounds for the 1989 invasion.
+L1802,cubanana,cupanama1903,timing_or_shared_actors,Both reflect the early 20th-century U.S. policy of intervention in the Caribbean basin.
+L1803,cuphilwar,pciatorture,timing_or_shared_actors,"The 1902 'water cure' testimony is the earliest congressional record of U.S. water torture, an antecedent cited in the CIA torture report debate."
+L1804,cuinfektion,foira,timing_or_shared_actors,Russia's 2016 social-media operation used active-measures techniques descended from Soviet disinformation campaigns like Operation Denver.
+L1805,cuillegals,foira,timing_or_shared_actors,"Both are Russian intelligence operations to influence or penetrate U.S. politics, prosecuted under foreign-agent laws."
+L1806,cuillegals,nfara,documented_sequence,"The illegals pleaded guilty to conspiring to act as unregistered foreign agents, a charge rooted in foreign-agent registration law."
+L1807,cusauditwitter,fokhashoggi,timing_or_shared_actors,The Twitter data theft targeted Saudi dissidents in the same campaign against critics that culminated in Khashoggi's 2018 killing.
+L1808,cusauditwitter,fopifaffinity,timing_or_shared_actors,The same Saudi crown prince's circle was behind the spying and later the $2 billion investment in Kushner's fund.
+L1809,cuiranplot,psoleimani,documented_sequence,Prosecutors say the IRGC tasked the plot against Trump as revenge for the 2020 Soleimani strike.
+L1810,cuiranplot,foiranhack,timing_or_shared_actors,"Both are 2024 Iranian operations aimed at Trump, one hacking his campaign and one plotting to kill him."
+L1811,cupannun,foadani,timing_or_shared_actors,Both are U.S. prosecutions touching India's government-linked figures that strained U.S.-India relations.
+L1812,cuchinapolice,nfara,documented_sequence,"Prosecutors charged the outpost's operators as unregistered agents of China, applying foreign-agent law."
+L1813,efbinders,epmemo,documented_sequence,"DOJ's July 2025 memo found no 'client list,' contradicting Bondi's February claim and the 'Phase 1' rollout."
+L1814,efbinders,epsteinDOJ,documented_sequence,The binder rollout began DOJ's shifting public handling of the files.
+L1815,efflagtrump,epmemo,timing_or_shared_actors,"The alleged March 2025 review, with Trump mentions flagged, preceded the memo closing further disclosure."
+L1816,efflagtrump,epsteinT,alleged_causation,The whistleblower claim alleges Trump-related material was singled out; no official finding confirms why.
+L1817,epmemo,efgrandjury,documented_sequence,"After the memo backlash, DOJ asked courts to unseal grand-jury records, and three judges refused."
+L1818,efgrandjury,epsdny,documented_sequence,Judge Berman's denial concerned the grand-jury record of the 2019 SDNY Epstein indictment.
+L1819,efgrandjury,epmaxwellconv,documented_sequence,Judge Engelmayer denied release of grand-jury records from Maxwell's prosecution.
+L1820,efmaxtranscript,maxwell,documented_sequence,The transcript release followed the July 2025 Blanche–Maxwell interview and her prison transfer.
+L1821,efmaxtranscript,epsteinT,timing_or_shared_actors,Maxwell's unchallenged statements about Trump were released while questions about his Epstein ties were at a peak.
+L1822,epmemo,efoversight,documented_sequence,The memo backlash prompted Chairman Comer's August 2025 subpoenas to DOJ and the estate.
+L1823,efoversight,epbirthdaybook,documented_sequence,The estate subpoena produced the 2003 birthday book that the committee released Sept. 8.
+L1824,efoversight,efdememails,documented_sequence,The November emails came from estate documents produced under the committee subpoena.
+L1825,efdememails,eptrumpprobe,documented_sequence,"Two days after the emails were released, Trump asked DOJ to investigate Epstein's ties to Clinton and others."
+L1826,efdememails,epsteinT,timing_or_shared_actors,The emails mention Trump; he has not been charged and denies wrongdoing.
+L1827,efdischarge,epefta,documented_sequence,The petition's 218th signature forced the floor vote that passed the Transparency Act 427–1.
+L1828,efdememails,efdischarge,timing_or_shared_actors,The emails were released the same day the petition reached 218 signatures.
+L1829,epefta,efdeadline,documented_sequence,"The Act's 30-day deadline fell on Dec. 19, 2025, and DOJ missed it."
+L1830,efdeadline,epdojdump,documented_sequence,"After the missed deadline, DOJ released about 3 million pages on Jan. 30, 2026."
+L1831,efdeadline,efoigaudit,documented_sequence,The partial releases led senators to ask the Inspector General for a chain-of-custody audit.
+L1832,epefta,efsullivan,documented_sequence,Judge Sullivan enforced the Act's release and redaction-log requirements in Phang v. DOJ.
+L1833,epdojdump,efsullivan,documented_sequence,Redactions and withholdings in the 2026 releases were the subject of the June 2026 injunction.
+L1834,efsullivan,epsteinDOJ,documented_sequence,The ruling is the first judicial finding that DOJ's handling likely fell short of the Act.
+L1835,ap1fire,ap1senate,documented_sequence,The fire and board report led to the Senate committee's review of NASA and North American.
+L1836,apphillips,ap1senate,documented_sequence,The 1965 Phillips Report became an issue in the 1967 oversight hearings.
+L1837,apphillips,ap1fire,timing_or_shared_actors,"The report documented problems at North American, the contractor whose workmanship the fire board later faulted."
+L1838,ap1fire,ap11,documented_sequence,The post-fire redesign of the command module carried Apollo 11's crew.
+L1839,ap11,aphoax,documented_sequence,"The hoax claim targets the 1969 landing, which the physical record refutes."
+L1840,aplro,aphoax,documented_sequence,LRO photographs of the landing sites directly contradict the hoax claim.
+L1841,ap11,aplro,documented_sequence,LRO imaged the hardware Apollo 11 and later missions left on the surface.
+L1842,jlmissilegap,ap11,timing_or_shared_actors,Apollo grew out of the Kennedy-era Cold War race with the Soviet Union.
+L1843,pgnorthwoods,jlmongoose,timing_or_shared_actors,Northwoods was drafted by the Joint Chiefs in the same months as the Kennedy-authorized Mongoose campaign against Castro.
+L1844,pgnorthwoods,jlbayofpigs,timing_or_shared_actors,"The Joint Chiefs proposed Northwoods a year after the failed Bay of Pigs invasion, seeking a pretext for direct U.S. intervention."
+L1845,pgmockingbird,wchurch,documented_sequence,The Mockingbird wiretap was among the CIA abuses listed in the Family Jewels that the Church Committee later examined.
+L1846,pgciajourn,wchurch,documented_sequence,The finding on CIA ties to journalists is part of the Church Committee's 1976 final report.
+L1847,pgshamrock,wfisa,documented_sequence,Church Committee disclosures of SHAMROCK and other NSA programs led Congress to pass FISA in 1978.
+L1848,pgshamrock,wchurch,documented_sequence,The Church Committee exposed SHAMROCK in 1975.
+L1849,pgshamrock,pgminaret,documented_sequence,MINARET was SHAMROCK's sister program; intercepted traffic fed the NSA watch lists.
+L1850,pgminaret,wfisa,documented_sequence,Watch-listing of Americans without warrants was a central abuse FISA was written to prevent.
+L1851,pgminaret,wcointelpro,timing_or_shared_actors,The FBI supplied many MINARET watch-list names from the same targets as COINTELPRO.
+L1852,pgchaos,pgfamilyjewels,documented_sequence,Operation CHAOS was among the activities listed in the 1973 Family Jewels compilation.
+L1853,pgfamilyjewels,pgrockcomm,documented_sequence,Hersh's 1974 reporting on the abuses listed in the Family Jewels led Ford to create the Rockefeller Commission.
+L1854,pgrockcomm,wmkultra,documented_sequence,"The Rockefeller report disclosed CIA drug testing, prompting the 1977 MKUltra hearings."
+L1855,pgrockcomm,wchurch,timing_or_shared_actors,The commission and the Church Committee investigated the same CIA abuses in 1975; the Senate took up the assassination material the commission set aside.
+L1856,pgfamilyjewels,wassassplots,documented_sequence,The Family Jewels listed CIA assassination plotting that the Church Committee then documented.
+L1857,pghtlingual,wchurch,documented_sequence,The Church Committee held hearings on the CIA mail-opening program in 1975.
+L1858,pghuston,pghtlingual,timing_or_shared_actors,The Huston Plan proposed starting mail opening that the CIA's HTLINGUAL program was already doing in secret.
+L1859,pghuston,wbreakin,timing_or_shared_actors,"After the Huston Plan was revoked, the Nixon White House formed its own 'Plumbers' unit, whose members later carried out the Watergate burglary."
+L1860,pghuston,wchurch,documented_sequence,The Church Committee held hearings on the Huston Plan in September 1975.
+L1861,pgmkdestroy,wmkultra,documented_sequence,"Helms's 1973 order destroyed most MKUltra records, limiting what the 1977 inquiry could reconstruct."
+L1862,pgtuskapology,wtuskegee,documented_sequence,Clinton's 1997 apology addressed the study exposed and ended in 1972.
+L1863,pgguatemala,wtuskegee,timing_or_shared_actors,PHS researcher John Cutler worked on both the Guatemala experiments and the Tuskegee study.
+L1864,pgseaspray,wmkultra,timing_or_shared_actors,Both programs were disclosed in 1977 Senate health subcommittee hearings on government testing on unwitting citizens.
+L1865,pgbizplot,khuac,documented_sequence,The McCormack–Dickstein committee that heard Butler was a forerunner of the House Un-American Activities Committee.
+L1866,pgtonkinnsa,wtonkin,documented_sequence,The intelligence on the August 4 attack that NSA later found never occurred was the basis for the Gulf of Tonkin Resolution.
+L1867,pgtonkinnsa,wtonkinrepeal,timing_or_shared_actors,Doubts about the August 4 incident fed the Senate's 1970 repeal; NSA's own confirmation came decades later.
+L1868,pgcontracoke,piracontra,timing_or_shared_actors,The Contra supply network examined by the Kerry subcommittee overlapped with the Iran-Contra operation.
+L1869,pgcontracoke,coisraeliran,timing_or_shared_actors,Both involve covert support for the Contras during the Reagan administration.
+L1870,pgbulk215,pnsawiretap,documented_sequence,Bulk phone-records collection began as part of the post-9/11 warrantless surveillance program before moving under FISA court orders.
+L1871,pgbulk215,wfisa,documented_sequence,Courts ruled the program exceeded the authority Congress granted under FISA's business-records provision.
+L1872,pgbulk215,pgfreedomact,documented_sequence,The Snowden disclosures and the Second Circuit ruling led Congress to end bulk collection in the USA Freedom Act.
+L1873,pgfreedomact,wfisa,documented_sequence,The USA Freedom Act amended FISA's business-records provision and the FISA court's procedures.
+L1874,pgclapper,pgbulk215,documented_sequence,Clapper's denial concerned the bulk phone-records program revealed three months later.
+L1875,pgtapes,pciatorture,documented_sequence,The destroyed tapes recorded interrogations later examined in the Senate torture report.
+L1876,pgtapes,ptorturememo,timing_or_shared_actors,The taped waterboarding was carried out under the legal authority claimed in the OLC memos.
+L1877,pgmkdestroy,pgtapes,timing_or_shared_actors,In both cases CIA officials destroyed records of a controversial program before outside review; no one was charged either time.
+L1878,pgsenatespy,pciatorture,documented_sequence,The CIA searched committee computers during a dispute over documents used in the torture report.
+L1879,pgcrossfire,wfisa,documented_sequence,"The Page warrants were obtained under FISA, and the errors prompted reforms to FISA application procedures."
+L1880,pgcrossfire,pflynn,timing_or_shared_actors,Flynn was among the campaign figures examined in the Crossfire Hurricane investigation.
+L1881,pgsscireport,piraqwmd,documented_sequence,The Senate reports are the official record showing prewar Iraq claims were not substantiated by intelligence.
+L1882,pgtonkinnsa,pgsscireport,timing_or_shared_actors,Both are official reviews finding that intelligence used to justify a war was flawed or skewed.
+L1883,pgradiation,pgguatemala,timing_or_shared_actors,Both were secret federal human experiments of the 1940s disclosed decades later and followed by official apologies.
+L1884,erwilkinson,hburr,documented_sequence,"Wilkinson was Burr's co-conspirator, then turned informant and served as chief prosecution witness at Burr's 1807 treason trial."
+L1885,erwilkinson,sejsmith,timing_or_shared_actors,Sen. John Smith was indicted in the same Burr–Wilkinson western conspiracy.
+L1886,erdeane,hemolclause,timing_or_shared_actors,Fear of foreign influence on envoys like Deane and Franklin shaped the Emoluments Clause.
+L1887,erduer,hfirstparties,documented_sequence,The 1792 crash fed Jeffersonian attacks on Hamilton's 'paper' system and helped form the first party split.
+L1888,errandolph,hfirstparties,timing_or_shared_actors,Randolph's fall came during the Jay Treaty fight that hardened Federalist–Republican lines.
+L1889,erwatkins,hspoils,documented_sequence,"Jackson's first rotation appointees uncovered Watkins's fraud, which Jackson cited to justify rotation."
+L1890,erbarrypo,hspoils,documented_sequence,"The Post Office was the largest patronage agency, and the contract abuses grew out of political management."
+L1891,ernewechota,hindianremoval,documented_sequence,The treaty was the legal instrument used to carry out the Removal Act against the Cherokee in 1838.
+L1892,ernewechota,hworcester,documented_sequence,"After Worcester went unenforced, the administration pursued a removal treaty instead of complying."
+L1893,erwebster,erbiddle,proven_money_flow,Webster received retainer payments from Biddle's bank while advocating its recharter.
+L1894,erbiddle,hbankwar,documented_sequence,Biddle's political lending and credit contraction were his side of Jackson's Bank War.
+L1895,erbiddle,hcensure,timing_or_shared_actors,The Senate censured Jackson in 1834 at the height of Biddle's contraction campaign.
+L1896,erpaulding,erwalker,documented_sequence,"Paulding's arrest ended Walker's second expedition, launched after the first collapsed."
+L1897,erostend,erwalker,timing_or_shared_actors,Both were parts of the 1850s Southern push to add Caribbean slave territory under Pierce.
+L1898,erostend,hkansasneb,timing_or_shared_actors,The Ostend uproar came in the same year as Kansas-Nebraska and fed Northern fears of slave expansion.
+L1899,erwalker,hmexwar,timing_or_shared_actors,Walker's filibusters continued the expansionism of the Mexican War era.
+L1900,er1857bribe,ercontempt1857,documented_sequence,Simonton's refusal to testify in the 1857 bribery inquiry led directly to the criminal contempt statute.
+L1901,ercontempt1857,gdoheny,documented_sequence,Harry Sinclair was jailed under the 1857 contempt statute for refusing to answer Senate questions on Teapot Dome.
+L1902,ercontempt1857,khuac,documented_sequence,The Hollywood Ten were convicted under the same 1857 statute.
+L1903,ercontempt1857,tcbannon,documented_sequence,"Bannon's 2022 conviction was under 2 U.S.C. 192, the 1857 statute."
+L1904,ercontempt1857,tcnavarro,documented_sequence,"Navarro's 2023 conviction was under 2 U.S.C. 192, the 1857 statute."
+L1905,ercontempt1857,epclinton,timing_or_shared_actors,House Oversight's 2026 contempt threat relies on the same statutory referral path.
+L1906,ergilchrist,hbarreme,timing_or_shared_actors,Both early rulings held that the executive went beyond what Congress authorized in enforcing trade or war measures.
+L1907,ergilchrist,tariffs,timing_or_shared_actors,A court checking a President who stretched a trade statute is an early version of the 2026 IEEPA tariff ruling.
+L1908,erseminole,hwarclause,timing_or_shared_actors,Jackson's undeclared invasion of Spanish territory tested the Declare War Clause.
+L1909,erseminole,hcensure,timing_or_shared_actors,Congress declined to censure Jackson in 1819 but did censure him as president in 1834.
+L1910,ertenure1820,hspoils,documented_sequence,The four-year terms made the posts that Jackson rotated after 1829 come open.
+L1911,ertenure1820,gpendleton,documented_sequence,The patronage turnover that began with fixed terms was what the Pendleton Act reformed.
+L1912,ertenure1820,hcorruptbargain,timing_or_shared_actors,Crawford's alleged use of the law for patronage was part of the bitter 1824 contest.
+L1913,erprigg,hfugitive,documented_sequence,Prigg's holding that states need not help led slaveholders to demand the federally enforced 1850 Act.
+L1914,erableman,hfugitive,documented_sequence,Ableman upheld the 1850 Fugitive Slave Act against Wisconsin's challenge.
+L1915,erableman,hdredscott,timing_or_shared_actors,"Taney wrote both rulings, which enforced federal protection of slavery against free states."
+L1916,erableman,scdugan,timing_or_shared_actors,Both cases arose from local officials interfering with federal custody of people pursued under federal law.
+L1917,hgalphin,erfraudact1853,documented_sequence,The Galphin claim scandal prompted the 1853 ban on officials pressing claims against the government.
+L1918,hgardiner,erfraudact1853,documented_sequence,The Gardiner fake-claim fraud was a direct target of the 1853 act's claims rules.
+L1919,erfraudact1853,gfca1863,documented_sequence,The 1863 False Claims Act built on the 1853 claims-fraud statute.
+L1920,erfraudact1853,er1857bribe,timing_or_shared_actors,The 1857 House inquiry examined vote-buying shortly after the 1853 act made bribing members a crime.
+L1921,hgalphin,ercourtclaims,documented_sequence,Claims scandals settled by private bills led Congress to create a court for claims.
+L1922,hswartwout,erindtreasury,documented_sequence,Collectors' defaults like Swartwout's were cited to require prompt deposit of public money in Treasury vaults.
+L1923,erpetbanks,erindtreasury,documented_sequence,Losses and suspensions at pet banks in 1837 led Van Buren to propose the Independent Treasury.
+L1924,erpetbanks,hbankwar,documented_sequence,Removing the deposits to pet banks was how Jackson carried out the Bank War.
+L1925,erpetbanks,hcensure,documented_sequence,The Senate's 1834 censure was over the deposit removal.
+L1926,erlecompton,hcovode,documented_sequence,The Covode Committee was created to investigate bribery used to pass Lecompton.
+L1927,erlecompton,hkansasneb,documented_sequence,Lecompton came out of the popular-sovereignty fight that Kansas-Nebraska opened.
+L1928,erlecompton,hbuchscott,timing_or_shared_actors,Buchanan's Dred Scott lobbying and his Lecompton push were both efforts to settle territorial slavery in the South's favor.
+L1929,ufroswell47,ufmogul94,documented_sequence,The 1994 Air Force report identified the 1947 'weather balloon' as classified Project Mogul equipment.
+L1930,ufroswell47,ufgao95,documented_sequence,Rep. Schiff asked GAO to locate government records of the 1947 Roswell incident.
+L1931,ufgao95,ufmogul94,timing_or_shared_actors,GAO's audit and the Air Force's records search ran in parallel in 1994–95 after Schiff's inquiry.
+L1932,ufmogul94,ufcaseclosed97,documented_sequence,Case Closed expanded the 1994 report to address the alien-body accounts it had not explained.
+L1933,ufsign,ufbluebook,documented_sequence,Blue Book succeeded Projects Sign and Grudge as the Air Force UFO program.
+L1934,ufrobertson,ufbluebook,documented_sequence,The CIA panel's debunking recommendations shaped Air Force handling of reports during Blue Book.
+L1935,ufu2cover,ufbluebook,documented_sequence,Blue Book investigators checked sightings against CIA U-2 flight logs but gave the public natural explanations.
+L1936,ufu2cover,ufhaines97,documented_sequence,The CIA's 1997 history is the record that confirmed the U-2/OXCART deception.
+L1937,ufrobertson,ufhaines97,documented_sequence,The 1997 CIA history documented the agency's role in convening the Robertson Panel.
+L1938,ufbluebook,ufcondon,documented_sequence,The Air Force commissioned the Condon study to decide Blue Book's future.
+L1939,ufcondon,ufbbclose,documented_sequence,Secretary Seamans cited the Condon Report when ending Blue Book.
+L1940,ufbbclose,ufarchives75,documented_sequence,"After the program closed, its files went to the National Archives."
+L1941,kfoia74,ufarchives75,timing_or_shared_actors,The strengthened FOIA took effect as UFO files were being opened to the public.
+L1942,kfoia66,ufhaines97,timing_or_shared_actors,FOIA requests drove much of the public release of CIA UFO records summarized in the 1997 history.
+L1943,wchurch,ufu2cover,timing_or_shared_actors,The Church Committee and the CIA's UFO history both rest on declassified records showing agencies misled the public to protect secret programs.
+L1944,ufaatip,ufodni21,documented_sequence,The AATIP disclosure and Navy videos drove Congress to require the 2021 intelligence assessment.
+L1945,ufodni21,ufhearing22,documented_sequence,The 2021 assessment was the basis for the 2022 House Intelligence hearing.
+L1946,ufodni21,ufodni22,documented_sequence,The 2022 annual report updated the 2021 preliminary assessment's caseload.
+L1947,ufhearing22,ufaaro22,timing_or_shared_actors,AARO was created two months after the hearing under the FY2022 NDAA that officials described in testimony.
+L1948,ufaaro22,ufaaro24,documented_sequence,AARO produced the 2024 historical report as required by Congress.
+L1949,ufgrusch,ufaaro24,documented_sequence,AARO's report examined crash-retrieval and reverse-engineering claims like Grusch's and found none verifiable.
+L1950,ufgrusch,ufdisclosure23,timing_or_shared_actors,Grusch's claims and the Disclosure Act were both before Congress in summer 2023.
+L1951,ufdisclosure23,ufluna25,timing_or_shared_actors,The 2025 task force hearing continued the congressional push for UAP records disclosure.
+L1952,ufaaro24,ufluna25,timing_or_shared_actors,Task force members disputed AARO's conclusions and demanded more of its records.
+L1953,ufcaseclosed97,ufaaro24,timing_or_shared_actors,"AARO's historical review revisited claims dating to 1945, including Roswell-era allegations."
+L1954,hbarreme,pigilchrist,timing_or_shared_actors,"Both early rulings hold that a president's orders cannot go beyond what Congress authorized, Barreme for Adams's naval seizure and Gilchrist for Jefferson's embargo enforcement."
+L1955,pigilchrist,tariffs,timing_or_shared_actors,"The principle that an executive order cannot reach past its statute, first applied to Jefferson's embargo, was tested again when courts reviewed tariffs imposed under IEEPA."
+L1956,hbankwar,pikendall,timing_or_shared_actors,"Amos Kendall, the Jackson adviser who helped plan the removal of the Bank deposits, was the Postmaster General ordered to obey Congress in Kendall v. United States."
+L1957,hcensure,pikendall,timing_or_shared_actors,"Both clashes came out of Jacksonian claims that executive officers answer only to the President, rejected by the Senate in 1834 and by the Court in 1838."
+L1958,hmarbury,pikendall,documented_sequence,Kendall applied Marbury's distinction between discretionary and ministerial duties and actually issued the mandamus Marbury had withheld.
+L1959,pinira,ncourtpack,documented_sequence,The 1935 rulings voiding New Deal measures such as the NIRA codes drove Roosevelt to propose expanding the Court in 1937.
+L1960,pinira,khumphrey,timing_or_shared_actors,"Schechter and Humphrey's Executor were both decided on May 27, 1935, 'Black Monday' for Roosevelt's administration."
+L1961,nincarceration,piendo,documented_sequence,Endo's petition challenged detention under the program created by Executive Order 9066 and led to the camps' closing.
+L1962,nkorematsu,piendo,timing_or_shared_actors,Endo and Korematsu were decided the same day: the Court upheld exclusion but barred detaining loyal citizens.
+L1963,nincarceration,picwric,documented_sequence,The congressional commission reviewed Executive Order 9066 and found the incarceration was not justified by military necessity.
+L1964,picwric,picla1988,documented_sequence,"The Civil Liberties Act of 1988 enacted the commission's recommended apology and $20,000 redress payments."
+L1965,picwric,nkorematsu,documented_sequence,Evidence the commission and researchers uncovered supported the 1983 coram nobis ruling vacating Korematsu's conviction.
+L1966,picla1988,ptravelban,timing_or_shared_actors,"In upholding the third travel ban, Trump v. Hawaii declared Korematsu 'gravely wrong,' the repudiation the 1988 Act had already made in law."
+L1967,pikeith,wfisa,documented_sequence,"Keith required warrants for domestic security wiretaps and left foreign intelligence open, which Congress addressed with FISA in 1978."
+L1968,pikeith,wchurch,timing_or_shared_actors,The Church Committee documented the warrantless surveillance practices the Keith decision rejected.
+L1969,pikeith,pnsawiretap,documented_sequence,Bush's warrantless NSA program revived the claim of inherent presidential surveillance power that Keith had limited for domestic cases.
+L1970,picoxfiring,wusvnixon,documented_sequence,"After the Cox firing, his successor Jaworski pursued the tapes subpoena to the Supreme Court in United States v. Nixon."
+L1971,picoxfiring,wnixonimpeach,documented_sequence,Public outrage over the Saturday Night Massacre prompted the House Judiciary Committee's impeachment inquiry.
+L1972,picoxfiring,weiga,documented_sequence,The firing of Cox led Congress to create a statutory independent counsel in the Ethics in Government Act of 1978.
+L1973,pipocketveto,wtrainnyc,timing_or_shared_actors,"Both rulings rejected Nixon's attempts to nullify laws Congress had passed, by pocket veto and by impoundment."
+L1974,pipocketveto,wica,timing_or_shared_actors,Congress pushed back on Nixon's ways of avoiding enacted laws in the same period through the courts and the 1974 Impoundment Control Act.
+L1975,piboland,piracontra,documented_sequence,The Boland violations the committees found were part of the conduct for which Iran-Contra officials were later prosecuted.
+L1976,piboland,yreagandenial,timing_or_shared_actors,The committees' report and Reagan's public denials address the same arms-for-hostages and Contra funding operation.
+L1977,piboland,pircpardons,documented_sequence,Bush's 1992 pardons ended the cases against officials involved in the activities the committees described.
+L1978,piboland,kapprops,documented_sequence,"Boland was an exercise of Congress's power of the purse, which the NSC staff evaded by finding outside money."
+L1979,pilineitem,wica,timing_or_shared_actors,Both the 1974 Impoundment Act and the line-item veto dealt with presidential power to cancel spending; the Court held only Congress can repeal enacted items.
+L1980,pilineitem,impound,timing_or_shared_actors,"Clinton v. City of New York is cited against claims that a president can unilaterally cancel appropriated funds, at issue in the 2025–2026 withholding fights."
+L1981,gmerryman,piboumediene,timing_or_shared_actors,"Boumediene is the modern ruling on habeas suspension, the power Lincoln claimed and Taney disputed in Merryman."
+L1982,gmilligan,pihamdan,timing_or_shared_actors,"Hamdan, like Milligan, limited military trials ordered by the executive in wartime."
+L1983,pirasul,pihamdan,documented_sequence,"After Rasul opened federal courts to Guantanamo detainees, Hamdan's habeas petition challenged the military commissions."
+L1984,pihamdan,piboumediene,documented_sequence,"Congress answered Hamdan with the Military Commissions Act of 2006, whose habeas-stripping provision Boumediene struck down."
+L1985,pihamdi,nyoungstown,timing_or_shared_actors,Hamdi's 'blank check' line and its limits on the President in wartime draw on Youngstown's framework for presidential power.
+L1986,pihamdan,ptorturememo,timing_or_shared_actors,"The administration's position that Geneva Common Article 3 did not apply, rejected in Hamdan, was the premise of the OLC interrogation memos."
+L1987,pihamdan,pciatorture,timing_or_shared_actors,Hamdan's holding that Common Article 3 applies to al-Qaeda detainees bore on the CIA interrogation program the Senate later documented.
+L1988,pnsawiretap,pibulk215,timing_or_shared_actors,"Bulk call-records collection grew out of the post-9/11 NSA programs and was moved under FISA court orders, as the wiretapping was."
+L1989,pibulk215,wfisa,documented_sequence,"The Second Circuit read the FISA business-records provision narrowly, and Congress rewrote it in the USA Freedom Act."
+L1990,piburwell,kapprops,documented_sequence,The court held the cost-sharing payments violated the Appropriations Clause's rule that no money be drawn without a law.
+L1991,piburwell,impound,timing_or_shared_actors,"Both concern the power of the purse: Obama spent money Congress had not appropriated, while the 2025–2026 cases involve withholding money it had."
+L1992,pitravel1,ptravelban,documented_sequence,"After courts blocked the first order, the administration issued revised versions, and the third was upheld in Trump v. Hawaii."
+L1993,pisanctuary,impound,timing_or_shared_actors,The Ninth Circuit's holding that a president cannot withhold appropriated grants without Congress anticipates the 2025–2026 funding-withholding rulings.
+L1994,pisanctuary,pborderwall,timing_or_shared_actors,Both Ninth Circuit rulings held that Trump could not redirect or condition federal funds beyond what Congress authorized.
+L1995,piasylum18,aea,timing_or_shared_actors,Both are attempts to bar or remove migrants by presidential proclamation that courts found conflicted with immigration statutes.
+L1996,piwolfgao,igs,timing_or_shared_actors,Both concern Trump's use of acting officials and removals to control oversight and agency leadership while avoiding Senate confirmation.
+L1997,picontractor,poshamandate,timing_or_shared_actors,"Both Biden COVID vaccine requirements, for large employers and federal contractors, were blocked as beyond statutory authority."
+L1998,pisave,pstudentloans,documented_sequence,"SAVE followed the Court's rejection of Biden's first forgiveness plan, and the Eighth Circuit relied on Biden v. Nebraska to block it."
+L1999,pilawfirms,univ,timing_or_shared_actors,The law-firm orders and the university funding cuts were parallel 2025 pressure campaigns that courts found violated the First Amendment.
+L2000,pislaughter,khumphrey,documented_sequence,"Trump v. Slaughter overruled what remained of Humphrey's Executor, the 1935 precedent protecting FTC commissioners from at-will removal."
+L2001,gmyers,pislaughter,documented_sequence,The Slaughter majority relied on Myers v. United States's view of presidential removal power.
+L2002,pislaughter,cook,timing_or_shared_actors,"Decided the same day, the Court carved out the Federal Reserve and let Lisa Cook stay in office pending her case."

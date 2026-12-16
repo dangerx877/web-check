@@ -3467,7 +3467,7 @@
   },
   {
    "id": "ppreemptive",
-   "area": "biden",
+   "area": "trump2",
    "level": "president",
    "title": "Biden's preemptive pardons for Fauci, Milley, January 6 committee and family",
    "grade": "g4",
@@ -3489,7 +3489,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "pbidendocs",
@@ -18612,7 +18612,7 @@
   },
   {
    "id": "yautopen",
-   "area": "biden",
+   "area": "trump2",
    "level": "president",
    "title": "Autopen claims: House GOP report calls Biden pardons void; DOJ opens review",
    "grade": "g5",
@@ -18638,7 +18638,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "ykjphatch",
@@ -21435,7 +21435,7 @@
   },
   {
    "id": "screferral",
-   "area": "biden",
+   "area": "trump2",
    "level": "courts",
    "title": "Judicial Conference declines to refer Justice Thomas to the Justice Department",
    "grade": "nf",
@@ -21457,7 +21457,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "sckozinski",
@@ -23839,7 +23839,7 @@
   },
   {
    "id": "fosmirnov",
-   "area": "biden",
+   "area": "trump2",
    "level": "business",
    "title": "FBI informant Alexander Smirnov gets six years for fabricating Biden-Burisma bribe claim",
    "grade": "g1",
@@ -23861,7 +23861,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "fotenet",
@@ -29857,7 +29857,7 @@
   },
   {
    "id": "cihino",
-   "area": "biden",
+   "area": "trump2",
    "level": "business",
    "title": "Toyota's Hino Motors pleads guilty to diesel engine emissions fraud, pays over $1.6 billion",
    "grade": "g1",
@@ -29879,7 +29879,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "cipilgrims",
@@ -30628,7 +30628,7 @@
   },
   {
    "id": "s1nybenjamin",
-   "area": "biden",
+   "area": "trump2",
    "level": "state",
    "state": "NY",
    "title": "Lt. Gov. Brian Benjamin (D) resigns over federal bribery charges; case dropped in 2025",
@@ -30651,7 +30651,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "s1nysulzer",
@@ -32989,7 +32989,7 @@
   },
   {
    "id": "tnpafaca",
-   "area": "biden",
+   "area": "trump2",
    "level": "courts",
    "title": "Congress forces TikTok sale or ban; Supreme Court upholds law (TikTok v. Garland)",
    "grade": "lw",
@@ -33011,7 +33011,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "tntiktoknonenf",
@@ -41164,6 +41164,718 @@
     {
      "name": "GovInfo hearing record",
      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/html/CHRG-119hhrg61718.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "pigilchrist",
+   "area": "founding",
+   "level": "president",
+   "title": "Gilchrist v. Collector: Justice Johnson rules Jefferson's embargo instructions exceeded the law",
+   "grade": "g2",
+   "date": "1808",
+   "year": 1808,
+   "president": "Thomas Jefferson",
+   "party": "Democratic-Republican",
+   "finding": "To enforce the 1807–1808 embargo, Jefferson's Treasury told port collectors to detain coastal cargo ships the law did not cover. Riding circuit in Charleston, Justice William Johnson, a Jefferson appointee, ordered the collector by mandamus to clear the ship Resource, holding that the embargo law gave discretion to collectors, not to the President or Treasury Secretary. It is an early ruling that a president's orders cannot go beyond what Congress authorized.",
+   "response": "Attorney General Caesar Rodney publicly disputed the court's power; collectors were told to keep following the President's instructions. Jefferson discussed the 'proceedings of the court on the Mandamus' in letters.",
+   "sources": [
+    {
+     "name": "Founders Online (National Archives): Jefferson to Charles Pinckney, 18 July 1808",
+     "url": "https://founders.archives.gov/documents/Jefferson/99-01-02-8354"
+    },
+    {
+     "name": "Gilchrist v. Collector of Charleston (text)",
+     "url": "https://app.midpage.ai/document/gilchrist-v-collector-of-charleston-8631617"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "pikendall",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Kendall v. United States ex rel. Stokes: Van Buren's Postmaster General must pay what Congress ordered",
+   "grade": "g2",
+   "date": "1837–1838",
+   "year": 1838,
+   "president": "Martin Van Buren",
+   "party": "Democratic",
+   "finding": "Postmaster General Amos Kendall, a Jackson loyalist kept on by Van Buren, refused to credit mail contractors Stockton and Stokes with sums a special act of Congress directed him to pay. The Supreme Court held in 1838 that a federal court could order an executive officer by mandamus to perform a purely ministerial duty fixed by law, rejecting the argument that the officer answered only to the President.",
+   "response": "The administration argued that executive officers were subject only to the President's direction and that courts could not command them.",
+   "sources": [
+    {
+     "name": "Library of Congress: Kendall v. United States ex rel. Stokes, 37 U.S. 524",
+     "url": "https://www.loc.gov/item/usrep037524"
+    },
+    {
+     "name": "EBSCO Research Starters: Kendall v. United States ex rel. Stokes",
+     "url": "https://www.ebsco.com/research-starters/law/kendall-v-united-states-ex-rel-stokes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "pinira",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Panama Refining and Schechter: Supreme Court voids FDR's NIRA orders and codes",
+   "grade": "g2",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In January 1935 (Panama Refining v. Ryan) the Supreme Court struck down Roosevelt's 'hot oil' order under the National Industrial Recovery Act, and in May 1935 (A.L.A. Schechter Poultry v. United States) it unanimously invalidated the 'codes of fair competition' the President approved. The Court held Congress had delegated lawmaking power to the President without standards, and in Schechter that the codes reached purely local commerce. They remain the only two cases in which the Court struck down a law on nondelegation grounds.",
+   "response": "Roosevelt called Schechter a return to the 'horse-and-buggy definition of interstate commerce'; the rulings fed his 1937 court-packing plan.",
+   "sources": [
+    {
+     "name": "Ballotpedia: A.L.A. Schechter Poultry Corp. v. United States",
+     "url": "https://ballotpedia.org/A.L.A._Schechter_Poultry_Corp._v._United_States"
+    },
+    {
+     "name": "Ballotpedia: Panama Refining Co. v. Ryan (1935)",
+     "url": "https://ballotpedia.org/PANAMA_REFINING_CO._et_al._v._RYAN_et_al._(1935)"
+    },
+    {
+     "name": "GovInfo: 295 U.S. 495",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-295/pdf/USREPORTS-295-495.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "piendo",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Ex parte Endo: Court rules the government cannot detain a loyal Japanese American citizen",
+   "grade": "g2",
+   "date": "1942–1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "Mitsuye Endo, a U.S. citizen whose loyalty the government conceded, was held in War Relocation Authority camps under the program flowing from Roosevelt's Executive Order 9066. On December 18, 1944, the same day it upheld exclusion in Korematsu, a unanimous Court (Justice Douglas) held the government had no authority to keep detaining concededly loyal citizens. The ruling led to the reopening of the West Coast and the closing of the camps.",
+   "response": "The administration announced the end of the exclusion orders the day before the decision was released.",
+   "sources": [
+    {
+     "name": "Library of Congress: Ex parte Endo, 323 U.S. 283",
+     "url": "https://www.loc.gov/item/usrep323283"
+    },
+    {
+     "name": "Densho Encyclopedia: Ex parte Mitsuye Endo (1944)",
+     "url": "https://encyclopedia.densho.org/Ex parte Mitsuye Endo (1944)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "picwric",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Wartime commission finds FDR's Japanese American incarceration unjustified ('Personal Justice Denied')",
+   "grade": "g2",
+   "date": "1942–1983",
+   "year": 1983,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "The Commission on Wartime Relocation and Internment of Civilians, created by Congress in 1980, reported in 1982–1983 that the removal and incarceration of about 120,000 people of Japanese ancestry under Executive Order 9066 was not justified by military necessity and resulted from 'race prejudice, war hysteria and a failure of political leadership.' It recommended an official apology and $20,000 in redress to each survivor. Federal courts later vacated the wartime convictions of Fred Korematsu (1983) and Gordon Hirabayashi on coram nobis petitions.",
+   "response": "Roosevelt-era officials defended the orders as military necessity; the government conceded no error at the time. The commission's findings were adopted in the Civil Liberties Act of 1988.",
+   "sources": [
+    {
+     "name": "National Archives: Personal Justice Denied",
+     "url": "https://www.archives.gov/research/japanese-americans/justice-denied/"
+    },
+    {
+     "name": "Wikipedia: Commission on Wartime Relocation and Internment of Civilians",
+     "url": "https://en.wikipedia.org/wiki/Commission_on_Wartime_Relocation_and_Internment_of_Civilians"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "picla1988",
+   "area": "modern",
+   "level": "president",
+   "title": "Civil Liberties Act of 1988: Reagan signs apology and $20,000 redress for Japanese American incarceration",
+   "grade": "lw",
+   "date": "1988",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Acting on the wartime commission's findings, Congress passed Public Law 100-383 and President Reagan signed it on August 10, 1988. It formally apologized for the incarceration under Executive Order 9066 and paid $20,000 to each surviving incarcerated U.S. citizen or legal resident of Japanese ancestry, about 82,000 people in all. It is the main official repudiation of a presidential order of the 20th century.",
+   "response": "Reagan at signing: 'here we admit a wrong.' Some officials had opposed redress on cost grounds.",
+   "sources": [
+    {
+     "name": "Densho Encyclopedia: Civil Liberties Act of 1988",
+     "url": "https://encyclopedia.densho.org/Civil Liberties Act of 1988/"
+    },
+    {
+     "name": "National Archives: Personal Justice Denied, Part 2 Recommendations (PDF)",
+     "url": "https://www.archives.gov/files/research/japanese-americans/justice-denied/part-2-recommendations.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pikeith",
+   "area": "watergate",
+   "level": "president",
+   "title": "Keith case: Supreme Court rejects Nixon's warrantless domestic-security wiretaps",
+   "grade": "g2",
+   "date": "1971–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "The Nixon Justice Department, under Attorney General John Mitchell, claimed the President could wiretap domestic groups deemed security threats without a warrant, and admitted tapping a defendant charged in the bombing of a CIA office in Ann Arbor. Judge Damon Keith ordered disclosure, and on June 19, 1972, the Supreme Court ruled 8–0 (United States v. U.S. District Court) that the Fourth Amendment requires prior judicial approval for such surveillance. The decision helped lead to the 1978 FISA warrant system.",
+   "response": "The administration argued the President's inherent power to protect national security permitted the taps; the Court left foreign-intelligence surveillance open.",
+   "sources": [
+    {
+     "name": "Justia: United States v. U.S. District Court, 407 U.S. 297 (1972)",
+     "url": "https://supreme.justia.com/cases/federal/us/407/297/case.html"
+    },
+    {
+     "name": "Cornell LII: 407 U.S. 297",
+     "url": "https://law.cornell.edu/supremecourt/text/407/297"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "picoxfiring",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nader v. Bork: judge rules the 'Saturday Night Massacre' firing of prosecutor Cox illegal",
+   "grade": "g2",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On October 20, 1973, Nixon ordered Watergate Special Prosecutor Archibald Cox fired; Attorney General Richardson and his deputy resigned rather than comply, and Acting Attorney General Robert Bork carried out the order. On November 14, 1973, Judge Gerhard Gesell ruled the dismissal illegal because Justice Department regulations allowed removal only for 'extraordinary improprieties,' which no one had found. He declined to reinstate Cox or block his successor, Leon Jaworski.",
+   "response": "The Justice Department argued the case was moot; Bork later said he acted to keep the department functioning.",
+   "sources": [
+    {
+     "name": "Justia: Nader v. Bork, 366 F. Supp. 104 (D.D.C. 1973)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/366/104/1502657/"
+    },
+    {
+     "name": "Public Citizen: role in obtaining the Watergate tapes",
+     "url": "https://www.citizen.org/news/public-citizens-role-in-obtaining-nixon-watergate-tapes/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pipocketveto",
+   "area": "watergate",
+   "level": "president",
+   "title": "Kennedy v. Sampson: appeals court voids Nixon's pocket veto during a short recess",
+   "grade": "g2",
+   "date": "1970–1976",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Nixon claimed to pocket-veto the Family Practice of Medicine Act during Congress's five-day 1970 Christmas recess. Sen. Edward Kennedy sued, and on August 14, 1974, the D.C. Circuit held the pocket veto invalid because Congress had agents available to receive a veto message, so the bill had become law. The government did not appeal, and after a 1976 consent judgment (Kennedy v. Jones) President Ford agreed to use return vetoes during short recesses.",
+   "response": "Later administrations have argued the decision was wrongly decided and continue to assert pocket-veto power during adjournments.",
+   "sources": [
+    {
+     "name": "Wilson Center: President's disputed pocket veto",
+     "url": "https://www.wilsoncenter.org/publication/presidents-disputed-pocket-veto-yields-quick-compromise"
+    },
+    {
+     "name": "Justia: Kennedy v. Sampson, 364 F. Supp. 1075 (D.D.C. 1973)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/364/1075/2259266/"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated: the veto power",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-1%E2%80%933/the-veto-power"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "piboland",
+   "area": "modern",
+   "level": "president",
+   "title": "Congressional Iran-Contra committees: NSC staff evaded the Boland ban and 'ultimate responsibility' rests with Reagan",
+   "grade": "g2",
+   "date": "1984–1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The Boland Amendments (1982–1984) barred agencies involved in intelligence from spending funds to support the Nicaraguan Contras. The joint House and Senate Iran-Contra committees reported on November 18, 1987, that the NSC staff 'secretly achieved what Congress had openly disapproved': an extensive program of military support for the Contras, funded partly by arms sales to Iran. The majority concluded 'the ultimate responsibility for events in the Iran-Contra Affair must rest with the President.' Independent Counsel Walsh later said he could not prove Reagan knew of criminal acts.",
+   "response": "Reagan dismissed the report: 'Maybe they labored and brought forth a mouse.' The Republican minority report called the majority's conclusions partisan and argued Boland did not bind the NSC.",
+   "sources": [
+    {
+     "name": "Brown University: Understanding the Iran-Contra Affair, the majority report",
+     "url": "https://webhelper.brown.edu/cheit/Understanding_the_Iran_Contra_Affair/h-themajorityreport.php"
+    },
+    {
+     "name": "HISTORY.com: Congress issues final report on Iran-Contra",
+     "url": "https://www.history.com/this-day-in-history/November-18/congress-issues-final-report-on-iran-contra-scandal"
+    },
+    {
+     "name": "FAS: Walsh Iran-Contra report, executive summary",
+     "url": "https://irp.fas.org/offdocs/walsh/execsum.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pilineitem",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton v. City of New York: Supreme Court strikes down Clinton's line-item vetoes",
+   "grade": "g2",
+   "date": "1997–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Under the 1996 Line Item Veto Act, President Clinton cancelled 82 items in 11 laws in 1997, including a Medicaid provision benefiting New York City and a tax break for food processors. On June 25, 1998, the Supreme Court ruled 6–3 (Justice Stevens) that the Act violated the Presentment Clause, because the Constitution requires the President to approve or reject a bill as a whole. The cancelled items were restored.",
+   "response": "Clinton said the decision was 'a defeat for all Americans' and deprived the President of a tool against wasteful spending; Justices Scalia, O'Connor and Breyer dissented in part.",
+   "sources": [
+    {
+     "name": "Cornell LII: Clinton v. City of New York (97-1374)",
+     "url": "https://law.cornell.edu/supremecourt/text/97-1374"
+    },
+    {
+     "name": "GovInfo: 524 U.S. 417",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-524/pdf/USREPORTS-524-417.pdf"
+    },
+    {
+     "name": "EveryCRSReport: Line Item Veto Act Unconstitutional",
+     "url": "https://www.everycrsreport.com/reports/98-690.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pirasul",
+   "area": "recent",
+   "level": "president",
+   "title": "Rasul v. Bush: Court rejects Bush claim that Guantanamo detainees cannot reach U.S. courts",
+   "grade": "g2",
+   "date": "2002–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Bush administration held foreign detainees at Guantanamo Bay on the theory that U.S. courts had no jurisdiction there. On June 28, 2004, the Supreme Court ruled 6–3 that the federal habeas statute extends to Guantanamo, so detainees could challenge their detention. The Pentagon responded by creating Combatant Status Review Tribunals, and Congress later tried to strip jurisdiction in the 2005 Detainee Treatment Act.",
+   "response": "The administration argued Guantanamo was outside U.S. sovereignty and that wartime detention decisions belonged to the President.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations: Judging Guantanamo",
+     "url": "https://www.cfr.org/backgrounders/judging-guantanamo-court-congress-and-white-house"
+    },
+    {
+     "name": "EveryCRSReport: Enemy Combatant Detainees, Habeas Corpus Challenges",
+     "url": "https://www.everycrsreport.com/files/20100405_RL33180_edbe28f043fea3c1e324f31c71d5dea94c76b5c8.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pihamdi",
+   "area": "recent",
+   "level": "president",
+   "title": "Hamdi v. Rumsfeld: a U.S. citizen held as an 'enemy combatant' must get a hearing",
+   "grade": "g2",
+   "date": "2001–2004",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Yaser Esam Hamdi, a U.S. citizen captured in Afghanistan, was held in Navy brigs without charge or access to a lawyer on the President's designation as an enemy combatant. On June 28, 2004, the Supreme Court held that detention was authorized in principle but that due process required giving him a meaningful chance to contest the factual basis before a neutral decision-maker. Justice O'Connor wrote that 'a state of war is not a blank check for the President.' Hamdi was released to Saudi Arabia later in 2004.",
+   "response": "The administration argued courts should defer to the military's designation; it chose to release Hamdi rather than hold a hearing.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations: Judging Guantanamo",
+     "url": "https://www.cfr.org/backgrounders/judging-guantanamo-court-congress-and-white-house"
+    },
+    {
+     "name": "EveryCRSReport: Justice Stevens's opinions on wartime detention",
+     "url": "https://www.everycrsreport.com/files/20100513_R41238_c5328a42810b4012e8a783286931c69d39da03f9.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pihamdan",
+   "area": "recent",
+   "level": "president",
+   "title": "Hamdan v. Rumsfeld: Bush's Guantanamo military commissions ruled unlawful",
+   "grade": "g2",
+   "date": "2001–2006",
+   "year": 2006,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Bush's November 2001 military order created military commissions to try non-citizen terrorism suspects. On June 29, 2006, the Supreme Court ruled 5–3 that the commissions, as structured, violated the Uniform Code of Military Justice and Common Article 3 of the Geneva Conventions, which the administration had said did not apply to al-Qaeda. Congress responded with the Military Commissions Act of 2006.",
+   "response": "The administration said the ruling would not force the release of detainees and asked Congress to authorize the commissions, which it did within months.",
+   "sources": [
+    {
+     "name": "National Constitution Center: Hamdan v. Rumsfeld",
+     "url": "https://constitutioncenter.org/amp/blog/hamdan-v-rumsfeld-applying-the-constitution-to-guantanamo-prisoners"
+    },
+    {
+     "name": "ACLU: Hamdan, the Military Commissions Act and Boumediene",
+     "url": "https://aclu.org/2007/07/27/guantanamo-the-road-to-closure-part-ii"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "piboumediene",
+   "area": "recent",
+   "level": "president",
+   "title": "Boumediene v. Bush: Guantanamo detainees have a constitutional right to habeas corpus",
+   "grade": "g2",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "The Military Commissions Act of 2006, sought by the Bush administration after Hamdan, stripped courts of jurisdiction over Guantanamo detainees' habeas petitions. On June 12, 2008, the Supreme Court ruled 5–4 (Justice Kennedy) that detainees have the constitutional privilege of habeas corpus and that the Act's substitute review process was inadequate, striking down that provision as an unconstitutional suspension of the writ.",
+   "response": "Bush said he strongly disagreed with the ruling; Justice Scalia's dissent warned it would 'almost certainly cause more Americans to be killed.'",
+   "sources": [
+    {
+     "name": "Cornell LII: Boumediene v. Bush; Al Odah v. United States",
+     "url": "https://www.law.cornell.edu/supct/cert/06-1195"
+    },
+    {
+     "name": "ASIL Insights: Boumediene v. Bush",
+     "url": "https://asil.org/insights/volume-12-issue-13/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pibulk215",
+   "area": "recent",
+   "level": "president",
+   "title": "ACLU v. Clapper: appeals court rules NSA bulk phone-records program was never authorized by law",
+   "grade": "g2",
+   "date": "2001–2015",
+   "year": 2015,
+   "president": "George W. Bush; Barack Obama",
+   "party": "Both",
+   "finding": "The NSA's collection of nearly all Americans' phone call records began under Bush and continued under Obama with secret FISA court orders under Section 215 of the Patriot Act; it was revealed by Edward Snowden in 2013. On May 7, 2015, the Second Circuit held the program exceeded what Section 215 authorizes, because the records were not 'relevant to an authorized investigation.' Weeks later Congress passed the USA Freedom Act, ending government bulk collection of call records.",
+   "response": "Both administrations defended the program as lawful and approved by the FISA court; the Obama administration backed the reforms in the USA Freedom Act.",
+   "sources": [
+    {
+     "name": "Justia: ACLU v. Clapper, No. 14-42 (2d Cir. 2015)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/14-42/14-42-2015-05-07.html"
+    },
+    {
+     "name": "Columbia Global Freedom of Expression: ACLU v. Clapper",
+     "url": "https://globalfreedomofexpression.columbia.edu/cases/aclu-v-clapper/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "piburwell",
+   "area": "recent",
+   "level": "president",
+   "title": "House v. Burwell: judge finds Obama administration paid ACA cost-sharing subsidies without an appropriation",
+   "grade": "g2",
+   "date": "2014–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Affordable Care Act authorized cost-sharing reduction payments to insurers, but Congress never appropriated money for them; the administration paid them anyway from a permanent tax-credit appropriation. On May 12, 2016, Judge Rosemary Collyer granted summary judgment to the House, holding the payments violated the Constitution's Appropriations Clause. She stayed her ruling pending appeal, and the payments continued until the Trump administration ended them in October 2017.",
+   "response": "The Obama administration said the law permitted the payments and appealed; it called the suit a political attack on the ACA.",
+   "sources": [
+    {
+     "name": "SCOTUSblog: Judge says billions spent illegally on ACA benefits",
+     "url": "https://www.scotusblog.com/2016/05/judge-billions-spent-illegally-on-aca-benefits/"
+    },
+    {
+     "name": "Senate Republican Policy Committee: Court strikes down Obamacare payments",
+     "url": "https://www.rpc.senate.gov/policy-papers/court-strikes-down-obamacare-payments"
+    },
+    {
+     "name": "Health Affairs: analysis of House v. Burwell ruling",
+     "url": "https://www.healthaffairs.org/do/10.1377/forefront.20160512.054852/full/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pitravel1",
+   "area": "trump1",
+   "level": "president",
+   "title": "Washington v. Trump: courts block Trump's first travel ban",
+   "grade": "g2",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Executive Order 13769 (January 27, 2017) suspended entry from seven majority-Muslim countries and paused refugee admissions, causing airport detentions nationwide. A Seattle federal judge issued a nationwide temporary restraining order, and on February 9, 2017, a Ninth Circuit panel unanimously refused to reinstate the order, finding the government unlikely to succeed on due-process claims. The administration replaced it with a revised order; a third version was upheld by the Supreme Court in 2018 (Trump v. Hawaii).",
+   "response": "Trump tweeted 'SEE YOU IN COURT, THE SECURITY OF OUR NATION IS AT STAKE!' and attacked the 'so-called judge.'",
+   "sources": [
+    {
+     "name": "Ninth Circuit order, Feb. 9, 2017 (DocumentCloud)",
+     "url": "https://assets.documentcloud.org/documents/3457907/Wash-v-Trump-Ninth-Circuit-Feb-9-Order.pdf"
+    },
+    {
+     "name": "California Lawyers Association: the travel ban and Washington v. Trump",
+     "url": "https://calawyers.org/publications/international-law-immigration/ca-intl-law-journal-vol-25-no-1-fall-2017-the-travel-ban-and-the-ninth-circuits-holding-in-state-of-washington-v-trump/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pisanctuary",
+   "area": "trump1",
+   "level": "president",
+   "title": "Santa Clara and San Francisco v. Trump: order to defund 'sanctuary' jurisdictions ruled unconstitutional",
+   "grade": "g2",
+   "date": "2017–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Section 9(a) of Executive Order 13768 (January 25, 2017) directed that 'sanctuary jurisdictions' be cut off from federal grants. Santa Clara County and San Francisco sued; a district judge permanently enjoined the section in November 2017, and in August 2018 the Ninth Circuit held that the President could not withhold funds Congress had appropriated without its authorization, a separation-of-powers violation (it narrowed the nationwide scope). Other courts separately struck down the Justice Department's grant conditions.",
+   "response": "The administration argued the order only applied to grants already conditioned by law and called the rulings judicial overreach.",
+   "sources": [
+    {
+     "name": "Civil Rights Litigation Clearinghouse: County of Santa Clara v. Trump",
+     "url": "https://clearinghouse.net/case/15622"
+    },
+    {
+     "name": "Civil Rights Litigation Clearinghouse: City and County of San Francisco v. Trump",
+     "url": "https://www.clearinghouse.net/case/15608/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "piasylum18",
+   "area": "trump1",
+   "level": "president",
+   "title": "East Bay Sanctuary Covenant v. Trump: proclamation barring asylum for border crossers ruled contrary to law",
+   "grade": "g2",
+   "date": "2018–2020",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A November 2018 presidential proclamation and rule barred asylum for migrants who crossed the southern border between ports of entry. A federal judge enjoined it within weeks, the Supreme Court declined to let it take effect in December 2018, and in February 2020 the Ninth Circuit upheld the injunction, finding the rule conflicted with the Immigration and Nationality Act, which allows asylum regardless of where a migrant entered.",
+   "response": "The administration said the measure was needed to channel asylum claims to ports of entry amid a border crisis.",
+   "sources": [
+    {
+     "name": "Civil Rights Litigation Clearinghouse: East Bay Sanctuary Covenant v. Trump",
+     "url": "https://clearinghouse.net/case/16861/"
+    },
+    {
+     "name": "Law.com: Ninth Circuit upholds injunctions blocking Trump asylum changes",
+     "url": "https://law.com/therecorder/2020/02/28/ninth-circuit-upholds-nationwide-injunction-blocking-trump-asylum-changes"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "piknight",
+   "area": "trump1",
+   "level": "president",
+   "title": "Knight Institute v. Trump: blocking critics on Twitter violated the First Amendment (later vacated as moot)",
+   "grade": "g2",
+   "date": "2017–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "President Trump blocked users who criticized him from his @realDonaldTrump account, which he used for official announcements. A district court and then, on July 9, 2019, the Second Circuit held the account's interactive space was a public forum and blocking critics was unconstitutional viewpoint discrimination. After Trump left office and Twitter banned him, the Supreme Court in April 2021 vacated the ruling as moot.",
+   "response": "The Justice Department argued the account was personal and blocking was a private act; Justice Thomas wrote a concurrence questioning platforms' power.",
+   "sources": [
+    {
+     "name": "Knight First Amendment Institute: Knight Institute v. Trump",
+     "url": "https://knightcolumbia.org/litigation/knight-institute-v-trump"
+    },
+    {
+     "name": "CNBC: Supreme Court erases lower court ruling against Trump over Twitter account",
+     "url": "https://www.cnbc.com/2021/04/05/supreme-court-erases-lower-court-ruling-against-trump-over-his-twitter-account.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "piwolfgao",
+   "area": "trump1",
+   "level": "president",
+   "title": "GAO: Trump's acting DHS chiefs Chad Wolf and Ken Cuccinelli were serving under an invalid succession",
+   "grade": "g2",
+   "date": "2019–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump filled the top Homeland Security posts with acting officials rather than Senate-confirmed nominees. On August 14, 2020, GAO concluded that Kevin McAleenan had no authority to change the order of succession, so Chad Wolf's service as Acting Secretary and Ken Cuccinelli's as acting deputy were invalid under the Federal Vacancies Reform Act. Separately, a federal judge had ruled Cuccinelli unlawfully appointed to lead USCIS, and several courts later set aside DHS rules issued under Wolf.",
+   "response": "DHS called the GAO opinion 'baseless' and said it would not change course; Trump then formally nominated Wolf.",
+   "sources": [
+    {
+     "name": "Government Executive: Top two Homeland Security officials are serving illegally, GAO rules",
+     "url": "https://www.govexec.com/management/2020/08/top-two-homeland-security-officials-are-serving-illegally-gao-rules/167714/"
+    },
+    {
+     "name": "PBS NewsHour: Homeland Security officials were wrongly appointed, watchdog says",
+     "url": "https://www.pbs.org/newshour/politics/homeland-security-officials-were-wrongly-appointed-watchdog-says"
+    },
+    {
+     "name": "Lawfare: Top Homeland Security officials invalidly appointed, GAO rules",
+     "url": "https://www.lawfaremedia.org/article/top-homeland-security-officials-were-invalidly-appointed-gao-rules"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "picontractor",
+   "area": "biden",
+   "level": "president",
+   "title": "Georgia v. President: Biden's federal-contractor vaccine mandate blocked as beyond his Procurement Act power",
+   "grade": "g2",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Executive Order 14042 (September 2021) required employees of federal contractors to be vaccinated against COVID-19. A Georgia district court issued a nationwide injunction in December 2021, and on August 26, 2022, the Eleventh Circuit held the President likely exceeded his authority under the Federal Property and Administrative Services Act, while narrowing the injunction to the plaintiff states and a contractors' trade group. The administration later ended the requirement in 2023.",
+   "response": "The administration argued vaccinated workforces made contractors more efficient, a proper procurement goal, and stopped enforcing the mandate where enjoined.",
+   "sources": [
+    {
+     "name": "Justia: State of Georgia v. President of the United States, No. 21-14269 (11th Cir. 2022)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca11/21-14269/21-14269-2022-08-26.html"
+    },
+    {
+     "name": "Mayer Brown: Eleventh Circuit affirms injunction against contractor vaccine mandate",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2022/08/us-eleventh-circuit-affirms-injunction-against-federal-contractor-vaccine-mandates-but-limits-previously-nationwide-scope"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pisave",
+   "area": "trump2",
+   "level": "president",
+   "title": "Missouri v. Biden: Eighth Circuit blocks Biden's SAVE student-loan repayment plan",
+   "grade": "g2",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After Biden v. Nebraska voided his first loan forgiveness plan in 2023, the Biden Education Department created the SAVE income-driven repayment plan, estimated to cost hundreds of billions of dollars. Republican-led states sued; the Eighth Circuit blocked it in 2024 and, on February 18, 2025, held that Secretary Cardona had likely 'gone well beyond' his authority, extending the injunction to forgiveness under the REPAYE plan. The Trump administration later agreed in a settlement with Missouri to end SAVE.",
+   "response": "The Biden administration said the Higher Education Act authorized income-driven repayment and that SAVE lowered payments for millions of borrowers.",
+   "sources": [
+    {
+     "name": "JURIST: US appeals court blocks Biden student debt relief plan",
+     "url": "https://www.jurist.org/news/2025/02/us-appeals-court-blocks-biden-administration-student-debt-relief-plan/"
+    },
+    {
+     "name": "ABA Journal: 8th Circuit blocks Biden's student loan repayment plan",
+     "url": "https://abajournal.com/syndicated/article/8th-circuit-blocks-bidens-student-loan-repayment-plan"
+    },
+    {
+     "name": "Missouri Attorney General: Eighth Circuit blocks plan",
+     "url": "https://ago.mo.gov/eighth-circuit-sides-with-attorney-general-bailey-blocks-biden-harris-illegal-student-loan-scheme"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "pilawfirms",
+   "area": "trump2",
+   "level": "president",
+   "title": "Judges strike down Trump's executive orders punishing law firms",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March–April 2025 Trump issued orders against Perkins Coie, Jenner & Block, WilmerHale and Susman Godfrey, firms tied to his opponents or the Mueller inquiry, suspending security clearances, restricting access to federal buildings and threatening clients' government contracts. Four different federal judges, including two Bush appointees, permanently blocked all four between May and June 2025, finding violations of the First and Fifth Amendments; Judge Beryl Howell called the Perkins Coie order an unprecedented attack. Nine other firms avoided orders by pledging about $940 million in free legal work.",
+   "response": "The White House said the firms had 'weaponized' the legal system and appealed the rulings.",
+   "sources": [
+    {
+     "name": "NPR: A fourth judge blocks a Trump order targeting a law firm",
+     "url": "https://www.npr.org/2025/06/27/g-s1-70443/trump-law-firm-susman-godfrey-ruling"
+    },
+    {
+     "name": "PBS NewsHour: Judge blocks Trump order targeting Perkins Coie",
+     "url": "https://www.pbs.org/newshour/politics/judge-blocks-trump-executive-order-targeting-elite-law-firm-perkins-coie"
+    },
+    {
+     "name": "EFF: Judges stand with law firms against Trump's executive orders",
+     "url": "https://eff.org/deeplinks/2025/06/judges-stand-law-firms-and-eff-against-trumps-executive-orders"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "pislaughter",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump v. Slaughter: Supreme Court upholds Trump's firing of FTC commissioner, overruling Humphrey's Executor",
+   "grade": "wn",
+   "date": "2025–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump removed Democratic FTC Commissioner Rebecca Kelly Slaughter in March 2025 without the cause the FTC Act required; a lower court ruled the removal unlawful and ordered her reinstated. On June 29, 2026, the Supreme Court ruled 6–3 (Chief Justice Roberts) that the firing was lawful and that 'if anything more is left of Humphrey's, we overrule it,' while saying the ruling does not reach the Federal Reserve. The same day, in a 5–4 order, it let Fed Governor Lisa Cook stay in office while her case proceeds.",
+   "response": "Justice Sotomayor's dissent called the majority's conclusion 'grievously wrong.' The White House called it a victory for the President's constitutional authority over the executive branch.",
+   "sources": [
+    {
+     "name": "NPR: Supreme Court cements Trump's power over agencies long considered independent",
+     "url": "https://www.npr.org/2026/06/29/NX-S1-5816232/supreme-court-ftc-independent-agencies-humphreys-executor"
+    },
+    {
+     "name": "Ballotpedia News: Supreme Court rules 6-3 for presidential removal of commissioners",
+     "url": "https://news.ballotpedia.org/2026/07/01/u-s-supreme-court-rules-6-3-for-presidential-removal-of-independent-agency-commissioners/"
+    },
+    {
+     "name": "CBS News: Supreme Court, Trump, FTC and Humphrey's Executor",
+     "url": "https://cbsnews.com/news/supreme-court-trump-ftc-slaughter-humphreys-executor"
     }
    ],
    "subject": "us-presidency",
@@ -54842,6 +55554,349 @@
    "to": "ufaaro24",
    "type": "timing_or_shared_actors",
    "why": "AARO's historical review revisited claims dating to 1945, including Roswell-era allegations."
+  },
+  {
+   "id": "L1954",
+   "from": "hbarreme",
+   "to": "pigilchrist",
+   "type": "timing_or_shared_actors",
+   "why": "Both early rulings hold that a president's orders cannot go beyond what Congress authorized, Barreme for Adams's naval seizure and Gilchrist for Jefferson's embargo enforcement."
+  },
+  {
+   "id": "L1955",
+   "from": "pigilchrist",
+   "to": "tariffs",
+   "type": "timing_or_shared_actors",
+   "why": "The principle that an executive order cannot reach past its statute, first applied to Jefferson's embargo, was tested again when courts reviewed tariffs imposed under IEEPA."
+  },
+  {
+   "id": "L1956",
+   "from": "hbankwar",
+   "to": "pikendall",
+   "type": "timing_or_shared_actors",
+   "why": "Amos Kendall, the Jackson adviser who helped plan the removal of the Bank deposits, was the Postmaster General ordered to obey Congress in Kendall v. United States."
+  },
+  {
+   "id": "L1957",
+   "from": "hcensure",
+   "to": "pikendall",
+   "type": "timing_or_shared_actors",
+   "why": "Both clashes came out of Jacksonian claims that executive officers answer only to the President, rejected by the Senate in 1834 and by the Court in 1838."
+  },
+  {
+   "id": "L1958",
+   "from": "hmarbury",
+   "to": "pikendall",
+   "type": "documented_sequence",
+   "why": "Kendall applied Marbury's distinction between discretionary and ministerial duties and actually issued the mandamus Marbury had withheld."
+  },
+  {
+   "id": "L1959",
+   "from": "pinira",
+   "to": "ncourtpack",
+   "type": "documented_sequence",
+   "why": "The 1935 rulings voiding New Deal measures such as the NIRA codes drove Roosevelt to propose expanding the Court in 1937."
+  },
+  {
+   "id": "L1960",
+   "from": "pinira",
+   "to": "khumphrey",
+   "type": "timing_or_shared_actors",
+   "why": "Schechter and Humphrey's Executor were both decided on May 27, 1935, 'Black Monday' for Roosevelt's administration."
+  },
+  {
+   "id": "L1961",
+   "from": "nincarceration",
+   "to": "piendo",
+   "type": "documented_sequence",
+   "why": "Endo's petition challenged detention under the program created by Executive Order 9066 and led to the camps' closing."
+  },
+  {
+   "id": "L1962",
+   "from": "nkorematsu",
+   "to": "piendo",
+   "type": "timing_or_shared_actors",
+   "why": "Endo and Korematsu were decided the same day: the Court upheld exclusion but barred detaining loyal citizens."
+  },
+  {
+   "id": "L1963",
+   "from": "nincarceration",
+   "to": "picwric",
+   "type": "documented_sequence",
+   "why": "The congressional commission reviewed Executive Order 9066 and found the incarceration was not justified by military necessity."
+  },
+  {
+   "id": "L1964",
+   "from": "picwric",
+   "to": "picla1988",
+   "type": "documented_sequence",
+   "why": "The Civil Liberties Act of 1988 enacted the commission's recommended apology and $20,000 redress payments."
+  },
+  {
+   "id": "L1965",
+   "from": "picwric",
+   "to": "nkorematsu",
+   "type": "documented_sequence",
+   "why": "Evidence the commission and researchers uncovered supported the 1983 coram nobis ruling vacating Korematsu's conviction."
+  },
+  {
+   "id": "L1966",
+   "from": "picla1988",
+   "to": "ptravelban",
+   "type": "timing_or_shared_actors",
+   "why": "In upholding the third travel ban, Trump v. Hawaii declared Korematsu 'gravely wrong,' the repudiation the 1988 Act had already made in law."
+  },
+  {
+   "id": "L1967",
+   "from": "pikeith",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "Keith required warrants for domestic security wiretaps and left foreign intelligence open, which Congress addressed with FISA in 1978."
+  },
+  {
+   "id": "L1968",
+   "from": "pikeith",
+   "to": "wchurch",
+   "type": "timing_or_shared_actors",
+   "why": "The Church Committee documented the warrantless surveillance practices the Keith decision rejected."
+  },
+  {
+   "id": "L1969",
+   "from": "pikeith",
+   "to": "pnsawiretap",
+   "type": "documented_sequence",
+   "why": "Bush's warrantless NSA program revived the claim of inherent presidential surveillance power that Keith had limited for domestic cases."
+  },
+  {
+   "id": "L1970",
+   "from": "picoxfiring",
+   "to": "wusvnixon",
+   "type": "documented_sequence",
+   "why": "After the Cox firing, his successor Jaworski pursued the tapes subpoena to the Supreme Court in United States v. Nixon."
+  },
+  {
+   "id": "L1971",
+   "from": "picoxfiring",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "Public outrage over the Saturday Night Massacre prompted the House Judiciary Committee's impeachment inquiry."
+  },
+  {
+   "id": "L1972",
+   "from": "picoxfiring",
+   "to": "weiga",
+   "type": "documented_sequence",
+   "why": "The firing of Cox led Congress to create a statutory independent counsel in the Ethics in Government Act of 1978."
+  },
+  {
+   "id": "L1973",
+   "from": "pipocketveto",
+   "to": "wtrainnyc",
+   "type": "timing_or_shared_actors",
+   "why": "Both rulings rejected Nixon's attempts to nullify laws Congress had passed, by pocket veto and by impoundment."
+  },
+  {
+   "id": "L1974",
+   "from": "pipocketveto",
+   "to": "wica",
+   "type": "timing_or_shared_actors",
+   "why": "Congress pushed back on Nixon's ways of avoiding enacted laws in the same period through the courts and the 1974 Impoundment Control Act."
+  },
+  {
+   "id": "L1975",
+   "from": "piboland",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "The Boland violations the committees found were part of the conduct for which Iran-Contra officials were later prosecuted."
+  },
+  {
+   "id": "L1976",
+   "from": "piboland",
+   "to": "yreagandenial",
+   "type": "timing_or_shared_actors",
+   "why": "The committees' report and Reagan's public denials address the same arms-for-hostages and Contra funding operation."
+  },
+  {
+   "id": "L1977",
+   "from": "piboland",
+   "to": "pircpardons",
+   "type": "documented_sequence",
+   "why": "Bush's 1992 pardons ended the cases against officials involved in the activities the committees described."
+  },
+  {
+   "id": "L1978",
+   "from": "piboland",
+   "to": "kapprops",
+   "type": "documented_sequence",
+   "why": "Boland was an exercise of Congress's power of the purse, which the NSC staff evaded by finding outside money."
+  },
+  {
+   "id": "L1979",
+   "from": "pilineitem",
+   "to": "wica",
+   "type": "timing_or_shared_actors",
+   "why": "Both the 1974 Impoundment Act and the line-item veto dealt with presidential power to cancel spending; the Court held only Congress can repeal enacted items."
+  },
+  {
+   "id": "L1980",
+   "from": "pilineitem",
+   "to": "impound",
+   "type": "timing_or_shared_actors",
+   "why": "Clinton v. City of New York is cited against claims that a president can unilaterally cancel appropriated funds, at issue in the 2025–2026 withholding fights."
+  },
+  {
+   "id": "L1981",
+   "from": "gmerryman",
+   "to": "piboumediene",
+   "type": "timing_or_shared_actors",
+   "why": "Boumediene is the modern ruling on habeas suspension, the power Lincoln claimed and Taney disputed in Merryman."
+  },
+  {
+   "id": "L1982",
+   "from": "gmilligan",
+   "to": "pihamdan",
+   "type": "timing_or_shared_actors",
+   "why": "Hamdan, like Milligan, limited military trials ordered by the executive in wartime."
+  },
+  {
+   "id": "L1983",
+   "from": "pirasul",
+   "to": "pihamdan",
+   "type": "documented_sequence",
+   "why": "After Rasul opened federal courts to Guantanamo detainees, Hamdan's habeas petition challenged the military commissions."
+  },
+  {
+   "id": "L1984",
+   "from": "pihamdan",
+   "to": "piboumediene",
+   "type": "documented_sequence",
+   "why": "Congress answered Hamdan with the Military Commissions Act of 2006, whose habeas-stripping provision Boumediene struck down."
+  },
+  {
+   "id": "L1985",
+   "from": "pihamdi",
+   "to": "nyoungstown",
+   "type": "timing_or_shared_actors",
+   "why": "Hamdi's 'blank check' line and its limits on the President in wartime draw on Youngstown's framework for presidential power."
+  },
+  {
+   "id": "L1986",
+   "from": "pihamdan",
+   "to": "ptorturememo",
+   "type": "timing_or_shared_actors",
+   "why": "The administration's position that Geneva Common Article 3 did not apply, rejected in Hamdan, was the premise of the OLC interrogation memos."
+  },
+  {
+   "id": "L1987",
+   "from": "pihamdan",
+   "to": "pciatorture",
+   "type": "timing_or_shared_actors",
+   "why": "Hamdan's holding that Common Article 3 applies to al-Qaeda detainees bore on the CIA interrogation program the Senate later documented."
+  },
+  {
+   "id": "L1988",
+   "from": "pnsawiretap",
+   "to": "pibulk215",
+   "type": "timing_or_shared_actors",
+   "why": "Bulk call-records collection grew out of the post-9/11 NSA programs and was moved under FISA court orders, as the wiretapping was."
+  },
+  {
+   "id": "L1989",
+   "from": "pibulk215",
+   "to": "wfisa",
+   "type": "documented_sequence",
+   "why": "The Second Circuit read the FISA business-records provision narrowly, and Congress rewrote it in the USA Freedom Act."
+  },
+  {
+   "id": "L1990",
+   "from": "piburwell",
+   "to": "kapprops",
+   "type": "documented_sequence",
+   "why": "The court held the cost-sharing payments violated the Appropriations Clause's rule that no money be drawn without a law."
+  },
+  {
+   "id": "L1991",
+   "from": "piburwell",
+   "to": "impound",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern the power of the purse: Obama spent money Congress had not appropriated, while the 2025–2026 cases involve withholding money it had."
+  },
+  {
+   "id": "L1992",
+   "from": "pitravel1",
+   "to": "ptravelban",
+   "type": "documented_sequence",
+   "why": "After courts blocked the first order, the administration issued revised versions, and the third was upheld in Trump v. Hawaii."
+  },
+  {
+   "id": "L1993",
+   "from": "pisanctuary",
+   "to": "impound",
+   "type": "timing_or_shared_actors",
+   "why": "The Ninth Circuit's holding that a president cannot withhold appropriated grants without Congress anticipates the 2025–2026 funding-withholding rulings."
+  },
+  {
+   "id": "L1994",
+   "from": "pisanctuary",
+   "to": "pborderwall",
+   "type": "timing_or_shared_actors",
+   "why": "Both Ninth Circuit rulings held that Trump could not redirect or condition federal funds beyond what Congress authorized."
+  },
+  {
+   "id": "L1995",
+   "from": "piasylum18",
+   "to": "aea",
+   "type": "timing_or_shared_actors",
+   "why": "Both are attempts to bar or remove migrants by presidential proclamation that courts found conflicted with immigration statutes."
+  },
+  {
+   "id": "L1996",
+   "from": "piwolfgao",
+   "to": "igs",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Trump's use of acting officials and removals to control oversight and agency leadership while avoiding Senate confirmation."
+  },
+  {
+   "id": "L1997",
+   "from": "picontractor",
+   "to": "poshamandate",
+   "type": "timing_or_shared_actors",
+   "why": "Both Biden COVID vaccine requirements, for large employers and federal contractors, were blocked as beyond statutory authority."
+  },
+  {
+   "id": "L1998",
+   "from": "pisave",
+   "to": "pstudentloans",
+   "type": "documented_sequence",
+   "why": "SAVE followed the Court's rejection of Biden's first forgiveness plan, and the Eighth Circuit relied on Biden v. Nebraska to block it."
+  },
+  {
+   "id": "L1999",
+   "from": "pilawfirms",
+   "to": "univ",
+   "type": "timing_or_shared_actors",
+   "why": "The law-firm orders and the university funding cuts were parallel 2025 pressure campaigns that courts found violated the First Amendment."
+  },
+  {
+   "id": "L2000",
+   "from": "pislaughter",
+   "to": "khumphrey",
+   "type": "documented_sequence",
+   "why": "Trump v. Slaughter overruled what remained of Humphrey's Executor, the 1935 precedent protecting FTC commissioners from at-will removal."
+  },
+  {
+   "id": "L2001",
+   "from": "gmyers",
+   "to": "pislaughter",
+   "type": "documented_sequence",
+   "why": "The Slaughter majority relied on Myers v. United States's view of presidential removal power."
+  },
+  {
+   "id": "L2002",
+   "from": "pislaughter",
+   "to": "cook",
+   "type": "timing_or_shared_actors",
+   "why": "Decided the same day, the Court carved out the Federal Reserve and let Lisa Cook stay in office pending her case."
   }
  ],
  "threads": [
