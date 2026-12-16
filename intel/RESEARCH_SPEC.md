@@ -62,3 +62,6 @@ Write exactly one JSON file at the path your task gives you:
 ## Proven conspiracies and cover-ups (added 2026-12-16)
 If an item is a secret plan or cover-up by officials or companies that was later CONFIRMED by an official record, add `"tag": "proven_conspiracy"`. Official records include congressional investigations (Church, Pike, Rockefeller Commission, Kerry), declassified documents, inspector-general reports, court verdicts or pleas, and a company's own internal documents produced in litigation. In the finding, say which record confirmed it.
 Never tag or include theories that no official record confirmed. If a claim is partly confirmed, describe only the confirmed part, and say what remains unproven.
+
+## File sections (added 2026-12-16)
+Optional item field "collection": one of jfk, watergate, agencies, sept11, epstein, moon, ufo, area51. The main map's Files menu filters on it.

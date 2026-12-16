@@ -1998,7 +1998,8 @@
    "party": "Republican",
    "year": 2026,
    "era": "trump2",
-   "level": "president"
+   "level": "president",
+   "collection": "epstein"
   },
   {
    "id": "epsteinDOJ",
@@ -2025,7 +2026,8 @@
    "party": "Republican",
    "year": 2026,
    "era": "trump2",
-   "level": "executive"
+   "level": "executive",
+   "collection": "epstein"
   },
   {
    "id": "wsj",
@@ -2121,7 +2123,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "pircpardons",
@@ -2497,7 +2500,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pnsawiretap",
@@ -2523,7 +2527,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "phalliburton",
@@ -6372,7 +6377,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "nguat54",
@@ -6398,7 +6404,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "nkefauver",
@@ -6558,7 +6565,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "sept11"
   },
   {
    "id": "nhighways",
@@ -7035,7 +7043,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "wcointelpro",
@@ -7062,7 +7071,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "wmkultra",
@@ -7089,7 +7099,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "wtuskegee",
@@ -7116,7 +7127,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "wpike",
@@ -7169,7 +7181,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "watergate"
   },
   {
    "id": "wusvnixon",
@@ -7225,7 +7238,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "wnixonfitz",
@@ -7524,7 +7538,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "watergate"
   },
   {
    "id": "wsenethics",
@@ -7599,7 +7614,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "weiga",
@@ -7625,7 +7641,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "wigact",
@@ -7677,7 +7694,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "wlockheed",
@@ -7827,7 +7845,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "wconnally",
@@ -17870,7 +17889,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "klance",
@@ -18878,7 +18898,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epoigmcc",
@@ -18904,7 +18925,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epjpmvictims",
@@ -18926,7 +18948,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epjpmusvi",
@@ -18952,7 +18975,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epdbnydfs",
@@ -18978,7 +19002,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epdbvictims",
@@ -19004,7 +19029,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epstaley",
@@ -19030,7 +19056,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epleonblack",
@@ -19056,7 +19083,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epacosta",
@@ -19082,7 +19110,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epmaxwellconv",
@@ -19108,7 +19137,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epmemo",
@@ -19134,7 +19164,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epefta",
@@ -19164,7 +19195,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epdojdump",
@@ -19194,7 +19226,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epandrewsettle",
@@ -19220,7 +19253,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "epstein"
   },
   {
    "id": "epandrewtitles",
@@ -19250,7 +19284,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epmandelson",
@@ -19276,7 +19311,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epsummers",
@@ -19302,7 +19338,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epgates",
@@ -19328,7 +19365,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epwexner",
@@ -19354,7 +19392,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epnpa",
@@ -19381,7 +19420,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "epstein"
   },
   {
    "id": "epsdny",
@@ -19407,7 +19447,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epbirthdaybook",
@@ -19433,7 +19474,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epclinton",
@@ -19463,7 +19505,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "eptrumpprobe",
@@ -19489,7 +19532,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epmit",
@@ -19515,7 +19559,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "epstein"
   },
   {
    "id": "epandrewarrest",
@@ -19545,7 +19590,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "epmandelsonprobe",
@@ -19575,7 +19621,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "halyonexpel",
@@ -27468,7 +27515,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "jlmongoose",
@@ -27498,7 +27546,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "jlexner",
@@ -27648,7 +27697,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "jlwarren",
@@ -27678,7 +27728,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jl64convention",
@@ -27708,7 +27759,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "jlpentpapers",
@@ -27828,7 +27880,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "cftheranos",
@@ -29335,7 +29388,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "epstein"
   },
   {
    "id": "muamparty",
@@ -35181,7 +35235,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfhostynote",
@@ -35212,7 +35267,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfschweiker",
@@ -35239,7 +35295,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfhsca",
@@ -35265,7 +35322,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfnasacoustics",
@@ -35291,7 +35349,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "jfk"
   },
   {
    "id": "jfjoannides",
@@ -35322,7 +35381,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfrecordsact",
@@ -35348,7 +35408,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "jfk"
   },
   {
    "id": "jfarrb",
@@ -35374,7 +35435,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "jfk"
   },
   {
    "id": "jftrump2017",
@@ -35404,7 +35466,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "jfk"
   },
   {
    "id": "jfbidendelay",
@@ -35434,7 +35497,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "jfk"
   },
   {
    "id": "jfeo2025",
@@ -35460,7 +35524,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "jfmar2025",
@@ -35486,7 +35551,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "jfssnleak",
@@ -35512,7 +35578,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "jfrfkfiles",
@@ -35538,7 +35605,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "jfmlkfiles",
@@ -35568,7 +35636,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "jfkingletter",
@@ -35599,7 +35668,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfrayplea",
@@ -35621,7 +35691,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfhscaking",
@@ -35643,7 +35714,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfjowers",
@@ -35669,7 +35741,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "jfk"
   },
   {
    "id": "jfdojking",
@@ -35695,7 +35768,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "jfk"
   },
   {
    "id": "jfsirhan",
@@ -35721,7 +35795,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "jfk"
   },
   {
    "id": "jfsirhanparole",
@@ -35748,7 +35823,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "jfk"
   },
   {
    "id": "jfoversight25",
@@ -35774,7 +35850,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "jfk"
   },
   {
    "id": "pcleaded",
@@ -36549,7 +36626,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnjointinq",
@@ -36571,7 +36649,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nn28pages",
@@ -36601,7 +36680,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnfbicia2005",
@@ -36627,7 +36707,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nncommission",
@@ -36653,7 +36734,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnmihdhar",
@@ -36683,7 +36765,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnpdb",
@@ -36713,7 +36796,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnnorad",
@@ -36743,7 +36827,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nntapes",
@@ -36774,7 +36859,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnencore",
@@ -36804,7 +36890,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "sept11"
   },
   {
    "id": "nnbideneo",
@@ -36830,7 +36917,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "sept11"
   },
   {
    "id": "nnjasta",
@@ -36860,7 +36948,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnsaudisuit",
@@ -36890,7 +36979,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "sept11"
   },
   {
    "id": "nnsaddamlink",
@@ -36920,7 +37010,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnirtpa",
@@ -36950,7 +37041,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnzadroga",
@@ -36976,7 +37068,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnvcf2019",
@@ -37002,7 +37095,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "sept11"
   },
   {
    "id": "nnliv",
@@ -37032,7 +37126,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "sept11"
   },
   {
    "id": "nnnist",
@@ -37062,7 +37157,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "sept11"
   },
   {
    "id": "nnksmplea",
@@ -37092,7 +37188,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "sept11"
   },
   {
    "id": "a5u2found",
@@ -37118,7 +37215,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "area51"
   },
   {
    "id": "a5oxcart",
@@ -37148,7 +37246,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "area51"
   },
   {
    "id": "a5stealth",
@@ -37170,7 +37269,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "area51"
   },
   {
    "id": "a5denial",
@@ -37197,7 +37297,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "area51"
   },
   {
    "id": "a5lazar",
@@ -37223,7 +37324,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "area51"
   },
   {
    "id": "a5burnsuits",
@@ -37253,7 +37355,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "area51"
   },
   {
    "id": "a5pd9545",
@@ -37279,7 +37382,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "area51"
   },
   {
    "id": "a5renewals",
@@ -37309,7 +37413,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "area51"
   },
   {
    "id": "a5kasza",
@@ -37339,7 +37444,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "area51"
   },
   {
    "id": "a5cia2013",
@@ -37370,7 +37476,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "area51"
   },
   {
    "id": "a5storm",
@@ -37400,7 +37507,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "area51"
   },
   {
    "id": "bbgold1895",
@@ -37622,7 +37730,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "bbhelms",
@@ -37652,7 +37761,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "bbittperjury",
@@ -38226,7 +38336,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "cuguatapology",
@@ -38279,7 +38390,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "cutrujillo",
@@ -38306,7 +38418,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "cudiem",
@@ -38422,7 +38535,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "cuschneider",
@@ -38453,7 +38567,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "cuchile73",
@@ -38480,7 +38595,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "cucondor",
@@ -38646,7 +38762,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "agencies"
   },
   {
    "id": "cujustcause",
@@ -38846,7 +38963,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efflagtrump",
@@ -38876,7 +38994,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efgrandjury",
@@ -38906,7 +39025,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efmaxtranscript",
@@ -38936,7 +39056,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efoversight",
@@ -38966,7 +39087,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efdememails",
@@ -38996,7 +39118,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efdischarge",
@@ -39022,7 +39145,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efdeadline",
@@ -39052,7 +39176,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efsullivan",
@@ -39082,7 +39207,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "efoigaudit",
@@ -39108,7 +39234,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "claims"
+   "era": "claims",
+   "collection": "epstein"
   },
   {
    "id": "ap11",
@@ -39134,7 +39261,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "moon"
   },
   {
    "id": "aphoax",
@@ -39164,7 +39292,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "moon"
   },
   {
    "id": "aplro",
@@ -39194,7 +39323,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "moon"
   },
   {
    "id": "ap1fire",
@@ -39224,7 +39354,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "moon"
   },
   {
    "id": "ap1senate",
@@ -39250,7 +39381,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "moon"
   },
   {
    "id": "apphillips",
@@ -39276,7 +39408,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "moon"
   },
   {
    "id": "pgnorthwoods",
@@ -39307,7 +39440,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgmockingbird",
@@ -39334,7 +39468,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgciajourn",
@@ -39361,7 +39496,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgpaperclip",
@@ -39392,7 +39528,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "pgshamrock",
@@ -39423,7 +39560,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "pgminaret",
@@ -39454,7 +39592,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgchaos",
@@ -39485,7 +39624,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgfamilyjewels",
@@ -39512,7 +39652,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgrockcomm",
@@ -39542,7 +39683,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pghtlingual",
@@ -39573,7 +39715,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "pghuston",
@@ -39631,7 +39774,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgtuskapology",
@@ -39658,7 +39802,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern",
-   "tag": "proven_conspiracy"
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   },
   {
    "id": "pgguatemala",
@@ -39720,7 +39865,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "agencies"
   },
   {
    "id": "pgseaspray",
@@ -39809,7 +39955,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "pgcontracoke",
@@ -39840,7 +39987,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "agencies"
   },
   {
    "id": "pgbulk215",
@@ -39871,7 +40019,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgfreedomact",
@@ -39897,7 +40046,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgclapper",
@@ -39928,7 +40078,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgtapes",
@@ -39959,7 +40110,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgsenatespy",
@@ -39986,7 +40138,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgcrossfire",
@@ -40012,7 +40165,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgsscireport",
@@ -40042,7 +40196,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "pgtillman",
@@ -40775,7 +40930,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "ufo"
   },
   {
    "id": "ufsign",
@@ -40801,7 +40957,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "ufo"
   },
   {
    "id": "ufbluebook",
@@ -40827,7 +40984,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "ufo"
   },
   {
    "id": "ufrobertson",
@@ -40853,7 +41011,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "ufo"
   },
   {
    "id": "ufu2cover",
@@ -40880,7 +41039,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "collection": "ufo"
   },
   {
    "id": "ufcondon",
@@ -40906,7 +41066,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "ufo"
   },
   {
    "id": "ufbbclose",
@@ -40932,7 +41093,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "ufo"
   },
   {
    "id": "ufarchives75",
@@ -40962,7 +41124,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "ufo"
   },
   {
    "id": "ufmogul94",
@@ -40988,7 +41151,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "ufo"
   },
   {
    "id": "ufgao95",
@@ -41014,7 +41178,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "ufo"
   },
   {
    "id": "ufcaseclosed97",
@@ -41040,7 +41205,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "ufo"
   },
   {
    "id": "ufhaines97",
@@ -41066,7 +41232,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "modern"
+   "era": "modern",
+   "collection": "ufo"
   },
   {
    "id": "ufaatip",
@@ -41092,7 +41259,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "ufo"
   },
   {
    "id": "ufodni21",
@@ -41118,7 +41286,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufodni22",
@@ -41140,7 +41309,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufhearing22",
@@ -41166,7 +41336,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufaaro22",
@@ -41192,7 +41363,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufgrusch",
@@ -41218,7 +41390,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufdisclosure23",
@@ -41244,7 +41417,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufaaro24",
@@ -41270,7 +41444,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "ufo"
   },
   {
    "id": "ufluna25",
@@ -41300,7 +41475,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump2"
+   "era": "trump2",
+   "collection": "ufo"
   },
   {
    "id": "pigilchrist",
@@ -41486,7 +41662,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "picoxfiring",
@@ -41732,7 +41909,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "piburwell",
@@ -42332,7 +42510,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpnsl2007",
@@ -42358,7 +42537,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpnsl2008",
@@ -42384,7 +42564,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpexigent",
@@ -42410,7 +42591,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpnslgag",
@@ -42436,7 +42618,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpusafreedom",
@@ -42458,7 +42641,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "gpdhsact",
@@ -42548,7 +42732,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "agencies"
   },
   {
    "id": "gplaoswar",
@@ -42579,7 +42764,8 @@
    "tag": "proven_conspiracy",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "gpsymington",
@@ -42605,7 +42791,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "gplaosbomb",
@@ -42744,7 +42931,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "agencies"
   },
   {
    "id": "fehiss",
@@ -42883,7 +43071,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "fehughesrebozo",
@@ -42909,7 +43098,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "fecorpgifts",
@@ -42939,7 +43129,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "fenixontax",
@@ -42965,7 +43156,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "collection": "watergate"
   },
   {
    "id": "feblaine",
@@ -43544,7 +43736,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "fmssciphase2",
@@ -43574,7 +43767,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "fmconwayhatch",
@@ -43678,7 +43872,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "biden",
+   "collection": "agencies"
   },
   {
    "id": "fmmccabe",
@@ -43704,7 +43899,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "agencies"
   },
   {
    "id": "fmcomeyig",
@@ -43730,7 +43926,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "agencies"
   },
   {
    "id": "fmblackwater",
@@ -43898,7 +44095,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "recent"
+   "era": "recent",
+   "collection": "agencies"
   },
   {
    "id": "fmvazquez",
@@ -44142,7 +44340,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "trump1"
+   "era": "trump1",
+   "collection": "agencies"
   }
  ],
  "links": [
