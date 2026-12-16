@@ -42714,6 +42714,780 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "founding"
+  },
+  {
+   "id": "feshad",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project SHAD: Navy ships sprayed with nerve agents and biological simulants; Pentagon denied for decades",
+   "grade": "dt",
+   "date": "1962–1973 (disclosed 2000–2002)",
+   "year": 1964,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "tag": "proven_conspiracy",
+   "finding": "Under Project 112 and its shipboard component SHAD (Shipboard Hazard and Defense), the Defense Department ran chemical and biological warfare tests from 1962 to 1973 involving about 6,000 service members, mostly Navy and Marine Corps. The department first described the tests as simulant-only; declassified fact sheets released from 2000 to May 2002 confirmed that several Pacific tests from 1964 to 1968 used live agents such as sarin and VX. Many participants were not told what they were exposed to. The confirmed record is the Defense Department's own declassified fact sheets and 2002 Senate testimony; long-term health effects studied by the National Academies remain disputed.",
+   "response": "The Defense Department said the tests were defensive, aimed at protecting ships against attack, and released fact sheets so the VA could contact veterans. The tests spanned the Kennedy, Johnson and Nixon administrations.",
+   "sources": [
+    {
+     "name": "VA Public Health: Project 112/SHAD",
+     "url": "https://www.publichealth.va.gov/exposures/shad/basics.asp"
+    },
+    {
+     "name": "Senate Hearing 107-861 (2002)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-107shrg84856/html/CHRG-107shrg84856.htm"
+    },
+    {
+     "name": "DoD release, May 23, 2002 (FAS)",
+     "url": "https://sgp.fas.org/news/2002/05/dod052302.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fehiss",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Former State Department official Alger Hiss convicted of perjury over Soviet espionage denials",
+   "grade": "g1",
+   "date": "1948–1950",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "After former Communist courier Whittaker Chambers told the House Un-American Activities Committee in 1948 that Hiss had passed State Department documents to Soviet intelligence in the 1930s, Hiss was indicted for perjury because the espionage statute of limitations had run. The first trial ended in a hung jury in July 1949; the second jury convicted him on two counts on January 21, 1950, and he was sentenced to five years.",
+   "response": "Hiss maintained his innocence until his death in 1996. Historians still debate parts of the case, though later releases such as the Venona decrypts are cited by many as supporting Chambers; Truman had called the HUAC probe a 'red herring.'",
+   "sources": [
+    {
+     "name": "FBI History: Alger Hiss",
+     "url": "https://www.fbi.gov/history/famous-cases/alger-hiss"
+    },
+    {
+     "name": "House History: HUAC and Hiss",
+     "url": "https://history.house.gov/HistoricalHighlight/Detail/35392?ret=True"
+    },
+    {
+     "name": "Teaching American History",
+     "url": "https://teachingamericanhistory.org/the-long-controversy-over-alger-hiss/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "feamerasia",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Amerasia case: 1,700 classified documents found at magazine; espionage charges collapse into minor pleas",
+   "grade": "g1",
+   "date": "1945–1950",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "In June 1945 agents raided the offices of Amerasia magazine and found about 1,700 classified State Department, Navy, OSS and Office of War Information documents; six people, including State Department diplomat John S. Service, were arrested. A grand jury declined to indict Service and others; editor Philip Jaffe pleaded guilty and another defendant pleaded no contest to unauthorized possession of government documents, and both received fines. Evidence from warrantless FBI break-ins weakened the prosecution.",
+   "response": "Defendants said the documents were used for journalism, not espionage. Republicans later charged a cover-up; a 1950 Senate (Tydings) subcommittee found no cover-up, a finding Sen. Joseph McCarthy disputed.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Amerasia Case",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/amerasia-case"
+    },
+    {
+     "name": "TIME: The Strange Case of Amerasia",
+     "url": "https://content.time.com/time/magazine/article/0,9171,812633,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "feinsull",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Utility magnate Samuel Insull acquitted of mail fraud after his holding-company empire collapses",
+   "grade": "g3",
+   "date": "1932–1935",
+   "year": 1934,
+   "party": "None",
+   "finding": "Samuel Insull's pyramid of utility holding companies, which controlled more than 85 corporations, collapsed in 1932, wiping out the savings of hundreds of thousands of small investors. Insull fled to Europe, was extradited from Turkey, and in 1934 was tried with his son and 15 others for using the mails to defraud; the jury acquitted all defendants. He was also acquitted on separate embezzlement and bankruptcy charges.",
+   "response": "Insull said his companies failed because of the Depression, not fraud, and testified that he had lost his own fortune.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Samuel Insull Trial 1934",
+     "url": "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934"
+    },
+    {
+     "name": "Encyclopedia of Chicago",
+     "url": "https://encyclopedia.chicagohistory.org/pages/2407.html"
+    },
+    {
+     "name": "American Heritage: The Fall of Samuel Insull",
+     "url": "https://americanheritage.com/fall-samuel-insull"
+    }
+   ],
+   "president": "Franklin D. Roosevelt",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "fepuhca",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Public Utility Holding Company Act of 1935 breaks up utility pyramids after the Insull crash",
+   "grade": "lw",
+   "date": "1935",
+   "year": 1935,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Congress passed the Public Utility Holding Company Act in 1935, including a 'death sentence' clause letting the SEC dissolve holding companies more than twice removed from operating utilities. The collapse of the Insull empire was central to the case for the law. It was repealed by the Energy Policy Act of 2005.",
+   "response": "Utility companies lobbied heavily against it, and a Senate probe exposed a utility-funded campaign of fake telegrams to Congress.",
+   "sources": [
+    {
+     "name": "EBSCO: Insull collapse prompts new federal regulation",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/insull-utilities-trusts-collapse-prompts-new-federal"
+    },
+    {
+     "name": "PBS: Electric Nation",
+     "url": "https://www.pbs.org/greatprojects/tour/electricnation_11.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "fefielding",
+   "area": "watergate",
+   "level": "president",
+   "title": "White House 'Plumbers' break into Ellsberg's psychiatrist's office; Ehrlichman, Liddy and two burglars convicted",
+   "grade": "g1",
+   "date": "1971–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "tag": "proven_conspiracy",
+   "finding": "In September 1971 the White House Special Investigations Unit ('Plumbers') burglarized the Beverly Hills office of Daniel Ellsberg's psychiatrist seeking material to discredit the Pentagon Papers leaker. In July 1974 a federal jury convicted domestic adviser John Ehrlichman, G. Gordon Liddy, Bernard Barker and Eugenio Martinez of conspiring to violate the psychiatrist's civil rights (18 U.S.C. 241); Ehrlichman was also convicted of perjury and sentenced to 20 months to five years. The D.C. Circuit affirmed in 1976. The break-in's disclosure in 1973 led the judge to dismiss the Espionage Act case against Ellsberg.",
+   "response": "Ehrlichman said he approved only a 'covert' operation to obtain the files, not a burglary, and acted in good faith for national security; the appeals court ruled good-faith belief in legality was no defense. Nixon called the Plumbers a national-security response to leaks.",
+   "sources": [
+    {
+     "name": "United States v. Ehrlichman, 546 F.2d 910 (Justia)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/546/910/204358/"
+    },
+    {
+     "name": "Nixon Library: Fielding break-in 50th anniversary",
+     "url": "https://nixonlibrary.gov/news/fielding-break-50th-anniversary"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fehughesrebozo",
+   "area": "watergate",
+   "level": "president",
+   "title": "Howard Hughes's $100,000 cash to Nixon friend Bebe Rebozo, held three years and returned",
+   "grade": "g4",
+   "date": "1969–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Billionaire Howard Hughes's aides delivered $100,000 in cash to Nixon confidant Charles 'Bebe' Rebozo in 1969–1970, while Hughes had antitrust and other matters before the administration. Rebozo said he kept the money in a safe-deposit box and returned it in 1973; Nixon lawyer Herbert Kalmbach testified Rebozo told him some had gone to Nixon's brothers and secretary. The Senate Watergate Committee investigated in a dedicated hearing series and the special prosecutor's task force probed it; no one was charged.",
+   "response": "Rebozo said the cash was a campaign contribution held untouched and returned; Nixon denied any of it was used for his benefit.",
+   "sources": [
+    {
+     "name": "National Archives: Hughes-Rebozo investigation records",
+     "url": "https://www.archives.gov/research/investigations/watergate/hughes-investigation.html"
+    },
+    {
+     "name": "TIME: The $100,000 Misunderstanding",
+     "url": "https://content.time.com/time/magazine/article/0,9171,943658,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fecorpgifts",
+   "area": "watergate",
+   "level": "business",
+   "title": "Gulf Oil, American Airlines, Goodyear and other firms plead guilty to illegal corporate gifts to Nixon's 1972 campaign",
+   "grade": "g1",
+   "date": "1973–1975",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "Watergate Special Prosecutor Archibald Cox's office charged corporations and executives with violating the federal ban on corporate campaign contributions; Gulf Oil ($100,000), American Airlines ($55,000), Goodyear ($40,000), Braniff and others pleaded guilty in 1973, followed by more firms through 1975. Fines were small, typically $5,000 per company and $1,000 per officer. Follow-on SEC enforcement uncovered corporate slush funds and foreign bribes, feeding into the 1976 SEC report on questionable payments.",
+   "response": "Several companies said they were solicited by Nixon fund-raisers and feared consequences if they refused; American Airlines disclosed its gift voluntarily.",
+   "sources": [
+    {
+     "name": "TIME: Two Kinds of Losers (1973)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,907765,00.html"
+    },
+    {
+     "name": "SEC Historical Society: Watergate and enforcement",
+     "url": "https://www.sechistorical.org/museum/galleries/enf/enf04c_watergate.php"
+    },
+    {
+     "name": "National Archives: Campaign contributions task force",
+     "url": "https://www.archives.gov/research/investigations/watergate/campaign-contributions.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fenixontax",
+   "area": "watergate",
+   "level": "president",
+   "title": "Joint tax committee finds Nixon's papers deduction improper; he pays about $465,000 in back taxes and interest",
+   "grade": "g2",
+   "date": "1973–1974",
+   "year": 1974,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "After reports that Nixon paid very little income tax in 1970–1971, he asked Congress's Joint Committee on Internal Revenue Taxation to review his returns. In April 1974 the committee and the IRS found that a deduction of about $576,000 for donating his vice-presidential papers was improper (the deed was backdated after the deadline) and that some income went unreported; the IRS assessed a deficiency of $432,787 plus interest. The committee made no finding of fraud; a White House aide and a lawyer were later charged over the backdated deed.",
+   "response": "Nixon said he relied on his advisers, had asked for the review himself, and agreed to pay the full amount.",
+   "sources": [
+    {
+     "name": "National Archives: Nixon taxes investigation",
+     "url": "https://www.archives.gov/research/investigations/watergate/nixon-taxes.html"
+    },
+    {
+     "name": "American Presidency Project: White House statement on tax returns",
+     "url": "https://www.presidency.ucsb.edu/documents/white-house-statement-about-the-presidents-income-tax-returns"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "feblaine",
+   "area": "civilwar",
+   "level": "congress",
+   "title": "Mulligan letters: Speaker James G. Blaine (R-ME) accused of favors for a railroad; House probe fades",
+   "grade": "g4",
+   "date": "1876–1884",
+   "year": 1876,
+   "party": "Republican",
+   "finding": "In 1876 a House committee investigated whether Blaine, while Speaker, had used his office to help the Little Rock and Fort Smith Railroad in exchange for profitable bond deals. Bookkeeper James Mulligan testified he held Blaine's letters to Boston businessman Warren Fisher; Blaine obtained them and read selected passages on the House floor on June 5, 1876. The inquiry ended without findings after Blaine moved to the Senate; more letters ('Burn this letter') resurfaced in 1884 and hurt his presidential campaign.",
+   "response": "Blaine denied wrongdoing and said the letters showed only ordinary business dealings.",
+   "sources": [
+    {
+     "name": "Encyclopedia.com: Mulligan Letters",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/mulligan-letters"
+    },
+    {
+     "name": "House History: James G. Blaine",
+     "url": "https://history.house.gov/People/Detail/9445"
+    },
+    {
+     "name": "HarpWeek: 1884 election overview",
+     "url": "https://elections.harpweek.com/1884/Overview-1884-4.asp"
+    }
+   ],
+   "president": "Ulysses S. Grant",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "fesandcreek",
+   "area": "civilwar",
+   "level": "executive",
+   "title": "Sand Creek massacre: congressional committee condemns Col. Chivington; no one tried",
+   "grade": "g2",
+   "date": "1864–1865",
+   "year": 1864,
+   "president": "Abraham Lincoln",
+   "party": "None",
+   "finding": "On November 29, 1864, Colorado volunteer troops under Col. John Chivington attacked a Cheyenne and Arapaho camp at Sand Creek that believed it was under U.S. protection, killing more than 150 people, mostly women, children and elderly. The Joint Committee on the Conduct of the War's January 1865 report called it a deliberately planned 'foul and dastardly massacre' and urged removal of territorial Governor John Evans, who was forced to resign; an Army commission also condemned it. Chivington had left the service and was never court-martialed. The 1865 Little Arkansas Treaty acknowledged U.S. responsibility and promised reparations.",
+   "response": "Chivington testified that the camp was hostile and that he fought a legitimate battle; the committee rejected his account.",
+   "sources": [
+    {
+     "name": "National Park Service: John Chivington",
+     "url": "https://www.nps.gov/people/john-chivington.htm"
+    },
+    {
+     "name": "Joint Committee report, Massacre of Cheyenne Indians (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01277_00_00-021-0026-0000/pdf/SERIALSET-01277_00_00-021-0026-0000.pdf"
+    },
+    {
+     "name": "Northwestern University John Evans Study Committee report",
+     "url": "https://www.northwestern.edu/faculty-senate/documents/faculty-assembly/Assembly_2014_June_2_14/FULL%20REPORT%20John%20Evans%20Committee%20Report%20Sand%20Creek%20Massacre.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "fecruikshank",
+   "area": "civilwar",
+   "level": "courts",
+   "title": "Colfax massacre convictions voided: United States v. Cruikshank limits federal power over private violence",
+   "grade": "lw",
+   "date": "1873–1876",
+   "year": 1876,
+   "president": "Ulysses S. Grant",
+   "party": "Both",
+   "finding": "On April 13, 1873, an armed white mob killed an estimated 60 to 150 Black men at Colfax, Louisiana, in a dispute over control of local government. Federal prosecutors indicted 97 men under the Enforcement Act of 1870 but convicted only three. On March 27, 1876, the Supreme Court overturned those convictions, holding that the Fourteenth Amendment restrains only states, not private individuals, and that the indictments were defective. The ruling crippled federal prosecution of paramilitary groups such as the White League.",
+   "response": "Chief Justice Waite's opinion said protecting citizens from private violence was the states' job; the Grant administration's prosecutors had argued for federal authority.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: U.S. v. Cruikshank",
+     "url": "https://www.fjc.gov/history/timeline/us-v-cruikshank"
+    },
+    {
+     "name": "Supreme Court Historical Society: U.S. v. Cruikshank",
+     "url": "https://civics.supremecourthistory.org/article/united-states-v-cruikshank/"
+    },
+    {
+     "name": "ABA Journal: Colfax massacre convictions tossed",
+     "url": "https://www.abajournal.com/magazine/article/colfax-massacre-convictions-tossed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "fetulsa",
+   "area": "gilded",
+   "level": "state",
+   "state": "OK",
+   "title": "Tulsa race massacre: state commission finds city officials deputized and armed the mob; no one ever prosecuted",
+   "grade": "dt",
+   "date": "1921 (commission report 2001)",
+   "year": 1921,
+   "party": "None",
+   "finding": "On May 31–June 1, 1921, a white mob destroyed the Black Greenwood district of Tulsa, killing an estimated 75 to 300 people and burning more than 35 blocks. Oklahoma's Tulsa Race Riot Commission reported in 2001 that city officials deputized and armed many of those who looted, burned and killed, and that 'not one of these criminal acts was then or ever has been prosecuted or punished by the government at any level.' The commission recommended reparations; a 2025 Justice Department review chronicled the massacre but found no one left to prosecute.",
+   "response": "At the time, officials and a grand jury blamed Black residents for the violence. The city later apologized (2021, by the mayor), but neither city nor state paid the recommended reparations.",
+   "sources": [
+    {
+     "name": "Human Rights Watch: U.S. failed justice 100 years after Tulsa",
+     "url": "https://www.hrw.org/news/2021/05/22/us-failed-justice-100-years-after-tulsa-race-massacre"
+    },
+    {
+     "name": "Justice Department review of the Tulsa Race Massacre",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-results-review-and-evaluation-tulsa-race-massacre"
+    },
+    {
+     "name": "U.S. Commission on Civil Rights statement (2021)",
+     "url": "https://www.usccr.gov/news/2021/us-commission-civil-rights-marks-100th-anniversary-tulsa-race-massacre"
+    }
+   ],
+   "president": "Warren G. Harding",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "femoore",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Moore v. Dempsey: Supreme Court voids Arkansas death sentences from mob-dominated Elaine trials",
+   "grade": "lw",
+   "date": "1919–1923",
+   "year": 1923,
+   "party": "Both",
+   "finding": "After the 1919 Elaine massacre in Phillips County, Arkansas, which grew out of Black sharecroppers' efforts to organize, twelve Black men were sentenced to death after trials lasting minutes before a jury under threat of a mob. In a 6–2 opinion by Justice Holmes on February 19, 1923, the Supreme Court held that a trial dominated by a mob violates due process and that federal courts may review such convictions on habeas corpus. The sentences were commuted and the men freed by 1925; no one was prosecuted for the killings of Black residents during the massacre.",
+   "response": "Arkansas did not dispute the evidence of torture and mob pressure but argued it did not amount to a denial of due process.",
+   "sources": [
+    {
+     "name": "Moore v. Dempsey, 261 U.S. 86 (Justia)",
+     "url": "https://supreme.justia.com/cases/federal/us/261/86"
+    },
+    {
+     "name": "Federal Judicial Center: Moore v. Dempsey",
+     "url": "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/moore-v-dempsey"
+    },
+    {
+     "name": "Encyclopedia of Arkansas",
+     "url": "https://encyclopediaofarkansas.net/entries/moore-v-dempsey-5200/"
+    }
+   ],
+   "president": "Warren G. Harding",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "fetriangle",
+   "area": "gilded",
+   "level": "business",
+   "title": "Triangle Waist Company owners acquitted of manslaughter after 146 die behind locked factory door",
+   "grade": "g3",
+   "date": "1911",
+   "year": 1911,
+   "party": "None",
+   "finding": "On March 25, 1911, fire at the Triangle Waist Company in Manhattan killed 146 garment workers, mostly young immigrant women; a stairwell door was locked. Owners Max Blanck and Isaac Harris were indicted for manslaughter under a labor law against locked doors, and a jury acquitted them on December 27, 1911. They later settled civil suits for about $75 per victim. The fire led New York to create the Factory Investigating Commission, whose work produced dozens of new workplace-safety laws.",
+   "response": "The defense argued the owners did not know the door was locked and blamed the panic of the workers; the owners maintained their innocence.",
+   "sources": [
+    {
+     "name": "Cornell ILR: Investigation and trial",
+     "url": "https://trianglefire.ilr.cornell.edu/story/investigationTrial.html"
+    },
+    {
+     "name": "ABA Journal: Owners acquitted in Triangle fire",
+     "url": "https://www.abajournal.com/magazine/article/december_27_1911_owners_acquitted_in_triangle_fire"
+    },
+    {
+     "name": "Encyclopedia.com: Triangle Shirtwaist Fire Trial",
+     "url": "https://encyclopedia.com/law/law-magazines/triangle-shirtwaist-fire-trial-1911"
+    }
+   ],
+   "president": "William Howard Taft",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "feelixir",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Elixir Sulfanilamide kills more than 100; untested drug prompts 1938 Food, Drug and Cosmetic Act",
+   "grade": "dt",
+   "date": "1937–1938",
+   "year": 1937,
+   "president": "Franklin D. Roosevelt",
+   "party": "None",
+   "finding": "In September–October 1937 the S.E. Massengill Company sold a liquid sulfa drug dissolved in diethylene glycol, a toxic solvent, without safety testing; more than 100 people in 15 states died, many of them children. Because federal law required no pre-market safety proof, the FDA could act only on a labeling technicality (an 'elixir' must contain alcohol); the company was fined about $26,000 for misbranding. Congress responded with the Federal Food, Drug, and Cosmetic Act of 1938, requiring proof of safety before a new drug is sold.",
+   "response": "The company's owner said it had supplied a legitimate demand and could not foresee the results; its chemist died by suicide.",
+   "sources": [
+    {
+     "name": "FDA: Sulfanilamide disaster",
+     "url": "https://www.fda.gov/about-fda/histories-product-regulation/sulfanilamide-disaster"
+    },
+    {
+     "name": "Annals of Internal Medicine (PubMed): Elixirs and the 1938 Act",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7856995/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "feradium",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Radium Dial Company: Illinois commission rules for poisoned dial painters after firm denied radium danger",
+   "grade": "g2",
+   "date": "1920s–1939",
+   "year": 1938,
+   "party": "None",
+   "finding": "Dial painters at the Radium Dial Company in Ottawa, Illinois, and at U.S. Radium in New Jersey were told radium paint was harmless and instructed to point brushes with their lips; many developed bone disease and cancers. In 1938 the Illinois Industrial Commission ruled that a painter's illness resulted from her work and awarded compensation, a ruling upheld through the courts; the U.S. Supreme Court declined the company's final appeal in October 1939. The company had moved assets out of state, and the women collectively received about $10,000. Earlier New Jersey suits against U.S. Radium settled in 1928.",
+   "response": "The companies denied that radium caused the illnesses and fought the claims through appeals.",
+   "sources": [
+    {
+     "name": "Library of Congress: Radium Girls",
+     "url": "https://blogs.loc.gov/headlinesandheroes/2019/03/radium-girls-living-dead-women/"
+    },
+    {
+     "name": "NPR Illinois: The Radium Girls, an Illinois tragedy",
+     "url": "https://www.nprillinois.org/equity-justice/2018-01-25/the-radium-girls-an-illinois-tragedy"
+    },
+    {
+     "name": "ORAU: Radium dial painters",
+     "url": "https://orau.org/blog/history/radium-girls-the-health-scandal-of-radium-dial-painters-in-the-1920s-and-1930s.html"
+    }
+   ],
+   "president": "Franklin D. Roosevelt",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "fefdca",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Federal Food, Drug, and Cosmetic Act of 1938 requires proof of drug safety before sale",
+   "grade": "lw",
+   "date": "1938",
+   "year": 1938,
+   "president": "Franklin D. Roosevelt",
+   "party": "Both",
+   "finding": "Signed June 25, 1938, the act replaced the 1906 Pure Food and Drug Act, required manufacturers to prove new drugs safe before marketing, and extended FDA authority to cosmetics and devices. The Elixir Sulfanilamide deaths broke a five-year legislative stalemate. The FDA says the statute remains the basis of its regulation of these products.",
+   "response": "Industry had opposed earlier versions as too broad; the final bill passed with bipartisan support.",
+   "sources": [
+    {
+     "name": "FDA: Sulfanilamide disaster",
+     "url": "https://www.fda.gov/about-fda/histories-product-regulation/sulfanilamide-disaster"
+    },
+    {
+     "name": "Annals of Internal Medicine (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7856995/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "femylai",
+   "area": "watergate",
+   "level": "executive",
+   "title": "My Lai massacre and Army cover-up: Peers inquiry finds division-level concealment; only Lt. Calley convicted",
+   "grade": "g1",
+   "date": "1968–1974",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "On March 16, 1968, U.S. Army troops killed several hundred unarmed Vietnamese civilians at My Lai; the incident was officially reported as a combat success and stayed hidden until 1969. The Army's Peers inquiry (March 1970) found that the killings had been concealed within the Americal Division up the chain of command and recommended charges against 28 officers. Charges were brought against about two dozen soldiers and officers, but only Lt. William Calley was convicted (March 1971, premeditated murder); the division commander was demoted. Calley's life sentence was reduced, and he served about three and a half years, mostly under house arrest.",
+   "response": "Calley said he followed orders. Nixon ordered Calley moved from prison to house arrest pending appeal; other officers charged with the cover-up were acquitted or had charges dropped.",
+   "sources": [
+    {
+     "name": "Georgia Encyclopedia: William Calley Jr. and My Lai",
+     "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/william-calley-jr-and-the-my-lai-massacre/"
+    },
+    {
+     "name": "HISTORY: Army drops charges of My Lai cover-up",
+     "url": "https://www.history.com/this-day-in-history/january-6/army-drops-charges-of-my-lai-cover-up"
+    },
+    {
+     "name": "PBS American Experience: Men involved in My Lai",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fewhitney",
+   "area": "newdeal",
+   "level": "business",
+   "title": "Former NYSE president Richard Whitney pleads guilty to embezzlement and goes to Sing Sing",
+   "grade": "g1",
+   "date": "1938",
+   "year": 1938,
+   "party": "None",
+   "finding": "Richard Whitney, president of the New York Stock Exchange from 1930 to 1935 and a leading opponent of federal securities regulation, was found in March 1938 to have embezzled client and trust funds, including from the NYSE gratuity fund, to cover failing investments; SEC investigators found he had borrowed more than $30 million. He pleaded guilty to grand larceny and served about three years of a five-to-ten-year sentence. The scandal weakened the exchange's resistance and led to governance reforms under SEC pressure.",
+   "response": "Whitney admitted guilt; exchange leaders who had known of his problems said they had not grasped the scale.",
+   "sources": [
+    {
+     "name": "CNN Money/Fortune: 70 years before Madoff, there was Whitney",
+     "url": "https://money.cnn.com/2008/12/16/news/madoff.whitney.fortune/index.htm"
+    },
+    {
+     "name": "HistoryNet: Wall Street embezzler Richard Whitney",
+     "url": "https://historynet.com/wall-street-embezzler-richard-whitney/"
+    }
+   ],
+   "president": "Franklin D. Roosevelt",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "fekentstate",
+   "area": "watergate",
+   "level": "state",
+   "state": "OH",
+   "title": "Kent State: Ohio Guard kills four students; federal commission calls shooting 'inexcusable,' charges against eight guardsmen dismissed",
+   "grade": "g3",
+   "date": "1970–1974",
+   "year": 1970,
+   "party": "Republican",
+   "finding": "On May 4, 1970, Ohio National Guard troops sent by Republican Gov. James Rhodes fired into a crowd of protesters and students at Kent State University, killing four and wounding nine. The President's Commission on Campus Unrest (Scranton Commission) found the shooting 'unnecessary, unwarranted, and inexcusable' and rejected claims of sniper fire. A federal grand jury indicted eight guardsmen in 1974 for civil rights violations; Judge Frank Battisti dismissed the case that November. A civil suit was settled in 1979 for $675,000 and a statement of regret.",
+   "response": "Guardsmen said they fired in self-defense; Attorney General John Mitchell initially declined to convene a grand jury, citing no credible evidence of a conspiracy to shoot.",
+   "sources": [
+    {
+     "name": "Kent State University Libraries: Kent State Shootings archive",
+     "url": "https://omeka.library.kent.edu/special-collections/items/show/6141"
+    },
+    {
+     "name": "Harvard Crimson: Commission asks ban on live ammo (1970)",
+     "url": "https://thecrimson.com/article/1970/10/5/commission-asks-ban-on-live-ammo"
+    },
+    {
+     "name": "TIME (1974)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,942322,00.html"
+    }
+   ],
+   "president": "Richard Nixon",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "fedixonyates",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Dixon-Yates power contract cancelled over Budget Bureau consultant's conflict; Supreme Court later voids it",
+   "grade": "g2",
+   "date": "1954–1961",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In 1954, at Eisenhower's direction, the Atomic Energy Commission contracted with a private consortium (Mississippi Valley Generating Co., led by Edgar Dixon and Eugene Yates) to supply power to the TVA region, a move critics called an attack on public power. Senate hearings revealed that Adolph Wenzell, a Budget Bureau consultant who helped shape the deal, was also a vice president of the investment bank that would finance it. Eisenhower cancelled the contract in July 1955. When the company sued for damages, the Supreme Court in 1961 (United States v. Mississippi Valley Generating Co.) held the contract unenforceable because of the conflict of interest.",
+   "response": "The administration said the contract saved money and Wenzell's role was advisory; Eisenhower cited Memphis's decision to build its own plant when cancelling.",
+   "sources": [
+    {
+     "name": "Wikipedia: Dixon–Yates contract",
+     "url": "https://en.wikipedia.org/wiki/Dixon%E2%80%93Yates_contract"
+    },
+    {
+     "name": "TIME (1955)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,861185,00.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "fehoffa",
+   "area": "watergate",
+   "level": "business",
+   "title": "Teamsters chief Jimmy Hoffa convicted of jury tampering and fraud; Nixon commutes with union-office ban",
+   "grade": "g1",
+   "date": "1964–1975",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "Teamsters President James R. Hoffa was convicted in March 1964 in Chattanooga of jury tampering (obstruction of justice) and later that year in Chicago of defrauding the union pension fund, for combined sentences of 13 years. After he went to prison in 1967, President Nixon commuted his sentence to time served in December 1971, with a condition barring him from union management until 1980; a federal court upheld the condition in Hoffa v. Saxbe (1974). The Teamsters endorsed Nixon in 1972; claims that the commutation was traded for that support were never proven. Hoffa disappeared in 1975.",
+   "response": "Hoffa said Justice Department prosecutions under Robert Kennedy were a vendetta, and later said he never agreed to the union-office condition.",
+   "sources": [
+    {
+     "name": "Hoffa v. Saxbe, 378 F. Supp. 1221 (Justia)",
+     "url": "https://law.justia.com/cases/federal/district-courts/FSupp/378/1221/2124607"
+    },
+    {
+     "name": "PBS American Experience: RFK and Jimmy Hoffa",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/rfk-james-r-jimmy-hoffa"
+    },
+    {
+     "name": "Biography: Hoffa, Nixon and the commutation",
+     "url": "https://www.biography.com/history-culture/a65521241/jimmy-hoffa-richard-nixon-prison-commutation-disappearance"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "felincolnconsp",
+   "area": "civilwar",
+   "level": "courts",
+   "title": "Lincoln assassination conspiracy: military commission convicts eight; four hanged",
+   "grade": "g1",
+   "date": "1865",
+   "year": 1865,
+   "president": "Andrew Johnson",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "John Wilkes Booth's group plotted to kill President Lincoln, Vice President Andrew Johnson and Secretary of State William Seward on April 14, 1865; Lincoln was killed and Seward wounded. Rather than a civilian court, a nine-officer military commission tried seven men and one woman for conspiracy; all eight were convicted in June 1865, four were hanged on July 7 and four were imprisoned. Use of a military tribunal for civilians remained contested, and the Supreme Court's 1866 Ex parte Milligan ruling barred such trials where civilian courts are open.",
+   "response": "Defense lawyers and later critics argued the commission lacked jurisdiction over civilians and that the procedures fell short; the government argued wartime conditions justified it.",
+   "sources": [
+    {
+     "name": "National Park Service: The Lincoln Conspirators",
+     "url": "https://home.nps.gov/foth/learn/historyculture/the-lincoln-conspirators.htm"
+    },
+    {
+     "name": "ABA Journal: The conspirators tried by military commission",
+     "url": "https://abajournal.com/magazine/article/the_conspirators_tried_by_military_commision"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "fesacco",
+   "area": "gilded",
+   "level": "state",
+   "state": "MA",
+   "title": "Sacco and Vanzetti executed after trial Massachusetts later says was 'permeated by prejudice'",
+   "grade": "g4",
+   "date": "1921–1977",
+   "year": 1927,
+   "party": "None",
+   "finding": "Italian immigrant anarchists Nicola Sacco and Bartolomeo Vanzetti were convicted in 1921 of a 1920 payroll robbery-murder in South Braintree and executed on August 23, 1927, after years of appeals and worldwide protest; Gov. Alvan Fuller's advisory (Lowell) committee upheld the verdict in 1927. On the 50th anniversary in 1977, Gov. Michael Dukakis issued a proclamation, based on a review by his legal counsel, that the atmosphere of the trial and appeals was 'permeated by prejudice against foreigners and hostility toward unorthodox political views' and that any stigma should be removed. The proclamation was not a pardon and took no position on guilt, which remains disputed.",
+   "response": "Critics of the 1977 proclamation, including some Massachusetts legislators, said it improperly second-guessed the courts; supporters of the verdict cite later ballistics tests on Sacco's pistol.",
+   "sources": [
+    {
+     "name": "Mass.gov: Sacco & Vanzetti proclamation",
+     "url": "https://www.mass.gov/info-details/sacco-vanzetti-proclamation"
+    },
+    {
+     "name": "Mass.gov: Reexamining Sacco and Vanzetti's trial",
+     "url": "https://www.mass.gov/news/reexamining-sacco-and-vanzettis-trial"
+    },
+    {
+     "name": "Massachusetts Historical Society",
+     "url": "https://www.masshist.org/beehiveblog/2017/08/look-out-for-boms-the-trial-and-execution-of-sacco-and-vanzetti"
+    }
+   ],
+   "president": "Calvin Coolidge",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "fearchbald",
+   "area": "gilded",
+   "level": "courts",
+   "title": "Commerce Court Judge Robert Archbald impeached and removed for deals with litigants",
+   "grade": "im",
+   "date": "1912–1913",
+   "year": 1913,
+   "party": "None",
+   "finding": "Judge Robert W. Archbald of the U.S. Commerce Court used his position to obtain coal properties and business favors on favorable terms from railroads and coal companies with cases before his courts. The House impeached him 223–1 in July 1912, and on January 13, 1913, the Senate convicted him on five of thirteen articles, removed him, and barred him from future federal office. The case established that judges can be removed for misconduct that is not an indictable crime.",
+   "response": "Archbald denied any corrupt intent and said the transactions were private business.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Robert Wodrow Archbald",
+     "url": "https://www.fjc.gov/history/judges/archbald-robert-wodrow"
+    },
+    {
+     "name": "Annenberg Classroom: Commerce Court judge impeached, convicted",
+     "url": "https://www.annenbergclassroom.org/timeline_event/commerce-court-judge-impeached-convicted/"
+    },
+    {
+     "name": "Cornell LII: Early twentieth century impeachment practice",
+     "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-4/early-twentieth-century-practices"
+    }
+   ],
+   "president": "William Howard Taft",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "fekcvote",
+   "area": "newdeal",
+   "level": "state",
+   "state": "MO",
+   "title": "Kansas City 1936 vote fraud: 259 Pendergast machine workers convicted",
+   "grade": "g1",
+   "date": "1936–1938",
+   "year": 1937,
+   "party": "Democratic",
+   "finding": "After implausible margins and violence in Kansas City elections, U.S. Attorney Maurice Milligan and a federal grand jury under Judge Albert Reeves seized ballots from the November 1936 election and found massive fraud, including tens of thousands of fraudulent votes. Prosecutors won 259 convictions of election officials and machine workers out of 278 defendants. Boss Tom Pendergast was not charged in the vote cases but pleaded guilty to tax evasion in 1939.",
+   "response": "Machine allies called the prosecutions politically motivated; Sen. Harry Truman attacked Milligan on the Senate floor and opposed his reappointment in 1938, but Roosevelt reappointed him.",
+   "sources": [
+    {
+     "name": "FBI: Early election fraud case in Kansas City",
+     "url": "https://www.fbi.gov/news/stories/fbi-involvement-in-early-election-fraud-case-in-kansas-city"
+    },
+    {
+     "name": "U.S. Attorney W.D. Mo.: Snapshot history of Maurice Milligan",
+     "url": "https://www.justice.gov/usao-wdmo/historical-resources/snapshot-history-maurice-milligan"
+    }
+   ],
+   "president": "Franklin D. Roosevelt",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
   }
  ],
  "links": [
@@ -58221,6 +58995,223 @@
    "to": "hfirstparties",
    "type": "timing_or_shared_actors",
    "why": "The fight pitted Federalist Hamilton against Democratic-Republican Monroe during early party conflict."
+  },
+  {
+   "id": "L2216",
+   "from": "fefielding",
+   "to": "wpentagonpapers",
+   "type": "documented_sequence",
+   "why": "The Plumbers broke into the psychiatrist's office to discredit the leaker of the Pentagon Papers."
+  },
+  {
+   "id": "L2217",
+   "from": "fefielding",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "The Plumbers' illegal activities were cited in the House Judiciary Committee's abuse-of-power article."
+  },
+  {
+   "id": "L2218",
+   "from": "fefielding",
+   "to": "wwatergateaides",
+   "type": "timing_or_shared_actors",
+   "why": "Ehrlichman, Liddy and Barker figure in both the Fielding break-in and the Watergate cases."
+  },
+  {
+   "id": "L2219",
+   "from": "fehughesrebozo",
+   "to": "wnixonimpeach",
+   "type": "timing_or_shared_actors",
+   "why": "The Hughes cash was investigated alongside the Watergate matters that led to impeachment proceedings."
+  },
+  {
+   "id": "L2220",
+   "from": "fecorpgifts",
+   "to": "wfcpa",
+   "type": "documented_sequence",
+   "why": "Watergate prosecutions of corporate gifts led the SEC to uncover slush funds and foreign bribes, prompting the 1977 Foreign Corrupt Practices Act."
+  },
+  {
+   "id": "L2221",
+   "from": "fecorpgifts",
+   "to": "wlockheed",
+   "type": "documented_sequence",
+   "why": "SEC follow-up to the illegal-contribution pleas exposed foreign payments including Lockheed's."
+  },
+  {
+   "id": "L2222",
+   "from": "fecorpgifts",
+   "to": "fmilkfund",
+   "type": "timing_or_shared_actors",
+   "why": "Both are illegal corporate or co-op contributions to Nixon's 1972 campaign prosecuted by the special prosecutor."
+  },
+  {
+   "id": "L2223",
+   "from": "fenixontax",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "The House Judiciary Committee considered and rejected an article on Nixon's taxes."
+  },
+  {
+   "id": "L2224",
+   "from": "feinsull",
+   "to": "fepuhca",
+   "type": "documented_sequence",
+   "why": "The Insull collapse was central to Congress's case for the 1935 holding-company law."
+  },
+  {
+   "id": "L2225",
+   "from": "fepuhca",
+   "to": "bsecact",
+   "type": "timing_or_shared_actors",
+   "why": "PUHCA gave the new SEC added authority alongside the 1933–34 securities laws."
+  },
+  {
+   "id": "L2226",
+   "from": "fewhitney",
+   "to": "bsecact",
+   "type": "documented_sequence",
+   "why": "Whitney's embezzlement let the SEC push the exchange into governance reforms under the 1934 Act."
+  },
+  {
+   "id": "L2227",
+   "from": "feelixir",
+   "to": "fefdca",
+   "type": "documented_sequence",
+   "why": "The Elixir Sulfanilamide deaths broke the deadlock on the 1938 drug-safety law."
+  },
+  {
+   "id": "L2228",
+   "from": "gpurefood",
+   "to": "fefdca",
+   "type": "documented_sequence",
+   "why": "The 1938 Act replaced the 1906 Pure Food and Drug Act."
+  },
+  {
+   "id": "L2229",
+   "from": "fehiss",
+   "to": "khuac",
+   "type": "documented_sequence",
+   "why": "Hiss's perjury case began with Whittaker Chambers's testimony to HUAC in 1948."
+  },
+  {
+   "id": "L2230",
+   "from": "fehiss",
+   "to": "nmccensure",
+   "type": "timing_or_shared_actors",
+   "why": "Hiss's conviction weeks before McCarthy's Wheeling speech fueled the anticommunist climate McCarthy exploited."
+  },
+  {
+   "id": "L2231",
+   "from": "feamerasia",
+   "to": "nmccensure",
+   "type": "timing_or_shared_actors",
+   "why": "McCarthy cited the Amerasia case in his charges against the State Department."
+  },
+  {
+   "id": "L2232",
+   "from": "fesandcreek",
+   "to": "hindianremoval",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal-era episodes of forced removal and violence against Native nations."
+  },
+  {
+   "id": "L2233",
+   "from": "femylai",
+   "to": "cucambodia",
+   "type": "timing_or_shared_actors",
+   "why": "Both Vietnam-era episodes involved military records falsified or concealed from the public."
+  },
+  {
+   "id": "L2234",
+   "from": "fekentstate",
+   "to": "guard",
+   "type": "timing_or_shared_actors",
+   "why": "Kent State is the defining precedent for the risks of deploying the National Guard against civilians, invoked in 2025–2026 deployment litigation and debate."
+  },
+  {
+   "id": "L2235",
+   "from": "fehoffa",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Nixon's conditional commutation of Hoffa, upheld in court, is a precedent on the scope of presidential clemency."
+  },
+  {
+   "id": "L2236",
+   "from": "fekcvote",
+   "to": "fpendergast",
+   "type": "documented_sequence",
+   "why": "The vote-fraud prosecutions weakened the Pendergast machine before Pendergast's 1939 tax plea."
+  },
+  {
+   "id": "L2237",
+   "from": "fedixonyates",
+   "to": "nadams",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Eisenhower-era conflict-of-interest controversies."
+  },
+  {
+   "id": "L2238",
+   "from": "felincolnconsp",
+   "to": "gmilligan",
+   "type": "timing_or_shared_actors",
+   "why": "Ex parte Milligan, decided a year later, barred military trials of civilians where courts were open, the issue disputed in the conspirators' trial."
+  },
+  {
+   "id": "L2239",
+   "from": "fearchbald",
+   "to": "scritter",
+   "type": "documented_sequence",
+   "why": "Archbald's removal for non-criminal misconduct was the precedent for Ritter's 1936 removal."
+  },
+  {
+   "id": "L2240",
+   "from": "fesacco",
+   "to": "gpalmer",
+   "type": "timing_or_shared_actors",
+   "why": "The Sacco-Vanzetti prosecution came amid the Red Scare that produced the Palmer Raids."
+  },
+  {
+   "id": "L2241",
+   "from": "feshad",
+   "to": "pgradiation",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Cold War programs that exposed people to hazardous agents without informed consent, confirmed by later official reviews."
+  },
+  {
+   "id": "L2242",
+   "from": "feshad",
+   "to": "pgseaspray",
+   "type": "timing_or_shared_actors",
+   "why": "Both are secret military chemical-biological tests confirmed decades later."
+  },
+  {
+   "id": "L2243",
+   "from": "fecruikshank",
+   "to": "gcomp1877",
+   "type": "timing_or_shared_actors",
+   "why": "Cruikshank and the 1877 settlement together ended effective federal protection of Black voters in the South."
+  },
+  {
+   "id": "L2244",
+   "from": "femoore",
+   "to": "fecruikshank",
+   "type": "timing_or_shared_actors",
+   "why": "Moore v. Dempsey began expanding federal review of state injustice that Cruikshank had narrowed."
+  },
+  {
+   "id": "L2245",
+   "from": "fetulsa",
+   "to": "femoore",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve 1919–1921 racial massacres in which local authorities failed to prosecute white perpetrators."
+  },
+  {
+   "id": "L2246",
+   "from": "fecorpgifts",
+   "to": "ctillman",
+   "type": "documented_sequence",
+   "why": "The pleas were prosecutions under the corporate-contribution ban that began with the 1907 Tillman Act."
   }
  ],
  "threads": [

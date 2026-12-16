@@ -482,6 +482,129 @@
      "url": "https://www.arkansasonline.com/news/2016/may/06/hubbell-talks-of-prison-life-20160506/"
     }
    ]
+  },
+  {
+   "id": "fmfedtrades",
+   "area": "biden",
+   "level": "executive",
+   "title": "Federal Reserve officials' 2020 trading: two regional presidents resign; inspector general finds no law broken but faults disclosures",
+   "grade": "g4",
+   "date": "2020–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After disclosures in 2021 that Dallas Fed President Robert Kaplan and Boston Fed President Eric Rosengren traded stocks or funds in 2020 while the Fed was intervening heavily in markets, both resigned and the Fed adopted stricter trading rules. The Fed inspector general's July 2022 memo addressed Chair Jerome Powell and Vice Chair Richard Clarida, who left in early 2022 after amending his disclosures. The inspector general's January 2024 report found Kaplan's and Rosengren's trades did not violate laws or Fed rules, but found Kaplan's 2020 disclosure deficient and said Rosengren's trading created the appearance of a conflict of interest; it called the rules then in force inadequate.",
+   "response": "Kaplan and Rosengren said their trades complied with the rules then in place; Sen. Elizabeth Warren called the inspector general's findings 'simply not credible' and urged an independent inspector general for the Fed.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2024/01/22/watchdog-report-is-critical-of-former-fed-officials-in-stock-trading-controversy.html"
+    },
+    {
+     "name": "Federal Reserve OIG",
+     "url": "https://oig.federalreserve.gov/releases/investigation-closing-reserve-bank-trading.pdf"
+    },
+    {
+     "name": "Federal Reserve OIG (Board trading, 2022)",
+     "url": "https://oig.federalreserve.gov/releases/investigation-closing-board-trading.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmcpa88b",
+   "area": "recent",
+   "level": "executive",
+   "title": "Inspector general: U.S. occupation authority in Iraq lacked controls over $8.8 billion handed to Iraqi ministries",
+   "grade": "g4",
+   "date": "2003–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "A January 30, 2005 audit by the Special Inspector General for Iraq Reconstruction, Stuart Bowen Jr., found the Coalition Provisional Authority, which governed Iraq from June 2003 to June 2004 under L. Paul Bremer, provided 'less than adequate controls' over about $8.8 billion of Iraq's own Development Fund money disbursed to Iraqi ministries, with no assurance it was properly used or accounted for. Auditors cited payrolls padded with ghost employees. The audit did not establish how much was stolen, and no CPA official was charged over the $8.8 billion; separate SIGIR cases led to convictions in a Hilla contracting ring.",
+   "response": "Bremer rejected the audit, saying it held the CPA to peacetime Western accounting standards that were unrealistic amid war and a collapsed Iraqi government, and that the money was Iraqi and went to keep ministries running.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/amp/wbna6887087"
+    },
+    {
+     "name": "SIGIR audit 05-004 (DTIC)",
+     "url": "https://apps.dtic.mil/sti/pdfs/ADA460443.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmneilbush",
+   "area": "modern",
+   "level": "business",
+   "title": "Regulators cite president's son Neil Bush for conflicts of interest at failed Silverado Savings",
+   "grade": "g2",
+   "date": "1985–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "Neil Bush, son of then–Vice President and later President George H. W. Bush, was a director of Denver's Silverado Banking, Savings and Loan, which failed in December 1988 at a taxpayer cost of about $1 billion. In April 1991 the Office of Thrift Supervision ruled he had engaged in conflicts of interest by voting on loans to business partners, including developers Kenneth Good and Bill Walters, without adequate disclosure, and ordered him to avoid future conflicts; five other directors received tougher sanctions. Bush and other directors later contributed to a $49.5 million settlement of a federal civil suit without admitting wrongdoing.",
+   "response": "Neil Bush denied wrongdoing, said other officials knew of his ties and that he was targeted because of his father.",
+   "sources": [
+    {
+     "name": "Roanoke Times (1991)",
+     "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1991/rt9104/910419/04190261.htm"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/archive/6716030/running-with-a-bad-crowd-neil-bush-the-1-billion-silverado-debacle"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1990/0718/eneil.html"
+    }
+   ]
+  },
+  {
+   "id": "fmrajaratnam",
+   "area": "recent",
+   "level": "business",
+   "title": "Galleon hedge fund founder Raj Rajaratnam convicted in insider-trading ring, gets then-record 11 years",
+   "grade": "g1",
+   "date": "2009–2012",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A federal jury in May 2011 convicted Galleon Group founder Raj Rajaratnam on all 14 counts of conspiracy and securities fraud for trading on inside tips from corporate insiders, a case built in part on wiretaps, a first for a major insider-trading prosecution. In October 2011 he was sentenced to 11 years, then the longest prison term for insider trading, plus a fine and forfeiture. Former Goldman Sachs director Rajat Gupta, who passed him boardroom information, was convicted in 2012.",
+   "response": "Rajaratnam maintained his trades were based on research and appealed; the conviction was upheld.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/10/13/141318071/11-year-sentence-for-hedge-fund-boss-rajaratnam"
+    },
+    {
+     "name": "U.S. Attorney, SDNY",
+     "url": "https://justice.gov/archive/usao/nys/pressreleases/October11/rajaratnamrajsentencingpr.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmclinesmith",
+   "area": "trump1",
+   "level": "executive",
+   "title": "FBI lawyer Kevin Clinesmith pleads guilty to altering CIA email used in Carter Page surveillance",
+   "grade": "g1",
+   "date": "2017–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Kevin Clinesmith, an FBI lawyer on the Crossfire Hurricane team, pleaded guilty in August 2020 to making a false statement after altering a CIA email in 2017 to say Carter Page was 'not a source' for the CIA, when the CIA had reported he was one; the email supported the final FISA renewal. The Justice Department inspector general found the alteration and referred him for prosecution; the case was brought by Special Counsel John Durham. In January 2021 he was sentenced to 12 months' probation and 400 hours of community service, the only conviction from Durham's inquiry.",
+   "response": "Clinesmith said he believed the information he added was accurate and that he did not intend to mislead the court, and apologized.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/miami/news/john-durham-report-released-special-counsel-fbi-trump-russia-investigation"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/785525132"
+    }
+   ]
   }
  ],
  "links": []
