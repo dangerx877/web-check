@@ -268,6 +268,142 @@
    ],
    "tag": "proven_conspiracy",
    "collection": "agencies"
+  },
+  {
+   "id": "aghooverfiles",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Hoover's secret 'Official and Confidential' files; his secretary destroys his 'personal' files after his death",
+   "grade": "g4",
+   "date": "1924–1975",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "FBI Director J. Edgar Hoover kept a separate set of 'Official and Confidential' files in his own office, holding derogatory material on politicians and other prominent people that was kept out of the Bureau's central records. After Hoover died on May 2, 1972, his secretary Helen Gandy handed 167 of those files (about 17,750 pages) to Associate Director Mark Felt and, by her account, shredded his 'personal' papers on his standing instructions. At a December 1, 1975 House Government Operations subcommittee hearing Gandy testified she destroyed no official records; subcommittee staff doubted her account, and what was destroyed has never been established. The surviving O&C files went to the National Archives in 2005.",
+   "response": "Gandy: 'I have no reason to lie.' The FBI later published the surviving files and said they were kept separately to protect sensitive information.",
+   "sources": [
+    {
+     "name": "FBI.gov",
+     "url": "https://www.fbi.gov/news/stories/2005/july/j.-edgar-hoovers-official-confidential-files"
+    },
+    {
+     "name": "Time (1975)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,879504,00.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "aghampton",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Fred Hampton raid: FBI informant supplied the apartment floor plan; FBI, city and county pay $1.85 million",
+   "grade": "g4",
+   "date": "1969–1983",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On December 4, 1969, Chicago police attached to the Cook County state's attorney raided the apartment of Illinois Black Panther leader Fred Hampton, killing him and Mark Clark. FBI records produced in the survivors' civil suit showed that Hampton's bodyguard William O'Neal was an FBI informant who gave his handler a floor plan of the apartment, and that the FBI paid him a $300 bonus after the raid. In 1979 the Seventh Circuit reinstated most claims, finding evidence that government defendants had conspired to violate the plaintiffs' rights and obstructed the litigation by concealing documents; the Supreme Court upheld the remand in part in 1980. The city, county and federal government settled for $1.85 million in 1983 without admitting wrongdoing. Whether the FBI intended Hampton's killing was never adjudicated.",
+   "response": "Officials maintained the police were fired on first; a 1970 federal grand jury found the police fired nearly all the shots but brought no charges. The settlement included no admission of liability.",
+   "sources": [
+    {
+     "name": "Ballotpedia: Hanrahan v. Hampton (1980)",
+     "url": "https://ballotpedia.org/HANRAHAN_et_al._v._HAMPTON_et_al._(1980)"
+    },
+    {
+     "name": "Leagle: Hampton v. Hanrahan",
+     "url": "https://leagle.com/decision/19801139499fsupp64011060"
+    },
+    {
+     "name": "People's Law Office",
+     "url": "https://peopleslawoffice.com/victories/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "aglimone",
+   "area": "recent",
+   "level": "courts",
+   "title": "Judge orders U.S. to pay $101.7 million to four men framed for a 1965 murder; FBI hid evidence to protect informants",
+   "grade": "g2",
+   "date": "1965–2009",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "In July 2007 U.S. District Judge Nancy Gertner in Boston ruled that FBI agents knew their star witness Joseph 'The Animal' Barboza lied when he testified that Peter Limone, Joseph Salvati, Henry Tameleo and Louis Greco took part in the 1965 murder of Edward Deegan, and withheld evidence of their innocence to protect mob informants. Tameleo and Greco died in prison; Salvati and Limone served about 30 and 33 years before being freed in 1997 and 2001. Gertner awarded $101.7 million, and the First Circuit upheld it in 2009.",
+   "response": "The Justice Department argued the government could not be held liable for the state prosecution; the appeals court rejected that while calling the award 'harsh.'",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna15012096"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/record_100_million_for_unjust_conviction"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/court-oks-101m-award-to-innocent-scapegoats/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agconnolly",
+   "area": "recent",
+   "level": "executive",
+   "title": "FBI agent John Connolly convicted of racketeering for protecting informants Whitey Bulger and Stephen Flemmi",
+   "grade": "g1",
+   "date": "1975–2015",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "FBI agent John Connolly handled Winter Hill Gang leaders James 'Whitey' Bulger and Stephen Flemmi as informants from 1975 and, a federal jury found in 2002, protected them from prosecution, tipped them to investigations and exposed informants in their ranks; he was sentenced to 10 years. In 2008 a Florida jury convicted him of second-degree murder for the 1982 killing of businessman John Callahan after he leaked that Callahan might talk; the conviction was thrown out in 2014 and reinstated by the full appeals court in 2015. Bulger, a fugitive for 16 years, was convicted in 2013 of racketeering involving 11 murders.",
+   "response": "Connolly maintained his innocence and said his supervisors approved his handling of the informants. The FBI acknowledged serious failures in its informant program and tightened its guidelines.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/murder-charges-overturned-ex-fbi-agent-linked-whitey-bulger"
+    },
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/2015/07/29/john-connolly-bulger-murder-conviction"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agrubyridge",
+   "area": "modern",
+   "level": "executive",
+   "title": "Ruby Ridge: Justice Department review finds FBI 'shoot on sight' rules unconstitutional; Weavers paid $3.1 million",
+   "grade": "g2",
+   "date": "1992–1995",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "In August 1992 a standoff at Randy Weaver's Idaho cabin, after he missed a court date on a federal gun charge, left a deputy U.S. marshal, Weaver's 14-year-old son and his wife Vicki dead; an FBI sniper shot Vicki Weaver while she held her baby. A Justice Department task force report found the special rules of engagement, which allowed agents to shoot armed adult males on sight, violated the Constitution and FBI deadly-force policy. A jury acquitted Weaver of the murder charges in 1993; the government settled with the family for $3.1 million in 1995, and a Senate Judiciary subcommittee held hearings that year. FBI Director Freeh disciplined 12 agents in 1995.",
+   "response": "The government admitted no wrongdoing in the settlement. Federal prosecutors declined to charge the sniper; a 1997 state manslaughter charge was dismissed under federal immunity.",
+   "sources": [
+    {
+     "name": "Justice Department Ruby Ridge task force report",
+     "url": "https://www.justice.gov/sites/default/files/opr/legacy/2006/11/09/rubyreport126_165.pdf"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/ruby-ridge"
+    },
+    {
+     "name": "Spokesman-Review (1995)",
+     "url": "https://spokesman.com/stories/1995/jan/07/fbi-punishes-12-agents-but-sharpshooter-who"
+    }
+   ],
+   "collection": "agencies"
   }
  ],
  "links": []

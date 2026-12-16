@@ -468,10 +468,6 @@
     {
      "name": "National Archives Prologue blog",
      "url": "https://prologue.blogs.archives.gov/2024/12/19/more-than-watergate-the-prmpa"
-    },
-    {
-     "name": "Public Law 93-526 (House.gov)",
-     "url": "https://usc-cdn.house.gov/statutes/pl/93/525.pdf"
     }
    ],
    "collection": "watergate"
@@ -496,6 +492,110 @@
     {
      "name": "Just Security",
      "url": "https://justsecurity.org/150422/when-the-president-does-it"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgcox",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Senate pressure forces appointment of Watergate Special Prosecutor Archibald Cox",
+   "grade": "ac",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Both",
+   "finding": "During confirmation hearings for Attorney General-designate Elliot Richardson, senators of both parties demanded an independent prosecutor. Richardson named former Solicitor General Archibald Cox on May 18, 1973, and Justice Department Order 518-73 (May 31) gave the Watergate Special Prosecution Force independence and said Cox could be removed only for 'extraordinary improprieties.' Cox's firing in October 1973 was later ruled illegal, and the office's model shaped the independent-counsel provisions of the Ethics in Government Act of 1978.",
+   "response": "Nixon accepted the appointment but later ordered Cox fired when Cox refused to drop his tape subpoena.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice – Archibald Cox",
+     "url": "https://www.justice.gov/osg/bio/archibald-cox"
+    },
+    {
+     "name": "Gerald R. Ford Library – DOJ Order No. 518-73",
+     "url": "https://fordlibrarymuseum.gov/galleries/images-department-justice-order-no-518-73"
+    },
+    {
+     "name": "Nixon Library – Cox and Jaworski",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/2023-08/archibald_cox_leon_jaworski.pdf"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgapril30",
+   "area": "watergate",
+   "level": "president",
+   "title": "Haldeman and Ehrlichman resign, Dean fired as Nixon says 'there can be no whitewash' (April 30, 1973)",
+   "grade": "dt",
+   "date": "1973",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "As Dean began cooperating with prosecutors, Nixon announced on April 30, 1973 the resignations of chief of staff H.R. Haldeman, domestic adviser John Ehrlichman and Attorney General Richard Kleindienst and the firing of John Dean. In a televised address he said he had been unaware of the cover-up until March 1973 and took responsibility as head of the administration. Haldeman and Ehrlichman were later convicted in the cover-up, and the tapes showed Nixon's involvement dated to June 1972.",
+   "response": "Nixon called Haldeman and Ehrlichman 'two of the finest public servants' he had known and said 'there can be no whitewash at the White House.'",
+   "sources": [
+    {
+     "name": "American Presidency Project – Address to the Nation about the Watergate investigations",
+     "url": "https://www.presidency.ucsb.edu/documents/address-the-nation-about-the-watergate-investigations"
+    },
+    {
+     "name": "Nixon Foundation – April 27, 1973",
+     "url": "https://nixonfoundation.org/?p=19833"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgfelt",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI No. 2 Mark Felt revealed as 'Deep Throat'; separately convicted of illegal break-ins and pardoned",
+   "grade": "g1",
+   "date": "1972–2005",
+   "year": 2005,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "W. Mark Felt, FBI associate director during 1972–73, confirmed in May 2005 that he was 'Deep Throat,' the confidential source who guided Washington Post reporters Bob Woodward and Carl Bernstein; the Post confirmed it. Separately, Felt was convicted in 1980 of conspiring to violate civil rights by authorizing warrantless break-ins at homes linked to Weather Underground fugitives, and President Reagan pardoned him in 1981 while his appeal was pending.",
+   "response": "Felt said he acted out of duty to the FBI; critics, including former Nixon aides, called him disloyal and noted he had been passed over for FBI director.",
+   "sources": [
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/watergate-deep-throat-fbi-informant-nixon"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna28306346"
+    }
+   ],
+   "collection": "watergate"
+  },
+  {
+   "id": "wgkutler",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Kutler v. Carlin settlement opens Nixon's 'abuse of power' tapes (1996)",
+   "grade": "ac",
+   "date": "1992–2016",
+   "year": 1996,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Historian Stanley Kutler and Public Citizen sued the National Archives in 1992 over delays in releasing Nixon tapes. An April 1996 settlement with the Archives and the Nixon estate scheduled release of about 201 hours of 'abuse of governmental power' conversations in late 1996 and most of the remaining roughly 3,700 hours afterward. The National Archives reported in 2016 that it had completed the settlement's requirements.",
+   "response": "The Nixon estate had sought to delay release and withhold personal conversations; it agreed to the schedule in mediation.",
+   "sources": [
+    {
+     "name": "National Archives press release 1996",
+     "url": "https://www.archives.gov/press/press-releases/1996/nr96-61"
+    },
+    {
+     "name": "Reporters Committee for Freedom of the Press",
+     "url": "https://www.rcfp.org/plan-release-nixon-tapes-filed-federal-court/"
+    },
+    {
+     "name": "Federal Register 2016",
+     "url": "https://www.federalregister.gov/documents/2016/03/08/2016-05149/nixon-administration-presidential-historical-materials"
     }
    ],
    "collection": "watergate"
