@@ -138,6 +138,138 @@
     }
    ],
    "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcphoebus",
+   "area": "gilded",
+   "level": "business",
+   "title": "Phoebus cartel: Osram, Philips, GE affiliates and others fix light-bulb life at 1,000 hours",
+   "grade": "g2",
+   "date": "1924–1940",
+   "year": 1924,
+   "president": "Calvin Coolidge",
+   "party": "None",
+   "finding": "In December 1924 the world's main lamp makers, including Osram, Philips, Associated Electrical Industries, Tokyo Electric and GE affiliates, formed Phoebus S.A. in Geneva to divide markets and cut standard bulb life to 1,000 hours, testing members' bulbs in a Swiss lab and fining those that lasted too long. Average life of members' reference bulbs fell from about 1,800 to 1,205 hours by 1933–34. The arrangement collapsed in 1940; U.S. antitrust litigation against GE in the 1940s (decided 1949) and UK competition authorities examined it, and original cartel records were later found in Osram's archives. Historians debate whether shorter life was purely profit-driven, since efficiency also improved.",
+   "response": "Members described the standard as a quality and efficiency measure.",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy"
+    },
+    {
+     "name": "Wikipedia: Phoebus cartel",
+     "url": "https://en.wikipedia.org/wiki/Phoebus_cartel"
+    },
+    {
+     "name": "EC&M",
+     "url": "https://www.ecmweb.com/lighting-control/lightbulb-cartel-dark-spot-lighting-history"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcpinto",
+   "area": "watergate",
+   "level": "business",
+   "title": "Ford Pinto fuel tank: Grimshaw jury finds malice; Indiana reckless-homicide trial ends in acquittal",
+   "grade": "g2",
+   "date": "1971–1980",
+   "year": 1978,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "Internal Ford crash-test records produced in litigation showed the Pinto's rear fuel tank could rupture in low-speed rear impacts and that cheap fixes were known. In Grimshaw v. Ford (1978) a California jury awarded $125 million in punitive damages, cut to $3.5 million and upheld on appeal in 1981, finding conscious disregard of safety. Indiana prosecuted Ford for reckless homicide in 1980 over three deaths, the first criminal case against a car maker, and a jury acquitted. The often-cited cost-benefit memo was a Ford submission to NHTSA on fuel-system rules generally; Ford lobbied for years to delay the federal rear-impact standard, and NHTSA pushed the 1978 recall of 1.5 million Pintos.",
+   "response": "Ford maintained the Pinto met all federal standards of its time and won the criminal case.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/law/court-finds-ford-ignored-pintos-safety-problems"
+    },
+    {
+     "name": "Time (1980)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,921861,00.html"
+    },
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/this-day-in-history/fatal-ford-pinto-crash-in-indiana"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pclibor",
+   "area": "recent",
+   "level": "business",
+   "title": "LIBOR rigging: Barclays, UBS, RBS and others admit manipulating benchmark rates",
+   "grade": "g1",
+   "date": "2005–2015",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Traders and rate submitters at major banks manipulated the London Interbank Offered Rate, the benchmark for trillions of dollars in loans and derivatives, through coordinated false submissions. Barclays settled with U.S. and UK authorities in June 2012 under a non-prosecution agreement; UBS's Japanese unit pleaded guilty in December 2012, and in May 2015 UBS's parent pleaded guilty to wire fraud and paid a $203 million penalty for breaching its agreement. RBS's Japanese unit also pleaded guilty, and banks paid billions to U.S. and UK regulators. Critics noted regulators were warned as early as 2008 and that few senior executives faced charges.",
+   "response": "The banks admitted the conduct in their settlements and blamed groups of traders.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice (2015)",
+     "url": "https://www.justice.gov/opa/pr/five-major-banks-agree-parent-level-guilty-pleas"
+    },
+    {
+     "name": "FBI",
+     "url": "https://www.fbi.gov/news/stories/five-major-banks-agree-to-plead-guilty-to-felony-charges"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcforex",
+   "area": "recent",
+   "level": "business",
+   "title": "Citicorp, JPMorgan, Barclays and RBS plead guilty to rigging currency markets as 'The Cartel'",
+   "grade": "g1",
+   "date": "2007–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "On May 20, 2015, the parent companies of Citicorp, JPMorgan Chase, Barclays and Royal Bank of Scotland agreed to plead guilty to conspiring to fix euro-dollar exchange rates; traders calling themselves 'The Cartel' coordinated through a private chat room from December 2007 to January 2013. The four paid about $2.5 billion in criminal fines, and the Federal Reserve added more than $1.6 billion in penalties across five banks. It was a rare parent-level guilty plea; the SEC granted waivers that let the banks keep operating normally.",
+   "response": "The banks said the conduct was confined to a small number of traders and that they had strengthened controls.",
+   "sources": [
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/five-major-banks-agree-parent-level-guilty-pleas"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/05/20/408215382/big-banks-pay-5-6-billion-plead-guilty-to-felonies-over-currency-fixing-scheme"
+    }
+   ],
+   "tag": "proven_conspiracy"
+  },
+  {
+   "id": "pcelectrical",
+   "area": "watergate",
+   "level": "business",
+   "title": "Great Electrical Conspiracy: GE, Westinghouse and 27 firms plead to price-fixing; seven executives jailed",
+   "grade": "g1",
+   "date": "1950s–1961",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "None",
+   "finding": "Executives of 29 makers of heavy electrical equipment, led by General Electric and Westinghouse, met secretly for years to rig bids and fix prices on turbines, switchgear and transformers sold largely to public utilities and government agencies. On February 6, 1961, Judge J. Cullen Ganey in Philadelphia sentenced seven executives to 30 days in jail, gave 23 suspended sentences, and fined the firms nearly $2 million. The case, brought by the Eisenhower Justice Department after a Tennessee Valley Authority complaint about identical bids, was the first in decades to jail executives for price-fixing and triggered treble-damage suits costing the firms hundreds of millions.",
+   "response": "GE said its leadership had not known and forced out the indicted executives; Westinghouse kept its executives on.",
+   "sources": [
+    {
+     "name": "Time (1961)",
+     "url": "https://time.com/archive/6623046/corporations-the-great-conspiracy"
+    },
+    {
+     "name": "Reason (1972)",
+     "url": "https://reason.com/1972/03/01/the-great-electrical-equipment/"
+    },
+    {
+     "name": "SAGE Encyclopedia of White-Collar and Corporate Crime",
+     "url": "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/great-electrical-equipment-conspiracy"
+    }
+   ],
+   "tag": "proven_conspiracy"
   }
  ],
  "links": [
@@ -164,6 +296,36 @@
    "to": "pcfrankstmt",
    "type": "t",
    "why": "Both are early cases of industries hiding known health hazards later exposed by internal documents in litigation."
+  },
+  {
+   "from": "pcelectrical",
+   "to": "gsherman",
+   "type": "s",
+   "why": "The 1961 pleas were for criminal violations of the Sherman Act."
+  },
+  {
+   "from": "pcforex",
+   "to": "pclibor",
+   "type": "s",
+   "why": "Barclays and UBS lost the protection of their LIBOR agreements because of the currency-rigging conduct."
+  },
+  {
+   "from": "pclibor",
+   "to": "bdoddfrank",
+   "type": "t",
+   "why": "The LIBOR scandal broke as Dodd-Frank rules were being written and fed demands for benchmark oversight."
+  },
+  {
+   "from": "pcphoebus",
+   "to": "gsherman",
+   "type": "s",
+   "why": "U.S. antitrust suits against GE under the Sherman Act examined the cartel's arrangements."
+  },
+  {
+   "from": "pcpinto",
+   "to": "cigmignition",
+   "type": "t",
+   "why": "Both involve automakers' internal knowledge of deadly defects exposed in litigation."
   }
  ]
 }

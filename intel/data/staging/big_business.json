@@ -1,0 +1,274 @@
+{
+ "items": [
+  {
+   "id": "bbgold1895",
+   "area": "gilded",
+   "level": "business",
+   "title": "J.P. Morgan and August Belmont syndicate supplies gold to rescue the Treasury (1895)",
+   "grade": "dt",
+   "date": "February 1895",
+   "year": 1895,
+   "president": "Grover Cleveland",
+   "party": "None",
+   "finding": "With the Treasury's gold reserve fallen far below its $100 million benchmark during the depression after the Panic of 1893, the Cleveland administration contracted on February 8, 1895 with the Morgan and Belmont (Rothschild) banking houses to buy about $62.4 million in 30-year bonds paid in gold, at least half obtained abroad. Gold withdrawals stopped for months. The bankers resold the bonds at a profit, and the deal showed that a private syndicate could decide whether the federal government stayed on gold.",
+   "response": "Cleveland told Congress the contract was the best available way to protect the reserve and the public credit. Populist and silver Democrats attacked it as surrender of public finance to Wall Street; it became a 1896 campaign issue.",
+   "sources": [
+    {
+     "name": "Miller Center (Cleveland message, Feb. 8, 1895)",
+     "url": "https://millercenter.org/the-presidency/presidential-speeches/february-8-1895-announcement-treasury-bond-sale"
+    },
+    {
+     "name": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/morgan-belmont-agreement"
+    },
+    {
+     "name": "Vassar 1896 project",
+     "url": "http://projects.vassar.edu/1896/morganbonds.html"
+    }
+   ]
+  },
+  {
+   "id": "bbjekyll",
+   "area": "gilded",
+   "level": "business",
+   "title": "Secret Jekyll Island meeting of Sen. Aldrich and bankers drafts central-bank plan (1910)",
+   "grade": "g4",
+   "date": "November 1910",
+   "year": 1910,
+   "president": "William Howard Taft",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "In November 1910 Sen. Nelson Aldrich (R-RI), Assistant Treasury Secretary A. Piatt Andrew and bankers Henry Davison (J.P. Morgan), Frank Vanderlip (National City), Paul Warburg (Kuhn, Loeb) and aide Arthur Shelton met at the Jekyll Island Club in Georgia under a duck-hunting cover story to draft the Aldrich Plan for banking reform. Participants denied the meeting for about 20 years until Aldrich's 1930 biography; the Federal Reserve's own history confirms the secrecy. Only the secrecy and bankers' drafting role are confirmed: Congress rejected the Aldrich bill, and the 1913 Federal Reserve Act, though similar in structure, was rewritten by Democrats to add public control through a Washington board.",
+   "response": "Participants later said secrecy was needed because a plan known to come from Wall Street bankers would never pass. The Federal Reserve calls claims that the meeting secretly created a private bankers' cartel unfounded.",
+   "sources": [
+    {
+     "name": "Federal Reserve History",
+     "url": "https://www.federalreservehistory.org/essays/jekyll-island-conference"
+    },
+    {
+     "name": "Jekyll Island History",
+     "url": "https://www.jekyllislandhistory.com/federalreserve.shtml"
+    }
+   ]
+  },
+  {
+   "id": "bbclayton",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Clayton Antitrust Act of 1914 bans specific monopoly practices and exempts unions",
+   "grade": "lw",
+   "date": "October 15, 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Passed after the Pujo 'money trust' hearings and Standard Oil breakup, the Clayton Act spelled out conduct the Sherman Act left vague: price discrimination, tying contracts, anticompetitive mergers and stock acquisitions, and interlocking directorates among competitors. It allowed private treble-damage suits and declared that human labor is not a commodity, limiting antitrust injunctions against unions. Its merger section (Section 7) remains the basis for DOJ and FTC merger challenges today.",
+   "response": "Business groups argued the vague bans would chill legitimate growth; labor leader Samuel Gompers called the labor clauses labor's 'Magna Carta,' though courts later narrowed them.",
+   "sources": [
+    {
+     "name": "FTC history (origins)",
+     "url": "https://www.ftc.gov/sites/default/files/attachments/federal-trade-commission-history/origins.pdf"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/history/clayton-antitrust-act"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Clayton_Antitrust_Act"
+    }
+   ]
+  },
+  {
+   "id": "bbftcact",
+   "area": "gilded",
+   "level": "congress",
+   "title": "Federal Trade Commission Act of 1914 creates the FTC",
+   "grade": "lw",
+   "date": "September 26, 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "Both",
+   "finding": "Signed three weeks before the Clayton Act, the FTC Act created an independent commission to outlaw 'unfair methods of competition' and issue cease-and-desist orders to corporations. Wilson, advised by Louis Brandeis and George Rublee, shifted from a definitions-based bill to backing a strong commission. The FTC's independence (commissioners removable only for cause) was upheld in Humphrey's Executor (1935) and is now contested by Trump's removals of Democratic commissioners.",
+   "response": "Conservatives warned of bureaucratic control of business; some progressives thought the commission too weak. None found from the administration beyond Wilson's support.",
+   "sources": [
+    {
+     "name": "FTC history (origins)",
+     "url": "https://www.ftc.gov/sites/default/files/attachments/federal-trade-commission-history/origins.pdf"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/federal-trade-commission-organized"
+    }
+   ]
+  },
+  {
+   "id": "bbludlow",
+   "area": "gilded",
+   "level": "business",
+   "title": "Ludlow massacre at Rockefeller-controlled Colorado Fuel and Iron strike (1914)",
+   "grade": "dt",
+   "date": "September 1913 – December 1914",
+   "year": 1914,
+   "president": "Woodrow Wilson",
+   "party": "None",
+   "finding": "On April 20, 1914, Colorado National Guard troops and Colorado Fuel and Iron (CF&I) camp guards attacked a tent colony of about 1,200 striking miners and families at Ludlow; two women and eleven children died in a fire set that evening. CF&I was controlled by John D. Rockefeller Jr., who had refused to meet the United Mine Workers. Total deaths in the 1913–14 Colorado coalfield war are estimated at 69 to 199; Wilson sent federal troops on April 29–30, 1914. The federal Commission on Industrial Relations (1915) sharply criticized Rockefeller's control of the company.",
+   "response": "Rockefeller Jr. defended the company before Congress in 1914, then hired Mackenzie King and Ivy Lee and adopted a company-union 'Rockefeller Plan'; no company official was prosecuted, while union leaders were indicted.",
+   "sources": [
+    {
+     "name": "Library of Congress",
+     "url": "https://guides.loc.gov/chronicling-america-ludlow-massacre"
+    },
+    {
+     "name": "Princeton Industrial Relations Section",
+     "url": "https://irs100.princeton.edu/our-founding-topic-page"
+    }
+   ]
+  },
+  {
+   "id": "bbhawaii",
+   "area": "gilded",
+   "level": "executive",
+   "title": "U.S. Minister John Stevens lands Marines as sugar planters overthrow Hawaii's queen (1893)",
+   "grade": "g2",
+   "date": "January 16–17, 1893",
+   "year": 1893,
+   "president": "Benjamin Harrison",
+   "party": "Republican",
+   "finding": "A Committee of Safety drawn largely from American sugar planters, missionary descendants and financiers deposed Queen Liliuokalani on January 17, 1893, after U.S. Minister John L. Stevens ordered Marines ashore from the USS Boston the day before. The planters, led by Sanford Dole, sought annexation partly to regain U.S. sugar-market access lost under the 1890 McKinley Tariff. President Cleveland's investigator James Blount found the U.S. role improper, and Congress's 1993 Apology Resolution formally acknowledged the overthrow occurred with the active participation of U.S. agents and citizens.",
+   "response": "Stevens said the troops protected American lives and property; the Senate's 1894 Morgan Report exonerated him. Cleveland called the act wrongful and asked to restore the queen, but the Dole government refused; Hawaii was annexed in 1898.",
+   "sources": [
+    {
+     "name": "Public Law 103-150 (Congress.gov)",
+     "url": "https://www.congress.gov/103/bills/sjres19/BILLS-103sjres19enr.htm"
+    },
+    {
+     "name": "White House Historical Association",
+     "url": "https://whitehousehistory.org/hawaii-and-the-white-house"
+    },
+    {
+     "name": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/history/hawaiis-last-monarch-abdicates"
+    }
+   ]
+  },
+  {
+   "id": "bbapology",
+   "area": "modern",
+   "level": "congress",
+   "title": "Apology Resolution (1993) acknowledges U.S. role in overthrow of Hawaiian Kingdom",
+   "grade": "lw",
+   "date": "November 23, 1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Public Law 103-150, signed November 23, 1993 on the 100th anniversary, apologizes to Native Hawaiians on behalf of the United States for the 1893 overthrow, drawing mainly on the 1893 Blount Report. It states that U.S. agents and citizens actively participated and that Native Hawaiians never directly relinquished sovereignty. In Hawaii v. Office of Hawaiian Affairs (2009) the Supreme Court held the resolution's findings have no binding legal effect on state land.",
+   "response": "Opponents in the Senate, including Slade Gorton (R-WA), warned it could support secession or land claims; the committee report said it changed no law.",
+   "sources": [
+    {
+     "name": "Statutes at Large 107 Stat. 1510 (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf"
+    },
+    {
+     "name": "Interior Department reference guide",
+     "url": "https://www.doi.gov/sites/default/files/documents/2026-09/app-e-apology-resolution-doi-hhca-reference-guide-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bbittchile",
+   "area": "watergate",
+   "level": "business",
+   "title": "ITT offers CIA $1 million and funds Allende opponents in Chile (1970)",
+   "grade": "g4",
+   "date": "1970–1973",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "None",
+   "tag": "proven_conspiracy",
+   "finding": "International Telephone and Telegraph, which feared nationalization of its Chilean phone company, offered the CIA up to $1 million in 1970 to block Salvador Allende; the CIA declined that money. The Church Committee's 'Covert Action in Chile, 1963–1973' report found that the CIA advised ITT on how to pass about $350,000 to the campaign of conservative candidate Jorge Alessandri. These dealings, first exposed by Jack Anderson's 1972 columns, were confirmed by the Senate Foreign Relations subcommittee on multinational corporations (1973) and the Church Committee (1975).",
+   "response": "ITT executives first denied offering money to influence the election; two ITT officials were later charged with perjury over that testimony.",
+   "sources": [
+    {
+     "name": "Senate Intelligence Committee (Church report)",
+     "url": "https://www.intelligence.senate.gov/sites/default/files/94chile.pdf"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2025-12-04/covert-action-chile-significance-church-committee-report-50"
+    },
+    {
+     "name": "CIA Reading Room: ITT and Chile",
+     "url": "https://www.cia.gov/readingroom/node/1008763"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "bbgold1895",
+   "to": "bpanic1907",
+   "type": "t",
+   "why": "J.P. Morgan again acted as private lender of last resort in 1907, twelve years after supplying the Treasury's gold."
+  },
+  {
+   "from": "bbgold1895",
+   "to": "fhanna",
+   "type": "t",
+   "why": "Morgan-allied banks and corporations funded Hanna's 1896 McKinley campaign against the silver Democrats who denounced the 1895 bond deal."
+  },
+  {
+   "from": "bpanic1907",
+   "to": "bbjekyll",
+   "type": "s",
+   "why": "The 1907 panic led to the National Monetary Commission chaired by Aldrich, whose plan was drafted at Jekyll Island."
+  },
+  {
+   "from": "bbjekyll",
+   "to": "bfedact",
+   "type": "s",
+   "why": "The Aldrich Plan drafted at Jekyll Island supplied the reserve-association structure later revised into the 1913 Federal Reserve Act."
+  },
+  {
+   "from": "bpujo",
+   "to": "bbclayton",
+   "type": "s",
+   "why": "The Pujo Committee's findings on interlocking directorates were written into Section 8 of the Clayton Act."
+  },
+  {
+   "from": "gsherman",
+   "to": "bbclayton",
+   "type": "s",
+   "why": "The Clayton Act was written to define conduct the Sherman Act left to courts."
+  },
+  {
+   "from": "cstdoil",
+   "to": "bbftcact",
+   "type": "s",
+   "why": "The 1911 Standard Oil 'rule of reason' decision pushed Congress toward an expert commission to police unfair competition."
+  },
+  {
+   "from": "bbclayton",
+   "to": "bbftcact",
+   "type": "t",
+   "why": "Passed weeks apart in 1914 as Wilson's paired antitrust program; the FTC enforces Clayton Act provisions."
+  },
+  {
+   "from": "bbhawaii",
+   "to": "bbapology",
+   "type": "s",
+   "why": "The 1993 resolution apologized for the 1893 overthrow, relying on the Blount Report's findings about Stevens and the Marines."
+  },
+  {
+   "from": "bbittchile",
+   "to": "citt",
+   "type": "t",
+   "why": "The same company and era: ITT's 1972 antitrust settlement scandal ran alongside exposure of its Chile dealings by Jack Anderson."
+  },
+  {
+   "from": "nunitedfruit",
+   "to": "bbittchile",
+   "type": "t",
+   "why": "Both cases show a U.S. company with property at risk lobbying for covert U.S. action against an elected Latin American government."
+  }
+ ]
+}
