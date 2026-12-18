@@ -47790,6 +47790,686 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2"
+  },
+  {
+   "id": "bswalkerjobs",
+   "area": "recent",
+   "level": "state",
+   "state": "WI",
+   "title": "Gov. Scott Walker (R-WI) misses his 250,000 private-sector jobs pledge",
+   "grade": "bp",
+   "date": "2010–2015",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "During his 2010 campaign Walker repeatedly promised in speeches and ads that Wisconsin private-sector employers would add 250,000 jobs during his first four-year term. Federal jobs data showed about 147,000 private-sector jobs added over the term, a little over half the goal. PolitiFact Wisconsin's Walk-O-Meter rated the pledge Promise Broken in September 2014, when economists said the target could no longer be reached.",
+   "response": "Walker said the goal had been deliberately ambitious and in October 2014 called it a 'big, bold' target that was worth setting even if it was missed; he pointed to falling unemployment and blamed the slow national recovery.",
+   "sources": [
+    {
+     "name": "PolitiFact Wisconsin",
+     "url": "https://politifact.com/article/2015/may/22/final-jobs-tally-shows-250000-first-term-goal-far/"
+    },
+    {
+     "name": "PolitiFact (2014 check)",
+     "url": "https://politifact.com/factchecks/2014/oct/30/scott-walker/scott-walker-says-his-250000-jobs-promise-was-big/"
+    },
+    {
+     "name": "PolitiFact scorecard 2018",
+     "url": "https://politifact.com/article/2018/dec/21/scorecard-how-many-campaign-promises-scott-walker/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bsbrownback",
+   "area": "recent",
+   "level": "state",
+   "state": "KS",
+   "title": "Gov. Sam Brownback (R-KS) promises tax cuts will be a 'shot of adrenaline'; growth lags and Legislature reverses them",
+   "grade": "bp",
+   "date": "2012–2017",
+   "year": 2017,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Signing large income-tax cuts in 2012, Brownback said they would be 'a shot of adrenaline into the heart of the Kansas economy.' In the following years Kansas job and economic growth trailed the nation while revenue fell short, producing repeated budget gaps. In June 2017 the Republican-led Legislature overrode his veto (Senate 27–13, House 88–31) and passed a $1.2 billion tax increase that reversed most of the cuts. The economic result was an outcome, not a single official act; the reversal was the Legislature's choice over his objection.",
+   "response": "Brownback maintained the cuts were working, attributed weak numbers to declines in farm, oil and aircraft sectors, and vetoed the rollback, calling it a tax increase on Kansas families.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2017/06/07/531886684/the-kansas-tax-cut-experiment-comes-to-an-end-as-lawmakers-vote-to-raise-taxes"
+    },
+    {
+     "name": "Brookings",
+     "url": "https://www.brookings.edu/blog/up-front/2017/06/13/what-the-kansas-tax-cut-about-face-means/"
+    },
+    {
+     "name": "Lawrence Journal-World",
+     "url": "https://www2.ljworld.com/news/2017/jun/06/showdown-looms-over-brownback-tax-veto/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bschristiepension",
+   "area": "recent",
+   "level": "state",
+   "state": "NJ",
+   "title": "Gov. Chris Christie (R-NJ) breaks his pledge to ramp up state pension payments",
+   "grade": "bp",
+   "date": "2011–2015",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Under a 2011 pension law Christie championed, the state committed to a seven-year phase-in of full annual pension contributions in exchange for higher worker contributions and reduced benefits. In May 2014, after tax collections came in roughly $1 billion short, he used executive authority to cut about $2.4 billion from the scheduled payments for fiscal 2014 and 2015. A trial judge ruled the 2015 cut unlawful, but in June 2015 the New Jersey Supreme Court ruled 5–2 that the funding law was not an enforceable contract, letting the state skip the payments while criticizing the 'broken promises.'",
+   "response": "Christie said the state could not afford the payments amid the revenue shortfall without devastating cuts to schools and services, and argued deeper benefit reforms were needed; he called the Supreme Court ruling a victory for taxpayers.",
+   "sources": [
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/christies-public-pension-legacy-broken-promises-no-effective-fixes"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://edweek.org/policy-politics/n-j-high-court-slams-broken-promises-but-lets-state-skip-pension-payments/2015/06"
+    },
+    {
+     "name": "WNYC",
+     "url": "https://wnyc.org/story/christie-cuts-24-billion-pension-fund-signalling-fight-ahead1/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bscuomomoreland",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "Gov. Andrew Cuomo (D-NY) shuts down his own Moreland anti-corruption commission despite 'most transparent' pledge",
+   "grade": "bp",
+   "date": "2011–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Cuomo took office in 2011 promising to run the most transparent administration in state history. In July 2013 he created the Moreland Commission to Investigate Public Corruption and said it could investigate anyone, including him. He disbanded it in April 2014 after a budget deal with legislative leaders that included ethics measures; a July 2014 New York Times investigation reported his aides had pressed the panel to withdraw subpoenas touching groups tied to him. U.S. Attorney Preet Bharara took the commission's files and continued its cases; no charges were brought against Cuomo over the shutdown.",
+   "response": "Cuomo said the commission was always meant as leverage to force ethics reforms and had achieved its purpose, and that as its creator he could disband it; he denied interfering with its independence.",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/analysis-opinion/brennan-center-disappointed-decision-shut-down-moreland-commission"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/cuomo-shady-moments-during-new-yorks-most-transparent-administration"
+    },
+    {
+     "name": "WNYC",
+     "url": "https://wnyc.org/story/new-yorks-anti-corruption-commission-disbanding/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bshsr",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "California high-speed rail: $33 billion, 2020 promise to voters becomes $231 billion, 2030s estimate",
+   "grade": "bp",
+   "date": "2008–2026",
+   "year": 2026,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Proposition 1A, backed by Gov. Arnold Schwarzenegger (R) and approved by voters in 2008, was presented with a roughly $33 billion cost and San Francisco–Los Angeles service around 2020. Later business plans under Govs. Jerry Brown (D) and Gavin Newsom (D) raised estimates to $77 billion (2018) and, in the draft 2026 plan, about $231 billion for Phase 1, with only a Merced–Bakersfield segment under construction and targeted for about 2032. In 2019 Newsom said the full line would cost too much and take too long and narrowed the near-term focus to the Central Valley; in July 2025 the federal government withdrew $4 billion in grants.",
+   "response": "The California High-Speed Rail Authority attributes increases to inflation, environmental review, right-of-way and utility relocation costs, and changing funding; Newsom has said he remains committed to the project and called the federal grant withdrawal politically motivated.",
+   "sources": [
+    {
+     "name": "CA High-Speed Rail Authority",
+     "url": "https://www.hsr.ca.gov/about/high-speed-rail-business-plans/2022-business-plan/chapter-5/"
+    },
+    {
+     "name": "Fox LA",
+     "url": "https://www.foxla.com/news/california-high-speed-rail-cost-soars-231-billion"
+    },
+    {
+     "name": "Railway Age",
+     "url": "https://www.railwayage.com/passenger/high-performance/chsra-issues-draft-2026-business-plan/?RAchannel=passenger"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bslightfootmap",
+   "area": "trump1",
+   "level": "state",
+   "state": "IL",
+   "title": "Chicago Mayor Lori Lightfoot (D) breaks pledge for an independent ward-map commission",
+   "grade": "bp",
+   "date": "2019–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "As a 2019 candidate Lightfoot signed the 'People First Pledge,' which included a nonpartisan, independent process for drawing ward maps, and she said she would take every step necessary to end aldermanic prerogative. After the 2020 census the City Council drew the map itself; Lightfoot did not create an independent commission, and the council approved its own map in May 2022. Her first executive order curbed prerogative only where city departments controlled the process, leaving aldermen's zoning power largely intact. The City Council, which had to approve map and zoning changes, resisted both efforts.",
+   "response": "Lightfoot said the City Council, not the mayor, has legal authority over the ward map under state law, and pointed to her executive order and two council-approved ethics overhauls as delivering on reform.",
+   "sources": [
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2023/01/18/swept-office-promises-reform-lightfoot-faces-new-scrutiny-ethics-record"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/2019/1/8/18396863/ed-burke-challenger-lightfoot-sign-ethics-pledge-to-clean-up-city-hall"
+    },
+    {
+     "name": "City of Chicago",
+     "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2019/may/ExecutiveOrderAldermanicPrivelege.html"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bsadamsbike",
+   "area": "trump2",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Eric Adams (D) falls far short of pledged 150 miles of bus lanes and 300 miles of bike lanes",
+   "grade": "bp",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Campaigning in 2021, Adams promised to build 150 miles of bus lanes and 300 miles of protected bike lanes in four years, and the city's Streets Plan law also set annual bus- and bike-lane benchmarks. City data reported by CBS New York and Streetsblog showed the city well short of both the campaign pledge and the legal benchmarks, and Adams cancelled or scaled back several planned projects, including the McGuinness Boulevard redesign and Fordham Road bus lanes.",
+   "response": "Adams said he had to balance community opposition and local businesses' concerns and that the city was building record amounts of protected bike lane; his administration said street-safety goals were being met in other ways.",
+   "sources": [
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/new-york-city-bike-lane-benchmarks"
+    },
+    {
+     "name": "Streetsblog NYC",
+     "url": "https://nyc.streetsblog.org/2025/12/29/one-betrayal-after-another-the-eric-adams-bus-and-bike-legacy"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "bsvisionzero",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Bill de Blasio (D) misses Vision Zero goal of eliminating traffic deaths by 2024",
+   "grade": "bp",
+   "date": "2014–2021",
+   "year": 2021,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In 2014 de Blasio launched Vision Zero with the stated aim of eliminating traffic deaths by 2024. Deaths fell to record lows in 2018 but then rose; 2021, his last year, had about 273 traffic deaths, the most since the program began. His broader 2013 'tale of two cities' pledge to take dead aim at inequality is also widely judged unmet by analysts across the spectrum, while his pre-K expansion was kept.",
+   "response": "De Blasio said Vision Zero saved hundreds of lives, blamed the pandemic-era surge in speeding, and called on Albany to let the city run speed cameras around the clock, which the state allowed in 2022.",
+   "sources": [
+    {
+     "name": "Patch",
+     "url": "https://patch.com/new-york/new-york-city/de-blasio-leaves-promises-unfulfilled-kisses-city-hall-goodbye"
+    },
+    {
+     "name": "Manhattan Institute",
+     "url": "https://manhattan.institute/article/poverty-and-progress-in-new-york-xiii-the-de-blasio-years"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/eight-year-legacy-of-nyc-mayor-de-blasio-is-a-mixed-one/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bswhitmerroads",
+   "area": "trump1",
+   "level": "state",
+   "state": "MI",
+   "title": "Gov. Gretchen Whitmer (D-MI) proposes 45-cent gas tax after calling a 20-cent hike 'ridiculous'; 'fix the damn roads' plan fails",
+   "grade": "bp",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Whitmer's 2018 campaign promised to 'fix the damn roads,' and in a debate she called her opponent's claim she would raise the gas tax 20 cents 'ridiculous' and 'nonsense.' In March 2019 she proposed a 45-cent-per-gallon fuel tax increase, which the Republican-controlled Legislature refused to pass. She then turned to $3.5 billion in state trunkline bonds in 2020 and in 2022 said she would not propose the 45-cent increase again. The funding plan was blocked by the Legislature; the earlier remark is what critics call the broken pledge.",
+   "response": "Whitmer said she never promised not to raise the gas tax, that the debate remark addressed a specific false claim, and that a user fee large enough to fix the roads was the honest answer; she said Republican alternatives would drain schools funding.",
+   "sources": [
+    {
+     "name": "CBS Detroit",
+     "url": "https://www.cbsnews.com/detroit/news/whitmer-defends-tax-hike-after-debate-comments/"
+    },
+    {
+     "name": "Michigan Public",
+     "url": "https://www.michiganpublic.org/post/gov-whitmer-proposes-45-cent-fuel-tax-increase-fix-michigans-roads"
+    },
+    {
+     "name": "Bridge Michigan",
+     "url": "https://bridgemi.com/michigan-politics/fact-squad-dueling-ads-take-gov-whitmer-and-those-damn-michigan-roads/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bshochulcp",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "Gov. Kathy Hochul (D-NY) indefinitely pauses congestion pricing weeks before launch",
+   "grade": "bp",
+   "date": "2019–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Congestion pricing for Manhattan below 60th Street was required by a 2019 state law, approved by federal regulators, and scheduled by the MTA to begin June 30, 2024, with Hochul's public support. On June 5, 2024 she announced an indefinite pause, saying the $15 toll risked 'too many unintended consequences' for the cost of living; legislators and transit advocates objected that it blew a hole in the MTA's $15 billion capital plan. In November 2024 she revived the program at a reduced $9 toll, which began January 5, 2025, so the pledge was delayed and changed rather than abandoned.",
+   "response": "Hochul said she made a 'difficult decision' to protect working- and middle-class New Yorkers amid high costs and the post-pandemic recovery of Manhattan, and that the state had set aside money for the MTA.",
+   "sources": [
+    {
+     "name": "Office of the Governor",
+     "url": "https://www.governor.ny.gov/news/video-audio-rush-transcript-governor-hochul-addresses-new-yorkers-affordability-and-cost"
+    },
+    {
+     "name": "NY Senate (Krueger statement)",
+     "url": "https://www.nysenate.gov/newsroom/press-releases/2024/liz-krueger/statement-senator-liz-krueger-decision-governor-hochul"
+    },
+    {
+     "name": "ABC7 New York",
+     "url": "https://abc7ny.com/post/congestion-pricing-nyc-kathy-hochul-start-delay/14912968/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bsrauner40",
+   "area": "trump1",
+   "level": "state",
+   "state": "IL",
+   "title": "Gov. Bruce Rauner (R-IL) signs abortion-funding bill HB 40 after his office said he would veto it",
+   "grade": "bp",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In April 2017 Rauner's office stated at least three times that he opposed HB 40, which extended Medicaid and state-employee insurance coverage to abortion and removed a 'trigger' provision, and said he would veto it if it passed. On September 28, 2017 he signed it. Abortion-rights group Personal PAC had earlier accused him of breaking his word when his office signaled the veto, and conservatives accused him of breaking the veto pledge after he signed. Ballotpedia's fact check found the veto statements were made, though his office later called him undecided.",
+   "response": "Rauner said HB 40 addressed 'very difficult, very emotional issues' and that he did not believe a woman's access to abortion should depend on her income or insurance.",
+   "sources": [
+    {
+     "name": "WBEZ",
+     "url": "https://www.wbez.org/chicago/2017/09/28/gov-bruce-rauner-signs-abortion-bill-that-he-vowed-to-veto"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Fact_check/Did_Gov._Bruce_Rauner_flip-flop_on_abortion_bill"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/2017/4/14/18395325/gov-rauner-plans-to-veto-abortion-protection-trigger-bill"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bssandoval",
+   "area": "recent",
+   "level": "state",
+   "state": "NV",
+   "title": "Gov. Brian Sandoval (R-NV) signs the largest tax package in Nevada history after no-new-taxes campaigns",
+   "grade": "bp",
+   "date": "2010–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Sandoval won office in 2010 promising no tax increases. In January 2015 he proposed about $1.1 billion in new and extended taxes for K-12 education, and the Legislature passed roughly $1.4 billion in new and extended taxes, including a new commerce (gross-receipts) tax, a higher cigarette tax and permanent extension of temporary taxes. Americans for Tax Reform and the Cato Institute criticized the reversal; the package passed with bipartisan votes.",
+   "response": "Sandoval said Nevada's schools ranked near the bottom nationally and needed sustained funding, and that diversifying revenue was the responsible choice; he called education his top priority.",
+   "sources": [
+    {
+     "name": "Cato Institute",
+     "url": "https://clips.cato.org/sites/default/files/Edwards_Ely_Gov.pdf"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2016/mar/29/michael-roberson/candidate-claiming-nevada-cut-taxes-2015-doesnt-pa"
+    },
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://m.washingtontimes.com/news/2015/jan/18/nevada-governor-its-time-to-raise-taxes-boost-educ/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bsdesantiscit",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Gov. Ron DeSantis (R-FL): pledge to reduce the corporate income tax rated Promise Broken",
+   "grade": "bp",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "PolitiFact Florida's DeSant-O-Meter tracked DeSantis's 2018 campaign promise to reduce Florida's corporate income tax and rated it Promise Broken. Florida's rate was temporarily lowered for 2019–2021 under an automatic adjustment tied to federal tax changes, and it returned to 5.5% in 2022. The same tracker rated 5 of 15 tracked promises Kept, 6 Compromise and 2 Broken.",
+   "response": "DeSantis's office pointed to other business tax relief, including commercial-lease sales tax cuts and broad-based tax holidays, and to Florida's strong economy and budget surpluses.",
+   "sources": [
+    {
+     "name": "PolitiFact Florida",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter/promise/1506/reduce-corporate-income-tax/"
+    },
+    {
+     "name": "PolitiFact Florida (tracker)",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bsdesantistv",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Gov. Ron DeSantis (R-FL): pledge to cut Florida's TV and cell-phone tax rated Promise Broken",
+   "grade": "bp",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DeSantis promised in his 2018 campaign to reduce Florida's communications services tax on TV, cable and cell phone bills, among the highest in the nation. After four years PolitiFact Florida found little substantive change to the tax and rated the promise Broken.",
+   "response": "A spokesperson for the governor pointed to a 2022 bill that created sales-tax holidays as tax relief for Floridians.",
+   "sources": [
+    {
+     "name": "PolitiFact Florida",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter/promise/1505/reduce-tv-and-cell-phone-tax"
+    },
+    {
+     "name": "PolitiFact Florida (tracker)",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bsnewsomhomes",
+   "area": "trump2",
+   "level": "state",
+   "state": "CA",
+   "title": "Gov. Gavin Newsom (D-CA) falls far short of pledge to build 3.5 million homes by 2025",
+   "grade": "bp",
+   "date": "2017–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Campaigning in 2017–2018, Newsom pledged that California would build 3.5 million new homes by 2025, a goal derived from a 2016 McKinsey study and requiring roughly four times the existing construction pace. CalMatters reported in 2022 that only about 13% of that number had even been permitted; Census Bureau data cited later showed about 737,000 new privately owned units over the period, around a fifth of the goal. In 2022 Newsom shifted to a target of 2.5 million homes planned by 2030.",
+   "response": "Newsom said 3.5 million 'was always a stretch goal' meant to signal the scale of the shortage, and pointed to dozens of laws he signed to speed approvals and his enforcement against cities that blocked housing.",
+   "sources": [
+    {
+     "name": "CalMatters/KQED",
+     "url": "https://www.kqed.org/news/11930679/newsom-campaigned-on-building-3-5-million-homes-he-hasnt-gotten-even-close"
+    },
+    {
+     "name": "CalMatters",
+     "url": "https://calmatters.org/commentary/2025/10/newsom-housing-production-progress-california/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "bsflorio",
+   "area": "modern",
+   "level": "state",
+   "state": "NJ",
+   "title": "Gov. Jim Florio (D-NJ) signs $2.8 billion tax increase after saying there was 'no need for new taxes'",
+   "grade": "bp",
+   "date": "1989–1990",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "During the 1989 campaign Florio said, 'You can write this statement down: Florio feels there is no need for new taxes.' In June 1990, months after taking office facing a large deficit and a school-funding court ruling, he signed income- and sales-tax increases totaling about $2.8 billion. His approval fell to 18% by September 1990, Republicans won veto-proof legislative majorities in 1991, and he lost re-election narrowly in 1993.",
+   "response": "Florio said he inherited a deficit far larger than disclosed and needed money to comply with the state Supreme Court's Abbott v. Burke school-funding decision and to provide property-tax relief.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1990/0622/aflor.html"
+    },
+    {
+     "name": "Rutgers Center on the American Governor",
+     "url": "https://governors.rutgers.edu/?p=7057"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/education/1990-tax-increase-may-not-sink-n-j-s-florio-after-all/1993/10"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bsweicker",
+   "area": "modern",
+   "level": "state",
+   "state": "CT",
+   "title": "Gov. Lowell Weicker (I-CT) enacts a state income tax after campaigning against one",
+   "grade": "bp",
+   "date": "1990–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Independent",
+   "finding": "In the final week of his 1990 race, Weicker, running as an independent, aired television ads opposing a personal income tax for Connecticut. Facing a large budget deficit, he proposed one in his first budget and, after a months-long standoff and partial state shutdown, signed Connecticut's first broad personal income tax in August 1991, paired with a corporate-tax cut. Tens of thousands protested at the Capitol.",
+   "response": "Weicker said the deficit left no responsible alternative and that an income tax was fairer than relying on sales and business taxes; he did not seek re-election in 1994.",
+   "sources": [
+    {
+     "name": "Reason",
+     "url": "https://reason.com/1992/06/01/read-our-lips/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bsbranstadmed",
+   "area": "trump1",
+   "level": "state",
+   "state": "IA",
+   "title": "Iowa Medicaid privatization (Govs. Branstad and Reynolds, R) misses promised $232 million first-year savings",
+   "grade": "bp",
+   "date": "2015–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Gov. Terry Branstad ordered Iowa's Medicaid program shifted to private managed-care companies in 2016, declaring the move would save $232 million in fiscal 2018. Gov. Kim Reynolds, who succeeded him in 2017, continued the program. State estimates fell to $47 million and then $141 million; State Auditor Mary Mosiman (R) calculated fiscal 2018 savings at about $126 million and found the shift 'was implemented without establishing a reliable methodology for calculating cost savings.'",
+   "response": "Reynolds's office said Iowa, like 39 other states, moved to managed care because Medicaid costs were growing at an unsustainable rate, and that support for the approach remained strong.",
+   "sources": [
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://m.washingtontimes.com/news/2018/jan/6/report-privatized-medicaid-saving-iowa-less-than-p/"
+    },
+    {
+     "name": "Iowa Public Radio",
+     "url": "https://www.iowapublicradio.org/ipr-news/2018-06-13/iowa-medicaid-director-estimates-privatization-savings-questions-remain"
+    },
+    {
+     "name": "Managed Healthcare Executive",
+     "url": "https://managedhealthcareexecutive.com/view/in-iowa-audits-and-lawsuits-plague-medicaid-managed-care"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bsbevin",
+   "area": "recent",
+   "level": "state",
+   "state": "KY",
+   "title": "Gov. Matt Bevin (R-KY) drops pledge to 'immediately' reverse Kentucky's Medicaid expansion",
+   "grade": "bp",
+   "date": "2015–2019",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "At the start of his 2015 campaign Bevin promised to reverse the Affordable Care Act Medicaid expansion 'immediately.' He walked the promise back before the election and, once in office, sought instead a federal waiver adding work and premium requirements. Federal courts blocked that waiver twice (2018 and 2019), and the expansion remained in place when he left office. The repeal was his own reversal; the substitute plan was blocked by courts.",
+   "response": "Bevin said he intended to 'transform the way in which Medicaid is delivered in Kentucky' rather than abruptly end coverage, and argued the expansion was unaffordable without reforms.",
+   "sources": [
+    {
+     "name": "Talking Points Memo",
+     "url": "https://talkingpointsmemo.com/dc/bevin-medicaid-expansion-plays"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2015/12/08/458887771/plans-to-roll-back-medicaid-expansion-doesn-t-seem-to-worry-rural-kentuckians"
+    },
+    {
+     "name": "Louisville Public Media",
+     "url": "https://lpm.org/news/2015-12-30/bevin-announces-first-steps-toward-medicaid-expansion-changes"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bsabbottgrid",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Gov. Greg Abbott (R-TX) says 'everything that needed to be done was done' to fix the grid, then says no one can guarantee it",
+   "grade": "bp",
+   "date": "2021–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After the February 2021 winter storm blackouts, in which state officials eventually counted 246 deaths, Abbott said in June 2021 that 'everything that needed to be done was done to fix the power grid in Texas,' and later that fall said he could guarantee the lights would stay on. Experts said the 2021 laws left key gaps, including no firm weatherization standards for gas supply until later rulemaking. In January 2022 Abbott said 'no one can guarantee' there would be no outages; a December 2021 Texas Tribune investigation found his office had pressed regulators to put a positive spin on grid readiness.",
+   "response": "Abbott said the Legislature passed comprehensive reforms, that power plants had been weatherized, and that his caveat referred to local distribution outages from ice and downed lines rather than grid failure.",
+   "sources": [
+    {
+     "name": "Texas Tribune / KERA",
+     "url": "https://www.keranews.org/government/2021-12-28/gov-greg-abbott-intervened-to-put-a-positive-spin-on-texas-power-grid"
+    },
+    {
+     "name": "Rolling Stone",
+     "url": "https://www.rollingstone.com/politics/politics-news/greg-abbott-texas-power-promise-winter-storm-1294015/"
+    },
+    {
+     "name": "NBC DFW",
+     "url": "https://nbcdfw.com/news/politics/lone-star-politics/gov-abbott-talks-about-power-grid-failure-one-year-later/2891178"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bsblagoethics",
+   "area": "recent",
+   "level": "state",
+   "state": "IL",
+   "title": "Gov. Rod Blagojevich (D-IL) campaigns on 'ending business as usual,' then is arrested for corruption",
+   "grade": "bp",
+   "date": "2002–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Blagojevich won in 2002 promising to end 'business as usual' and clean up state government after the scandals of Gov. George Ryan (R), and he pledged no increases in income or sales taxes, a pledge he kept while raising many fees and borrowing. He signed a 2003 ethics law creating inspectors general and ethics commissions. In December 2008 he was arrested for trying to sell the appointment to Barack Obama's Senate seat; he was impeached and removed in January 2009 and convicted in 2011. The conviction is recorded separately; this item records the unkept clean-government pledge.",
+   "response": "Blagojevich pointed to his 2003 ethics law and maintained his innocence, calling his conduct ordinary political horse-trading; his sentence was commuted in 2020 and he was pardoned in 2025.",
+   "sources": [
+    {
+     "name": "Pew Stateline",
+     "url": "https://www.pewtrusts.org/research-and-analysis/blogs/stateline/2005/09/27/illinois-governors-cant-shake-bad-reputations"
+    },
+    {
+     "name": "WBEZ",
+     "url": "https://www.wbez.org/stories/blagojevich-flashback-timeline-and-turning-points-in-political-career-part-2-2001-2005/baa154bf-baa2-49fe-a61b-a64067afb38f"
+    },
+    {
+     "name": "Harper's",
+     "url": "https://harpers.org/2008/12/mission-accomplished-blagojevic-promised-to-rock-the-system"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bsadamsparks",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Eric Adams (D) does not deliver campaign pledges on parks funding and property-tax reform",
+   "grade": "bp",
+   "date": "2021–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "As a 2021 candidate Adams pledged to raise parks funding to 1% of the city budget and to act 'immediately' on inequities in New York City's property-tax system. Gotham Gazette reported that his budgets did not follow through on the parks and housing funding promises, and that no property-tax reform committee or outreach had been announced; parks funding stayed well under 1% and the administration cut parks positions during 2023 budget reductions. Property-tax changes also require action by the state Legislature.",
+   "response": "Adams said budget cuts were forced by the cost of the migrant crisis and expiring federal aid, and that property-tax reform needed Albany; his office said he had delivered on the core of his 2021 campaign.",
+   "sources": [
+    {
+     "name": "Gotham Gazette (budget)",
+     "url": "https://gothamgazette.com/city/11267-city-budget-mayor-adams-parks-housing-promises"
+    },
+    {
+     "name": "Gotham Gazette (property tax)",
+     "url": "https://www.gothamgazette.com/city/11801-mayor-adams-campaign-promise-property-tax-reform"
+    },
+    {
+     "name": "amNY",
+     "url": "https://www.amny.com/news/eric-adams-city-hall-accomplishments-scandals/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -64900,6 +65580,160 @@
    "to": "bmtrump2medicaid",
    "type": "timing_or_shared_actors",
    "why": "Both Trump health promises — replacing the ACA and protecting Medicaid — went unmet; the 2025 law tightens eligibility for the ACA Medicaid expansion population."
+  },
+  {
+   "id": "L2445",
+   "from": "bscuomomoreland",
+   "to": "ccuomo",
+   "type": "timing_or_shared_actors",
+   "why": "Same governor; the Moreland shutdown preceded the 2021 attorney general report that led to his resignation, with no causal link shown."
+  },
+  {
+   "id": "L2446",
+   "from": "bscuomomoreland",
+   "to": "fmcuomonursing",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern the Cuomo administration's handling of public information."
+  },
+  {
+   "id": "L2447",
+   "from": "bschristiepension",
+   "to": "cbridgegate",
+   "type": "timing_or_shared_actors",
+   "why": "Both occurred in Christie's second term, 2013–2015."
+  },
+  {
+   "id": "L2448",
+   "from": "bsadamsbike",
+   "to": "adams",
+   "type": "timing_or_shared_actors",
+   "why": "Same mayor; transportation pledges unmet during the period of his federal corruption case, with no causal link shown."
+  },
+  {
+   "id": "L2449",
+   "from": "bsadamsbike",
+   "to": "bsvisionzero",
+   "type": "timing_or_shared_actors",
+   "why": "Successive NYC mayors' street-safety commitments."
+  },
+  {
+   "id": "L2450",
+   "from": "bsblagoethics",
+   "to": "cblago",
+   "type": "documented_sequence",
+   "why": "His 2008 arrest and 2011 conviction are the record showing the clean-government pledge was not kept."
+  },
+  {
+   "id": "L2451",
+   "from": "bsblagoethics",
+   "to": "cwalker",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Illinois governors later convicted; shared state, no other connection."
+  },
+  {
+   "id": "L2452",
+   "from": "bsadamsparks",
+   "to": "adams",
+   "type": "timing_or_shared_actors",
+   "why": "Same mayor and term as the dropped federal corruption case."
+  },
+  {
+   "id": "L2453",
+   "from": "bsadamsparks",
+   "to": "bsadamsbike",
+   "type": "timing_or_shared_actors",
+   "why": "Two sets of unkept Adams 2021 campaign pledges."
+  },
+  {
+   "id": "L2454",
+   "from": "bsrauner40",
+   "to": "bsblagoethics",
+   "type": "timing_or_shared_actors",
+   "why": "Illinois governors' reversals on public pledges, a decade apart."
+  },
+  {
+   "id": "L2455",
+   "from": "bslightfootmap",
+   "to": "fshakman",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern efforts to limit political control over Chicago city government."
+  },
+  {
+   "id": "L2456",
+   "from": "bslightfootmap",
+   "to": "fdaley",
+   "type": "timing_or_shared_actors",
+   "why": "Aldermanic power Lightfoot pledged to curb is a legacy of Chicago machine politics."
+  },
+  {
+   "id": "L2457",
+   "from": "bsflorio",
+   "to": "bschristiepension",
+   "type": "timing_or_shared_actors",
+   "why": "Two New Jersey governors whose fiscal commitments collided with budget shortfalls."
+  },
+  {
+   "id": "L2458",
+   "from": "bsweicker",
+   "to": "bsflorio",
+   "type": "timing_or_shared_actors",
+   "why": "Northeastern governors who raised taxes in 1990–1991 after campaigning against them, during the same recession."
+  },
+  {
+   "id": "L2459",
+   "from": "bssandoval",
+   "to": "bsbrownback",
+   "type": "timing_or_shared_actors",
+   "why": "Contrasting Republican tax reversals in 2015–2017: Nevada raised taxes for schools; Kansas legislators reversed cuts."
+  },
+  {
+   "id": "L2460",
+   "from": "bsnewsomhomes",
+   "to": "bshsr",
+   "type": "timing_or_shared_actors",
+   "why": "Two large California infrastructure goals that fell far short of announced targets under Newsom."
+  },
+  {
+   "id": "L2461",
+   "from": "bsdesantiscit",
+   "to": "s3hopefl",
+   "type": "timing_or_shared_actors",
+   "why": "Same administration; separate matters."
+  },
+  {
+   "id": "L2462",
+   "from": "bsdesantistv",
+   "to": "bsdesantiscit",
+   "type": "timing_or_shared_actors",
+   "why": "Both rated Broken on PolitiFact Florida's DeSant-O-Meter."
+  },
+  {
+   "id": "L2463",
+   "from": "bsbevin",
+   "to": "bsbranstadmed",
+   "type": "timing_or_shared_actors",
+   "why": "Republican governors' Medicaid pledges in neighboring Midwest/Southern states during 2015–2019."
+  },
+  {
+   "id": "L2464",
+   "from": "bswalkerjobs",
+   "to": "sngab",
+   "type": "timing_or_shared_actors",
+   "why": "Same state; Walker signed the 2015 law replacing the Government Accountability Board, no link to the jobs pledge."
+  },
+  {
+   "id": "L2465",
+   "from": "bshochulcp",
+   "to": "bscuomomoreland",
+   "type": "timing_or_shared_actors",
+   "why": "Successive New York governors; Hochul succeeded Cuomo in 2021."
+  },
+  {
+   "id": "L2466",
+   "from": "bswhitmerroads",
+   "to": "fmflint",
+   "type": "timing_or_shared_actors",
+   "why": "Michigan infrastructure: Whitmer took office as Flint prosecutions began; no causal link."
   }
  ],
  "threads": [

@@ -144,6 +144,180 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bkhhh",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Prop HHH homeless-housing bond delivers far fewer and costlier units than promised",
+   "grade": "bp",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In November 2016 Los Angeles voters approved Proposition HHH, a $1.2 billion bond backed by Mayor Eric Garcetti and the City Council and promoted as funding up to about 10,000 supportive-housing units within a decade. City Controller Ron Galperin's audits found per-unit costs rising from about $531,000 (2020) to nearly $597,000 (2021) for projects under construction, with one project near $837,000 per unit, and only 1,142 units completed by early 2022. The controller's 2019 review had already warned the program would fall short of its unit goals because of land, construction and consultant costs.",
+   "response": "The Los Angeles Housing Department said costs reflected high land and construction prices, prevailing-wage and accessibility requirements and the services built into supportive housing, and that thousands more units were in the pipeline; Garcetti defended HHH as a historic investment that produced housing faster in later years.",
+   "sources": [
+    {
+     "name": "Los Angeles City Controller",
+     "url": "https://controller.lacity.gov/audits/problems-and-progress-of-prop-hhh"
+    },
+    {
+     "name": "Los Angeles City Controller",
+     "url": "https://controller.lacity.gov/audits/high-cost-of-homeless-housing-hhh"
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "url": "https://abc7.com/prop-hhh-housing-los-angeles-audit/11600642/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkkenneyfrisk",
+   "area": "recent",
+   "level": "state",
+   "state": "PA",
+   "title": "Philadelphia: Mayor Jim Kenney's pledge that stop-and-frisk 'will end' is recast as reform",
+   "grade": "bp",
+   "date": "2015–2023",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Campaigning in April 2015, Kenney said \"If [I'm] mayor, stop and frisk will end in Philadelphia, no question.\" In early 2016, after taking office, he said he had never promised to end the practice entirely and would instead curb unconstitutional stops, which a federal consent decree (Bailey v. City of Philadelphia) already required. Police data reviewed by the Inquirer at the end of his tenure in 2023 showed pedestrian stops down about 95% from nearly 199,000 in 2015 to roughly 9,600, but the practice had not ended.",
+   "response": "Kenney said \"I never said stop-and-frisk was going to end entirely\" and that his goal was ending illegal, racially biased stops; Police Commissioner Richard Ross said no city has the authority to end stop and frisk, which the Supreme Court permits. Philadelphia Magazine argued calling it a broken promise was 'gotcha' politics.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2016/mar/08/jim-kenney/jim-kenney-and-stop-and-frisk-did-rookie-philly-ma"
+    },
+    {
+     "name": "Philadelphia Inquirer (2023)",
+     "url": "https://www.inquirer.com/politics/philadelphia/jim-kenney-street-sweeping-philaport-stop-and-frisk-20231222.html"
+    },
+    {
+     "name": "Philadelphia Inquirer editorial (2018)",
+     "url": "https://www.inquirer.com/philly/opinion/editorials/mayor-kenneys-promise-to-end-stop-and-frisk-somehow-got-arrested-editorial-20180608.html"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkwheelershelter",
+   "area": "trump1",
+   "level": "state",
+   "state": "OR",
+   "title": "Portland: Mayor Ted Wheeler's pledge of a shelter bed for everyone on the streets by the end of 2018 is not kept",
+   "grade": "bp",
+   "date": "2016–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "As a 2016 candidate Wheeler pledged that by the end of 2018 every person living on Portland's streets would have a safe place to sleep, estimating 1,200 to 2,000 additional shelter beds were needed. In September 2017 a memo from his office scaled the target back to about 200 more beds and shifted emphasis to permanent housing; Multnomah County then had about 1,600 shelter beds for more than 4,000 homeless people. OPB reported in 2019 that the promise had not been kept.",
+   "response": "Wheeler said the region should prioritize permanent housing over shelter and that the 2019 count of people sleeping outside did not mean more shelters were needed; his office later pointed to shelter expansions with Multnomah County.",
+   "sources": [
+    {
+     "name": "OPB (2016)",
+     "url": "https://www.opb.org/news/series/election-2016/ted-wheeler-portland-homeless-shelter-beds/"
+    },
+    {
+     "name": "Willamette Week (2017)",
+     "url": "https://www.wweek.com/news/city/2017/09/29/portland-mayor-ted-wheeler-says-only-200-more-shelter-beds-needed-to-keep-campaign-promise-on-homelessness"
+    },
+    {
+     "name": "OPB (2019)",
+     "url": "https://www.opb.org/news/article/portland-mayor-ted-wheeler-homeless-answers/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkmplsdismantle",
+   "area": "biden",
+   "level": "state",
+   "state": "MN",
+   "title": "Minneapolis: City Council majority's June 2020 pledge to dismantle the police department is not carried out",
+   "grade": "bp",
+   "date": "2020–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On June 7, 2020, after the police murder of George Floyd, nine of the 13 Minneapolis City Council members pledged at Powderhorn Park to begin dismantling the Minneapolis Police Department. The council voted to put a charter change on the November 2020 ballot, but the city's appointed Charter Commission blocked it in August 2020 and formally rejected it that November. A revised amendment to replace MPD with a Department of Public Safety reached the ballot in November 2021 and voters rejected it 56% to 44%, leaving the department and its charter staffing minimum in place.",
+   "response": "Several council members later said 'dismantle' meant restructuring public safety rather than abolishing policing overnight; the Charter Commission chair said the council had no detailed plan. This promise was blocked by the Charter Commission and then by voters, not abandoned by the council alone.",
+   "sources": [
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2020/11/04/charter-commission-rejects-councils-public-safety-amendment"
+    },
+    {
+     "name": "Star Tribune",
+     "url": "https://www.startribune.com/minneapolis-voters-reject-plan-to-replace-police-department/600112156"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/03/minneapolis-voters-reject-replacing-police-with-new-agency.html"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkhoudrainage",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Houston: City Hall underfunds voter-approved 'ReBuild Houston' drainage fund; appeals court rules charter violated",
+   "grade": "bp",
+   "date": "2010–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Houston voters in 2010 approved a charter amendment, promoted by Mayor Annise Parker as a dedicated 'lockbox,' requiring drainage fees and set-aside property-tax revenue to go only to street and drainage work. Engineers Bob Jones and Allen Watson sued in 2019, alleging Mayor Sylvester Turner's administration had shortchanged the fund. A trial court sided with the city in 2023, but Texas's 14th Court of Appeals reversed in April 2024, ruling the city must spend the money as the charter requires, and the Texas Supreme Court declined review in 2025. Mayor John Whitmire then settled for phased increases reaching full compliance by 2028.",
+   "response": "The city argued in court that its drainage funding complied with the charter and won at trial before losing on appeal. Critics said the 2025 settlement would never make up past shortfalls.",
+   "sources": [
+    {
+     "name": "ABC13 Houston",
+     "url": "https://abc13.com/texas-14th-court-of-appeals-houston-drainage-fee-infrastructure-funding-john-whitmire/14723131/"
+    },
+    {
+     "name": "Houston Landing",
+     "url": "https://www.houstonlanding.org/mayor-whitmire-promised-to-stop-diverting-drainage-funds-the-courts-may-hold-him-to-it/"
+    },
+    {
+     "name": "Community Impact",
+     "url": "https://communityimpact.com/bellaire-meyerland-west-university/government/houston-reaches-deal-in-drainage-lawsuit-slashing-330m-budget-shortfall-by-a-3rd/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkriordanlapd",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Mayor Richard Riordan's pledge to expand the LAPD to 10,000 officers is not reached in his two terms",
+   "grade": "bp",
+   "date": "1993–2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Riordan won the 1993 mayoral race promising to restore order by enlarging the LAPD, pledging 3,000 more officers in four years toward a force of 10,000. The department grew to a little over 9,000 officers during his 1993–2001 tenure but did not reach 10,000; that mark was first reached in 2013 under Mayor Antonio Villaraigosa, who raised trash fees to pay for it.",
+   "response": "None found in the sources reviewed. The force did grow substantially during his tenure, and later mayors kept the 10,000 target.",
+   "sources": [
+    {
+     "name": "CalMatters",
+     "url": "https://calmatters.org/commentary/2023/04/karen-bass-los-angeles-police/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/lapd-shrinks-9000-officers-fewest-cops-generation-rcna98672"
+    },
+    {
+     "name": "KTLA",
+     "url": "https://digital-release.ktla.com/news/local-news/l-a-spent-more-than-2-decades-aggressively-expanding-lapd-until-recent-budget-cut/amp"
+    }
+   ],
+   "collection": "promises"
   }
  ],
  "links": []

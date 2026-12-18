@@ -202,7 +202,7 @@ const SN={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO
 const CHIPS=[['Trump',{q:'trump'}],['Epstein files',{topic:'epstein'}],['CIA and agencies',{topic:'agencies'}],['Watergate',{topic:'watergate'}],['JFK files',{topic:'jfk'}],['Broken promises',{topic:'promises'}],['Proven cover-ups',{topic:'proven'}],['Convictions',{grade:'g1'}],['Bribery',{q:'brib'}],['Pardons',{q:'pardon'}],['Musk and DOGE',{q:'musk'}],['Foreign money',{q:'foreign'}],['Big business',{who:'business'}],['Supreme Court',{q:'supreme court'}],['Congress',{who:'congress'}],['UFO and Area 51',{q:'ufo area 51',any:1}]];
 const F={q:'',topic:'',who:'',pres:'',state:'',party:'',grade:'',era:'',sort:'new',any:0};let fShown=40;
 const $=id=>document.getElementById(id);
-const words=()=>F.q.toLowerCase().split(/\s+/).filter(Boolean);
+const words=()=>F.q.toLowerCase().split(/\s+/).filter(Boolean);const reEsc=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');let WRE=[],WQ=null;const wre=()=>{if(WQ!==F.q){WQ=F.q;WRE=words().map(x=>new RegExp('(^|[^a-z0-9])'+reEsc(x)))}return WRE};
 function match(i){
  if(F.topic){if(F.topic==='proven'){if(i.tag!=='proven_conspiracy')return false}else if(i.collection!==F.topic)return false}
  if(F.who&&lane(i)!==F.who&&i.level!==F.who)return false;
@@ -211,10 +211,10 @@ function match(i){
  if(F.party&&pk(i.party)!==F.party)return false;
  if(F.grade){if(F.grade==='wrong'){if(NEUTRAL.has(i.grade))return false}else if(i.grade!==F.grade)return false}
  if(F.era&&eraOf(i)!==F.era)return false;
- const w=words();if(w.length){const h=i._h;return F.any?w.some(x=>h.includes(x)):w.every(x=>h.includes(x))}
+ const w=wre();if(w.length){const h=i._h;return F.any?w.some(x=>x.test(h)):w.every(x=>x.test(h))}
  return true}
-const hl=t=>{let s=esc(t);const w=words().filter(x=>x.length>1).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));if(!w.length)return s;return s.replace(new RegExp('('+w.map(esc).join('|')+')','gi'),'<mark>$1</mark>')};
-function snip(i){const f=i.finding||'',w=words();let at=-1;for(const x of w){const k=f.toLowerCase().indexOf(x);if(k>=0){at=k;break}}if(at<0)return f.length>220?f.slice(0,220)+'…':f;const a=Math.max(0,at-90);return (a?'…':'')+f.slice(a,a+230)+(a+230<f.length?'…':'')}
+const hl=t=>{let s=esc(t);const w=words().filter(x=>x.length>1).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));if(!w.length)return s;return s.replace(new RegExp('(^|[^A-Za-z0-9])('+w.map(esc).join('|')+')','gi'),'$1<mark>$2</mark>')};
+function snip(i){const f=i.finding||'',w=words();let at=-1;const fl=f.toLowerCase();for(const r of wre()){const m=r.exec(fl);if(m){at=m.index;break}}if(at<0)return f.length>220?f.slice(0,220)+'…':f;const a=Math.max(0,at-90);return (a?'…':'')+f.slice(a,a+230)+(a+230<f.length?'…':'')}
 function renderFind(){
  const all=R.items.filter(match);
  const srt={new:(a,b)=>b.year-a.year,old:(a,b)=>a.year-b.year,conn:(a,b)=>(adj[b.id]||[]).length-(adj[a.id]||[]).length,az:(a,b)=>a.title.localeCompare(b.title)}[F.sort];

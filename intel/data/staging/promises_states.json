@@ -555,6 +555,64 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bsblagoethics",
+   "area": "recent",
+   "level": "state",
+   "state": "IL",
+   "title": "Gov. Rod Blagojevich (D-IL) campaigns on 'ending business as usual,' then is arrested for corruption",
+   "grade": "bp",
+   "date": "2002–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Blagojevich won in 2002 promising to end 'business as usual' and clean up state government after the scandals of Gov. George Ryan (R), and he pledged no increases in income or sales taxes, a pledge he kept while raising many fees and borrowing. He signed a 2003 ethics law creating inspectors general and ethics commissions. In December 2008 he was arrested for trying to sell the appointment to Barack Obama's Senate seat; he was impeached and removed in January 2009 and convicted in 2011. The conviction is recorded separately; this item records the unkept clean-government pledge.",
+   "response": "Blagojevich pointed to his 2003 ethics law and maintained his innocence, calling his conduct ordinary political horse-trading; his sentence was commuted in 2020 and he was pardoned in 2025.",
+   "sources": [
+    {
+     "name": "Pew Stateline",
+     "url": "https://www.pewtrusts.org/research-and-analysis/blogs/stateline/2005/09/27/illinois-governors-cant-shake-bad-reputations"
+    },
+    {
+     "name": "WBEZ",
+     "url": "https://www.wbez.org/stories/blagojevich-flashback-timeline-and-turning-points-in-political-career-part-2-2001-2005/baa154bf-baa2-49fe-a61b-a64067afb38f"
+    },
+    {
+     "name": "Harper's",
+     "url": "https://harpers.org/2008/12/mission-accomplished-blagojevic-promised-to-rock-the-system"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsadamsparks",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Eric Adams (D) does not deliver campaign pledges on parks funding and property-tax reform",
+   "grade": "bp",
+   "date": "2021–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "As a 2021 candidate Adams pledged to raise parks funding to 1% of the city budget and to act 'immediately' on inequities in New York City's property-tax system. Gotham Gazette reported that his budgets did not follow through on the parks and housing funding promises, and that no property-tax reform committee or outreach had been announced; parks funding stayed well under 1% and the administration cut parks positions during 2023 budget reductions. Property-tax changes also require action by the state Legislature.",
+   "response": "Adams said budget cuts were forced by the cost of the migrant crisis and expiring federal aid, and that property-tax reform needed Albany; his office said he had delivered on the core of his 2021 campaign.",
+   "sources": [
+    {
+     "name": "Gotham Gazette (budget)",
+     "url": "https://gothamgazette.com/city/11267-city-budget-mayor-adams-parks-housing-promises"
+    },
+    {
+     "name": "Gotham Gazette (property tax)",
+     "url": "https://www.gothamgazette.com/city/11801-mayor-adams-campaign-promise-property-tax-reform"
+    },
+    {
+     "name": "amNY",
+     "url": "https://www.amny.com/news/eric-adams-city-hall-accomplishments-scandals/"
+    }
+   ],
+   "collection": "promises"
   }
  ],
  "links": [
@@ -587,6 +645,108 @@
    "to": "bsvisionzero",
    "type": "t",
    "why": "Successive NYC mayors' street-safety commitments."
+  },
+  {
+   "from": "bsblagoethics",
+   "to": "cblago",
+   "type": "s",
+   "why": "His 2008 arrest and 2011 conviction are the record showing the clean-government pledge was not kept."
+  },
+  {
+   "from": "bsblagoethics",
+   "to": "cwalker",
+   "type": "t",
+   "why": "Both are Illinois governors later convicted; shared state, no other connection."
+  },
+  {
+   "from": "bsadamsparks",
+   "to": "adams",
+   "type": "t",
+   "why": "Same mayor and term as the dropped federal corruption case."
+  },
+  {
+   "from": "bsadamsparks",
+   "to": "bsadamsbike",
+   "type": "t",
+   "why": "Two sets of unkept Adams 2021 campaign pledges."
+  },
+  {
+   "from": "bsrauner40",
+   "to": "bsblagoethics",
+   "type": "t",
+   "why": "Illinois governors' reversals on public pledges, a decade apart."
+  },
+  {
+   "from": "bslightfootmap",
+   "to": "fshakman",
+   "type": "t",
+   "why": "Both concern efforts to limit political control over Chicago city government."
+  },
+  {
+   "from": "bslightfootmap",
+   "to": "fdaley",
+   "type": "t",
+   "why": "Aldermanic power Lightfoot pledged to curb is a legacy of Chicago machine politics."
+  },
+  {
+   "from": "bsflorio",
+   "to": "bschristiepension",
+   "type": "t",
+   "why": "Two New Jersey governors whose fiscal commitments collided with budget shortfalls."
+  },
+  {
+   "from": "bsweicker",
+   "to": "bsflorio",
+   "type": "t",
+   "why": "Northeastern governors who raised taxes in 1990–1991 after campaigning against them, during the same recession."
+  },
+  {
+   "from": "bssandoval",
+   "to": "bsbrownback",
+   "type": "t",
+   "why": "Contrasting Republican tax reversals in 2015–2017: Nevada raised taxes for schools; Kansas legislators reversed cuts."
+  },
+  {
+   "from": "bsnewsomhomes",
+   "to": "bshsr",
+   "type": "t",
+   "why": "Two large California infrastructure goals that fell far short of announced targets under Newsom."
+  },
+  {
+   "from": "bsdesantiscit",
+   "to": "s3hopefl",
+   "type": "t",
+   "why": "Same administration; separate matters."
+  },
+  {
+   "from": "bsdesantistv",
+   "to": "bsdesantiscit",
+   "type": "t",
+   "why": "Both rated Broken on PolitiFact Florida's DeSant-O-Meter."
+  },
+  {
+   "from": "bsbevin",
+   "to": "bsbranstadmed",
+   "type": "t",
+   "why": "Republican governors' Medicaid pledges in neighboring Midwest/Southern states during 2015–2019."
+  },
+  {
+   "from": "bswalkerjobs",
+   "to": "sngab",
+   "type": "t",
+   "why": "Same state; Walker signed the 2015 law replacing the Government Accountability Board, no link to the jobs pledge."
+  },
+  {
+   "from": "bshochulcp",
+   "to": "bscuomomoreland",
+   "type": "t",
+   "why": "Successive New York governors; Hochul succeeded Cuomo in 2021."
+  },
+  {
+   "from": "bswhitmerroads",
+   "to": "fmflint",
+   "type": "t",
+   "why": "Michigan infrastructure: Whitmer took office as Flint prosecutions began; no causal link."
   }
  ]
 }

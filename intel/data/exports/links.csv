@@ -2443,3 +2443,25 @@ L2441,bmtrump2epstein,epdojdump,documented_sequence,"The January 2026 release wa
 L2442,bmtrump2medicaid,zobbbadet,timing_or_shared_actors,The same 2025 budget law that cut projected Medicaid spending funded the ICE detention expansion.
 L2443,bmtrump2medicaid,kmedicare,timing_or_shared_actors,The 2025 law reduces projected spending on the program created by the 1965 Medicare and Medicaid law.
 L2444,bmtrumpaca,bmtrump2medicaid,timing_or_shared_actors,Both Trump health promises — replacing the ACA and protecting Medicaid — went unmet; the 2025 law tightens eligibility for the ACA Medicaid expansion population.
+L2445,bscuomomoreland,ccuomo,timing_or_shared_actors,"Same governor; the Moreland shutdown preceded the 2021 attorney general report that led to his resignation, with no causal link shown."
+L2446,bscuomomoreland,fmcuomonursing,timing_or_shared_actors,Both concern the Cuomo administration's handling of public information.
+L2447,bschristiepension,cbridgegate,timing_or_shared_actors,"Both occurred in Christie's second term, 2013–2015."
+L2448,bsadamsbike,adams,timing_or_shared_actors,"Same mayor; transportation pledges unmet during the period of his federal corruption case, with no causal link shown."
+L2449,bsadamsbike,bsvisionzero,timing_or_shared_actors,Successive NYC mayors' street-safety commitments.
+L2450,bsblagoethics,cblago,documented_sequence,His 2008 arrest and 2011 conviction are the record showing the clean-government pledge was not kept.
+L2451,bsblagoethics,cwalker,timing_or_shared_actors,"Both are Illinois governors later convicted; shared state, no other connection."
+L2452,bsadamsparks,adams,timing_or_shared_actors,Same mayor and term as the dropped federal corruption case.
+L2453,bsadamsparks,bsadamsbike,timing_or_shared_actors,Two sets of unkept Adams 2021 campaign pledges.
+L2454,bsrauner40,bsblagoethics,timing_or_shared_actors,"Illinois governors' reversals on public pledges, a decade apart."
+L2455,bslightfootmap,fshakman,timing_or_shared_actors,Both concern efforts to limit political control over Chicago city government.
+L2456,bslightfootmap,fdaley,timing_or_shared_actors,Aldermanic power Lightfoot pledged to curb is a legacy of Chicago machine politics.
+L2457,bsflorio,bschristiepension,timing_or_shared_actors,Two New Jersey governors whose fiscal commitments collided with budget shortfalls.
+L2458,bsweicker,bsflorio,timing_or_shared_actors,"Northeastern governors who raised taxes in 1990–1991 after campaigning against them, during the same recession."
+L2459,bssandoval,bsbrownback,timing_or_shared_actors,Contrasting Republican tax reversals in 2015–2017: Nevada raised taxes for schools; Kansas legislators reversed cuts.
+L2460,bsnewsomhomes,bshsr,timing_or_shared_actors,Two large California infrastructure goals that fell far short of announced targets under Newsom.
+L2461,bsdesantiscit,s3hopefl,timing_or_shared_actors,Same administration; separate matters.
+L2462,bsdesantistv,bsdesantiscit,timing_or_shared_actors,Both rated Broken on PolitiFact Florida's DeSant-O-Meter.
+L2463,bsbevin,bsbranstadmed,timing_or_shared_actors,Republican governors' Medicaid pledges in neighboring Midwest/Southern states during 2015–2019.
+L2464,bswalkerjobs,sngab,timing_or_shared_actors,"Same state; Walker signed the 2015 law replacing the Government Accountability Board, no link to the jobs pledge."
+L2465,bshochulcp,bscuomomoreland,timing_or_shared_actors,Successive New York governors; Hochul succeeded Cuomo in 2021.
+L2466,bswhitmerroads,fmflint,timing_or_shared_actors,Michigan infrastructure: Whitmer took office as Flint prosecutions began; no causal link.
