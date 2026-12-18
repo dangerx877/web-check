@@ -2322,3 +2322,49 @@ L2320,wgfelt,wgsmokinggun,timing_or_shared_actors,Felt leaked FBI findings while
 L2321,wgfelt,wcointelpro,timing_or_shared_actors,Felt's conviction for warrantless break-ins arose from the FBI's domestic surveillance practices.
 L2322,wgdenials,wgcrook,timing_or_shared_actors,The 'not a crook' remark was among the public denials later undercut by the tapes.
 L2323,wnixonpardon,pmuellerpardon,timing_or_shared_actors,The Nixon pardon is the leading precedent cited in debates over pardons of investigation figures.
+L2324,agmerrimac,pgchaos,documented_sequence,MERRIMAC and RESISTANCE fed the information they gathered on activists into Operation CHAOS.
+L2325,agmerrimac,pgrockcomm,documented_sequence,The Rockefeller Commission documented and criticized the Office of Security projects.
+L2326,agmerrimac,pgfamilyjewels,timing_or_shared_actors,The Office of Security's domestic monitoring was among the activities listed in the 1973 Family Jewels.
+L2327,agartichoke,wmkultra,documented_sequence,ARTICHOKE was folded into MKUltra in 1953.
+L2328,agartichoke,pgmkdestroy,documented_sequence,Helms's 1973 file destruction is why the full scope of the ARTICHOKE/MKUltra testing is unknown.
+L2329,agolson,wmkultra,documented_sequence,Olson was dosed in an MKUltra-era LSD experiment.
+L2330,agolson,pgrockcomm,documented_sequence,The Rockefeller Commission's 1975 report first disclosed that Olson had been secretly given LSD.
+L2331,agproject112,feshad,documented_sequence,Project SHAD was the shipboard component of Project 112.
+L2332,agedgewood,wmkultra,timing_or_shared_actors,The CIA took part in some Edgewood drug testing alongside its MKUltra program; the CIA was a defendant in the veterans' suit.
+L2333,agedgewood,agproject112,timing_or_shared_actors,Both were Army chemical and biological programs that exposed service members and later faced claims of failure to notify them.
+L2334,agseaspray,agproject112,timing_or_shared_actors,Sea-Spray was an early open-air biological test of the kind later expanded under Project 112.
+L2335,agcincinnati,pgradiation,documented_sequence,The Cincinnati experiments were among those reviewed by the Advisory Committee on Human Radiation Experiments.
+L2336,agmou1982,pgcontracoke,documented_sequence,The CIA inspector general's 1998 report that confirmed Contra-supplier drug ties also documented the 1982 reporting exemption.
+L2337,agdarkalliance,pgcontracoke,documented_sequence,Webb's 1996 series prompted the CIA and DOJ inspector-general reviews that produced the 1998 Hitz findings.
+L2338,agdarkalliance,agmou1982,documented_sequence,The investigations prompted by 'Dark Alliance' uncovered the 1982 memorandum.
+L2339,agdarkalliance,piracontra,timing_or_shared_actors,The Contra network at issue operated in the same period as the Iran-Contra arms-for-Contras operation.
+L2340,agblacksites,pciatorture,documented_sequence,The European court relied in part on the Senate Intelligence Committee's 2014 report on the CIA program.
+L2341,agblacksites,ptorturememo,documented_sequence,The OLC memos authorized the techniques used at the black sites.
+L2342,agelmasri,pciatorture,timing_or_shared_actors,The Senate report also described El-Masri's wrongful detention.
+L2343,agmitchell,pciatorture,documented_sequence,The Senate report documented Mitchell and Jessen's role and the $81 million paid to their company.
+L2344,agmitchell,ptorturememo,documented_sequence,The OLC memos approved the techniques Mitchell and Jessen proposed.
+L2345,agmitchell,pgtapes,timing_or_shared_actors,The destroyed CIA tapes recorded interrogations conducted under the program Mitchell and Jessen designed.
+L2346,aghooverfiles,kfbiterm,documented_sequence,Hoover's 48-year tenure and secret files led Congress to cap FBI directors at a single ten-year term.
+L2347,aghooverfiles,wcointelpro,timing_or_shared_actors,COINTELPRO and the O&C files were both run under Hoover's personal direction.
+L2348,aghooverfiles,jfkingletter,timing_or_shared_actors,Material on Martin Luther King was among the derogatory files Hoover's FBI gathered.
+L2349,aghooverfiles,wgfelt,timing_or_shared_actors,Mark Felt received the O&C files from Hoover's secretary in 1972.
+L2350,aghampton,wcointelpro,documented_sequence,The FBI's informant work against the Illinois Panthers was part of its COINTELPRO campaign against Black nationalist groups.
+L2351,aglimone,agconnolly,timing_or_shared_actors,Both cases arose from the FBI Boston office's protection of mob informants.
+L2352,agrubyridge,agkahoe,documented_sequence,Kahoe destroyed the FBI's internal critique of the Ruby Ridge shooting.
+L2353,agrubyridge,agwaco,timing_or_shared_actors,"Ruby Ridge and Waco, months apart, involved the same FBI Hostage Rescue Team and both led to 1995 congressional hearings."
+L2354,agatfwaco,agwaco,documented_sequence,The failed ATF raid began the 51-day standoff that ended in the April 19 fire.
+L2355,agpclob215,pgbulk215,documented_sequence,The Board reviewed the NSA bulk phone-records program revealed in 2013.
+L2356,agpclob215,pgfreedomact,documented_sequence,"Congress ended the bulk program in the USA Freedom Act, as the Board recommended."
+L2357,agpclob215,pibulk215,timing_or_shared_actors,The Board and the Second Circuit both concluded Section 215 did not authorize bulk collection.
+L2358,agprism,pgclapper,documented_sequence,Snowden's disclosures contradicted Clapper's March 2013 Senate testimony.
+L2359,agprism,pnsawiretap,documented_sequence,Section 702 grew out of the 2008 law that legalized the warrantless program revealed in 2005.
+L2360,agprism,agbates2011,timing_or_shared_actors,The 2011 FISA court ruling concerned the upstream collection Snowden's documents later exposed.
+L2361,agbates2011,wfisa,documented_sequence,The FISA court created by the 1978 law found the NSA had misrepresented its upstream collection.
+L2362,agfbi702,agprism,documented_sequence,The improper FBI searches were of Section 702 data collected through PRISM and upstream programs.
+L2363,agfbi702,pgcrossfire,timing_or_shared_actors,Both FISA court findings concerned FBI compliance failures with foreign-intelligence surveillance rules.
+L2364,aghemisphere,agdeabulk,timing_or_shared_actors,Both programs gave DEA access to bulk phone records through administrative subpoenas without court approval.
+L2365,aghemisphere,agsod,timing_or_shared_actors,"Wyden's letter said agencies were told to conceal Hemisphere's role, a practice Reuters described as parallel construction."
+L2366,agsod,agdeabulk,documented_sequence,The SOD tips drew on the DEA telephone-records database later reviewed by the inspector general.
+L2367,agfbihair,agfbilab,timing_or_shared_actors,Both document FBI Laboratory examiners overstating forensic conclusions in criminal cases.
+L2368,agartichoke,wchurch,documented_sequence,The Church Committee reviewed BLUEBIRD and ARTICHOKE in its 1975–76 investigation.
+L2369,agmerrimac,wchurch,documented_sequence,The Church Committee followed up the Rockefeller Commission's findings on CIA domestic spying.

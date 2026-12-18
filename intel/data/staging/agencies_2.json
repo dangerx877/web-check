@@ -1,0 +1,433 @@
+{
+ "items": [
+  {
+   "id": "agfbihair",
+   "area": "recent",
+   "level": "executive",
+   "title": "FBI and Justice Department admit examiners overstated hair-match evidence in 257 of 268 trials, including 32 death-penalty cases",
+   "grade": "g4",
+   "date": "1972–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In April 2015 the FBI and Justice Department, in a review run with the Innocence Project and the National Association of Criminal Defense Lawyers, acknowledged that FBI microscopic hair examiners gave erroneous testimony or reports favoring prosecutors in 257 of the 268 trials reviewed so far (about 96 percent), including 32 cases that ended in death sentences. Twenty-six of 28 examiners in the unit overstated matches, mostly before 2000. Nearly 3,000 cases were flagged for review. Flawed testimony alone does not establish a defendant's innocence, and how many convictions were wrong is not known.",
+   "response": "The FBI said it was committed to ensuring the integrity of its forensic testimony, waived procedural objections in affected federal cases and notified prosecutors and defendants.",
+   "sources": [
+    {
+     "name": "Innocence Project",
+     "url": "https://innocenceproject.org/fbi-agents-gave-erroneous-testimony-in-at-least-90-of-microscopic-hair-analysis-cases/"
+    },
+    {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/FBI-Admits-Pseudoscientific-Hair-Analysis-Used-in-Hundreds-of-Cases-180955070/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/flawed_fbi_hair_testimony_was_widespread_in_criminal_cases_before_2000_init"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agfbilab",
+   "area": "modern",
+   "level": "executive",
+   "title": "Justice inspector general's FBI Laboratory report finds altered reports and flawed work but rejects perjury claims",
+   "grade": "g2",
+   "date": "1995–1997",
+   "year": 1997,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Acting on complaints from FBI chemist Frederic Whitehurst, the Justice Department inspector general investigated the FBI Laboratory for 18 months and issued a 517-page report on April 15, 1997. It found that three Explosives Unit examiners altered, omitted or improperly supplemented Whitehurst's findings when compiling official lab reports, that some examiners gave conclusions beyond the evidence in major cases including the Oklahoma City and World Trade Center bombings, and that lab practices were deficient. It did not substantiate Whitehurst's claims of perjury, evidence fabrication or withholding of exculpatory evidence.",
+   "response": "The FBI accepted the recommendations, sought outside accreditation for the lab and reassigned several examiners; it noted the report rejected the most serious charges. Whitehurst later settled a retaliation claim with the Bureau.",
+   "sources": [
+    {
+     "name": "DOJ OIG executive summary (1997)",
+     "url": "https://oig.justice.gov/special/9704a/00exesum.htm"
+    },
+    {
+     "name": "House Judiciary hearing (1997)",
+     "url": "https://irp.fas.org/congress/1997_hr/h970513b.htm"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agatfwaco",
+   "area": "modern",
+   "level": "executive",
+   "title": "Treasury review finds ATF commanders launched the Waco raid knowing surprise was lost, then misled investigators",
+   "grade": "g2",
+   "date": "February–September 1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "The Treasury Department's September 1993 review of the February 28, 1993 ATF raid on the Branch Davidian compound, led by Assistant Secretary Ronald Noble with three outside reviewers, found the raid plan was flawed, that the two raid commanders went ahead after an undercover agent told them David Koresh had been warned, and that they and others then gave investigators and the public misleading accounts. Four agents and six Davidians died in the raid. ATF Director Stephen Higgins retired and the two field commanders were removed; they were later reinstated in a 1994 settlement. The later FBI siege is covered by Danforth's 2000 findings.",
+   "response": "ATF leaders accepted the report while defending agents' courage; the review itself praised the bravery of the agents in the raid.",
+   "sources": [
+    {
+     "name": "Treasury report on ATF Waco investigation (Sept. 1993)",
+     "url": "https://www.policinginstitute.org/wp-content/uploads/2018/02/DOT-Report-ATF-Investigation-of-David-Koresh_Sept-1993.pdf"
+    },
+    {
+     "name": "ATF: Remembering Waco",
+     "url": "https://www.atf.gov/our-history/remembering-waco"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agsod",
+   "area": "recent",
+   "level": "executive",
+   "title": "DEA's Special Operations Division told agents to hide intelligence tips through 'parallel construction'",
+   "grade": "g4",
+   "date": "1994–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "A Reuters investigation in August 2013, based on DEA training documents and a dozen current and former agents, reported that the DEA's Special Operations Division passes tips drawn from intelligence intercepts, wiretaps, informants and a large telephone-records database to field agents, who were instructed to conceal the source and recreate the case through normal methods such as a traffic stop, so the origin was hidden from prosecutors, judges and defense lawyers. DEA officials confirmed the practice and defended it as lawful. No court has ruled the practice as a whole unconstitutional; critics argue it can deprive defendants of evidence they are entitled to.",
+   "response": "A senior DEA official called parallel construction 'decades old, a bedrock concept' that protects sources and methods. The Justice Department said its use of the tips was lawful; its inspector general later reviewed the practice.",
+   "sources": [
+    {
+     "name": "Bangor Daily News (Reuters)",
+     "url": "https://www.bangordailynews.com/2013/08/05/news/agents-ordered-to-cover-up-dea-program-used-to-investigate-americans-critics-say-methods-unconstitutional/"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2013/08/05/sod_squad_found_feeding_nsa_surveillance_info_to_drug_enforcement"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agmitchell",
+   "area": "trump1",
+   "level": "business",
+   "title": "Psychologists who designed the CIA interrogation program settle torture suit by former detainees",
+   "grade": "g4",
+   "date": "2002–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Contract psychologists James Mitchell and John 'Bruce' Jessen designed the CIA's 'enhanced interrogation' techniques, including waterboarding; the Senate Intelligence Committee's 2014 report said their company was paid about $81 million. The ACLU sued them in 2015 for Suleiman Abdullah Salim, Mohamed Ahmed Ben Soud and the family of Gul Rahman, who froze to death in a CIA prison in 2002. After a federal judge in Spokane refused to dismiss the case, they settled in August 2017 on confidential terms, weeks before trial; it was the first CIA torture case to reach that stage.",
+   "response": "In a joint statement Mitchell and Jessen acknowledged helping develop a program that contemplated coercive methods but said they had no direct knowledge of or involvement in the plaintiffs' treatment, and that they acted as government contractors.",
+   "sources": [
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/news/cia-torture-psychologists-settle-lawsuit"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/08/17/544183178/psychologists-behind-cia-enhanced-interrogation-program-settle-detainees-lawsuit"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agcincinnati",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Cincinnati total-body radiation experiments on cancer patients, funded by the Pentagon; families win $5.4 million",
+   "grade": "g4",
+   "date": "1960–1999",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "From 1960 to 1972 University of Cincinnati doctors, under Defense Department contracts studying radiation effects on soldiers, exposed 88 mostly poor cancer patients to total or partial body radiation; families said patients were not told of the risks or the military purpose. The 1995 Advisory Committee on Human Radiation Experiments criticized the consent process. A federal judge in 1995 refused to dismiss the families' constitutional claims, and in 1999 approved a $5.4 million settlement with the university, doctors and the government, along with a memorial plaque.",
+   "response": "The university and doctors maintained the treatment was intended to help patients with advanced cancer; the settlement did not admit liability.",
+   "sources": [
+    {
+     "name": "Deseret News (1999)",
+     "url": "https://www.deseret.com/1999/5/6/19443742/radiation-victims-get-5-4-million-br-cold-war-cancer-patients-weren-t-told-of-hazards"
+    },
+    {
+     "name": "Public Justice",
+     "url": "https://www.publicjustice.net/case_brief/in-re-cincinnati-radiation-litigation/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  }
+ ],
+ "links": [
+  {
+   "from": "agmerrimac",
+   "to": "pgchaos",
+   "type": "s",
+   "why": "MERRIMAC and RESISTANCE fed the information they gathered on activists into Operation CHAOS."
+  },
+  {
+   "from": "agmerrimac",
+   "to": "pgrockcomm",
+   "type": "s",
+   "why": "The Rockefeller Commission documented and criticized the Office of Security projects."
+  },
+  {
+   "from": "agmerrimac",
+   "to": "pgfamilyjewels",
+   "type": "t",
+   "why": "The Office of Security's domestic monitoring was among the activities listed in the 1973 Family Jewels."
+  },
+  {
+   "from": "agartichoke",
+   "to": "wmkultra",
+   "type": "s",
+   "why": "ARTICHOKE was folded into MKUltra in 1953."
+  },
+  {
+   "from": "agartichoke",
+   "to": "pgmkdestroy",
+   "type": "s",
+   "why": "Helms's 1973 file destruction is why the full scope of the ARTICHOKE/MKUltra testing is unknown."
+  },
+  {
+   "from": "agolson",
+   "to": "wmkultra",
+   "type": "s",
+   "why": "Olson was dosed in an MKUltra-era LSD experiment."
+  },
+  {
+   "from": "agolson",
+   "to": "pgrockcomm",
+   "type": "s",
+   "why": "The Rockefeller Commission's 1975 report first disclosed that Olson had been secretly given LSD."
+  },
+  {
+   "from": "agproject112",
+   "to": "feshad",
+   "type": "s",
+   "why": "Project SHAD was the shipboard component of Project 112."
+  },
+  {
+   "from": "agedgewood",
+   "to": "wmkultra",
+   "type": "t",
+   "why": "The CIA took part in some Edgewood drug testing alongside its MKUltra program; the CIA was a defendant in the veterans' suit."
+  },
+  {
+   "from": "agedgewood",
+   "to": "agproject112",
+   "type": "t",
+   "why": "Both were Army chemical and biological programs that exposed service members and later faced claims of failure to notify them."
+  },
+  {
+   "from": "agseaspray",
+   "to": "agproject112",
+   "type": "t",
+   "why": "Sea-Spray was an early open-air biological test of the kind later expanded under Project 112."
+  },
+  {
+   "from": "agcincinnati",
+   "to": "pgradiation",
+   "type": "s",
+   "why": "The Cincinnati experiments were among those reviewed by the Advisory Committee on Human Radiation Experiments."
+  },
+  {
+   "from": "agmou1982",
+   "to": "pgcontracoke",
+   "type": "s",
+   "why": "The CIA inspector general's 1998 report that confirmed Contra-supplier drug ties also documented the 1982 reporting exemption."
+  },
+  {
+   "from": "agdarkalliance",
+   "to": "pgcontracoke",
+   "type": "s",
+   "why": "Webb's 1996 series prompted the CIA and DOJ inspector-general reviews that produced the 1998 Hitz findings."
+  },
+  {
+   "from": "agdarkalliance",
+   "to": "agmou1982",
+   "type": "s",
+   "why": "The investigations prompted by 'Dark Alliance' uncovered the 1982 memorandum."
+  },
+  {
+   "from": "agdarkalliance",
+   "to": "piracontra",
+   "type": "t",
+   "why": "The Contra network at issue operated in the same period as the Iran-Contra arms-for-Contras operation."
+  },
+  {
+   "from": "agblacksites",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "The European court relied in part on the Senate Intelligence Committee's 2014 report on the CIA program."
+  },
+  {
+   "from": "agblacksites",
+   "to": "ptorturememo",
+   "type": "s",
+   "why": "The OLC memos authorized the techniques used at the black sites."
+  },
+  {
+   "from": "agelmasri",
+   "to": "pciatorture",
+   "type": "t",
+   "why": "The Senate report also described El-Masri's wrongful detention."
+  },
+  {
+   "from": "agmitchell",
+   "to": "pciatorture",
+   "type": "s",
+   "why": "The Senate report documented Mitchell and Jessen's role and the $81 million paid to their company."
+  },
+  {
+   "from": "agmitchell",
+   "to": "ptorturememo",
+   "type": "s",
+   "why": "The OLC memos approved the techniques Mitchell and Jessen proposed."
+  },
+  {
+   "from": "agmitchell",
+   "to": "pgtapes",
+   "type": "t",
+   "why": "The destroyed CIA tapes recorded interrogations conducted under the program Mitchell and Jessen designed."
+  },
+  {
+   "from": "aghooverfiles",
+   "to": "kfbiterm",
+   "type": "s",
+   "why": "Hoover's 48-year tenure and secret files led Congress to cap FBI directors at a single ten-year term."
+  },
+  {
+   "from": "aghooverfiles",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "COINTELPRO and the O&C files were both run under Hoover's personal direction."
+  },
+  {
+   "from": "aghooverfiles",
+   "to": "jfkingletter",
+   "type": "t",
+   "why": "Material on Martin Luther King was among the derogatory files Hoover's FBI gathered."
+  },
+  {
+   "from": "aghooverfiles",
+   "to": "wgfelt",
+   "type": "t",
+   "why": "Mark Felt received the O&C files from Hoover's secretary in 1972."
+  },
+  {
+   "from": "aghampton",
+   "to": "wcointelpro",
+   "type": "s",
+   "why": "The FBI's informant work against the Illinois Panthers was part of its COINTELPRO campaign against Black nationalist groups."
+  },
+  {
+   "from": "aglimone",
+   "to": "agconnolly",
+   "type": "t",
+   "why": "Both cases arose from the FBI Boston office's protection of mob informants."
+  },
+  {
+   "from": "agrubyridge",
+   "to": "agkahoe",
+   "type": "s",
+   "why": "Kahoe destroyed the FBI's internal critique of the Ruby Ridge shooting."
+  },
+  {
+   "from": "agrubyridge",
+   "to": "agwaco",
+   "type": "t",
+   "why": "Ruby Ridge and Waco, months apart, involved the same FBI Hostage Rescue Team and both led to 1995 congressional hearings."
+  },
+  {
+   "from": "agatfwaco",
+   "to": "agwaco",
+   "type": "s",
+   "why": "The failed ATF raid began the 51-day standoff that ended in the April 19 fire."
+  },
+  {
+   "from": "agpclob215",
+   "to": "pgbulk215",
+   "type": "s",
+   "why": "The Board reviewed the NSA bulk phone-records program revealed in 2013."
+  },
+  {
+   "from": "agpclob215",
+   "to": "pgfreedomact",
+   "type": "s",
+   "why": "Congress ended the bulk program in the USA Freedom Act, as the Board recommended."
+  },
+  {
+   "from": "agpclob215",
+   "to": "pibulk215",
+   "type": "t",
+   "why": "The Board and the Second Circuit both concluded Section 215 did not authorize bulk collection."
+  },
+  {
+   "from": "agprism",
+   "to": "pgclapper",
+   "type": "s",
+   "why": "Snowden's disclosures contradicted Clapper's March 2013 Senate testimony."
+  },
+  {
+   "from": "agprism",
+   "to": "pnsawiretap",
+   "type": "s",
+   "why": "Section 702 grew out of the 2008 law that legalized the warrantless program revealed in 2005."
+  },
+  {
+   "from": "agprism",
+   "to": "agbates2011",
+   "type": "t",
+   "why": "The 2011 FISA court ruling concerned the upstream collection Snowden's documents later exposed."
+  },
+  {
+   "from": "agbates2011",
+   "to": "wfisa",
+   "type": "s",
+   "why": "The FISA court created by the 1978 law found the NSA had misrepresented its upstream collection."
+  },
+  {
+   "from": "agfbi702",
+   "to": "agprism",
+   "type": "s",
+   "why": "The improper FBI searches were of Section 702 data collected through PRISM and upstream programs."
+  },
+  {
+   "from": "agfbi702",
+   "to": "pgcrossfire",
+   "type": "t",
+   "why": "Both FISA court findings concerned FBI compliance failures with foreign-intelligence surveillance rules."
+  },
+  {
+   "from": "aghemisphere",
+   "to": "agdeabulk",
+   "type": "t",
+   "why": "Both programs gave DEA access to bulk phone records through administrative subpoenas without court approval."
+  },
+  {
+   "from": "aghemisphere",
+   "to": "agsod",
+   "type": "t",
+   "why": "Wyden's letter said agencies were told to conceal Hemisphere's role, a practice Reuters described as parallel construction."
+  },
+  {
+   "from": "agsod",
+   "to": "agdeabulk",
+   "type": "s",
+   "why": "The SOD tips drew on the DEA telephone-records database later reviewed by the inspector general."
+  },
+  {
+   "from": "agfbihair",
+   "to": "agfbilab",
+   "type": "t",
+   "why": "Both document FBI Laboratory examiners overstating forensic conclusions in criminal cases."
+  },
+  {
+   "from": "agartichoke",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee reviewed BLUEBIRD and ARTICHOKE in its 1975–76 investigation."
+  },
+  {
+   "from": "agmerrimac",
+   "to": "wchurch",
+   "type": "s",
+   "why": "The Church Committee followed up the Rockefeller Commission's findings on CIA domestic spying."
+  }
+ ]
+}

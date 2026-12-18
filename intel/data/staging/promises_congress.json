@@ -1,0 +1,145 @@
+{
+ "items": [
+  {
+   "id": "bcnethercutt",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. George Nethercutt (R-WA) breaks his three-term limit pledge",
+   "grade": "bp",
+   "date": "1994–2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Nethercutt unseated House Speaker Tom Foley in 1994 after promising to serve no more than three terms, a pledge central to a race in which term-limits groups also spent heavily against Foley. In June 1999 he announced he would seek a fourth term and went on to serve five terms, leaving in 2004 to run unsuccessfully for the Senate. U.S. Term Limits, which had backed him, pledged $1 million to defeat him in 2000; he won re-election anyway.",
+   "response": "Nethercutt said in 1999 that his 1994 pledge had been a mistake and that he had changed his mind rather than broken a promise; his office said Foley had lost for other reasons.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1999/0324/p1s3.html"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/1999/jun/14/nethercutt-says-hell-run-for-fourth-term-lawmaker/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/george-nethercutt-defeated-speaker-tom-foley-1994-dies-79-rcna157653"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcmeehan",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Marty Meehan (D-MA) breaks his four-term limit pledge",
+   "grade": "bp",
+   "date": "1992–2007",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Meehan campaigned in 1992 on term-limit reform and promised to serve no more than four terms (eight years). He ran again in 2000 after reaching that limit and kept serving until he left the House in 2007 to become chancellor of UMass Lowell. He was one of several members of both parties who exceeded self-imposed limits around 2000.",
+   "response": "Meehan called his 1992 pledge 'a mistake'.",
+   "sources": [
+    {
+     "name": "Cato Institute",
+     "url": "https://www.cato.org/commentary/oops-term-limit-pledge-maybe-i-was-wrong"
+    },
+    {
+     "name": "Salon",
+     "url": "https://www.salon.com/1999/04/05/contract"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/terms-unlimited/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcmullin",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. Markwayne Mullin (R-OK) breaks his three-term pledge",
+   "grade": "bp",
+   "date": "2012–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Running for Oklahoma's 2nd District in 2012, Mullin vowed to serve only three House terms and signed the U.S. Term Limits pledge. In July 2017 he announced he would seek a fourth term, and he won it in 2018; he later won a Senate seat in 2022. U.S. Term Limits and former Sen. Tom Coburn (R-OK) criticized the reversal.",
+   "response": "Mullin said in a 2017 video that he had been naive about how long it takes to gain influence and seniority, and that he could do more for his district by staying.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2017/07/05/mullin-seeks-re-election-after-promising-only-three-terms/"
+    },
+    {
+     "name": "Public Radio Tulsa",
+     "url": "https://www.publicradiotulsa.org/local-regional/2016-07-11/advocacy-group-mullin-broke-term-limits-pledge"
+    },
+    {
+     "name": "KJRH",
+     "url": "https://kjrh.com/news/local-news/oklahomas-markwayne-mullin-to-seek-4th-term-in-us-house"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcronjohnson",
+   "area": "biden",
+   "level": "congress",
+   "title": "Sen. Ron Johnson (R-WI) breaks his two-term pledge",
+   "grade": "bp",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In October 2016, while seeking a second term, Johnson said he would not run for a third. On January 9, 2022, he announced in a Wall Street Journal op-ed that he would seek a third term, and he won in November 2022. PolitiFact rated the reversal a Full Flop.",
+   "response": "Johnson said he and his wife had not anticipated 'the Democrats' complete takeover of government and the disastrous policies they have inflicted on America and the world,' and that he 'can't walk away.'",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2022/jan/14/ron-johnson/wisconsin-sen-ron-johnson-flips-position-seeking-t"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/01/09/1071391935/wisconsin-republican-sen-ron-johnson-is-running-for-reelection"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/wisconsin-republican-sen-ron-johnson-will-seek-reelection"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcgraham",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Sen. Lindsey Graham (R-SC) reverses his 'use my words against me' election-year court pledge",
+   "grade": "bp",
+   "date": "2016–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On March 10, 2016, after Senate Republicans refused to consider Merrick Garland, Graham said that if a vacancy arose in the last year of a Republican president's first term, 'you can say Lindsey Graham said, let's let the next president, whoever it might be, make that nomination,' adding 'use my words against me.' He repeated the idea in 2018. In September 2020, as Judiciary Committee chairman, he backed filling Ruth Bader Ginsburg's seat before the election and ran Amy Coney Barrett's hearings; she was confirmed 52-48 on October 26, 2020.",
+   "response": "Graham said the fight over Brett Kavanaugh's 2018 confirmation had given him 'a different view' and that the 2016 rule applied when the Senate and the White House were held by different parties.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/death-of-ruth-bader-ginsburg/2020/09/19/914774433/use-my-words-against-me-lindsey-graham-s-shifting-position-on-court-vacancies"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/09/21/lindsey-graham-supreme-court-kavanaugh"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/10/26/927640619/senate-confirms-barrett-to-the-supreme-court"
+    }
+   ],
+   "collection": "promises"
+  }
+ ],
+ "links": []
+}

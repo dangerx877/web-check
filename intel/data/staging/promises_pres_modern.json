@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "id": "bmreaganbudget",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan's balanced-budget pledge: deficits instead reach record levels",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1989",
+   "year": 1983,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In the 1980 campaign Reagan pledged to cut 'big government' and deliver a balanced federal budget, with early projections of balance by fiscal 1983–84. Instead deficits grew after the 1981 tax cut and defense buildup, peaking near 6% of GDP in 1983 (about $208 billion), and no Reagan budget was balanced; by 1982 he was saying balance by 1984 required further cuts. Congress shared control of spending, with a Democratic House throughout.",
+   "response": "Reagan blamed the 1981–82 recession and congressional spending, and called for a balanced-budget constitutional amendment and a line-item veto.",
+   "sources": [
+    {
+     "name": "Reagan Library: April 29, 1982 address on the budget",
+     "url": "https://www.reaganlibrary.gov/research/speeches/42982b"
+    },
+    {
+     "name": "Christian Science Monitor (1981): ballooning deficit figures",
+     "url": "https://www.csmonitor.com/1981/1209/120938.html"
+    },
+    {
+     "name": "Cato Institute: deficits and fiscal policy in the 1980s",
+     "url": "https://www.cato.org/policy-analysis/deficits-taxes-federal-budget-fiscal-policy-1980s"
+    }
+   ]
+  },
+  {
+   "id": "bmreaganeddoe",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan pledge to abolish the Education and Energy departments not carried out",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1984",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The 1980 Republican platform and President-elect Reagan promised to abolish the new Departments of Education and Energy. Reagan asked Congress to dismantle the Education Department in his 1982 State of the Union and approved a 1981 plan to fold Energy into Commerce, but the Democratic House would not act and an internal task force could not agree on a plan. The GOP dropped the call by 1984. Blocked largely by Congress.",
+   "response": "Administration officials said Congress was 'very resistant'; Education Secretary Terrel Bell later argued the department should be kept in reduced form.",
+   "sources": [
+    {
+     "name": "Education Week: why it's so hard to kill the Education Department",
+     "url": "https://www.edweek.org/policy-politics/why-its-so-hard-to-kill-the-education-department-and-why-some-keep-trying/2024/08"
+    },
+    {
+     "name": "E&E News: Reagan's DOE abolition plan",
+     "url": "https://www.eenews.net/articles/why-reagans-vaunted-starve-the-beast-plan-failed/"
+    },
+    {
+     "name": "Time: history of efforts to end the Education Department",
+     "url": "https://time.com/7225339/history-efforts-end-department-of-education"
+    }
+   ]
+  },
+  {
+   "id": "bmreaganhostages",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan: 'did not trade weapons… for hostages, nor will we'; later admits arms-for-hostages",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "Nov 1986 – Mar 1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The administration's stated policy was no concessions to terrorists or hostage-takers. On November 13, 1986, Reagan told the nation 'We did not — repeat — did not trade weapons or anything else for hostages, nor will we.' On March 4, 1987, after the Tower Commission report, he said that what began as a strategic opening to Iran 'deteriorated, in its implementation, into trading arms for hostages,' and took responsibility. This was the President's own policy choice, not a congressional block.",
+   "response": "Reagan said his 'heart and best intentions' still told him the November account was true, but 'the facts and the evidence tell me it is not,' and that he let concern for the hostages spill over into strategy.",
+   "sources": [
+    {
+     "name": "National Security Archive: Reagan speeches Nov 13, 1986 and Mar 4, 1987",
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/3224978/09-Reagan-speeches-November-13-1986-amp-March-4.pdf"
+    },
+    {
+     "name": "State Dept FRUS: Reagan address, Mar 4, 1987",
+     "url": "https://history.state.gov/historicaldocuments/frus1981-88v01/d293"
+    },
+    {
+     "name": "American Presidency Project: Iran arms address",
+     "url": "https://www.presidency.ucsb.edu/node/252209"
+    }
+   ]
+  },
+  {
+   "id": "bmreaganprayer",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan's school-prayer constitutional amendment fails in the Senate",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1984",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan campaigned on restoring voluntary prayer in public schools and sent Congress a constitutional amendment. On March 20, 1984, the Senate voted 56–44 for it, 11 votes short of the two-thirds required, and it never passed. Blocked by Congress, with supporters split between vocal and silent-prayer versions.",
+   "response": "Reagan called the vote 'deeply disappointing' and said 'our struggle will go on'; he then backed the Equal Access Act, which passed later in 1984.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Reagan statement on Senate prayer vote",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-senate-action-the-proposed-constitutional-amendment-prayer-schools"
+    },
+    {
+     "name": "Voteview: Senate roll call 405, 98th Congress",
+     "url": "https://voteview.com/rollcall/RS0980405"
+    },
+    {
+     "name": "Time: Prayer left unanswered",
+     "url": "https://time.com/archive/6699863/prayer-left-unanswered"
+    }
+   ]
+  },
+  {
+   "id": "bmbushlips",
+   "area": "modern",
+   "level": "president",
+   "title": "George H.W. Bush: 'Read my lips: no new taxes,' then 1990 tax increases",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1988–1990",
+   "year": 1990,
+   "president": "George H.W. Bush",
+   "party": "Republican",
+   "finding": "Accepting the nomination at the 1988 Republican convention, Bush said 'Read my lips: no new taxes,' and in the same speech ruled out raising existing taxes. In May 1990 the White House said budget talks had 'no preconditions,' and in November he signed the Omnibus Budget Reconciliation Act of 1990, which raised the top income-tax rate to 31%, excise taxes and Medicare payroll taxes, alongside spending caps and pay-as-you-go rules. Bush agreed to the deal with a Democratic Congress; it was his own decision to sign.",
+   "response": "Bush said the deficit and a possible sequester required a bipartisan compromise; defenders credit the deal's pay-go rules with later deficit reduction. He later called the reversal a mistake politically.",
+   "sources": [
+    {
+     "name": "NPR: 6 little words helped make Bush a one-term president",
+     "url": "https://www.npr.org/2018/12/04/673249018/6-little-words-helped-make-george-h-w-bush-a-one-term-president"
+    },
+    {
+     "name": "Tax Policy Center: reading President Bush's lips",
+     "url": "https://taxpolicycenter.org/taxvox/reading-president-bushs-lips"
+    },
+    {
+     "name": "NBC News: the six words that changed Bush's presidency",
+     "url": "https://www.nbcnews.com/politics/white-house/six-words-changed-presidency-george-h-w-bush-n943391"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "bmreaganhostages",
+   "to": "piracontra",
+   "type": "s",
+   "why": "The arms-for-hostages reversal Reagan admitted is the Iran sales that produced the Iran-Contra convictions."
+  },
+  {
+   "from": "bmreaganhostages",
+   "to": "pircpardons",
+   "type": "s",
+   "why": "Bush's 1992 pardons ended prosecutions arising from the arms-for-hostages dealings Reagan had denied."
+  },
+  {
+   "from": "bmreaganbudget",
+   "to": "bmbushlips",
+   "type": "s",
+   "why": "The large deficits from the 1980s drove the 1990 budget summit at which Bush broke his tax pledge."
+  }
+ ]
+}
