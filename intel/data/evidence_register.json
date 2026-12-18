@@ -54919,6 +54919,707 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2"
+  },
+  {
+   "id": "pqnifong",
+   "area": "recent",
+   "level": "justice",
+   "state": "NC",
+   "title": "Durham County DA Mike Nifong (D) disbarred and jailed for contempt over Duke lacrosse prosecution",
+   "grade": "g2",
+   "date": "2006–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Nifong charged three Duke lacrosse players with rape in 2006; North Carolina's attorney general later declared them innocent. In June 2007 a North Carolina State Bar disciplinary panel disbarred him for more than two dozen ethics violations, including withholding exculpatory DNA results and making inflammatory public statements; he resigned as DA. In August 2007 Judge W. Osmond Smith held him in criminal contempt for false statements in court about the DNA evidence, and he served one day in jail.",
+   "response": "Nifong apologized to the players at his bar hearing, acknowledged mistakes and said there was no credible evidence they committed any crime; he denied intentionally lying to the court.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/TheLaw/story?id=3285862"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/nifong_in_contempt_gets_1_day_in_jail"
+    },
+    {
+     "name": "Duke Chronicle",
+     "url": "https://www.dukechronicle.com/article/2007/09/nifong-found-guilty-contempt"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqkenanderson",
+   "area": "recent",
+   "level": "justice",
+   "state": "TX",
+   "title": "Ex-Williamson County DA Ken Anderson (R) jailed for contempt over hidden evidence in Michael Morton case",
+   "grade": "g1",
+   "date": "1987–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Michael Morton served nearly 25 years for his wife's 1986 murder before DNA evidence exonerated him in 2011. A 2013 court of inquiry found that Anderson, his prosecutor and later a district judge, had told the trial judge in 1987 he had no favorable evidence while withholding material pointing to another suspect. In November 2013 Anderson pleaded no contest to criminal contempt, was sentenced to 10 days in jail, a $500 fine and 500 hours of community service, gave up his law license and resigned his judgeship; an evidence-tampering charge was dropped. Reports called it the first time a U.S. prosecutor was jailed for withholding evidence.",
+   "response": "Anderson apologized to Morton but maintained he had not intentionally hidden evidence.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2013/11/08/ken-anderson-serve-jail-time-give-law-license"
+    },
+    {
+     "name": "Innocence Project",
+     "url": "https://innocenceproject.org/michael-mortons-prosecutor-enters-plea-to-contempt-for-misconduct"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/ex-da_takes_plea_in_wrongful_conviction_case_10_days_community_service_a_50"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqmosby",
+   "area": "biden",
+   "level": "justice",
+   "state": "MD",
+   "title": "Ex-Baltimore State's Attorney Marilyn Mosby (D) convicted of perjury and mortgage fraud",
+   "grade": "g1",
+   "date": "2020–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury in November 2023 convicted Mosby, Baltimore's top prosecutor 2015–2023, of two counts of perjury for falsely claiming a COVID-19 financial hardship to withdraw about $90,000 from a city retirement plan, money used toward Florida homes. In February 2024 a second jury convicted her of one count of making a false mortgage application and acquitted her of another. On May 23, 2024, Judge Lydia Griggsby sentenced her to 12 months of home confinement within three years of supervised release and ordered forfeiture of a Florida condo; prosecutors had sought 20 months in prison.",
+   "response": "Mosby maintained her innocence, said the prosecution was politically and racially motivated, appealed, and sought a presidential pardon.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office, Maryland",
+     "url": "https://www.justice.gov/usao-md/pr/former-baltimore-city-states-attorney-marilyn-j-mosby-sentenced-twelve-months-home"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/baltimores-former-top-prosecutor-sentenced-mortgage-fraud-perjury-rcna153722"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqwillis",
+   "area": "biden",
+   "level": "justice",
+   "state": "GA",
+   "title": "Georgia appeals court disqualifies Fulton County DA Fani Willis (D) from Trump election case",
+   "grade": "g2",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Defendants revealed in January 2024 that Willis had a romantic relationship with Nathan Wade, the special prosecutor she hired for the racketeering case against Trump and 18 others. In March 2024 Judge Scott McAfee found an appearance of impropriety and let Willis stay only if Wade left; Wade resigned that day. On December 19, 2024, the Georgia Court of Appeals ruled 2–1 that Willis and her office were disqualified, while declining to dismiss the indictment; Judge Benjamin Land dissented. No court found she committed a crime.",
+   "response": "Willis denied any conflict, said the relationship began after Wade was hired and that she repaid trip expenses in cash, and appealed to the Georgia Supreme Court, which declined review in 2025.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/19/nx-s1-5234059/georgia-trump-case-fani-willis-dismissal"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/appeals-court-disqualifies-fani-willis-trump-georgia-case-rcna184844"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqfoxx",
+   "area": "trump1",
+   "level": "justice",
+   "state": "IL",
+   "title": "Special prosecutor finds 'substantial abuses of discretion' by Cook County State's Attorney Kim Foxx (D) in Smollett case",
+   "grade": "g2",
+   "date": "2019–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Court-appointed special prosecutor Dan Webb reported in August 2020 that Foxx's office committed 'substantial abuses of discretion and operational failures' in dropping charges against actor Jussie Smollett in March 2019, and that Foxx made false public statements about the case and stayed involved after announcing her recusal. Webb found no basis for criminal charges against Foxx or her staff. He separately re-indicted Smollett, who was convicted in 2021; the Illinois Supreme Court overturned that conviction in 2024 because of the earlier deal.",
+   "response": "Foxx's office 'categorically rejects' the characterization of its decisions and statements as abuses of discretion or false statements; she said she made errors in communication.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/08/17/903368305/investigation-finds-abuses-and-failures-in-handling-of-first-jussie-smollett-cas"
+    },
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2020/08/17/special-prosecutor-finds-substantial-abuses-discretion-kim-foxx-s-handling-jussie"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pqdekraai",
+   "area": "recent",
+   "level": "justice",
+   "state": "CA",
+   "title": "Judge removes entire Orange County DA's office (R-led) from Dekraai case over jailhouse-informant misconduct",
+   "grade": "g2",
+   "date": "2014–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "In the penalty phase of Seal Beach salon gunman Scott Dekraai's case, Judge Thomas Goethals found in 2015 that the sheriff's department had used a jailhouse informant to elicit statements after Dekraai invoked his right to counsel, that deputies lied or withheld evidence, and that DA Tony Rackauckas's office had 'divided loyalty' to the sheriff at the expense of the defendant's rights. He disqualified all of the office's roughly 250 prosecutors and handed the case to the state attorney general; a California appeals court affirmed in 2016. The revelations led to reviews of other convictions.",
+   "response": "Rackauckas denied any intentional misconduct, called the problems isolated errors, and appealed the recusal; the order was upheld.",
+   "sources": [
+    {
+     "name": "Equal Justice Initiative",
+     "url": "https://eji.org/news/california-prosecutors-barred-from-death-penalty-case-for-misconduct/"
+    },
+    {
+     "name": "California Court of Appeal opinion (Justia)",
+     "url": "https://cases.justia.com/california/court-of-appeal/2016-g051696.pdf"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/in_blistering_ruling_appeals_court_upholds_recusal_of_entire_orange_county"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqsethwilliams",
+   "area": "trump1",
+   "level": "justice",
+   "state": "PA",
+   "title": "Philadelphia DA Seth Williams (D) pleads guilty to bribery, gets five years",
+   "grade": "g1",
+   "date": "2010–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Two weeks into his federal corruption trial, Williams pleaded guilty on June 29, 2017, to one count of accepting a bribe, admitting he took gifts including trips and a used car from businessman Mohammad Ali in exchange for official help; 28 other counts were dropped. He resigned and was jailed pending sentencing. On October 24, 2017, Judge Paul Diamond imposed the five-year maximum, plus restitution of about $58,000 that included money diverted from his mother's nursing-home care fund.",
+   "response": "Williams apologized in court, saying 'I have betrayed the trust of the people of Philadelphia' and accepted responsibility.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office, New Jersey (plea)",
+     "url": "https://www.justice.gov/usao-nj/pr/philadelphia-district-attorney-rufus-seth-williams-pleads-guilty-federal-bribery-charge"
+    },
+    {
+     "name": "U.S. Attorney's Office, New Jersey (sentence)",
+     "url": "https://www.justice.gov/usao-nj/pr/former-philadelphia-district-attorney-rufus-seth-williams-sentenced-five-years-prison"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/former-philly-da-seth-williams-sentenced-5-years-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pqandrewthomas",
+   "area": "recent",
+   "level": "justice",
+   "state": "AZ",
+   "title": "Ex-Maricopa County Attorney Andrew Thomas (R) disbarred for targeting political enemies with Sheriff Arpaio",
+   "grade": "g2",
+   "date": "2008–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "On April 10, 2012, a unanimous three-member disciplinary panel of the Arizona Supreme Court disbarred Thomas and his former deputy Lisa Aubuchon and suspended deputy Rachel Alexander. The panel found that Thomas, working with Sheriff Joe Arpaio's office, used his office to target political opponents, including filing unfounded criminal charges in December 2009 against two county supervisors and a sitting judge, and filed a federal racketeering suit against judges and county officials that he later dropped. It found he violated professional rules on dozens of counts.",
+   "response": "Thomas called himself an innocent victim of a corrupt political and legal system, compared himself to Gandhi, and said he was being punished for fighting corruption.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/ex-maricopa_county_attorney_and_deputy_disbarred_by_ariz._disciplinary_pane"
+    },
+    {
+     "name": "KJZZ",
+     "url": "https://kjzz.org/content/1334/former-maricopa-county-attorney-andrew-thomas-disbarred-ethics-violations"
+    },
+    {
+     "name": "Arizona PBS",
+     "url": "https://azpbs.org/horizon/2012/04/andrew-thomas-is-disbarred/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqschuelke",
+   "area": "recent",
+   "level": "justice",
+   "title": "Schuelke report: Justice Department prosecutors of Sen. Ted Stevens intentionally concealed evidence",
+   "grade": "g2",
+   "date": "2008–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Special counsel Henry Schuelke, appointed by Judge Emmet Sullivan after Stevens's 2008 conviction was voided, reported (released March 2012) that the investigation and prosecution were 'permeated by the systematic concealment' of exculpatory evidence and that prosecutors Joseph Bottini and James Goeke intentionally withheld information from a key witness. He recommended no criminal contempt charges because the judge had never issued a specific written disclosure order. The prosecution was brought under the Bush Justice Department (Republican administration); the report and the 2009 dismissal came under the Obama administration.",
+   "response": "The prosecutors denied intentional wrongdoing; their lawyers called the report's conclusions unfair. The Justice Department said it had adopted new discovery training and policies; its own Office of Professional Responsibility found 'reckless' misconduct and suspended two prosecutors.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/03/15/148668283/report-slams-sen-stevens-prosecutors"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/report_blasts_feds_for_systematic_concealment_of_significant_exculpatory_ev"
+    },
+    {
+     "name": "NPR (no charges)",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/11/21/142593790/no-criminal-charges-against-justice-dept-lawyers-who-prosecuted-stevens"
+    }
+   ],
+   "state": "DC",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqfarak",
+   "area": "trump1",
+   "level": "justice",
+   "state": "MA",
+   "title": "Judge finds Massachusetts AG's office prosecutors committed 'fraud on the court' in Farak drug-lab cases",
+   "grade": "g2",
+   "date": "2013–2022",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "After Amherst state-lab chemist Sonja Farak was caught using lab drugs in 2013, assistant attorneys general Anne Kaczmarek and Kris Foster withheld evidence showing her misconduct went back years. In June 2017 Judge Richard Carey found exculpatory material was wrongfully withheld and a fraud committed on the court, and ordered new trials; thousands of Farak-tainted convictions were later dismissed. Kaczmarek was later disbarred, Foster suspended for a year and a day, and supervisor John Verner reprimanded. The office was led by Democratic Attorneys General Martha Coakley and then Maura Healey.",
+   "response": "Kaczmarek and Foster denied intentionally hiding evidence; Foster said she relied on others' representations. Healey's office supported dismissing affected cases.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/former-prosecutor-is-disbarred-for-disclosure-failures-in-massachusetts-drug-lab-scandal"
+    },
+    {
+     "name": "ACLU of Massachusetts",
+     "url": "https://www.aclum.org/en/node/88"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pqdookhan",
+   "area": "trump1",
+   "level": "justice",
+   "state": "MA",
+   "title": "Chemist Annie Dookhan's faked tests: Massachusetts high court dismisses 21,587 drug cases",
+   "grade": "g1",
+   "date": "2003–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Dookhan, a chemist at the Hinton State Laboratory in Boston, faked and tampered with drug tests for years affecting about 34,000 defendants; she pleaded guilty in 2013 to obstruction and evidence tampering and was sentenced to three to five years. In its 2017 Bridgeman ruling the Supreme Judicial Court ordered district attorneys to list cases they could not retry, and on April 19, 2017, 21,587 cases were dismissed, described by the ACLU as the largest dismissal of wrongful convictions in U.S. history.",
+   "response": "District attorneys said most defendants had served their sentences and that they would retry a small number of cases; civil-liberties groups said prosecutors moved too slowly.",
+   "sources": [
+    {
+     "name": "Mass.gov (SJC)",
+     "url": "https://www.mass.gov/news/supreme-judicial-court-dismisses-over-21000-cases-affected-by-the-breach-at-the-hinton-state-laboratory-institute"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/04/20/524894955/massachusetts-throws-out-more-than-21-000-convictions-in-drug-testing-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pqcanary",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "U.S. Attorney Leura Canary's (R) role in Siegelman prosecution: selective-prosecution claims and recusal dispute",
+   "grade": "g5",
+   "date": "2002–2008",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Canary, the Bush-appointed U.S. attorney for Alabama's Middle District, announced her recusal from the investigation of former Democratic Gov. Don Siegelman in 2002 because her husband, Republican consultant Bill Canary, advised Siegelman's opponents; reporting based on office emails later said she stayed involved. Republican lawyer Dana Jill Simpson swore in 2007 that Bill Canary said 'his girls' would 'take care of' Siegelman, and a House Judiciary Committee hearing in October 2007 examined the case as possible selective prosecution. No court or official body found the prosecution politically motivated, and appeals courts upheld most of Siegelman's convictions. Party is that of the appointing administration.",
+   "response": "Leura Canary said she recused herself and had no role in decisions; Bill Canary said he had 'no recollection' of the remark Simpson described. The Justice Department said career prosecutors handled the case on the merits.",
+   "sources": [
+    {
+     "name": "Harper's Magazine",
+     "url": "https://harpers.org/2007/09/the-remarkable-recusal-of-leura-canary"
+    },
+    {
+     "name": "The Nation",
+     "url": "https://www.thenation.com/article/archive/whistleblowers-tale/"
+    },
+    {
+     "name": "Wikipedia: Leura Canary",
+     "url": "https://en.wikipedia.org/wiki/Leura_Canary"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqwarren",
+   "area": "biden",
+   "level": "justice",
+   "state": "FL",
+   "title": "DeSantis suspends Tampa-area State Attorney Andrew Warren (D); federal judge finds First Amendment violation",
+   "grade": "g4",
+   "date": "2022–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Gov. Ron DeSantis suspended Hillsborough State Attorney Warren in August 2022 for 'neglect of duty,' citing pledges he signed not to prosecute abortion or gender-care cases. In January 2023 U.S. District Judge Robert Hinkle ruled the suspension violated the First Amendment and the Florida Constitution but held he could not reinstate Warren and that DeSantis would have suspended him anyway. On January 10, 2024, the 11th Circuit vacated that ruling and sent it back; Warren's term ended before he regained office. No court found Warren committed misconduct.",
+   "response": "DeSantis said Warren refused to enforce state law; Warren called the suspension a political attack on voters' choice.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/judge-upholds-ron-desantis-suspension-elected-state-attorney-rcna61683"
+    },
+    {
+     "name": "WUSF",
+     "url": "https://www.wusf.org/courts-law/2023-01-20/judge-not-reinstate-warren-desantis-violating-first-amendment"
+    },
+    {
+     "name": "Georgetown Free Speech Project",
+     "url": "https://freespeechproject.georgetown.edu/?p=11902"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqworrell",
+   "area": "biden",
+   "level": "justice",
+   "state": "FL",
+   "title": "DeSantis suspends Orlando-area State Attorney Monique Worrell (D); Florida Supreme Court upholds; voters re-elect her",
+   "grade": "g4",
+   "date": "2023–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "DeSantis suspended Worrell, state attorney for Orange and Osceola counties, in August 2023, accusing her of policies that let serious offenders avoid prison. On June 6, 2024, the Florida Supreme Court ruled 6–1 that the order stated allowable grounds, saying courts could review only whether the stated grounds were facially sufficient, not the merits. Worrell won back the office in November 2024 with about 57.5% of the vote. No court or bar found she broke the law.",
+   "response": "Worrell called the suspension politically motivated and said her office followed the law; DeSantis said she neglected her duty.",
+   "sources": [
+    {
+     "name": "WUSF",
+     "url": "https://www.wusf.org/courts-law/2024-06-06/florida-supreme-court-rejects-state-attorney-general-monique-worrell-bid-reinstated-suspension-desantis"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/florida-supreme-court-rules-against-prosecutor-ousted-by-governor"
+    },
+    {
+     "name": "Tampa Bay Times",
+     "url": "https://www.tampabay.com/news/florida-politics/2024/06/06/florida-supreme-court-rejects-worrells-appeal-suspension-by-desantis/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqhabba",
+   "area": "trump2",
+   "level": "justice",
+   "state": "NJ",
+   "title": "Appeals court rules Alina Habba unlawfully served as acting U.S. attorney for New Jersey",
+   "grade": "g2",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After Habba's interim term expired, the Justice Department kept her in charge of the New Jersey office through a series of maneuvers. A district judge ruled in August 2025 that she was serving unlawfully, and on December 1, 2025, a unanimous Third Circuit panel agreed, holding she was ineligible under the Federal Vacancies Reform Act and rejecting the theory that the attorney general could delegate the office's powers to her; pending prosecutions were not dismissed. Judges in Nevada and Los Angeles reached similar conclusions in 2025 about acting U.S. attorneys Sigal Chattah and Bill Essayli. Party is that of the appointing administration.",
+   "response": "The Justice Department said the appointments were lawful and appealed; Habba criticized the rulings and later stepped aside from the post.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/appeals-court-upholds-ruling-disqualified-alina-habba-serving-new-jers-rcna246751"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/12/01/trump-alina-habba-new-jersey-attorney-ruling"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "pqjthompson",
+   "area": "recent",
+   "level": "justice",
+   "state": "LA",
+   "title": "New Orleans DA Harry Connick Sr.'s (D) office hid evidence that put John Thompson on death row",
+   "grade": "g2",
+   "date": "1985–2011",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Thompson spent 18 years in prison, 14 on death row, after convictions for murder and an attempted armed robbery. In 1999 a crime-lab blood report that the Orleans Parish DA's office had withheld was discovered; it cleared him of the robbery, which prosecutors had used to keep him off the stand at the murder trial. The office conceded the Brady violation; his murder conviction was overturned and he was acquitted at retrial in 2003. A federal jury awarded him $14 million, later erased by the Supreme Court in Connick v. Thompson.",
+   "response": "Connick's office conceded the Brady violation but argued it was the act of individual prosecutors, not office policy.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/magazine/article/a_real-life_grisham_story"
+    },
+    {
+     "name": "Death Penalty Information Center",
+     "url": "https://deathpenaltyinfo.org/supreme-court-erases-award-for-exonerated-death-row-inmate"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqconnick",
+   "area": "recent",
+   "level": "courts",
+   "title": "Connick v. Thompson: DA's office not liable for a single Brady violation",
+   "grade": "lw",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "On March 29, 2011, the Supreme Court ruled 5–4, in an opinion by Justice Clarence Thomas, that a district attorney's office cannot be held liable under Section 1983 for failing to train prosecutors on the basis of a single Brady violation, voiding Thompson's $14 million award. Justice Ruth Bader Ginsburg's dissent, read from the bench, said the record showed pervasive misconduct by the office. Combined with prosecutors' personal immunity, the ruling leaves wrongfully convicted people few civil remedies against prosecutors.",
+   "response": "The majority said prosecutors are trained lawyers bound by ethics rules, so failure-to-train liability is rarely needed; critics said it removes an incentive to comply with Brady.",
+   "sources": [
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/index.php/supct/cert/09-571"
+    },
+    {
+     "name": "UNC School of Government",
+     "url": "https://nccriminallaw.sog.unc.edu/2011/03/30/prosecutors-civil-liability-for-brady-violations/"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2011/03/29/wrongly-sent-to-death-row-man-gets-nothing"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pqgardner22",
+   "area": "biden",
+   "level": "justice",
+   "state": "MO",
+   "title": "Missouri Supreme Court reprimands St. Louis Circuit Attorney Kim Gardner (D) over Greitens prosecution",
+   "grade": "g2",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Gardner's office charged Gov. Eric Greitens (R) with invasion of privacy in 2018; the case was dropped amid revelations that her hired investigator had misstated facts and that evidence was not disclosed. Gardner admitted in a stipulation with disciplinary counsel that she failed to turn over evidence and made misstatements, conduct described as negligent or perhaps reckless but not intentional. In August 2022 the Missouri Supreme Court issued a public reprimand and assessed about $5,000 in costs. She resigned in May 2023 amid a removal suit by the attorney general.",
+   "response": "Gardner accepted the reprimand and said the errors were not intentional; she called the later removal effort politically motivated.",
+   "sources": [
+    {
+     "name": "Missouri Courts",
+     "url": "https://www.courts.mo.gov/page.jsp?id=188821"
+    },
+    {
+     "name": "Missouri Independent",
+     "url": "https://missouriindependent.com/2022/08/30/missouri-supreme-court-fines-kim-gardner-750-for-professional-misconduct/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/web/article/top-st.-louis-prosecutor-is-reprimanded-for-discovery-missteps-misstatements-in-then-governors-prosecution"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqgardner26",
+   "area": "trump2",
+   "level": "justice",
+   "state": "MO",
+   "title": "Ex-St. Louis prosecutor Kim Gardner (D) disbarred for paying her discipline costs with public funds",
+   "grade": "g2",
+   "date": "2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "On November 24, 2026, the Missouri Supreme Court unanimously disbarred Gardner, finding she used public funds to reimburse herself for the $5,004.33 in costs assessed in her 2022 reprimand and was deceptive about the source of the payment. The court rejected a hearing panel's recommendation of another reprimand, treating the misuse as akin to misappropriating client funds.",
+   "response": "None found at time of ruling; she could ask the court to reconsider within 15 days.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/former-prosecutor-disbarred-by-missouri-supreme-court"
+    },
+    {
+     "name": "KCUR",
+     "url": "https://www.kcur.org/politics-elections-and-government/2026-11-25/missouri-supreme-court-disbars-attorney-over-ethics-case-involving-former-gov-greitens-prosecution"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "pqflowers",
+   "area": "trump1",
+   "level": "justice",
+   "state": "MS",
+   "title": "Supreme Court: Mississippi DA Doug Evans struck Black jurors in Curtis Flowers's six trials (Flowers v. Mississippi)",
+   "grade": "g2",
+   "date": "1997–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Evans tried Curtis Flowers six times for a 1996 quadruple murder; across the trials his office struck 41 of 42 Black prospective jurors. In June 2019 the Supreme Court ruled 7–2, in an opinion by Justice Brett Kavanaugh, that Evans violated Batson v. Kentucky in the sixth trial and overturned the conviction. Evans recused himself in 2020 and the state attorney general dropped the charges; Flowers was freed after 23 years. Party: unknown on available sources.",
+   "response": "Evans denied racial bias, saying his strikes had race-neutral reasons.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rules-black-death-row-inmate-over-prosecutor-s-n1019666"
+    },
+    {
+     "name": "APM Reports",
+     "url": "https://www.apmreports.org/story/2019/06/21/curtis-flowers-wins-scotus-appeal"
+    },
+    {
+     "name": "Equal Justice Initiative",
+     "url": "https://eji.org/report/race-and-the-jury/who-is-responsible-for-discrimination/sidebar/curtis-flowers/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pqbrady",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Brady v. Maryland: prosecutors must disclose evidence favorable to the defense",
+   "grade": "lw",
+   "date": "1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Both",
+   "finding": "On May 13, 1963, the Supreme Court ruled 7–2, in an opinion by Justice William O. Douglas, that a prosecutor's suppression of evidence favorable to an accused who requested it violates due process when the evidence is material to guilt or punishment, regardless of the prosecutor's good or bad faith. It built on Mooney v. Holohan (1935), and Giglio v. United States (1972) extended it to evidence impeaching government witnesses. 'Brady material' is the standard at issue in many misconduct cases in this lane.",
+   "response": "Not applicable (court ruling).",
+   "sources": [
+    {
+     "name": "Justia",
+     "url": "https://supreme.justia.com/cases/federal/us/373/83/case.html"
+    },
+    {
+     "name": "Library of Congress",
+     "url": "https://www.loc.gov/resource/usrep.usrep373083/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pqimbler",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Imbler v. Pachtman: prosecutors get absolute immunity from civil suits for trial conduct",
+   "grade": "lw",
+   "date": "1976",
+   "year": 1976,
+   "president": "Gerald Ford",
+   "party": "Both",
+   "finding": "In 1976 the Supreme Court ruled 8–0, in an opinion by Justice Lewis Powell, that prosecutors have absolute immunity from Section 1983 damages suits for acts 'intimately associated with the judicial phase' of a case, even where they knowingly used false testimony or withheld evidence; the Court said criminal law and bar discipline remain as checks. Later cases (Burns v. Reed, 1991; Van de Kamp v. Goldstein, 2009) limited immunity for investigative and advisory acts but kept it for advocacy.",
+   "response": "The Court said exposure to suits would chill prosecutors' independent judgment; critics argue it leaves victims of misconduct without remedy.",
+   "sources": [
+    {
+     "name": "Cornell LII",
+     "url": "https://www.law.cornell.edu/supremecourt/text/424/409"
+    },
+    {
+     "name": "Oyez",
+     "url": "https://api.oyez.org/cases/1975/74-5435"
+    },
+    {
+     "name": "Federalist Society",
+     "url": "https://fedsoc.org/case/imbler-v-pachtman"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pqkrasner",
+   "area": "biden",
+   "level": "justice",
+   "state": "PA",
+   "title": "Pennsylvania House impeaches Philadelphia DA Larry Krasner (D); courts void the articles",
+   "grade": "im",
+   "date": "2022–2024",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The Republican-controlled Pennsylvania House impeached Krasner in November 2022 on a party-line vote except for one member, blaming his policies for rising violent crime. In January 2023 Commonwealth Court ruled the articles unconstitutional because they did not allege 'misbehavior in office,' and on September 26, 2024, the Pennsylvania Supreme Court held 3–1 that the articles expired with the legislative session. No Senate trial was held, and no court found misconduct.",
+   "response": "Krasner called the impeachment an anti-democratic attempt to overturn Philadelphia voters' choice; Republican sponsors said he neglected his duties.",
+   "sources": [
+    {
+     "name": "Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/crime/pennsylvania-supreme-court-larry-krasner-impeachment-20240926.html"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/web/article/liberal-philadelphia-da-wins-challenge-to-his-impeachment-in-appeals-court"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/larry-krasner-philadelphia-impeachment-ruling-state-supreme-court"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pqmortonact",
+   "area": "recent",
+   "level": "legislature",
+   "state": "TX",
+   "title": "Texas passes Michael Morton Act requiring prosecutors to open their files to the defense",
+   "grade": "lw",
+   "date": "2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "After Michael Morton's exoneration and the findings against prosecutor Ken Anderson, the Texas Legislature in 2013 passed the Michael Morton Act, signed by Gov. Rick Perry (R), requiring prosecutors to disclose evidence to the defense on request and to document what was disclosed.",
+   "response": "The bill drew support from both parties and prosecutors' associations.",
+   "sources": [
+    {
+     "name": "Wikipedia: Michael Morton",
+     "url": "https://en.wikipedia.org/wiki/Michael_Morton_(criminal_justice)"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2013/11/08/ken-anderson-serve-jail-time-give-law-license"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
   }
  ],
  "links": [
@@ -73856,6 +74557,181 @@
    "to": "scwalternixon",
    "type": "timing_or_shared_actors",
    "why": "Both are federal judges prosecuted while in office in the late 1980s; Nixon was convicted of perjury, while Aguilar's convictions were reversed in part."
+  },
+  {
+   "id": "L2706",
+   "from": "pqschuelke",
+   "to": "xstevens",
+   "type": "documented_sequence",
+   "why": "The Schuelke investigation was ordered after Stevens's conviction was voided over withheld evidence."
+  },
+  {
+   "id": "L2707",
+   "from": "pqbrady",
+   "to": "pqschuelke",
+   "type": "documented_sequence",
+   "why": "The Stevens prosecutors were found to have violated their Brady disclosure obligations."
+  },
+  {
+   "id": "L2708",
+   "from": "pqbrady",
+   "to": "pqkenanderson",
+   "type": "documented_sequence",
+   "why": "Anderson's contempt plea concerned withholding Brady material in the Morton trial."
+  },
+  {
+   "id": "L2709",
+   "from": "pqbrady",
+   "to": "pqjthompson",
+   "type": "documented_sequence",
+   "why": "The New Orleans DA's office conceded a Brady violation in Thompson's case."
+  },
+  {
+   "id": "L2710",
+   "from": "pqjthompson",
+   "to": "pqconnick",
+   "type": "documented_sequence",
+   "why": "Thompson's $14 million civil verdict was reversed in Connick v. Thompson."
+  },
+  {
+   "id": "L2711",
+   "from": "pqimbler",
+   "to": "pqconnick",
+   "type": "documented_sequence",
+   "why": "Imbler barred suits against individual prosecutors, leaving office liability, which Connick narrowed."
+  },
+  {
+   "id": "L2712",
+   "from": "pqimbler",
+   "to": "pbpierson",
+   "type": "timing_or_shared_actors",
+   "why": "Both rulings created immunities from Section 1983 suits for officials (prosecutors and police)."
+  },
+  {
+   "id": "L2713",
+   "from": "pqkenanderson",
+   "to": "pqmortonact",
+   "type": "documented_sequence",
+   "why": "The Morton exoneration and Anderson findings led Texas to pass the Michael Morton Act."
+  },
+  {
+   "id": "L2714",
+   "from": "pqbrady",
+   "to": "pqnifong",
+   "type": "documented_sequence",
+   "why": "Nifong's disbarment included withholding exculpatory DNA evidence required under Brady."
+  },
+  {
+   "id": "L2715",
+   "from": "pqbrady",
+   "to": "pqfarak",
+   "type": "documented_sequence",
+   "why": "Judge Carey found Farak-related exculpatory evidence was wrongfully withheld."
+  },
+  {
+   "id": "L2716",
+   "from": "pqdookhan",
+   "to": "pqfarak",
+   "type": "timing_or_shared_actors",
+   "why": "Both Massachusetts drug-lab scandals led to mass dismissals of drug convictions."
+  },
+  {
+   "id": "L2717",
+   "from": "pqwillis",
+   "to": "georgia",
+   "type": "documented_sequence",
+   "why": "Willis's disqualification led to reassignment of the Georgia case, which was then dismissed."
+  },
+  {
+   "id": "L2718",
+   "from": "pqcanary",
+   "to": "csiegelman",
+   "type": "documented_sequence",
+   "why": "Canary's office prosecuted Siegelman; the recusal dispute concerns that case."
+  },
+  {
+   "id": "L2719",
+   "from": "pqcanary",
+   "to": "pusattys",
+   "type": "timing_or_shared_actors",
+   "why": "Both were examined in 2007 congressional inquiries into politicization of Bush-era U.S. attorneys."
+  },
+  {
+   "id": "L2720",
+   "from": "pqandrewthomas",
+   "to": "pkarpaio",
+   "type": "timing_or_shared_actors",
+   "why": "Thomas brought his charges against county officials and a judge with Sheriff Arpaio's office."
+  },
+  {
+   "id": "L2721",
+   "from": "pqgardner22",
+   "to": "s2greitens",
+   "type": "documented_sequence",
+   "why": "The reprimand concerned Gardner's 2018 prosecution of Gov. Greitens."
+  },
+  {
+   "id": "L2722",
+   "from": "pqgardner22",
+   "to": "pqgardner26",
+   "type": "documented_sequence",
+   "why": "The disbarment arose from paying the 2022 reprimand's costs with public funds."
+  },
+  {
+   "id": "L2723",
+   "from": "pqhabba",
+   "to": "comeyjames",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve 2025 interim U.S. attorney appointments that courts ruled unlawful (Habba in New Jersey, Halligan in Virginia)."
+  },
+  {
+   "id": "L2724",
+   "from": "pqhabba",
+   "to": "adams",
+   "type": "timing_or_shared_actors",
+   "why": "Both reflect 2025 disputes over Justice Department control of U.S. attorney offices."
+  },
+  {
+   "id": "L2725",
+   "from": "pqwarren",
+   "to": "pqworrell",
+   "type": "timing_or_shared_actors",
+   "why": "DeSantis used the same suspension power against two elected Democratic state attorneys."
+  },
+  {
+   "id": "L2726",
+   "from": "pqwarren",
+   "to": "shisrael",
+   "type": "timing_or_shared_actors",
+   "why": "DeSantis also used his suspension power against Broward Sheriff Scott Israel."
+  },
+  {
+   "id": "L2727",
+   "from": "pqmosby",
+   "to": "pqsethwilliams",
+   "type": "timing_or_shared_actors",
+   "why": "Both were elected big-city Democratic prosecutors convicted in federal court of personal financial crimes."
+  },
+  {
+   "id": "L2728",
+   "from": "pqsethwilliams",
+   "to": "swkealoha",
+   "type": "timing_or_shared_actors",
+   "why": "Both are prosecutors convicted of federal crimes tied to personal finances."
+  },
+  {
+   "id": "L2729",
+   "from": "pqdekraai",
+   "to": "pqbrady",
+   "type": "timing_or_shared_actors",
+   "why": "The Orange County informant scandal turned on undisclosed evidence covered by Brady and Massiah rules."
+  },
+  {
+   "id": "L2730",
+   "from": "pqfoxx",
+   "to": "pqwillis",
+   "type": "timing_or_shared_actors",
+   "why": "Both are elected Democratic prosecutors whom court-appointed or appellate bodies faulted over handling of high-profile cases."
   }
  ],
  "threads": [

@@ -2704,3 +2704,28 @@ L2702,jcswayne,fearchbald,timing_or_shared_actors,Swayne was acquitted in 1905 o
 L2703,jcenglish,jclouderback,timing_or_shared_actors,"Both were impeached over steering bankruptcy or receivership business to favored people; one resigned, one was acquitted."
 L2704,jcclaustro,scdugan,timing_or_shared_actors,Both are state trial judges convicted in federal court in 2025–2026.
 L2705,jcaguilar,scwalternixon,timing_or_shared_actors,"Both are federal judges prosecuted while in office in the late 1980s; Nixon was convicted of perjury, while Aguilar's convictions were reversed in part."
+L2706,pqschuelke,xstevens,documented_sequence,The Schuelke investigation was ordered after Stevens's conviction was voided over withheld evidence.
+L2707,pqbrady,pqschuelke,documented_sequence,The Stevens prosecutors were found to have violated their Brady disclosure obligations.
+L2708,pqbrady,pqkenanderson,documented_sequence,Anderson's contempt plea concerned withholding Brady material in the Morton trial.
+L2709,pqbrady,pqjthompson,documented_sequence,The New Orleans DA's office conceded a Brady violation in Thompson's case.
+L2710,pqjthompson,pqconnick,documented_sequence,Thompson's $14 million civil verdict was reversed in Connick v. Thompson.
+L2711,pqimbler,pqconnick,documented_sequence,"Imbler barred suits against individual prosecutors, leaving office liability, which Connick narrowed."
+L2712,pqimbler,pbpierson,timing_or_shared_actors,Both rulings created immunities from Section 1983 suits for officials (prosecutors and police).
+L2713,pqkenanderson,pqmortonact,documented_sequence,The Morton exoneration and Anderson findings led Texas to pass the Michael Morton Act.
+L2714,pqbrady,pqnifong,documented_sequence,Nifong's disbarment included withholding exculpatory DNA evidence required under Brady.
+L2715,pqbrady,pqfarak,documented_sequence,Judge Carey found Farak-related exculpatory evidence was wrongfully withheld.
+L2716,pqdookhan,pqfarak,timing_or_shared_actors,Both Massachusetts drug-lab scandals led to mass dismissals of drug convictions.
+L2717,pqwillis,georgia,documented_sequence,"Willis's disqualification led to reassignment of the Georgia case, which was then dismissed."
+L2718,pqcanary,csiegelman,documented_sequence,Canary's office prosecuted Siegelman; the recusal dispute concerns that case.
+L2719,pqcanary,pusattys,timing_or_shared_actors,Both were examined in 2007 congressional inquiries into politicization of Bush-era U.S. attorneys.
+L2720,pqandrewthomas,pkarpaio,timing_or_shared_actors,Thomas brought his charges against county officials and a judge with Sheriff Arpaio's office.
+L2721,pqgardner22,s2greitens,documented_sequence,The reprimand concerned Gardner's 2018 prosecution of Gov. Greitens.
+L2722,pqgardner22,pqgardner26,documented_sequence,The disbarment arose from paying the 2022 reprimand's costs with public funds.
+L2723,pqhabba,comeyjames,timing_or_shared_actors,"Both involve 2025 interim U.S. attorney appointments that courts ruled unlawful (Habba in New Jersey, Halligan in Virginia)."
+L2724,pqhabba,adams,timing_or_shared_actors,Both reflect 2025 disputes over Justice Department control of U.S. attorney offices.
+L2725,pqwarren,pqworrell,timing_or_shared_actors,DeSantis used the same suspension power against two elected Democratic state attorneys.
+L2726,pqwarren,shisrael,timing_or_shared_actors,DeSantis also used his suspension power against Broward Sheriff Scott Israel.
+L2727,pqmosby,pqsethwilliams,timing_or_shared_actors,Both were elected big-city Democratic prosecutors convicted in federal court of personal financial crimes.
+L2728,pqsethwilliams,swkealoha,timing_or_shared_actors,Both are prosecutors convicted of federal crimes tied to personal finances.
+L2729,pqdekraai,pqbrady,timing_or_shared_actors,The Orange County informant scandal turned on undisclosed evidence covered by Brady and Massiah rules.
+L2730,pqfoxx,pqwillis,timing_or_shared_actors,Both are elected Democratic prosecutors whom court-appointed or appellate bodies faulted over handling of high-profile cases.
