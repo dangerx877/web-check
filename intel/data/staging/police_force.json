@@ -191,10 +191,6 @@
    "response": "Van Dyke testified he feared for his life. Mayor Lori Lightfoot (D) called the sentence a 'supreme disappointment'; the special prosecutor had sought 18–20 years.",
    "sources": [
     {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/ex-chicago-officer-convicted-of-murdering-laquan-mcdonald-released-early"
-    },
-    {
      "name": "WTTW",
      "url": "https://news.wttw.com/node/38967"
     }
@@ -750,5 +746,192 @@
    ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "pbkingstate",
+   "to": "pblariots92",
+   "type": "s",
+   "why": "Rioting in Los Angeles began within hours of the April 29, 1992 state acquittals."
+  },
+  {
+   "from": "pbkingstate",
+   "to": "pbkingfed",
+   "type": "s",
+   "why": "After the state acquittals, federal prosecutors indicted the same four officers for civil rights violations."
+  },
+  {
+   "from": "pblariots92",
+   "to": "hinsurrection",
+   "type": "s",
+   "why": "President Bush invoked the Insurrection Act to send federal troops and federalized Guard units into Los Angeles."
+  },
+  {
+   "from": "pblariots92",
+   "to": "guard",
+   "type": "t",
+   "why": "Both involve federal deployment of troops or Guard units for domestic unrest; the 2026 deployments were ruled unlawful."
+  },
+  {
+   "from": "pbtngarner",
+   "to": "pbgraham",
+   "type": "s",
+   "why": "Graham v. Connor built on Garner's holding that police force is a Fourth Amendment seizure judged for reasonableness."
+  },
+  {
+   "from": "pbtngarner",
+   "to": "pbslager",
+   "type": "t",
+   "why": "Slager shot a fleeing, unarmed man in the back, the situation Garner's deadly-force limit addresses."
+  },
+  {
+   "from": "agrubyridge",
+   "to": "pbtngarner",
+   "type": "s",
+   "why": "The Justice Department's Ruby Ridge review measured the FBI's 'shoot on sight' rules against the Fourth Amendment deadly-force limits set in Garner."
+  },
+  {
+   "from": "pbpierson",
+   "to": "wharlow",
+   "type": "s",
+   "why": "Harlow v. Fitzgerald replaced Pierson's subjective good-faith test with the objective 'clearly established law' test used in police cases today."
+  },
+  {
+   "from": "pbgraham",
+   "to": "pbkingfed",
+   "type": "t",
+   "why": "The Koon and Powell prosecution, two years after Graham, turned on whether the force was objectively unreasonable."
+  },
+  {
+   "from": "pbgraham",
+   "to": "pbchauvin",
+   "type": "t",
+   "why": "Use-of-force experts at Chauvin's trial testified about whether his restraint was objectively reasonable, the Graham standard."
+  },
+  {
+   "from": "pbfreddiegray",
+   "to": "pbbaltimoredoj",
+   "type": "s",
+   "why": "Freddie Gray's death prompted the Justice Department's pattern-or-practice investigation of Baltimore police."
+  },
+  {
+   "from": "pbhankison",
+   "to": "pblouisvilledoj",
+   "type": "s",
+   "why": "The Breonna Taylor raid prompted the 2021 DOJ investigation of Louisville Metro Police."
+  },
+  {
+   "from": "pblouisvilledoj",
+   "to": "pbdoj2025drop",
+   "type": "s",
+   "why": "DOJ moved in May 2025 to dismiss the Louisville consent-decree case and retract the 2023 findings."
+  },
+  {
+   "from": "pbchauvin",
+   "to": "pbminneapolisdoj",
+   "type": "s",
+   "why": "DOJ opened its Minneapolis pattern-or-practice investigation the day after Chauvin's state conviction."
+  },
+  {
+   "from": "pbminneapolisdoj",
+   "to": "pbdoj2025drop",
+   "type": "s",
+   "why": "DOJ moved in May 2025 to dismiss the Minneapolis consent-decree case before a judge approved it."
+  },
+  {
+   "from": "pbphoenixdoj",
+   "to": "pbdoj2025drop",
+   "type": "s",
+   "why": "The May 2025 announcement closed the Phoenix case and retracted the 2024 findings."
+  },
+  {
+   "from": "pbnichols",
+   "to": "pbdoj2025drop",
+   "type": "s",
+   "why": "DOJ opened a Memphis police investigation in 2023 after Tyre Nichols's death and closed it in the May 2025 announcement."
+  },
+  {
+   "from": "pbgreene",
+   "to": "pbdoj2025drop",
+   "type": "s",
+   "why": "DOJ's 2022 Louisiana State Police probe, opened amid the Greene case, was closed and its findings retracted in May 2025."
+  },
+  {
+   "from": "pbferguson",
+   "to": "pbbaltimoredoj",
+   "type": "t",
+   "why": "Both are Obama-era pattern-or-practice findings under the 1994 law that ended in court-enforced consent decrees."
+  },
+  {
+   "from": "pbdoj2025drop",
+   "to": "minneapolis",
+   "type": "t",
+   "why": "Shared city and federal actors: DOJ dropped Minneapolis police oversight in 2025 before federal agents killed two people there in 2026."
+  },
+  {
+   "from": "pbvandyke",
+   "to": "pbburge",
+   "type": "t",
+   "why": "Same department: Chicago police misconduct from Burge's torture to the 2014 shooting and DOJ's 2017 pattern finding."
+  },
+  {
+   "from": "gfwickersham",
+   "to": "pbburge",
+   "type": "t",
+   "why": "The 1931 Wickersham report documented police 'third degree' torture to obtain confessions, the practice Burge's detectives used decades later."
+  },
+  {
+   "from": "aghampton",
+   "to": "pbburge",
+   "type": "t",
+   "why": "Both are Chicago police misconduct cases of the late 1960s–1980s involving cover-ups later exposed in civil litigation."
+  },
+  {
+   "from": "fekentstate",
+   "to": "pbattica",
+   "type": "t",
+   "why": "Within 17 months, state forces fired on crowds at Kent State and Attica, both followed by official commissions."
+  },
+  {
+   "from": "fetulsa",
+   "to": "pbmove",
+   "type": "t",
+   "why": "Both involve city officials whose use of force destroyed Black homes, followed decades later by official acknowledgment."
+  },
+  {
+   "from": "agwaco",
+   "to": "pbmove",
+   "type": "t",
+   "why": "Both were government assaults on armed groups' homes that ended in fire and children's deaths, followed by official reviews."
+  },
+  {
+   "from": "pbgarner",
+   "to": "pbchauvin",
+   "type": "t",
+   "why": "Both were neck-restraint deaths in which the man said 'I can't breathe,' fueling national protests and chokehold bans."
+  },
+  {
+   "from": "pblouima",
+   "to": "pbdiallo",
+   "type": "t",
+   "why": "Consecutive NYPD brutality cases (1997, 1999) that drove protests and scrutiny of the Street Crime Unit and precinct culture."
+  },
+  {
+   "from": "pbdiallo",
+   "to": "pbseanbell",
+   "type": "t",
+   "why": "In both, plainclothes NYPD officers fired dozens of shots at unarmed men and were acquitted at trial."
+  },
+  {
+   "from": "pbcastile",
+   "to": "pbchauvin",
+   "type": "t",
+   "why": "Twin Cities police killings four years apart; Castile's acquittal shaped public skepticism before the Chauvin trial."
+  },
+  {
+   "from": "pbdanziger",
+   "to": "gckatrinanobid",
+   "type": "t",
+   "why": "Both are documented post-Katrina government failures in 2005–2006."
+  }
+ ]
 }

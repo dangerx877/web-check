@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "id": "jcpickering",
+   "area": "founding",
+   "level": "justice",
+   "state": "NH",
+   "title": "Judge John Pickering (N.H.) becomes the first federal judge impeached and removed",
+   "grade": "im",
+   "date": "1803–1804",
+   "year": 1804,
+   "president": "Thomas Jefferson",
+   "party": "Federalist",
+   "finding": "Pickering, a Washington appointee to the U.S. District Court for New Hampshire, was impeached by the House in 1803 on charges of drunkenness on the bench and unlawful handling of a ship-seizure case. The Senate convicted him on March 12, 1804, by 19–7 and removed him. Historians note evidence he was mentally ill, and the Jeffersonian Senate's vote fell largely on party lines.",
+   "response": "Pickering did not appear; his son filed a petition saying he was insane and could not be tried.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  },
+  {
+   "id": "jcpeck",
+   "area": "antebellum",
+   "level": "justice",
+   "state": "MO",
+   "title": "Judge James Peck impeached for jailing a lawyer who criticized him; Senate acquits",
+   "grade": "im",
+   "date": "1830–1831",
+   "year": 1831,
+   "president": "Andrew Jackson",
+   "party": "Democratic-Republican",
+   "finding": "Peck, a Monroe appointee in Missouri, jailed and suspended attorney Luke Lawless for contempt after Lawless published a criticism of his ruling. The House impeached him in 1830 for abuse of the contempt power; the Senate acquitted him in January 1831 by 21–22. Congress then passed the 1831 contempt act limiting federal judges' summary contempt power.",
+   "response": "Peck defended his contempt order as within a court's power to protect its authority.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  },
+  {
+   "id": "jchumphreys",
+   "area": "civilwar",
+   "level": "justice",
+   "state": "TN",
+   "title": "Judge West Humphreys (Tenn.) impeached and removed for joining the Confederacy",
+   "grade": "im",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Humphreys, a Pierce appointee to the federal district court in Tennessee, accepted a Confederate judgeship without resigning his U.S. post and urged secession. The House impeached him in May 1862; the Senate convicted him on June 26, 1862, removed him and barred him from future federal office.",
+   "response": "None found; Humphreys did not answer or appear.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  },
+  {
+   "id": "jcswayne",
+   "area": "gilded",
+   "level": "justice",
+   "state": "FL",
+   "title": "Judge Charles Swayne (Fla.) impeached for padded expenses and misuse of a railroad car; acquitted",
+   "grade": "im",
+   "date": "1904–1905",
+   "year": 1905,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Swayne, a Benjamin Harrison appointee in northern Florida, was impeached by the House in December 1904 on charges of filing false expense claims, using a bankrupt railroad's private car, living outside his district and abusing contempt power. The Senate acquitted him on all articles on February 27, 1905.",
+   "response": "Swayne's counsel conceded some expense claims were inaccurate but argued the acts were not impeachable 'high crimes and misdemeanors.'",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  },
+  {
+   "id": "jcenglish",
+   "area": "gilded",
+   "level": "justice",
+   "state": "IL",
+   "title": "Judge George English (Ill.) impeached for favoritism and bankruptcy patronage; resigns before trial",
+   "grade": "im",
+   "date": "1926",
+   "year": 1926,
+   "president": "Calvin Coolidge",
+   "party": "Democratic",
+   "finding": "English, a Wilson appointee in southern Illinois, was impeached by the House in April 1926 by 306–62 on charges including partiality, threatening officials and steering bankruptcy funds to a bank tied to his son. He resigned in November 1926 before trial, and the Senate dismissed the case at the House managers' request.",
+   "response": "English denied wrongdoing in his answer to the articles.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

@@ -2592,3 +2592,34 @@ L2590,lrespinoza,lrcarson,documented_sequence,Carson applied Espinoza's rule to 
 L2591,lrmeyer,lrespinoza,timing_or_shared_actors,"Both concern limits on state control of private and religious schooling, a line running from Meyer and Pierce."
 L2592,lrbruen,lrcarson,timing_or_shared_actors,"Decided two days apart in June 2022, both struck laws from Democratic-led states under newly expanded constitutional tests."
 L2593,lrflag,s1vtrandall,timing_or_shared_actors,Both struck state laws restricting political expression under the First Amendment.
+L2594,pbkingstate,pblariots92,documented_sequence,"Rioting in Los Angeles began within hours of the April 29, 1992 state acquittals."
+L2595,pbkingstate,pbkingfed,documented_sequence,"After the state acquittals, federal prosecutors indicted the same four officers for civil rights violations."
+L2596,pblariots92,hinsurrection,documented_sequence,President Bush invoked the Insurrection Act to send federal troops and federalized Guard units into Los Angeles.
+L2597,pblariots92,guard,timing_or_shared_actors,Both involve federal deployment of troops or Guard units for domestic unrest; the 2026 deployments were ruled unlawful.
+L2598,pbtngarner,pbgraham,documented_sequence,Graham v. Connor built on Garner's holding that police force is a Fourth Amendment seizure judged for reasonableness.
+L2599,pbtngarner,pbslager,timing_or_shared_actors,"Slager shot a fleeing, unarmed man in the back, the situation Garner's deadly-force limit addresses."
+L2600,agrubyridge,pbtngarner,documented_sequence,The Justice Department's Ruby Ridge review measured the FBI's 'shoot on sight' rules against the Fourth Amendment deadly-force limits set in Garner.
+L2601,pbpierson,wharlow,documented_sequence,Harlow v. Fitzgerald replaced Pierson's subjective good-faith test with the objective 'clearly established law' test used in police cases today.
+L2602,pbgraham,pbkingfed,timing_or_shared_actors,"The Koon and Powell prosecution, two years after Graham, turned on whether the force was objectively unreasonable."
+L2603,pbgraham,pbchauvin,timing_or_shared_actors,"Use-of-force experts at Chauvin's trial testified about whether his restraint was objectively reasonable, the Graham standard."
+L2604,pbfreddiegray,pbbaltimoredoj,documented_sequence,Freddie Gray's death prompted the Justice Department's pattern-or-practice investigation of Baltimore police.
+L2605,pbhankison,pblouisvilledoj,documented_sequence,The Breonna Taylor raid prompted the 2021 DOJ investigation of Louisville Metro Police.
+L2606,pblouisvilledoj,pbdoj2025drop,documented_sequence,DOJ moved in May 2025 to dismiss the Louisville consent-decree case and retract the 2023 findings.
+L2607,pbchauvin,pbminneapolisdoj,documented_sequence,DOJ opened its Minneapolis pattern-or-practice investigation the day after Chauvin's state conviction.
+L2608,pbminneapolisdoj,pbdoj2025drop,documented_sequence,DOJ moved in May 2025 to dismiss the Minneapolis consent-decree case before a judge approved it.
+L2609,pbphoenixdoj,pbdoj2025drop,documented_sequence,The May 2025 announcement closed the Phoenix case and retracted the 2024 findings.
+L2610,pbnichols,pbdoj2025drop,documented_sequence,DOJ opened a Memphis police investigation in 2023 after Tyre Nichols's death and closed it in the May 2025 announcement.
+L2611,pbgreene,pbdoj2025drop,documented_sequence,"DOJ's 2022 Louisiana State Police probe, opened amid the Greene case, was closed and its findings retracted in May 2025."
+L2612,pbferguson,pbbaltimoredoj,timing_or_shared_actors,Both are Obama-era pattern-or-practice findings under the 1994 law that ended in court-enforced consent decrees.
+L2613,pbdoj2025drop,minneapolis,timing_or_shared_actors,Shared city and federal actors: DOJ dropped Minneapolis police oversight in 2025 before federal agents killed two people there in 2026.
+L2614,pbvandyke,pbburge,timing_or_shared_actors,Same department: Chicago police misconduct from Burge's torture to the 2014 shooting and DOJ's 2017 pattern finding.
+L2615,gfwickersham,pbburge,timing_or_shared_actors,"The 1931 Wickersham report documented police 'third degree' torture to obtain confessions, the practice Burge's detectives used decades later."
+L2616,aghampton,pbburge,timing_or_shared_actors,Both are Chicago police misconduct cases of the late 1960s–1980s involving cover-ups later exposed in civil litigation.
+L2617,fekentstate,pbattica,timing_or_shared_actors,"Within 17 months, state forces fired on crowds at Kent State and Attica, both followed by official commissions."
+L2618,fetulsa,pbmove,timing_or_shared_actors,"Both involve city officials whose use of force destroyed Black homes, followed decades later by official acknowledgment."
+L2619,agwaco,pbmove,timing_or_shared_actors,"Both were government assaults on armed groups' homes that ended in fire and children's deaths, followed by official reviews."
+L2620,pbgarner,pbchauvin,timing_or_shared_actors,"Both were neck-restraint deaths in which the man said 'I can't breathe,' fueling national protests and chokehold bans."
+L2621,pblouima,pbdiallo,timing_or_shared_actors,"Consecutive NYPD brutality cases (1997, 1999) that drove protests and scrutiny of the Street Crime Unit and precinct culture."
+L2622,pbdiallo,pbseanbell,timing_or_shared_actors,"In both, plainclothes NYPD officers fired dozens of shots at unarmed men and were acquitted at trial."
+L2623,pbcastile,pbchauvin,timing_or_shared_actors,Twin Cities police killings four years apart; Castile's acquittal shaped public skepticism before the Chauvin trial.
+L2624,pbdanziger,gckatrinanobid,timing_or_shared_actors,Both are documented post-Katrina government failures in 2005–2006.
