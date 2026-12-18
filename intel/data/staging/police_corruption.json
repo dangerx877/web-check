@@ -1,0 +1,225 @@
+{
+ "items": [
+  {
+   "id": "pklexow",
+   "area": "gilded",
+   "level": "police",
+   "state": "NY",
+   "title": "New York Senate's Lexow Committee exposes NYPD extortion and election fraud tied to Tammany Hall",
+   "grade": "g2",
+   "date": "1894–1895",
+   "year": 1894,
+   "president": "Grover Cleveland",
+   "party": "None",
+   "finding": "A Republican-led New York State Senate committee chaired by Sen. Clarence Lexow documented NYPD officers extorting payoffs from gambling and brothel operators, buying promotions, and intimidating voters on behalf of Tammany Hall. In the aftermath about 40 officers, including an inspector and 14 captains, were indicted for bribery, extortion and neglect of duty. Historians note few convictions stuck and the department's long-term change was limited.",
+   "response": "Tammany leaders called the inquiry a partisan Republican attack; Tammany's mayor lost the 1894 election to reform candidate William L. Strong.",
+   "sources": [
+    {
+     "name": "Wikipedia: Lexow Committee",
+     "url": "https://en.wikipedia.org/wiki/Lexow_Committee"
+    },
+    {
+     "name": "Time: NYPD scandal history",
+     "url": "https://time.com/4384963/nypd-scandal-history"
+    },
+    {
+     "name": "Gotham Center",
+     "url": "https://www.gothamcenter.org/blog/a-lexow-effect-daniel-czitroms-new-york-exposed"
+    }
+   ]
+  },
+  {
+   "id": "pkknapp",
+   "area": "watergate",
+   "level": "police",
+   "state": "NY",
+   "title": "Knapp Commission finds widespread NYPD corruption after Frank Serpico's testimony",
+   "grade": "g2",
+   "date": "1970–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Mayor John V. Lindsay created the Commission to Investigate Alleged Police Corruption in May 1970 after Patrolman Frank Serpico and Sgt. David Durk reported organized payoffs that superiors ignored. Its December 1972 final report found corruption widespread, distinguishing 'grass eaters' who passively took payoffs from 'meat eaters' who actively sought them. It recommended holding commanders accountable for subordinates and a special state prosecutor for criminal-justice corruption.",
+   "response": "Commissioner Patrick Murphy, appointed in 1970, adopted commander-accountability reforms; the police unions disputed the scale of the findings.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters: Knapp Commission",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/knapp-commission"
+    },
+    {
+     "name": "Wikipedia: Knapp Commission",
+     "url": "https://en.wikipedia.org/wiki/Knapp_Commission"
+    },
+    {
+     "name": "John Jay College: NYPD oversight",
+     "url": "https://lib.jjay.cuny.edu/nypd/oversight"
+    }
+   ]
+  },
+  {
+   "id": "pkmollen",
+   "area": "modern",
+   "level": "police",
+   "state": "NY",
+   "title": "Mollen Commission finds NYPD officer crews stole drugs and cash in five precincts; Michael Dowd convicted",
+   "grade": "g1",
+   "date": "1992–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "After Suffolk County police arrested NYPD officer Michael Dowd in 1992 for running a drug ring, Mayor David Dinkins created the Mollen Commission to learn why superiors ignored 16 complaints against him. Its July 7, 1994 report found that since the mid-1980s groups of officers in five precincts, including Harlem's 30th ('Dirty Thirty'), robbed dealers, beat suspects and resold narcotics, while internal affairs avoided finding corruption. Dowd pleaded guilty and was sentenced to 14 years; dozens of 30th Precinct officers were charged.",
+   "response": "The city created the permanent Commission to Combat Police Corruption in 1995; the NYPD reorganized its Internal Affairs Bureau.",
+   "sources": [
+    {
+     "name": "Wikipedia: Mollen Commission",
+     "url": "https://en.wikipedia.org/wiki/Mollen_Commission"
+    },
+    {
+     "name": "NYC Commission to Combat Police Corruption",
+     "url": "https://www.nyc.gov/site/ccpc/about/about.page"
+    },
+    {
+     "name": "NYC Municipal Archives: Mollen records",
+     "url": "https://a860-collectionguides.nyc.gov/repositories/2/accessions/5846"
+    }
+   ]
+  },
+  {
+   "id": "pkrampart",
+   "area": "modern",
+   "level": "police",
+   "state": "CA",
+   "title": "LAPD Rampart CRASH scandal: framed suspects, 100+ convictions overturned, about $125 million in settlements",
+   "grade": "g1",
+   "date": "1998–2009",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Officer Rafael Pérez, caught stealing about a million dollars' worth of cocaine from an LAPD evidence room, pleaded guilty in 1999 and told investigators that anti-gang CRASH officers in the Rampart Division planted evidence, lied in court and shot unarmed people. About 106 convictions were overturned and more than 140 lawsuits cost the city an estimated $125 million. A jury convicted three officers in 2000, but the judge overturned those verdicts; the DOJ imposed a consent decree on the LAPD from 2001 to 2013.",
+   "response": "The LAPD's Board of Inquiry blamed lax supervision; Chief Bernard Parks disbanded CRASH. Defenders of the officers questioned Pérez's credibility.",
+   "sources": [
+    {
+     "name": "PBS Frontline: Rampart outcome",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/lapd/later/outcome.html"
+    },
+    {
+     "name": "Wikipedia: Rampart scandal",
+     "url": "https://en.wikipedia.org/wiki/Rampart_scandal"
+    },
+    {
+     "name": "National Registry of Exonerations: Rampart",
+     "url": "https://exonerationregistry.org/files/2024-03/Rampart_Exonerations_3.27.2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pksummerdale",
+   "area": "newdeal",
+   "level": "police",
+   "state": "IL",
+   "title": "Summerdale scandal: Chicago officers ran a burglary ring with 'Babbling Burglar'; Daley fires commissioner",
+   "grade": "g1",
+   "date": "1959–1960",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Burglar Richard Morrison told prosecutors in January 1960 that officers of the North Side Summerdale district helped him burglarize stores and hauled away stolen goods in squad cars. Eight officers were charged and several convicted; Mayor Richard J. Daley removed Commissioner Timothy O'Connor and named criminologist O.W. Wilson superintendent, who professionalized the department.",
+   "response": "Daley called it a disgrace and promised reform; Wilson centralized command and created an internal investigations division.",
+   "sources": [
+    {
+     "name": "Time (1960): Chicago — Cops Under Fire",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,910325,00.html"
+    },
+    {
+     "name": "University of Chicago: Policing history",
+     "url": "https://southside.uchicago.edu/History/Policing.html"
+    },
+    {
+     "name": "Richard Lindberg: Summerdale",
+     "url": "https://richardlindberg.net/articles/summerdale.html"
+    }
+   ]
+  },
+  {
+   "id": "pkwatts",
+   "area": "recent",
+   "level": "police",
+   "state": "IL",
+   "title": "Chicago Sgt. Ronald Watts' team extorted dealers and planted drugs; about 200 people exonerated",
+   "grade": "g1",
+   "date": "2003–2024",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Watts and officer Kallatt Mohammed pleaded guilty in 2013 to stealing money from an FBI informant they believed was a drug courier at the Ida B. Wells housing project; Watts got 22 months. Residents said his team had for years framed people who refused to pay protection. Starting with 15 men in 2017, Cook County's Conviction Integrity Unit vacated convictions in batches, reaching nearly 200 people, the largest series of exonerations in Chicago history.",
+   "response": "The Cook County State's Attorney said it could no longer stand behind the cases; the city has faced dozens of wrongful-conviction suits, and the CPD said accused officers were placed on desk duty.",
+   "sources": [
+    {
+     "name": "Innocence Project: second mass exoneration",
+     "url": "https://www.innocenceproject.org/second-mass-exoneration-in-chicago/"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/news/states-attorney-vacates-convictions-for-cases-tied-to-corrupt-cop-ronald-watts/"
+    },
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/chicago/news/ronald-watts-mass-exonerations-drug-charges-framed-corrupt-police-sergeant/"
+    }
+   ]
+  },
+  {
+   "id": "pkmiedz",
+   "area": "recent",
+   "level": "police",
+   "state": "IL",
+   "title": "Chicago gang-crimes officer Joseph Miedzianowski gets life for running a drug ring",
+   "grade": "g1",
+   "date": "1998–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Federal prosecutors charged the veteran gang-crimes specialist in 2001 with running a crack and cocaine operation with gang members, supplying them ammunition and revealing the identities of undercover officers and informants. Convicted of racketeering and drug conspiracy, he was sentenced to life in 2003; a judge denied his First Step Act bid for a reduced sentence in 2021.",
+   "response": "The CPD broke up its anti-gang unit after the case; Miedzianowski maintained he was not the ringleader.",
+   "sources": [
+    {
+     "name": "Wikipedia: Joseph Miedzianowski",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Miedzianowski"
+    },
+    {
+     "name": "Chicago Sun-Times (2021)",
+     "url": "https://chicago.suntimes.com/crime/2021/7/7/22567247/judge-denies-sentencing-break-corrupt-ex-chicago-cop-joseph-miedzianowski"
+    }
+   ]
+  },
+  {
+   "id": "pkgttf",
+   "area": "trump1",
+   "level": "police",
+   "state": "MD",
+   "title": "Baltimore Gun Trace Task Force: eight officers convicted of robbery, drug dealing and overtime fraud",
+   "grade": "g1",
+   "date": "2015–2022",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Federal prosecutors charged members of the elite plainclothes unit in 2017 with robbing citizens, reselling seized drugs, planting evidence and claiming fraudulent overtime. Six pleaded guilty and two were convicted at trial in February 2018; Sgt. Wayne Jenkins was sentenced to 25 years. More than 800 cases were dropped or tainted, and a 515-page independent review led by Michael Bromwich (2022) found the department lacked the ability to detect misconduct for years.",
+   "response": "Baltimore officials apologized and the department, already under a 2017 DOJ consent decree, said it had overhauled plainclothes units and internal affairs.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Md.: Jenkins sentenced",
+     "url": "https://justice.gov/usao-md/pr/former-gttf-baltimore-city-sergeant-sentenced-25-years-prison-racketeering-robberies"
+    },
+    {
+     "name": "CBS Baltimore: Bromwich report",
+     "url": "https://www.cbsnews.com/baltimore/news/new-report-sheds-light-on-bpds-disgraced-gun-trace-task-force/"
+    },
+    {
+     "name": "CBS Baltimore: what happened to the officers",
+     "url": "https://www.cbsnews.com/amp/baltimore/news/inside-the-gttf-what-happened-to-the-officers-in-baltimores-biggest-police-corruption-scandal"
+    }
+   ]
+  }
+ ],
+ "links": []
+}

@@ -31,21 +31,45 @@
   {
    "id": "bvseniorrescind",
    "area": "biden",
-   "title": "Judges Cogburn, Marbley and King (Democratic appointees) reverse announced senior-status plans after Trump's 2024 win",
+   "title": "District Judges Cogburn and Marbley (Democratic appointees) reverse announced senior-status plans after Trump's 2024 win",
    "date": "2022–2024",
    "year": 2024,
    "president": "Joe Biden",
    "party": "Democratic",
-   "finding": "Three more Democratic-appointed judges withdrew announced moves to senior status in November–December 2024. Judge Max Cogburn Jr. (W.D.N.C., Obama appointee) had announced in February 2022 that he would take senior status and reversed it in November 2024. Judge Algenon Marbley (S.D. Ohio, Clinton appointee) said in October 2023 he would take senior status once a successor was confirmed; the White House never nominated one, reportedly because Ohio's senators disagreed, and he rescinded. Fourth Circuit Judge Robert King (Clinton appointee) also rescinded after President Biden did not name his preferred successor.",
-   "response": "The Article III Project filed a letter with the Fourth Circuit alleging Cogburn's reversal violated Canons 2 and 5; Sen. Mitch McConnell warned that circuit judges who reversed course would face ethics complaints. Marbley's and King's notices were conditioned on a successor, and no successor was confirmed in either case. No disciplinary finding was reported in the sources reviewed.",
+   "finding": "Judge Max Cogburn Jr. (W.D.N.C., Obama appointee) announced in February 2022 that he would take senior status and reversed that decision in November 2024, after the presidential election. Judge Algenon Marbley (S.D. Ohio, Clinton appointee) said in October 2023 he would take senior status once a successor was confirmed; the White House never nominated one, reportedly because Ohio's two senators disagreed over the pick, and Marbley rescinded in late 2024. Neither seat then opened for President-elect Trump to fill.",
+   "response": "Senate Republican leader Mitch McConnell said on the Senate floor (Dec. 2, 2024) the judges were playing 'political games' and that only two judges had ever 'unretired' after a presidential election, one Democratic appointee in 2004 and one Republican appointee in 2009. The Article III Project filed a letter alleging Cogburn's reversal violated Canons 2 and 5 of the judges' code. Marbley's notice was conditioned on a successor, and none was nominated. No disciplinary finding was reported in the sources reviewed.",
    "sources": [
     {
      "name": "Washington Times (Cogburn)",
      "url": "https://m.washingtontimes.com/news/2024/nov/13/federal-judge-revokes-retirement-decision-trump-el/"
     },
     {
-     "name": "Reason / Volokh Conspiracy",
-     "url": "https://reason.com/?p=8304475"
+     "name": "Congressional Record, Dec. 2, 2024",
+     "url": "https://www.govinfo.gov/content/pkg/CREC-2024-12-02/html/CREC-2024-12-02-pt1-PgS6745.htm"
+    },
+    {
+     "name": "Fox News (Marbley)",
+     "url": "https://foxnews.com/politics/federal-judge-ohio-rescinds-retirement-after-trump-victory-biden-yet-nominate-successor.amp"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  },
+  {
+   "id": "bvking",
+   "area": "biden",
+   "title": "Fourth Circuit Judge Robert King (Clinton appointee) withdraws announced senior status when Biden does not pick his preferred successor",
+   "date": "2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Judge Robert King of the Fourth Circuit, appointed by President Clinton, announced plans to take senior status after Joe Biden's election, which would have opened a seat for a Democratic president to fill. In 2021 he rescinded the plan after President Biden opted not to nominate King's preferred successor. The episode was cited again in December 2024 when other Democratic-appointed judges reversed senior-status plans.",
+   "response": "No public statement from King was found beyond the successor dispute. Senior status is voluntary, and no rule requires a judge to follow through on an announced plan.",
+   "sources": [
+    {
+     "name": "Anchorage Daily News (AP)",
+     "url": "https://www.adn.com/nation-world/2024/12/24/trumps-election-sparks-fight-over-judicial-retirements-new-judgeships/"
     },
     {
      "name": "AOL (third judge backtracks)",
@@ -93,7 +117,7 @@
    "president": "Joe Biden",
    "party": "Democratic",
    "finding": "Each annual federal financial disclosure report carries the filer's certification that it is accurate, true and complete. When nominated to the Supreme Court in 2022, Jackson amended her 2020 report, stating that some previously filed reports 'inadvertently omitted' self-employed consulting income her husband received from medical-malpractice case reviews; she also corrected an omitted $1,765 university teaching salary from 2014. Fix the Court reported in 2024 that she amended ten disclosure reports in all. A December 2023 ethics complaint was referred to the Judicial Conference's financial-disclosure committee; no outcome was found.",
-   "response": "Jackson called the omissions inadvertent and corrected them herself. Supporters note her 2021 and 2022 nomination questionnaires listed her husband's consulting clients, and argue the income fit the 'self-employment' reporting category; critics said she never listed which years were affected. Like other disclosure lapses on the register, this is a reporting failure, not a criminal finding.",
+   "response": "Jackson called the omissions inadvertent and corrected them herself. Supporters note her nomination disclosure listed her husband's malpractice-consulting clients dating back to 2011, and argue the income fit the 'self-employment' reporting category; critics said she never listed which years were affected. Like other disclosure lapses on the register, this is a reporting failure, not a criminal finding.",
    "sources": [
     {
      "name": "SCOTUSblog",
@@ -139,9 +163,63 @@
    "level": "courts",
    "grade": "bp",
    "collection": "promises"
+  },
+  {
+   "id": "bvginsbreyer",
+   "area": "biden",
+   "title": "Justices Ginsburg and Breyer amend certified disclosures to add an omitted gift, a fund sale and spouse's assets",
+   "date": "2012–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Federal disclosure reports are certified as accurate and complete. Justice Ruth Bader Ginsburg amended her 2017 report to add a $4,500 opera-costume gift and her 2012 report to add an omitted 2011 mutual-fund sale. Justice Stephen Breyer amended to add two of his spouse's holdings (Zelfi Sports Holding and TopGolf International) that he wrote were inadvertently omitted from earlier reports. Fix the Court compiled these alongside omissions by Republican-appointed justices, including Justice Thomas; the Court's spokeswoman said Justices Sotomayor and Thomas would amend reports to add omitted reimbursements.",
+   "response": "The justices described the omissions as inadvertent and corrected them by amendment; the amounts were small compared with omissions reported for Justice Thomas. No enforcement action was taken. A reporting lapse, not a criminal finding.",
+   "sources": [
+    {
+     "name": "Fix the Court (omissions list)",
+     "url": "https://fixthecourt.com/2023/04/justices-financial-disclosure-omissions-this-will-be-updated-as-additional-info-becomes-available/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/justices-agree-to-amend-disclosures-after-fix-the-court-asks-questions"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
   }
  ],
  "links": [
+  {
+   "from": "bvking",
+   "to": "bvwynn",
+   "type": "t",
+   "why": "Same court (Fourth Circuit) and same practice of withdrawing an announced senior-status plan over who would succeed; shared setting only."
+  },
+  {
+   "from": "bvginsbreyer",
+   "to": "bvjacksondisc",
+   "type": "t",
+   "why": "Same type of corrected disclosure omission by Democratic-appointed justices; parallel lapses."
+  },
+  {
+   "from": "bvginsbreyer",
+   "to": "scthomascrow",
+   "type": "t",
+   "why": "Fix the Court listed these smaller omissions alongside Thomas's undisclosed Crow travel; parallel lapses across appointing parties, very different scale."
+  },
+  {
+   "from": "bvjudgeshop",
+   "to": "pdapa",
+   "type": "t",
+   "why": "Statewide or nationwide relief from single-judge Texas venues against federal policies, as in the DAPA case, is the practice the 2024 policy targeted; context only."
+  },
+  {
+   "from": "bvjudgeshop",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "Both are court-system self-governance measures of 2023–2024 that left compliance to the judges themselves."
+  },
   {
    "from": "bvwynn",
    "to": "bvseniorrescind",
