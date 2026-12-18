@@ -2666,3 +2666,14 @@ L2664,pjlaoverdetention,pjorleans,timing_or_shared_actors,"Louisiana's state cor
 L2665,pjplata,pfirststep,timing_or_shared_actors,Both reflect the 2010s shift toward reducing incarceration: California's court-ordered reductions and the federal First Step Act.
 L2666,pjtnexecution,pjtabert,timing_or_shared_actors,Both are cases where a state's own review exposed hidden abuse in its punishment system and the governor ordered changes.
 L2667,zeo14006,deaths,timing_or_shared_actors,"Biden's order spared ICE detention, where private contractors continued to operate; record ICE custody deaths in 2026 occurred in that system."
+L2668,sw6jimmieleejackson,sw6bloodysunday,documented_sequence,Jackson's killing in Marion prompted organizers to plan the Selma-to-Montgomery march that troopers attacked on March 7.
+L2669,sw6bloodysunday,kvra65,documented_sequence,"Bloody Sunday and the court-ordered Selma march preceded and are widely credited with building support for the Voting Rights Act, which Johnson proposed to Congress eight days after the attack."
+L2670,sw6jimmieleejackson,kvra65,timing_or_shared_actors,Jackson was killed during the Alabama voting-rights campaign that culminated in the 1965 Act.
+L2671,sw6bloodysunday,fshelby,timing_or_shared_actors,"Shelby County, Alabama, later won the ruling that ended the preclearance formula the Selma campaign helped produce."
+L2672,sw6bloodysunday,zmilligan,timing_or_shared_actors,"Both concern Alabama officials and Black voting rights, six decades apart."
+L2673,sw6bloodysunday,sw6watts,timing_or_shared_actors,"Watts erupted five months after Bloody Sunday and days after Johnson signed the Voting Rights Act (Aug. 6, 1965)."
+L2674,sw6watts,sw6kernerreport,timing_or_shared_actors,Both official inquiries examined urban unrest and recorded Black residents' grievances about police conduct; Kerner's report reached broader conclusions.
+L2675,sw6watts,pblariots92,timing_or_shared_actors,"South Los Angeles saw major unrest again in 1992 after the Rodney King verdicts, again tied to complaints about LAPD conduct."
+L2676,sw6kernerreport,pblariots92,timing_or_shared_actors,The 1992 unrest was widely compared to the conditions and police grievances the Kerner report described.
+L2677,sw6kernerreport,ckerner,timing_or_shared_actors,"Shared actor: Otto Kerner, who chaired the commission, was later convicted over racetrack stock."
+L2678,sw6watts,pbkingfed,timing_or_shared_actors,Both involve Los Angeles police-community relations; recommendations for civilian oversight of the LAPD recur from McCone to the King era.

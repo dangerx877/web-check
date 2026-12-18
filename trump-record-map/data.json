@@ -54022,6 +54022,121 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
+  },
+  {
+   "id": "sw6bloodysunday",
+   "area": "watergate",
+   "level": "police",
+   "state": "AL",
+   "title": "Bloody Sunday: Alabama troopers and Sheriff Jim Clark's posse beat Selma voting-rights marchers; federal judge enjoins Wallace",
+   "grade": "g2",
+   "date": "March 7–19, 1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "On March 7, 1965, about 600 voting-rights marchers led by John Lewis and Hosea Williams crossed the Edmund Pettus Bridge in Selma and were driven back with batons, tear gas and mounted possemen by Alabama state troopers under Maj. John Cloud and Dallas County Sheriff Jim Clark's deputies and posse, acting on Gov. George Wallace's (D) order to stop the march. Lewis suffered a fractured skull and Amelia Boynton was beaten unconscious; accounts put the injured at more than 100. In Williams v. Wallace (M.D. Ala.), U.S. District Judge Frank M. Johnson Jr. ruled in March 1965 that the marchers had a right to petition by marching and enjoined Wallace and state officials from interfering; the march to Montgomery went ahead March 21–25 under federal protection.",
+   "response": "Wallace said the march was a threat to public safety and highway traffic and banned it; President Johnson federalized the Alabama National Guard to protect the march and, on March 15, 1965, asked Congress for voting-rights legislation.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/semo/learn/historyculture/bloody-sunday.htm"
+    },
+    {
+     "name": "Encyclopedia of Alabama",
+     "url": "https://encyclopediaofalabama.org/article/bloody-sunday/"
+    },
+    {
+     "name": "NAACP LDF: Williams v. Wallace",
+     "url": "https://www.naacpldf.org/ldf-at-selma/williams-v-wallace"
+    }
+   ],
+   "theme": "civilrights",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "sw6jimmieleejackson",
+   "area": "watergate",
+   "level": "police",
+   "state": "AL",
+   "title": "Alabama trooper James Bonard Fowler kills Jimmie Lee Jackson (1965); pleads guilty to manslaughter in 2010",
+   "grade": "g1",
+   "date": "Feb. 18, 1965 – Nov. 15, 2010",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "During a night voting-rights march in Marion, Alabama, on Feb. 18, 1965, state troopers attacked demonstrators, and Trooper James Bonard Fowler shot Jimmie Lee Jackson, a 26-year-old church deacon, who died Feb. 26. The killing prompted organizers to plan the Selma-to-Montgomery march. No charge was brought for four decades; a state grand jury indicted Fowler for murder in 2007, and on Nov. 15, 2010, he pleaded guilty to second-degree manslaughter and was sentenced to six months in jail.",
+   "response": "Fowler apologized to Jackson's family as the plea required but maintained he fired in self-defense; his lawyers said he pleaded because of poor health and doubts about a fair trial. The Justice Department's Civil Rights Division later closed its review citing the state plea.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2010/11/15/131331663/ex-trooper-pleads-guilty-in-civil-rights-era-shooting-death"
+    },
+    {
+     "name": "U.S. Justice Department, notice to close file",
+     "url": "https://www.justice.gov/crt/case-document/jimmie-lee-jackson-notice-close-file"
+    }
+   ],
+   "theme": "civilrights",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "sw6watts",
+   "area": "watergate",
+   "level": "police",
+   "state": "CA",
+   "title": "Watts uprising after a CHP traffic stop leaves 34 dead; McCone Commission cites police-community tensions",
+   "grade": "dt",
+   "date": "Aug. 11–16, 1965; report Dec. 1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Unrest in the Watts area of Los Angeles began on Aug. 11, 1965, after a California Highway Patrol officer stopped and arrested Marquette Frye for drunk driving and a crowd gathered. Over six days, 34 people died, 1,032 were injured, 3,438 were arrested and property damage exceeded $40 million; the National Guard was deployed. Gov. Pat Brown's (D) commission, chaired by John McCone, reported in December 1965 ('Violence in the City—An End or a Beginning?') that it could not verify rumors of brutality in the Frye arrest, but it recorded residents' persistent complaints of police mistreatment and recommended a stronger civilian Police Commission, an LAPD inspector general, better police-community relations, jobs and schooling.",
+   "response": "LAPD Chief William Parker rejected claims of police brutality. Critics such as historian Robert Fogelson argued the commission understated community participation and that the unrest was a protest against police abuse.",
+   "sources": [
+    {
+     "name": "Online Archive of California (McCone Commission records)",
+     "url": "https://oac.cdlib.org/findaid/ark:/13030/c8t43x7s"
+    },
+    {
+     "name": "TIME: The Why's of Watts",
+     "url": "https://time.com/archive/6628606/nation-the-whys-of-watts"
+    }
+   ],
+   "theme": "civilrights",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "sw6kernerreport",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Kerner Commission names police practices among the top grievances behind 1967 urban unrest",
+   "grade": "dt",
+   "date": "July 1967 – Feb. 29, 1968",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "President Johnson created the National Advisory Commission on Civil Disorders, chaired by Illinois Gov. Otto Kerner (D), after the 1967 Newark and Detroit riots. Its report concluded that 'our nation is moving toward two societies, one black, one white—separate and unequal,' blamed white racism and institutions, and listed police practices first among the deepest grievances it found in the cities studied, recommending an end to abrasive policing and the creation of complaint mechanisms.",
+   "response": "Johnson declined to publicly embrace the report or meet formally with the commission, reportedly angered that it did not credit his programs and that its spending recommendations were unaffordable during the Vietnam War.",
+   "sources": [
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/articles/race-riots-kerner-commission-findings-suppressed-lbj"
+    },
+    {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/1968-kerner-commission-got-it-right-nobody-listened-180968318/"
+    }
+   ],
+   "theme": "civilrights",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
   }
  ],
  "links": [
@@ -72693,6 +72808,83 @@
    "to": "deaths",
    "type": "timing_or_shared_actors",
    "why": "Biden's order spared ICE detention, where private contractors continued to operate; record ICE custody deaths in 2026 occurred in that system."
+  },
+  {
+   "id": "L2668",
+   "from": "sw6jimmieleejackson",
+   "to": "sw6bloodysunday",
+   "type": "documented_sequence",
+   "why": "Jackson's killing in Marion prompted organizers to plan the Selma-to-Montgomery march that troopers attacked on March 7."
+  },
+  {
+   "id": "L2669",
+   "from": "sw6bloodysunday",
+   "to": "kvra65",
+   "type": "documented_sequence",
+   "why": "Bloody Sunday and the court-ordered Selma march preceded and are widely credited with building support for the Voting Rights Act, which Johnson proposed to Congress eight days after the attack."
+  },
+  {
+   "id": "L2670",
+   "from": "sw6jimmieleejackson",
+   "to": "kvra65",
+   "type": "timing_or_shared_actors",
+   "why": "Jackson was killed during the Alabama voting-rights campaign that culminated in the 1965 Act."
+  },
+  {
+   "id": "L2671",
+   "from": "sw6bloodysunday",
+   "to": "fshelby",
+   "type": "timing_or_shared_actors",
+   "why": "Shelby County, Alabama, later won the ruling that ended the preclearance formula the Selma campaign helped produce."
+  },
+  {
+   "id": "L2672",
+   "from": "sw6bloodysunday",
+   "to": "zmilligan",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Alabama officials and Black voting rights, six decades apart."
+  },
+  {
+   "id": "L2673",
+   "from": "sw6bloodysunday",
+   "to": "sw6watts",
+   "type": "timing_or_shared_actors",
+   "why": "Watts erupted five months after Bloody Sunday and days after Johnson signed the Voting Rights Act (Aug. 6, 1965)."
+  },
+  {
+   "id": "L2674",
+   "from": "sw6watts",
+   "to": "sw6kernerreport",
+   "type": "timing_or_shared_actors",
+   "why": "Both official inquiries examined urban unrest and recorded Black residents' grievances about police conduct; Kerner's report reached broader conclusions."
+  },
+  {
+   "id": "L2675",
+   "from": "sw6watts",
+   "to": "pblariots92",
+   "type": "timing_or_shared_actors",
+   "why": "South Los Angeles saw major unrest again in 1992 after the Rodney King verdicts, again tied to complaints about LAPD conduct."
+  },
+  {
+   "id": "L2676",
+   "from": "sw6kernerreport",
+   "to": "pblariots92",
+   "type": "timing_or_shared_actors",
+   "why": "The 1992 unrest was widely compared to the conditions and police grievances the Kerner report described."
+  },
+  {
+   "id": "L2677",
+   "from": "sw6kernerreport",
+   "to": "ckerner",
+   "type": "timing_or_shared_actors",
+   "why": "Shared actor: Otto Kerner, who chaired the commission, was later convicted over racetrack stock."
+  },
+  {
+   "id": "L2678",
+   "from": "sw6watts",
+   "to": "pbkingfed",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve Los Angeles police-community relations; recommendations for civilian oversight of the LAPD recur from McCone to the King era."
   }
  ],
  "threads": [

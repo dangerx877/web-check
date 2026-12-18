@@ -26,7 +26,8 @@
      "name": "NAACP LDF: Williams v. Wallace",
      "url": "https://www.naacpldf.org/ldf-at-selma/williams-v-wallace"
     }
-   ]
+   ],
+   "theme": "civilrights"
   },
   {
    "id": "sw6jimmieleejackson",
@@ -50,7 +51,8 @@
      "name": "U.S. Justice Department, notice to close file",
      "url": "https://www.justice.gov/crt/case-document/jimmie-lee-jackson-notice-close-file"
     }
-   ]
+   ],
+   "theme": "civilrights"
   },
   {
    "id": "sw6watts",
@@ -74,7 +76,8 @@
      "name": "TIME: The Why's of Watts",
      "url": "https://time.com/archive/6628606/nation-the-whys-of-watts"
     }
-   ]
+   ],
+   "theme": "civilrights"
   },
   {
    "id": "sw6kernerreport",
@@ -97,7 +100,8 @@
      "name": "Smithsonian Magazine",
      "url": "https://www.smithsonianmag.com/smithsonian-institution/1968-kerner-commission-got-it-right-nobody-listened-180968318/"
     }
-   ]
+   ],
+   "theme": "civilrights"
   }
  ],
  "links": [
