@@ -45018,6 +45018,696 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
+  },
+  {
+   "id": "agmerrimac",
+   "area": "watergate",
+   "level": "executive",
+   "title": "CIA Office of Security's Projects MERRIMAC and RESISTANCE infiltrate and monitor U.S. antiwar groups",
+   "grade": "g2",
+   "date": "1967–1973",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Starting in 1967, the CIA's Office of Security ran Project MERRIMAC, which placed informants in Washington-area peace and Black activist groups said to threaten CIA facilities, and Project RESISTANCE, which collected information on campus dissidents from college officials and local police. Both fed material to Operation CHAOS. The Rockefeller Commission's 1975 report, in its chapter on the Office of Security, found that infiltrating and monitoring domestic groups went beyond protecting CIA property and was improper under the 1947 National Security Act's bar on internal-security functions. CIA documents on both projects were later released under FOIA.",
+   "response": "The CIA said the projects were meant to protect its buildings, staff and recruiters from violent protest. It ended them in the early 1970s and accepted the Commission's recommendations.",
+   "sources": [
+    {
+     "name": "Rockefeller Commission report (CIA Reading Room)",
+     "url": "https://www.cia.gov/readingroom/docs/REPORT%20TO%20THE%20PRESIDENT%20B%5B15890372%5D.pdf"
+    },
+    {
+     "name": "CIA Reading Room: Project MERRIMAC",
+     "url": "https://cia.gov/readingroom/node/2069113"
+    },
+    {
+     "name": "Wikipedia: Project RESISTANCE",
+     "url": "https://www.wikipedia.org/wiki/Project_RESISTANCE"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "agartichoke",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA Projects BLUEBIRD and ARTICHOKE test drugs, hypnosis and harsh methods for interrogation",
+   "grade": "g4",
+   "date": "1950–1953",
+   "year": 1951,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "CIA records released under FOIA show the agency set up Project BLUEBIRD in 1950, renamed ARTICHOKE in 1951, to study 'special interrogation' methods including drugs, hypnosis and isolation, testing them on detainees and suspected agents abroad. The work led into MKUltra in 1953. The Church Committee reviewed the programs in 1975–76. Because most MKUltra-era files were destroyed in 1973, how many people were tested and with what results is not fully known; the record does not support claims that working 'mind control' was achieved.",
+   "response": "The CIA said the work was defensive, prompted by fears that Soviet and Chinese interrogators were using such methods on captured Americans.",
+   "sources": [
+    {
+     "name": "CIA Reading Room: Project BLUEBIRD/ARTICHOKE",
+     "url": "https://www.cia.gov/readingroom/docs/project%20bluebirdartichoke%5B15132379%5D.pdf"
+    },
+    {
+     "name": "National Security Archive",
+     "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "agolson",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "CIA secretly doses Army scientist Frank Olson with LSD days before his fatal fall; Ford apologizes in 1975",
+   "grade": "g4",
+   "date": "1953–1976",
+   "year": 1953,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "In November 1953, CIA officers secretly gave LSD to Frank Olson, a biological-warfare scientist at Fort Detrick, at a retreat; nine days later he fell to his death from a New York hotel window. The Rockefeller Commission disclosed the dosing in 1975, 22 years after the family had been told only that he died in a fall. President Ford apologized to the family at the White House on July 21, 1975, and Congress approved a $750,000 settlement in 1976. The family's later claim that Olson was murdered was investigated by the Manhattan district attorney in the 1990s without charges and remains unproven.",
+   "response": "Ford: the government apologized for the CIA's conduct. Ford White House memos show officials wanted to settle partly to avoid disclosing sensitive information about Olson's work.",
+   "sources": [
+    {
+     "name": "Ford Library: Olson Family Compensation Case",
+     "url": "https://www.fordlibrarymuseum.gov/library/document/0067/1563112.pdf"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/magazine/article/nov-28-1953-lsd-and-the-death-of-a-cia-scientist"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2002/08/07/1147964/cia-scientist-frank-olson"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "agproject112",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Project 112: Pentagon chemical and biological tests on troops kept secret for decades; GAO faults its search for exposed veterans",
+   "grade": "g2",
+   "date": "1962–1973 (acknowledged 2000–2003)",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "Project 112, launched under Defense Secretary McNamara in 1962, planned 134 chemical and biological warfare tests, of which about 50 were carried out on land and at sea (the sea tests were Project SHAD), exposing thousands of service members, often without their knowledge. The Pentagon denied or did not acknowledge the tests until 2000, then reported to Congress in 2003. GAO found in 2004 that DOD had identified the major tests, but in 2008 (GAO-08-366) that it stopped looking for exposed people in 2003 without a sound basis, and that outside sources had found about 600 more.",
+   "response": "DOD said it had identified the tests and notified the VA of about 6,000 names. It partly agreed with GAO's 2008 recommendations.",
+   "sources": [
+    {
+     "name": "GAO-08-366",
+     "url": "https://www.gao.gov/products/gao-08-366"
+    },
+    {
+     "name": "GAO-04-410",
+     "url": "https://gao.gov/products/GAO-04-410"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "agedgewood",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Edgewood Arsenal drug and chemical tests on soldiers; courts order the Army to give medical care",
+   "grade": "g2",
+   "date": "1955–1975 (rulings 2013–2016)",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "Republican",
+   "finding": "From 1955 to 1975 the Army tested nerve agents, LSD, BZ and hundreds of other substances on roughly 7,000 soldier volunteers at Edgewood Arsenal, Maryland, some with CIA involvement, often without telling them what they were given or later warning them of health risks. In Vietnam Veterans of America v. CIA, a federal court in California ordered the Army in 2013 to notify test subjects of new health information, and the Ninth Circuit ruled in 2015 that the Army, not the VA, must provide their medical care. The government's appeals ended in January 2016.",
+   "response": "The Army argued that VA care satisfied its obligations and that the claims were too old; the courts rejected the first argument. The Army later set up a program for former test subjects.",
+   "sources": [
+    {
+     "name": "Ninth Circuit opinion (Justia)",
+     "url": "https://us9thcircuitcourtofappealsopinions.justia.com/2015/07/01/vietnam-veterans-of-america-v-cia/"
+    },
+    {
+     "name": "Military Times",
+     "url": "https://www.militarytimes.com/pay-benefits/military-benefits/health-care/2015/07/11/vets-used-in-secret-tests-make-progress-in-court/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "agseaspray",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "Operation Sea-Spray: Navy sprays bacteria over San Francisco in secret open-air germ-warfare test",
+   "grade": "dt",
+   "date": "September 1950 (disclosed 1976–1977)",
+   "year": 1950,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "From September 20 to 27, 1950, a Navy ship released clouds of Serratia marcescens and Bacillus globigii bacteria off San Francisco to measure how a biological attack would spread; monitors at 43 sites indicated nearly all of the city's 800,000 residents inhaled the particles. At 1977 Senate health subcommittee hearings the Army disclosed it had conducted 239 open-air biological tests over populated areas between 1949 and 1969. About 11 patients at a San Francisco hospital developed rare Serratia infections soon after the test and one, Edward Nevin, died; courts later rejected his family's suit, finding causation not proven.",
+   "response": "The Army told the Senate it believed the simulants were harmless at the time and the tests were needed for civil defense. The Nevin family's wrongful-death suit was dismissed and the Supreme Court declined review.",
+   "sources": [
+    {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/history/when-us-army-secretly-tested-biological-weapons-san-francisco-180955819/"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "agmou1982",
+   "area": "modern",
+   "level": "executive",
+   "title": "1982 CIA–Justice agreement leaves drug crimes by CIA assets off the mandatory crime-reporting list for 13 years",
+   "grade": "g4",
+   "date": "1982–1995",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In 1982 Attorney General William French Smith and CIA Director William Casey signed a memorandum of understanding on reporting federal crimes that required the CIA to report crimes by its employees, but whose list of reportable crimes by non-employee agents and assets omitted narcotics offenses. The arrangement stayed in place until 1995. CIA Inspector General Frederick Hitz's 1998 report and testimony, and the Justice Department inspector general's 1997 report, confirmed the omission and found the guidance was never properly circulated inside the agency; Hitz said he found no evidence it reflected a decision to look the other way on drug trafficking.",
+   "response": "Hitz called the omission a 'rather odd history' and said narcotics 'just happens' to be left off the list. The CIA said it changed its reporting rules in 1995.",
+   "sources": [
+    {
+     "name": "Justice Department OIG (1997), ch. XI",
+     "url": "https://oig.justice.gov/special/9712/ch11p1.htm"
+    },
+    {
+     "name": "House Intelligence hearing, March 16, 1998 (FAS)",
+     "url": "https://irp.fas.org/congress/1998_hr/980316-ps.htm"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/hitz.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "agdarkalliance",
+   "area": "modern",
+   "level": "executive",
+   "title": "'Dark Alliance' and the claim the CIA caused the crack epidemic: inspectors general confirm Contra-linked dealers, not a CIA plan",
+   "grade": "g6",
+   "date": "1996–1998",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Gary Webb's 1996 San Jose Mercury News series reported that a Contra-linked drug ring sold tons of cocaine in Los Angeles and helped spread crack. Investigations by the Justice Department inspector general (1997) and CIA Inspector General Frederick Hitz (1998) confirmed that the Blandón–Meneses network had Contra ties and that the CIA worked with people it knew or suspected were involved in drug trafficking without always reporting them. Both found no evidence that the CIA or its employees conspired to bring drugs into the U.S. or deliberately caused the crack epidemic; that broader popular claim is not supported by the official record.",
+   "response": "The CIA said the reports cleared it of any conspiracy. Critics, including Webb, argued the Hitz report's own details showed the agency tolerated trafficking by its allies.",
+   "sources": [
+    {
+     "name": "Justice Department OIG report (1997)",
+     "url": "https://oig.justice.gov/special/9712/ch11p1.htm"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/special/cia.html"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "agblacksites",
+   "area": "recent",
+   "level": "courts",
+   "title": "European Court of Human Rights rules CIA ran secret torture prisons in Poland, Romania and Lithuania",
+   "grade": "g2",
+   "date": "2014–2018",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In July 2014 the European Court of Human Rights ruled that Abu Zubaydah and Abd al-Rahim al-Nashiri were held and subjected to 'torture and inhuman or degrading treatment' at a CIA black site in Poland in 2002–2003, and held Poland responsible for enabling it. In May 2018 the court found that Romania hosted a CIA prison ('Detention Site Black') from 2003 to 2005 and Lithuania one from 2005 to 2006, and ordered damages. The rulings relied in part on the U.S. Senate Intelligence Committee's 2014 report summary.",
+   "response": "Poland, Romania and Lithuania denied hosting the sites; the U.S. was not a party and did not comment on the specific locations, which remain classified in U.S. records.",
+   "sources": [
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/en/latest/news/2018/05/landmark-rulings-expose-romanian-and-lithuanian-complicity-in-cia-secret-detention-programme/"
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2018/05/31/lithuania/romania-ruling-highlights-cia-torture-complicity"
+    },
+    {
+     "name": "ECHR factsheet: secret detention",
+     "url": "https://prd-echr.coe.int/documents/d/echr/FS_Secret_detention_ENG"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agelmasri",
+   "area": "recent",
+   "level": "courts",
+   "title": "El-Masri: European court finds CIA rendition team tortured a German citizen seized by mistaken identity",
+   "grade": "g2",
+   "date": "2003–2012",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Khaled El-Masri, a German citizen, was detained by Macedonian agents in December 2003, held 23 days, then handed to a CIA rendition team and flown to a CIA-run prison in Afghanistan, where he was held about four months before being released in Albania. On December 13, 2012 the Grand Chamber of the European Court of Human Rights unanimously found that the CIA team's treatment at Skopje airport amounted to torture, held Macedonia responsible and awarded €60,000. U.S. courts had dismissed his suit against the CIA in 2006–2007 under the state-secrets privilege.",
+   "response": "The U.S. never acknowledged the case; the government invoked state secrets and the Supreme Court declined review in 2007. Macedonia denied wrongdoing.",
+   "sources": [
+    {
+     "name": "Open Society Justice Initiative",
+     "url": "https://www.justiceinitiative.org/litigation/el-masri-v-macedonia"
+    },
+    {
+     "name": "Council of Europe",
+     "url": "https://www.coe.int/web/impact-convention-human-rights/-/compensation-and-official-apology-for-victim-of-cia-torture-and-secret-rendition-"
+    },
+    {
+     "name": "Amnesty International",
+     "url": "https://www.amnesty.org/en/latest/news/2012/12/historic-ruling-europe-s-role-cia-renditions/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "aghooverfiles",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Hoover's secret 'Official and Confidential' files; his secretary destroys his 'personal' files after his death",
+   "grade": "g4",
+   "date": "1924–1975",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "FBI Director J. Edgar Hoover kept a separate set of 'Official and Confidential' files in his own office, holding derogatory material on politicians and other prominent people that was kept out of the Bureau's central records. After Hoover died on May 2, 1972, his secretary Helen Gandy handed 167 of those files (about 17,750 pages) to Associate Director Mark Felt and, by her account, shredded his 'personal' papers on his standing instructions. At a December 1, 1975 House Government Operations subcommittee hearing Gandy testified she destroyed no official records; subcommittee staff doubted her account, and what was destroyed has never been established. The surviving O&C files went to the National Archives in 2005.",
+   "response": "Gandy: 'I have no reason to lie.' The FBI later published the surviving files and said they were kept separately to protect sensitive information.",
+   "sources": [
+    {
+     "name": "FBI.gov",
+     "url": "https://www.fbi.gov/news/stories/2005/july/j.-edgar-hoovers-official-confidential-files"
+    },
+    {
+     "name": "Time (1975)",
+     "url": "https://content.time.com/time/magazine/article/0,9171,879504,00.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "aghampton",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Fred Hampton raid: FBI informant supplied the apartment floor plan; FBI, city and county pay $1.85 million",
+   "grade": "g4",
+   "date": "1969–1983",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "On December 4, 1969, Chicago police attached to the Cook County state's attorney raided the apartment of Illinois Black Panther leader Fred Hampton, killing him and Mark Clark. FBI records produced in the survivors' civil suit showed that Hampton's bodyguard William O'Neal was an FBI informant who gave his handler a floor plan of the apartment, and that the FBI paid him a $300 bonus after the raid. In 1979 the Seventh Circuit reinstated most claims, finding evidence that government defendants had conspired to violate the plaintiffs' rights and obstructed the litigation by concealing documents; the Supreme Court upheld the remand in part in 1980. The city, county and federal government settled for $1.85 million in 1983 without admitting wrongdoing. Whether the FBI intended Hampton's killing was never adjudicated.",
+   "response": "Officials maintained the police were fired on first; a 1970 federal grand jury found the police fired nearly all the shots but brought no charges. The settlement included no admission of liability.",
+   "sources": [
+    {
+     "name": "Ballotpedia: Hanrahan v. Hampton (1980)",
+     "url": "https://ballotpedia.org/HANRAHAN_et_al._v._HAMPTON_et_al._(1980)"
+    },
+    {
+     "name": "Leagle: Hampton v. Hanrahan",
+     "url": "https://leagle.com/decision/19801139499fsupp64011060"
+    },
+    {
+     "name": "People's Law Office",
+     "url": "https://peopleslawoffice.com/victories/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "aglimone",
+   "area": "recent",
+   "level": "courts",
+   "title": "Judge orders U.S. to pay $101.7 million to four men framed for a 1965 murder; FBI hid evidence to protect informants",
+   "grade": "g2",
+   "date": "1965–2009",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "In July 2007 U.S. District Judge Nancy Gertner in Boston ruled that FBI agents knew their star witness Joseph 'The Animal' Barboza lied when he testified that Peter Limone, Joseph Salvati, Henry Tameleo and Louis Greco took part in the 1965 murder of Edward Deegan, and withheld evidence of their innocence to protect mob informants. Tameleo and Greco died in prison; Salvati and Limone served about 30 and 33 years before being freed in 1997 and 2001. Gertner awarded $101.7 million, and the First Circuit upheld it in 2009.",
+   "response": "The Justice Department argued the government could not be held liable for the state prosecution; the appeals court rejected that while calling the award 'harsh.'",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna15012096"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/record_100_million_for_unjust_conviction"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/court-oks-101m-award-to-innocent-scapegoats/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agconnolly",
+   "area": "recent",
+   "level": "executive",
+   "title": "FBI agent John Connolly convicted of racketeering for protecting informants Whitey Bulger and Stephen Flemmi",
+   "grade": "g1",
+   "date": "1975–2015",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "FBI agent John Connolly handled Winter Hill Gang leaders James 'Whitey' Bulger and Stephen Flemmi as informants from 1975 and, a federal jury found in 2002, protected them from prosecution, tipped them to investigations and exposed informants in their ranks; he was sentenced to 10 years. In 2008 a Florida jury convicted him of second-degree murder for the 1982 killing of businessman John Callahan after he leaked that Callahan might talk; the conviction was thrown out in 2014 and reinstated by the full appeals court in 2015. Bulger, a fugitive for 16 years, was convicted in 2013 of racketeering involving 11 murders.",
+   "response": "Connolly maintained his innocence and said his supervisors approved his handling of the informants. The FBI acknowledged serious failures in its informant program and tightened its guidelines.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/murder-charges-overturned-ex-fbi-agent-linked-whitey-bulger"
+    },
+    {
+     "name": "WBUR",
+     "url": "https://www.wbur.org/2015/07/29/john-connolly-bulger-murder-conviction"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agrubyridge",
+   "area": "modern",
+   "level": "executive",
+   "title": "Ruby Ridge: Justice Department review finds FBI 'shoot on sight' rules unconstitutional; Weavers paid $3.1 million",
+   "grade": "g2",
+   "date": "1992–1995",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "In August 1992 a standoff at Randy Weaver's Idaho cabin, after he missed a court date on a federal gun charge, left a deputy U.S. marshal, Weaver's 14-year-old son and his wife Vicki dead; an FBI sniper shot Vicki Weaver while she held her baby. A Justice Department task force report found the special rules of engagement, which allowed agents to shoot armed adult males on sight, violated the Constitution and FBI deadly-force policy. A jury acquitted Weaver of the murder charges in 1993; the government settled with the family for $3.1 million in 1995, and a Senate Judiciary subcommittee held hearings that year. FBI Director Freeh disciplined 12 agents in 1995.",
+   "response": "The government admitted no wrongdoing in the settlement. Federal prosecutors declined to charge the sniper; an Idaho county manslaughter charge filed against him in 1997 was dropped in 2001.",
+   "sources": [
+    {
+     "name": "Justice Department Ruby Ridge task force report",
+     "url": "https://www.justice.gov/sites/default/files/opr/legacy/2006/11/09/rubyreport126_165.pdf"
+    },
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/articles/ruby-ridge"
+    },
+    {
+     "name": "Spokesman-Review (1995)",
+     "url": "https://spokesman.com/stories/1995/jan/07/fbi-punishes-12-agents-but-sharpshooter-who"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "agkahoe",
+   "area": "modern",
+   "level": "executive",
+   "title": "FBI violent-crimes chief Michael Kahoe pleads guilty to destroying the Bureau's internal Ruby Ridge critique",
+   "grade": "g1",
+   "date": "1993–1997",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Michael Kahoe, former head of the FBI's violent crimes section, pleaded guilty in October 1996 to obstruction of justice for destroying an internal FBI 'after-action critique' of the Ruby Ridge siege in early 1993 so it would not be turned over to prosecutors and defense lawyers in the Boise trial of Randy Weaver and Kevin Harris. A special prosecutor, U.S. Attorney Michael Stiles, brought the case. Kahoe was sentenced in 1997 to 18 months in prison and fined $4,000. Other senior FBI officials investigated in the cover-up inquiry, including former deputy director Larry Potts, were not charged.",
+   "response": "Kahoe admitted the destruction and cooperated with prosecutors. The FBI said it had reformed its deadly-force and crisis-response rules after Ruby Ridge and Waco.",
+   "sources": [
+    {
+     "name": "Spokesman-Review (1996)",
+     "url": "https://www.spokesman.com/stories/1996/oct/31/fbi-official-pleads-guilty-to-cover-up-former"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/federal-news/1996/10/fbi-official-cuts-plea-deal/1034/"
+    },
+    {
+     "name": "Spokesman-Review (1997)",
+     "url": "https://www.spokesman.com/stories/1997/jun/20/official-who-destroyed-weaver-report-faces-prison"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "agwaco",
+   "area": "modern",
+   "level": "executive",
+   "title": "Waco: Special Counsel Danforth clears agents of starting the fire but faults FBI's six-year concealment of pyrotechnic tear gas",
+   "grade": "nf",
+   "date": "1993–2000",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "An ATF raid on the Branch Davidian compound near Waco, Texas on February 28, 1993 left four agents and six Davidians dead; on April 19, after a 51-day FBI siege, fire destroyed the compound as the FBI inserted tear gas, and about 76 people died, including some 25 children. In 1999 the FBI admitted that agents had fired a few pyrotechnic tear-gas rounds that morning, contradicting six years of denials. Special Counsel John Danforth's 2000 reports found the Davidians started the fires and shot at agents, that government agents did not start the fire, shoot into the building or improperly use the military, and that the pyrotechnic rounds were fired hours earlier and did not cause the fire; he faulted the concealment, which he said badly damaged public trust, and brought no prosecutions.",
+   "response": "Attorney General Reno said she had been misled about the pyrotechnic rounds. A 2000 civil jury in Waco also found the government not liable for the deaths. Critics dispute Danforth's conclusions, but no official body has found the government started the fire.",
+   "sources": [
+    {
+     "name": "Danforth final report (2000)",
+     "url": "https://www.policinginstitute.org/wp-content/uploads/2018/02/Danforth-Report-Waco-1993-Incident_11-8-2000.pdf"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/independent-waco-probe-clears-feds"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2000/07/21/1079815/waco-report"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "agpclob215",
+   "area": "recent",
+   "level": "executive",
+   "title": "Privacy oversight board finds NSA phone-records program exceeded the law and never alone stopped a terror attack",
+   "grade": "g2",
+   "date": "January 2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "On January 23, 2014 the Privacy and Civil Liberties Oversight Board, an independent executive-branch agency, concluded 3–2 that the NSA's bulk collection of Americans' telephone records under Section 215 of the PATRIOT Act was not authorized by the statute, raised serious constitutional concerns, and should end. The Board found no instance in which the program made a concrete difference in a counterterrorism investigation or disrupted an attack. Congress ended the bulk program in the 2015 USA Freedom Act, as the Board had urged.",
+   "response": "The Obama administration disagreed with the Board's legal conclusion, citing repeated FISA court approvals, but agreed to restructure the program. Two dissenting members said the program was lawful.",
+   "sources": [
+    {
+     "name": "PCLOB chair Medine testimony, Feb. 2014 (FAS)",
+     "url": "https://irp.fas.org/congress/2014_hr/020414medine.pdf"
+    },
+    {
+     "name": "PCLOB recommendations assessment (2016)",
+     "url": "https://documents.pclob.gov/prod/Documents/EventsAndPress/d8648f62-714f-4e14-9aad-5895122c5e61/Recommendations_Assessment_Report_20160205 - Completed 508 - 10252022.pdf"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agprism",
+   "area": "recent",
+   "level": "executive",
+   "title": "Snowden discloses NSA's PRISM and upstream internet collection; oversight board finds Section 702 lawful but flags Americans' data",
+   "grade": "g4",
+   "date": "2007–2014",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In June 2013 documents leaked by NSA contractor Edward Snowden revealed PRISM, under which the NSA obtains communications of foreign targets from U.S. internet companies, and 'upstream' collection from the internet backbone, both under Section 702 of the 2008 FISA Amendments Act. The Justice Department charged Snowden under the Espionage Act in June 2013; he has remained in Russia. The Privacy and Civil Liberties Oversight Board's July 2014 report unanimously found the program statutorily authorized, valuable and targeted rather than bulk, but said aspects such as 'about' collection and searches for Americans' data push close to the line of constitutional reasonableness.",
+   "response": "The administration said Section 702 was authorized by Congress, approved by the FISA court and vital against terrorism. Civil-liberties groups called the Board's report legally flawed and incomplete.",
+   "sources": [
+    {
+     "name": "PCLOB Section 702 report (NSA.gov)",
+     "url": "https://www.nsa.gov/about/civil-liberties/resources/assets/files/pclob_section_702_report.pdf"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/documents/pclob-report-surveillance-pursuant-section-702"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agbates2011",
+   "area": "recent",
+   "level": "courts",
+   "title": "FISA court finds NSA misrepresented the scope of upstream collection for years and part of it violated the Fourth Amendment",
+   "grade": "g2",
+   "date": "2006–2017",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In an October 3, 2011 opinion, declassified in 2013, FISA Court Judge John Bates found that NSA upstream collection acquired tens of thousands of wholly domestic communications each year in 'multi-communication transactions,' contrary to what the government had told the court since 2006, and that the minimization rules for that portion were inconsistent with FISA and the Fourth Amendment. Bates noted it was the third instance in less than three years of the government disclosing a substantial misrepresentation about a major collection program. He approved amended rules in November 2011. In 2016–2017 the NSA reported it had still not complied with the court's restrictions and in April 2017 stopped 'about' collection altogether.",
+   "response": "The government corrected its procedures and said the errors were not intentional. NSA said in 2017 it ended 'about' collection because it could not technically meet the court's rules.",
+   "sources": [
+    {
+     "name": "FISC opinion, Oct. 3, 2011 (FAS)",
+     "url": "https://irp.fas.org/agency/doj/fisa/fisc100311.pdf"
+    },
+    {
+     "name": "NSA statement, April 2017",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1618699/nsa-stops-certain-section-702-upstream-activities/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agfbi702",
+   "area": "biden",
+   "level": "courts",
+   "title": "FISA court finds FBI ran over 278,000 improper Section 702 searches, including on Jan. 6 suspects, protesters and donors",
+   "grade": "g2",
+   "date": "2020–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In an April 21, 2022 opinion by Judge Rudolph Contreras, declassified in May 2023, the Foreign Intelligence Surveillance Court recounted that FBI personnel ran more than 278,000 queries of Section 702 foreign-intelligence data that violated the Bureau's own querying rules, largely in 2020 and early 2021. They included searches on people suspected in the January 6 Capitol attack, more than 100 people arrested in the 2020 George Floyd protests, and over 19,000 donors to a congressional campaign. The court approved the program but warned access could be 'substantially limited' if violations continued.",
+   "response": "The FBI said the queries predated reforms adopted in 2021–2022 that sharply cut noncompliant searches. Congress reauthorized Section 702 in April 2024 with added FBI query restrictions but no warrant requirement.",
+   "sources": [
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/fisa-court-s-section-702-opinion-and-memo-explained"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/fbi-improperly-searched-data-jan-6-suspects-black-lives-matter-defendants"
+    },
+    {
+     "name": "EFF",
+     "url": "https://www.eff.org/deeplinks/2023/05/newly-public-fisc-opinion-best-evidence-why-congress-must-end-section-702"
+    }
+   ],
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "aghemisphere",
+   "area": "recent",
+   "level": "executive",
+   "title": "Hemisphere: White House-funded program gives drug agents on-demand access to trillions of AT&T call records",
+   "grade": "g4",
+   "date": "2007–2024",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Since 2007 the White House Office of National Drug Control Policy has funded a program in which AT&T employees search the company's call-detail records, reaching back to 1987 and including calls by non-customers that cross its network, for federal, state and local police using administrative subpoenas without a judge's approval. The New York Times revealed it in 2013. Sen. Ron Wyden's November 2023 letter to the Attorney General said it was renamed Data Analytical Services, that agencies were told to conceal it from courts and defendants, and that the Justice Department had withheld an inspector general report on it. Its legality has never been decided by a court; federal funding reportedly ended in 2024.",
+   "response": "Officials said the program uses lawful subpoenas and that AT&T holds the data, not the government. AT&T said it must comply with valid legal process.",
+   "sources": [
+    {
+     "name": "Sen. Wyden letter (Nov. 2023)",
+     "url": "https://www.wyden.senate.gov/imo/media/doc/wyden_hemisphere_surveillance_letter_112023.pdf"
+    },
+    {
+     "name": "EFF",
+     "url": "https://eff.org/cases/hemisphere"
+    },
+    {
+     "name": "EPIC",
+     "url": "https://epic.org/sen-wyden-reveals-new-details-about-the-massive-hemisphere-surveillance-program/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "agdeabulk",
+   "area": "modern",
+   "level": "executive",
+   "title": "Inspector general: DEA secretly collected bulk records of Americans' international calls for two decades without legal review",
+   "grade": "g4",
+   "date": "1992–2013",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "A March 2019 Justice Department inspector general report found that beginning in 1992, with Attorney General William Barr's approval, the DEA used 'non-target-specific' administrative subpoenas to collect in bulk the records of calls from the U.S. to designated foreign countries, without any court approval and without a comprehensive legal analysis. The program, revealed by the department in 2015 court filings, ended in 2013; the report also reviewed a second phone-records program and one collecting bulk purchase data. The inspector general made 16 recommendations, all accepted; no court has ruled on the program's legality.",
+   "response": "The Justice Department and DEA agreed with all 16 recommendations, including a written legal review before any new bulk program.",
+   "sources": [
+    {
+     "name": "DOJ OIG report 19-01",
+     "url": "https://oig.justice.gov/reports/review-drug-enforcement-administrations-use-administrative-subpoenas-collect-or-exploit"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/dea-began-bulk-collection-of-phone-records-in-1992-with-approval-of-then-ag-william-barr-report-says"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/oversight/2019/03/dea-failed-obtain-legal-backing-while-gathering-data-drug-probes/155930"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
   }
  ],
  "links": [

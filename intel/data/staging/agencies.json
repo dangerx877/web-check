@@ -534,6 +534,141 @@
    ],
    "tag": "proven_conspiracy",
    "collection": "agencies"
+  },
+  {
+   "id": "agfbi702",
+   "area": "biden",
+   "level": "courts",
+   "title": "FISA court finds FBI ran over 278,000 improper Section 702 searches, including on Jan. 6 suspects, protesters and donors",
+   "grade": "g2",
+   "date": "2020–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In an April 21, 2022 opinion by Judge Rudolph Contreras, declassified in May 2023, the Foreign Intelligence Surveillance Court recounted that FBI personnel ran more than 278,000 queries of Section 702 foreign-intelligence data that violated the Bureau's own querying rules, largely in 2020 and early 2021. They included searches on people suspected in the January 6 Capitol attack, more than 100 people arrested in the 2020 George Floyd protests, and over 19,000 donors to a congressional campaign. The court approved the program but warned access could be 'substantially limited' if violations continued.",
+   "response": "The FBI said the queries predated reforms adopted in 2021–2022 that sharply cut noncompliant searches. Congress reauthorized Section 702 in April 2024 with added FBI query restrictions but no warrant requirement.",
+   "sources": [
+    {
+     "name": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/fisa-court-s-section-702-opinion-and-memo-explained"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/fbi-improperly-searched-data-jan-6-suspects-black-lives-matter-defendants"
+    },
+    {
+     "name": "EFF",
+     "url": "https://www.eff.org/deeplinks/2023/05/newly-public-fisc-opinion-best-evidence-why-congress-must-end-section-702"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "agclinesmith",
+   "area": "trump1",
+   "level": "executive",
+   "title": "FBI lawyer Kevin Clinesmith pleads guilty to altering an email used to renew the Carter Page surveillance warrant",
+   "grade": "g1",
+   "date": "2017–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In June 2017, while the FBI prepared the third renewal of its FISA warrant on former Trump campaign adviser Carter Page, FBI attorney Kevin Clinesmith altered a CIA email to add that Page was 'not a source,' when the CIA had said Page had been an operational contact. The change was uncovered by Inspector General Michael Horowitz's 2019 review. Clinesmith pleaded guilty in August 2020 to one false-statement count in the first case from John Durham's review, and in January 2021 Judge James Boasberg sentenced him to 12 months' probation and 400 hours of community service.",
+   "response": "Clinesmith said he believed the statement was accurate and had not meant to mislead the court; the judge accepted that he likely did not act for political reasons. The FISA court ordered FBI reforms.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/former-fbi-lawyer-to-plead-guilty-in-trump-russia-probe-review"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/clinesmith-durham-report-investigation-page-5c893649-8b86-49f2-907f-3d854592a2df.html"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agdurham",
+   "area": "biden",
+   "level": "executive",
+   "title": "Durham report faults FBI's opening of Crossfire Hurricane as inadequately predicated; his two trials end in acquittals",
+   "grade": "g4",
+   "date": "2019–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Special Counsel John Durham's 306-page report, released May 15, 2023, concluded the FBI should not have opened a full investigation into Trump campaign ties to Russia in July 2016 on the information it had, found 'confirmation bias' and a 'serious lack of analytical rigor,' and criticized reliance on the Steele dossier. It did not find that FBI officials acted from political motives and recommended no new charges. Durham's prosecutions produced one guilty plea (Kevin Clinesmith); juries acquitted lawyer Michael Sussmann in May 2022 and dossier source Igor Danchenko in October 2022. Claims of a coordinated plot by intelligence agencies to 'spy on' or frame Trump go beyond what the report found.",
+   "response": "The FBI said it had already adopted dozens of corrective steps after the 2019 Horowitz report. Trump called the report proof of a 'scam'; Democrats noted it largely tracked Horowitz's findings and yielded no convictions at trial.",
+   "sources": [
+    {
+     "name": "Wikipedia: Durham special counsel investigation",
+     "url": "https://www.wikipedia.com/wiki/Durham_Investigation"
+    },
+    {
+     "name": "Washington Times (Sussmann verdict)",
+     "url": "https://m.washingtontimes.com/news/2022/may/31/michael-sussmann-clinton-campaign-lawyer-found-not/"
+    }
+   ],
+   "collection": "agencies"
+  },
+  {
+   "id": "aghemisphere",
+   "area": "recent",
+   "level": "executive",
+   "title": "Hemisphere: White House-funded program gives drug agents on-demand access to trillions of AT&T call records",
+   "grade": "g4",
+   "date": "2007–2024",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Since 2007 the White House Office of National Drug Control Policy has funded a program in which AT&T employees search the company's call-detail records, reaching back to 1987 and including calls by non-customers that cross its network, for federal, state and local police using administrative subpoenas without a judge's approval. The New York Times revealed it in 2013. Sen. Ron Wyden's November 2023 letter to the Attorney General said it was renamed Data Analytical Services, that agencies were told to conceal it from courts and defendants, and that the Justice Department had withheld an inspector general report on it. Its legality has never been decided by a court; federal funding reportedly ended in 2024.",
+   "response": "Officials said the program uses lawful subpoenas and that AT&T holds the data, not the government. AT&T said it must comply with valid legal process.",
+   "sources": [
+    {
+     "name": "Sen. Wyden letter (Nov. 2023)",
+     "url": "https://www.wyden.senate.gov/imo/media/doc/wyden_hemisphere_surveillance_letter_112023.pdf"
+    },
+    {
+     "name": "EFF",
+     "url": "https://eff.org/cases/hemisphere"
+    },
+    {
+     "name": "EPIC",
+     "url": "https://epic.org/sen-wyden-reveals-new-details-about-the-massive-hemisphere-surveillance-program/"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
+  },
+  {
+   "id": "agdeabulk",
+   "area": "modern",
+   "level": "executive",
+   "title": "Inspector general: DEA secretly collected bulk records of Americans' international calls for two decades without legal review",
+   "grade": "g4",
+   "date": "1992–2013",
+   "year": 1992,
+   "president": "George H. W. Bush",
+   "party": "Republican",
+   "finding": "A March 2019 Justice Department inspector general report found that beginning in 1992, with Attorney General William Barr's approval, the DEA used 'non-target-specific' administrative subpoenas to collect in bulk the records of calls from the U.S. to designated foreign countries, without any court approval and without a comprehensive legal analysis. The program, revealed by the department in 2015 court filings, ended in 2013; the report also reviewed a second phone-records program and one collecting bulk purchase data. The inspector general made 16 recommendations, all accepted; no court has ruled on the program's legality.",
+   "response": "The Justice Department and DEA agreed with all 16 recommendations, including a written legal review before any new bulk program.",
+   "sources": [
+    {
+     "name": "DOJ OIG report 19-01",
+     "url": "https://oig.justice.gov/reports/review-drug-enforcement-administrations-use-administrative-subpoenas-collect-or-exploit"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/dea-began-bulk-collection-of-phone-records-in-1992-with-approval-of-then-ag-william-barr-report-says"
+    },
+    {
+     "name": "Government Executive",
+     "url": "https://govexec.com/oversight/2019/03/dea-failed-obtain-legal-backing-while-gathering-data-drug-probes/155930"
+    }
+   ],
+   "tag": "proven_conspiracy",
+   "collection": "agencies"
   }
  ],
  "links": []

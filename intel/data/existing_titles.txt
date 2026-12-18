@@ -1594,3 +1594,74 @@ felincolnconsp	1865	courts	None		g1	Lincoln assassination conspiracy: military c
 fesacco	1927	state	None	MA	g4	Sacco and Vanzetti executed after trial Massachusetts later says was 'permeated by prejudice'
 fearchbald	1913	courts	None		im	Commerce Court Judge Robert Archbald impeached and removed for deals with litigants
 fekcvote	1937	state	Democratic	MO	g1	Kansas City 1936 vote fraud: 259 Pendergast machine workers convicted
+fmbcci	1992	business	None		g1	BCCI pleads guilty to racketeering and forfeits $550 million in U.S. assets
+fmrobbsilberman	2005	executive	Republican		g2	Robb-Silberman commission: prewar Iraq WMD intelligence 'dead wrong'
+fmssciphase2	2008	executive	Republican		g2	Senate Intelligence Phase II: some prewar Iraq statements by Bush officials not supported by intelligence
+fmconwayhatch	2019	president	Republican		g2	Special Counsel recommends firing White House counselor Kellyanne Conway for repeated Hatch Act violations
+fmbecerrahatch	2023	executive	Democratic		g2	Special Counsel finds HHS Secretary Xavier Becerra violated the Hatch Act
+fmdeltorohatch	2024	executive	Democratic		g2	Special Counsel finds Navy Secretary Carlos Del Toro violated the Hatch Act
+fmdurham	2023	executive	None		g4	Special Counsel Durham faults FBI's Trump-Russia probe; his two trials end in acquittals
+fmmccabe	2018	executive	None		g2	Inspector general finds FBI Deputy Director Andrew McCabe 'lacked candor'; firing later rescinded in settlement
+fmcomeyig	2019	executive	None		g2	Inspector general finds FBI Director James Comey broke Justice policy in Clinton probe and with his Trump memos
+fmblackwater	2014	business	None		g1	Blackwater guards convicted for 2007 Nisour Square killings in Baghdad; Trump pardons them
+fmkerik	2009	state	Republican	NY	g1	Ex-NYPD Commissioner and Bush Homeland Security nominee Bernard Kerik pleads guilty to eight felonies
+fmtomprice	2018	executive	Republican		g2	HHS inspector general: Secretary Tom Price's travel wasted at least $341,000 and broke federal rules
+fmcuomonursing	2022	state	Democratic	NY	g4	Comptroller audit: Cuomo administration undercounted nursing-home COVID deaths by about 4,100 and misled the public
+fmflint	2023	state	Republican	MI	g3	Flint water crisis prosecutions of ex-Gov. Rick Snyder and eight others end in dismissal
+fmpetraeus	2015	executive	Democratic		g1	Former CIA Director David Petraeus pleads guilty to mishandling classified notebooks
+fmvazquez	2025	state	Republican	PR	g1	Ex-Puerto Rico Gov. Wanda Vázquez pleads guilty in campaign-finance case; Trump pardons her
+fmcherfilus	2025	congress	Democratic		g5	Rep. Sheila Cherfilus-McCormick (D-FL) indicted on charges of stealing $5 million in FEMA funds for her campaign
+fmridleythomas	2023	state	Democratic	CA	g1	Los Angeles politician Mark Ridley-Thomas (D) convicted of bribery over benefits for his son from USC
+fmhubbell	1994	executive	Democratic		g1	Associate Attorney General Webster Hubbell pleads guilty to defrauding his former law firm
+fmfedtrades	2024	executive	None		g4	Federal Reserve officials' 2020 trading: two regional presidents resign; inspector general finds no law broken but faults disclosures
+fmcpa88b	2005	executive	Republican		g4	Inspector general: U.S. occupation authority in Iraq lacked controls over $8.8 billion handed to Iraqi ministries
+fmneilbush	1991	business	Republican		g2	Regulators cite president's son Neil Bush for conflicts of interest at failed Silverado Savings
+fmrajaratnam	2011	business	None		g1	Galleon hedge fund founder Raj Rajaratnam convicted in insider-trading ring, gets then-record 11 years
+fmclinesmith	2020	executive	None		g1	FBI lawyer Kevin Clinesmith pleads guilty to altering CIA email used in Carter Page surveillance
+wgtaping	1973	president	Republican		dt	Butterfield discloses Nixon's secret White House taping system
+wgervinreport	1974	congress	Both		g2	Senate Watergate (Ervin) Committee final report documents break-in, cover-up and campaign abuses
+wgsmokinggun	1972	president	Republican		g2	'Smoking gun' tape: Nixon approves using the CIA to block the FBI's Watergate probe (June 23, 1972)
+wgdenials	1974	president	Republican		g6	Nixon's denials that he knew of or joined the cover-up contradicted by his own tapes
+wggap	1974	president	Republican		g4	18½-minute gap: court-appointed experts find tape erased in at least five separate segments
+wghushmoney	1973	president	Republican		g1	Hush money to the burglars and Dean's 'cancer on the presidency' warning
+wgdean	1973	executive	Republican		g1	White House Counsel John Dean testifies against Nixon and pleads guilty to obstruction conspiracy
+wgmagruder	1973	executive	Republican		g1	CREEP deputy director Jeb Magruder pleads guilty to Watergate conspiracy
+wgcolson	1974	executive	Republican		g1	Special Counsel Charles Colson pleads guilty to obstructing justice in the Ellsberg case
+wgsegretti	1974	executive	Republican		g1	Campaign 'dirty tricks': Donald Segretti pleads guilty over fake campaign literature
+wgchapin	1974	executive	Republican		g1	Nixon appointments secretary Dwight Chapin convicted of lying to the grand jury
+wggray	1973	executive	Republican		g4	Acting FBI Director L. Patrick Gray burns Hunt's files and resigns
+wgcoconspirator	1974	president	Republican		g4	Watergate grand jury names President Nixon an unindicted co-conspirator
+wgroadmap	2018	courts	Both		dt	Watergate 'Road Map': grand jury's evidence report on Nixon unsealed in 2018
+wgcrook	1973	president	Republican		g6	Nixon: 'I'm not a crook' (November 17, 1973)
+wgtranscripts	1974	president	Republican		g2	Nixon releases edited tape transcripts; House Judiciary Committee finds they do not comply with its subpoena
+wgsirica	1973	courts	Both		lw	Nixon v. Sirica: appeals court orders tapes turned over to the grand jury judge
+wgsenatesuit	1974	courts	Republican		wn	Senate Watergate Committee loses suit for Nixon tapes (Senate Select Committee v. Nixon)
+wgprmpa	1974	congress	Both		lw	Presidential Recordings and Materials Preservation Act (1974) seizes Nixon's tapes for the public
+wgfrost	1977	president	Republican		g4	Nixon tells David Frost 'when the president does it, that means that it is not illegal' (1977)
+wgcox	1973	executive	Both		ac	Senate pressure forces appointment of Watergate Special Prosecutor Archibald Cox
+wgapril30	1973	president	Republican		dt	Haldeman and Ehrlichman resign, Dean fired as Nixon says 'there can be no whitewash' (April 30, 1973)
+wgfelt	2005	executive	None		g1	FBI No. 2 Mark Felt revealed as 'Deep Throat'; separately convicted of illegal break-ins and pardoned
+wgkutler	1996	courts	None		ac	Kutler v. Carlin settlement opens Nixon's 'abuse of power' tapes (1996)
+agmerrimac	1967	executive	Democratic		g2	CIA Office of Security's Projects MERRIMAC and RESISTANCE infiltrate and monitor U.S. antiwar groups
+agartichoke	1951	executive	Democratic		g4	CIA Projects BLUEBIRD and ARTICHOKE test drugs, hypnosis and harsh methods for interrogation
+agolson	1953	executive	Republican		g4	CIA secretly doses Army scientist Frank Olson with LSD days before his fatal fall; Ford apologizes in 1975
+agproject112	1962	executive	Democratic		g2	Project 112: Pentagon chemical and biological tests on troops kept secret for decades; GAO faults its search for exposed veterans
+agedgewood	1955	executive	Republican		g2	Edgewood Arsenal drug and chemical tests on soldiers; courts order the Army to give medical care
+agseaspray	1950	executive	Democratic		dt	Operation Sea-Spray: Navy sprays bacteria over San Francisco in secret open-air germ-warfare test
+agmou1982	1982	executive	Republican		g4	1982 CIA–Justice agreement leaves drug crimes by CIA assets off the mandatory crime-reporting list for 13 years
+agdarkalliance	1996	executive	Democratic		g6	'Dark Alliance' and the claim the CIA caused the crack epidemic: inspectors general confirm Contra-linked dealers, not a CIA plan
+agblacksites	2014	courts	Both		g2	European Court of Human Rights rules CIA ran secret torture prisons in Poland, Romania and Lithuania
+agelmasri	2003	courts	Both		g2	El-Masri: European court finds CIA rendition team tortured a German citizen seized by mistaken identity
+aghooverfiles	1972	executive	Republican		g4	Hoover's secret 'Official and Confidential' files; his secretary destroys his 'personal' files after his death
+aghampton	1969	executive	Republican		g4	Fred Hampton raid: FBI informant supplied the apartment floor plan; FBI, city and county pay $1.85 million
+aglimone	2007	courts	Both		g2	Judge orders U.S. to pay $101.7 million to four men framed for a 1965 murder; FBI hid evidence to protect informants
+agconnolly	2002	executive	Republican		g1	FBI agent John Connolly convicted of racketeering for protecting informants Whitey Bulger and Stephen Flemmi
+agrubyridge	1992	executive	Republican		g2	Ruby Ridge: Justice Department review finds FBI 'shoot on sight' rules unconstitutional; Weavers paid $3.1 million
+agkahoe	1996	executive	Democratic		g1	FBI violent-crimes chief Michael Kahoe pleads guilty to destroying the Bureau's internal Ruby Ridge critique
+agwaco	1993	executive	Democratic		nf	Waco: Special Counsel Danforth clears agents of starting the fire but faults FBI's six-year concealment of pyrotechnic tear gas
+agpclob215	2014	executive	Democratic		g2	Privacy oversight board finds NSA phone-records program exceeded the law and never alone stopped a terror attack
+agprism	2013	executive	Democratic		g4	Snowden discloses NSA's PRISM and upstream internet collection; oversight board finds Section 702 lawful but flags Americans' data
+agbates2011	2011	courts	Both		g2	FISA court finds NSA misrepresented the scope of upstream collection for years and part of it violated the Fourth Amendment
+agfbi702	2022	courts	Both		g2	FISA court finds FBI ran over 278,000 improper Section 702 searches, including on Jan. 6 suspects, protesters and donors
+aghemisphere	2013	executive	Democratic		g4	Hemisphere: White House-funded program gives drug agents on-demand access to trillions of AT&T call records
+agdeabulk	1992	executive	Republican		g4	Inspector general: DEA secretly collected bulk records of Americans' international calls for two decades without legal review
