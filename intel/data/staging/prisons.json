@@ -351,6 +351,167 @@
      "url": "https://courthousenews.com/9th-circ-upholds-contempt-order-against-prison-firm/"
     }
    ]
+  },
+  {
+   "id": "pjepsteinguards",
+   "area": "trump1",
+   "level": "prisons",
+   "state": "NY",
+   "title": "Epstein's MCC guards Tova Noel and Michael Thomas charged with falsifying records; case dropped after deferred prosecution",
+   "grade": "g3",
+   "date": "2019–2022",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "The two Metropolitan Correctional Center officers assigned to Jeffrey Epstein's unit on the night he died in August 2019 were indicted in November 2019 for falsifying records to show they had made required checks. In May 2021 they admitted they 'willfully and knowingly' falsified the records and entered deferred prosecution agreements requiring community service and cooperation with investigators. Judge Analisa Torres dismissed the case in January 2022 after they complied.",
+   "response": "Thomas's lawyer said he was glad to put the matter behind him; Noel faced Bureau of Prisons administrative proceedings. The BOP later closed the MCC (2021).",
+   "sources": [
+    {
+     "name": "NBC News: Case dropped against Epstein guards",
+     "url": "https://www.nbcnews.com/news/us-news/case-dropped-jail-guards-duty-night-epstein-died-rcna10557"
+    },
+    {
+     "name": "Global News/Reuters",
+     "url": "https://globalnews.ca/news/8480912/u-s-ends-case-jeffrey-epstein-jail-guards"
+    }
+   ],
+   "collection": "epstein"
+  },
+  {
+   "id": "pjwalnutgrove",
+   "area": "recent",
+   "level": "prisons",
+   "state": "MS",
+   "title": "Judge calls GEO Group's Walnut Grove youth prison a 'cesspool of unconstitutional and inhuman acts'; state must move youths out",
+   "grade": "g2",
+   "date": "2010–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "A DOJ investigation and an SPLC/ACLU lawsuit documented staff sexual abuse, beatings and gang control at the Walnut Grove Youth Correctional Facility, a for-profit prison in Mississippi run by GEO Group from 2010. Approving a consent decree on March 26, 2012, Judge Carlton Reeves wrote that the facility had 'allowed a cesspool of unconstitutional and inhuman acts and conditions to germinate' and that state officials were 'derelict' in monitoring it. The decree required moving all prisoners under 18 to a state facility and banned solitary confinement of youths; GEO left the contract and Management & Training Corp took over.",
+   "response": "GEO said the documented abuses largely predated its 2010 takeover from Cornell Companies, which it had acquired. The state, under Gov. Phil Bryant (R), agreed to the decree. Walnut Grove later closed in 2016.",
+   "sources": [
+    {
+     "name": "NPR: Firm leaves Mississippi after prison called 'cesspool'",
+     "url": "https://www.npr.org/2012/04/24/151276620/firm-leaves-miss-after-its-prison-is-called-cesspool"
+    },
+    {
+     "name": "SPLC",
+     "url": "https://splcenter.org/news/2012/05/03/investigation-lawsuit-expose-barbaric-conditions-profit-youth-prison-mississippi"
+    }
+   ]
+  },
+  {
+   "id": "pjgacontraband",
+   "area": "biden",
+   "level": "prisons",
+   "state": "GA",
+   "title": "Georgia prison officers charged in contraband rings: 'Ghost Guard' (2016) and drone-smuggling 'Operation Skyhawk' (2024)",
+   "grade": "g5",
+   "date": "2016–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In February 2016 federal prosecutors in Atlanta charged more than 45 current and former Georgia Department of Corrections officers and contract officers with taking bribes to smuggle contraband and protect drug deals, in an FBI probe called 'Operation Ghost Guard'. In March 2024 Gov. Brian Kemp's office announced 'Operation Skyhawk', a GDC investigation of drone drops of drugs, weapons and phones into prisons, with about 150 people arrested, including eight correctional officers; officials reported 87 drones and 273 phones seized.",
+   "response": "Gov. Kemp (R) and GDC presented the 2024 operation as a crackdown; the department has cited understaffing and contraband as root causes of violence, which DOJ's 2024 findings also noted.",
+   "sources": [
+    {
+     "name": "DOJ (N.D. Ga.): Further corruption involving GDC guards exposed",
+     "url": "https://www.justice.gov/usao-ndga/pr/further-corruption-involving-georgia-department-corrections-guards-exposed"
+    },
+    {
+     "name": "ABC News: 150 arrested in drone contraband probe",
+     "url": "https://abcnews.com/US/georgia-contraband-prison-investigation/story?id=108662040"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/150-arrested-bust-georgia-prison-smuggling-ring-using-drones-rcna146366"
+    }
+   ]
+  },
+  {
+   "id": "pjfccphones",
+   "area": "biden",
+   "level": "prisons",
+   "state": "DC",
+   "title": "Prison phone 'site commissions': FCC bans kickbacks to jails and slashes call rates (2024), then suspends the rules (2025)",
+   "grade": "ac",
+   "date": "2013–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Prison and jail phone contractors such as Securus and GTL (ViaPath) long paid 'site commissions' to sheriffs and corrections agencies from call revenue, driving rates far above market. The FCC's 2013 rate order was partly struck down in court; Congress passed the Martha Wright-Reed Just and Reasonable Communications Act (2022) giving the FCC clear authority. In July 2024 the FCC cut prison audio caps from $0.14 to $0.06 per minute, capped video, and banned site commissions effective November 2024. In 2025, under new FCC leadership, the commission suspended those rules and approved higher interim caps; court challenges are pending.",
+   "response": "Sheriffs' groups said commissions fund jail programs and security; the 2025 FCC majority said the 2024 caps did not cover the cost of security services. Advocates called the rollback a return to kickbacks.",
+   "sources": [
+    {
+     "name": "FCC: Incarcerated People's Communications Services",
+     "url": "https://www.fcc.gov/node/202981"
+    },
+    {
+     "name": "Prison Policy Initiative: FCC votes to ban kickbacks",
+     "url": "https://www.prisonpolicy.org/blog/2024/07/18/fcc-vote/"
+    },
+    {
+     "name": "Federal Register: 2024 IPCS order",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-09-20/html/2024-19037.htm"
+    }
+   ]
+  },
+  {
+   "id": "pjcorizon",
+   "area": "biden",
+   "level": "prisons",
+   "state": "TX",
+   "title": "Prison medical contractor Corizon splits into YesCare and Tehum, steering injury and death claims into bankruptcy ('Texas two-step')",
+   "grade": "g4",
+   "date": "2022–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Corizon Health, a large private provider of prison and jail medical care sued repeatedly over deaths and denied care, split itself in 2022: operating contracts went to new firm YesCare and liabilities to Tehum Care Services, which filed Chapter 11 in Houston in February 2023, pausing hundreds of claims from people at about 50 prisons. The bankruptcy court rejected an early settlement, and in March 2025 approved an exit plan with about $75 million for creditors including injury claimants. Courts have not definitively ruled on the legality of the maneuver.",
+   "response": "Corizon/YesCare said the restructuring was lawful and would compensate claimants fairly; Sens. Elizabeth Warren and Dick Durbin called it an abuse of bankruptcy to evade liability.",
+   "sources": [
+    {
+     "name": "Marshall Project",
+     "url": "https://www.themarshallproject.org/2023/09/19/corizon-yescare-private-prison-healthcare-bankruptcy"
+    },
+    {
+     "name": "Sen. Durbin: Letter on Corizon two-step",
+     "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-warren-lawmakeers-call-on-corizon-health-inc-to-answer-for-use-of-texas-two-step-evasion-of-liability-by-abusing-bankruptcy-system"
+    },
+    {
+     "name": "Bloomberg Law: Tehum exit plan approved",
+     "url": "https://news.bloomberglaw.com/bankruptcy-law/prison-health-company-tehum-approved-for-bankruptcy-exit-plan"
+    }
+   ]
+  },
+  {
+   "id": "pjorleans",
+   "area": "recent",
+   "level": "prisons",
+   "state": "LA",
+   "title": "Orleans Parish Prison: DOJ joins inmates' suit; Sheriff Gusman agrees to federal consent judgment (2013)",
+   "grade": "g2",
+   "date": "2009–2020",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After 2009 findings of violence, sexual assault and inadequate medical and mental health care at the New Orleans jail, the Justice Department intervened in a prisoners' class action in September 2012. On June 6, 2013, Judge Lance Africk approved a consent judgment requiring Sheriff Marlin Gusman (D) to carry out systemic reforms, noting the jail's long history of court supervision dating to Hamilton v. Schiro (1970). Slow progress led the court in 2016 to transfer jail operations to an independent compliance director; by 2020 filings reported substantial or partial compliance.",
+   "response": "Gusman said the city (under Mayor Mitch Landrieu, D) failed to fund the reforms; the city said the sheriff mismanaged the jail. Both signed the decree.",
+   "sources": [
+    {
+     "name": "E.D. La.: Orleans Parish Prison consent judgment",
+     "url": "https://coop.laed.uscourts.gov/case-information/mdl-mass-class-action/oppconsent"
+    },
+    {
+     "name": "DOJ: Order approving consent judgment (2013)",
+     "url": "https://www.justice.gov/crt/about/spl/documents/opp_orderapprov_6-6-13.pdf"
+    },
+    {
+     "name": "Jones v. Gusman, Doc. 1311 (Justia)",
+     "url": "https://law.justia.com/cases/federal/district-courts/louisiana/laedce/2:2012cv00859/150089/1311/"
+    }
+   ]
   }
  ],
  "links": []

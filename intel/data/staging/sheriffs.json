@@ -85,34 +85,6 @@
    ]
   },
   {
-   "id": "shstrain",
-   "area": "biden",
-   "level": "prisons",
-   "state": "LA",
-   "title": "Ex-St. Tammany Parish Sheriff Jack Strain pleads guilty to bribery over privatized jail work-release contract",
-   "grade": "g1",
-   "date": "2012–2022",
-   "year": 2022,
-   "president": "Joe Biden",
-   "party": "None",
-   "finding": "Strain, sheriff from 1996 to 2016, privatized St. Tammany's inmate work-release program and steered the contract to a company run by the adult children of two sheriff's office employees, receiving kickbacks including a check to his son and campaign money. Facing a 16-count federal indictment, he pleaded guilty to one count of bribery in December 2021 and was sentenced in April 2022 to 10 years, concurrent with life sentences he was already serving on separate state convictions for sex crimes. Two former deputies were also sentenced to 50 months. His party affiliation is not stated in these sources.",
-   "response": "Strain admitted the bribery count in his plea; he had denied the state charges, on which he was convicted at trial.",
-   "sources": [
-    {
-     "name": "U.S. Attorney, E.D. La.: Strain sentenced",
-     "url": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after"
-    },
-    {
-     "name": "U.S. Attorney, E.D. La.: guilty plea",
-     "url": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-pleads-guilty-soliciting-and-receiving"
-    },
-    {
-     "name": "Court TV (AP)",
-     "url": "https://courttv.com/news/ex-sheriff-bribery-gets-10-years-already-has-life-for-rapes"
-    }
-   ]
-  },
-  {
    "id": "shisrael",
    "area": "trump1",
    "level": "police",
@@ -357,7 +329,8 @@
      "name": "New Georgia Encyclopedia",
      "url": "https://www.georgiaencyclopedia.org/articles/government-politics/screws-v-united-states-1945/"
     }
-   ]
+   ],
+   "state": "GA"
   },
   {
    "id": "shrainey",
@@ -386,7 +359,222 @@
      "url": "https://finding.mdah.ms.gov/manuscripts/z-2295000"
     }
    ]
+  },
+  {
+   "id": "shfultonjail",
+   "area": "biden",
+   "level": "prisons",
+   "state": "GA",
+   "title": "Justice Department finds Fulton County Jail conditions under Sheriff Pat Labat (D) unconstitutional: violence, deaths, filth",
+   "grade": "g2",
+   "date": "2022–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the 2022 death of a detainee found covered in insects in the Rice Street jail's psychiatric unit, the Justice Department opened a civil-rights investigation in 2023. Its November 2024 findings concluded that Fulton County and the sheriff violated detainees' constitutional and federal statutory rights by failing to protect them from homicides, stabbings and sexual abuse, using excessive force, and keeping filthy, unsafe housing, including at three annexes. The county and sheriff later agreed to a court-enforced consent decree with DOJ to fix the conditions.",
+   "response": "Sheriff Labat called the report a 'snapshot' of past conditions, said many problems predated his tenure and were worsened by a decaying building, and urged the county to fund a new jail estimated at $1.7 billion.",
+   "sources": [
+    {
+     "name": "DOJ: findings announcement",
+     "url": "https://www.justice.gov/opa/pr/justice-department-finds-conditions-fulton-county-jail-georgia-violate-constitution-and"
+    },
+    {
+     "name": "Axios Atlanta",
+     "url": "https://www.axios.com/local/atlanta/2024/11/14/doj-investigation-grave-safety-failures-unconstitutional-conditions-at-fulton-county-jail"
+    },
+    {
+     "name": "Axios Atlanta: sheriff responds",
+     "url": "https://www.axios.com/local/atlanta/2024/12/10/fulton-jail-doj-report"
+    }
+   ]
+  },
+  {
+   "id": "shharrisjail",
+   "area": "biden",
+   "level": "prisons",
+   "state": "TX",
+   "title": "Texas jail commission repeatedly cites Harris County Jail under Sheriff Ed Gonzalez (D) for violating state standards amid in-custody deaths",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The Texas Commission on Jail Standards, the state regulator, placed the Harris County Jail, one of the nation's largest, on its non-compliance list repeatedly from 2021 on, citing failures such as missed state-mandated face-to-face observations of detainees, inadequate staffing and sanitation. Reported in-custody deaths included 19 in 2023 and 10 in 2024; the commission issued further non-compliance notices in 2025, including one tied to missed observations before a detainee's death. Many deaths and conditions are the subject of pending lawsuits.",
+   "response": "Gonzalez blamed overcrowding on a backlogged court system and said many detainees arrive with serious medical conditions; he said the office was carrying out corrective plans and pointed to a passed inspection in August 2023.",
+   "sources": [
+    {
+     "name": "Texas Commission on Jail Standards: Harris non-compliance notice (Jan. 2025)",
+     "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2025/01/Harris_Special_NC_202501.pdf"
+    },
+    {
+     "name": "ABC13 Houston",
+     "url": "https://abc13.com/amp/post/harris-county-jail-deaths-hcso-13-investigates-texas-commission-on-standards/12832950/"
+    },
+    {
+     "name": "Axios Houston",
+     "url": "https://www.axios.com/local/houston/2025/07/24/harris-county-jail-deaths"
+    }
+   ]
+  },
+  {
+   "id": "shmcfaul",
+   "area": "recent",
+   "level": "police",
+   "state": "OH",
+   "title": "Cuyahoga County Sheriff Gerald McFaul (D) pleads guilty to theft in office and ethics violation after 32 years",
+   "grade": "g1",
+   "date": "2008–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "McFaul, Cuyahoga County's longest-serving sheriff, resigned in 2009 amid a county corruption investigation into his use of on-duty employees for campaign and personal work. In June 2010 he pleaded guilty to two felony counts of theft in office and a misdemeanor ethics violation, agreeing to pay about $130,000 in restitution. A judge, citing his poor health, sentenced him to one year of house arrest and fines.",
+   "response": "McFaul's lawyer entered the pleas; McFaul cited poor health in resigning and did not contest the restitution.",
+   "sources": [
+    {
+     "name": "Vindicator archive: guilty pleas",
+     "url": "https://vindyarchives.com/news/2010/jun/09/ex-cuyahoga-sheriff-enters-guilty-pleas"
+    },
+    {
+     "name": "Prison Legal News",
+     "url": "https://prisonlegalnews.org/news/2012/may/15/former-ohio-sheriff-sentenced-to-one-year-of-house-arrest-for-theft-and-ethics-violations"
+    }
+   ]
+  },
+  {
+   "id": "shmaketa",
+   "area": "trump1",
+   "level": "police",
+   "state": "CO",
+   "title": "El Paso County Sheriff Terry Maketa (R) tried twice for extortion and misconduct; acquittals, hung juries, charges dropped",
+   "grade": "g3",
+   "date": "2014–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After a Colorado Bureau of Investigation probe into claims that Maketa used his office to punish critics and rivals, a grand jury in May 2016 indicted the former three-term Republican sheriff, his undersheriff and a commander on extortion, official misconduct and tampering charges. A 2017 jury acquitted him on three counts and deadlocked on four; a second trial acquitted him of two misconduct counts and hung on extortion. Special prosecutors moved to dismiss, and a judge closed the case in February 2018.",
+   "response": "Maketa denied wrongdoing, called the case a political vendetta and claimed victory after the verdicts.",
+   "sources": [
+    {
+     "name": "4th Judicial District Attorney (2017)",
+     "url": "https://coda18.gov/2017/07/terry-maketa-not-guilty-on-3-charges-mistrial-on-4-charges/"
+    },
+    {
+     "name": "Colorado Politics: charges dismissed",
+     "url": "https://www.coloradopolitics.com/2018/02/27/charges-dismissed-case-closed-against-former-el-paso-county-sheriff-terry-maketa-ex-undersheriff-paula-presley"
+    },
+    {
+     "name": "CPR News",
+     "url": "https://www.cpr.org/news/story/embattled-el-paso-county-sheriff-claims-victory-prosecutors-to-decide-whats-next"
+    }
+   ]
+  },
+  {
+   "id": "shmccall",
+   "area": "watergate",
+   "level": "prisons",
+   "state": "FL",
+   "title": "Lake County, Fla. Sheriff Willis McCall suspended by Gov. Askew after Black prisoner dies in his jail; acquitted of murder",
+   "grade": "g3",
+   "date": "1949–1973",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "McCall, Lake County's sheriff for 28 years, was notorious for the 1949 Groveland Four case, in which he shot two handcuffed defendants in 1951, killing one; a coroner's jury ruled it self-defense. In 1972 Tommy Vickers, a mentally disabled Black man jailed over a missing car-inspection sticker, died after a beating in the county jail; Gov. Reubin Askew (D) suspended McCall, and an all-white jury acquitted him of second-degree murder. He lost re-election in 1972. Florida pardoned the Groveland Four posthumously in 2019. His party is not stated in these sources.",
+   "response": "McCall denied wrongdoing in both cases and said he acted in self-defense in 1951.",
+   "sources": [
+    {
+     "name": "Gilbert King: Sheriff Willis V. McCall",
+     "url": "https://www.gilbertking.com/Home/Blog/Entries/2012/3/18_Sheriff_Willis_V._McCall__The_Big_Hat_Man.html"
+    },
+    {
+     "name": "Wikipedia: Willis V. McCall",
+     "url": "https://en.wikipedia.org/wiki/Willis_V._McCall"
+    },
+    {
+     "name": "Florida History Blog",
+     "url": "https://floridahistoryblog.com/people/sheriff-willis-mccall/"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "shjenkins",
+   "to": "pardonstats",
+   "type": "t",
+   "why": "Jenkins's pardon came a week after his lawyers' May 19, 2025 application and hours before his prison report date, an example of the clemency process described there."
+  },
+  {
+   "from": "shjenkins",
+   "to": "pstone",
+   "type": "t",
+   "why": "Roger Stone, himself pardoned by Trump, said on his podcast he urged the president to pardon Jenkins."
+  },
+  {
+   "from": "shjenkins",
+   "to": "xtrump2025members",
+   "type": "t",
+   "why": "Jenkins's pardon belongs to the same 2025 wave of Trump clemency for officials convicted of corruption."
+  },
+  {
+   "from": "shjenkins",
+   "to": "shcarona",
+   "type": "t",
+   "why": "Both prosecutions centered on sheriffs trading the powers of their office for supporters' money."
+  },
+  {
+   "from": "shlsmith",
+   "to": "shcarona",
+   "type": "t",
+   "why": "Both California sheriffs faced corruption cases over favors for donors; Smith's centered on concealed-gun permits."
+  },
+  {
+   "from": "shvhill",
+   "to": "shscrews",
+   "type": "s",
+   "why": "Hill was prosecuted under 18 U.S.C. 242, whose 'willful' intent standard for officers comes from Screws v. United States."
+  },
+  {
+   "from": "shrainey",
+   "to": "shscrews",
+   "type": "s",
+   "why": "The 1967 Neshoba County prosecution used the federal civil-rights statutes against officers that Screws had upheld."
+  },
+  {
+   "from": "shmccall",
+   "to": "shscrews",
+   "type": "t",
+   "why": "McCall's era of unpunished jail violence in the South is the setting the Screws ruling addressed; Florida never convicted him."
+  },
+  {
+   "from": "shentrekin",
+   "to": "shbartlett",
+   "type": "t",
+   "why": "Both Alabama sheriffs kept surplus inmate-food money under the same Depression-era state law; only Bartlett was held in contempt, for violating a federal consent decree."
+  },
+  {
+   "from": "shblakely",
+   "to": "chubbard",
+   "type": "t",
+   "why": "Blakely and Hubbard were both convicted under Alabama's ethics law ban on using public office for personal gain."
+  },
+  {
+   "from": "shfultonjail",
+   "to": "shvhill",
+   "type": "t",
+   "why": "Both are federal civil-rights findings about metro Atlanta county jails in the same years."
+  },
+  {
+   "from": "shharrisjail",
+   "to": "shfultonjail",
+   "type": "t",
+   "why": "Two of the largest Southern county jails were cited by regulators in 2023–2025 over in-custody deaths and unsafe conditions."
+  },
+  {
+   "from": "shdorsey",
+   "to": "shjgreen",
+   "type": "t",
+   "why": "Both were long-serving Democratic big-county sheriffs convicted in corruption cases in the 2000s–2010s."
+  }
+ ]
 }

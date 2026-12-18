@@ -52725,6 +52725,556 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern"
+  },
+  {
+   "id": "shjenkins",
+   "area": "biden",
+   "level": "police",
+   "state": "VA",
+   "title": "Culpeper County Sheriff Scott Jenkins (R) convicted of selling deputy badges for $75,000 in bribes; Trump pardons him",
+   "grade": "g1",
+   "date": "2019–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "A federal jury in December 2024 convicted Jenkins, the elected Republican sheriff of Culpeper County, Virginia, on all 12 counts of conspiracy, honest-services fraud and bribery for swearing in businessmen as auxiliary deputies in exchange for about $75,000 in cash and campaign money. He was sentenced to 10 years in federal prison in March 2025. On May 26, 2025, hours before he was to report to prison, President Trump announced a full pardon, wiping out the conviction and sentence.",
+   "response": "Jenkins maintained his innocence and said he was a victim of a politicized prosecution; Trump called him a 'victim of a weaponized Biden DOJ' persecuted by 'radical left monsters.' Former U.S. Attorney Tim Heaphy said the pardon sends a 'get out of jail free' message to corrupt officials.",
+   "sources": [
+    {
+     "name": "NPR: Trump pardons former Virginia sheriff convicted of bribery",
+     "url": "https://www.npr.org/2025/06/01/nx-s1-5417938/trump-pardons-former-virginia-sheriff-convicted-of-bribery"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/trump-says-hes-pardoning-a-virginia-sheriff-convicted-on-bribery-charges"
+    },
+    {
+     "name": "NBC Washington: ex-U.S. attorney on pardon",
+     "url": "https://www.nbcwashington.com/investigations/ex-u-s-attorney-says-he-fears-culpeper-pardon-by-trump-sends-get-out-of-jail-free-message/3922712/?amp=1"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shvhill",
+   "area": "biden",
+   "level": "prisons",
+   "state": "GA",
+   "title": "Clayton County Sheriff Victor Hill (D) convicted of violating detainees' rights by strapping them in restraint chairs",
+   "grade": "g1",
+   "date": "2019–2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury in Atlanta in October 2022 convicted Hill, the Democratic sheriff of Clayton County, Georgia, on six of seven counts of willfully depriving jail detainees of their constitutional rights by ordering them held in restraint chairs for hours without justification at the county jail between December 2019 and May 2020. Gov. Brian Kemp had suspended him after the 2021 indictment; he retired after the verdict. In March 2023 Judge Eleanor Ross sentenced him to 18 months in prison and six years of supervised release.",
+   "response": "Hill denied wrongdoing and said restraint chairs were a lawful safety tool; his lawyer asked for probation, citing his community work. The judge called him arrogant and said he had not learned his lesson.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Ga.",
+     "url": "https://www.justice.gov/usao-ndga/pr/former-sheriff-victor-hill-sentenced-federal-prison-civil-rights-violations"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/former-georgia-sheriff-sentenced-prison-illegal-restraints-rcna74995"
+    },
+    {
+     "name": "GPB",
+     "url": "https://www.gpb.org/news/2023/03/14/ex-sheriff-convicted-of-civil-rights-abuses-gets-prison-time"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shlsmith",
+   "area": "biden",
+   "level": "police",
+   "state": "CA",
+   "title": "Santa Clara County Sheriff Laurie Smith found guilty by civil jury of corruption over concealed-gun permits; ordered removed",
+   "grade": "g2",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After a civil grand jury accusation, a special civil jury in November 2022 found Smith guilty on all six counts of corruption and willful misconduct in office: five tied to her office trading concealed-carry weapon permits for political donations and favors, and one for withholding records of deputy misconduct. She announced her retirement during deliberations; the court entered judgment ordering her removed, and a state appeals court upheld the misconduct finding in 2024. The case was civil, not criminal; aides and donors were charged separately in the permit scheme. The sheriff's office is nonpartisan and her party is not documented in these sources.",
+   "response": "Smith denied the accusations, did not testify, and argued the removal case was moot once she retired; the San Francisco DA's office, which prosecuted it, said 'no one is above the law.'",
+   "sources": [
+    {
+     "name": "CBS News Bay Area",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/former-santa-clara-county-sheriff-laurie-smith-found-guilty-of-corruption-in-civil-trial/"
+    },
+    {
+     "name": "San José Spotlight",
+     "url": "https://sanjosespotlight.com/former-santa-clara-county-sheriff-found-guilty-of-corruption/"
+    },
+    {
+     "name": "People v. Smith (Cal. Ct. App. 2024)",
+     "url": "https://law.justia.com/cases/california/court-of-appeal/2024/h050653.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shisrael",
+   "area": "trump1",
+   "level": "police",
+   "state": "FL",
+   "title": "Broward Sheriff Scott Israel (D) suspended by Gov. DeSantis over Parkland response; Florida Senate removes him 25–15",
+   "grade": "g2",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Three days after taking office in January 2019, Gov. Ron DeSantis (R) suspended Israel for neglect of duty and incompetence over the Broward Sheriff's Office handling of the February 2018 Parkland school shooting, in which a deputy stayed outside during the attack. A Senate-appointed special master recommended reinstatement, but the Florida Senate voted 25–15 on Oct. 23, 2019, largely along party lines, to uphold the suspension and permanently remove him. The removal was a political-branch finding of neglect, not a criminal charge.",
+   "response": "Israel said he was removed for political reasons and the evidence did not support neglect; DeSantis said the vote would bring 'some measure of relief' to Parkland families.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/10/23/772844540/suspension-of-sheriff-after-high-school-shootings-confirmed-by-florida-state-sen"
+    },
+    {
+     "name": "Florida Senate report and order",
+     "url": "https://www.flsenate.gov/usercontent/session/executivesuspensions/israel_scott/20191023/20191023ReportandOrder.pdf"
+    },
+    {
+     "name": "WUSF",
+     "url": "https://www.wusf.org/politics/2019-10-23/florida-senate-upholds-gov-desantis-ouster-of-broward-sheriff-scott-israel"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "shalamance",
+   "area": "recent",
+   "level": "police",
+   "state": "NC",
+   "title": "Justice Department sues Alamance County Sheriff Terry Johnson (R) over targeting Latinos; judge rules for the sheriff",
+   "grade": "wn",
+   "date": "2012–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "In December 2012 the Justice Department sued Johnson, alleging a pattern of discriminatory stops, checkpoints and arrests of Latino residents; a DOJ-commissioned study said Latino drivers were up to 10 times more likely to be stopped. In August 2015 U.S. District Judge Thomas Schroeder ruled in a 253-page opinion that the government had not proven a pattern or practice of discrimination, faulting its statistics and noting it identified no individual victims. DOJ appealed, then dropped the appeal in 2016 under a settlement in which the office agreed to policy changes. The sheriff won; no court found he discriminated.",
+   "response": "Johnson called the suit a politically motivated attack and said the ruling vindicated him; the ACLU of North Carolina called it a 'miscarriage of justice.'",
+   "sources": [
+    {
+     "name": "DOJ: lawsuit filed (2012)",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-files-lawsuit-against-alamance-county-north-carolina-sheriff-s-office"
+    },
+    {
+     "name": "NC Newsline: judge finds no pattern",
+     "url": "https://ncnewsline.com/2015/08/07/just-in-federal-judge-finds-no-pattern-of-discrimination-by-alamance-county-sheriff/"
+    },
+    {
+     "name": "WFDD: sheriff reacts to dropped case",
+     "url": "https://wfdd.org/post/alamance-county-sheriff-reacts-dropped-discrimination-lawsuit"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "shcarona",
+   "area": "biden",
+   "level": "police",
+   "state": "CA",
+   "title": "Orange County Sheriff Mike Carona (R) convicted of witness tampering in corruption probe; 5½ years",
+   "grade": "g1",
+   "date": "1999–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Carona, Orange County's Republican sheriff from 1999 until he resigned in 2008, was indicted on federal corruption charges alleging he sold the power of his office to a wealthy supporter in exchange for cash and gifts. In January 2009 a jury acquitted him of conspiracy, mail fraud and one tampering count but convicted him of one count of witness tampering, based on a secretly recorded conversation in which he urged a former assistant sheriff to align their grand-jury stories. He was sentenced in April 2009 to 66 months in prison and a $125,000 fine; the conviction was upheld on appeal.",
+   "response": "Carona denied the corruption charges, called the acquittals a vindication and appealed the tampering conviction, arguing his statements were improperly obtained.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, C.D. Cal. (2009)",
+     "url": "https://www.justice.gov/archive/usao/cac/Pressroom/pr2009/054.html"
+    },
+    {
+     "name": "NBC News: sentenced to 5½ years",
+     "url": "https://www.nbcnews.com/news/amp/wbna30438924"
+    },
+    {
+     "name": "ABC7: convicted on 1 count",
+     "url": "https://abc7.com/archive/6608374/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shjgreen",
+   "area": "trump1",
+   "level": "police",
+   "state": "PA",
+   "title": "Philadelphia Sheriff John Green (D) pleads guilty to taking $675,000 in bribes for sheriff-sale business; five years",
+   "grade": "g1",
+   "date": "2002–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Green, Philadelphia's elected Democratic sheriff from 1988 to 2010, took more than $675,000 in bribes and kickbacks from businessman James Davis between 2002 and 2011 and in return steered over $35 million in sheriff's-sale business to Davis's companies. After a 2018 jury acquitted Green on some counts and deadlocked on others, he pleaded guilty in April 2019 before a retrial and was sentenced in August 2019 to five years in prison. Davis was convicted at trial and sentenced to 121 months.",
+   "response": "Green told the court he had 'betrayed the confidence' of Philadelphia's citizens.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, E.D. Pa.",
+     "url": "https://justice.gov/usao-edpa/pr/former-philadelphia-sheriff-john-green-sentenced-five-years-prison"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/ex-philadelphia-sheriff-gets-5-years-for-675k-bribery-case"
+    },
+    {
+     "name": "Philadelphia Inquirer: guilty plea",
+     "url": "https://inquirer.com/news/sheriff-office-john-green-philadelphia-james-davis-bribery-guilty-20190423.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "shdorsey",
+   "area": "recent",
+   "level": "police",
+   "state": "GA",
+   "title": "Ex-DeKalb County Sheriff Sidney Dorsey (D) convicted of ordering the murder of his successor, Sheriff-elect Derwin Brown",
+   "grade": "g1",
+   "date": "2000–2002",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Dorsey, who lost the 2000 Democratic primary to Derwin Brown, had Brown shot to death outside his home in December 2000, days before Brown was to take office and begin an expected corruption probe of the sheriff's office. A jury in July 2002 convicted Dorsey on 12 of 15 counts, including murder, racketeering, theft and violating his oath of office, and he was sentenced to life plus 23 years. The two deputies who carried out the shooting were later convicted in federal court of murder-for-hire. Dorsey died in prison in March 2026.",
+   "response": "Dorsey denied any role at sentencing ('I did not orchestrate it'), but admitted his involvement in 2007.",
+   "sources": [
+    {
+     "name": "UPI (2002)",
+     "url": "https://www.upi.com/Top_News/2002/07/10/Georgia-sheriff-guilty-of-murder/91991026332559/"
+    },
+    {
+     "name": "Seattle Times (AP)",
+     "url": "https://archive.seattletimes.com/archive/20020711/sheriff11/georgia-ex-sheriff-convicted-of-murder"
+    },
+    {
+     "name": "AJC: Dorsey dies in prison",
+     "url": "https://www.ajc.com/news/2026/03/former-dekalb-sheriff-sidney-dorsey-who-killed-his-rival-dies-in-prison"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "shblakely",
+   "area": "biden",
+   "level": "prisons",
+   "state": "AL",
+   "title": "Limestone County Sheriff Mike Blakely, Alabama's longest-serving sheriff, convicted of theft and ethics felonies; removed",
+   "grade": "g1",
+   "date": "2019–2023",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In August 2021 a Limestone County jury convicted Blakely, then in his 10th term, of first-degree theft for taking $4,000 from his campaign account and of using his office for personal gain, a charge tied to borrowing money from a jail safe holding inmates' funds; he was acquitted on eight other counts. Alabama law removed him from office automatically, and Gov. Kay Ivey appointed a successor. He was sentenced to three years, served in another county's jail, and the Court of Criminal Appeals upheld the convictions. AP described him as a Democrat.",
+   "response": "Blakely said he did nothing wrong and appealed; prosecutors from the Attorney General's office said no one is above the law.",
+   "sources": [
+    {
+     "name": "Alabama Attorney General: convictions",
+     "url": "https://alabamaag.gov/wp-content/uploads/2023/05/AG-Marshall-Announces-Ethics-and-Theft-Convictions-of-Limestone-County-Sheriff-Mike-Blakely.pdf"
+    },
+    {
+     "name": "Alabama Public Radio (AP)",
+     "url": "https://apr.org/news/2021-08-02/longtime-alabama-sheriff-convicted-on-theft-ethics-charges"
+    },
+    {
+     "name": "Alabama Reflector/APR: 3-year sentence sought",
+     "url": "https://www.apr.org/news/2021-08-18/state-wants-3-years-in-jail-for-ousted-alabama-sheriff"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shentrekin",
+   "area": "trump1",
+   "level": "prisons",
+   "state": "AL",
+   "title": "Etowah County Sheriff Todd Entrekin (R) legally pockets $750,000 in inmate-food money, buys $740,000 beach house",
+   "grade": "g4",
+   "date": "2015–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Entrekin acknowledged keeping more than $750,000 in jail food funds from 2015 to 2017 under a Depression-era Alabama law that let sheriffs personally keep money left over from feeding inmates; around the same time he and his wife bought a $740,000 beach house. The practice was legal under state law at the time and he was never charged; inmates and advocates said jail meals were inadequate. He lost the June 2018 Republican primary.",
+   "response": "Entrekin said what he did was 'completely legal' and that people who disliked it should ask legislators to change the law; he blamed 'liberal media' for the coverage.",
+   "sources": [
+    {
+     "name": "WBUR/WGBH (NPR)",
+     "url": "https://www.wgbh.org/news/2018-03-14/alabama-sheriff-legally-took-750-000-meant-to-feed-inmates-bought-beach-house"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/todd-entrekin-etowah-county-sheriff-defiant-legal-pocketing-inmates-food-money"
+    },
+    {
+     "name": "Prison Legal News",
+     "url": "https://www.prisonlegalnews.org/news/2019/jan/8/alabama-sheriff-pockets-excess-jail-food-funds-buys-beach-house-loses-re-election-bid"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "shbartlett",
+   "area": "recent",
+   "level": "prisons",
+   "state": "AL",
+   "title": "Morgan County Sheriff Greg Bartlett jailed overnight for contempt after skimping on inmate meals and keeping $212,000",
+   "grade": "g2",
+   "date": "2006–2009",
+   "year": 2009,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "In January 2009 U.S. District Judge U.W. Clemon held Bartlett in contempt of a 2001 consent decree requiring nutritionally adequate jail meals and jailed him overnight, finding he deliberately underfed inmates to maximize his profit under Alabama's law letting sheriffs keep leftover food money. Bartlett testified he had kept about $212,000 in surplus over three years, reported as personal income. He was released the next day after agreeing to spend all food funds on meals. Keeping the surplus was legal under state law; the contempt was for violating the court order. His party is not stated in these sources.",
+   "response": "Bartlett said he followed state law; he agreed in court to spend the full allowance on food and follow USDA guidelines.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/sheriff-arrested-over-prison-food-scam"
+    },
+    {
+     "name": "Equal Justice Initiative",
+     "url": "https://eji.org/news/morgan-county-alabama-sheriff-jailed-for-starving-prisoners/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/sheriff_who_pocketed_212k_by_providing_skimpy_prisoner_meals_is_tossed_in_j"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "shscrews",
+   "area": "newdeal",
+   "level": "courts",
+   "title": "Screws v. United States: Supreme Court overturns Georgia sheriff's conviction for beating Robert Hall to death but upholds federal civil-rights law against officers",
+   "grade": "lw",
+   "date": "1943–1945",
+   "year": 1945,
+   "president": "Harry S. Truman",
+   "party": "Both",
+   "finding": "Baker County, Georgia, Sheriff Claude Screws and two officers beat Robert Hall, a Black man arrested on a warrant Screws obtained, to death on the courthouse square in 1943. The federal government convicted them under the Reconstruction-era civil-rights statute (now 18 U.S.C. 242) after state authorities did not prosecute. In May 1945 the Supreme Court upheld the statute's use against officers acting 'under color of law' but required proof of willful intent and ordered a new trial; Screws was acquitted on retrial and re-elected. The willfulness standard still governs federal prosecutions of police, including the Victor Hill restraint-chair case.",
+   "response": "Screws argued the federal statute was unconstitutionally vague; the plurality narrowed it by reading in a 'willful' requirement rather than striking it.",
+   "sources": [
+    {
+     "name": "Screws v. United States, 325 U.S. 91 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/supremecourt/text/325/91"
+    },
+    {
+     "name": "New Georgia Encyclopedia",
+     "url": "https://www.georgiaencyclopedia.org/articles/government-politics/screws-v-united-states-1945/"
+    }
+   ],
+   "state": "GA",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "shrainey",
+   "area": "watergate",
+   "level": "police",
+   "state": "MS",
+   "title": "Neshoba County Sheriff Lawrence Rainey acquitted in 'Mississippi Burning' civil-rights trial; Deputy Cecil Price convicted",
+   "grade": "g3",
+   "date": "1964–1967",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "Three civil-rights workers, James Chaney, Andrew Goodman and Michael Schwerner, were murdered in Neshoba County in June 1964 after Deputy Cecil Price arrested and released them into the hands of Klansmen. Mississippi brought no murder charges, so federal prosecutors charged 18 men with conspiracy to violate civil rights. In October 1967 an all-white jury convicted seven, including Price (six years), and acquitted Sheriff Rainey, whom prosecutors had accused of Klan ties; he lost re-election in 1968. Party is not stated in these sources; county offices then were decided in Democratic primaries.",
+   "response": "Rainey denied involvement and later sued over his portrayal; federal prosecutor John Doar argued his inaction implicated him.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Mississippi Burning",
+     "url": "https://www.fjc.gov/history/spotlight-judicial-history/mississippi-burning"
+    },
+    {
+     "name": "ABA Journal: Oct. 20, 1967",
+     "url": "https://www.abajournal.com/magazine/article/united_states_price_mississippi_burning"
+    },
+    {
+     "name": "Mississippi Dept. of Archives and History",
+     "url": "https://finding.mdah.ms.gov/manuscripts/z-2295000"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "shfultonjail",
+   "area": "biden",
+   "level": "prisons",
+   "state": "GA",
+   "title": "Justice Department finds Fulton County Jail conditions under Sheriff Pat Labat (D) unconstitutional: violence, deaths, filth",
+   "grade": "g2",
+   "date": "2022–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the 2022 death of a detainee found covered in insects in the Rice Street jail's psychiatric unit, the Justice Department opened a civil-rights investigation in 2023. Its November 2024 findings concluded that Fulton County and the sheriff violated detainees' constitutional and federal statutory rights by failing to protect them from homicides, stabbings and sexual abuse, using excessive force, and keeping filthy, unsafe housing, including at three annexes. The county and sheriff later agreed to a court-enforced consent decree with DOJ to fix the conditions.",
+   "response": "Sheriff Labat called the report a 'snapshot' of past conditions, said many problems predated his tenure and were worsened by a decaying building, and urged the county to fund a new jail estimated at $1.7 billion.",
+   "sources": [
+    {
+     "name": "DOJ: findings announcement",
+     "url": "https://www.justice.gov/opa/pr/justice-department-finds-conditions-fulton-county-jail-georgia-violate-constitution-and"
+    },
+    {
+     "name": "Axios Atlanta",
+     "url": "https://www.axios.com/local/atlanta/2024/11/14/doj-investigation-grave-safety-failures-unconstitutional-conditions-at-fulton-county-jail"
+    },
+    {
+     "name": "Axios Atlanta: sheriff responds",
+     "url": "https://www.axios.com/local/atlanta/2024/12/10/fulton-jail-doj-report"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shharrisjail",
+   "area": "biden",
+   "level": "prisons",
+   "state": "TX",
+   "title": "Texas jail commission repeatedly cites Harris County Jail under Sheriff Ed Gonzalez (D) for violating state standards amid in-custody deaths",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The Texas Commission on Jail Standards, the state regulator, placed the Harris County Jail, one of the nation's largest, on its non-compliance list repeatedly from 2021 on, citing failures such as missed state-mandated face-to-face observations of detainees, inadequate staffing and sanitation. Reported in-custody deaths included 19 in 2023 and 10 in 2024; the commission issued further non-compliance notices in 2025, including one tied to missed observations before a detainee's death. Many deaths and conditions are the subject of pending lawsuits.",
+   "response": "Gonzalez blamed overcrowding on a backlogged court system and said many detainees arrive with serious medical conditions; he said the office was carrying out corrective plans and pointed to a passed inspection in August 2023.",
+   "sources": [
+    {
+     "name": "Texas Commission on Jail Standards: Harris non-compliance notice (Jan. 2025)",
+     "url": "https://www.tcjs.state.tx.us/wp-content/uploads/2025/01/Harris_Special_NC_202501.pdf"
+    },
+    {
+     "name": "ABC13 Houston",
+     "url": "https://abc13.com/amp/post/harris-county-jail-deaths-hcso-13-investigates-texas-commission-on-standards/12832950/"
+    },
+    {
+     "name": "Axios Houston",
+     "url": "https://www.axios.com/local/houston/2025/07/24/harris-county-jail-deaths"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "shmcfaul",
+   "area": "recent",
+   "level": "police",
+   "state": "OH",
+   "title": "Cuyahoga County Sheriff Gerald McFaul (D) pleads guilty to theft in office and ethics violation after 32 years",
+   "grade": "g1",
+   "date": "2008–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "McFaul, Cuyahoga County's longest-serving sheriff, resigned in 2009 amid a county corruption investigation into his use of on-duty employees for campaign and personal work. In June 2010 he pleaded guilty to two felony counts of theft in office and a misdemeanor ethics violation, agreeing to pay about $130,000 in restitution. A judge, citing his poor health, sentenced him to one year of house arrest and fines.",
+   "response": "McFaul's lawyer entered the pleas; McFaul cited poor health in resigning and did not contest the restitution.",
+   "sources": [
+    {
+     "name": "Vindicator archive: guilty pleas",
+     "url": "https://vindyarchives.com/news/2010/jun/09/ex-cuyahoga-sheriff-enters-guilty-pleas"
+    },
+    {
+     "name": "Prison Legal News",
+     "url": "https://prisonlegalnews.org/news/2012/may/15/former-ohio-sheriff-sentenced-to-one-year-of-house-arrest-for-theft-and-ethics-violations"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "shmaketa",
+   "area": "trump1",
+   "level": "police",
+   "state": "CO",
+   "title": "El Paso County Sheriff Terry Maketa (R) tried twice for extortion and misconduct; acquittals, hung juries, charges dropped",
+   "grade": "g3",
+   "date": "2014–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After a Colorado Bureau of Investigation probe into claims that Maketa used his office to punish critics and rivals, a grand jury in May 2016 indicted the former three-term Republican sheriff, his undersheriff and a commander on extortion, official misconduct and tampering charges. A 2017 jury acquitted him on three counts and deadlocked on four; a second trial acquitted him of two misconduct counts and hung on extortion. Special prosecutors moved to dismiss, and a judge closed the case in February 2018.",
+   "response": "Maketa denied wrongdoing, called the case a political vendetta and claimed victory after the verdicts.",
+   "sources": [
+    {
+     "name": "4th Judicial District Attorney (2017)",
+     "url": "https://coda18.gov/2017/07/terry-maketa-not-guilty-on-3-charges-mistrial-on-4-charges/"
+    },
+    {
+     "name": "Colorado Politics: charges dismissed",
+     "url": "https://www.coloradopolitics.com/2018/02/27/charges-dismissed-case-closed-against-former-el-paso-county-sheriff-terry-maketa-ex-undersheriff-paula-presley"
+    },
+    {
+     "name": "CPR News",
+     "url": "https://www.cpr.org/news/story/embattled-el-paso-county-sheriff-claims-victory-prosecutors-to-decide-whats-next"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "shmccall",
+   "area": "watergate",
+   "level": "prisons",
+   "state": "FL",
+   "title": "Lake County, Fla. Sheriff Willis McCall suspended by Gov. Askew after Black prisoner dies in his jail; acquitted of murder",
+   "grade": "g3",
+   "date": "1949–1973",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "McCall, Lake County's sheriff for 28 years, was notorious for the 1949 Groveland Four case, in which he shot two handcuffed defendants in 1951, killing one; a coroner's jury ruled it self-defense. In 1972 Tommy Vickers, a mentally disabled Black man jailed over a missing car-inspection sticker, died after a beating in the county jail; Gov. Reubin Askew (D) suspended McCall, and an all-white jury acquitted him of second-degree murder. He lost re-election in 1972. Florida pardoned the Groveland Four posthumously in 2019. His party is not stated in these sources.",
+   "response": "McCall denied wrongdoing in both cases and said he acted in self-defense in 1951.",
+   "sources": [
+    {
+     "name": "Gilbert King: Sheriff Willis V. McCall",
+     "url": "https://www.gilbertking.com/Home/Blog/Entries/2012/3/18_Sheriff_Willis_V._McCall__The_Big_Hat_Man.html"
+    },
+    {
+     "name": "Wikipedia: Willis V. McCall",
+     "url": "https://en.wikipedia.org/wiki/Willis_V._McCall"
+    },
+    {
+     "name": "Florida History Blog",
+     "url": "https://floridahistoryblog.com/people/sheriff-willis-mccall/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
   }
  ],
  "links": [
@@ -71095,6 +71645,97 @@
    "to": "gckatrinanobid",
    "type": "timing_or_shared_actors",
    "why": "Both are documented post-Katrina government failures in 2005–2006."
+  },
+  {
+   "id": "L2625",
+   "from": "shjenkins",
+   "to": "pardonstats",
+   "type": "timing_or_shared_actors",
+   "why": "Jenkins's pardon came a week after his lawyers' May 19, 2025 application and hours before his prison report date, an example of the clemency process described there."
+  },
+  {
+   "id": "L2626",
+   "from": "shjenkins",
+   "to": "pstone",
+   "type": "timing_or_shared_actors",
+   "why": "Roger Stone, himself pardoned by Trump, said on his podcast he urged the president to pardon Jenkins."
+  },
+  {
+   "id": "L2627",
+   "from": "shjenkins",
+   "to": "xtrump2025members",
+   "type": "timing_or_shared_actors",
+   "why": "Jenkins's pardon belongs to the same 2025 wave of Trump clemency for officials convicted of corruption."
+  },
+  {
+   "id": "L2628",
+   "from": "shjenkins",
+   "to": "shcarona",
+   "type": "timing_or_shared_actors",
+   "why": "Both prosecutions centered on sheriffs trading the powers of their office for supporters' money."
+  },
+  {
+   "id": "L2629",
+   "from": "shlsmith",
+   "to": "shcarona",
+   "type": "timing_or_shared_actors",
+   "why": "Both California sheriffs faced corruption cases over favors for donors; Smith's centered on concealed-gun permits."
+  },
+  {
+   "id": "L2630",
+   "from": "shvhill",
+   "to": "shscrews",
+   "type": "documented_sequence",
+   "why": "Hill was prosecuted under 18 U.S.C. 242, whose 'willful' intent standard for officers comes from Screws v. United States."
+  },
+  {
+   "id": "L2631",
+   "from": "shrainey",
+   "to": "shscrews",
+   "type": "documented_sequence",
+   "why": "The 1967 Neshoba County prosecution used the federal civil-rights statutes against officers that Screws had upheld."
+  },
+  {
+   "id": "L2632",
+   "from": "shmccall",
+   "to": "shscrews",
+   "type": "timing_or_shared_actors",
+   "why": "McCall's era of unpunished jail violence in the South is the setting the Screws ruling addressed; Florida never convicted him."
+  },
+  {
+   "id": "L2633",
+   "from": "shentrekin",
+   "to": "shbartlett",
+   "type": "timing_or_shared_actors",
+   "why": "Both Alabama sheriffs kept surplus inmate-food money under the same Depression-era state law; only Bartlett was held in contempt, for violating a federal consent decree."
+  },
+  {
+   "id": "L2634",
+   "from": "shblakely",
+   "to": "chubbard",
+   "type": "timing_or_shared_actors",
+   "why": "Blakely and Hubbard were both convicted under Alabama's ethics law ban on using public office for personal gain."
+  },
+  {
+   "id": "L2635",
+   "from": "shfultonjail",
+   "to": "shvhill",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal civil-rights findings about metro Atlanta county jails in the same years."
+  },
+  {
+   "id": "L2636",
+   "from": "shharrisjail",
+   "to": "shfultonjail",
+   "type": "timing_or_shared_actors",
+   "why": "Two of the largest Southern county jails were cited by regulators in 2023–2025 over in-custody deaths and unsafe conditions."
+  },
+  {
+   "id": "L2637",
+   "from": "shdorsey",
+   "to": "shjgreen",
+   "type": "timing_or_shared_actors",
+   "why": "Both were long-serving Democratic big-county sheriffs convicted in corruption cases in the 2000s–2010s."
   }
  ],
  "threads": [

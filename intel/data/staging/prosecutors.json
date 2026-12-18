@@ -1,0 +1,161 @@
+{
+ "items": [
+  {
+   "id": "pqnifong",
+   "area": "recent",
+   "level": "justice",
+   "state": "NC",
+   "title": "Durham County DA Mike Nifong (D) disbarred and jailed for contempt over Duke lacrosse prosecution",
+   "grade": "g2",
+   "date": "2006–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Nifong charged three Duke lacrosse players with rape in 2006; North Carolina's attorney general later declared them innocent. In June 2007 a North Carolina State Bar disciplinary panel disbarred him for more than two dozen ethics violations, including withholding exculpatory DNA results and making inflammatory public statements; he resigned as DA. In August 2007 Judge W. Osmond Smith held him in criminal contempt for false statements in court about the DNA evidence, and he served one day in jail.",
+   "response": "Nifong apologized to the players at his bar hearing, acknowledged mistakes and said there was no credible evidence they committed any crime; he denied intentionally lying to the court.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com/TheLaw/story?id=3285862"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/nifong_in_contempt_gets_1_day_in_jail"
+    },
+    {
+     "name": "Duke Chronicle",
+     "url": "https://www.dukechronicle.com/article/2007/09/nifong-found-guilty-contempt"
+    }
+   ]
+  },
+  {
+   "id": "pqkenanderson",
+   "area": "recent",
+   "level": "justice",
+   "state": "TX",
+   "title": "Ex-Williamson County DA Ken Anderson (R) jailed for contempt over hidden evidence in Michael Morton case",
+   "grade": "g1",
+   "date": "1987–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Michael Morton served nearly 25 years for his wife's 1986 murder before DNA evidence exonerated him in 2011. A 2013 court of inquiry found that Anderson, his prosecutor and later a district judge, had told the trial judge in 1987 he had no favorable evidence while withholding material pointing to another suspect. In November 2013 Anderson pleaded no contest to criminal contempt, was sentenced to 10 days in jail, a $500 fine and 500 hours of community service, gave up his law license and resigned his judgeship; an evidence-tampering charge was dropped. Reports called it the first time a U.S. prosecutor was jailed for withholding evidence.",
+   "response": "Anderson apologized to Morton but maintained he had not intentionally hidden evidence.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2013/11/08/ken-anderson-serve-jail-time-give-law-license"
+    },
+    {
+     "name": "Innocence Project",
+     "url": "https://innocenceproject.org/michael-mortons-prosecutor-enters-plea-to-contempt-for-misconduct"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/ex-da_takes_plea_in_wrongful_conviction_case_10_days_community_service_a_50"
+    }
+   ]
+  },
+  {
+   "id": "pqmosby",
+   "area": "biden",
+   "level": "justice",
+   "state": "MD",
+   "title": "Ex-Baltimore State's Attorney Marilyn Mosby (D) convicted of perjury and mortgage fraud",
+   "grade": "g1",
+   "date": "2020–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "A federal jury in November 2023 convicted Mosby, Baltimore's top prosecutor 2015–2023, of two counts of perjury for falsely claiming a COVID-19 financial hardship to withdraw about $90,000 from a city retirement plan, money used toward Florida homes. In February 2024 a second jury convicted her of one count of making a false mortgage application and acquitted her of another. On May 23, 2024, Judge Lydia Griggsby sentenced her to 12 months of home confinement within three years of supervised release and ordered forfeiture of a Florida condo; prosecutors had sought 20 months in prison.",
+   "response": "Mosby maintained her innocence, said the prosecution was politically and racially motivated, appealed, and sought a presidential pardon.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office, Maryland",
+     "url": "https://www.justice.gov/usao-md/pr/former-baltimore-city-states-attorney-marilyn-j-mosby-sentenced-twelve-months-home"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/baltimores-former-top-prosecutor-sentenced-mortgage-fraud-perjury-rcna153722"
+    }
+   ]
+  },
+  {
+   "id": "pqwillis",
+   "area": "biden",
+   "level": "justice",
+   "state": "GA",
+   "title": "Georgia appeals court disqualifies Fulton County DA Fani Willis (D) from Trump election case",
+   "grade": "g2",
+   "date": "2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Defendants revealed in January 2024 that Willis had a romantic relationship with Nathan Wade, the special prosecutor she hired for the racketeering case against Trump and 18 others. In March 2024 Judge Scott McAfee found an appearance of impropriety and let Willis stay only if Wade left; Wade resigned that day. On December 19, 2024, the Georgia Court of Appeals ruled 2–1 that Willis and her office were disqualified, while declining to dismiss the indictment; Judge Benjamin Land dissented. No court found she committed a crime.",
+   "response": "Willis denied any conflict, said the relationship began after Wade was hired and that she repaid trip expenses in cash, and appealed to the Georgia Supreme Court, which declined review in 2025.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/12/19/nx-s1-5234059/georgia-trump-case-fani-willis-dismissal"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/appeals-court-disqualifies-fani-willis-trump-georgia-case-rcna184844"
+    }
+   ]
+  },
+  {
+   "id": "pqfoxx",
+   "area": "trump1",
+   "level": "justice",
+   "state": "IL",
+   "title": "Special prosecutor finds 'substantial abuses of discretion' by Cook County State's Attorney Kim Foxx (D) in Smollett case",
+   "grade": "g2",
+   "date": "2019–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Court-appointed special prosecutor Dan Webb reported in August 2020 that Foxx's office committed 'substantial abuses of discretion and operational failures' in dropping charges against actor Jussie Smollett in March 2019, and that Foxx made false public statements about the case and stayed involved after announcing her recusal. Webb found no basis for criminal charges against Foxx or her staff. He separately re-indicted Smollett, who was convicted in 2021; the Illinois Supreme Court overturned that conviction in 2024 because of the earlier deal.",
+   "response": "Foxx's office 'categorically rejects' the characterization of its decisions and statements as abuses of discretion or false statements; she said she made errors in communication.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/08/17/903368305/investigation-finds-abuses-and-failures-in-handling-of-first-jussie-smollett-cas"
+    },
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2020/08/17/special-prosecutor-finds-substantial-abuses-discretion-kim-foxx-s-handling-jussie"
+    }
+   ]
+  },
+  {
+   "id": "pqdekraai",
+   "area": "recent",
+   "level": "justice",
+   "state": "CA",
+   "title": "Judge removes entire Orange County DA's office (R-led) from Dekraai case over jailhouse-informant misconduct",
+   "grade": "g2",
+   "date": "2014–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "In the penalty phase of Seal Beach salon gunman Scott Dekraai's case, Judge Thomas Goethals found in 2015 that the sheriff's department had used a jailhouse informant to elicit statements after Dekraai invoked his right to counsel, that deputies lied or withheld evidence, and that DA Tony Rackauckas's office had 'divided loyalty' to the sheriff at the expense of the defendant's rights. He disqualified all of the office's roughly 250 prosecutors and handed the case to the state attorney general; a California appeals court affirmed in 2016. The revelations led to reviews of other convictions.",
+   "response": "Rackauckas denied any intentional misconduct, called the problems isolated errors, and appealed the recusal; the order was upheld.",
+   "sources": [
+    {
+     "name": "Equal Justice Initiative",
+     "url": "https://eji.org/news/california-prosecutors-barred-from-death-penalty-case-for-misconduct/"
+    },
+    {
+     "name": "California Court of Appeal opinion (Justia)",
+     "url": "https://cases.justia.com/california/court-of-appeal/2016-g051696.pdf"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/in_blistering_ruling_appeals_court_upholds_recusal_of_entire_orange_county"
+    }
+   ]
+  }
+ ],
+ "links": []
+}
