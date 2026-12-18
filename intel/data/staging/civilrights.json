@@ -131,6 +131,584 @@
     }
    ],
    "theme": "civilrights"
+  },
+  {
+   "id": "crgriffin",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Griffin v. County School Board of Prince Edward County: closing public schools to avoid integration is unconstitutional",
+   "grade": "lw",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "On May 25, 1964, the Supreme Court, in an opinion by Justice Hugo Black (377 U.S. 218), held that Prince Edward County, Virginia, violated the Equal Protection Clause by closing its public schools while supporting private segregated schools with tuition grants and tax credits. It said 'the time for mere deliberate speed has run out' and allowed the district court to order the county to levy taxes and reopen schools. The county reopened desegregated public schools that fall.",
+   "response": "County officials argued that Virginia law let localities decide whether to fund public schools. The ruling became a precedent that a state may not abandon a public function to evade a desegregation order.",
+   "sources": [
+    {
+     "name": "Encyclopedia Virginia: Prince Edward County school closings",
+     "url": "https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/"
+    },
+    {
+     "name": "UMKC: text of the opinion",
+     "url": "https://law2.umkc.edu/faculty/projects/ftrials/conlaw/griffinvprince.html"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crfreedomride",
+   "area": "watergate",
+   "level": "police",
+   "state": "AL",
+   "title": "Freedom Riders beaten in Anniston and Birmingham; Birmingham police under Bull Connor (D) stay away while Klan attacks",
+   "grade": "dt",
+   "date": "1961",
+   "year": 1961,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On May 14, 1961, a Klan mob firebombed a Greyhound bus carrying Freedom Riders outside Anniston, Alabama, and beat riders on a Trailways bus; in Birmingham, Klansmen beat riders at the Trailways station for several minutes before police arrived. FBI informant Gary Thomas Rowe, who took part, later told a Senate committee that Klansmen were promised 15 minutes without police intervention, and that a police sergeant passed the arrangement on. Birmingham's elected public-safety commissioner, Eugene 'Bull' Connor (D), said most officers were off for Mother's Day. No Birmingham official was charged; Attorney General Robert Kennedy sent U.S. marshals to Montgomery after further attacks there.",
+   "response": "Connor denied any arrangement with the Klan. The FBI said it had no authority to provide protection; a 1980 Justice Department review criticized the bureau's failure to act on Rowe's warnings.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Alabama: Gary Thomas Rowe Jr.",
+     "url": "https://encyclopediaofalabama.org/article/gary-thomas-rowe-jr/"
+    },
+    {
+     "name": "Christian Science Monitor (1980): FBI failed to protect Freedom Riders",
+     "url": "https://csmonitor.com/1980/0219/021942.html"
+    },
+    {
+     "name": "PBS American Experience: Freedom Riders figures",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/meet-players-other-figures"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crrowe",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI pays Klan informant Gary Thomas Rowe, who takes part in attacks on Freedom Riders and is in the car when Viola Liuzzo is shot",
+   "grade": "g4",
+   "tag": "proven_conspiracy",
+   "date": "1960–1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Rowe was a paid FBI informant inside the Birmingham Klan from about 1960 to 1965. He warned the FBI weeks in advance of the planned 1961 attack on the Freedom Riders, which the bureau did not pass to the riders or stop, and he took part in the beatings. He was in the car on March 25, 1965, when Klansmen shot Viola Liuzzo, and his testimony helped convict three Klansmen federally. The Senate Church Committee (1975) and a 1980 Justice Department task-force review documented his violence while on the payroll; the DOJ review found no evidence he committed racial killings.",
+   "response": "The FBI said informants were told not to engage in violence and that it lacked authority to protect the riders. Rowe said the FBI knew of and tolerated his participation; the bureau disputed parts of his account.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Alabama: Gary Thomas Rowe Jr.",
+     "url": "https://encyclopediaofalabama.org/article/gary-thomas-rowe-jr/"
+    },
+    {
+     "name": "TIME (1978): Did he commit murder and provoke violence?",
+     "url": "https://content.time.com/time/magazine/article/0,9171,946850,00.html"
+    },
+    {
+     "name": "Christian Science Monitor (1980)",
+     "url": "https://csmonitor.com/1980/0219/021942.html"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crbham63",
+   "area": "watergate",
+   "level": "police",
+   "state": "AL",
+   "title": "Birmingham 1963: Bull Connor (D) turns fire hoses and police dogs on child marchers",
+   "grade": "dt",
+   "date": "1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "In the Birmingham campaign, more than a thousand students marched from 16th Street Baptist Church on May 2, 1963; hundreds were jailed. On May 3 and following days, Commissioner of Public Safety Eugene 'Bull' Connor (D) directed police and firefighters to use high-pressure hoses, clubs and police dogs on young marchers and bystanders; some bystanders threw bricks and bottles. Television and newspaper images drew national and international outrage. A desegregation agreement with business leaders followed on May 10, and on June 11 President Kennedy announced he would send a civil rights bill to Congress.",
+   "response": "Connor defended the tactics as necessary to maintain order. Some movement figures, including Malcolm X, criticized the use of children; historians differ on how directly Birmingham produced Kennedy's bill.",
+   "sources": [
+    {
+     "name": "Smithsonian NMAAHC: The Children's Crusade",
+     "url": "https://nmaahc.si.edu/blog/childrens-crusade"
+    },
+    {
+     "name": "Encyclopedia of Alabama: Birmingham Campaign of 1963",
+     "url": "https://encyclopediaofalabama.org/article/birmingham-campaign-of-1963/"
+    },
+    {
+     "name": "NPR (2023)",
+     "url": "https://www.npr.org/2023/05/31/1179125099/birmingham-childrens-crusade-civil-rights-60th-anniversary"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crchurchbomb",
+   "area": "watergate",
+   "level": "state",
+   "state": "AL",
+   "title": "16th Street Baptist Church bombing kills four Black girls; Alabama prosecutors convict three Klansmen in 1977, 2001 and 2002",
+   "grade": "g1",
+   "date": "1963–2002",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On Sunday, September 15, 1963, a Klan dynamite bomb exploded at Birmingham's 16th Street Baptist Church, killing four girls, three aged 14 and one aged 11, and injuring about 20 others. No one was charged for 14 years. Alabama Attorney General Bill Baxley (D) won the murder conviction of Robert Chambliss in 1977; U.S. Attorney Doug Jones, acting as a state prosecutor, won murder convictions of Thomas Blanton Jr. in 2001 and Bobby Frank Cherry in 2002. A fourth suspect, Herman Cash, died uncharged in 1994. Chambliss and Cherry died in prison; Blanton died in prison in 2020.",
+   "response": "The defendants denied involvement. In 2013 Congress awarded the four girls the Congressional Gold Medal.",
+   "sources": [
+    {
+     "name": "National Park Service: 16th Street Baptist Church bombing",
+     "url": "https://www.nps.gov/articles/16thstreetbaptist.htm"
+    },
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/articles/birmingham-church-bombing"
+    },
+    {
+     "name": "ABA Journal: September 15, 1963",
+     "url": "https://www.abajournal.com/magazine/article/september_15_1963"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crfbibomb",
+   "area": "watergate",
+   "level": "executive",
+   "title": "FBI under Hoover identifies church-bombing suspects by 1965 but does not refer charges and closes the case in 1968; tapes withheld for years",
+   "grade": "g4",
+   "date": "1963–1977",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "FBI agents identified Robert Chambliss, Thomas Blanton Jr., Bobby Frank Cherry and Herman Cash as suspects in the 16th Street Baptist Church bombing by 1965. Director J. Edgar Hoover declined to approve arrests, writing that the chance of a successful prosecution was remote, and the bureau closed the investigation in 1968 without charges. Alabama Attorney General Bill Baxley obtained only limited access to FBI files after Hoover's death in 1972; FBI surveillance recordings of Blanton discussing the bombing were not used until his 2001 trial.",
+   "response": "The FBI said in the 1960s that witnesses would not testify and that all-white Alabama juries would not convict. In later years the bureau cooperated with the 1990s reopening and provided the tapes.",
+   "sources": [
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/16thstreetbaptist.htm"
+    },
+    {
+     "name": "HISTORY.com: Remembering the Birmingham church bombing",
+     "url": "https://www.history.com/news/remembering-the-birmingham-church-bombing"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crevers",
+   "area": "watergate",
+   "level": "state",
+   "state": "MS",
+   "title": "Medgar Evers assassinated; Byron De La Beckwith freed by two hung juries in 1964, convicted by Mississippi in 1994 after Sovereignty Commission juror screening is exposed",
+   "grade": "g1",
+   "date": "1963–1997",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "NAACP Mississippi field secretary Medgar Evers was shot dead outside his Jackson home on June 12, 1963. White Citizens' Council member Byron De La Beckwith was tried twice in 1964; both all-white juries deadlocked. In 1989 the Clarion-Ledger reported that Sovereignty Commission files showed the state agency had screened prospective jurors for the defense in the second trial. Hinds County prosecutors reopened the case, and on February 5, 1994, a jury of eight Black and four white jurors convicted Beckwith of murder; he received life, the Mississippi Supreme Court upheld the verdict in 1997, and he died in prison in 2001. Party is set to None because the actor was a private citizen; the 1964 governor, Ross Barnett, was a Democrat.",
+   "response": "Beckwith maintained his innocence. Former Gov. Ross Barnett had shaken his hand in the courtroom during the 1964 trial; commission defenders said juror checks were routine.",
+   "sources": [
+    {
+     "name": "National Park Service: Long-Delayed Justice",
+     "url": "https://www.nps.gov/memy/learn/historyculture/long-delayed-justice.htm"
+    },
+    {
+     "name": "HISTORY.com: Beckwith convicted",
+     "url": "https://www.history.com/this-day-in-history/february-5/beckwith-convicted-of-killing-medgar-evers"
+    },
+    {
+     "name": "Mississippi Today: conviction upheld 1997",
+     "url": "https://mississippitoday.org/2024/12/22/on-this-day-in-1997-byron-de-la-beckwith-murder-coonviction-was-upheld/"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crbarnett",
+   "area": "watergate",
+   "level": "state",
+   "state": "MS",
+   "title": "Gov. Ross Barnett (D) held in civil contempt for blocking James Meredith at Ole Miss; campus riot follows",
+   "grade": "g2",
+   "date": "1962–1964",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "Barnett personally blocked James Meredith's court-ordered admission to the University of Mississippi in September 1962. On September 28 the Fifth Circuit found Barnett, and Lt. Gov. Paul B. Johnson Jr., in civil contempt and ordered fines of $10,000 a day unless he complied. When Meredith was brought onto campus on September 30, a riot against U.S. marshals left two people dead and hundreds injured, and President Kennedy sent federal troops. The criminal contempt case reached the Supreme Court (United States v. Barnett, 1964), which ruled he had no right to a jury trial; the Fifth Circuit later dismissed the charges and Barnett paid no fine and served no jail time.",
+   "response": "Barnett said he was defending Mississippi's sovereignty and segregation; secretly recorded phone calls later showed him negotiating with the Kennedys over how to appear to yield to force.",
+   "sources": [
+    {
+     "name": "Fifth Circuit order (Justia), 313 F.2d",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/F2/313/532/317696/"
+    },
+    {
+     "name": "United States v. Barnett, 376 U.S. 681 (Justia)",
+     "url": "https://supreme.justia.com/cases/federal/us/376/681"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crwallace",
+   "area": "watergate",
+   "level": "state",
+   "state": "AL",
+   "title": "Gov. George Wallace (D) stands in the University of Alabama doorway; Kennedy federalizes the Guard and gives his civil rights address",
+   "grade": "g4",
+   "date": "1963",
+   "year": 1963,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "On June 11, 1963, Wallace, who had pledged 'segregation forever' at his inauguration, stood in the doorway of Foster Auditorium to block the court-ordered enrollment of Vivian Malone and James Hood. Deputy Attorney General Nicholas Katzenbach ordered him to step aside; Kennedy federalized the Alabama National Guard (Executive Order 11111), and Wallace stepped aside after the Guard commander asked him to. That evening Kennedy gave a televised address calling civil rights a moral issue and announced the legislation that became the Civil Rights Act of 1964. Wallace was not prosecuted.",
+   "response": "Wallace said he was defending state sovereignty against federal 'usurpation.' He later renounced segregation and apologized to Black Alabamians in the late 1970s and 1980s.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Alabama: Stand in the Schoolhouse Door",
+     "url": "https://encyclopediaofalabama.org/article/stand-in-the-schoolhouse-door/"
+    },
+    {
+     "name": "NPR (2003): Wallace in the schoolhouse door",
+     "url": "https://www.npr.org/2003/06/11/1294680/wallace-in-the-schoolhouse-door"
+    },
+    {
+     "name": "King Institute: George Wallace",
+     "url": "https://kinginstitute.stanford.edu/wallace-george-corley-jr"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crprice",
+   "area": "watergate",
+   "level": "courts",
+   "title": "United States v. Price: federal conspiracy law reaches private Klansmen who act jointly with Neshoba County officers",
+   "grade": "lw",
+   "date": "1966",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "After the June 1964 murders of James Chaney, Andrew Goodman and Michael Schwerner, federal prosecutors indicted three Neshoba County law officers and 15 private individuals under 18 U.S.C. §§ 241 and 242. A district judge dismissed most counts. On March 28, 1966, the Supreme Court unanimously reversed (383 U.S. 787, Justice Fortas), holding that § 241 covers Fourteenth Amendment rights and that private persons who willfully join state officers in such acts act 'under color' of law. The ruling allowed the 1967 trial in which seven men, including Deputy Cecil Price, were convicted.",
+   "response": "Defendants argued federal law did not reach private conduct. The decision, with United States v. Guest the same day, remains a basis for federal civil-rights prosecutions of officers and their accomplices.",
+   "sources": [
+    {
+     "name": "United States v. Price, 383 U.S. 787 (Justia)",
+     "url": "https://supreme.justia.com/cases/federal/us/383/787/"
+    },
+    {
+     "name": "Cornell LII: text",
+     "url": "https://www.law.cornell.edu/supremecourt/text/383/787"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crkillen",
+   "area": "recent",
+   "level": "state",
+   "state": "MS",
+   "title": "Mississippi convicts Klan organizer Edgar Ray Killen of manslaughter for the 1964 Neshoba County killings, 41 years later",
+   "grade": "g1",
+   "date": "1964–2007",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Killen, a Baptist preacher and Klan organizer, was among those tried federally in 1967 but went free when one juror refused to convict a preacher. Mississippi, which had never brought state charges, indicted him for murder in January 2005. On June 21, 2005, exactly 41 years after the killings of James Chaney, Andrew Goodman and Michael Schwerner, a Neshoba County jury convicted him of three counts of manslaughter, not murder; he was sentenced to three consecutive 20-year terms. The Mississippi Supreme Court upheld the conviction in 2007, and he died in prison in 2018.",
+   "response": "Killen denied involvement. Some victims' relatives said the manslaughter verdict fell short; the state prosecutor was Attorney General Jim Hood (D).",
+   "sources": [
+    {
+     "name": "NPR (2005)",
+     "url": "https://www.npr.org/2005/06/21/4712785/miss-court-convicts-killen-in-deaths-of-civil-rights-workers"
+    },
+    {
+     "name": "CBS News: conviction upheld",
+     "url": "https://www.cbsnews.com/news/court-upholds-conviction-of-ex-kkk-leader/"
+    },
+    {
+     "name": "NPR (2018): Killen dies",
+     "url": "https://www.npr.org/sections/thetwo-way/2018/01/12/577664811/edgar-ray-killen-dies-klansman-behind-civil-rights-workers-murders-in-1964"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crliuzzo",
+   "area": "watergate",
+   "level": "executive",
+   "title": "Viola Liuzzo killed by Klansmen after Selma march; Hoover's FBI spreads smears about her to shift attention from its informant",
+   "grade": "g4",
+   "date": "1965–1983",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Liuzzo, a white Detroit mother of five who had come to help after Bloody Sunday, was shot dead on U.S. 80 in Lowndes County, Alabama, on March 25, 1965, by Klansmen in a car that carried FBI informant Gary Thomas Rowe. Alabama state trials ended in a hung jury and an acquittal; in December 1965 a federal jury convicted Collie Leroy Wilkins, Eugene Thomas and William Orville Eaton of conspiracy to violate her civil rights, and each got 10 years. FBI records released in the late 1970s through the family's litigation showed Director J. Edgar Hoover told officials and passed to the press unfounded claims about her drug use and sexual conduct. In 1983 U.S. District Judge Charles Joiner ruled the government was not liable for her death.",
+   "response": "The FBI said Rowe did not shoot Liuzzo and that his information produced the convictions. The family said the smears compounded their loss; Judge Joiner found Rowe's presence did not make the government responsible.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Alabama: Viola Gregg Liuzzo",
+     "url": "https://encyclopediaofalabama.org/article/viola-gregg-liuzzo/"
+    },
+    {
+     "name": "Civil Rights Litigation Clearinghouse: Liuzzo v. United States",
+     "url": "https://clearinghouse.net/case/16532/"
+    },
+    {
+     "name": "Encyclopedia.com: Liuzzo",
+     "url": "https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/liuzzo-viola-fauver-gregg"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crorangeburg",
+   "area": "watergate",
+   "level": "police",
+   "state": "SC",
+   "title": "Orangeburg massacre: South Carolina Highway Patrol kills three students at S.C. State; nine patrolmen acquitted federally",
+   "grade": "g3",
+   "date": "1968–2003",
+   "year": 1968,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "On the night of February 8, 1968, after days of protests against a segregated bowling alley, state highway patrolmen fired into a crowd of students at South Carolina State College in Orangeburg, killing three young Black men and wounding about 28, many shot in the back or side. The Justice Department charged nine patrolmen with civil rights violations; a federal jury acquitted them in 1969. The only person convicted was activist Cleveland Sellers, jailed on a riot charge; the state pardoned him in 1993. Gov. Robert McNair (D) controlled the patrol; Gov. Jim Hodges (D) apologized in 2001 and Gov. Mark Sanford (R) in writing in 2003.",
+   "response": "McNair and patrol officials said troopers fired after being attacked with thrown objects and possibly gunfire; no evidence of student gunfire was found. McNair later called it one of the saddest events in the state's history.",
+   "sources": [
+    {
+     "name": "NPR (2018): 50 years after the Orangeburg Massacre",
+     "url": "https://www.npr.org/2018/02/10/584757736/50-years-since-the-orangeburg-massacre"
+    },
+    {
+     "name": "HISTORY.com: Orangeburg Massacre",
+     "url": "https://www.history.com/articles/orangeburg-massacre"
+    },
+    {
+     "name": "PBS Frontline: Samuel Hammond Jr.",
+     "url": "https://www.pbs.org/wgbh/frontline/interactive/unresolved/cases/samuel-hammond-jr"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crjacksonstate",
+   "area": "watergate",
+   "level": "police",
+   "state": "MS",
+   "title": "Jackson State: city police and Mississippi Highway Patrol fire into a dormitory, killing two; President's Commission calls it 'unjustified'",
+   "grade": "dt",
+   "date": "1970",
+   "year": 1970,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "Shortly after midnight on May 15, 1970, Jackson city police and Mississippi Highway Patrol officers fired more than 150 rounds in a 28-second fusillade at a crowd outside Alexander Hall at Jackson State College, killing student Phillip Lafayette Gibbs and high-school senior James Earl Green and wounding 12. The President's Commission on Campus Unrest, created by Nixon after Kent State, found the shooting 'an unreasonable, unjustified overreaction' and found no evidence of the sniper the officers cited. County and federal grand juries indicted no one. The governor, John Bell Williams, was a Democrat.",
+   "response": "Officers said they fired at a sniper in the dormitory; the FBI and the commission found no evidence of one. In a civil suit by victims and families (Burton v. Waller), a jury found for the officers and the Fifth Circuit affirmed in 1974.",
+   "sources": [
+    {
+     "name": "TIME: Jackson State shooting history",
+     "url": "https://time.com/5836466/jackson-state-shooting-history"
+    },
+    {
+     "name": "NPR (2010): Jackson State, a tragedy widely forgotten",
+     "url": "https://www.npr.org/2010/05/03/126426361/jackson-state-a-tragedy-widely-forgotten"
+    },
+    {
+     "name": "Mississippi Free Press",
+     "url": "https://www.mississippifreepress.org/42310/students-killed-by-police-after-1970-jsu-protest-remembered-a-senseless-loss-of-two-young-lives"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crmoney1955",
+   "area": "newdeal",
+   "level": "state",
+   "state": "MS",
+   "title": "Lynching of a 14-year-old Black boy near Money, Mississippi; all-white jury acquits the two killers, who later confess in a magazine",
+   "grade": "g3",
+   "date": "1955–2022",
+   "year": 1955,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "In August 1955 a 14-year-old Black boy from Chicago visiting relatives in Leflore County was abducted, beaten and shot after a white woman accused him of whistling at or approaching her; his body was found in the Tallahatchie River. Roy Bryant and J.W. Milam were tried for murder in Sumner, and on September 23, 1955, an all-white, all-male jury acquitted them after about an hour. Protected by double jeopardy, they admitted the killing to Look magazine in 1956. A Leflore County grand jury declined to indict them for kidnapping; Justice Department reviews closed in 2007 and 2021 without new charges.",
+   "response": "The defense argued the body could not be identified. Carolyn Bryant was later reported to have said her testimony was untrue; she denied that before her death in 2023, and a grand jury declined to indict her in 2007.",
+   "sources": [
+    {
+     "name": "EJI: Antilynching Act signed into law",
+     "url": "https://eji.org/news/antilynching-act-signed-into-law/"
+    },
+    {
+     "name": "NPR/MPR: Lynching is now a federal hate crime",
+     "url": "https://www.mprnews.org/story/2022/03/29/npr-lynching-is-now-a-federal-hate-crime-after-a-century-of-blocked-efforts"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crantilynch",
+   "area": "biden",
+   "level": "congress",
+   "title": "Emmett Till Antilynching Act makes lynching a federal hate crime after more than 200 failed bills",
+   "grade": "lw",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "Congress passed the Emmett Till Antilynching Act (H.R. 55) in March 2022, the House by 422–3 and the Senate by unanimous consent, and President Biden signed it on March 29, 2022. It makes conspiracy to commit a hate crime that results in death or serious bodily injury punishable by up to 30 years. Federal anti-lynching bills had been proposed since about 1900; the House passed several before World War II, but Southern senators blocked them, including by filibuster, and the Senate apologized for that failure in 2005.",
+   "response": "Biden said lynching was 'pure terror.' The three House 'no' votes, all Republicans, said existing hate-crime law already covered lynching.",
+   "sources": [
+    {
+     "name": "EJI: Antilynching Act signed into law",
+     "url": "https://eji.org/news/antilynching-act-signed-into-law/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-president-biden-signs-the-emmett-till-anti-lynching-bill-into-law"
+    },
+    {
+     "name": "NPR/MPR News",
+     "url": "https://www.mprnews.org/story/2022/03/29/npr-lynching-is-now-a-federal-hate-crime-after-a-century-of-blocked-efforts"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crunsolved",
+   "area": "recent",
+   "level": "congress",
+   "title": "Emmett Till Unsolved Civil Rights Crime Act (2008) creates DOJ cold-case unit; reauthorized 2016",
+   "grade": "lw",
+   "date": "2008–2016",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Signed by President George W. Bush in October 2008, the Act authorized Justice Department and FBI investigation and prosecution of unsolved civil-rights-era killings committed before 1970, with grants to state and local investigators. Congress reauthorized it on December 16, 2016 (Public Law 114-325, signed by President Obama), extending it to cases through 1979 and requiring DOJ to consult families and civil-rights groups. Most reopened cases were closed without charges because suspects had died; DOJ files periodic reports to Congress.",
+   "response": "Families and advocates criticized slow progress and few prosecutions; DOJ said evidence and witnesses had been lost to time.",
+   "sources": [
+    {
+     "name": "Public Law 114-325 (govinfo)",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-114publ325/html/PLAW-114publ325.htm"
+    },
+    {
+     "name": "Sen. Wicker: renewal of the law",
+     "url": "https://www.wicker.senate.gov/2016/5/wicker-cochran-support-efforts-to-renew-unsolved-civil-rights-crimes-law"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crgroveland",
+   "area": "newdeal",
+   "level": "state",
+   "state": "FL",
+   "title": "Groveland Four: Black men wrongly convicted in 1949 Lake County rape case; Florida pardons them in 2019 and a court exonerates them in 2021",
+   "grade": "g2",
+   "date": "1949–2021",
+   "year": 1949,
+   "president": "Harry S. Truman",
+   "party": "None",
+   "finding": "In July 1949 four young Black men, Ernest Thomas, Samuel Shepherd, Walter Irvin and Charles Greenlee, were accused of raping a white 17-year-old in Lake County, Florida. A posse killed Thomas; the other three were convicted after reported beatings in custody. The U.S. Supreme Court reversed Shepherd's and Irvin's convictions in 1951, and before retrial Sheriff Willis McCall shot both while handcuffed, killing Shepherd; Irvin was reconvicted. The Florida Legislature apologized in 2017; on January 11, 2019, Gov. Ron DeSantis (R) and the Clemency Board unanimously granted posthumous pardons, and on November 22, 2021, a Lake County judge granted Republican State Attorney Bill Gladson's motion to vacate the convictions and dismiss the charges. The 1949 local officials' party is not stated in these sources.",
+   "response": "The accuser told the Clemency Board in 2019 that she stood by her account. DeSantis said 'the truth had been buried' and the pardons were long overdue; Gladson said the prosecutions were a 'complete breakdown of the criminal justice system.'",
+   "sources": [
+    {
+     "name": "Florida Governor's Office (2019)",
+     "url": "https://flgov.com/2019/01/11/governor-ron-desantis-pardons-groveland-four-with-unanimous-executive-clemency-board-approval"
+    },
+    {
+     "name": "NPR (2019)",
+     "url": "https://www.npr.org/2019/01/11/684540515/accused-of-florida-rape-70-years-ago-4-black-men-get-posthumous-pardons"
+    },
+    {
+     "name": "Axios (2021): exonerated after 72 years",
+     "url": "https://www.axios.com/groveland-four-black-men-wrongly-charged-rape-exonerated-fabc548d-85a6-481e-8628-08b99e255fbd.html"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crmccomb",
+   "area": "watergate",
+   "level": "justice",
+   "state": "MS",
+   "title": "McComb, Mississippi: Judge W.H. Watkins gives Klansmen suspended sentences for 1964 bombing campaign, saying they were 'unduly provoked'",
+   "grade": "g4",
+   "date": "1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "During Freedom Summer 1964, Klansmen set off more than a dozen bombs in and around McComb, Pike County, targeting Black homes, churches and the civil-rights Freedom House. Local authorities made arrests only in late September, after Gov. Paul B. Johnson Jr. (D) threatened to send in the National Guard. Nine men pleaded guilty or no contest to charges that carried up to the death penalty; on October 23, 1964, Circuit Judge W.H. Watkins gave them suspended sentences, telling them they had been 'unduly provoked' by civil-rights workers and deserved a second chance. The ruling was not reviewed; Watkins's party is not stated in these sources.",
+   "response": "Watkins said the defendants were mostly young men of good families. Civil-rights groups and national press condemned the sentences as a licence for further violence.",
+   "sources": [
+    {
+     "name": "Mississippi Secretary of State: Bicentennial history",
+     "url": "https://sos.ms.gov/PTV/Bicentennial/inc/html/192.html"
+    },
+    {
+     "name": "TIME (1964): Civil Rights: Do Not Despair",
+     "url": "https://time.com/archive/6809022/civil-rights-do-not-despair"
+    },
+    {
+     "name": "Harvard Crimson (1964): Three arrested for Miss. bombings",
+     "url": "https://thecrimson.com/article/1964/10/2/three-arrested-for-miss-bombings-others"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crusccr",
+   "area": "newdeal",
+   "level": "executive",
+   "title": "U.S. Commission on Civil Rights reports (1959, 1961) document Southern registrars denying Black citizens the vote",
+   "grade": "dt",
+   "date": "1959–1961",
+   "year": 1959,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Created by the Civil Rights Act of 1957, the bipartisan Commission held hearings, including in Montgomery, Alabama, in 1958–59, where some county registrars refused to testify or produce records. Its 1959 and 1961 statutory reports to the President and Congress concluded that discriminatory administration of voter-qualification laws, such as literacy and 'understanding' tests applied only to Black applicants, was a principal source of disenfranchisement, and the 1961 report documented 'Black Belt' counties where few or no Black residents were registered. It recommended federal registrars and limits on literacy tests, measures later enacted in the Voting Rights Act of 1965.",
+   "response": "Southern state officials called the Commission an unconstitutional intrusion; Alabama officials resisted subpoenas for registration records.",
+   "sources": [
+    {
+     "name": "USCCR 1961 report, Book 1: Voting",
+     "url": "https://usccr.gov/files/historical/1961/61-001.pdf"
+    },
+    {
+     "name": "CRMVet: 1959 Commission report on voting",
+     "url": "https://www.crmvet.org/docs/590000_uscrc_vote.pdf"
+    },
+    {
+     "name": "CRMVet: 1961 report on voting",
+     "url": "https://www.crmvet.org/docs/ccr_61_voting.pdf"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crgreensboro",
+   "area": "watergate",
+   "level": "police",
+   "state": "NC",
+   "title": "Greensboro massacre: Klan and Nazis kill five at 1979 rally; police informant involved, killers acquitted, civil jury finds two officers liable",
+   "grade": "g2",
+   "date": "1979–2020",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "None",
+   "finding": "On November 3, 1979, Klansmen and American Nazi Party members drove to a 'Death to the Klan' rally organized by the Communist Workers Party in Greensboro, North Carolina, and shot five marchers dead. Greensboro police informant Edward Dawson had helped rally the Klansmen and told police of their plans; officers were not present when the shooting began. All-white juries acquitted the gunmen of murder in 1980 and of federal civil-rights charges in 1984. In 1985 a federal civil jury found two Greensboro officers, four Klansmen and two Nazis liable for one victim's wrongful death ($351,500, paid by the city). The city council apologized in 2020, acknowledging police foreknowledge and failure to warn the marchers.",
+   "response": "Police said they lost track of the caravan and did not expect violence. The 2006 Greensboro Truth and Reconciliation Commission found the police absence was a significant factor; the council's 2017 statement of 'regret' was followed by the 7–2 apology vote on October 6, 2020.",
+   "sources": [
+    {
+     "name": "WUNC (2020): city council apologizes",
+     "url": "https://www.wunc.org/race-demographics/2020-10-07/greensboro-city-council-apologizes-for-police-role-in-1979-massacre"
+    },
+    {
+     "name": "Greensboro Truth and Reconciliation Commission report",
+     "url": "https://hmcwordpress.humanities.mcmaster.ca/Truthcommissions/wp-content/uploads/2019/01/UnitedStates.Greensboro.TRC_.Report-FULL.pdf"
+    },
+    {
+     "name": "Southern Changes: The Second Greensboro Verdict",
+     "url": "https://southernchanges.digitalscholarship.emory.edu/sc06-3_001/sc06-3_002/"
+    }
+   ],
+   "theme": "civilrights"
   }
  ],
  "links": [
@@ -169,6 +747,216 @@
    "to": "nfaubus",
    "type": "t",
    "why": "Gov. Faubus's 1957 defiance at Little Rock followed the Manifesto's call for resistance by a year."
+  },
+  {
+   "from": "crmassive",
+   "to": "crgriffin",
+   "type": "s",
+   "why": "The Prince Edward County closings that followed Virginia's massive resistance were the subject of Griffin."
+  },
+  {
+   "from": "crgriffin",
+   "to": "kbrown",
+   "type": "s",
+   "why": "Griffin enforced Brown, declaring that 'deliberate speed' had run out."
+  },
+  {
+   "from": "crfreedomride",
+   "to": "crrowe",
+   "type": "t",
+   "why": "FBI informant Rowe took part in the Birmingham attack and later testified about the 15-minute arrangement."
+  },
+  {
+   "from": "crrowe",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "Rowe was a paid FBI informant in the Klan, the subject of a COINTELPRO-era program later examined by the Church Committee."
+  },
+  {
+   "from": "crbham63",
+   "to": "kcra64",
+   "type": "s",
+   "why": "Kennedy announced the civil rights bill that became the 1964 Act weeks after the Birmingham confrontations; sources link the two without calling Birmingham the sole cause."
+  },
+  {
+   "from": "crfreedomride",
+   "to": "crbham63",
+   "type": "t",
+   "why": "Both involve Bull Connor's Birmingham police and Klan violence against civil-rights demonstrators."
+  },
+  {
+   "from": "crbham63",
+   "to": "crchurchbomb",
+   "type": "t",
+   "why": "The church bombed in September 1963 was the staging point for the May 1963 children's marches."
+  },
+  {
+   "from": "crchurchbomb",
+   "to": "crfbibomb",
+   "type": "s",
+   "why": "The FBI's closing of its file and withholding of evidence delayed the state prosecutions until 1977 and 2001–02."
+  },
+  {
+   "from": "crfbibomb",
+   "to": "jlkingwiretap",
+   "type": "t",
+   "why": "In the same period Hoover's FBI was wiretapping Martin Luther King Jr."
+  },
+  {
+   "from": "crsovcom",
+   "to": "crevers",
+   "type": "s",
+   "why": "Sovereignty Commission files showing juror screening for Beckwith's defense helped prompt the 1994 retrial."
+  },
+  {
+   "from": "crwallace",
+   "to": "kcra64",
+   "type": "s",
+   "why": "Kennedy's address the night of Wallace's stand announced the legislation that became the 1964 Act."
+  },
+  {
+   "from": "crbarnett",
+   "to": "nlittlerock",
+   "type": "t",
+   "why": "Like Eisenhower at Little Rock, Kennedy sent federal troops to enforce a desegregation order."
+  },
+  {
+   "from": "crbarnett",
+   "to": "crwallace",
+   "type": "t",
+   "why": "Both governors personally blocked court-ordered university desegregation, Barnett in 1962 and Wallace in 1963."
+  },
+  {
+   "from": "crprice",
+   "to": "shrainey",
+   "type": "s",
+   "why": "Price reinstated the conspiracy indictments that led to the 1967 trial in which Deputy Price was convicted and Sheriff Rainey acquitted."
+  },
+  {
+   "from": "shrainey",
+   "to": "crkillen",
+   "type": "s",
+   "why": "Killen went free in the 1967 federal trial on a hung jury and was convicted by Mississippi in 2005."
+  },
+  {
+   "from": "crwallace",
+   "to": "crbham63",
+   "type": "t",
+   "why": "Wallace's stand came weeks after the Birmingham crisis, and Kennedy addressed both the same evening."
+  },
+  {
+   "from": "crmoney1955",
+   "to": "crantilynch",
+   "type": "s",
+   "why": "The 2022 Act is named for the 14-year-old victim of the 1955 lynching."
+  },
+  {
+   "from": "crmoney1955",
+   "to": "crunsolved",
+   "type": "s",
+   "why": "The 2008 cold-case law is named for the same victim, and DOJ reopened his case under federal review."
+  },
+  {
+   "from": "crunsolved",
+   "to": "crkillen",
+   "type": "t",
+   "why": "Killen's 2005 conviction was part of the wave of reopened civil-rights cases that Congress cited when passing the cold-case law."
+  },
+  {
+   "from": "crrowe",
+   "to": "crliuzzo",
+   "type": "t",
+   "why": "FBI informant Rowe was in the car when Liuzzo was shot."
+  },
+  {
+   "from": "crliuzzo",
+   "to": "kvra65",
+   "type": "t",
+   "why": "Liuzzo was killed the day the Selma-to-Montgomery march ended; Johnson signed the Voting Rights Act that August."
+  },
+  {
+   "from": "crliuzzo",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "Hoover's smear of Liuzzo came from the same FBI leadership that ran COINTELPRO."
+  },
+  {
+   "from": "crorangeburg",
+   "to": "crjacksonstate",
+   "type": "t",
+   "why": "Both were state highway patrol shootings of Black college students in the South in which no officer was convicted."
+  },
+  {
+   "from": "crjacksonstate",
+   "to": "fekentstate",
+   "type": "t",
+   "why": "Jackson State came 11 days after Kent State, and the same presidential commission examined both."
+  },
+  {
+   "from": "crorangeburg",
+   "to": "pbattica",
+   "type": "t",
+   "why": "Attica, Orangeburg and Jackson State were deadly uses of state force in the same era that commissions later criticized."
+  },
+  {
+   "from": "crgroveland",
+   "to": "shmccall",
+   "type": "s",
+   "why": "Sheriff McCall led the Groveland arrests and shot two handcuffed defendants in 1951, killing one."
+  },
+  {
+   "from": "crusccr",
+   "to": "kvra65",
+   "type": "s",
+   "why": "The Commission's recommendations for federal registrars and limits on literacy tests were later enacted in the Voting Rights Act."
+  },
+  {
+   "from": "crusccr",
+   "to": "lrgomillion",
+   "type": "t",
+   "why": "The Commission's 1958–59 Alabama hearings examined Macon County, where the Tuskegee boundary law struck down in Gomillion excluded Black voters."
+  },
+  {
+   "from": "crmccomb",
+   "to": "crprice",
+   "type": "t",
+   "why": "Both arose from Freedom Summer 1964 Klan violence in Mississippi, where state courts left federal prosecution as the main remedy."
+  },
+  {
+   "from": "crmccomb",
+   "to": "crsovcom",
+   "type": "t",
+   "why": "Both reflect Mississippi state institutions of the era shielding segregationist violence."
+  },
+  {
+   "from": "crgreensboro",
+   "to": "crrowe",
+   "type": "t",
+   "why": "In both cases a law-enforcement informant inside a Klan group knew of planned violence that was not prevented."
+  },
+  {
+   "from": "crwoodard",
+   "to": "crgroveland",
+   "type": "t",
+   "why": "Both 1940s cases involved Southern local law officers' violence against Black men in custody without conviction."
+  },
+  {
+   "from": "crtrumancomm",
+   "to": "crusccr",
+   "type": "t",
+   "why": "Truman's 1946 committee was a precursor to the permanent Commission Congress created in 1957."
+  },
+  {
+   "from": "crsovcom",
+   "to": "wcointelpro",
+   "type": "t",
+   "why": "Mississippi's state spying on civil-rights activists ran alongside the FBI's COINTELPRO surveillance of the same movement."
+  },
+  {
+   "from": "crevers",
+   "to": "crchurchbomb",
+   "type": "t",
+   "why": "Both 1963 Klan-era killings were prosecuted successfully only decades later after cases were reopened."
   }
  ]
 }

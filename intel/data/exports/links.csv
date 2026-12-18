@@ -2729,3 +2729,44 @@ L2727,pqmosby,pqsethwilliams,timing_or_shared_actors,Both were elected big-city 
 L2728,pqsethwilliams,swkealoha,timing_or_shared_actors,Both are prosecutors convicted of federal crimes tied to personal finances.
 L2729,pqdekraai,pqbrady,timing_or_shared_actors,The Orange County informant scandal turned on undisclosed evidence covered by Brady and Massiah rules.
 L2730,pqfoxx,pqwillis,timing_or_shared_actors,Both are elected Democratic prosecutors whom court-appointed or appellate bodies faulted over handling of high-profile cases.
+L2731,crwoodard,crtrumancomm,documented_sequence,"Truman created the civil-rights committee a month after Shull's acquittal, and sources cite the Woodard case as one prompt."
+L2732,crmanifesto,kbrown,documented_sequence,The Manifesto was written to denounce and urge resistance to Brown v. Board of Education.
+L2733,crmanifesto,crmassive,documented_sequence,The Manifesto commended the state resistance that Virginia's school-closing laws put into practice.
+L2734,crmassive,kbrown,documented_sequence,Virginia's school-closing laws were passed to avoid complying with Brown.
+L2735,crsovcom,kbrown,documented_sequence,Mississippi created the Sovereignty Commission in 1956 in response to Brown and federal desegregation pressure.
+L2736,crmanifesto,nfaubus,timing_or_shared_actors,Gov. Faubus's 1957 defiance at Little Rock followed the Manifesto's call for resistance by a year.
+L2737,crmassive,crgriffin,documented_sequence,The Prince Edward County closings that followed Virginia's massive resistance were the subject of Griffin.
+L2738,crgriffin,kbrown,documented_sequence,"Griffin enforced Brown, declaring that 'deliberate speed' had run out."
+L2739,crfreedomride,crrowe,timing_or_shared_actors,FBI informant Rowe took part in the Birmingham attack and later testified about the 15-minute arrangement.
+L2740,crrowe,wcointelpro,timing_or_shared_actors,"Rowe was a paid FBI informant in the Klan, the subject of a COINTELPRO-era program later examined by the Church Committee."
+L2741,crbham63,kcra64,documented_sequence,Kennedy announced the civil rights bill that became the 1964 Act weeks after the Birmingham confrontations; sources link the two without calling Birmingham the sole cause.
+L2742,crfreedomride,crbham63,timing_or_shared_actors,Both involve Bull Connor's Birmingham police and Klan violence against civil-rights demonstrators.
+L2743,crbham63,crchurchbomb,timing_or_shared_actors,The church bombed in September 1963 was the staging point for the May 1963 children's marches.
+L2744,crchurchbomb,crfbibomb,documented_sequence,The FBI's closing of its file and withholding of evidence delayed the state prosecutions until 1977 and 2001–02.
+L2745,crfbibomb,jlkingwiretap,timing_or_shared_actors,In the same period Hoover's FBI was wiretapping Martin Luther King Jr.
+L2746,crsovcom,crevers,documented_sequence,Sovereignty Commission files showing juror screening for Beckwith's defense helped prompt the 1994 retrial.
+L2747,crwallace,kcra64,documented_sequence,Kennedy's address the night of Wallace's stand announced the legislation that became the 1964 Act.
+L2748,crbarnett,nlittlerock,timing_or_shared_actors,"Like Eisenhower at Little Rock, Kennedy sent federal troops to enforce a desegregation order."
+L2749,crbarnett,crwallace,timing_or_shared_actors,"Both governors personally blocked court-ordered university desegregation, Barnett in 1962 and Wallace in 1963."
+L2750,crprice,shrainey,documented_sequence,Price reinstated the conspiracy indictments that led to the 1967 trial in which Deputy Price was convicted and Sheriff Rainey acquitted.
+L2751,shrainey,crkillen,documented_sequence,Killen went free in the 1967 federal trial on a hung jury and was convicted by Mississippi in 2005.
+L2752,crwallace,crbham63,timing_or_shared_actors,"Wallace's stand came weeks after the Birmingham crisis, and Kennedy addressed both the same evening."
+L2753,crmoney1955,crantilynch,documented_sequence,The 2022 Act is named for the 14-year-old victim of the 1955 lynching.
+L2754,crmoney1955,crunsolved,documented_sequence,"The 2008 cold-case law is named for the same victim, and DOJ reopened his case under federal review."
+L2755,crunsolved,crkillen,timing_or_shared_actors,Killen's 2005 conviction was part of the wave of reopened civil-rights cases that Congress cited when passing the cold-case law.
+L2756,crrowe,crliuzzo,timing_or_shared_actors,FBI informant Rowe was in the car when Liuzzo was shot.
+L2757,crliuzzo,kvra65,timing_or_shared_actors,Liuzzo was killed the day the Selma-to-Montgomery march ended; Johnson signed the Voting Rights Act that August.
+L2758,crliuzzo,wcointelpro,timing_or_shared_actors,Hoover's smear of Liuzzo came from the same FBI leadership that ran COINTELPRO.
+L2759,crorangeburg,crjacksonstate,timing_or_shared_actors,Both were state highway patrol shootings of Black college students in the South in which no officer was convicted.
+L2760,crjacksonstate,fekentstate,timing_or_shared_actors,"Jackson State came 11 days after Kent State, and the same presidential commission examined both."
+L2761,crorangeburg,pbattica,timing_or_shared_actors,"Attica, Orangeburg and Jackson State were deadly uses of state force in the same era that commissions later criticized."
+L2762,crgroveland,shmccall,documented_sequence,"Sheriff McCall led the Groveland arrests and shot two handcuffed defendants in 1951, killing one."
+L2763,crusccr,kvra65,documented_sequence,The Commission's recommendations for federal registrars and limits on literacy tests were later enacted in the Voting Rights Act.
+L2764,crusccr,lrgomillion,timing_or_shared_actors,"The Commission's 1958–59 Alabama hearings examined Macon County, where the Tuskegee boundary law struck down in Gomillion excluded Black voters."
+L2765,crmccomb,crprice,timing_or_shared_actors,"Both arose from Freedom Summer 1964 Klan violence in Mississippi, where state courts left federal prosecution as the main remedy."
+L2766,crmccomb,crsovcom,timing_or_shared_actors,Both reflect Mississippi state institutions of the era shielding segregationist violence.
+L2767,crgreensboro,crrowe,timing_or_shared_actors,In both cases a law-enforcement informant inside a Klan group knew of planned violence that was not prevented.
+L2768,crwoodard,crgroveland,timing_or_shared_actors,Both 1940s cases involved Southern local law officers' violence against Black men in custody without conviction.
+L2769,crtrumancomm,crusccr,timing_or_shared_actors,Truman's 1946 committee was a precursor to the permanent Commission Congress created in 1957.
+L2770,crsovcom,wcointelpro,timing_or_shared_actors,Mississippi's state spying on civil-rights activists ran alongside the FBI's COINTELPRO surveillance of the same movement.
+L2771,crevers,crchurchbomb,timing_or_shared_actors,Both 1963 Klan-era killings were prosecuted successfully only decades later after cases were reopened.
