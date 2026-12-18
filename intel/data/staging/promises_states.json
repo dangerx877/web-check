@@ -285,6 +285,276 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bsrauner40",
+   "area": "trump1",
+   "level": "state",
+   "state": "IL",
+   "title": "Gov. Bruce Rauner (R-IL) signs abortion-funding bill HB 40 after his office said he would veto it",
+   "grade": "bp",
+   "date": "2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In April 2017 Rauner's office stated at least three times that he opposed HB 40, which extended Medicaid and state-employee insurance coverage to abortion and removed a 'trigger' provision, and said he would veto it if it passed. On September 28, 2017 he signed it. Abortion-rights group Personal PAC had earlier accused him of breaking his word when his office signaled the veto, and conservatives accused him of breaking the veto pledge after he signed. Ballotpedia's fact check found the veto statements were made, though his office later called him undecided.",
+   "response": "Rauner said HB 40 addressed 'very difficult, very emotional issues' and that he did not believe a woman's access to abortion should depend on her income or insurance.",
+   "sources": [
+    {
+     "name": "WBEZ",
+     "url": "https://www.wbez.org/chicago/2017/09/28/gov-bruce-rauner-signs-abortion-bill-that-he-vowed-to-veto"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Fact_check/Did_Gov._Bruce_Rauner_flip-flop_on_abortion_bill"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/2017/4/14/18395325/gov-rauner-plans-to-veto-abortion-protection-trigger-bill"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bssandoval",
+   "area": "recent",
+   "level": "state",
+   "state": "NV",
+   "title": "Gov. Brian Sandoval (R-NV) signs the largest tax package in Nevada history after no-new-taxes campaigns",
+   "grade": "bp",
+   "date": "2010–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Sandoval won office in 2010 promising no tax increases. In January 2015 he proposed about $1.1 billion in new and extended taxes for K-12 education, and the Legislature passed roughly $1.4 billion in new and extended taxes, including a new commerce (gross-receipts) tax, a higher cigarette tax and permanent extension of temporary taxes. Americans for Tax Reform and the Cato Institute criticized the reversal; the package passed with bipartisan votes.",
+   "response": "Sandoval said Nevada's schools ranked near the bottom nationally and needed sustained funding, and that diversifying revenue was the responsible choice; he called education his top priority.",
+   "sources": [
+    {
+     "name": "Cato Institute",
+     "url": "https://clips.cato.org/sites/default/files/Edwards_Ely_Gov.pdf"
+    },
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2016/mar/29/michael-roberson/candidate-claiming-nevada-cut-taxes-2015-doesnt-pa"
+    },
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://m.washingtontimes.com/news/2015/jan/18/nevada-governor-its-time-to-raise-taxes-boost-educ/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsdesantiscit",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Gov. Ron DeSantis (R-FL): pledge to reduce the corporate income tax rated Promise Broken",
+   "grade": "bp",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "PolitiFact Florida's DeSant-O-Meter tracked DeSantis's 2018 campaign promise to reduce Florida's corporate income tax and rated it Promise Broken. Florida's rate was temporarily lowered for 2019–2021 under an automatic adjustment tied to federal tax changes, and it returned to 5.5% in 2022. The same tracker rated 5 of 15 tracked promises Kept, 6 Compromise and 2 Broken.",
+   "response": "DeSantis's office pointed to other business tax relief, including commercial-lease sales tax cuts and broad-based tax holidays, and to Florida's strong economy and budget surpluses.",
+   "sources": [
+    {
+     "name": "PolitiFact Florida",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter/promise/1506/reduce-corporate-income-tax/"
+    },
+    {
+     "name": "PolitiFact Florida (tracker)",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsdesantistv",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Gov. Ron DeSantis (R-FL): pledge to cut Florida's TV and cell-phone tax rated Promise Broken",
+   "grade": "bp",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "DeSantis promised in his 2018 campaign to reduce Florida's communications services tax on TV, cable and cell phone bills, among the highest in the nation. After four years PolitiFact Florida found little substantive change to the tax and rated the promise Broken.",
+   "response": "A spokesperson for the governor pointed to a 2022 bill that created sales-tax holidays as tax relief for Floridians.",
+   "sources": [
+    {
+     "name": "PolitiFact Florida",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter/promise/1505/reduce-tv-and-cell-phone-tax"
+    },
+    {
+     "name": "PolitiFact Florida (tracker)",
+     "url": "https://www.politifact.com/florida/promises/desant-o-meter"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsnewsomhomes",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Gov. Gavin Newsom (D-CA) falls far short of pledge to build 3.5 million homes by 2025",
+   "grade": "bp",
+   "date": "2017–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Campaigning in 2017–2018, Newsom pledged that California would build 3.5 million new homes by 2025, a goal derived from a 2016 McKinsey study and requiring roughly four times the existing construction pace. CalMatters reported in 2022 that only about 13% of that number had even been permitted; Census Bureau data cited later showed about 737,000 new privately owned units over the period, around a fifth of the goal. In 2022 Newsom shifted to a target of 2.5 million homes planned by 2030.",
+   "response": "Newsom said 3.5 million 'was always a stretch goal' meant to signal the scale of the shortage, and pointed to dozens of laws he signed to speed approvals and his enforcement against cities that blocked housing.",
+   "sources": [
+    {
+     "name": "CalMatters/KQED",
+     "url": "https://www.kqed.org/news/11930679/newsom-campaigned-on-building-3-5-million-homes-he-hasnt-gotten-even-close"
+    },
+    {
+     "name": "CalMatters",
+     "url": "https://calmatters.org/commentary/2025/10/newsom-housing-production-progress-california/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsflorio",
+   "area": "modern",
+   "level": "state",
+   "state": "NJ",
+   "title": "Gov. Jim Florio (D-NJ) signs $2.8 billion tax increase after saying there was 'no need for new taxes'",
+   "grade": "bp",
+   "date": "1989–1990",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "During the 1989 campaign Florio said, 'You can write this statement down: Florio feels there is no need for new taxes.' In June 1990, months after taking office facing a large deficit and a school-funding court ruling, he signed income- and sales-tax increases totaling about $2.8 billion. His approval fell to 18% by September 1990, Republicans won veto-proof legislative majorities in 1991, and he lost re-election narrowly in 1993.",
+   "response": "Florio said he inherited a deficit far larger than disclosed and needed money to comply with the state Supreme Court's Abbott v. Burke school-funding decision and to provide property-tax relief.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1990/0622/aflor.html"
+    },
+    {
+     "name": "Rutgers Center on the American Governor",
+     "url": "https://governors.rutgers.edu/?p=7057"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/education/1990-tax-increase-may-not-sink-n-j-s-florio-after-all/1993/10"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsweicker",
+   "area": "modern",
+   "level": "state",
+   "state": "CT",
+   "title": "Gov. Lowell Weicker (I-CT) enacts a state income tax after campaigning against one",
+   "grade": "bp",
+   "date": "1990–1991",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Independent",
+   "finding": "In the final week of his 1990 race, Weicker, running as an independent, aired television ads opposing a personal income tax for Connecticut. Facing a large budget deficit, he proposed one in his first budget and, after a months-long standoff and partial state shutdown, signed Connecticut's first broad personal income tax in August 1991, paired with a corporate-tax cut. Tens of thousands protested at the Capitol.",
+   "response": "Weicker said the deficit left no responsible alternative and that an income tax was fairer than relying on sales and business taxes; he did not seek re-election in 1994.",
+   "sources": [
+    {
+     "name": "Reason",
+     "url": "https://reason.com/1992/06/01/read-our-lips/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsbranstadmed",
+   "area": "trump1",
+   "level": "state",
+   "state": "IA",
+   "title": "Iowa Medicaid privatization (Govs. Branstad and Reynolds, R) misses promised $232 million first-year savings",
+   "grade": "bp",
+   "date": "2015–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Gov. Terry Branstad ordered Iowa's Medicaid program shifted to private managed-care companies in 2016, declaring the move would save $232 million in fiscal 2018. Gov. Kim Reynolds, who succeeded him in 2017, continued the program. State estimates fell to $47 million and then $141 million; State Auditor Mary Mosiman (R) calculated fiscal 2018 savings at about $126 million and found the shift 'was implemented without establishing a reliable methodology for calculating cost savings.'",
+   "response": "Reynolds's office said Iowa, like 39 other states, moved to managed care because Medicaid costs were growing at an unsustainable rate, and that support for the approach remained strong.",
+   "sources": [
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://m.washingtontimes.com/news/2018/jan/6/report-privatized-medicaid-saving-iowa-less-than-p/"
+    },
+    {
+     "name": "Iowa Public Radio",
+     "url": "https://www.iowapublicradio.org/ipr-news/2018-06-13/iowa-medicaid-director-estimates-privatization-savings-questions-remain"
+    },
+    {
+     "name": "Managed Healthcare Executive",
+     "url": "https://managedhealthcareexecutive.com/view/in-iowa-audits-and-lawsuits-plague-medicaid-managed-care"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsbevin",
+   "area": "recent",
+   "level": "state",
+   "state": "KY",
+   "title": "Gov. Matt Bevin (R-KY) drops pledge to 'immediately' reverse Kentucky's Medicaid expansion",
+   "grade": "bp",
+   "date": "2015–2019",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "At the start of his 2015 campaign Bevin promised to reverse the Affordable Care Act Medicaid expansion 'immediately.' He walked the promise back before the election and, once in office, sought instead a federal waiver adding work and premium requirements. Federal courts blocked that waiver twice (2018 and 2019), and the expansion remained in place when he left office. The repeal was his own reversal; the substitute plan was blocked by courts.",
+   "response": "Bevin said he intended to 'transform the way in which Medicaid is delivered in Kentucky' rather than abruptly end coverage, and argued the expansion was unaffordable without reforms.",
+   "sources": [
+    {
+     "name": "Talking Points Memo",
+     "url": "https://talkingpointsmemo.com/dc/bevin-medicaid-expansion-plays"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2015/12/08/458887771/plans-to-roll-back-medicaid-expansion-doesn-t-seem-to-worry-rural-kentuckians"
+    },
+    {
+     "name": "Louisville Public Media",
+     "url": "https://lpm.org/news/2015-12-30/bevin-announces-first-steps-toward-medicaid-expansion-changes"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsabbottgrid",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Gov. Greg Abbott (R-TX) says 'everything that needed to be done was done' to fix the grid, then says no one can guarantee it",
+   "grade": "bp",
+   "date": "2021–2022",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After the February 2021 winter storm blackouts, in which state officials eventually counted 246 deaths, Abbott said in June 2021 that 'everything that needed to be done was done to fix the power grid in Texas,' and later that fall said he could guarantee the lights would stay on. Experts said the 2021 laws left key gaps, including no firm weatherization standards for gas supply until later rulemaking. In January 2022 Abbott said 'no one can guarantee' there would be no outages; a December 2021 Texas Tribune investigation found his office had pressed regulators to put a positive spin on grid readiness.",
+   "response": "Abbott said the Legislature passed comprehensive reforms, that power plants had been weatherized, and that his caveat referred to local distribution outages from ice and downed lines rather than grid failure.",
+   "sources": [
+    {
+     "name": "Texas Tribune / KERA",
+     "url": "https://www.keranews.org/government/2021-12-28/gov-greg-abbott-intervened-to-put-a-positive-spin-on-texas-power-grid"
+    },
+    {
+     "name": "Rolling Stone",
+     "url": "https://www.rollingstone.com/politics/politics-news/greg-abbott-texas-power-promise-winter-storm-1294015/"
+    },
+    {
+     "name": "NBC DFW",
+     "url": "https://nbcdfw.com/news/politics/lone-star-politics/gov-abbott-talks-about-power-grid-failure-one-year-later/2891178"
+    }
+   ],
+   "collection": "promises"
   }
  ],
  "links": [

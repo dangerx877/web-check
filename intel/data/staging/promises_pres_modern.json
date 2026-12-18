@@ -559,6 +559,190 @@
      "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
     }
    ]
+  },
+  {
+   "id": "bmbidenminwage",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's $15 federal minimum wage promise: Promise Broken after Senate blocks it",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2025",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden campaigned on raising the federal minimum wage to $15 an hour. The increase was included in the House version of the 2021 American Rescue Plan but dropped after the Senate parliamentarian ruled it out of order under reconciliation rules, and a Senate attempt to add it failed with seven Democrats and independent Angus King joining Republicans in opposition. The federal minimum stayed at $7.25 throughout his term; he raised it to $15 for federal contractors and federal employees by executive action. PolitiFact rated the promise Promise Broken. Blocked by Congress.",
+   "response": "Biden said he supported the $15 wage but would not have the vice president overrule the parliamentarian, and pointed to the contractor wage order.",
+   "sources": [
+    {
+     "name": "PolitiFact Biden Promise Tracker: increase federal minimum wage to $15/hour",
+     "url": "https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/1575/increase-federal-minimum-wage-15hour"
+    },
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    }
+   ]
+  },
+  {
+   "id": "bmbidendrilling",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's pledge of no new drilling on federal lands; Willow approved and lease sales resume",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden pledged in the 2020 campaign to ban new oil and gas permitting on public lands and waters and, in a March 2020 debate, said 'no more drilling on federal lands, period.' His January 2021 leasing pause was blocked by a federal court in Louisiana; the 2022 Inflation Reduction Act tied new wind and solar leasing to continued oil and gas lease sales; and in March 2023 his administration approved ConocoPhillips' Willow project in Alaska on existing leases. PolitiFact rated the related pledge Promise Broken and found he 'flip-flopped' on allowing new oil projects. Partly constrained by courts and Congress, partly his own approval decisions.",
+   "response": "The administration said Willow's leases predated Biden and that denial would likely lose in court, and that the IRA's leasing requirements were the price of its climate provisions.",
+   "sources": [
+    {
+     "name": "PolitiFact: Biden flip-flopped on allowing new oil projects",
+     "url": "https://politifact.com/factchecks/2023/mar/15/joe-biden/president-joe-biden-flip-flopped-allowing-new-oil/"
+    },
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    }
+   ]
+  },
+  {
+   "id": "bmbidenstudentdebt",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's broad student-debt cancellation struck down by the Supreme Court",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden campaigned on canceling at least $10,000 of federal student debt per borrower. In August 2022 he announced cancellation of up to $10,000 ($20,000 for Pell Grant recipients) under the HEROES Act; in Biden v. Nebraska (June 30, 2023) the Supreme Court ruled 6–3 the plan exceeded his authority, and a successor plan and the SAVE repayment plan were also blocked in court. Through narrower existing programs such as Public Service Loan Forgiveness and income-driven repayment fixes, his administration approved roughly $180 billion in relief for about 5 million borrowers. Broad cancellation was blocked by the courts.",
+   "response": "Biden said the Court's ruling was wrong and that he would use other legal authorities, citing the targeted relief approved under existing programs.",
+   "sources": [
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    },
+    {
+     "name": "PolitiFact: Biden halfway through his term",
+     "url": "https://politifact.com/article/2023/jan/19/joe-biden-halfway-through-his-term-heres-how-many/"
+    }
+   ]
+  },
+  {
+   "id": "bmtrump2grocery",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's promise to bring grocery prices down 'starting on day one'; prices keep rising",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "During the 2024 campaign Trump promised to 'immediately bring prices down, starting on day one,' including groceries. Consumer Price Index data show grocery prices rose about 3.4% from January 2025 through August 2026 (seasonally adjusted), per a CNN fact check, and a USDA-based analysis found food prices in February 2026 were 3.1% higher than a year earlier; some items such as eggs fell. Economists linked part of the increase to new tariffs, though food prices reflect many factors.",
+   "response": "Trump has said grocery prices have come 'way down' and blamed inflation under Biden; fact-checkers rated those claims false. In late 2025 he exempted some food imports from tariffs.",
+   "sources": [
+    {
+     "name": "CNN via KEYT: fact check, Trump claims grocery prices have come way down (Sept 2026)",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/09/28/fact-check-trump-lies-again-that-grocery-prices-have-come-way-down-this-term/"
+    },
+    {
+     "name": "HuffPost via Yahoo: Trump promised lower food prices on day 1",
+     "url": "https://www.yahoo.com/news/trump-promised-lower-food-prices-120031203.html"
+    },
+    {
+     "name": "PBS NewsHour: fact-checking Trump's one-year press briefing",
+     "url": "https://www.pbs.org/newshour/amp/politics/fact-checking-trumps-marathon-press-briefing-at-one-year-mark-of-his-second-term"
+    }
+   ]
+  },
+  {
+   "id": "bmtrump2ukraine",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's promise to end the Russia-Ukraine war 'in 24 hours'; war continues nearly two years later",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2023–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump repeatedly said during the 2024 campaign that he would end Russia's war in Ukraine within 24 hours, in some versions before taking office. The war did not end; PolitiFact rated the pledge broken, and as of December 2026 fighting continued despite repeated U.S.-brokered talks and short ceasefire announcements. Russia's and Ukraine's positions, not only U.S. choices, determine whether the war ends.",
+   "response": "In March 2025 Trump said he was 'being a little bit sarcastic' when he made the pledge; envoy Keith Kellogg joked the team 'didn't say what day, what year.' Trump has blamed both Putin and Zelensky at different times for the lack of a deal.",
+   "sources": [
+    {
+     "name": "Yahoo News: Trump says he was 'a little bit sarcastic' about 24-hour pledge",
+     "url": "https://www.yahoo.com/news/trump-says-being-little-bit-233827556.html"
+    },
+    {
+     "name": "Yahoo News: Trump misses his own deadline to end Ukraine war",
+     "url": "https://www.yahoo.com/news/trump-misses-own-deadline-end-171400609.html"
+    },
+    {
+     "name": "Euronews: can Donald Trump end the war in Ukraine?",
+     "url": "https://www.euronews.com/2025/01/17/can-donald-trump-put-an-end-to-the-war-in-ukraine"
+    }
+   ]
+  },
+  {
+   "id": "bmtrump2epstein",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's pledge to release the Epstein files reversed in 2025; release came only under a law Congress forced",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In the 2024 campaign Trump said he would likely release the Epstein files, and Attorney General Pam Bondi said in February 2025 that a client list was 'sitting on my desk.' On July 7, 2025 a DOJ-FBI memo said there was no client list and no further disclosure was warranted; Trump called the issue a 'hoax' and opposed a House discharge petition before reversing and signing the Epstein Files Transparency Act on November 19, 2025. DOJ missed the Act's December deadline and released about 3 million pages on January 30, 2026 while withholding millions more. The promise was kept only in part, late, and under statutory compulsion; appearing in the files is not evidence of wrongdoing.",
+   "response": "Trump said he had 'nothing to hide,' that Democrats were using the files to distract from his successes, and that he signed the law once the House vote was certain; DOJ cited victim privacy and child sexual abuse material for withholdings.",
+   "sources": [
+    {
+     "name": "Axios: DOJ-FBI memo says no Epstein client list (July 2025)",
+     "url": "https://www.axios.com/2025/07/07/jeffrey-epstein-suicide-client-list-trump-administration"
+    },
+    {
+     "name": "NPR: Epstein files bill House vote",
+     "url": "https://www.npr.org/2025/11/18/nx-s1-5611438/epstein-files-bill-house-vote"
+    },
+    {
+     "name": "ABC News: DOJ releasing additional Epstein material",
+     "url": "https://www.abcnews.com/US/doj-releasing-additional-material-epstein-files/story?id=129680518"
+    }
+   ]
+  },
+  {
+   "id": "bmtrump2medicaid",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump said Medicaid would not be 'touched'; his 2025 budget law cuts projected Medicaid spending by over $900 billion",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump repeatedly said Medicaid would not be cut, telling Fox News in February 2025 that Medicaid and Medicare 'none of that stuff is going to be touched' apart from fraud. The One Big Beautiful Bill Act he signed on July 4, 2025 adds work requirements, more frequent eligibility checks and limits on provider taxes; CBO estimated it reduces federal Medicaid spending by more than $900 billion over ten years and, with other provisions, leaves about 10 million more people uninsured in 2034. Supporters dispute calling slower growth a 'cut,' since total spending still rises.",
+   "response": "Trump and HHS Secretary Kennedy said the law only targets 'waste, fraud and abuse' and that 'your Medicaid is left alone'; CNN and FactCheck.org found those claims false or misleading.",
+   "sources": [
+    {
+     "name": "FactCheck.org: CBO breakdown on Medicaid losses and uninsured",
+     "url": "https://www.factcheck.org/2025/07/the-cbo-breakdown-on-medicaid-losses-increase-in-uninsured/"
+    },
+    {
+     "name": "CBS News: Trump's pitch for the budget bill doesn't match the facts",
+     "url": "https://www.cbsnews.com/news/trump-big-beautiful-budget-bill-facts"
+    },
+    {
+     "name": "ABC News via Yahoo: times Trump said he wouldn't cut Medicaid",
+     "url": "https://www.yahoo.com/news/times-trump-said-wouldnt-cut-201427529.html"
+    }
+   ]
   }
  ],
  "links": [
@@ -669,6 +853,84 @@
    "to": "bmtrumpaca",
    "type": "t",
    "why": "Both promises about the ACA — keeping plans and replacing the law — failed under successive presidents."
+  },
+  {
+   "from": "bmbidenstudentdebt",
+   "to": "pstudentloans",
+   "type": "s",
+   "why": "The cancellation promise was blocked by the Supreme Court's Biden v. Nebraska ruling."
+  },
+  {
+   "from": "bmbidenstudentdebt",
+   "to": "pisave",
+   "type": "s",
+   "why": "After the main plan fell, the SAVE repayment plan was also blocked in court."
+  },
+  {
+   "from": "bmbidendrilling",
+   "to": "pira",
+   "type": "s",
+   "why": "The Inflation Reduction Act required oil and gas lease sales as a condition of renewable leasing, constraining the no-drilling pledge."
+  },
+  {
+   "from": "bmbidenminwage",
+   "to": "bmclintonhealth",
+   "type": "t",
+   "why": "Both promises failed in a Senate controlled by the president's own party."
+  },
+  {
+   "from": "bmtrump2grocery",
+   "to": "econ",
+   "type": "t",
+   "why": "Both concern Trump's claims about prices and tariffs contradicted by government data."
+  },
+  {
+   "from": "bmtrump2grocery",
+   "to": "tariffs",
+   "type": "t",
+   "why": "The 2025 tariffs were in force while grocery prices rose; their share of the increase is disputed."
+  },
+  {
+   "from": "bmtrump2ukraine",
+   "to": "pukrainehold",
+   "type": "t",
+   "why": "Trump's second-term Ukraine diplomacy follows his first-term aid hold, which GAO found unlawful."
+  },
+  {
+   "from": "bmtrump2epstein",
+   "to": "epefta",
+   "type": "s",
+   "why": "Congress passed the Transparency Act after the administration declined further release in July 2025."
+  },
+  {
+   "from": "bmtrump2epstein",
+   "to": "epsteinDOJ",
+   "type": "s",
+   "why": "DOJ's shifting handling of the files is the record of the reversed pledge."
+  },
+  {
+   "from": "bmtrump2epstein",
+   "to": "epdojdump",
+   "type": "s",
+   "why": "The January 2026 release was the partial, late fulfilment compelled by the Act."
+  },
+  {
+   "from": "bmtrump2medicaid",
+   "to": "zobbbadet",
+   "type": "t",
+   "why": "The same 2025 budget law that cut projected Medicaid spending funded the ICE detention expansion."
+  },
+  {
+   "from": "bmtrump2medicaid",
+   "to": "kmedicare",
+   "type": "t",
+   "why": "The 2025 law reduces projected spending on the program created by the 1965 Medicare and Medicaid law."
+  },
+  {
+   "from": "bmtrumpaca",
+   "to": "bmtrump2medicaid",
+   "type": "t",
+   "why": "Both Trump health promises — replacing the ACA and protecting Medicaid — went unmet; the 2025 law tightens eligibility for the ACA Medicaid expansion population."
   }
  ]
 }

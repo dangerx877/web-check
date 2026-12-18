@@ -1,0 +1,145 @@
+{
+ "items": [
+  {
+   "id": "bjkavanaugh",
+   "area": "biden",
+   "level": "courts",
+   "title": "Justice Kavanaugh: private assurances on Roe precedent cited by Sen. Collins, then joins Dobbs majority",
+   "grade": "bp",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Before her decisive 2018 vote, Sen. Susan Collins (R-ME) said Brett Kavanaugh had told her in testimony and in a two-hour meeting that Roe v. Wade was 'settled law' and 'precedent on precedent' entitled to respect. In June 2022 Kavanaugh joined the 5–4 majority in Dobbs v. Jackson Women's Health Organization that overruled Roe and Casey. Collins said the ruling was 'inconsistent with what Justice Kavanaugh … said in [his] testimony and [his] meetings with me.' Kavanaugh's statements were not a pledge on how he would vote; the charge rests on Collins's account of his assurances against his later vote.",
+   "response": "Kavanaugh's Dobbs concurrence said stare decisis is not absolute and that the Court had overruled precedent many times before. Defenders, including National Review and Jonathan Turley, said nominees describe precedent but never promise votes, and that Collins's own 2018 floor speech did not claim a promise to uphold Roe.",
+   "sources": [
+    {
+     "name": "Sen. Collins statement on Dobbs",
+     "url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-scotus-dobbs-decision"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/collins-manchin-misled-kavanaugh-gorsuch-abortion-rights-rcna35230"
+    },
+    {
+     "name": "National Review",
+     "url": "https://www.nationalreview.com/bench-memos/susan-collins-vs-susan-collins/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjgorsuch",
+   "area": "biden",
+   "level": "courts",
+   "title": "Justice Gorsuch: confirmation statements on Roe as precedent cited by Sens. Collins and Manchin, then joins Dobbs majority",
+   "grade": "bp",
+   "date": "2017–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "At his 2017 hearing Neil Gorsuch called Roe v. Wade 'a precedent of the U.S. Supreme Court' that had been 'reaffirmed many times,' and Sen. Collins said he stressed the importance of precedent in their meeting. Sen. Joe Manchin (D-WV), who voted to confirm him, said in 2022 he had trusted Gorsuch and Kavanaugh 'when they testified under oath that they also believed Roe v. Wade was settled legal precedent.' Gorsuch joined the Dobbs majority overruling Roe in June 2022. Collins called the ruling inconsistent with his testimony and their meeting.",
+   "response": "Gorsuch declined at his hearing to say how he would rule on Roe, saying a judge who promised outcomes would be unfit; defenders say acknowledging a case as precedent is not a promise to keep it. Gorsuch did not publicly answer Collins or Manchin.",
+   "sources": [
+    {
+     "name": "Sen. Collins statement on Dobbs",
+     "url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-scotus-dobbs-decision"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/collins-manchin-misled-kavanaugh-gorsuch-abortion-rights-rcna35230"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2022/06/24/susan-collins-kavanaugh-gorusch-abortion-testimony"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjalitovanguard",
+   "area": "recent",
+   "level": "courts",
+   "title": "Judge Samuel Alito sits on a Vanguard case despite his 1990 pledge to recuse",
+   "grade": "bp",
+   "date": "1990–2006",
+   "year": 2002,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In his 1990 Senate questionnaire for the Third Circuit, Alito said he would disqualify himself from cases involving the Vanguard companies, where he held investments, and several other entities. In Monga v. Ottenberg (decided 2002) he sat on a unanimous panel that ruled for Vanguard; he held Vanguard funds worth $390,000 or more at the time. After the plaintiff objected, he recused himself and the case was reheard by a new panel. The issue was raised at his 2006 Supreme Court confirmation.",
+   "response": "Alito said the 1990 pledge was meant for his 'initial service' and that he 'had been unduly restrictive' because there was no legal or ethical obligation to recuse from every Vanguard case; the White House cited a computer screening glitch. Critics noted the pledge was given without a time limit.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/alito-denies-conflict-in-2002-case/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2005/11/05/4990865/questions-arise-on-potential-alito-financial-conflicts"
+    },
+    {
+     "name": "FactCheck.org",
+     "url": "https://www.factcheck.org/2006/01/dueling-alito-ads/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjwhitmanair",
+   "area": "recent",
+   "level": "executive",
+   "title": "EPA's Whitman says Ground Zero air 'safe to breathe'; inspector general finds no basis for the assurance",
+   "grade": "bp",
+   "date": "2001–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "On September 18, 2001, EPA Administrator Christine Todd Whitman announced that air near the World Trade Center site was safe to breathe. In August 2003 the EPA inspector general (report 2003-P-00012) found the agency 'did not have sufficient data and analyses to make such a blanket statement' and that the White House Council on Environmental Quality had edited EPA statements to add reassurance and remove cautionary language. Thousands of responders and residents were later enrolled in the World Trade Center Health Program.",
+   "response": "Whitman denied misleading the public, said she repeated what agency scientists told her was appropriate, and said she did not regret it; the White House said the edits balanced public-health information with other concerns, including reopening Wall Street.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna3076626"
+    },
+    {
+     "name": "U.S. House hearing record (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-110hhrg36342/html/CHRG-110hhrg36342.htm"
+    },
+    {
+     "name": "Democracy Now (Whitman testimony)",
+     "url": "https://www.democracynow.org/2007/6/26/ex_epa_head_christine_todd_whitman"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjvawait",
+   "area": "trump1",
+   "level": "executive",
+   "title": "VA promises accurate wait times after the 2014 scandal; inspector general finds them still understated",
+   "grade": "bp",
+   "date": "2014–2022",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "After the 2014 Phoenix hidden-list scandal, VA leaders promised accurate scheduling data and faster care, and Congress passed the Veterans Choice Act. A March 2017 VA inspector general audit of facilities in North Carolina and Virginia found 36% of new patients and referrals waited more than 30 days, while VA's system reported 10%, leaving some veterans unidentified as eligible for Choice care. A 2022 OIG advisory found VA's public wait-time website still used inconsistent start dates that 'can be misleading.'",
+   "response": "VA disputed the inspector general's method of calculating wait times and pointed to new scheduler training rolled out from 2017 to 2019, which GAO acknowledged in 2019 testimony.",
+   "sources": [
+    {
+     "name": "Government Executive",
+     "url": "https://www.govexec.com/oversight/2022/04/years-after-scandal-va-still-reporting-misleading-medical-appointment-wait-times-veterans/365406/?oref=ge-next-story"
+    },
+    {
+     "name": "VA OIG 2017 audit",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/VAOIG-17-00481-117.pdf"
+    },
+    {
+     "name": "GAO 2019 testimony",
+     "url": "https://www.gao.gov/assets/710/700574.pdf"
+    }
+   ],
+   "collection": "promises"
+  }
+ ],
+ "links": []
+}

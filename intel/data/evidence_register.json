@@ -46962,6 +46962,834 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "bmreaganbudget",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan's balanced-budget pledge: deficits instead reach record levels",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1989",
+   "year": 1983,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "In the 1980 campaign Reagan pledged to cut 'big government' and deliver a balanced federal budget, with early projections of balance by fiscal 1983–84. Instead deficits grew after the 1981 tax cut and defense buildup, peaking near 6% of GDP in 1983 (about $208 billion), and no Reagan budget was balanced; by 1982 he was saying balance by 1984 required further cuts. Congress shared control of spending, with a Democratic House throughout.",
+   "response": "Reagan blamed the 1981–82 recession and congressional spending, and called for a balanced-budget constitutional amendment and a line-item veto.",
+   "sources": [
+    {
+     "name": "Reagan Library: April 29, 1982 address on the budget",
+     "url": "https://www.reaganlibrary.gov/research/speeches/42982b"
+    },
+    {
+     "name": "Christian Science Monitor (1981): ballooning deficit figures",
+     "url": "https://www.csmonitor.com/1981/1209/120938.html"
+    },
+    {
+     "name": "Cato Institute: deficits and fiscal policy in the 1980s",
+     "url": "https://www.cato.org/policy-analysis/deficits-taxes-federal-budget-fiscal-policy-1980s"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmreaganeddoe",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan pledge to abolish the Education and Energy departments not carried out",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1984",
+   "year": 1982,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The 1980 Republican platform and President-elect Reagan promised to abolish the new Departments of Education and Energy. Reagan asked Congress to dismantle the Education Department in his 1982 State of the Union and approved a 1981 plan to fold Energy into Commerce, but the Democratic House would not act and an internal task force could not agree on a plan. The GOP dropped the call by 1984. Blocked largely by Congress.",
+   "response": "Administration officials said Congress was 'very resistant'; Education Secretary Terrel Bell later argued the department should be kept in reduced form.",
+   "sources": [
+    {
+     "name": "Education Week: why it's so hard to kill the Education Department",
+     "url": "https://www.edweek.org/policy-politics/why-its-so-hard-to-kill-the-education-department-and-why-some-keep-trying/2024/08"
+    },
+    {
+     "name": "E&E News: Reagan's DOE abolition plan",
+     "url": "https://www.eenews.net/articles/why-reagans-vaunted-starve-the-beast-plan-failed/"
+    },
+    {
+     "name": "Time: history of efforts to end the Education Department",
+     "url": "https://time.com/7225339/history-efforts-end-department-of-education"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmreaganhostages",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan: 'did not trade weapons… for hostages, nor will we'; later admits arms-for-hostages",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "Nov 1986 – Mar 1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "The administration's stated policy was no concessions to terrorists or hostage-takers. On November 13, 1986, Reagan told the nation 'We did not — repeat — did not trade weapons or anything else for hostages, nor will we.' On March 4, 1987, after the Tower Commission report, he said that what began as a strategic opening to Iran 'deteriorated, in its implementation, into trading arms for hostages,' and took responsibility. This was the President's own policy choice, not a congressional block.",
+   "response": "Reagan said his 'heart and best intentions' still told him the November account was true, but 'the facts and the evidence tell me it is not,' and that he let concern for the hostages spill over into strategy.",
+   "sources": [
+    {
+     "name": "National Security Archive: Reagan speeches Nov 13, 1986 and Mar 4, 1987",
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/3224978/09-Reagan-speeches-November-13-1986-amp-March-4.pdf"
+    },
+    {
+     "name": "State Dept FRUS: Reagan address, Mar 4, 1987",
+     "url": "https://history.state.gov/historicaldocuments/frus1981-88v01/d293"
+    },
+    {
+     "name": "American Presidency Project: Iran arms address",
+     "url": "https://www.presidency.ucsb.edu/node/252209"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmreaganprayer",
+   "area": "modern",
+   "level": "president",
+   "title": "Reagan's school-prayer constitutional amendment fails in the Senate",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1980–1984",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "Republican",
+   "finding": "Reagan campaigned on restoring voluntary prayer in public schools and sent Congress a constitutional amendment. On March 20, 1984, the Senate voted 56–44 for it, 11 votes short of the two-thirds required, and it never passed. Blocked by Congress, with supporters split between vocal and silent-prayer versions.",
+   "response": "Reagan called the vote 'deeply disappointing' and said 'our struggle will go on'; he then backed the Equal Access Act, which passed later in 1984.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Reagan statement on Senate prayer vote",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-senate-action-the-proposed-constitutional-amendment-prayer-schools"
+    },
+    {
+     "name": "Voteview: Senate roll call 405, 98th Congress",
+     "url": "https://voteview.com/rollcall/RS0980405"
+    },
+    {
+     "name": "Time: Prayer left unanswered",
+     "url": "https://time.com/archive/6699863/prayer-left-unanswered"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmbushlips",
+   "area": "modern",
+   "level": "president",
+   "title": "George H.W. Bush: 'Read my lips: no new taxes,' then 1990 tax increases",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1988–1990",
+   "year": 1990,
+   "president": "George H.W. Bush",
+   "party": "Republican",
+   "finding": "Accepting the nomination at the 1988 Republican convention, Bush said 'Read my lips: no new taxes,' and in the same speech ruled out raising existing taxes. In May 1990 the White House said budget talks had 'no preconditions,' and in November he signed the Omnibus Budget Reconciliation Act of 1990, which raised the top income-tax rate to 31%, excise taxes and Medicare payroll taxes, alongside spending caps and pay-as-you-go rules. Bush agreed to the deal with a Democratic Congress; it was his own decision to sign.",
+   "response": "Bush said the deficit and a possible sequester required a bipartisan compromise; defenders credit the deal's pay-go rules with later deficit reduction. He later called the reversal a mistake politically.",
+   "sources": [
+    {
+     "name": "NPR: 6 little words helped make Bush a one-term president",
+     "url": "https://www.npr.org/2018/12/04/673249018/6-little-words-helped-make-george-h-w-bush-a-one-term-president"
+    },
+    {
+     "name": "Tax Policy Center: reading President Bush's lips",
+     "url": "https://taxpolicycenter.org/taxvox/reading-president-bushs-lips"
+    },
+    {
+     "name": "NBC News: the six words that changed Bush's presidency",
+     "url": "https://www.nbcnews.com/politics/white-house/six-words-changed-presidency-george-h-w-bush-n943391"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmbushwetlands",
+   "area": "modern",
+   "level": "president",
+   "title": "George H.W. Bush 'no net loss of wetlands' pledge undercut by 1991 manual rewrite",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1988–1992",
+   "year": 1991,
+   "president": "George H.W. Bush",
+   "party": "Republican",
+   "finding": "In the 1988 campaign Bush promised a national goal of 'no net loss of wetlands.' In August 1991 his administration proposed rewriting the federal wetlands delineation manual; agency experts, the National Wildlife Federation and later a National Research Council panel said the narrower definition would exclude many true wetlands (NWF estimated at least half from Clean Water Act Section 404 coverage). The proposal drew heavy criticism and was never adopted, so agencies kept the 1987 manual. The pledge was not achieved during his term; how far this counts as abandonment rather than a stalled effort is disputed.",
+   "response": "The administration said the 1989 manual had been applied too broadly to farmland and private property and that the goal remained no net loss; Bush later adopted wetlands restoration programs.",
+   "sources": [
+    {
+     "name": "E&E News: how George H.W. Bush (eventually) rescued U.S. wetlands",
+     "url": "https://www.eenews.net/articles/how-george-h-w-bush-eventually-rescued-u-s-wetlands/"
+    },
+    {
+     "name": "Christian Science Monitor (1991): Wetlands squishiness",
+     "url": "https://csmonitor.com/1991/1203/03203.html"
+    },
+    {
+     "name": "National Academies: Wetlands — Characteristics and Boundaries (1995)",
+     "url": "https://www.nationalacademies.org/read/4766/chapter/2"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmbushclimate",
+   "area": "modern",
+   "level": "president",
+   "title": "George H.W. Bush's 'White House effect' climate pledge; U.S. blocks binding targets at Rio",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1988–1992",
+   "year": 1992,
+   "president": "George H.W. Bush",
+   "party": "Republican",
+   "finding": "Campaigning in Michigan on August 31, 1988, Bush pledged to be 'the environmental president' and said those who think we are powerless against the greenhouse effect 'are forgetting about the White House effect.' In 1990–92 negotiations his administration rejected binding emissions targets and timetables, and reportedly threatened to skip the Rio Earth Summit if the treaty contained them. He signed the UN Framework Convention on Climate Change in June 1992 with no binding caps, and the U.S. was the first industrialized nation to ratify it. Whether this breaks the pledge depends on how the general promise is read; he did act, but rejected binding limits.",
+   "response": "Bush said binding targets would cost American jobs and that scientific uncertainty warranted a research-first approach; he cited ratifying the framework treaty as leadership.",
+   "sources": [
+    {
+     "name": "E&E News: when the GOP turned away from climate policy",
+     "url": "https://www.eenews.net/articles/this-is-when-the-gop-turned-away-from-climate-policy/"
+    },
+    {
+     "name": "American Presidency Project: Bush statement signing the climate convention",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-framework-convention-climate-change"
+    },
+    {
+     "name": "The Conversation: Bush Sr. and climate action",
+     "url": "https://theconversation.com/george-bush-sr-could-have-got-in-on-the-ground-floor-of-climate-action-history-would-have-thanked-him-108050"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmclintontaxcut",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton drops his 1992 middle-class tax cut pledge",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1992–1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Clinton's 1992 campaign promised a middle-class tax cut. In mid-January 1993, before his inauguration, he said he would have to 'revisit' it, citing larger deficit projections, and his 1993 economic plan made deficit reduction the priority. The Omnibus Budget Reconciliation Act of 1993 raised the top income-tax rate and the gasoline tax instead, while expanding the Earned Income Tax Credit. This was his own decision. A child tax credit enacted in 1997 is cited by supporters as a later middle-class cut.",
+   "response": "Clinton said worsening deficit forecasts forced the change and that voters elected him for 'big things' such as deficit reduction and jobs; he said the EITC expansion cut taxes for working families.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor (1993): Judged by the numbers",
+     "url": "https://csmonitor.com/1993/1223/23011.html"
+    },
+    {
+     "name": "American Presidency Project: Clinton address on the economic program",
+     "url": "https://www.presidency.ucsb.edu/documents/address-the-nation-the-economic-program-0"
+    },
+    {
+     "name": "The New Republic: Money talks",
+     "url": "https://newrepublic.com/article/78990/money-talks"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmclintondadt",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton's promise to lift the ban on gay service members ends in 'Don't Ask, Don't Tell'",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1992–1993",
+   "year": 1993,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Clinton's 1992 campaign literature promised to lift the ban on gay and lesbian people serving in the military. Facing opposition from the Joint Chiefs and leading senators of both parties, he announced the 'don't ask, don't tell' compromise on July 19, 1993; Congress then wrote a ban into law in the FY1994 defense authorization (P.L. 103-160), which he signed. White House officials acknowledged it fell well short of the campaign promise. Largely blocked by Congress and the military; repealed in 2010–2011.",
+   "response": "Clinton called the policy 'not a perfect solution' but 'a major step forward,' and said Congress had votes to override any executive order lifting the ban.",
+   "sources": [
+    {
+     "name": "History.com: the 'Don't Ask, Don't Tell' compromise",
+     "url": "https://www.history.com/articles/dont-ask-dont-tell-repeal-compromise"
+    },
+    {
+     "name": "American Presidency Project: Clinton news conference, Jan 1993",
+     "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1217"
+    },
+    {
+     "name": "NPR: ending military's gay ban fulfills a Clinton promise",
+     "url": "https://www.npr.org/sections/itsallpolitics/2010/12/20/132163478/ending-militarys-gay-ban-lets-obama-fulfill-another-clinton-promise"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmclintonhealth",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton's universal health coverage plan dies in Congress",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1992–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Clinton campaigned on guaranteed health coverage for all Americans and, in his 1994 State of the Union, threatened to veto any bill without universal coverage. His Health Security Act and successor compromises, including Senate Majority Leader George Mitchell's bill, lost support during 1994 amid opposition from insurers (including the 'Harry and Louise' ads), Republicans and some Democrats. On September 26, 1994, Mitchell declared reform dead for that Congress. Blocked by Congress, which his party controlled; the 1997 CHIP program covered children.",
+   "response": "Clinton blamed special-interest lobbying and Republican filibuster threats, and said he would keep working for coverage.",
+   "sources": [
+    {
+     "name": "Clinton Library: health care reform topic guide",
+     "url": "https://www.clintonlibrary.gov/research/health-care-reform-topic-guide"
+    },
+    {
+     "name": "American Presidency Project: Clinton statement on Senate health care action",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-senate-action-health-care-reform-legislation-4"
+    },
+    {
+     "name": "The American Prospect (1995): What happened to health care reform?",
+     "url": "https://prospect.org/health/happened-health-care-reform/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmclintonchina",
+   "area": "modern",
+   "level": "president",
+   "title": "Clinton reverses pledge to tie China trade status to human rights",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1992–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "In the 1992 campaign Clinton criticized President Bush for renewing China's most-favored-nation trade status after Tiananmen, and in May 1993 he issued an executive order conditioning the next renewal on human-rights progress. On May 26, 1994, he renewed MFN even though the conditions had not been met, and announced he was delinking human rights from annual trade renewal. This was his own decision, made under pressure from business groups and parts of his cabinet.",
+   "response": "Clinton said engagement offered 'the best opportunity to lay the basis for long-term sustainable progress in human rights' and that former President Carter supported the decision.",
+   "sources": [
+    {
+     "name": "Clinton White House archive: May 26, 1994 press conference on China MFN",
+     "url": "https://clintonwhitehouse6.archives.gov/1994/05/1994-05-26-president-in-press-conference-on-china-mfn-status.html"
+    },
+    {
+     "name": "Heritage Foundation (1994): collapse of Clinton's China policy",
+     "url": "https://www.heritage.org/report/the-collapse-clintons-china-policy-undoing-the-damage-the-mfn-debate"
+    },
+    {
+     "name": "Christian Science Monitor (1994): Trading rights",
+     "url": "https://csmonitor.com/1994/0531/31182.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bmwbushhumble",
+   "area": "recent",
+   "level": "president",
+   "title": "George W. Bush's 'humble' foreign policy and no nation-building pledge; Afghanistan and Iraq follow",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2000–2008",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In the October 3, 2000 debate Bush said he would be 'very careful about using our troops as nation builders,' and on October 11 said that because of U.S. power 'we have to be humble.' After the September 11 attacks he launched the 2001 Afghanistan war and the 2003 invasion of Iraq, both followed by long U.S.-led reconstruction and state-building efforts. Congress authorized both uses of force. Bush and his supporters say September 11 changed the circumstances on which the pledge was made.",
+   "response": "Bush said September 11 'changed everything' and that rebuilding Afghanistan and Iraq was needed to prevent them from becoming terrorist havens.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Presidential debate, Boston, Oct 3, 2000",
+     "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boston"
+    },
+    {
+     "name": "American Presidency Project: Presidential debate, Winston-Salem, Oct 11, 2000",
+     "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-winston-salem-north-carolina-0"
+    },
+    {
+     "name": "CBS News: text of second Bush-Gore debate",
+     "url": "https://www.cbsnews.com/news/text-of-second-bush-gore-debate"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmwbushco2",
+   "area": "recent",
+   "level": "president",
+   "title": "George W. Bush reverses campaign pledge to cap power-plant carbon dioxide",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2000–2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "In September 2000 Bush promised 'mandatory reduction targets' for four power-plant pollutants, including carbon dioxide. On March 13, 2001, in identical letters to Senators Hagel, Helms, Craig and Roberts, he said he would not impose mandatory CO2 cuts on power plants, stating CO2 is not a 'pollutant' under the Clean Air Act and citing a DOE report on costs. This was his own decision, made after energy-industry lobbying and a review involving Vice President Cheney; EPA Administrator Christine Todd Whitman had publicly said the pledge stood days earlier. Massachusetts v. EPA (2007) later held CO2 is an air pollutant under the Act.",
+   "response": "Bush said the campaign pledge was a mistake, that CO2 caps would raise electricity prices during an energy crisis, and that science on climate change was incomplete.",
+   "sources": [
+    {
+     "name": "White House archive: Bush letter to Sen. Hagel, Mar 13, 2001",
+     "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/03/20010314.html"
+    },
+    {
+     "name": "ABC News: Bush reverses course on carbon dioxide",
+     "url": "https://abcnews.go.com/US/story?id=93838"
+    },
+    {
+     "name": "Christian Science Monitor: reversal divides cabinet",
+     "url": "https://csmonitor.com/2001/0315/p2s1.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmwbushsocsec",
+   "area": "recent",
+   "level": "president",
+   "title": "George W. Bush's Social Security personal-accounts plan stalls in a Republican Congress",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2004–2005",
+   "year": 2005,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Bush campaigned in 2000 and 2004 on letting younger workers put part of their payroll taxes into personal retirement accounts, and made it the top domestic goal of his second term in early 2005. Public support fell during a nationwide tour, Republican lawmakers balked at transition costs Cheney put at more than $700 billion over ten years, and by October 2005 Bush acknowledged the overhaul was going nowhere. No personal-accounts bill passed. Blocked by Congress, which his party controlled.",
+   "response": "Bush said Congress lacked the will to act and that the system's long-term shortfall remained.",
+   "sources": [
+    {
+     "name": "Brookings: why the 2005 Social Security initiative failed",
+     "url": "https://www.brookings.edu/articles/why-the-2005-social-security-initiative-failed-and-what-it-means-for-the-future/"
+    },
+    {
+     "name": "Pew Research (2005): Bush failing in Social Security push",
+     "url": "https://www.pewresearch.org/politics/2005/03/02/bush-failing-in-social-security-push/markdown"
+    },
+    {
+     "name": "Gallup: Bush fails to ignite public support for reform",
+     "url": "https://news.gallup.com/poll/16153/bush-fails-ignite-public-support-reform.aspx"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmobamagitmo",
+   "area": "recent",
+   "level": "president",
+   "title": "Obama's promise to close Guantánamo within a year: Promise Broken, with congressional blocks",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2008–2017",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama campaigned on closing the Guantánamo Bay detention center and on January 22, 2009 signed an executive order to close it within a year. Congress, including Democrats in 2009, refused funds and then passed annual defense-bill provisions barring spending to transfer detainees to the United States. He left office with 41 detainees still held, a 76% reduction, and PolitiFact rated the pledge Promise Broken. Largely blocked by Congress.",
+   "response": "Obama said Congress 'has repeatedly blocked' closure, called the prison a recruiting tool for terrorists and costly, and in 2016 sent Congress a closure plan.",
+   "sources": [
+    {
+     "name": "PolitiFact: Obama's top 25 campaign promises",
+     "url": "https://politifact.com/article/2017/jan/05/tracking-obamas-top-25-campaign-promises/"
+    },
+    {
+     "name": "PolitiFact: Obama's top 10 broken and kept promises",
+     "url": "https://politifact.com/article/2012/sep/01/barack-obamas-top-10-promises-broken-kept/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmobamakeepplan",
+   "area": "recent",
+   "level": "president",
+   "title": "Obama's 'If you like your health care plan, you can keep it' named PolitiFact's 2013 Lie of the Year",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2008–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama repeatedly promised during the 2008 campaign and the 2009–10 health debate that 'if you like your health care plan, you can keep it.' When ACA market rules took effect in late 2013, insurers sent cancellation notices to millions of individual-market policyholders whose plans did not meet the new standards. PolitiFact, which had rated the claim Half True in 2009 and 2012, named it the 2013 Lie of the Year. The outcome followed from the law's own design rather than a congressional or court block.",
+   "response": "Obama said in November 2013, 'I am sorry that they are finding themselves in this situation based on assurances they got from me,' and allowed insurers to renew noncompliant plans temporarily.",
+   "sources": [
+    {
+     "name": "PolitiFact: Lie of the Year 2013",
+     "url": "https://www.politifact.com/article/2013/dec/12/lie-year-if-you-like-your-health-care-plan-keep-it"
+    },
+    {
+     "name": "NPR: Obama's 'you can keep it' promise is Lie of the Year",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/12/13/250694372/obamas-you-can-keep-it-promise-is-lie-of-the-year"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmobamaimmig",
+   "area": "recent",
+   "level": "president",
+   "title": "Obama's first-year comprehensive immigration reform pledge: Promise Broken",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2008–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Obama promised in 2008 to introduce comprehensive immigration reform in his first year. He did not send legislation in 2009, prioritizing the economy and health care, and PolitiFact rated the pledge Promise Broken. The DREAM Act failed in a December 2010 Senate filibuster, and a 2013 Senate-passed bill never got a House vote. He later used executive action (DACA in 2012; DAPA, blocked in court in 2016).",
+   "response": "Obama cited the financial crisis and Republican opposition, and said he acted alone on DACA because Congress would not.",
+   "sources": [
+    {
+     "name": "PolitiFact: scorecard on Obama's campaign promises",
+     "url": "https://politifact.com/article/2012/sep/04/scorecard-president-obamas-campaign-2/"
+    },
+    {
+     "name": "PolitiFact: Obama's top 10 broken and kept promises",
+     "url": "https://politifact.com/article/2012/sep/01/barack-obamas-top-10-promises-broken-kept/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bmtrumpmexicowall",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's promise that Mexico would pay for the border wall: Promise Broken",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2015–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump's 2016 campaign repeatedly promised to build a 'big, beautiful' southern border wall and make Mexico pay for it. Mexico's leaders refused. Construction and replacement of barrier were funded by U.S. taxpayers through appropriations and military funds Trump redirected under a 2019 emergency declaration, a transfer the Ninth Circuit later ruled unlawful. PolitiFact rated the promise Promise Broken. Mexico's refusal and congressional limits on wall funding both shaped the outcome.",
+   "response": "Trump said Mexico was paying 'indirectly' through the USMCA trade deal and Mexican troops deployed to stop migrants; PolitiFact and other fact-checkers found no money from Mexico paid for the wall.",
+   "sources": [
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    },
+    {
+     "name": "PolitiFact: halftime, Trump promises hit roadblocks",
+     "url": "https://politifact.com/article/2019/jan/16/halftime-donald-trump-promises-hit-roadblocks/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bmtrumpdebt",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's pledge to eliminate the national debt in eight years; debt rises by about $7.8 trillion in his first term",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2016–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In an April 2016 interview with the Washington Post's Bob Woodward, Trump said he could eliminate the roughly $19 trillion national debt 'over a period of eight years.' Experts said at the time his plan would increase the debt by trillions. Total public debt rose from about $19.9 trillion in January 2017 to about $27.8 trillion in January 2021, driven by the 2017 tax law, spending deals and bipartisan COVID-19 relief. He served one term of the eight; Congress, including Democrats, approved the spending and pandemic laws.",
+   "response": "Trump credited economic growth and tariffs as future debt-reduction tools and blamed the pandemic and Democratic spending for the increase.",
+   "sources": [
+    {
+     "name": "PolitiFact: Trump-O-Meter tracking 102 promises",
+     "url": "https://politifact.com/article/2017/jan/17/trump-o-meter-tracking-102-promises-made-donald-tr/"
+    },
+    {
+     "name": "PolitiFact: Trump-O-Meter, where Trump's campaign promises stand (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bmtrumpaca",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's promise to repeal and replace Obamacare with 'something terrific': Promise Broken",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2015–2021",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump promised to repeal the Affordable Care Act and replace it with a plan covering everybody at lower cost. The House passed a repeal-and-replace bill in May 2017, but the Senate's 'skinny repeal' failed 49–51 on July 28, 2017, with Republican Senators McCain, Collins and Murkowski voting no. The 2017 tax law zeroed the individual-mandate penalty, but no replacement plan was ever enacted, and the Supreme Court rejected a Trump-backed challenge to the law in 2021. PolitiFact rated it Promise Broken. Blocked in Congress even while his party held both chambers.",
+   "response": "Trump blamed the three Republican senators and Democrats, and repeatedly said a comprehensive health plan was coming 'in two weeks.'",
+   "sources": [
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    },
+    {
+     "name": "PolitiFact: Trump-O-Meter (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bmtrumpinfra",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's major infrastructure investment pledge never sent to Congress as a bill",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2016–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump campaigned on rebuilding roads, bridges and airports, promising to invest $550 billion (and, in other remarks, a $1 trillion plan). His February 2018 framework relied mostly on state, local and private money and never became legislation; repeated 'Infrastructure Week' events produced no bill, and PolitiFact reported the administration never forwarded its promised bill to Congress, rating the $550 billion promise Broken. A 2019 deal with Democratic leaders collapsed after Trump walked out of a meeting amid House investigations. A bipartisan infrastructure law passed under Biden in 2021.",
+   "response": "Trump blamed Democratic investigations, saying he could not work on infrastructure 'under these circumstances.'",
+   "sources": [
+    {
+     "name": "PolitiFact: Trump-O-Meter (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    },
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bmbidenminwage",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's $15 federal minimum wage promise: Promise Broken after Senate blocks it",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2025",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden campaigned on raising the federal minimum wage to $15 an hour. The increase was included in the House version of the 2021 American Rescue Plan but dropped after the Senate parliamentarian ruled it out of order under reconciliation rules, and a Senate attempt to add it failed with seven Democrats and independent Angus King joining Republicans in opposition. The federal minimum stayed at $7.25 throughout his term; he raised it to $15 for federal contractors and federal employees by executive action. PolitiFact rated the promise Promise Broken. Blocked by Congress.",
+   "response": "Biden said he supported the $15 wage but would not have the vice president overrule the parliamentarian, and pointed to the contractor wage order.",
+   "sources": [
+    {
+     "name": "PolitiFact Biden Promise Tracker: increase federal minimum wage to $15/hour",
+     "url": "https://www.politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/1575/increase-federal-minimum-wage-15hour"
+    },
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bmbidendrilling",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's pledge of no new drilling on federal lands; Willow approved and lease sales resume",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden pledged in the 2020 campaign to ban new oil and gas permitting on public lands and waters and, in a March 2020 debate, said 'no more drilling on federal lands, period.' His January 2021 leasing pause was blocked by a federal court in Louisiana; the 2022 Inflation Reduction Act tied new wind and solar leasing to continued oil and gas lease sales; and in March 2023 his administration approved ConocoPhillips' Willow project in Alaska on existing leases. PolitiFact rated the related pledge Promise Broken and found he 'flip-flopped' on allowing new oil projects. Partly constrained by courts and Congress, partly his own approval decisions.",
+   "response": "The administration said Willow's leases predated Biden and that denial would likely lose in court, and that the IRA's leasing requirements were the price of its climate provisions.",
+   "sources": [
+    {
+     "name": "PolitiFact: Biden flip-flopped on allowing new oil projects",
+     "url": "https://politifact.com/factchecks/2023/mar/15/joe-biden/president-joe-biden-flip-flopped-allowing-new-oil/"
+    },
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bmbidenstudentdebt",
+   "area": "biden",
+   "level": "president",
+   "title": "Biden's broad student-debt cancellation struck down by the Supreme Court",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2020–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Biden campaigned on canceling at least $10,000 of federal student debt per borrower. In August 2022 he announced cancellation of up to $10,000 ($20,000 for Pell Grant recipients) under the HEROES Act; in Biden v. Nebraska (June 30, 2023) the Supreme Court ruled 6–3 the plan exceeded his authority, and a successor plan and the SAVE repayment plan were also blocked in court. Through narrower existing programs such as Public Service Loan Forgiveness and income-driven repayment fixes, his administration approved roughly $180 billion in relief for about 5 million borrowers. Broad cancellation was blocked by the courts.",
+   "response": "Biden said the Court's ruling was wrong and that he would use other legal authorities, citing the targeted relief approved under existing programs.",
+   "sources": [
+    {
+     "name": "PolitiFact: did Joe Biden keep these 99 promises?",
+     "url": "https://politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+    },
+    {
+     "name": "PolitiFact: Biden halfway through his term",
+     "url": "https://politifact.com/article/2023/jan/19/joe-biden-halfway-through-his-term-heres-how-many/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bmtrump2grocery",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's promise to bring grocery prices down 'starting on day one'; prices keep rising",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "During the 2024 campaign Trump promised to 'immediately bring prices down, starting on day one,' including groceries. Consumer Price Index data show grocery prices rose about 3.4% from January 2025 through August 2026 (seasonally adjusted), per a CNN fact check, and a USDA-based analysis found food prices in February 2026 were 3.1% higher than a year earlier; some items such as eggs fell. Economists linked part of the increase to new tariffs, though food prices reflect many factors.",
+   "response": "Trump has said grocery prices have come 'way down' and blamed inflation under Biden; fact-checkers rated those claims false. In late 2025 he exempted some food imports from tariffs.",
+   "sources": [
+    {
+     "name": "CNN via KEYT: fact check, Trump claims grocery prices have come way down (Sept 2026)",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/09/28/fact-check-trump-lies-again-that-grocery-prices-have-come-way-down-this-term/"
+    },
+    {
+     "name": "HuffPost via Yahoo: Trump promised lower food prices on day 1",
+     "url": "https://www.yahoo.com/news/trump-promised-lower-food-prices-120031203.html"
+    },
+    {
+     "name": "PBS NewsHour: fact-checking Trump's one-year press briefing",
+     "url": "https://www.pbs.org/newshour/amp/politics/fact-checking-trumps-marathon-press-briefing-at-one-year-mark-of-his-second-term"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "bmtrump2ukraine",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's promise to end the Russia-Ukraine war 'in 24 hours'; war continues nearly two years later",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2023–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump repeatedly said during the 2024 campaign that he would end Russia's war in Ukraine within 24 hours, in some versions before taking office. The war did not end; PolitiFact rated the pledge broken, and as of December 2026 fighting continued despite repeated U.S.-brokered talks and short ceasefire announcements. Russia's and Ukraine's positions, not only U.S. choices, determine whether the war ends.",
+   "response": "In March 2025 Trump said he was 'being a little bit sarcastic' when he made the pledge; envoy Keith Kellogg joked the team 'didn't say what day, what year.' Trump has blamed both Putin and Zelensky at different times for the lack of a deal.",
+   "sources": [
+    {
+     "name": "Yahoo News: Trump says he was 'a little bit sarcastic' about 24-hour pledge",
+     "url": "https://www.yahoo.com/news/trump-says-being-little-bit-233827556.html"
+    },
+    {
+     "name": "Yahoo News: Trump misses his own deadline to end Ukraine war",
+     "url": "https://www.yahoo.com/news/trump-misses-own-deadline-end-171400609.html"
+    },
+    {
+     "name": "Euronews: can Donald Trump end the war in Ukraine?",
+     "url": "https://www.euronews.com/2025/01/17/can-donald-trump-put-an-end-to-the-war-in-ukraine"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "bmtrump2epstein",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump's pledge to release the Epstein files reversed in 2025; release came only under a law Congress forced",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2026",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In the 2024 campaign Trump said he would likely release the Epstein files, and Attorney General Pam Bondi said in February 2025 that a client list was 'sitting on my desk.' On July 7, 2025 a DOJ-FBI memo said there was no client list and no further disclosure was warranted; Trump called the issue a 'hoax' and opposed a House discharge petition before reversing and signing the Epstein Files Transparency Act on November 19, 2025. DOJ missed the Act's December deadline and released about 3 million pages on January 30, 2026 while withholding millions more. The promise was kept only in part, late, and under statutory compulsion; appearing in the files is not evidence of wrongdoing.",
+   "response": "Trump said he had 'nothing to hide,' that Democrats were using the files to distract from his successes, and that he signed the law once the House vote was certain; DOJ cited victim privacy and child sexual abuse material for withholdings.",
+   "sources": [
+    {
+     "name": "Axios: DOJ-FBI memo says no Epstein client list (July 2025)",
+     "url": "https://www.axios.com/2025/07/07/jeffrey-epstein-suicide-client-list-trump-administration"
+    },
+    {
+     "name": "NPR: Epstein files bill House vote",
+     "url": "https://www.npr.org/2025/11/18/nx-s1-5611438/epstein-files-bill-house-vote"
+    },
+    {
+     "name": "ABC News: DOJ releasing additional Epstein material",
+     "url": "https://www.abcnews.com/US/doj-releasing-additional-material-epstein-files/story?id=129680518"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
+  },
+  {
+   "id": "bmtrump2medicaid",
+   "area": "trump2",
+   "level": "president",
+   "title": "Trump said Medicaid would not be 'touched'; his 2025 budget law cuts projected Medicaid spending by over $900 billion",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2024–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump repeatedly said Medicaid would not be cut, telling Fox News in February 2025 that Medicaid and Medicare 'none of that stuff is going to be touched' apart from fraud. The One Big Beautiful Bill Act he signed on July 4, 2025 adds work requirements, more frequent eligibility checks and limits on provider taxes; CBO estimated it reduces federal Medicaid spending by more than $900 billion over ten years and, with other provisions, leaves about 10 million more people uninsured in 2034. Supporters dispute calling slower growth a 'cut,' since total spending still rises.",
+   "response": "Trump and HHS Secretary Kennedy said the law only targets 'waste, fraud and abuse' and that 'your Medicaid is left alone'; CNN and FactCheck.org found those claims false or misleading.",
+   "sources": [
+    {
+     "name": "FactCheck.org: CBO breakdown on Medicaid losses and uninsured",
+     "url": "https://www.factcheck.org/2025/07/the-cbo-breakdown-on-medicaid-losses-increase-in-uninsured/"
+    },
+    {
+     "name": "CBS News: Trump's pitch for the budget bill doesn't match the facts",
+     "url": "https://www.cbsnews.com/news/trump-big-beautiful-budget-bill-facts"
+    },
+    {
+     "name": "ABC News via Yahoo: times Trump said he wouldn't cut Medicaid",
+     "url": "https://www.yahoo.com/news/times-trump-said-wouldnt-cut-201427529.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
   }
  ],
  "links": [
@@ -63855,6 +64683,223 @@
    "to": "bcbcacaps",
    "type": "timing_or_shared_actors",
    "why": "The 2010 Pledge's spending-cut goals led into the 2011 debt-ceiling deal that set the Budget Control Act caps."
+  },
+  {
+   "id": "L2414",
+   "from": "bmreaganhostages",
+   "to": "piracontra",
+   "type": "documented_sequence",
+   "why": "The arms-for-hostages reversal Reagan admitted is the Iran sales that produced the Iran-Contra convictions."
+  },
+  {
+   "id": "L2415",
+   "from": "bmreaganhostages",
+   "to": "pircpardons",
+   "type": "documented_sequence",
+   "why": "Bush's 1992 pardons ended prosecutions arising from the arms-for-hostages dealings Reagan had denied."
+  },
+  {
+   "id": "L2416",
+   "from": "bmreaganbudget",
+   "to": "bmbushlips",
+   "type": "documented_sequence",
+   "why": "The large deficits from the 1980s drove the 1990 budget summit at which Bush broke his tax pledge."
+  },
+  {
+   "id": "L2417",
+   "from": "bmbushlips",
+   "to": "bmclintontaxcut",
+   "type": "timing_or_shared_actors",
+   "why": "Both pledges fell to the same early-1990s deficit pressure; the 1993 budget continued the 1990 deal's tax increases and pay-go rules."
+  },
+  {
+   "id": "L2418",
+   "from": "bmclintonhealth",
+   "to": "paca",
+   "type": "documented_sequence",
+   "why": "The failure of the 1993–94 plan shaped the Democrats' 2009–10 strategy that produced the Affordable Care Act."
+  },
+  {
+   "id": "L2419",
+   "from": "bmclintonhealth",
+   "to": "bmclintondadt",
+   "type": "timing_or_shared_actors",
+   "why": "Both first-term promises collapsed in a Congress controlled by Clinton's own party."
+  },
+  {
+   "id": "L2420",
+   "from": "bmwbushhumble",
+   "to": "piraqwmd",
+   "type": "timing_or_shared_actors",
+   "why": "The Iraq war that contradicted the no-nation-building pledge was justified by prewar WMD claims later found unsupported."
+  },
+  {
+   "id": "L2421",
+   "from": "bmwbushhumble",
+   "to": "pafghan",
+   "type": "documented_sequence",
+   "why": "The Afghanistan nation-building effort begun in 2001 ended with the 2021 withdrawal."
+  },
+  {
+   "id": "L2422",
+   "from": "bmbushclimate",
+   "to": "bmwbushco2",
+   "type": "timing_or_shared_actors",
+   "why": "Both Bush administrations made climate pledges and then rejected binding carbon limits."
+  },
+  {
+   "id": "L2423",
+   "from": "bmobamagitmo",
+   "to": "piboumediene",
+   "type": "timing_or_shared_actors",
+   "why": "Obama inherited the detainee population whose habeas rights Boumediene established; closure stalled amid those cases and congressional transfer bans."
+  },
+  {
+   "id": "L2424",
+   "from": "bmobamakeepplan",
+   "to": "paca",
+   "type": "documented_sequence",
+   "why": "The plan cancellations that broke the promise came from ACA market rules taking effect in 2013–14."
+  },
+  {
+   "id": "L2425",
+   "from": "bmobamaimmig",
+   "to": "pdapa",
+   "type": "documented_sequence",
+   "why": "After legislation stalled, Obama turned to executive deportation relief, which the courts blocked."
+  },
+  {
+   "id": "L2426",
+   "from": "bmclintonhealth",
+   "to": "bmobamakeepplan",
+   "type": "timing_or_shared_actors",
+   "why": "Successive Democratic coverage efforts: the 1994 plan failed in Congress; the 2010 law passed but its keep-your-plan assurance proved untrue."
+  },
+  {
+   "id": "L2427",
+   "from": "bmtrumpmexicowall",
+   "to": "pborderwall",
+   "type": "documented_sequence",
+   "why": "With no money from Mexico or full appropriations, Trump redirected military funds, which courts ruled unlawful."
+  },
+  {
+   "id": "L2428",
+   "from": "bmtrumpmexicowall",
+   "to": "tcbannonwall",
+   "type": "timing_or_shared_actors",
+   "why": "The unfulfilled wall promise spawned the private 'We Build the Wall' fundraising later prosecuted as fraud."
+  },
+  {
+   "id": "L2429",
+   "from": "bmtrumpaca",
+   "to": "paca",
+   "type": "documented_sequence",
+   "why": "Trump's failed repeal effort targeted the 2010 Affordable Care Act, which survived."
+  },
+  {
+   "id": "L2430",
+   "from": "bmtrumpdebt",
+   "to": "ptcja",
+   "type": "documented_sequence",
+   "why": "CBO estimated the 2017 tax law added well over $1 trillion to deficits, moving away from the debt-elimination pledge."
+  },
+  {
+   "id": "L2431",
+   "from": "bmobamakeepplan",
+   "to": "bmtrumpaca",
+   "type": "timing_or_shared_actors",
+   "why": "Both promises about the ACA — keeping plans and replacing the law — failed under successive presidents."
+  },
+  {
+   "id": "L2432",
+   "from": "bmbidenstudentdebt",
+   "to": "pstudentloans",
+   "type": "documented_sequence",
+   "why": "The cancellation promise was blocked by the Supreme Court's Biden v. Nebraska ruling."
+  },
+  {
+   "id": "L2433",
+   "from": "bmbidenstudentdebt",
+   "to": "pisave",
+   "type": "documented_sequence",
+   "why": "After the main plan fell, the SAVE repayment plan was also blocked in court."
+  },
+  {
+   "id": "L2434",
+   "from": "bmbidendrilling",
+   "to": "pira",
+   "type": "documented_sequence",
+   "why": "The Inflation Reduction Act required oil and gas lease sales as a condition of renewable leasing, constraining the no-drilling pledge."
+  },
+  {
+   "id": "L2435",
+   "from": "bmbidenminwage",
+   "to": "bmclintonhealth",
+   "type": "timing_or_shared_actors",
+   "why": "Both promises failed in a Senate controlled by the president's own party."
+  },
+  {
+   "id": "L2436",
+   "from": "bmtrump2grocery",
+   "to": "econ",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Trump's claims about prices and tariffs contradicted by government data."
+  },
+  {
+   "id": "L2437",
+   "from": "bmtrump2grocery",
+   "to": "tariffs",
+   "type": "timing_or_shared_actors",
+   "why": "The 2025 tariffs were in force while grocery prices rose; their share of the increase is disputed."
+  },
+  {
+   "id": "L2438",
+   "from": "bmtrump2ukraine",
+   "to": "pukrainehold",
+   "type": "timing_or_shared_actors",
+   "why": "Trump's second-term Ukraine diplomacy follows his first-term aid hold, which GAO found unlawful."
+  },
+  {
+   "id": "L2439",
+   "from": "bmtrump2epstein",
+   "to": "epefta",
+   "type": "documented_sequence",
+   "why": "Congress passed the Transparency Act after the administration declined further release in July 2025."
+  },
+  {
+   "id": "L2440",
+   "from": "bmtrump2epstein",
+   "to": "epsteinDOJ",
+   "type": "documented_sequence",
+   "why": "DOJ's shifting handling of the files is the record of the reversed pledge."
+  },
+  {
+   "id": "L2441",
+   "from": "bmtrump2epstein",
+   "to": "epdojdump",
+   "type": "documented_sequence",
+   "why": "The January 2026 release was the partial, late fulfilment compelled by the Act."
+  },
+  {
+   "id": "L2442",
+   "from": "bmtrump2medicaid",
+   "to": "zobbbadet",
+   "type": "timing_or_shared_actors",
+   "why": "The same 2025 budget law that cut projected Medicaid spending funded the ICE detention expansion."
+  },
+  {
+   "id": "L2443",
+   "from": "bmtrump2medicaid",
+   "to": "kmedicare",
+   "type": "timing_or_shared_actors",
+   "why": "The 2025 law reduces projected spending on the program created by the 1965 Medicare and Medicaid law."
+  },
+  {
+   "id": "L2444",
+   "from": "bmtrumpaca",
+   "to": "bmtrump2medicaid",
+   "type": "timing_or_shared_actors",
+   "why": "Both Trump health promises — replacing the ACA and protecting Medicaid — went unmet; the 2025 law tightens eligibility for the ACA Medicaid expansion population."
   }
  ],
  "threads": [

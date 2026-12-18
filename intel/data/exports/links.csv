@@ -2412,3 +2412,34 @@ L2410,bcstockban2022,cstocktrade,timing_or_shared_actors,The dropped 2022 vote i
 L2411,xcovidtrades,bcstockban2022,timing_or_shared_actors,Senators' trades after early COVID briefings preceded and were cited in the 2021–22 push for a ban.
 L2412,ccollins,bcstockban2022,timing_or_shared_actors,Rep. Chris Collins's 2019 insider-trading plea was among the cases cited in later calls for a ban.
 L2413,bcpledge2010,bcbcacaps,timing_or_shared_actors,The 2010 Pledge's spending-cut goals led into the 2011 debt-ceiling deal that set the Budget Control Act caps.
+L2414,bmreaganhostages,piracontra,documented_sequence,The arms-for-hostages reversal Reagan admitted is the Iran sales that produced the Iran-Contra convictions.
+L2415,bmreaganhostages,pircpardons,documented_sequence,Bush's 1992 pardons ended prosecutions arising from the arms-for-hostages dealings Reagan had denied.
+L2416,bmreaganbudget,bmbushlips,documented_sequence,The large deficits from the 1980s drove the 1990 budget summit at which Bush broke his tax pledge.
+L2417,bmbushlips,bmclintontaxcut,timing_or_shared_actors,Both pledges fell to the same early-1990s deficit pressure; the 1993 budget continued the 1990 deal's tax increases and pay-go rules.
+L2418,bmclintonhealth,paca,documented_sequence,The failure of the 1993–94 plan shaped the Democrats' 2009–10 strategy that produced the Affordable Care Act.
+L2419,bmclintonhealth,bmclintondadt,timing_or_shared_actors,Both first-term promises collapsed in a Congress controlled by Clinton's own party.
+L2420,bmwbushhumble,piraqwmd,timing_or_shared_actors,The Iraq war that contradicted the no-nation-building pledge was justified by prewar WMD claims later found unsupported.
+L2421,bmwbushhumble,pafghan,documented_sequence,The Afghanistan nation-building effort begun in 2001 ended with the 2021 withdrawal.
+L2422,bmbushclimate,bmwbushco2,timing_or_shared_actors,Both Bush administrations made climate pledges and then rejected binding carbon limits.
+L2423,bmobamagitmo,piboumediene,timing_or_shared_actors,Obama inherited the detainee population whose habeas rights Boumediene established; closure stalled amid those cases and congressional transfer bans.
+L2424,bmobamakeepplan,paca,documented_sequence,The plan cancellations that broke the promise came from ACA market rules taking effect in 2013–14.
+L2425,bmobamaimmig,pdapa,documented_sequence,"After legislation stalled, Obama turned to executive deportation relief, which the courts blocked."
+L2426,bmclintonhealth,bmobamakeepplan,timing_or_shared_actors,Successive Democratic coverage efforts: the 1994 plan failed in Congress; the 2010 law passed but its keep-your-plan assurance proved untrue.
+L2427,bmtrumpmexicowall,pborderwall,documented_sequence,"With no money from Mexico or full appropriations, Trump redirected military funds, which courts ruled unlawful."
+L2428,bmtrumpmexicowall,tcbannonwall,timing_or_shared_actors,The unfulfilled wall promise spawned the private 'We Build the Wall' fundraising later prosecuted as fraud.
+L2429,bmtrumpaca,paca,documented_sequence,"Trump's failed repeal effort targeted the 2010 Affordable Care Act, which survived."
+L2430,bmtrumpdebt,ptcja,documented_sequence,"CBO estimated the 2017 tax law added well over $1 trillion to deficits, moving away from the debt-elimination pledge."
+L2431,bmobamakeepplan,bmtrumpaca,timing_or_shared_actors,Both promises about the ACA — keeping plans and replacing the law — failed under successive presidents.
+L2432,bmbidenstudentdebt,pstudentloans,documented_sequence,The cancellation promise was blocked by the Supreme Court's Biden v. Nebraska ruling.
+L2433,bmbidenstudentdebt,pisave,documented_sequence,"After the main plan fell, the SAVE repayment plan was also blocked in court."
+L2434,bmbidendrilling,pira,documented_sequence,"The Inflation Reduction Act required oil and gas lease sales as a condition of renewable leasing, constraining the no-drilling pledge."
+L2435,bmbidenminwage,bmclintonhealth,timing_or_shared_actors,Both promises failed in a Senate controlled by the president's own party.
+L2436,bmtrump2grocery,econ,timing_or_shared_actors,Both concern Trump's claims about prices and tariffs contradicted by government data.
+L2437,bmtrump2grocery,tariffs,timing_or_shared_actors,The 2025 tariffs were in force while grocery prices rose; their share of the increase is disputed.
+L2438,bmtrump2ukraine,pukrainehold,timing_or_shared_actors,"Trump's second-term Ukraine diplomacy follows his first-term aid hold, which GAO found unlawful."
+L2439,bmtrump2epstein,epefta,documented_sequence,Congress passed the Transparency Act after the administration declined further release in July 2025.
+L2440,bmtrump2epstein,epsteinDOJ,documented_sequence,DOJ's shifting handling of the files is the record of the reversed pledge.
+L2441,bmtrump2epstein,epdojdump,documented_sequence,"The January 2026 release was the partial, late fulfilment compelled by the Act."
+L2442,bmtrump2medicaid,zobbbadet,timing_or_shared_actors,The same 2025 budget law that cut projected Medicaid spending funded the ICE detention expansion.
+L2443,bmtrump2medicaid,kmedicare,timing_or_shared_actors,The 2025 law reduces projected spending on the program created by the 1965 Medicare and Medicaid law.
+L2444,bmtrumpaca,bmtrump2medicaid,timing_or_shared_actors,Both Trump health promises — replacing the ACA and protecting Medicaid — went unmet; the 2025 law tightens eligibility for the ACA Medicaid expansion population.
