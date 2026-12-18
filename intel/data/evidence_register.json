@@ -44132,7 +44132,7 @@
   },
   {
    "id": "fmcherfilus",
-   "area": "biden",
+   "area": "trump2",
    "level": "congress",
    "title": "Rep. Sheila Cherfilus-McCormick (D-FL) indicted on charges of stealing $5 million in FEMA funds for her campaign",
    "grade": "g5",
@@ -44154,7 +44154,7 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "biden"
+   "era": "trump2"
   },
   {
    "id": "fmridleythomas",
@@ -45875,6 +45875,540 @@
    ],
    "tag": "proven_conspiracy",
    "collection": "agencies",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqjacksonremoval",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Jackson says Indian emigration 'should be voluntary,' then oversees forced removal",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1829–1838",
+   "year": 1829,
+   "president": "Andrew Jackson",
+   "party": "Democratic",
+   "finding": "In his first annual message (Dec. 8, 1829) Jackson told Congress that Native emigration west 'should be voluntary, for it would be as cruel as unjust to compel the aborigines to abandon the graves of their fathers.' He signed the Indian Removal Act in May 1830, and removal treaties, many signed under pressure, relocated nearly 50,000 eastern Native people; in 1838, under Van Buren, the Army forced the Cherokee west under armed guard on the Trail of Tears. The same 1829 message also pressed removal as the only way to save the tribes, so historians read the 'voluntary' wording alongside a policy of pressure.",
+   "response": "Jackson argued removal was benevolent and the only way to protect the tribes from extinction and state laws (1829 and 1830 messages).",
+   "sources": [
+    {
+     "name": "National Archives: Jackson's Message to Congress on Indian Removal",
+     "url": "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal"
+    },
+    {
+     "name": "Digital History (Univ. of Houston): Jackson's first annual message",
+     "url": "https://www.digitalhistory.uh.edu/active_learning/explorations/indian_removal/jackson_first_address.cfm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "bqpolkoregon",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Polk claims 'the whole of Oregon,' then settles at the 49th parallel",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1844–1846",
+   "year": 1846,
+   "president": "James K. Polk",
+   "party": "Democratic",
+   "finding": "The 1844 Democratic platform declared the U.S. title 'to the whole of the territory of Oregon is clear and unquestionable,' and Polk repeated the claim in his March 1845 inaugural; supporters popularized 'Fifty-four forty or fight' (a backers' slogan, not Polk's own words). In July 1845 Polk offered Britain a 49th-parallel boundary, and the Oregon Treaty, ratified by the Senate 41–14 in June 1846, fixed the line at the 49th parallel, leaving all of Vancouver Island to Britain. The compromise came as war with Mexico loomed.",
+   "response": "Polk defended the treaty as an honorable settlement and submitted Britain's offer to the Senate for advice before signing; historians note his administration had been willing to accept the 49th parallel.",
+   "sources": [
+    {
+     "name": "Office of the Historian: Oregon Territory, 1846",
+     "url": "https://history.state.gov/milestones/1830-1860/oregon-territory"
+    },
+    {
+     "name": "Oregon Encyclopedia: Oregon Treaty",
+     "url": "https://oregonencyclopedia.org/articles/oregon-treaty"
+    },
+    {
+     "name": "Bill of Rights Institute: The Oregon Question",
+     "url": "https://billofrightsinstitute.org/essays/the-oregon-question-54-40-or-fight/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "bqbuchanankansas",
+   "area": "antebellum",
+   "level": "president",
+   "title": "Buchanan backs the Lecompton constitution after promising Kansans a full vote",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1857–1858",
+   "year": 1857,
+   "president": "James Buchanan",
+   "party": "Democratic",
+   "finding": "When Robert J. Walker accepted the Kansas territorial governorship in 1857, he made it a condition that any state constitution be submitted to a vote of all bona fide residents, and Buchanan approved. The pro-slavery Lecompton convention offered voters only a choice of the constitution 'with slavery' or 'with no slavery,' not the document as a whole; Walker resigned in protest, and Buchanan nonetheless asked Congress in February 1858 to admit Kansas under it. Congress refused, passing the English Bill, and Kansas voters rejected Lecompton in August 1858.",
+   "response": "Buchanan told Congress the Lecompton convention was lawfully constituted and that admission would localize the slavery question and restore peace.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Buchanan message transmitting the Kansas constitution",
+     "url": "https://www.presidency.ucsb.edu/documents/message-congress-transmitting-the-constitution-kansas"
+    },
+    {
+     "name": "American Battlefield Trust: Lecompton Constitution",
+     "url": "https://www.battlefields.org/learn/articles/lecompton-constitution"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "bqgrantcivil",
+   "area": "civilwar",
+   "level": "president",
+   "title": "Grant's civil service reform lapses after Congress cuts funding",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1869–1875",
+   "year": 1874,
+   "president": "Ulysses S. Grant",
+   "party": "Republican",
+   "finding": "Grant called for civil service reform and in 1871 signed the law creating a Civil Service Commission, which drafted merit-exam rules. Congress, reliant on patronage, funded the commission for only two years and did not renew funding after 1874, and the rules lapsed; Grant's administration continued to fill offices through party patronage. The promise was blocked mainly by Congress, though critics faulted Grant for not fighting harder. Permanent reform came with the Pendleton Act of 1883.",
+   "response": "Grant repeatedly asked Congress for appropriations and said in 1874 he would abandon the rules if Congress did not act, which it did not.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Grant special message on civil service",
+     "url": "https://www.presidency.ucsb.edu/documents/special-message-1896"
+    },
+    {
+     "name": "Miller Center: Rutherford B. Hayes, Domestic Affairs",
+     "url": "https://millercenter.org/president/hayes/domestic-affairs"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "bqtrthirdterm",
+   "area": "gilded",
+   "level": "president",
+   "title": "Theodore Roosevelt pledges no third run, then seeks the 1912 nomination",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1904–1912",
+   "year": 1912,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "On election night, Nov. 8, 1904, Roosevelt declared: 'Under no circumstances will I be a candidate for or accept another nomination.' In 1912 he sought the Republican nomination against Taft and, after losing it, ran as the Progressive ('Bull Moose') candidate, winning about 4.1 million votes and finishing second to Woodrow Wilson.",
+   "response": "Roosevelt argued the pledge applied to a third consecutive term; he later said he would 'cut my hand off' to recall the statement.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Statement following victory in the presidential election (1904)",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-following-victory-the-presidential-election"
+    },
+    {
+     "name": "Gerald R. Ford Library: TR exhibit, In the Arena",
+     "url": "https://fordlibrarymuseum.gov/museum/exhibits/TR/arena.htm"
+    },
+    {
+     "name": "Miller Center: Theodore Roosevelt, Campaigns and Elections",
+     "url": "https://millercenter.org/node/260"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bqwilsonwar",
+   "area": "gilded",
+   "level": "president",
+   "title": "Wilson re-elected on 'He kept us out of war,' asks Congress for war five months later",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1916–1917",
+   "year": 1917,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Wilson's 1916 campaign ran on the slogan 'He Kept Us Out of War,' used by Democrats at the convention and in campaign material; Wilson himself avoided promising that the U.S. would never fight. After Germany resumed unrestricted submarine warfare on Feb. 1, 1917, and the Zimmermann telegram was published, Wilson asked a joint session of Congress on April 2, 1917, to declare war on Germany, and Congress did so on April 6. The reversal followed events outside his control rather than a change of plan, by most historians' accounts.",
+   "response": "In his war message Wilson said Germany's submarine campaign was 'warfare against mankind' and that neutrality was 'no longer feasible or desirable.'",
+   "sources": [
+    {
+     "name": "National Archives Prologue blog: The 'Wilsonian' Path to War",
+     "url": "https://prologue.blogs.archives.gov/2011/04/04/the-wilsonian-path-to-war/"
+    },
+    {
+     "name": "Council on Foreign Relations: Woodrow Wilson asks Congress to declare war on Germany",
+     "url": "https://www.cfr.org/articles/woodrow-wilson-asks-congress-to-declare-war-on-germany"
+    },
+    {
+     "name": "MPR News: 1917, Woodrow Wilson's call to war",
+     "url": "https://www.mprnews.org/story/2017/04/04/1917-woodrow-wilson-call-to-war-pulled-america-onto-a-globalstage"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bqwilsonseg",
+   "area": "gilded",
+   "level": "president",
+   "title": "Wilson promises Black voters 'absolute fair dealing,' then his administration segregates federal offices",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1912–1913",
+   "year": 1913,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Courting Black voters in 1912, Wilson promised 'absolute fair dealing' and, by some accounts, to at least match Republican patronage appointments of Black Americans. Beginning in 1913 his Postmaster General and Treasury Secretary segregated work areas, lunchrooms and restrooms in their departments, with Wilson's approval, and the number of Black appointees fell. Berkeley research finds the Black-white earnings gap in the civil service widened about 7 percentage points from 1913 to 1921. Some departments resisted the practice.",
+   "response": "Wilson told a 1914 Black delegation led by William Monroe Trotter that segregation was 'not humiliating, but a benefit,' and ended the meeting over Trotter's tone.",
+   "sources": [
+    {
+     "name": "Berkeley Haas: How Woodrow Wilson's segregation order eroded the Black civil service",
+     "url": "https://newsroom.haas.berkeley.edu/research/how-woodrow-wilsons-racist-segregation-order-eroded-the-black-civil-service/"
+    },
+    {
+     "name": "U.S. Department of Labor history (UNT web archive): Judson MacLaury",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090508045324/http://www.dol.gov/oasam/programs/history/shfgpr00.htm"
+    },
+    {
+     "name": "Equal Justice Initiative: April 11, 1913",
+     "url": "https://calendar.eji.org/racial-injustice/apr/11"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bqfdrbudget",
+   "area": "gilded",
+   "level": "president",
+   "title": "FDR pledges to cut federal spending 25% and balance the budget, then runs large deficits",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1932–1936",
+   "year": 1932,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In his Oct. 19, 1932 Pittsburgh address Roosevelt attacked Hoover's deficits and pledged to reduce the cost of current federal operations by 25 percent, echoing the 1932 Democratic platform's call for a 25% spending cut and an annually balanced budget. As president he cut some 'ordinary' spending through the 1933 Economy Act but financed New Deal relief as 'emergency' spending, and the federal budget stayed in deficit every year of his presidency. Historians note the Depression and his relief priorities, not Congress, drove the change.",
+   "response": "Roosevelt distinguished ordinary from emergency spending and argued relief for the unemployed came first; at Pittsburgh in 1936 he defended the deficits as an investment in recovery.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Campaign address on the federal budget, Pittsburgh (1932)",
+     "url": "https://presidency.ucsb.edu/documents/campaign-address-the-federal-budget-pittsburgh-pennsylvania"
+    },
+    {
+     "name": "American Presidency Project: 1932 Democratic Party Platform",
+     "url": "https://www.presidency.ucsb.edu/documents/1932-democratic-party-platform"
+    },
+    {
+     "name": "Eric Rauchway: Franklin Roosevelt, budget-cutter",
+     "url": "https://erauchway.github.io/posts/budgets/index.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "bqfdrgold",
+   "area": "newdeal",
+   "level": "president",
+   "title": "1932 Democratic platform pledges 'sound currency at all hazards'; FDR leaves the gold standard in 1933",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1932–1933",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "The 1932 Democratic platform, on which Roosevelt ran, called for 'a sound currency to be preserved at all hazards.' In April 1933 Roosevelt ended gold convertibility for domestic holders and banned gold exports, Congress voided gold clauses in contracts in June 1933, and the Gold Reserve Act of 1934 devalued the dollar from $20.67 to $35 an ounce. Economists (e.g., an NBER paper) say the U.S. was not forced off gold and that leaving it was a turning point in the recovery; whether FDR planned it before taking office is disputed.",
+   "response": "Roosevelt argued a managed currency was needed to raise prices and end deflation; supporters say 'sound currency' did not require gold.",
+   "sources": [
+    {
+     "name": "American Presidency Project: 1932 Democratic Party Platform",
+     "url": "https://www.presidency.ucsb.edu/documents/1932-democratic-party-platform"
+    },
+    {
+     "name": "NBER working paper w21380 (Edwards) on the 1933 gold decision",
+     "url": "https://www.nber.org/papers/w21380.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "bqfdrboys",
+   "area": "newdeal",
+   "level": "president",
+   "title": "FDR tells mothers and fathers 'your boys are not going to be sent into any foreign wars'",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1940–1941",
+   "year": 1940,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In a campaign address in Boston on Oct. 30, 1940, Roosevelt said he had said it before and would say it 'again and again and again': 'Your boys are not going to be sent into any foreign wars.' After Japan attacked Pearl Harbor on Dec. 7, 1941, Congress declared war on Japan and then Germany and Italy, and U.S. forces fought abroad from 1942. In 1941 Roosevelt also ordered naval escorts and 'shoot on sight' patrols in the Atlantic before war was declared. The pledge was overtaken by the attack, though critics say his pre-war naval actions already strained it.",
+   "response": "The 1940 Democratic platform added 'except in case of attack'; Roosevelt said the U.S. was attacked and later that his policies aimed to keep war from America's shores.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Campaign address at Boston (Oct. 30, 1940)",
+     "url": "https://www.presidency.ucsb.edu/documents/campaign-address-boston-massachusetts"
+    },
+    {
+     "name": "HistoryNet: Fake news, 1940s style",
+     "url": "https://www.historynet.com/fake-news-1940s-style/president-roosevelt-in-kingston-2/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "bqlincolnslavery",
+   "area": "civilwar",
+   "level": "president",
+   "title": "Lincoln disclaims any purpose to interfere with slavery in the states, then issues the Emancipation Proclamation",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1861–1863",
+   "year": 1863,
+   "president": "Abraham Lincoln",
+   "party": "Republican",
+   "finding": "In his first inaugural (March 4, 1861), quoting his own earlier speeches, Lincoln said: 'I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists. I believe I have no lawful right to do so, and I have no inclination to do so.' On Jan. 1, 1863, during the Civil War, he issued the Emancipation Proclamation declaring enslaved people in Confederate-held areas free, and he then backed the Thirteenth Amendment abolishing slavery nationwide (ratified 1865). The reversal came under the pressure of the war; the proclamation exempted loyal border states and Union-held areas.",
+   "response": "Lincoln justified the proclamation as 'a fit and necessary war measure' under his war powers as commander in chief, not as peacetime authority.",
+   "sources": [
+    {
+     "name": "National Park Service: Lincoln's First Inaugural Address",
+     "url": "https://www.nps.gov/liho/learn/historyculture/firstinaugural.htm"
+    },
+    {
+     "name": "Avalon Project (Yale): First Inaugural Address",
+     "url": "https://avalon.law.yale.edu/19th_century/lincoln1.asp"
+    },
+    {
+     "name": "American Battlefield Trust: Lincoln's First Inaugural Address",
+     "url": "https://www.battlefields.org/learn/primary-sources/lincolns-first-inaugural-address"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "bqhayesfreedmen",
+   "area": "civilwar",
+   "level": "president",
+   "title": "Hayes pledges to protect freedmen's rights, then withdraws the last federal troops from Southern statehouses",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1877",
+   "year": 1877,
+   "president": "Rutherford B. Hayes",
+   "party": "Republican",
+   "finding": "In his March 5, 1877 inaugural Hayes spoke of a 'moral obligation' on the national government to establish and protect the rights of the people it had emancipated and pledged 'complete protection of all its citizens in the free enjoyment of all their constitutional rights.' Within weeks he withdrew federal troops guarding the Republican governments in South Carolina and Louisiana after Southern Democrats pledged to respect Black citizens' rights; those governments collapsed, and the pledges were not honored as Black voting was suppressed over the following decades. The withdrawal followed the disputed 1876 election and its Compromise of 1877, and Congress, with a Democratic House, was unwilling to fund continued occupation.",
+   "response": "Hayes said military rule could not last and that local self-government with pledged protections was the path to peace; he later vetoed Democratic riders aimed at barring troops from polling places.",
+   "sources": [
+    {
+     "name": "Miller Center: Rutherford B. Hayes, Domestic Affairs",
+     "url": "https://millercenter.org/president/hayes/domestic-affairs"
+    },
+    {
+     "name": "American Presidency Project: Hayes Inaugural Address (1877)",
+     "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-38"
+    },
+    {
+     "name": "Teaching American History: Hayes Inaugural Address",
+     "url": "https://teachingamericanhistory.org/document/inaugural-address-1877/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "bqjfkhousing",
+   "area": "watergate",
+   "level": "president",
+   "title": "Kennedy promises to end housing discrimination 'by a stroke of the presidential pen,' then waits nearly two years",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1960–1962",
+   "year": 1962,
+   "president": "John F. Kennedy",
+   "party": "Democratic",
+   "finding": "In the 1960 campaign Kennedy faulted Eisenhower for not ending discrimination in federally aided housing, which he said could be done 'by a stroke of the presidential pen.' He did not sign the order for about 22 months, until Executive Order 11063 on Nov. 20, 1962, and its enforceable provisions covered only federally owned or aided housing going forward, not existing housing or most private mortgage lending. The promise was thus delayed and kept only in narrowed form; civil rights groups publicly protested the delay.",
+   "response": "No direct explanation from Kennedy found; accounts of the period attribute the delay to concern about Southern Democratic votes on other legislation in Congress.",
+   "sources": [
+    {
+     "name": "TIME: The Administration, A Stroke of the Pen",
+     "url": "https://time.com/archive/6625713/the-administration-a-stroke-of-the-pen"
+    },
+    {
+     "name": "American Presidency Project: Executive Order 11063",
+     "url": "https://www.presidency.ucsb.edu/documents/executive-order-11063-equal-opportunity-housing"
+    },
+    {
+     "name": "Commentary: The Housing Order and Its Limits",
+     "url": "https://www.commentary.org/articles/charles-abrams/the-housing-order-its-limits/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqlbjasianboys",
+   "area": "watergate",
+   "level": "president",
+   "title": "Johnson: 'not about to send American boys nine or ten thousand miles away' to fight in Asia",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1964–1968",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Campaigning against Barry Goldwater, Johnson said at Akron University on Oct. 21, 1964, that 'we are not about to send American boys nine or ten thousand miles away from home to do what Asian boys ought to be doing for themselves.' After the election he began sustained bombing of North Vietnam and sent the first Marine combat units in March 1965; U.S. troop levels reached about 536,000 by 1968. The Pentagon Papers later showed escalation options were being planned during the campaign.",
+   "response": "Johnson said he was honoring commitments to South Vietnam and the Gulf of Tonkin Resolution, and that the war was forced by North Vietnamese aggression.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Remarks in Memorial Hall, Akron University (1964)",
+     "url": "https://www.presidency.ucsb.edu/documents/remarks-memorial-hall-akron-university"
+    },
+    {
+     "name": "University of Michigan, Michigan in the World: anti-Vietnam War exhibit",
+     "url": "https://michiganintheworld.history.lsa.umich.edu/antivietnamwar/exhibits/show/exhibit/item/77"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqnixonplan",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon's implied plan to end the Vietnam War gives way to four more years of war",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1968–1973",
+   "year": 1969,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In 1968 Nixon told voters 'new leadership will end the war and win the peace' and, in private briefings, suggested he had a way to wind it down; the press called it a 'secret plan,' a phrase Nixon himself did not use, and his defense adviser Melvin Laird later said there was no such plan. In office Nixon pursued 'Vietnamization,' gradually withdrawing U.S. troops while expanding bombing and sending forces into Cambodia in 1970; the Paris Peace Accords ending U.S. combat were signed in January 1973. The war continued through his first term.",
+   "response": "Nixon said he could not reveal his strategy during negotiations and that 'peace with honor' required withdrawing gradually while South Vietnam was strengthened.",
+   "sources": [
+    {
+     "name": "National Archives: Episode 8, Nixon's Campaign Promise",
+     "url": "https://visit.archives.gov/whats-on/explore-exhibits/episode-8-nixons-campaign-promise"
+    },
+    {
+     "name": "Christian Science Monitor: Nixon's 'Secret Plan' That Never Was",
+     "url": "https://csmonitor.com/1997/1209/120997.opin.column.1.html"
+    },
+    {
+     "name": "Office of the Historian: Ending the Vietnam War, 1969–1973",
+     "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqnixonwhitewash",
+   "area": "watergate",
+   "level": "president",
+   "title": "Nixon promises 'no whitewash at the White House'; tapes later show he joined the cover-up",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1973–1974",
+   "year": 1973,
+   "president": "Richard Nixon",
+   "party": "Republican",
+   "finding": "In his April 30, 1973 address on the Watergate investigations, announcing the resignations of H.R. Haldeman and John Ehrlichman, Nixon said 'there can be no whitewash at the White House' and that he had been assured no one in his administration was involved. Nixon then fought subpoenas for his tapes until the Supreme Court ordered them released in United States v. Nixon (July 1974); the June 23, 1972 'smoking gun' conversation showed he had approved using the CIA to slow the FBI's inquiry days after the break-in. He resigned Aug. 9, 1974, after the House Judiciary Committee approved impeachment articles.",
+   "response": "Nixon said in his April 1973 speech he had been misled by aides; in his August 1974 resignation he said he had lost his political base in Congress.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Address to the Nation About the Watergate Investigations (April 30, 1973)",
+     "url": "https://www.presidency.ucsb.edu/documents/address-the-nation-about-the-watergate-investigations-0"
+    },
+    {
+     "name": "Richard Nixon Presidential Library: April 30, 1973",
+     "url": "https://www.nixonlibrary.gov/research/almanac/april-30-1973"
+    },
+    {
+     "name": "Miller Center: About this speech",
+     "url": "https://millercenter.org/node/1774"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqcarterbudget",
+   "area": "watergate",
+   "level": "president",
+   "title": "Carter pledges a balanced budget by fiscal 1981; the 1981 deficit is projected at $55 billion",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1976–1981",
+   "year": 1980,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "During the 1976 campaign Carter pledged, 'We will have a balanced budget in fiscal 1981 if I am elected President.' His first FY1981 budget projected a $16 billion deficit; in March 1980 he submitted revisions he said would produce a surplus, but recession that year widened the gap, and his January 1981 budget message projected the FY1981 deficit at $55.2 billion. Deficits as a share of GNP fell during his term but never reached balance; the 1980 recession and high inflation, not only his choices, contributed.",
+   "response": "Carter said in March 1980 there was 'a definite commitment' to balance the budget and later blamed recession and oil-price shocks for the shortfall.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor (1980): The budget, why not balanced?",
+     "url": "https://www.csmonitor.com//1980/0130/013018.html"
+    },
+    {
+     "name": "American Presidency Project: Carter FY1982 budget message",
+     "url": "https://www.presidency.ucsb.edu/documents/budget-message-message-the-congress-transmitting-the-fiscal-year-1982-budget"
+    },
+    {
+     "name": "American Presidency Project: Budget revisions, remarks at the message-signing ceremony (1980)",
+     "url": "https://www.presidency.ucsb.edu/documents/budget-revisions-remarks-the-message-signing-ceremony"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "bqcarterkorea",
+   "area": "watergate",
+   "level": "president",
+   "title": "Carter pledges to withdraw U.S. ground troops from South Korea, then suspends the pullout",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1976–1979",
+   "year": 1979,
+   "president": "Jimmy Carter",
+   "party": "Democratic",
+   "finding": "In 1976 Carter promised to 'withdraw our forces from South Korea on a phased basis,' and in March 1977 he announced a four-to-five-year pullout of ground combat forces. After about 3,600 troops left, Carter froze the plan in early 1979 following new intelligence estimates of a larger North Korean army, and on July 20, 1979 announced the suspension of further withdrawals until 1981. The reversal came amid opposition from the Joint Chiefs, members of Congress, Seoul and Tokyo, and new intelligence.",
+   "response": "Carter's July 1979 statement cited the North Korean buildup and said withdrawals would be re-examined in 1981.",
+   "sources": [
+    {
+     "name": "American Presidency Project: Withdrawal of U.S. Ground Combat Forces from the Republic of Korea, statement (1979)",
+     "url": "https://www.presidency.ucsb.edu/documents/withdrawal-us-ground-combat-forces-from-the-republic-korea-statement-the-president"
+    },
+    {
+     "name": "38 North: US Troops in Korea, From History's Vantage Point",
+     "url": "https://www.38north.org/2018/05/cwork050818/"
+    },
+    {
+     "name": "The Diplomat: How the bureaucracy stopped Carter's Korea withdrawal",
+     "url": "https://thediplomat.com/2018/06/how-the-deep-state-stopped-a-us-president-from-withdrawing-us-troops-from-korea"
+    }
+   ],
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
@@ -62463,6 +62997,181 @@
    "to": "wchurch",
    "type": "documented_sequence",
    "why": "The Church Committee followed up the Rockefeller Commission's findings on CIA domestic spying."
+  },
+  {
+   "id": "L2370",
+   "from": "bqjacksonremoval",
+   "to": "hindianremoval",
+   "type": "documented_sequence",
+   "why": "The 1830 Indian Removal Act Jackson signed is the policy that turned his 'voluntary' emigration language into forced relocation."
+  },
+  {
+   "id": "L2371",
+   "from": "bqjacksonremoval",
+   "to": "hworcester",
+   "type": "timing_or_shared_actors",
+   "why": "Same Cherokee removal fight: the Court ruled for the Cherokee in 1832 while the administration pressed removal."
+  },
+  {
+   "id": "L2372",
+   "from": "bqpolkoregon",
+   "to": "hmexwar",
+   "type": "timing_or_shared_actors",
+   "why": "Polk compromised on Oregon in 1846 as war with Mexico began the same year."
+  },
+  {
+   "id": "L2373",
+   "from": "bqbuchanankansas",
+   "to": "hkansasneb",
+   "type": "documented_sequence",
+   "why": "The Kansas-Nebraska Act's popular-sovereignty rule set up the Kansas constitution fight that produced Lecompton."
+  },
+  {
+   "id": "L2374",
+   "from": "bqbuchanankansas",
+   "to": "hcovode",
+   "type": "timing_or_shared_actors",
+   "why": "The Covode Committee examined the Buchanan administration's use of patronage and money to push Lecompton through the House."
+  },
+  {
+   "id": "L2375",
+   "from": "bqgrantcivil",
+   "to": "gpendleton",
+   "type": "documented_sequence",
+   "why": "After Grant's commission lapsed, permanent merit reform came with the 1883 Pendleton Act."
+  },
+  {
+   "id": "L2376",
+   "from": "bqgrantcivil",
+   "to": "gfjaycomm",
+   "type": "timing_or_shared_actors",
+   "why": "Hayes renewed the civil service fight Grant had dropped, including the Jay Commission's custom-house probe."
+  },
+  {
+   "id": "L2377",
+   "from": "bqwilsonwar",
+   "to": "gsedition",
+   "type": "documented_sequence",
+   "why": "U.S. entry into the war in 1917 was followed by the Espionage Act and 1918 Sedition Act prosecutions."
+  },
+  {
+   "id": "L2378",
+   "from": "bqwilsonwar",
+   "to": "ktwea",
+   "type": "documented_sequence",
+   "why": "Congress passed the Trading with the Enemy Act in October 1917 after the war declaration, granting wartime economic powers still invoked today."
+  },
+  {
+   "id": "L2379",
+   "from": "bqfdrboys",
+   "to": "nalienww2",
+   "type": "timing_or_shared_actors",
+   "why": "After the U.S. entered the war in December 1941, the Alien Enemies Act was used against Axis nationals."
+  },
+  {
+   "id": "L2380",
+   "from": "bqhayesfreedmen",
+   "to": "gcomp1877",
+   "type": "documented_sequence",
+   "why": "The troop withdrawal followed the disputed 1876 election and the Compromise of 1877 that seated Hayes."
+  },
+  {
+   "id": "L2381",
+   "from": "bqhayesfreedmen",
+   "to": "gfreturningboards",
+   "type": "timing_or_shared_actors",
+   "why": "The returning boards that gave Hayes Louisiana and South Carolina were in the same states whose Republican governments fell after the withdrawal."
+  },
+  {
+   "id": "L2382",
+   "from": "bqlbjasianboys",
+   "to": "wtonkin",
+   "type": "documented_sequence",
+   "why": "The August 1964 Gulf of Tonkin Resolution was the authority Johnson used for the escalation he had campaigned against."
+  },
+  {
+   "id": "L2383",
+   "from": "bqlbjasianboys",
+   "to": "jlpentpapers",
+   "type": "timing_or_shared_actors",
+   "why": "Same 1964 campaign record: the Pentagon Papers documented escalation planning while Johnson spoke against a wider war."
+  },
+  {
+   "id": "L2384",
+   "from": "bqlbjasianboys",
+   "to": "wtonkinrepeal",
+   "type": "timing_or_shared_actors",
+   "why": "The Senate later repealed the resolution that underpinned the escalation."
+  },
+  {
+   "id": "L2385",
+   "from": "bqnixonplan",
+   "to": "wwarpowers",
+   "type": "documented_sequence",
+   "why": "Congress passed the War Powers Resolution over Nixon's veto in response to the prolonged undeclared war in Indochina, including the Cambodia operations."
+  },
+  {
+   "id": "L2386",
+   "from": "bqnixonplan",
+   "to": "wpentagonpapers",
+   "type": "timing_or_shared_actors",
+   "why": "The Pentagon Papers fight with the press came as Nixon's Vietnam policy dragged on in 1971."
+  },
+  {
+   "id": "L2387",
+   "from": "bqnixonwhitewash",
+   "to": "wusvnixon",
+   "type": "documented_sequence",
+   "why": "The Court's order in United States v. Nixon released the tapes that contradicted the 'no whitewash' promise."
+  },
+  {
+   "id": "L2388",
+   "from": "bqnixonwhitewash",
+   "to": "wnixonimpeach",
+   "type": "documented_sequence",
+   "why": "The tapes' release led to the collapse of Nixon's support and his resignation as impeachment advanced."
+  },
+  {
+   "id": "L2389",
+   "from": "bqnixonwhitewash",
+   "to": "wwatergateaides",
+   "type": "timing_or_shared_actors",
+   "why": "Haldeman and Ehrlichman, whose resignations Nixon announced in the same speech, were later convicted in the cover-up."
+  },
+  {
+   "id": "L2390",
+   "from": "bqcarterbudget",
+   "to": "wica",
+   "type": "timing_or_shared_actors",
+   "why": "Carter's 1980 budget revisions went through the congressional budget-resolution process created by the 1974 Act."
+  },
+  {
+   "id": "L2391",
+   "from": "bqfdrbudget",
+   "to": "bqcarterbudget",
+   "type": "timing_or_shared_actors",
+   "why": "Both presidents ran on balanced-budget pledges and ran deficits amid economic downturns."
+  },
+  {
+   "id": "L2392",
+   "from": "bqfdrbudget",
+   "to": "kbudgetact",
+   "type": "timing_or_shared_actors",
+   "why": "FDR's budget pledge was made under the executive budget system created by the 1921 Budget and Accounting Act."
+  },
+  {
+   "id": "L2393",
+   "from": "bqlincolnslavery",
+   "to": "gmerryman",
+   "type": "timing_or_shared_actors",
+   "why": "Both rest on Lincoln's claims of wartime presidential power in the Civil War."
+  },
+  {
+   "id": "L2394",
+   "from": "bqtrthirdterm",
+   "to": "bqfdrboys",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern the presidential-term norm: Roosevelt's 1912 bid broke his pledge, and FDR won a third term in 1940, the election of the 'boys' pledge."
   }
  ],
  "threads": [

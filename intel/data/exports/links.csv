@@ -2368,3 +2368,28 @@ L2366,agsod,agdeabulk,documented_sequence,The SOD tips drew on the DEA telephone
 L2367,agfbihair,agfbilab,timing_or_shared_actors,Both document FBI Laboratory examiners overstating forensic conclusions in criminal cases.
 L2368,agartichoke,wchurch,documented_sequence,The Church Committee reviewed BLUEBIRD and ARTICHOKE in its 1975–76 investigation.
 L2369,agmerrimac,wchurch,documented_sequence,The Church Committee followed up the Rockefeller Commission's findings on CIA domestic spying.
+L2370,bqjacksonremoval,hindianremoval,documented_sequence,The 1830 Indian Removal Act Jackson signed is the policy that turned his 'voluntary' emigration language into forced relocation.
+L2371,bqjacksonremoval,hworcester,timing_or_shared_actors,Same Cherokee removal fight: the Court ruled for the Cherokee in 1832 while the administration pressed removal.
+L2372,bqpolkoregon,hmexwar,timing_or_shared_actors,Polk compromised on Oregon in 1846 as war with Mexico began the same year.
+L2373,bqbuchanankansas,hkansasneb,documented_sequence,The Kansas-Nebraska Act's popular-sovereignty rule set up the Kansas constitution fight that produced Lecompton.
+L2374,bqbuchanankansas,hcovode,timing_or_shared_actors,The Covode Committee examined the Buchanan administration's use of patronage and money to push Lecompton through the House.
+L2375,bqgrantcivil,gpendleton,documented_sequence,"After Grant's commission lapsed, permanent merit reform came with the 1883 Pendleton Act."
+L2376,bqgrantcivil,gfjaycomm,timing_or_shared_actors,"Hayes renewed the civil service fight Grant had dropped, including the Jay Commission's custom-house probe."
+L2377,bqwilsonwar,gsedition,documented_sequence,U.S. entry into the war in 1917 was followed by the Espionage Act and 1918 Sedition Act prosecutions.
+L2378,bqwilsonwar,ktwea,documented_sequence,"Congress passed the Trading with the Enemy Act in October 1917 after the war declaration, granting wartime economic powers still invoked today."
+L2379,bqfdrboys,nalienww2,timing_or_shared_actors,"After the U.S. entered the war in December 1941, the Alien Enemies Act was used against Axis nationals."
+L2380,bqhayesfreedmen,gcomp1877,documented_sequence,The troop withdrawal followed the disputed 1876 election and the Compromise of 1877 that seated Hayes.
+L2381,bqhayesfreedmen,gfreturningboards,timing_or_shared_actors,The returning boards that gave Hayes Louisiana and South Carolina were in the same states whose Republican governments fell after the withdrawal.
+L2382,bqlbjasianboys,wtonkin,documented_sequence,The August 1964 Gulf of Tonkin Resolution was the authority Johnson used for the escalation he had campaigned against.
+L2383,bqlbjasianboys,jlpentpapers,timing_or_shared_actors,Same 1964 campaign record: the Pentagon Papers documented escalation planning while Johnson spoke against a wider war.
+L2384,bqlbjasianboys,wtonkinrepeal,timing_or_shared_actors,The Senate later repealed the resolution that underpinned the escalation.
+L2385,bqnixonplan,wwarpowers,documented_sequence,"Congress passed the War Powers Resolution over Nixon's veto in response to the prolonged undeclared war in Indochina, including the Cambodia operations."
+L2386,bqnixonplan,wpentagonpapers,timing_or_shared_actors,The Pentagon Papers fight with the press came as Nixon's Vietnam policy dragged on in 1971.
+L2387,bqnixonwhitewash,wusvnixon,documented_sequence,The Court's order in United States v. Nixon released the tapes that contradicted the 'no whitewash' promise.
+L2388,bqnixonwhitewash,wnixonimpeach,documented_sequence,The tapes' release led to the collapse of Nixon's support and his resignation as impeachment advanced.
+L2389,bqnixonwhitewash,wwatergateaides,timing_or_shared_actors,"Haldeman and Ehrlichman, whose resignations Nixon announced in the same speech, were later convicted in the cover-up."
+L2390,bqcarterbudget,wica,timing_or_shared_actors,Carter's 1980 budget revisions went through the congressional budget-resolution process created by the 1974 Act.
+L2391,bqfdrbudget,bqcarterbudget,timing_or_shared_actors,Both presidents ran on balanced-budget pledges and ran deficits amid economic downturns.
+L2392,bqfdrbudget,kbudgetact,timing_or_shared_actors,FDR's budget pledge was made under the executive budget system created by the 1921 Budget and Accounting Act.
+L2393,bqlincolnslavery,gmerryman,timing_or_shared_actors,Both rest on Lincoln's claims of wartime presidential power in the Civil War.
+L2394,bqtrthirdterm,bqfdrboys,timing_or_shared_actors,"Both concern the presidential-term norm: Roosevelt's 1912 bid broke his pledge, and FDR won a third term in 1940, the election of the 'boys' pledge."

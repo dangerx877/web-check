@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "id": "bswalkerjobs",
+   "area": "recent",
+   "level": "state",
+   "state": "WI",
+   "title": "Gov. Scott Walker (R-WI) misses his 250,000 private-sector jobs pledge",
+   "grade": "bp",
+   "date": "2010–2015",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "During his 2010 campaign Walker repeatedly promised in speeches and ads that Wisconsin private-sector employers would add 250,000 jobs during his first four-year term. Federal jobs data showed about 147,000 private-sector jobs added over the term, a little over half the goal. PolitiFact Wisconsin's Walk-O-Meter rated the pledge Promise Broken in September 2014, when economists said the target could no longer be reached.",
+   "response": "Walker said the goal had been deliberately ambitious and in October 2014 called it a 'big, bold' target that was worth setting even if it was missed; he pointed to falling unemployment and blamed the slow national recovery.",
+   "sources": [
+    {
+     "name": "PolitiFact Wisconsin",
+     "url": "https://politifact.com/article/2015/may/22/final-jobs-tally-shows-250000-first-term-goal-far/"
+    },
+    {
+     "name": "PolitiFact (2014 check)",
+     "url": "https://politifact.com/factchecks/2014/oct/30/scott-walker/scott-walker-says-his-250000-jobs-promise-was-big/"
+    },
+    {
+     "name": "PolitiFact scorecard 2018",
+     "url": "https://politifact.com/article/2018/dec/21/scorecard-how-many-campaign-promises-scott-walker/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsbrownback",
+   "area": "recent",
+   "level": "state",
+   "state": "KS",
+   "title": "Gov. Sam Brownback (R-KS) promises tax cuts will be a 'shot of adrenaline'; growth lags and Legislature reverses them",
+   "grade": "bp",
+   "date": "2012–2017",
+   "year": 2017,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Signing large income-tax cuts in 2012, Brownback said they would be 'a shot of adrenaline into the heart of the Kansas economy.' In the following years Kansas job and economic growth trailed the nation while revenue fell short, producing repeated budget gaps. In June 2017 the Republican-led Legislature overrode his veto (Senate 27–13, House 88–31) and passed a $1.2 billion tax increase that reversed most of the cuts. The economic result was an outcome, not a single official act; the reversal was the Legislature's choice over his objection.",
+   "response": "Brownback maintained the cuts were working, attributed weak numbers to declines in farm, oil and aircraft sectors, and vetoed the rollback, calling it a tax increase on Kansas families.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2017/06/07/531886684/the-kansas-tax-cut-experiment-comes-to-an-end-as-lawmakers-vote-to-raise-taxes"
+    },
+    {
+     "name": "Brookings",
+     "url": "https://www.brookings.edu/blog/up-front/2017/06/13/what-the-kansas-tax-cut-about-face-means/"
+    },
+    {
+     "name": "Lawrence Journal-World",
+     "url": "https://www2.ljworld.com/news/2017/jun/06/showdown-looms-over-brownback-tax-veto/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bschristiepension",
+   "area": "recent",
+   "level": "state",
+   "state": "NJ",
+   "title": "Gov. Chris Christie (R-NJ) breaks his pledge to ramp up state pension payments",
+   "grade": "bp",
+   "date": "2011–2015",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Under a 2011 pension law Christie championed, the state committed to a seven-year phase-in of full annual pension contributions in exchange for higher worker contributions and reduced benefits. In May 2014, after tax collections came in roughly $1 billion short, he used executive authority to cut about $2.4 billion from the scheduled payments for fiscal 2014 and 2015. A trial judge ruled the 2015 cut unlawful, but in June 2015 the New Jersey Supreme Court ruled 5–2 that the funding law was not an enforceable contract, letting the state skip the payments while criticizing the 'broken promises.'",
+   "response": "Christie said the state could not afford the payments amid the revenue shortfall without devastating cuts to schools and services, and argued deeper benefit reforms were needed; he called the Supreme Court ruling a victory for taxpayers.",
+   "sources": [
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/christies-public-pension-legacy-broken-promises-no-effective-fixes"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://edweek.org/policy-politics/n-j-high-court-slams-broken-promises-but-lets-state-skip-pension-payments/2015/06"
+    },
+    {
+     "name": "WNYC",
+     "url": "https://wnyc.org/story/christie-cuts-24-billion-pension-fund-signalling-fight-ahead1/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bscuomomoreland",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "Gov. Andrew Cuomo (D-NY) shuts down his own Moreland anti-corruption commission despite 'most transparent' pledge",
+   "grade": "bp",
+   "date": "2011–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Cuomo took office in 2011 promising to run the most transparent administration in state history. In July 2013 he created the Moreland Commission to Investigate Public Corruption and said it could investigate anyone, including him. He disbanded it in April 2014 after a budget deal with legislative leaders that included ethics measures; a July 2014 New York Times investigation reported his aides had pressed the panel to withdraw subpoenas touching groups tied to him. U.S. Attorney Preet Bharara took the commission's files and continued its cases; no charges were brought against Cuomo over the shutdown.",
+   "response": "Cuomo said the commission was always meant as leverage to force ethics reforms and had achieved its purpose, and that as its creator he could disband it; he denied interfering with its independence.",
+   "sources": [
+    {
+     "name": "Brennan Center",
+     "url": "https://www.brennancenter.org/our-work/analysis-opinion/brennan-center-disappointed-decision-shut-down-moreland-commission"
+    },
+    {
+     "name": "ProPublica",
+     "url": "https://www.propublica.org/article/cuomo-shady-moments-during-new-yorks-most-transparent-administration"
+    },
+    {
+     "name": "WNYC",
+     "url": "https://wnyc.org/story/new-yorks-anti-corruption-commission-disbanding/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bshsr",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "California high-speed rail: $33 billion, 2020 promise to voters becomes $231 billion, 2030s estimate",
+   "grade": "bp",
+   "date": "2008–2026",
+   "year": 2026,
+   "president": "George W. Bush",
+   "party": "Both",
+   "finding": "Proposition 1A, backed by Gov. Arnold Schwarzenegger (R) and approved by voters in 2008, was presented with a roughly $33 billion cost and San Francisco–Los Angeles service around 2020. Later business plans under Govs. Jerry Brown (D) and Gavin Newsom (D) raised estimates to $77 billion (2018) and, in the draft 2026 plan, about $231 billion for Phase 1, with only a Merced–Bakersfield segment under construction and targeted for about 2032. In 2019 Newsom said the full line would cost too much and take too long and narrowed the near-term focus to the Central Valley; in July 2025 the federal government withdrew $4 billion in grants.",
+   "response": "The California High-Speed Rail Authority attributes increases to inflation, environmental review, right-of-way and utility relocation costs, and changing funding; Newsom has said he remains committed to the project and called the federal grant withdrawal politically motivated.",
+   "sources": [
+    {
+     "name": "CA High-Speed Rail Authority",
+     "url": "https://www.hsr.ca.gov/about/high-speed-rail-business-plans/2022-business-plan/chapter-5/"
+    },
+    {
+     "name": "Fox LA",
+     "url": "https://www.foxla.com/news/california-high-speed-rail-cost-soars-231-billion"
+    },
+    {
+     "name": "Railway Age",
+     "url": "https://www.railwayage.com/passenger/high-performance/chsra-issues-draft-2026-business-plan/?RAchannel=passenger"
+    }
+   ],
+   "collection": "promises"
+  }
+ ],
+ "links": [
+  {
+   "from": "bscuomomoreland",
+   "to": "ccuomo",
+   "type": "t",
+   "why": "Same governor; the Moreland shutdown preceded the 2021 attorney general report that led to his resignation, with no causal link shown."
+  },
+  {
+   "from": "bscuomomoreland",
+   "to": "fmcuomonursing",
+   "type": "t",
+   "why": "Both concern the Cuomo administration's handling of public information."
+  },
+  {
+   "from": "bschristiepension",
+   "to": "cbridgegate",
+   "type": "t",
+   "why": "Both occurred in Christie's second term, 2013–2015."
+  }
+ ]
+}

@@ -67,7 +67,7 @@
    "president": "Donald Trump",
    "party": "Republican",
    "finding": "Running for Oklahoma's 2nd District in 2012, Mullin vowed to serve only three House terms and signed the U.S. Term Limits pledge. In July 2017 he announced he would seek a fourth term, and he won it in 2018; he later won a Senate seat in 2022. U.S. Term Limits and former Sen. Tom Coburn (R-OK) criticized the reversal.",
-   "response": "Mullin said in a 2017 video that he had been naive about how long it takes to gain influence and seniority, and that he could do more for his district by staying.",
+   "response": "Mullin announced the fourth-term bid in a July 2017 video; Roll Call reported that his reversal drew little complaint from constituents. No fuller defence found in the sources reviewed.",
    "sources": [
     {
      "name": "Roll Call",
@@ -136,6 +136,142 @@
     {
      "name": "NPR",
      "url": "https://www.npr.org/2020/10/26/927640619/senate-confirms-barrett-to-the-supreme-court"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcmcinnis",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Scott McInnis (R-CO) breaks his eight-year limit pledge",
+   "grade": "bp",
+   "date": "1992–2005",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "McInnis, first elected in 1992, pledged to serve no more than eight years (four terms) in the House. He ran again in 2000 and served until 2005, six terms in all. CBS News reported in 1999 that he was among members of both parties, including Democrat Marty Meehan, who had decided to exceed self-imposed limits.",
+   "response": "None found in the sources reviewed.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/terms-unlimited/"
+    },
+    {
+     "name": "PR Watch",
+     "url": "https://www.prwatch.org/node/5275"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcmcconnellgarland",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Senate GOP's 2016 'next president should decide' Garland standard set aside for Barrett in 2020",
+   "grade": "bp",
+   "date": "2016–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After Justice Antonin Scalia died in February 2016, Majority Leader Mitch McConnell and the Republican majority refused to hold hearings or a vote on President Obama's nominee Merrick Garland for about eight months, saying the vacancy was too close to a presidential election and the next president should fill it. After Justice Ginsburg died on September 18, 2020, the same majority confirmed Amy Coney Barrett 52-48 on October 26, 2020, eight days before the election; Sen. Susan Collins (R-ME) was the only Republican to vote no.",
+   "response": "McConnell said the 2016 standard applied when the White House and the Senate were controlled by different parties, and that in 2020 voters had elected a Republican Senate majority to confirm the president's nominees.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/10/26/927640619/senate-confirms-barrett-to-the-supreme-court"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2020/10/barrett-confirmed-as-115th-justice"
+    },
+    {
+     "name": "Senate Republican Leader",
+     "url": "https://republicanleader.senate.gov/newsroom/remarks/mcconnell-speaks-before-senate-confirms-judge-barrett-"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcreidnuclear",
+   "area": "recent",
+   "level": "congress",
+   "title": "Majority Leader Harry Reid (D-NV) invokes the 'nuclear option' after promising not to",
+   "grade": "bp",
+   "date": "2005–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In 2005, as minority leader, Reid condemned a Republican plan to end filibusters of judicial nominees by simple majority, saying it 'will change this body forever'; asked whether he would ever use it himself, he answered, 'As long as I am the leader, the answer's no.' On November 21, 2013, Reid led Senate Democrats in a 52-48 vote that lowered cloture on all nominations except to the Supreme Court to a simple majority; Democrats Carl Levin, Joe Manchin and Mark Pryor voted no. PolitiFact rated his change of position a Full Flop.",
+   "response": "Reid said Republican filibusters of President Obama's nominees were unprecedented and had left the Senate unable to function, making the change necessary.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2013/nov/22/harry-reid/harry-reid-among-flip-floppers-senates-nuclear-opt"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2013/11/21/democrats-go-nuclear-eliminate-filibusters-on-most-nominees-update/"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/%22Nuclear_option%22_invoked_by_U.S._Senate"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcpelosiethics",
+   "area": "recent",
+   "level": "congress",
+   "title": "Speaker Nancy Pelosi's 'most honest, most open and most ethical Congress' pledge",
+   "grade": "bp",
+   "date": "2006–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "On November 7–8, 2006, after Democrats won the House, Speaker-elect Pelosi promised to lead 'the most honest, most open and most ethical Congress in history.' Democrats passed the Honest Leadership and Open Government Act in 2007 and created the Office of Congressional Ethics in 2008. But in November 2010 the House Ethics Committee found Rep. Charles Rangel (D-NY), the Ways and Means chairman, guilty of 11 ethics violations and the House censured him in December 2010; Rep. Maxine Waters (D-CA) also faced ethics charges that year (later dismissed). Whether the overall pledge was kept is disputed; this item records the gap between the pledge and these documented findings.",
+   "response": "Pelosi's office pointed to the 2007 ethics and lobbying law and the creation of the independent Office of Congressional Ethics as delivering on the pledge.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna39417032"
+    },
+    {
+     "name": "Speaker Emerita Pelosi",
+     "url": "https://speakeremeritapelosi.house.gov/newsroom/pelosi-democrats-first-order-business-new-congress-will-ethics-reform"
+    },
+    {
+     "name": "Harper's",
+     "url": "https://harpers.org/2010/03/the-pelosi-pledge-change-you-cant-even-believe"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcpaygo",
+   "area": "recent",
+   "level": "congress",
+   "title": "House Democrats waive their own pay-as-you-go pledge",
+   "grade": "bp",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Pelosi pledged in 2006 that 'this new Congress will commit itself to a higher standard: pay as you go, no new deficit spending,' and the House adopted a PAYGO rule in January 2007. The House Republican Budget Committee staff counted 12 waivers of the rule in the 110th Congress (2007–2008), including the February 2008 economic stimulus with about $124 billion in unoffset tax rebates and unemployment-benefit extensions; the stimulus passed with broad bipartisan support. The waiver tally is from the minority party's tracker.",
+   "response": "Democratic leaders said PAYGO allowed for emergency measures and that the 2008 stimulus, negotiated with President Bush, was an emergency response to a slowing economy.",
+   "sources": [
+    {
+     "name": "CBPP",
+     "url": "https://www.cbpp.org/research/the-new-pay-as-you-go-rule-in-the-house-of-representatives"
+    },
+    {
+     "name": "House Budget Republicans PAYGO tracker (archived)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090113104517/http:/www.house.gov/budget_republicans/paygotracker.shtml"
+    },
+    {
+     "name": "Speaker Emerita Pelosi",
+     "url": "https://speakeremeritapelosi.house.gov/newsroom/pelosi-statement-passage-ethics-reform-pay-go-budget-rules"
     }
    ],
    "collection": "promises"
