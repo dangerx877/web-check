@@ -499,6 +499,150 @@
      "url": "https://ballotpedia.org/Alabama_Supreme_Court_Chief_Justice_Roy_Moore_suspension,_2016"
     }
    ]
+  },
+  {
+   "id": "jcgarson",
+   "area": "recent",
+   "level": "justice",
+   "state": "NY",
+   "title": "Brooklyn Supreme Court Justice Gerald Garson (D) convicted of taking bribes to fix divorce cases",
+   "grade": "g1",
+   "date": "2003–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Garson, elected a New York State Supreme Court justice in Brooklyn through the Kings County Democratic organization, was caught on hidden cameras in his chambers taking cash, cigars and meals from a 'fixer' who steered divorce cases and coached a litigant's lawyer. A jury convicted him in April 2007 of third-degree bribe receiving and two counts of receiving rewards for official misconduct, acquitting him on four lesser counts. He was sentenced in June 2007 to 3 to 10 years and served until December 2009; the fixer and a court officer were also convicted.",
+   "response": "Garson's lawyers argued the gifts were friendship, not payment, and that he was entrapped; he later expressed remorse at sentencing.",
+   "sources": [
+    {
+     "name": "ABA Journal: Ex-N.Y. judge gets up to 10 years",
+     "url": "https://www.abajournal.com/news/article/ex_ny_judge_gets_up_to_10_years_in_prison"
+    },
+    {
+     "name": "New York Sun",
+     "url": "https://www.nysun.com/article/new-york-garson-is-guilty-of-bribery-for-unequal-justice"
+    }
+   ]
+  },
+  {
+   "id": "jcdelaughter",
+   "area": "recent",
+   "level": "justice",
+   "state": "MS",
+   "title": "Mississippi Judge Bobby DeLaughter pleads guilty to lying to FBI in Scruggs judicial-bribery probe",
+   "grade": "g1",
+   "date": "2008–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Prosecutors alleged trial lawyer Richard Scruggs's team paid former district attorney Ed Peters $1 million to influence Hinds County Circuit Judge Bobby DeLaughter in a fee dispute, Wilson v. Scruggs, with the hope of a federal judgeship dangled. DeLaughter pleaded guilty in July 2009 to obstruction for falsely telling the FBI he never spoke to Peters about the case; conspiracy and mail-fraud counts were dropped. He was sentenced to 18 months, and the Mississippi Supreme Court removed him from the bench in 2010. Mississippi judges are elected on nonpartisan ballots.",
+   "response": "DeLaughter admitted lying to the FBI but denied taking any bribe; his lawyers said he was not paid.",
+   "sources": [
+    {
+     "name": "FBI Jackson: DeLaughter pleads guilty (2009)",
+     "url": "https://www.fbi.gov/jackson/press-releases/2009/ja073009.htm"
+    },
+    {
+     "name": "Jackson Free Press: sentenced to 18 months",
+     "url": "https://jacksonfreepress.com/news/2009/nov/13/delaughter-sentenced-to-18-months"
+    }
+   ]
+  },
+  {
+   "id": "jcminor",
+   "area": "recent",
+   "level": "justice",
+   "state": "MS",
+   "title": "Mississippi judges Whitfield and Teel convicted with lawyer Paul Minor of judicial bribery; political-prosecution claim disputed",
+   "grade": "g1",
+   "date": "2003–2009",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Federal prosecutors charged that Gulf Coast trial lawyer Paul Minor guaranteed loans and gave other benefits to state judges John Whitfield and Walter 'Wes' Teel in exchange for favorable rulings. After a 2005 trial ended in hung juries, a 2007 retrial convicted all three. The Fifth Circuit reversed some federal-program bribery counts in 2009 but upheld most convictions, and the Supreme Court declined review. Mississippi judges are elected on nonpartisan ballots.",
+   "response": "Minor, a major Democratic donor, told the House Judiciary Committee in 2007 he was selectively prosecuted by the Bush Justice Department; the department said the case rested on evidence of bribery.",
+   "sources": [
+    {
+     "name": "Justice Department (2007)",
+     "url": "https://www.justice.gov/archive/opa/pr/2007/September/07_crm_695.html"
+    },
+    {
+     "name": "Harper's (2007): defense critique",
+     "url": "https://harpers.org/2007/10/a-minor-injustice-why-paul-minor"
+    }
+   ]
+  },
+  {
+   "id": "jckeller",
+   "area": "recent",
+   "level": "justice",
+   "state": "TX",
+   "title": "Texas Presiding Judge Sharon Keller (R) warned for refusing a late filing on execution day: 'We close at 5'",
+   "grade": "g3",
+   "date": "2007–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "On September 25, 2007, lawyers for death-row prisoner Michael Richard asked to file a late appeal after the U.S. Supreme Court took up a lethal-injection case that day; Keller, elected as a Republican to the Court of Criminal Appeals, said the clerk's office closed at 5 p.m., and Richard was executed that evening. The State Commission on Judicial Conduct charged her and on July 16, 2010, issued a public warning for conduct that 'casts public discredit on the judiciary.' A special court of review later dismissed the warning on procedural grounds.",
+   "response": "Keller said she followed court procedure, that Richard's lawyers could have contacted other judges, and that she was being singled out.",
+   "sources": [
+    {
+     "name": "Death Penalty Information Center",
+     "url": "https://deathpenaltyinfo.org/news/chief-texas-judge-reprimanded-for-discrediting-the-judiciary-in-death-penalty-case"
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://dallasnews.com/news/texas/2010/07/16/judge-sharon-keller-reprimanded-for-conduct-related-to-2007-stay-of-execution-filing"
+    }
+   ]
+  },
+  {
+   "id": "jcporngate",
+   "area": "recent",
+   "level": "justice",
+   "state": "PA",
+   "title": "Pennsylvania 'Porngate': Justices Seamus McCaffery (D) and Michael Eakin (R) resign over lewd emails",
+   "grade": "g2",
+   "date": "2014–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Emails released from the state attorney general's office in 2014 showed officials, judges and prosecutors trading sexually explicit, racist and misogynist messages. Justice Seamus McCaffery, a Democrat, was suspended by his colleagues in October 2014 and resigned after reports he sent more than 200 explicit emails. Justice Michael Eakin, a Republican, resigned in March 2016 before trial in the Court of Judicial Discipline, which then fined him $50,000, likening it to a six-month unpaid suspension; he kept his pension.",
+   "response": "Eakin apologized and said the emails were private jokes among friends; McCaffery apologized and accused Chief Justice Castille of a vendetta.",
+   "sources": [
+    {
+     "name": "ABA Journal: Eakin fined $50K",
+     "url": "https://www.abajournal.com/news/article/former_state_supreme_court_judge_fined_50k_over_objectionable_emails_but_ke"
+    },
+    {
+     "name": "Jurist (2016)",
+     "url": "https://www.jurist.org/news/2016/03/pennsylvania-supreme-court-justice-resigns-over-e-mail-scandal/"
+    }
+   ]
+  },
+  {
+   "id": "jcmurguia",
+   "area": "trump1",
+   "level": "justice",
+   "state": "KS",
+   "title": "Tenth Circuit reprimands Judge Carlos Murguia for sexually harassing court employees; he resigns",
+   "grade": "g2",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Murguia, a Clinton appointee in the District of Kansas, was publicly reprimanded by the Tenth Circuit Judicial Council in September 2019 for sexually harassing judiciary employees, an extramarital relationship with a felon on probation, and habitual lateness that wasted the time of lawyers and juries. After House Judiciary members questioned whether a reprimand was enough and the Judicial Conference referred the matter onward, he announced in February 2020 he would resign effective April 1, 2020, without pension.",
+   "response": "Murguia apologized for his actions in his resignation letter to President Trump.",
+   "sources": [
+    {
+     "name": "Tenth Circuit Judicial Council order",
+     "url": "https://www.ca10.uscourts.gov/sites/ca10/files/misconduct/10-18-90022.J.pdf"
+    },
+    {
+     "name": "KCUR",
+     "url": "https://www.kcur.org/post/federal-judge-kansas-city-kansas-resigns-following-reprimand-sexual-harassment"
+    }
+   ]
   }
  ],
  "links": []

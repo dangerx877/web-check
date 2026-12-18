@@ -6326,7 +6326,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "nmic",
@@ -6780,7 +6781,8 @@
    "state": "AR",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "nunitedfruit",
@@ -7073,7 +7075,8 @@
    "hub": false,
    "era": "watergate",
    "tag": "proven_conspiracy",
-   "collection": "agencies"
+   "collection": "agencies",
+   "theme": "civilrights"
   },
   {
    "id": "wmkultra",
@@ -7129,7 +7132,8 @@
    "hub": false,
    "era": "watergate",
    "tag": "proven_conspiracy",
-   "collection": "agencies"
+   "collection": "agencies",
+   "theme": "civilrights"
   },
   {
    "id": "wpike",
@@ -17332,7 +17336,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "ktwea",
@@ -17665,7 +17670,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "kvra65",
@@ -17695,7 +17701,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "kmedicare",
@@ -27702,7 +27709,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "agencies"
+   "collection": "agencies",
+   "theme": "civilrights"
   },
   {
    "id": "jlwarren",
@@ -27764,7 +27772,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "agencies"
+   "collection": "agencies",
+   "theme": "civilrights"
   },
   {
    "id": "jlpentpapers",
@@ -27854,7 +27863,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "jlchennault",
@@ -35641,7 +35651,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "trump2",
-   "collection": "jfk"
+   "collection": "jfk",
+   "theme": "civilrights"
   },
   {
    "id": "jfkingletter",
@@ -35673,7 +35684,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "jfk"
+   "collection": "jfk",
+   "theme": "civilrights"
   },
   {
    "id": "jfrayplea",
@@ -35696,7 +35708,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "jfk"
+   "collection": "jfk",
+   "theme": "civilrights"
   },
   {
    "id": "jfhscaking",
@@ -35719,7 +35732,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "jfk"
+   "collection": "jfk",
+   "theme": "civilrights"
   },
   {
    "id": "jfjowers",
@@ -35773,7 +35787,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern",
-   "collection": "jfk"
+   "collection": "jfk",
+   "theme": "civilrights"
   },
   {
    "id": "jfsirhan",
@@ -39597,7 +39612,8 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate",
-   "collection": "agencies"
+   "collection": "agencies",
+   "theme": "civilrights"
   },
   {
    "id": "pgchaos",
@@ -45377,7 +45393,8 @@
    "collection": "agencies",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "aglimone",
@@ -51243,7 +51260,8 @@
    "grade": "g2",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "lrgomillion",
@@ -51270,7 +51288,8 @@
    "grade": "g2",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "lrreynolds",
@@ -51301,7 +51320,8 @@
    "grade": "g2",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "lrharper",
@@ -51328,7 +51348,8 @@
    "grade": "g2",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "lrmeyer",
@@ -51417,7 +51438,8 @@
    "grade": "g2",
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "lrflag",
@@ -52553,7 +52575,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "pbmove",
@@ -53092,7 +53115,8 @@
    "state": "GA",
    "subject": "us-presidency",
    "hub": false,
-   "era": "newdeal"
+   "era": "newdeal",
+   "theme": "civilrights"
   },
   {
    "id": "shrainey",
@@ -53123,7 +53147,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "shfultonjail",
@@ -53274,7 +53299,8 @@
    ],
    "subject": "us-presidency",
    "hub": false,
-   "era": "watergate"
+   "era": "watergate",
+   "theme": "civilrights"
   },
   {
    "id": "pjconvictlease",
