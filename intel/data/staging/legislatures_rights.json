@@ -527,6 +527,114 @@
    ],
    "level": "legislature",
    "grade": "g2"
+  },
+  {
+   "id": "lrmdmap",
+   "area": "biden",
+   "state": "MD",
+   "title": "Maryland judge strikes Democratic legislature's congressional map as 'extreme partisan gerrymandering' (Szeliga v. Lamone)",
+   "date": "2011–March 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Maryland's Democratic-controlled General Assembly passed a new congressional map in a December 2021 special session over Gov. Larry Hogan's (R) veto. On March 25, 2022, Senior Judge Lynne Battaglia of Anne Arundel County Circuit Court ruled it a 'product of extreme partisan gerrymandering' that violated the state constitution, the first Democratic-drawn map struck that cycle, and ordered a new one by March 30; the legislature passed a revised map that Hogan signed. Earlier, a federal three-judge court had ruled in 2018 (Benisek) that the Democrats' 2011 redrawing of the 6th District violated Republican voters' First Amendment rights, but the Supreme Court vacated that ruling in 2019 together with Rucho, holding such claims non-justiciable in federal court.",
+   "response": "The state argued that Democrats heavily outnumber Republicans in Maryland, that the map was not 'extreme,' and that the state constitution provides no standard for partisan-fairness claims; the attorney general appealed before the legislature redrew.",
+   "sources": [
+    {
+     "name": "Maryland Matters",
+     "url": "https://marylandmatters.org/2022/03/25/judge-throws-out-congressional-map-orders-legislature-to-try-again-next-week/"
+    },
+    {
+     "name": "Loyola Law School: All About Redistricting",
+     "url": "https://redistricting.lls.edu/case/szeliga-v-lamone/"
+    },
+    {
+     "name": "CBS Baltimore",
+     "url": "https://www.cbsnews.com/amp/baltimore/news/maryland-judge-rules-new-congressional-map-unconstitutional"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrbruen",
+   "area": "biden",
+   "state": "NY",
+   "title": "New York's 'proper cause' gun-carry law struck down (NYSRPA v. Bruen)",
+   "date": "1911–June 23, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "New York's Democratic-controlled legislature passed the Sullivan Act in 1911, and from 1913 the state required applicants for a license to carry a concealed handgun to show 'proper cause,' a special need for self-defense. On June 23, 2022, the Supreme Court ruled 6–3 (Thomas for the Court) that the requirement violated the Second Amendment, which protects carrying a handgun in public for self-defense, and replaced lower courts' balancing tests with a test based on historical tradition. It was the Court's first major Second Amendment ruling since District of Columbia v. Heller (2008), which struck the D.C. Council's handgun ban, and McDonald v. Chicago (2010), which applied the right to states and cities; about seven other states with similar rules were affected.",
+   "response": "New York argued the law was a century-old public-safety measure consistent with historical regulation of carrying in crowded places; Gov. Kathy Hochul (D) called the ruling 'reprehensible,' and the legislature passed the Concealed Carry Improvement Act days later.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/06/in-6-3-ruling-court-strikes-down-new-yorks-concealed-carry"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/web/article/supreme-court-rules-in-concealed-carry-case"
+    },
+    {
+     "name": "Duke Center for Firearms Law",
+     "url": "https://firearmslaw.duke.edu/2022/06/bruen-analogies-and-the-quest-for-goldilocks-history"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrespinoza",
+   "area": "trump1",
+   "state": "MT",
+   "title": "Montana's exclusion of religious schools from a scholarship tax-credit program struck down (Espinoza v. Montana)",
+   "date": "2015–June 30, 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Montana's Republican-majority legislature created a tax credit for donations to private-school scholarship groups in 2015; the state Department of Revenue barred use at religious schools under the 1972 state constitution's 'no-aid' clause, and the Montana Supreme Court then struck the entire program. On June 30, 2020, the U.S. Supreme Court ruled 5–4 (Roberts for the Court) that applying the no-aid clause to exclude religious schools 'solely because of the religious character of the schools' violated the Free Exercise Clause. Party is None: the provision struck was written by the 1972 constitutional convention, not by a party-controlled legislature, and the legislature had itself included religious schools.",
+   "response": "Montana argued its no-aid clause, like those in many states, kept public money from funding religious instruction, and that the state court's ruling ended the program for all schools, so no one was treated unequally.",
+   "sources": [
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/policy-politics/u-s-supreme-court-rejects-prohibition-on-tax-credit-scholarships-for-religious-schools/2020/06"
+    },
+    {
+     "name": "Education Next",
+     "url": "https://www.educationnext.org/landmark-ruling-for-religious-schools-espinoza-v-montana/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrcarson",
+   "area": "biden",
+   "state": "ME",
+   "title": "Maine's 'nonsectarian' requirement for tuition aid struck down (Carson v. Makin)",
+   "date": "1981–June 21, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Maine pays private-school tuition for students in rural towns without public high schools; since 1981 state law has limited the program to 'nonsectarian' schools. On June 21, 2022, the Supreme Court ruled 6–3 (Roberts for the Court; Breyer, Kagan and Sotomayor dissenting) that the exclusion violated the Free Exercise Clause, extending Espinoza: once a state funds private schools, it cannot exclude religious ones. Party is None because the sources reviewed do not establish which party controlled the 1981 legislature; the Democratic legislature responded in 2021–2022 by applying the state Human Rights Act to schools receiving funds.",
+   "response": "Maine argued it was funding a public-education equivalent, not religion, and that the excluded schools used funds to teach religion and discriminated in admissions and hiring; the First Circuit had agreed.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/06/court-strikes-down-maines-ban-on-using-public-funds-at-religious-schools"
+    },
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/carson-v-makin/"
+    },
+    {
+     "name": "Education Commission of the States",
+     "url": "https://www.ecs.org/can-religious-schools-use-public-funds-carson-v-makin-explained/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
   }
  ],
  "links": [
@@ -715,6 +823,54 @@
    "to": "ztxcourt",
    "type": "t",
    "why": "Both show courts finding legislative maps unlawful, with different remedies and timing."
+  },
+  {
+   "from": "frucho",
+   "to": "lrmdmap",
+   "type": "s",
+   "why": "Rucho vacated the Maryland Benisek ruling, pushing the next challenge into state court."
+  },
+  {
+   "from": "lrmdmap",
+   "to": "zprop50",
+   "type": "t",
+   "why": "Both are Democratic responses in the redistricting arms race; Maryland's 2022 court loss is a precedent cited in later Democratic redraw debates."
+  },
+  {
+   "from": "lrnymap",
+   "to": "lrmdmap",
+   "type": "t",
+   "why": "Both Democratic-drawn 2022 maps were struck by state courts within a month of each other."
+  },
+  {
+   "from": "lrespinoza",
+   "to": "lrcarson",
+   "type": "s",
+   "why": "Carson applied Espinoza's rule to Maine's tuition program."
+  },
+  {
+   "from": "lrmeyer",
+   "to": "lrespinoza",
+   "type": "t",
+   "why": "Both concern limits on state control of private and religious schooling, a line running from Meyer and Pierce."
+  },
+  {
+   "from": "lrbruen",
+   "to": "lrcarson",
+   "type": "t",
+   "why": "Decided two days apart in June 2022, both struck laws from Democratic-led states under newly expanded constitutional tests."
+  },
+  {
+   "from": "lrflag",
+   "to": "s1vtrandall",
+   "type": "t",
+   "why": "Both struck state laws restricting political expression under the First Amendment."
+  },
+  {
+   "from": "cbuckley",
+   "to": "s1vtrandall",
+   "type": "s",
+   "why": "Randall applied Buckley to strike Vermont's spending and contribution limits."
   }
  ]
 }

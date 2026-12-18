@@ -5080,7 +5080,7 @@
   {
    "id": "cskelos",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "NY",
    "title": "NY Senate Majority Leader Dean Skelos (R) convicted twice",
    "grade": "g1",
@@ -5381,7 +5381,7 @@
   {
    "id": "cbonusgate",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "PA",
    "title": "Pennsylvania 'Bonusgate' and 'Computergate' convictions",
    "grade": "g1",
@@ -30756,7 +30756,7 @@
   {
    "id": "s1nybruno",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "NY",
    "title": "NY Senate Majority Leader Joseph Bruno (R): honest-services conviction vacated after Skilling, acquitted on retrial",
    "grade": "g3",
@@ -32815,7 +32815,7 @@
   {
    "id": "s2kssenate",
    "area": "civilwar",
-   "level": "state",
+   "level": "legislature",
    "state": "KS",
    "title": "Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses",
    "grade": "g2",
