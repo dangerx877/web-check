@@ -46412,6 +46412,556 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
+  },
+  {
+   "id": "bcnethercutt",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. George Nethercutt (R-WA) breaks his three-term limit pledge",
+   "grade": "bp",
+   "date": "1994–2000",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "Nethercutt unseated House Speaker Tom Foley in 1994 after promising to serve no more than three terms, a pledge central to a race in which term-limits groups also spent heavily against Foley. In June 1999 he announced he would seek a fourth term and went on to serve five terms, leaving in 2004 to run unsuccessfully for the Senate. U.S. Term Limits, which had backed him, pledged $1 million to defeat him in 2000; he won re-election anyway.",
+   "response": "Nethercutt said in 1999 that his 1994 pledge had been a mistake and that he had changed his mind rather than broken a promise; his office said Foley had lost for other reasons.",
+   "sources": [
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1999/0324/p1s3.html"
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/1999/jun/14/nethercutt-says-hell-run-for-fourth-term-lawmaker/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/politics-news/george-nethercutt-defeated-speaker-tom-foley-1994-dies-79-rcna157653"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bcmeehan",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Marty Meehan (D-MA) breaks his four-term limit pledge",
+   "grade": "bp",
+   "date": "1992–2007",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Democratic",
+   "finding": "Meehan campaigned in 1992 on term-limit reform and promised to serve no more than four terms (eight years). He ran again in 2000 after reaching that limit and kept serving until he left the House in 2007 to become chancellor of UMass Lowell. He was one of several members of both parties who exceeded self-imposed limits around 2000.",
+   "response": "Meehan called his 1992 pledge 'a mistake'.",
+   "sources": [
+    {
+     "name": "Cato Institute",
+     "url": "https://www.cato.org/commentary/oops-term-limit-pledge-maybe-i-was-wrong"
+    },
+    {
+     "name": "Salon",
+     "url": "https://www.salon.com/1999/04/05/contract"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/terms-unlimited/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bcmullin",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Rep. Markwayne Mullin (R-OK) breaks his three-term pledge",
+   "grade": "bp",
+   "date": "2012–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Running for Oklahoma's 2nd District in 2012, Mullin vowed to serve only three House terms and signed the U.S. Term Limits pledge. In July 2017 he announced he would seek a fourth term, and he won it in 2018; he later won a Senate seat in 2022. U.S. Term Limits and former Sen. Tom Coburn (R-OK) criticized the reversal.",
+   "response": "Mullin announced the fourth-term bid in a July 2017 video; Roll Call reported that his reversal drew little complaint from constituents. No fuller defence found in the sources reviewed.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2017/07/05/mullin-seeks-re-election-after-promising-only-three-terms/"
+    },
+    {
+     "name": "Public Radio Tulsa",
+     "url": "https://www.publicradiotulsa.org/local-regional/2016-07-11/advocacy-group-mullin-broke-term-limits-pledge"
+    },
+    {
+     "name": "KJRH",
+     "url": "https://kjrh.com/news/local-news/oklahomas-markwayne-mullin-to-seek-4th-term-in-us-house"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bcronjohnson",
+   "area": "biden",
+   "level": "congress",
+   "title": "Sen. Ron Johnson (R-WI) breaks his two-term pledge",
+   "grade": "bp",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In October 2016, while seeking a second term, Johnson said he would not run for a third. On January 9, 2022, he announced in a Wall Street Journal op-ed that he would seek a third term, and he won in November 2022. PolitiFact rated the reversal a Full Flop.",
+   "response": "Johnson said he and his wife had not anticipated 'the Democrats' complete takeover of government and the disastrous policies they have inflicted on America and the world,' and that he 'can't walk away.'",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2022/jan/14/ron-johnson/wisconsin-sen-ron-johnson-flips-position-seeking-t"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/01/09/1071391935/wisconsin-republican-sen-ron-johnson-is-running-for-reelection"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/wisconsin-republican-sen-ron-johnson-will-seek-reelection"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bcgraham",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Sen. Lindsey Graham (R-SC) reverses his 'use my words against me' election-year court pledge",
+   "grade": "bp",
+   "date": "2016–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On March 10, 2016, after Senate Republicans refused to consider Merrick Garland, Graham said that if a vacancy arose in the last year of a Republican president's first term, 'you can say Lindsey Graham said, let's let the next president, whoever it might be, make that nomination,' adding 'use my words against me.' He repeated the idea in 2018. In September 2020, as Judiciary Committee chairman, he backed filling Ruth Bader Ginsburg's seat before the election and ran Amy Coney Barrett's hearings; she was confirmed 52-48 on October 26, 2020.",
+   "response": "Graham said the fight over Brett Kavanaugh's 2018 confirmation had given him 'a different view' and that the 2016 rule applied when the Senate and the White House were held by different parties.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/death-of-ruth-bader-ginsburg/2020/09/19/914774433/use-my-words-against-me-lindsey-graham-s-shifting-position-on-court-vacancies"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2020/09/21/lindsey-graham-supreme-court-kavanaugh"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/10/26/927640619/senate-confirms-barrett-to-the-supreme-court"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bcmcinnis",
+   "area": "modern",
+   "level": "congress",
+   "title": "Rep. Scott McInnis (R-CO) breaks his eight-year limit pledge",
+   "grade": "bp",
+   "date": "1992–2005",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "Republican",
+   "finding": "McInnis, first elected in 1992, pledged to serve no more than eight years (four terms) in the House. He ran again in 2000 and served until 2005, six terms in all. CBS News reported in 1999 that he was among members of both parties, including Democrat Marty Meehan, who had decided to exceed self-imposed limits.",
+   "response": "None found in the sources reviewed.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/terms-unlimited/"
+    },
+    {
+     "name": "PR Watch",
+     "url": "https://www.prwatch.org/node/5275"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bcmcconnellgarland",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Senate GOP's 2016 'next president should decide' Garland standard set aside for Barrett in 2020",
+   "grade": "bp",
+   "date": "2016–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After Justice Antonin Scalia died in February 2016, Majority Leader Mitch McConnell and the Republican majority refused to hold hearings or a vote on President Obama's nominee Merrick Garland for about eight months, saying the vacancy was too close to a presidential election and the next president should fill it. After Justice Ginsburg died on September 18, 2020, the same majority confirmed Amy Coney Barrett 52-48 on October 26, 2020, eight days before the election; Sen. Susan Collins (R-ME) was the only Republican to vote no.",
+   "response": "McConnell said the 2016 standard applied when the White House and the Senate were controlled by different parties, and that in 2020 voters had elected a Republican Senate majority to confirm the president's nominees.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2020/10/26/927640619/senate-confirms-barrett-to-the-supreme-court"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2020/10/barrett-confirmed-as-115th-justice"
+    },
+    {
+     "name": "Senate Republican Leader",
+     "url": "https://republicanleader.senate.gov/newsroom/remarks/mcconnell-speaks-before-senate-confirms-judge-barrett-"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bcreidnuclear",
+   "area": "recent",
+   "level": "congress",
+   "title": "Majority Leader Harry Reid (D-NV) invokes the 'nuclear option' after promising not to",
+   "grade": "bp",
+   "date": "2005–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In 2005, as minority leader, Reid condemned a Republican plan to end filibusters of judicial nominees by simple majority, saying it 'will change this body forever'; asked whether he would ever use it himself, he answered, 'As long as I am the leader, the answer's no.' On November 21, 2013, Reid led Senate Democrats in a 52-48 vote that lowered cloture on all nominations except to the Supreme Court to a simple majority; Democrats Carl Levin, Joe Manchin and Mark Pryor voted no. PolitiFact rated his change of position a Full Flop.",
+   "response": "Reid said Republican filibusters of President Obama's nominees were unprecedented and had left the Senate unable to function, making the change necessary.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2013/nov/22/harry-reid/harry-reid-among-flip-floppers-senates-nuclear-opt"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2013/11/21/democrats-go-nuclear-eliminate-filibusters-on-most-nominees-update/"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/%22Nuclear_option%22_invoked_by_U.S._Senate"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcpelosiethics",
+   "area": "recent",
+   "level": "congress",
+   "title": "Speaker Nancy Pelosi's 'most honest, most open and most ethical Congress' pledge",
+   "grade": "bp",
+   "date": "2006–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "On November 7–8, 2006, after Democrats won the House, Speaker-elect Pelosi promised to lead 'the most honest, most open and most ethical Congress in history.' Democrats passed the Honest Leadership and Open Government Act in 2007 and created the Office of Congressional Ethics in 2008. But in November 2010 the House Ethics Committee found Rep. Charles Rangel (D-NY), the Ways and Means chairman, guilty of 11 ethics violations and the House censured him in December 2010; Rep. Maxine Waters (D-CA) also faced ethics charges that year (later dismissed). Whether the overall pledge was kept is disputed; this item records the gap between the pledge and these documented findings.",
+   "response": "Pelosi's office pointed to the 2007 ethics and lobbying law and the creation of the independent Office of Congressional Ethics as delivering on the pledge.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/id/wbna39417032"
+    },
+    {
+     "name": "Speaker Emerita Pelosi",
+     "url": "https://speakeremeritapelosi.house.gov/newsroom/pelosi-democrats-first-order-business-new-congress-will-ethics-reform"
+    },
+    {
+     "name": "Harper's",
+     "url": "https://harpers.org/2010/03/the-pelosi-pledge-change-you-cant-even-believe"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcpaygo",
+   "area": "recent",
+   "level": "congress",
+   "title": "House Democrats waive their own pay-as-you-go pledge",
+   "grade": "bp",
+   "date": "2006–2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Pelosi pledged in 2006 that 'this new Congress will commit itself to a higher standard: pay as you go, no new deficit spending,' and the House adopted a PAYGO rule in January 2007. The House Republican Budget Committee staff counted 12 waivers of the rule in the 110th Congress (2007–2008), including the February 2008 economic stimulus with about $124 billion in unoffset tax rebates and unemployment-benefit extensions; the stimulus passed with broad bipartisan support. The waiver tally is from the minority party's tracker.",
+   "response": "Democratic leaders said PAYGO allowed for emergency measures and that the 2008 stimulus, negotiated with President Bush, was an emergency response to a slowing economy.",
+   "sources": [
+    {
+     "name": "CBPP",
+     "url": "https://www.cbpp.org/research/the-new-pay-as-you-go-rule-in-the-house-of-representatives"
+    },
+    {
+     "name": "House Budget Republicans PAYGO tracker (archived)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090113104517/http:/www.house.gov/budget_republicans/paygotracker.shtml"
+    },
+    {
+     "name": "Speaker Emerita Pelosi",
+     "url": "https://speakeremeritapelosi.house.gov/newsroom/pelosi-statement-passage-ethics-reform-pay-go-budget-rules"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcacarepeal",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Republican Congress fails to 'repeal and replace' the Affordable Care Act",
+   "grade": "bp",
+   "date": "2010–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "From 2010 through the 2016 election, congressional Republicans campaigned on repealing and replacing the Affordable Care Act. With control of both chambers and the White House in 2017, the House passed the American Health Care Act in May 2017, but in the early hours of July 28, 2017, the Senate rejected a pared-down 'skinny repeal' 49-51, with Republicans John McCain, Susan Collins and Lisa Murkowski joining all Democrats. The 2017 tax law later set the individual-mandate penalty to zero, but the ACA's Medicaid expansion, subsidies and insurance rules remained. The promise was blocked by the Senate vote, including members of the majority party, not by courts.",
+   "response": "McCain said the bill 'fell short of our promise to repeal & replace Obamacare w/ meaningful reform'; Majority Leader McConnell said it was 'time to move on'; President Trump said Republicans should 'let ObamaCare implode.'",
+   "sources": [
+    {
+     "name": "CBS News Miami",
+     "url": "https://cbsnews.com/miami/news/senate-rejects-skinny-repeal-obamacare"
+    },
+    {
+     "name": "KFF Health News",
+     "url": "https://kffhealthnews.org/news/mccain-votes-no-derails-skinny-repeal-in-marathon-session/"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/senate-rejects-skinny-repeal-of-obamacare/2256318/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bcpledge2010",
+   "area": "recent",
+   "level": "congress",
+   "title": "House GOP 'Pledge to America' promise of $100 billion in first-year cuts not met",
+   "grade": "bp",
+   "date": "2010–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "The House Republicans' September 2010 'Pledge to America' promised to roll non-security spending back to pre-stimulus, pre-bailout levels, saving 'at least $100 billion in the first year alone.' After winning the House, Republican leaders conceded the full $100 billion could not be cut in fiscal 2011, which was already under way, and enacted smaller cuts; Democrats and the Obama White House called it a broken promise. PolitiFact judged that calling it broken would be 'tempting' but unfair given the partial fiscal year, and its GOP Pledge-o-meter later rated 17 of the Pledge's 53 promises Broken, 20 Kept and 16 Compromise.",
+   "response": "Republicans said the $100 billion figure was measured against President Obama's 2011 budget request, which Congress never enacted, and that they were keeping the underlying promise to return spending to 2008 levels.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/truth-o-meter/article/2011/jan/11/keeping-gop-pledge-spending-cuts/"
+    },
+    {
+     "name": "Office of Steny Hoyer (archived)",
+     "url": "https://leaderarchive-hoyer.house.gov/content/republicans-lower-goal-cuts-budget"
+    },
+    {
+     "name": "Cato Institute",
+     "url": "https://www.cato.org/commentary/gop-pledge-lacks-both-cuts-courage.md"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcgrh1985",
+   "area": "modern",
+   "level": "congress",
+   "title": "Gramm-Rudman-Hollings balanced-budget-by-1991 schedule abandoned in 1987",
+   "grade": "bp",
+   "date": "1985–1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The Balanced Budget and Emergency Deficit Control Act of 1985 (Gramm-Rudman-Hollings), sponsored by Sens. Phil Gramm (R-TX), Warren Rudman (R-NH) and Ernest Hollings (D-SC), set falling deficit ceilings from $172 billion in fiscal 1986 to a balanced budget in fiscal 1991, enforced by automatic cuts. Deficits never fell to the law's targets, and part of the enforcement mechanism was struck down by the Supreme Court in Bowsher v. Synar (1986). In September 1987 Congress and President Reagan acknowledged they could not meet the goals and enacted higher ceilings, moving the balanced-budget date to 1993.",
+   "response": "Supporters argued the law still restrained deficits; a 1989 defence said it 'sets reduction targets; it doesn't mandate subterfuge in meeting them.'",
+   "sources": [
+    {
+     "name": "NBER",
+     "url": "https://www.nber.org/system/files/working_papers/w14288/w14288.pdf"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1989/1020/eladd20.html"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bcgrh1990",
+   "area": "modern",
+   "level": "congress",
+   "title": "Congress scraps revised Gramm-Rudman deficit targets in 1990",
+   "grade": "bp",
+   "date": "1987–1991",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "The revised 1987 Gramm-Rudman targets were also missed, by an average of about $50 billion a year from 1988 to 1990. In the 1990 budget agreement with President George H. W. Bush, Congress passed the Budget Enforcement Act, which dropped the fixed deficit targets in favor of caps on discretionary spending and pay-as-you-go rules. The fiscal 1991 deficit, the year the original law promised balance, was a then-record $269 billion; a recession that began in 1990 contributed.",
+   "response": "Lawmakers who backed the 1990 deal said spending caps and PAYGO were a more enforceable discipline than fixed targets that the economy could make unreachable; critics said the same Congress that wrote Gramm-Rudman voted to defang it.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/budget-and-spending/report/the-results-are-the-1990-budget-agreement"
+    },
+    {
+     "name": "NBER",
+     "url": "https://www.nber.org/system/files/working_papers/w14288/w14288.pdf"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "bcsupercommittee",
+   "area": "recent",
+   "level": "congress",
+   "title": "Deficit 'supercommittee' misses its legal deadline, triggering automatic cuts",
+   "grade": "bp",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The Budget Control Act of 2011, passed to end the debt-ceiling standoff, created a 12-member Joint Select Committee on Deficit Reduction, six from each party, and charged it with recommending $1.2 trillion to $1.5 trillion in ten-year deficit reduction by November 23, 2011; if at least $1.2 trillion was not enacted, $1.2 trillion in automatic cuts would follow. On November 21, 2011, co-chairs Rep. Jeb Hensarling (R-TX) and Sen. Patty Murray (D-WA) announced they could not reach agreement, triggering automatic across-the-board cuts (sequestration) scheduled for 2013.",
+   "response": "Members of each party blamed the other: Democrats said Republicans refused new tax revenue, and Republicans said Democrats refused entitlement changes. President Obama said he would veto efforts to undo the automatic cuts without a balanced plan.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/11/21/142615316/supercommittee-says-they-have-reached-no-deal"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/deficit-supercommittee-throws-in-the-towel"
+    },
+    {
+     "name": "Obama White House (archived)",
+     "url": "https://obamawhitehouse.archives.gov/blog/2011/11/21/president-obama-supercommittees-failure-reach-compromise"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcbcacaps",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Congress repeatedly raises the 2011 Budget Control Act spending caps it promised to keep",
+   "grade": "bp",
+   "date": "2011–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "The 2011 Budget Control Act paired a debt-limit increase with ten years of statutory caps on discretionary spending, lowered further by sequestration after the supercommittee failed. Congress then raised the caps in bipartisan budget deals in 2013 (Ryan-Murray), 2015, 2018 and 2019, under Presidents Obama and Trump, so that the cuts promised in 2011 were largely not carried out for discretionary spending; the caps expired after fiscal 2021.",
+   "response": "Supporters of the deals in both parties said the sequester cuts were never meant to take effect and were harming the military and domestic programs; fiscal hawks said the deals abandoned the 2011 commitment.",
+   "sources": [
+    {
+     "name": "Senate Budget Committee",
+     "url": "https://www.budget.senate.gov/chairman/newsroom/budget-bulletins/issue-2b-the-budget-control-act"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bcstock2013",
+   "area": "recent",
+   "level": "congress",
+   "title": "Congress rolls back the STOCK Act's searchable online disclosure database",
+   "grade": "bp",
+   "date": "2012–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The STOCK Act of 2012, signed in April 2012 after reports on congressional trading, promised public, searchable, sortable online access to financial disclosures of members, senior congressional staff and executive officials. A year later, before the database took effect, Congress passed S. 716 without debate in either chamber, and President Obama signed it on April 15, 2013 (Public Law 113-7). It removed the requirement for a searchable database and sharply cut the number of officials whose forms are posted online; members' own disclosures stayed public. Watchdogs including the Sunlight Foundation and Public Citizen opposed the change.",
+   "response": "Sponsors and the White House cited a National Academy of Public Administration report that online posting of staff and officials' financial details posed security and privacy risks; experts quoted by the Columbia Journalism Review called the security rationale weak.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/04/12/177063450/congress-repeals-financial-disclosure-requirements-for-senior-u-s-officials"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2013/04/15/obama-signs-partial-repeal-of-stock-act/"
+    },
+    {
+     "name": "GovInfo: Public Law 113-7",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ7/html/PLAW-113publ7.htm"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bcstockban2022",
+   "area": "biden",
+   "level": "congress",
+   "title": "House Democratic leaders drop promised vote on a congressional stock-trading ban",
+   "grade": "bp",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Speaker Pelosi initially opposed a ban on members trading stocks in late 2021, then in February 2022 directed House Administration Chair Zoe Lofgren (D-CA) to draft one. In September 2022 Pelosi said the bill would get a vote, but leaders scrapped the plan and the House left for the midterm campaign without acting; the 117th Congress ended without a vote. Reps. Abigail Spanberger (D-VA) and Chris Pappas (D-NH) criticized their own leaders, Pappas saying leadership failed to call a vote 'after repeatedly promising one.'",
+   "response": "Lofgren said the timing mattered little because the Senate could not act before the election, and that missing the vote did not mean the bill had no future.",
+   "sources": [
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2022/sep/16/pelosi-vows-vote-congressional-stock-trading-ban-f/"
+    },
+    {
+     "name": "Rep. Chris Pappas",
+     "url": "https://pappas.house.gov/media/press-releases/pappas-statement-on-leadership-s-failure-to-call-a-vote-on-legislation-to-ban-insider-trading"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2022/09/30/house-stocks-trade-ban-fail/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -63172,6 +63722,139 @@
    "to": "bqfdrboys",
    "type": "timing_or_shared_actors",
    "why": "Both concern the presidential-term norm: Roosevelt's 1912 bid broke his pledge, and FDR won a third term in 1940, the election of the 'boys' pledge."
+  },
+  {
+   "id": "L2395",
+   "from": "bcnethercutt",
+   "to": "bcmeehan",
+   "type": "timing_or_shared_actors",
+   "why": "Both broke self-imposed term-limit pledges around the 2000 election, one Republican and one Democrat."
+  },
+  {
+   "id": "L2396",
+   "from": "bcmeehan",
+   "to": "bcmcinnis",
+   "type": "timing_or_shared_actors",
+   "why": "Both took eight-year pledges in 1992 and ran again in 2000; CBS reported them together."
+  },
+  {
+   "id": "L2397",
+   "from": "bcmullin",
+   "to": "bcronjohnson",
+   "type": "timing_or_shared_actors",
+   "why": "Later Republican members who broke personal term-limit pledges, in the House (2018) and Senate (2022)."
+  },
+  {
+   "id": "L2398",
+   "from": "bcmcconnellgarland",
+   "to": "bcgraham",
+   "type": "timing_or_shared_actors",
+   "why": "Graham's 2016 pledge and reversal were part of the same Senate GOP shift from Garland in 2016 to Barrett in 2020."
+  },
+  {
+   "id": "L2399",
+   "from": "bcreidnuclear",
+   "to": "bcmcconnellgarland",
+   "type": "documented_sequence",
+   "why": "Reid's 2013 majority-cloture rule, extended by Republicans to Supreme Court nominees in 2017, allowed Barrett's 52-48 confirmation without a 60-vote threshold."
+  },
+  {
+   "id": "L2400",
+   "from": "bcpelosiethics",
+   "to": "crangel",
+   "type": "documented_sequence",
+   "why": "Rangel's 2010 ethics censure is the main record Republicans cited against Pelosi's 2006 ethics pledge."
+  },
+  {
+   "id": "L2401",
+   "from": "bcpelosiethics",
+   "to": "chloga",
+   "type": "documented_sequence",
+   "why": "Pelosi's office cited the 2007 Honest Leadership and Open Government Act as fulfilling the pledge."
+  },
+  {
+   "id": "L2402",
+   "from": "bcpelosiethics",
+   "to": "xoce2008",
+   "type": "documented_sequence",
+   "why": "Creation of the Office of Congressional Ethics in 2008 was the other reform cited as keeping the pledge."
+  },
+  {
+   "id": "L2403",
+   "from": "bcpelosiethics",
+   "to": "bcpaygo",
+   "type": "timing_or_shared_actors",
+   "why": "Both pledges were made by Pelosi in the same 2006 Democratic campaign program."
+  },
+  {
+   "id": "L2404",
+   "from": "bcacarepeal",
+   "to": "paca",
+   "type": "documented_sequence",
+   "why": "The repeal-and-replace promise targeted the 2010 Affordable Care Act, which survived the 2017 votes."
+  },
+  {
+   "id": "L2405",
+   "from": "bcacarepeal",
+   "to": "ptcja",
+   "type": "documented_sequence",
+   "why": "After the repeal bills failed, the 2017 tax law zeroed the ACA individual-mandate penalty, the one piece of repeal that passed."
+  },
+  {
+   "id": "L2406",
+   "from": "bcgrh1985",
+   "to": "bcgrh1990",
+   "type": "documented_sequence",
+   "why": "The 1987 revision of the missed 1985 targets was itself missed and then scrapped by the 1990 Budget Enforcement Act."
+  },
+  {
+   "id": "L2407",
+   "from": "bcgrh1985",
+   "to": "bcsupercommittee",
+   "type": "documented_sequence",
+   "why": "The 2011 sequester mechanism was modeled on Gramm-Rudman's automatic across-the-board cuts."
+  },
+  {
+   "id": "L2408",
+   "from": "bcsupercommittee",
+   "to": "bcbcacaps",
+   "type": "documented_sequence",
+   "why": "The supercommittee's failure triggered the sequester-lowered caps that Congress later raised in budget deals."
+  },
+  {
+   "id": "L2409",
+   "from": "bcstock2013",
+   "to": "cstockact",
+   "type": "documented_sequence",
+   "why": "The 2013 law rolled back the online-database provisions of the 2012 STOCK Act."
+  },
+  {
+   "id": "L2410",
+   "from": "bcstockban2022",
+   "to": "cstocktrade",
+   "type": "timing_or_shared_actors",
+   "why": "The dropped 2022 vote is part of the long-running controversy over congressional stock trading and ban bills."
+  },
+  {
+   "id": "L2411",
+   "from": "xcovidtrades",
+   "to": "bcstockban2022",
+   "type": "timing_or_shared_actors",
+   "why": "Senators' trades after early COVID briefings preceded and were cited in the 2021–22 push for a ban."
+  },
+  {
+   "id": "L2412",
+   "from": "ccollins",
+   "to": "bcstockban2022",
+   "type": "timing_or_shared_actors",
+   "why": "Rep. Chris Collins's 2019 insider-trading plea was among the cases cited in later calls for a ban."
+  },
+  {
+   "id": "L2413",
+   "from": "bcpledge2010",
+   "to": "bcbcacaps",
+   "type": "timing_or_shared_actors",
+   "why": "The 2010 Pledge's spending-cut goals led into the 2011 debt-ceiling deal that set the Budget Control Act caps."
   }
  ],
  "threads": [

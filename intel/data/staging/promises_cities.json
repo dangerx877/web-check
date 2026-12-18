@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "id": "bkedlee",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco: interim Mayor Ed Lee runs for a full term after pledging not to",
+   "grade": "bp",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Board of Supervisors appointed Ed Lee interim mayor in January 2011 after Gavin Newsom became lieutenant governor; Lee said at the time he had no intention of running in the November 2011 election, an assurance several supervisors cited in voting for him. After a 'Run Ed Run' petition drive and encouragement from Sen. Dianne Feinstein, Lee announced on August 8, 2011 that he would run. He won in November 2011 and was re-elected in 2015.",
+   "response": "Lee said circumstances at City Hall had changed over seven months: \"I've changed my mind, but I'm still the Ed Lee that they know.\" City Attorney Dennis Herrera, a rival candidate, said Lee had broken a promise to the supervisors who appointed him.",
+   "sources": [
+    {
+     "name": "CBS San Francisco",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/lee-changes-tune-considers-run-for-san-francisco-mayor/"
+    },
+    {
+     "name": "CBS San Francisco",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-interim-mayor-ed-lee-to-announce-hes-running/"
+    },
+    {
+     "name": "NW Asian Weekly (AP)",
+     "url": "https://nwasianweekly.com/2011/08/san-francisco%e2%80%99s-interim-mayor-goes-from-untouchable-to-target"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkbloombergterm",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "New York City: Mayor Michael Bloomberg and City Council override voter-approved term limits for a third term",
+   "grade": "bp",
+   "date": "2008–2009",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Independent",
+   "finding": "New York City voters approved a two-term limit for the mayor and Council by referendum in 1993 and reaffirmed it in 1996; Bloomberg had publicly supported the limits since taking office in 2002. In October 2008, citing the financial crisis, he asked the City Council to extend the limit to three terms by legislation rather than referendum, and the Council voted 29–22 to do so. Federal courts rejected a challenge, finding no constitutional bar. Bloomberg won a third term in 2009; voters restored the two-term limit by referendum in 2010.",
+   "response": "Bloomberg said the financial crisis required experienced leadership and argued \"You're not taking away term limits. You're simply going from two terms to three terms.\" Critics, including the city comptroller, called it an attempt to suspend democracy.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/nation/article/0,8599,1846988,00.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/transcripts/95394232"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://courthousenews.com/Court-Backs-NYC-Law-Repealing-Term-Limits/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkemanuel1000",
+   "area": "recent",
+   "level": "state",
+   "state": "IL",
+   "title": "Chicago: Mayor Rahm Emanuel's 2011 pledge to add 1,000 police officers goes unmet in his first term",
+   "grade": "bp",
+   "date": "2011–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Running in 2011, Emanuel pledged to put 1,000 more police officers on Chicago's streets. In May 2011 he instead redeployed 500 existing officers from specialized units, calling it a 'down payment' on the pledge; critics and reporters noted this did not add officers, and through his first term hiring barely kept pace with attrition while the city relied on overtime. In September 2016, amid rising violence, he reversed course and announced a two-year plan to hire nearly 1,000 additional officers, which the city said it met by late 2018.",
+   "response": "Emanuel said the pledge was about putting more officers on the beat rather than a guarantee of new hires, and that redeployment achieved that; in 2016 he said the hiring plan reflected new needs.",
+   "sources": [
+    {
+     "name": "City of Chicago (May 2011 release)",
+     "url": "https://chicago.gov/city/en/depts/mayor/press_room/press_releases/2011/may_2011/mayor_emanuel_announcesredeploymentof500officerstoourstreetsstre.html"
+    },
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/amp/chicago/news/city-hiring-1000-new-cops-signals-political-reversal"
+    },
+    {
+     "name": "City of Chicago (Dec 2018 release)",
+     "url": "https://chicago.gov/city/en/depts/mayor/press_room/press_releases/2018/december/CPDHiringPlan.html"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bknewsom10yr",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco: Mayor Gavin Newsom's 10-year plan to end chronic homelessness by 2014 falls short",
+   "grade": "bp",
+   "date": "2004–2014",
+   "year": 2014,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "In 2004 Newsom's administration adopted a Ten-Year Plan to End Chronic Homelessness, built around 3,000 new supportive-housing units. The city's own 2014 anniversary report said chronic homelessness had fallen as a share of the homeless population (62% to 31%) but did not claim it had ended; the San Francisco Public Press counted 2,699 units built or leased, short of the 3,000 target, and overall homelessness remained roughly flat. The city replaced the plan with new strategies after 2014.",
+   "response": "City officials, including Newsom's housing director, said the plan cut chronic homelessness from about 3,000 to about 2,000 people and placed thousands in housing; critics, including the chair of the city's planning council, said the plan 'fell off a cliff' after Newsom left office in 2011.",
+   "sources": [
+    {
+     "name": "SF Homelessness Dept. (Ten-Year Plan anniversary report)",
+     "url": "https://hsh.archive.sf.gov/wp-content/uploads/2016/06/Ten-Year-Plan-Anniversary-Report-Final-Draft.pdf"
+    },
+    {
+     "name": "San Francisco Public Press",
+     "url": "https://www.sfpublicpress.org/promise-of-supportive-housing-for-homeless-faces-reality-of-short-supply/"
+    },
+    {
+     "name": "Mission Local",
+     "url": "https://missionlocal.org/2014/06/san-francisco-has-new-ideas-for-homelessness/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkgarcettivets",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Mayor Eric Garcetti misses his pledge to end veteran homelessness by the end of 2015",
+   "grade": "bp",
+   "date": "2014–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "At a July 2014 event with First Lady Michelle Obama, Garcetti pledged to end veteran homelessness in Los Angeles by the end of 2015. In late August 2015 his office said the city would miss the goal; the 2015 count showed veteran homelessness had risen, even though the city housed 3,733 veterans in the first half of the year. The deadline was extended to 2016 and was missed again.",
+   "response": "Garcetti's office blamed a rise in the overall homeless population, veteran and non-veteran, and said the city still aimed for 'functional zero' and had housed thousands of veterans.",
+   "sources": [
+    {
+     "name": "LAist / KPCC",
+     "url": "https://laist.com/news/kpcc-archive/garcetti-la-will-miss-target-of-ending-veteran-hom"
+    },
+    {
+     "name": "American Homefront Project",
+     "url": "https://americanhomefront.wunc.org/local-stories/2015-09-01/garcetti-la-will-miss-target-of-ending-veteran-homelessness"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/las-ambitious-plan-house-every-homeless-veteran"
+    }
+   ],
+   "collection": "promises"
+  }
+ ],
+ "links": []
+}

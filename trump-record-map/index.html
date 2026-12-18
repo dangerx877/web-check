@@ -55,6 +55,22 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .era{border-top:2px solid var(--brown);padding-top:16px;margin-top:36px}
+.find{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:16px;margin:0 0 16px}
+.find h2{margin:0 0 8px;font-size:22px}
+.find input[type=search]{width:100%;font:17px Overpass,sans-serif;padding:10px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--land);color:var(--ink);box-sizing:border-box}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:10px 0}
+.fgrid label{display:flex;flex-direction:column;font-size:13px;gap:2px;color:var(--mute,inherit)}
+.fgrid select{font:14px Overpass,sans-serif;border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-height:36px;background:var(--land);color:var(--ink);max-width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chips button{font:14px Overpass,sans-serif;border:1px solid var(--line);border-radius:16px;padding:4px 10px;min-height:34px;background:none;color:var(--ink);cursor:pointer}
+.chips button:hover{border-color:var(--ink)}
+.rhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:8px 0}
+.res{list-style:none;padding:0;margin:0;max-height:520px;overflow:auto;border-top:1px solid var(--line)}
+.res li{padding:10px 2px;border-bottom:1px solid var(--line)}
+.res h3{font-size:16px;margin:4px 0}
+.res p{margin:2px 0;font-size:14px}
+.res .acts{display:flex;gap:14px;flex-wrap:wrap}
+mark{background:light-dark(#ffe58a,#6b5a00);color:inherit;padding:0 1px}
 .it{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
 .it p{margin:4px 0}.conn{font-size:14px;color:var(--mute)}
 svg text{font-family:Overpass,sans-serif}
@@ -71,19 +87,36 @@ svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
 <header class="band top"><div class="wrap">
 <h1>Corruption across every administration, 1776 to now, and how it connects to Trump</h1>
 <p>Presidents, officials, Congress, states and businesses from both parties, graded on the same evidence scale. The arcs show documented links: a scandal that produced a law, a law later tested, a precedent reused. Proximity on this chart is not evidence of wrongdoing. Select any item and use Trace to follow its links across eras. <a href="trump-2025.html">The Trump 2025–26 map</a> holds the detailed second-term record.</p>
+<section class="find" id="find" aria-labelledby="findH">
+ <h2 id="findH">Find anything</h2>
+ <input type="search" id="fq" placeholder="Type any words: a name, state, company, topic or year (e.g. Epstein bank, Illinois bribery, CIA Chile, 1974)" aria-label="Search all entries">
+ <div class="chips" id="chips" aria-label="Quick searches"></div>
+ <div class="fgrid">
+  <label>Topic<select id="fTopic"><option value="">All topics</option></select></label>
+  <label>Who<select id="fWho"><option value="">Everyone</option></select></label>
+  <label>President<select id="fPres"><option value="">Any president</option></select></label>
+  <label>State<select id="fState"><option value="">Any state</option></select></label>
+  <label>Party<select id="fParty"><option value="">Any party</option><option value="dem">Democratic</option><option value="rep">Republican</option><option value="oth">Other or none</option><option value="both">Laws and rulings (both)</option></select></label>
+  <label>Evidence<select id="fGrade"><option value="">Any evidence level</option><option value="wrong">Wrongdoing only</option></select></label>
+  <label>Era<select id="fEra"><option value="">Any era</option></select></label>
+  <label>Sort<select id="fSort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="conn">Most connected</option><option value="az">A to Z</option></select></label>
+ </div>
+ <p class="mute" id="fileNote" style="font-size:14px;margin:0 0 6px"></p>
+ <div class="rhead"><b id="fCount" aria-live="polite"></b><span><button class="jump" id="fCopy">Copy link to this search</button> · <button class="jump" id="fClear">Clear all</button></span></div>
+ <ul class="res" id="fRes"></ul>
+ <p style="margin:8px 0 0"><button class="jump" id="fMore" hidden>Show more results</button></p>
+</section>
 <div class="grid">
  <div class="scroll"><div class="fig"><svg id="tl" role="img" aria-label="Timeline of graded items from 1776 to 2026 with connecting arcs"></svg></div></div>
  <aside class="panel">
   <div class="ctl" role="group" aria-label="Colour by"><button id="cParty" aria-pressed="true">Colour by party</button><button id="cGrade" aria-pressed="false">Colour by evidence</button></div>
   <div class="ctl" role="group" aria-label="Filter"><button id="wOnly" aria-pressed="false">Wrongdoing only</button><button id="pOnly" aria-pressed="false">Proven conspiracies</button></div>
-  <div class="ctl" role="group" aria-label="Files"><label for="fileSel" class="mute" style="border:0;padding:0">Files:</label><select id="fileSel" style="font:14px Overpass,sans-serif;border:1px solid var(--line);border-radius:16px;padding:4px 10px;min-height:36px;background:var(--land);color:var(--ink);max-width:100%"><option value="">All entries</option></select></div>
-  <p class="mute" id="fileNote" style="font-size:14px;margin:0 0 8px"></p>
   <div class="ctl" role="group" aria-label="Show rows" id="rowsC"><span class="mute" style="font-size:14px;align-self:center">Rows:</span></div>
   <div class="ctl" role="group" aria-label="Trace connections"><span class="mute" style="font-size:14px;align-self:center">Trace:</span><button data-d="1" aria-pressed="true">1 step</button><button data-d="2" aria-pressed="false">2 steps</button><button data-d="3" aria-pressed="false">3 steps</button></div>
   <p class="mute" id="chain" style="font-size:14px;margin:0"></p>
   <ul class="key" id="key"></ul>
   <div class="ctl" id="parties" role="group" aria-label="Show parties"></div>
-  <input type="search" id="q" placeholder="Search: Watergate, Illinois, Halliburton..." aria-label="Search the timeline">
+  <p class="mute" style="font-size:14px;margin:6px 0">The map shows only what matches <a href="#find">Find anything</a> above.</p>
   <div id="detail"><p class="mute">Loading the record…</p></div>
  </aside>
 </div>
@@ -123,11 +156,10 @@ function key(){document.getElementById('key').innerHTML=mode==='party'?Object.en
 function draw(){
  const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
  const RS=focus?[focus]:LN;const L=110,P=16,top=34,lh=(H-top-20)/RS.length,X=y=>L+xf(y)*(W-L-P);
- const qs=q.toLowerCase(),hit=i=>!qs||(i.title+' '+i.finding+' '+(i.president||'')+' '+(i.state||'')).toLowerCase().includes(qs);
  let h='';
  [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
  RS.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials',files:'Conspiracy files',promises:'Broken promises'}[l]||(R.levels||{})[l]||l)}</text>`});
- const vis=R.items.filter(i=>RS.includes(lane(i))&&showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade))&&!(pOnly&&i.tag!=='proven_conspiracy')&&!(fSel&&i.collection!==fSel));const buckets={};R.items.forEach(i=>{i._y=null});
+ const vis=R.items.filter(i=>RS.includes(lane(i))&&showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade))&&!(pOnly&&i.tag!=='proven_conspiracy')&&match(i));const buckets={};R.items.forEach(i=>{i._y=null});
  vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,RS.indexOf(lane(i)));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
  const lit=new Set();if(sel){lit.add(sel);let fr=[sel];for(let d=0;d<depth;d++){const nx=[];fr.forEach(id=>(adj[id]||[]).forEach(l=>{const o=l.from===id?l.to:l.from;if(!lit.has(o)){lit.add(o);nx.push(o)}}));fr=nx}}
  document.getElementById('chain').textContent=sel?`${lit.size-1} items within ${depth} step${depth>1?'s':''} of the selected item.`:'';
@@ -135,7 +167,7 @@ function draw(){
   const span=Math.abs(a.year-b.year),act=sel&&lit.has(l.from)&&lit.has(l.to)&&(depth>1||l.from===sel||l.to===sel);const mx=(a._x+b._x)/2,my=Math.min(a._y,b._y)-Math.min(120,Math.abs(a._x-b._x)*0.25);
   const op=sel?(act?.95:.05):(span>=20?.4:.12);
   h+=`<path d="M${a._x},${a._y} Q${mx},${my} ${b._x},${b._y}" fill="none" style="stroke:var(--${l.type==='proven_money_flow'?'mag':l.type==='alleged_causation'?'g5':'brown'})" stroke-width="${act?2.4:1.2}" stroke-dasharray="${LT[l.type][1]}" opacity="${op}"/>`});
- vis.forEach(i=>{if(i._y==null)return;const dim=(sel&&!lit.has(i.id))||(qs&&!hit(i));h+=`<circle class="n" data-id="${esc(i.id)}" tabindex="0" role="button" aria-label="${esc(i.title)}" cx="${i._x}" cy="${i._y}" r="${sel===i.id?7:4}" style="fill:${fillOf(i)}" opacity="${dim?.18:1}"><title>${esc(i.year+': '+i.title)}</title></circle>`});
+ vis.forEach(i=>{if(i._y==null)return;const dim=(sel&&!lit.has(i.id));h+=`<circle class="n" data-id="${esc(i.id)}" tabindex="0" role="button" aria-label="${esc(i.title)}" cx="${i._x}" cy="${i._y}" r="${sel===i.id?7:4}" style="fill:${fillOf(i)}" opacity="${dim?.18:1}"><title>${esc(i.year+': '+i.title)}</title></circle>`});
  if(sel&&byId[sel]._y!=null){const s=byId[sel],right=s._x>W*.6;h+=`<text x="${s._x+(right?-10:10)}" y="${s._y-10}" text-anchor="${right?'end':'start'}" style="font-weight:800;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:4px">${esc(s.title)}</text>`}
  svg.innerHTML=h}
 function show(id){sel=id;const i=byId[id];if(!i)return;
@@ -150,24 +182,75 @@ function tables(){tally();
  document.getElementById('eras').innerHTML=ERA.map(([e])=>{const its=R.items.filter(i=>eraOf(i)===e).sort((a,b)=>a.year-b.year);if(!its.length)return '';
   return `<section class="era" id="e-${e}"><h2>${esc(lab[e]||e)} <span class="mute" style="font-size:18px">(${its.length})</span></h2>${its.map(i=>`<div class="it" id="i-${esc(i.id)}"><div>${badge(i.grade)}<div class="mute" style="font-size:14px;margin-top:4px">${esc(i.year)} · ${esc(i.party)}${i.state?' · '+esc(i.state):''}</div></div><div><h3>${esc(i.title)}</h3><p>${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[i.id]||[]).length?`<p class="conn">Connects to: ${adj[i.id].map(l=>{const o=l.from===i.id?l.to:l.from;return `<a href="#i-${esc(o)}">${esc(byId[o]?.title||o)}</a>`}).join('; ')}</p>`:''}</div></div>`).join('')}</section>`}).join('');
  document.getElementById('nav').innerHTML+=ERA.filter(([e])=>document.getElementById('e-'+e)).map(([e,a])=>`<a href="#e-${e}">${a}</a>`).join('')}
-fetch('data.json').then(r=>r.json()).then(d=>{R=d;fileCounts();R.items.forEach(i=>{byId[i.id]=i;adj[i.id]=[];if(!i.party)i.party='None';if(!i.level)i.level='president'});
+fetch('data.json').then(r=>r.json()).then(d=>{R=d;R.items.forEach(i=>{byId[i.id]=i;adj[i.id]=[];if(!i.party)i.party='None';if(!i.level)i.level='president'});
  R.links.forEach(l=>{if(adj[l.from])adj[l.from].push(l);if(adj[l.to])adj[l.to].push(l)});
  document.getElementById('parties').innerHTML=Object.entries(PN).map(([k,v])=>`<label><input type="checkbox" data-p="${k}" checked><span class="dot" style="background:var(--${k})"></span>${v}</label>`).join('');
- key();tables();det.innerHTML='<p class="mute">Select any dot to read the finding, the response and its links across eras. Arcs spanning 20 years or more are drawn stronger.</p>';
+ key();tables();initFind();det.innerHTML='<p class="mute">Select any dot to read the finding, the response and its links across eras. Arcs spanning 20 years or more are drawn stronger.</p>';
  new ResizeObserver(draw).observe(svg);draw();
 }).catch(()=>{det.textContent='The data file could not be loaded.'});
 svg.addEventListener('click',e=>{const c=e.target.closest('circle.n');if(c)show(c.dataset.id)});
 svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(c.dataset.id)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){show(b.dataset.go);document.querySelector('.fig').scrollIntoView({block:'center'})}});
 document.getElementById('parties').addEventListener('change',e=>{const p=e.target.dataset.p;if(p){showP[p]=e.target.checked;draw()}});
-document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim();draw()});
 let focus=null;const ROWN={president:'Presidents',executive:'Officials',congress:'Congress',state:'States',business:'Business',files:'Conspiracy files',promises:'Broken promises',courts:'Courts'};
 document.getElementById('rowsC').insertAdjacentHTML('beforeend',[['','All']].concat(Object.entries(ROWN)).map(([k,v])=>`<button data-row="${k}" aria-pressed="${k===''}">${v}</button>`).join(''));
 document.getElementById('rowsC').addEventListener('click',e=>{const b=e.target.closest('[data-row]');if(!b)return;focus=b.dataset.row||null;document.querySelectorAll('[data-row]').forEach(x=>x.setAttribute('aria-pressed',x===b));tally();draw()});
 let depth=1;document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{depth=+b.dataset.d;document.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
 const FILES=[['jfk','JFK, RFK and MLK files','Records on the Kennedy and King assassinations: the Warren Commission, the House committee, the 1992 Records Act and the 2025 releases. Official findings are given as they stand; theories they rejected are labelled.'],['watergate','Watergate files','The break-ins, the tapes, the cover-up trials, United States v. Nixon, impeachment and the reforms that followed.'],['agencies','CIA and agency programs','Illegal or concealed programs by the CIA, FBI, NSA and other agencies that official records confirmed: Church Committee findings, inspector general reports, declassified histories and court rulings.'],['sept11','9/11 Commission','The 9/11 Commission and joint inquiry findings, the declassified 28 pages, the tape destruction and later lawsuits. Claims of an inside job were rejected by every official investigation.'],['epstein','Epstein files','Court records, the 2008 deal, the 2019 case, bank settlements and the 2025–26 file releases. Appearing in these records is not evidence of a crime; victims are not named.'],['moon','Moon landing','Apollo program records, the Apollo 1 fire inquiry, and the hoax claim, which the evidence rates false.'],['ufo','Roswell and UFO files','Air Force projects, the Roswell and spy-plane cover-ups, and the 2021–25 Pentagon reports. No investigation has confirmed alien craft.'],['area51','Area 51 files','The U-2, OXCART and stealth programs, the decades of official denial, worker lawsuits and the 2013 CIA acknowledgment.']];
-let fSel='';{const fs=document.getElementById('fileSel');FILES.forEach(([k,l])=>{const o=document.createElement('option');o.value=k;o.textContent=l;o.dataset.l=l;fs.appendChild(o)});fs.onchange=e=>{fSel=e.target.value;const f=FILES.find(x=>x[0]===fSel);document.getElementById('fileNote').textContent=f?f[2]:'';draw()}}
-function fileCounts(){document.querySelectorAll('#fileSel option[data-l]').forEach(o=>{o.textContent=o.dataset.l+' ('+R.items.filter(i=>i.collection===o.value).length+')'})}
+FILES.push(['promises','Broken promises','Documented promises by presidents, Congress, governors, mayors, judges and agencies that were not kept. Each entry gives the promise, the record, and the official\'s explanation; where Congress, courts or events blocked a promise, it says so. A broken promise is not a crime.'],['proven','Proven conspiracies and cover-ups','Only conspiracies or cover-ups that a court, congressional inquiry, inspector general or declassified record confirmed.']);
+const SN={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',PR:'Puerto Rico',VI:'U.S. Virgin Islands',GU:'Guam'};
+const CHIPS=[['Trump',{q:'trump'}],['Epstein files',{topic:'epstein'}],['CIA and agencies',{topic:'agencies'}],['Watergate',{topic:'watergate'}],['JFK files',{topic:'jfk'}],['Broken promises',{topic:'promises'}],['Proven cover-ups',{topic:'proven'}],['Convictions',{grade:'g1'}],['Bribery',{q:'brib'}],['Pardons',{q:'pardon'}],['Musk and DOGE',{q:'musk'}],['Foreign money',{q:'foreign'}],['Big business',{who:'business'}],['Supreme Court',{q:'supreme court'}],['Congress',{who:'congress'}],['UFO and Area 51',{q:'ufo area 51',any:1}]];
+const F={q:'',topic:'',who:'',pres:'',state:'',party:'',grade:'',era:'',sort:'new',any:0};let fShown=40;
+const $=id=>document.getElementById(id);
+const words=()=>F.q.toLowerCase().split(/\s+/).filter(Boolean);
+function match(i){
+ if(F.topic){if(F.topic==='proven'){if(i.tag!=='proven_conspiracy')return false}else if(i.collection!==F.topic)return false}
+ if(F.who&&lane(i)!==F.who&&i.level!==F.who)return false;
+ if(F.pres&&i.president!==F.pres)return false;
+ if(F.state&&i.state!==F.state)return false;
+ if(F.party&&pk(i.party)!==F.party)return false;
+ if(F.grade){if(F.grade==='wrong'){if(NEUTRAL.has(i.grade))return false}else if(i.grade!==F.grade)return false}
+ if(F.era&&eraOf(i)!==F.era)return false;
+ const w=words();if(w.length){const h=i._h;return F.any?w.some(x=>h.includes(x)):w.every(x=>h.includes(x))}
+ return true}
+const hl=t=>{let s=esc(t);const w=words().filter(x=>x.length>1).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));if(!w.length)return s;return s.replace(new RegExp('('+w.map(esc).join('|')+')','gi'),'<mark>$1</mark>')};
+function snip(i){const f=i.finding||'',w=words();let at=-1;for(const x of w){const k=f.toLowerCase().indexOf(x);if(k>=0){at=k;break}}if(at<0)return f.length>220?f.slice(0,220)+'…':f;const a=Math.max(0,at-90);return (a?'…':'')+f.slice(a,a+230)+(a+230<f.length?'…':'')}
+function renderFind(){
+ const all=R.items.filter(match);
+ const srt={new:(a,b)=>b.year-a.year,old:(a,b)=>a.year-b.year,conn:(a,b)=>(adj[b.id]||[]).length-(adj[a.id]||[]).length,az:(a,b)=>a.title.localeCompare(b.title)}[F.sort];
+ all.sort(srt);
+ const active=Object.entries(F).some(([k,v])=>k!=='sort'&&k!=='any'&&v);
+ $('fCount').textContent=active?`${all.length} of ${R.items.length} entries match`:`All ${R.items.length} entries. Type or pick a filter to narrow them.`;
+ const t=FILES.find(x=>x[0]===F.topic);$('fileNote').textContent=t?t[2]:'';
+ $('fRes').innerHTML=all.slice(0,fShown).map(i=>`<li><div>${badge(i.grade)} ${i.tag==='proven_conspiracy'?'<span class="badge" style="background:var(--mag)">Proven</span> ':''}<span class="mute" style="font-size:13px">${esc(i.year)} · ${esc(i.party)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(SN[i.state]||i.state):''} · ${esc(ROWN[lane(i)]||i.level)}</span></div><h3>${hl(i.title)}</h3><p>${hl(snip(i))}</p><div class="acts"><button class="jump" data-go="${esc(i.id)}">Show on map and read</button><a class="jump" href="#i-${esc(i.id)}" style="padding:4px 0">Full entry</a>${(adj[i.id]||[]).length?`<span class="mute" style="font-size:13px;align-self:center">${adj[i.id].length} connections</span>`:''}</div></li>`).join('')||'<li class="mute">Nothing matches. Try fewer words, or clear a filter.</li>';
+ $('fMore').hidden=all.length<=fShown;$('fMore').textContent=`Show more results (${all.length-fShown} more)`;
+ const ps=new URLSearchParams();Object.entries(F).forEach(([k,v])=>{if(v&&!(k==='sort'&&v==='new'))ps.set(k,v)});
+ history.replaceState(null,'',ps.toString()?'#find?'+ps:location.pathname+location.search);
+}
+function syncUI(){$('fq').value=F.q;['topic','who','pres','state','party','grade','era','sort'].forEach(k=>{$('f'+k[0].toUpperCase()+k.slice(1)).value=F[k]})}
+function upd(){fShown=40;renderFind();if(sel&&!match(byId[sel]))sel=null;draw()}
+function initFind(){
+ R.items.forEach(i=>{i._h=[i.title,i.finding,i.response,i.president,i.state,SN[i.state],i.party,R.grades[i.grade],i.year,i.date,(FILES.find(x=>x[0]===i.collection)||[])[1],ROWN[lane(i)],i.tag==='proven_conspiracy'?'proven conspiracy cover-up':'',(i.sources||[]).map(x=>x.name).join(' ')].join(' ').toLowerCase()});
+ const opt=(sel,arr)=>{const el=$(sel);arr.forEach(([v,l])=>{const o=document.createElement('option');o.value=v;o.textContent=l;el.appendChild(o)})};
+ const cnt=f=>R.items.filter(f).length;
+ opt('fTopic',FILES.map(([k,l])=>[k,`${l} (${cnt(i=>k==='proven'?i.tag==='proven_conspiracy':i.collection===k)})`]));
+ opt('fWho',Object.entries(ROWN).map(([k,v])=>[k,`${v} (${cnt(i=>lane(i)===k)})`]));
+ const first={};R.items.forEach(i=>{if(i.president&&!(first[i.president]<=i.year))first[i.president]=i.year});
+ opt('fPres',Object.keys(first).sort((a,b)=>first[a]-first[b]).map(p=>[p,`${p} (${cnt(i=>i.president===p)})`]));
+ const sts=[...new Set(R.items.map(i=>i.state).filter(Boolean))].sort((a,b)=>(SN[a]||a).localeCompare(SN[b]||b));
+ opt('fState',sts.map(c=>[c,`${SN[c]||c} (${cnt(i=>i.state===c)})`]));
+ opt('fGrade',Object.entries(R.grades).map(([k,v])=>[k,`${v} (${cnt(i=>i.grade===k)})`]));
+ const lab=Object.assign({trump2:'2025–2026: Trump second term'},R.eras||{});
+ opt('fEra',ERA.map(([e])=>[e,`${lab[e]||e} (${cnt(i=>eraOf(i)===e)})`]));
+ $('chips').innerHTML=CHIPS.map(([l],k)=>`<button data-chip="${k}">${esc(l)}</button>`).join('');
+ $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;Object.assign(F,{q:'',topic:'',who:'',pres:'',state:'',party:'',grade:'',era:'',any:0},CHIPS[+b.dataset.chip][1]);syncUI();upd()});
+ let tm;$('fq').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{F.q=e.target.value.trim();F.any=0;upd()},150)});
+ ['topic','who','pres','state','party','grade','era','sort'].forEach(k=>$('f'+k[0].toUpperCase()+k.slice(1)).addEventListener('change',e=>{F[k]=e.target.value;upd()}));
+ $('fMore').onclick=()=>{fShown+=60;renderFind()};
+ $('fClear').onclick=()=>{Object.assign(F,{q:'',topic:'',who:'',pres:'',state:'',party:'',grade:'',era:'',sort:'new',any:0});syncUI();upd()};
+ $('fCopy').onclick=()=>{const u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{$('fCopy').textContent='Link copied'},()=>{prompt('Copy this link:',u)});setTimeout(()=>$('fCopy').textContent='Copy link to this search',2000)};
+ if(location.hash.startsWith('#find?')){new URLSearchParams(location.hash.slice(6)).forEach((v,k)=>{if(k in F)F[k]=k==='any'?+v:v});syncUI()}
+ renderFind()}
 let pOnly=false;document.getElementById('pOnly').onclick=e=>{pOnly=!pOnly;e.currentTarget.setAttribute('aria-pressed',pOnly);draw()};
 let wOnly=false;const NEUTRAL=new Set(['lw','ac','wn','nf']);document.getElementById('wOnly').onclick=e=>{wOnly=!wOnly;e.currentTarget.setAttribute('aria-pressed',wOnly);draw()};
 const setMode=m=>{mode=m;document.getElementById('cParty').setAttribute('aria-pressed',m==='party');document.getElementById('cGrade').setAttribute('aria-pressed',m==='grade');key();draw()};

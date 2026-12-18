@@ -275,7 +275,342 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bcacarepeal",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Republican Congress fails to 'repeal and replace' the Affordable Care Act",
+   "grade": "bp",
+   "date": "2010–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "From 2010 through the 2016 election, congressional Republicans campaigned on repealing and replacing the Affordable Care Act. With control of both chambers and the White House in 2017, the House passed the American Health Care Act in May 2017, but in the early hours of July 28, 2017, the Senate rejected a pared-down 'skinny repeal' 49-51, with Republicans John McCain, Susan Collins and Lisa Murkowski joining all Democrats. The 2017 tax law later set the individual-mandate penalty to zero, but the ACA's Medicaid expansion, subsidies and insurance rules remained. The promise was blocked by the Senate vote, including members of the majority party, not by courts.",
+   "response": "McCain said the bill 'fell short of our promise to repeal & replace Obamacare w/ meaningful reform'; Majority Leader McConnell said it was 'time to move on'; President Trump said Republicans should 'let ObamaCare implode.'",
+   "sources": [
+    {
+     "name": "CBS News Miami",
+     "url": "https://cbsnews.com/miami/news/senate-rejects-skinny-repeal-obamacare"
+    },
+    {
+     "name": "KFF Health News",
+     "url": "https://kffhealthnews.org/news/mccain-votes-no-derails-skinny-repeal-in-marathon-session/"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/senate-rejects-skinny-repeal-of-obamacare/2256318/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcpledge2010",
+   "area": "recent",
+   "level": "congress",
+   "title": "House GOP 'Pledge to America' promise of $100 billion in first-year cuts not met",
+   "grade": "bp",
+   "date": "2010–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "The House Republicans' September 2010 'Pledge to America' promised to roll non-security spending back to pre-stimulus, pre-bailout levels, saving 'at least $100 billion in the first year alone.' After winning the House, Republican leaders conceded the full $100 billion could not be cut in fiscal 2011, which was already under way, and enacted smaller cuts; Democrats and the Obama White House called it a broken promise. PolitiFact judged that calling it broken would be 'tempting' but unfair given the partial fiscal year, and its GOP Pledge-o-meter later rated 17 of the Pledge's 53 promises Broken, 20 Kept and 16 Compromise.",
+   "response": "Republicans said the $100 billion figure was measured against President Obama's 2011 budget request, which Congress never enacted, and that they were keeping the underlying promise to return spending to 2008 levels.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/truth-o-meter/article/2011/jan/11/keeping-gop-pledge-spending-cuts/"
+    },
+    {
+     "name": "Office of Steny Hoyer (archived)",
+     "url": "https://leaderarchive-hoyer.house.gov/content/republicans-lower-goal-cuts-budget"
+    },
+    {
+     "name": "Cato Institute",
+     "url": "https://www.cato.org/commentary/gop-pledge-lacks-both-cuts-courage.md"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcgrh1985",
+   "area": "modern",
+   "level": "congress",
+   "title": "Gramm-Rudman-Hollings balanced-budget-by-1991 schedule abandoned in 1987",
+   "grade": "bp",
+   "date": "1985–1987",
+   "year": 1987,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "The Balanced Budget and Emergency Deficit Control Act of 1985 (Gramm-Rudman-Hollings), sponsored by Sens. Phil Gramm (R-TX), Warren Rudman (R-NH) and Ernest Hollings (D-SC), set falling deficit ceilings from $172 billion in fiscal 1986 to a balanced budget in fiscal 1991, enforced by automatic cuts. Deficits never fell to the law's targets, and part of the enforcement mechanism was struck down by the Supreme Court in Bowsher v. Synar (1986). In September 1987 Congress and President Reagan acknowledged they could not meet the goals and enacted higher ceilings, moving the balanced-budget date to 1993.",
+   "response": "Supporters argued the law still restrained deficits; a 1989 defence said it 'sets reduction targets; it doesn't mandate subterfuge in meeting them.'",
+   "sources": [
+    {
+     "name": "NBER",
+     "url": "https://www.nber.org/system/files/working_papers/w14288/w14288.pdf"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/1989/1020/eladd20.html"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcgrh1990",
+   "area": "modern",
+   "level": "congress",
+   "title": "Congress scraps revised Gramm-Rudman deficit targets in 1990",
+   "grade": "bp",
+   "date": "1987–1991",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "The revised 1987 Gramm-Rudman targets were also missed, by an average of about $50 billion a year from 1988 to 1990. In the 1990 budget agreement with President George H. W. Bush, Congress passed the Budget Enforcement Act, which dropped the fixed deficit targets in favor of caps on discretionary spending and pay-as-you-go rules. The fiscal 1991 deficit, the year the original law promised balance, was a then-record $269 billion; a recession that began in 1990 contributed.",
+   "response": "Lawmakers who backed the 1990 deal said spending caps and PAYGO were a more enforceable discipline than fixed targets that the economy could make unreachable; critics said the same Congress that wrote Gramm-Rudman voted to defang it.",
+   "sources": [
+    {
+     "name": "Heritage Foundation",
+     "url": "https://www.heritage.org/budget-and-spending/report/the-results-are-the-1990-budget-agreement"
+    },
+    {
+     "name": "NBER",
+     "url": "https://www.nber.org/system/files/working_papers/w14288/w14288.pdf"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcsupercommittee",
+   "area": "recent",
+   "level": "congress",
+   "title": "Deficit 'supercommittee' misses its legal deadline, triggering automatic cuts",
+   "grade": "bp",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The Budget Control Act of 2011, passed to end the debt-ceiling standoff, created a 12-member Joint Select Committee on Deficit Reduction, six from each party, and charged it with recommending $1.2 trillion to $1.5 trillion in ten-year deficit reduction by November 23, 2011; if at least $1.2 trillion was not enacted, $1.2 trillion in automatic cuts would follow. On November 21, 2011, co-chairs Rep. Jeb Hensarling (R-TX) and Sen. Patty Murray (D-WA) announced they could not reach agreement, triggering automatic across-the-board cuts (sequestration) scheduled for 2013.",
+   "response": "Members of each party blamed the other: Democrats said Republicans refused new tax revenue, and Republicans said Democrats refused entitlement changes. President Obama said he would veto efforts to undo the automatic cuts without a balanced plan.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/11/21/142615316/supercommittee-says-they-have-reached-no-deal"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/deficit-supercommittee-throws-in-the-towel"
+    },
+    {
+     "name": "Obama White House (archived)",
+     "url": "https://obamawhitehouse.archives.gov/blog/2011/11/21/president-obama-supercommittees-failure-reach-compromise"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcbcacaps",
+   "area": "trump1",
+   "level": "congress",
+   "title": "Congress repeatedly raises the 2011 Budget Control Act spending caps it promised to keep",
+   "grade": "bp",
+   "date": "2011–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "The 2011 Budget Control Act paired a debt-limit increase with ten years of statutory caps on discretionary spending, lowered further by sequestration after the supercommittee failed. Congress then raised the caps in bipartisan budget deals in 2013 (Ryan-Murray), 2015, 2018 and 2019, under Presidents Obama and Trump, so that the cuts promised in 2011 were largely not carried out for discretionary spending; the caps expired after fiscal 2021.",
+   "response": "Supporters of the deals in both parties said the sequester cuts were never meant to take effect and were harming the military and domestic programs; fiscal hawks said the deals abandoned the 2011 commitment.",
+   "sources": [
+    {
+     "name": "Senate Budget Committee",
+     "url": "https://www.budget.senate.gov/chairman/newsroom/budget-bulletins/issue-2b-the-budget-control-act"
+    },
+    {
+     "name": "Bipartisan Policy Center",
+     "url": "https://bipartisanpolicy.org/blog/origins-sequester/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcstock2013",
+   "area": "recent",
+   "level": "congress",
+   "title": "Congress rolls back the STOCK Act's searchable online disclosure database",
+   "grade": "bp",
+   "date": "2012–2013",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The STOCK Act of 2012, signed in April 2012 after reports on congressional trading, promised public, searchable, sortable online access to financial disclosures of members, senior congressional staff and executive officials. A year later, before the database took effect, Congress passed S. 716 without debate in either chamber, and President Obama signed it on April 15, 2013 (Public Law 113-7). It removed the requirement for a searchable database and sharply cut the number of officials whose forms are posted online; members' own disclosures stayed public. Watchdogs including the Sunlight Foundation and Public Citizen opposed the change.",
+   "response": "Sponsors and the White House cited a National Academy of Public Administration report that online posting of staff and officials' financial details posed security and privacy risks; experts quoted by the Columbia Journalism Review called the security rationale weak.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/04/12/177063450/congress-repeals-financial-disclosure-requirements-for-senior-u-s-officials"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2013/04/15/obama-signs-partial-repeal-of-stock-act/"
+    },
+    {
+     "name": "GovInfo: Public Law 113-7",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-113publ7/html/PLAW-113publ7.htm"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bcstockban2022",
+   "area": "biden",
+   "level": "congress",
+   "title": "House Democratic leaders drop promised vote on a congressional stock-trading ban",
+   "grade": "bp",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Speaker Pelosi initially opposed a ban on members trading stocks in late 2021, then in February 2022 directed House Administration Chair Zoe Lofgren (D-CA) to draft one. In September 2022 Pelosi said the bill would get a vote, but leaders scrapped the plan and the House left for the midterm campaign without acting; the 117th Congress ended without a vote. Reps. Abigail Spanberger (D-VA) and Chris Pappas (D-NH) criticized their own leaders, Pappas saying leadership failed to call a vote 'after repeatedly promising one.'",
+   "response": "Lofgren said the timing mattered little because the Senate could not act before the election, and that missing the vote did not mean the bill had no future.",
+   "sources": [
+    {
+     "name": "Washington Times",
+     "url": "https://m.washingtontimes.com/news/2022/sep/16/pelosi-vows-vote-congressional-stock-trading-ban-f/"
+    },
+    {
+     "name": "Rep. Chris Pappas",
+     "url": "https://pappas.house.gov/media/press-releases/pappas-statement-on-leadership-s-failure-to-call-a-vote-on-legislation-to-ban-insider-trading"
+    },
+    {
+     "name": "The Intercept",
+     "url": "https://theintercept.com/2022/09/30/house-stocks-trade-ban-fail/"
+    }
+   ],
+   "collection": "promises"
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "bcnethercutt",
+   "to": "bcmeehan",
+   "type": "t",
+   "why": "Both broke self-imposed term-limit pledges around the 2000 election, one Republican and one Democrat."
+  },
+  {
+   "from": "bcmeehan",
+   "to": "bcmcinnis",
+   "type": "t",
+   "why": "Both took eight-year pledges in 1992 and ran again in 2000; CBS reported them together."
+  },
+  {
+   "from": "bcmullin",
+   "to": "bcronjohnson",
+   "type": "t",
+   "why": "Later Republican members who broke personal term-limit pledges, in the House (2018) and Senate (2022)."
+  },
+  {
+   "from": "bcmcconnellgarland",
+   "to": "bcgraham",
+   "type": "t",
+   "why": "Graham's 2016 pledge and reversal were part of the same Senate GOP shift from Garland in 2016 to Barrett in 2020."
+  },
+  {
+   "from": "bcreidnuclear",
+   "to": "bcmcconnellgarland",
+   "type": "s",
+   "why": "Reid's 2013 majority-cloture rule, extended by Republicans to Supreme Court nominees in 2017, allowed Barrett's 52-48 confirmation without a 60-vote threshold."
+  },
+  {
+   "from": "bcpelosiethics",
+   "to": "crangel",
+   "type": "s",
+   "why": "Rangel's 2010 ethics censure is the main record Republicans cited against Pelosi's 2006 ethics pledge."
+  },
+  {
+   "from": "bcpelosiethics",
+   "to": "chloga",
+   "type": "s",
+   "why": "Pelosi's office cited the 2007 Honest Leadership and Open Government Act as fulfilling the pledge."
+  },
+  {
+   "from": "bcpelosiethics",
+   "to": "xoce2008",
+   "type": "s",
+   "why": "Creation of the Office of Congressional Ethics in 2008 was the other reform cited as keeping the pledge."
+  },
+  {
+   "from": "bcpelosiethics",
+   "to": "bcpaygo",
+   "type": "t",
+   "why": "Both pledges were made by Pelosi in the same 2006 Democratic campaign program."
+  },
+  {
+   "from": "bcacarepeal",
+   "to": "paca",
+   "type": "s",
+   "why": "The repeal-and-replace promise targeted the 2010 Affordable Care Act, which survived the 2017 votes."
+  },
+  {
+   "from": "bcacarepeal",
+   "to": "ptcja",
+   "type": "s",
+   "why": "After the repeal bills failed, the 2017 tax law zeroed the ACA individual-mandate penalty, the one piece of repeal that passed."
+  },
+  {
+   "from": "bcgrh1985",
+   "to": "bcgrh1990",
+   "type": "s",
+   "why": "The 1987 revision of the missed 1985 targets was itself missed and then scrapped by the 1990 Budget Enforcement Act."
+  },
+  {
+   "from": "bcgrh1985",
+   "to": "bcsupercommittee",
+   "type": "s",
+   "why": "The 2011 sequester mechanism was modeled on Gramm-Rudman's automatic across-the-board cuts."
+  },
+  {
+   "from": "bcsupercommittee",
+   "to": "bcbcacaps",
+   "type": "s",
+   "why": "The supercommittee's failure triggered the sequester-lowered caps that Congress later raised in budget deals."
+  },
+  {
+   "from": "bcstock2013",
+   "to": "cstockact",
+   "type": "s",
+   "why": "The 2013 law rolled back the online-database provisions of the 2012 STOCK Act."
+  },
+  {
+   "from": "bcstockban2022",
+   "to": "cstocktrade",
+   "type": "t",
+   "why": "The dropped 2022 vote is part of the long-running controversy over congressional stock trading and ban bills."
+  },
+  {
+   "from": "xcovidtrades",
+   "to": "bcstockban2022",
+   "type": "t",
+   "why": "Senators' trades after early COVID briefings preceded and were cited in the 2021–22 push for a ban."
+  },
+  {
+   "from": "ccollins",
+   "to": "bcstockban2022",
+   "type": "t",
+   "why": "Rep. Chris Collins's 2019 insider-trading plea was among the cases cited in later calls for a ban."
+  },
+  {
+   "from": "bcpledge2010",
+   "to": "bcbcacaps",
+   "type": "t",
+   "why": "The 2010 Pledge's spending-cut goals led into the 2011 debt-ceiling deal that set the Budget Control Act caps."
+  }
+ ]
 }

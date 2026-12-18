@@ -144,6 +144,147 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bslightfootmap",
+   "area": "trump1",
+   "level": "state",
+   "state": "IL",
+   "title": "Chicago Mayor Lori Lightfoot (D) breaks pledge for an independent ward-map commission",
+   "grade": "bp",
+   "date": "2019–2022",
+   "year": 2022,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "As a 2019 candidate Lightfoot signed the 'People First Pledge,' which included a nonpartisan, independent process for drawing ward maps, and she said she would take every step necessary to end aldermanic prerogative. After the 2020 census the City Council drew the map itself; Lightfoot did not create an independent commission, and the council approved its own map in May 2022. Her first executive order curbed prerogative only where city departments controlled the process, leaving aldermen's zoning power largely intact. The City Council, which had to approve map and zoning changes, resisted both efforts.",
+   "response": "Lightfoot said the City Council, not the mayor, has legal authority over the ward map under state law, and pointed to her executive order and two council-approved ethics overhauls as delivering on reform.",
+   "sources": [
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2023/01/18/swept-office-promises-reform-lightfoot-faces-new-scrutiny-ethics-record"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/2019/1/8/18396863/ed-burke-challenger-lightfoot-sign-ethics-pledge-to-clean-up-city-hall"
+    },
+    {
+     "name": "City of Chicago",
+     "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2019/may/ExecutiveOrderAldermanicPrivelege.html"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsadamsbike",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Eric Adams (D) falls far short of pledged 150 miles of bus lanes and 300 miles of bike lanes",
+   "grade": "bp",
+   "date": "2021–2025",
+   "year": 2025,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Campaigning in 2021, Adams promised to build 150 miles of bus lanes and 300 miles of protected bike lanes in four years, and the city's Streets Plan law also set annual bus- and bike-lane benchmarks. City data reported by CBS New York and Streetsblog showed the city well short of both the campaign pledge and the legal benchmarks, and Adams cancelled or scaled back several planned projects, including the McGuinness Boulevard redesign and Fordham Road bus lanes.",
+   "response": "Adams said he had to balance community opposition and local businesses' concerns and that the city was building record amounts of protected bike lane; his administration said street-safety goals were being met in other ways.",
+   "sources": [
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/new-york-city-bike-lane-benchmarks"
+    },
+    {
+     "name": "Streetsblog NYC",
+     "url": "https://nyc.streetsblog.org/2025/12/29/one-betrayal-after-another-the-eric-adams-bus-and-bike-legacy"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bsvisionzero",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "NYC Mayor Bill de Blasio (D) misses Vision Zero goal of eliminating traffic deaths by 2024",
+   "grade": "bp",
+   "date": "2014–2021",
+   "year": 2021,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "In 2014 de Blasio launched Vision Zero with the stated aim of eliminating traffic deaths by 2024. Deaths fell to record lows in 2018 but then rose; 2021, his last year, had about 273 traffic deaths, the most since the program began. His broader 2013 'tale of two cities' pledge to take dead aim at inequality is also widely judged unmet by analysts across the spectrum, while his pre-K expansion was kept.",
+   "response": "De Blasio said Vision Zero saved hundreds of lives, blamed the pandemic-era surge in speeding, and called on Albany to let the city run speed cameras around the clock, which the state allowed in 2022.",
+   "sources": [
+    {
+     "name": "Patch",
+     "url": "https://patch.com/new-york/new-york-city/de-blasio-leaves-promises-unfulfilled-kisses-city-hall-goodbye"
+    },
+    {
+     "name": "Manhattan Institute",
+     "url": "https://manhattan.institute/article/poverty-and-progress-in-new-york-xiii-the-de-blasio-years"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://www.courthousenews.com/eight-year-legacy-of-nyc-mayor-de-blasio-is-a-mixed-one/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bswhitmerroads",
+   "area": "trump1",
+   "level": "state",
+   "state": "MI",
+   "title": "Gov. Gretchen Whitmer (D-MI) proposes 45-cent gas tax after calling a 20-cent hike 'ridiculous'; 'fix the damn roads' plan fails",
+   "grade": "bp",
+   "date": "2018–2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Whitmer's 2018 campaign promised to 'fix the damn roads,' and in a debate she called her opponent's claim she would raise the gas tax 20 cents 'ridiculous' and 'nonsense.' In March 2019 she proposed a 45-cent-per-gallon fuel tax increase, which the Republican-controlled Legislature refused to pass. She then turned to $3.5 billion in state trunkline bonds in 2020 and in 2022 said she would not propose the 45-cent increase again. The funding plan was blocked by the Legislature; the earlier remark is what critics call the broken pledge.",
+   "response": "Whitmer said she never promised not to raise the gas tax, that the debate remark addressed a specific false claim, and that a user fee large enough to fix the roads was the honest answer; she said Republican alternatives would drain schools funding.",
+   "sources": [
+    {
+     "name": "CBS Detroit",
+     "url": "https://www.cbsnews.com/detroit/news/whitmer-defends-tax-hike-after-debate-comments/"
+    },
+    {
+     "name": "Michigan Public",
+     "url": "https://www.michiganpublic.org/post/gov-whitmer-proposes-45-cent-fuel-tax-increase-fix-michigans-roads"
+    },
+    {
+     "name": "Bridge Michigan",
+     "url": "https://bridgemi.com/michigan-politics/fact-squad-dueling-ads-take-gov-whitmer-and-those-damn-michigan-roads/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bshochulcp",
+   "area": "biden",
+   "level": "state",
+   "state": "NY",
+   "title": "Gov. Kathy Hochul (D-NY) indefinitely pauses congestion pricing weeks before launch",
+   "grade": "bp",
+   "date": "2019–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Congestion pricing for Manhattan below 60th Street was required by a 2019 state law, approved by federal regulators, and scheduled by the MTA to begin June 30, 2024, with Hochul's public support. On June 5, 2024 she announced an indefinite pause, saying the $15 toll risked 'too many unintended consequences' for the cost of living; legislators and transit advocates objected that it blew a hole in the MTA's $15 billion capital plan. In November 2024 she revived the program at a reduced $9 toll, which began January 5, 2025, so the pledge was delayed and changed rather than abandoned.",
+   "response": "Hochul said she made a 'difficult decision' to protect working- and middle-class New Yorkers amid high costs and the post-pandemic recovery of Manhattan, and that the state had set aside money for the MTA.",
+   "sources": [
+    {
+     "name": "Office of the Governor",
+     "url": "https://www.governor.ny.gov/news/video-audio-rush-transcript-governor-hochul-addresses-new-yorkers-affordability-and-cost"
+    },
+    {
+     "name": "NY Senate (Krueger statement)",
+     "url": "https://www.nysenate.gov/newsroom/press-releases/2024/liz-krueger/statement-senator-liz-krueger-decision-governor-hochul"
+    },
+    {
+     "name": "ABC7 New York",
+     "url": "https://abc7ny.com/post/congestion-pricing-nyc-kathy-hochul-start-delay/14912968/"
+    }
+   ],
+   "collection": "promises"
   }
  ],
  "links": [
@@ -164,6 +305,18 @@
    "to": "cbridgegate",
    "type": "t",
    "why": "Both occurred in Christie's second term, 2013–2015."
+  },
+  {
+   "from": "bsadamsbike",
+   "to": "adams",
+   "type": "t",
+   "why": "Same mayor; transportation pledges unmet during the period of his federal corruption case, with no causal link shown."
+  },
+  {
+   "from": "bsadamsbike",
+   "to": "bsvisionzero",
+   "type": "t",
+   "why": "Successive NYC mayors' street-safety commitments."
   }
  ]
 }

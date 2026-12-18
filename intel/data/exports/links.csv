@@ -2393,3 +2393,22 @@ L2391,bqfdrbudget,bqcarterbudget,timing_or_shared_actors,Both presidents ran on 
 L2392,bqfdrbudget,kbudgetact,timing_or_shared_actors,FDR's budget pledge was made under the executive budget system created by the 1921 Budget and Accounting Act.
 L2393,bqlincolnslavery,gmerryman,timing_or_shared_actors,Both rest on Lincoln's claims of wartime presidential power in the Civil War.
 L2394,bqtrthirdterm,bqfdrboys,timing_or_shared_actors,"Both concern the presidential-term norm: Roosevelt's 1912 bid broke his pledge, and FDR won a third term in 1940, the election of the 'boys' pledge."
+L2395,bcnethercutt,bcmeehan,timing_or_shared_actors,"Both broke self-imposed term-limit pledges around the 2000 election, one Republican and one Democrat."
+L2396,bcmeehan,bcmcinnis,timing_or_shared_actors,Both took eight-year pledges in 1992 and ran again in 2000; CBS reported them together.
+L2397,bcmullin,bcronjohnson,timing_or_shared_actors,"Later Republican members who broke personal term-limit pledges, in the House (2018) and Senate (2022)."
+L2398,bcmcconnellgarland,bcgraham,timing_or_shared_actors,Graham's 2016 pledge and reversal were part of the same Senate GOP shift from Garland in 2016 to Barrett in 2020.
+L2399,bcreidnuclear,bcmcconnellgarland,documented_sequence,"Reid's 2013 majority-cloture rule, extended by Republicans to Supreme Court nominees in 2017, allowed Barrett's 52-48 confirmation without a 60-vote threshold."
+L2400,bcpelosiethics,crangel,documented_sequence,Rangel's 2010 ethics censure is the main record Republicans cited against Pelosi's 2006 ethics pledge.
+L2401,bcpelosiethics,chloga,documented_sequence,Pelosi's office cited the 2007 Honest Leadership and Open Government Act as fulfilling the pledge.
+L2402,bcpelosiethics,xoce2008,documented_sequence,Creation of the Office of Congressional Ethics in 2008 was the other reform cited as keeping the pledge.
+L2403,bcpelosiethics,bcpaygo,timing_or_shared_actors,Both pledges were made by Pelosi in the same 2006 Democratic campaign program.
+L2404,bcacarepeal,paca,documented_sequence,"The repeal-and-replace promise targeted the 2010 Affordable Care Act, which survived the 2017 votes."
+L2405,bcacarepeal,ptcja,documented_sequence,"After the repeal bills failed, the 2017 tax law zeroed the ACA individual-mandate penalty, the one piece of repeal that passed."
+L2406,bcgrh1985,bcgrh1990,documented_sequence,The 1987 revision of the missed 1985 targets was itself missed and then scrapped by the 1990 Budget Enforcement Act.
+L2407,bcgrh1985,bcsupercommittee,documented_sequence,The 2011 sequester mechanism was modeled on Gramm-Rudman's automatic across-the-board cuts.
+L2408,bcsupercommittee,bcbcacaps,documented_sequence,The supercommittee's failure triggered the sequester-lowered caps that Congress later raised in budget deals.
+L2409,bcstock2013,cstockact,documented_sequence,The 2013 law rolled back the online-database provisions of the 2012 STOCK Act.
+L2410,bcstockban2022,cstocktrade,timing_or_shared_actors,The dropped 2022 vote is part of the long-running controversy over congressional stock trading and ban bills.
+L2411,xcovidtrades,bcstockban2022,timing_or_shared_actors,Senators' trades after early COVID briefings preceded and were cited in the 2021–22 push for a ban.
+L2412,ccollins,bcstockban2022,timing_or_shared_actors,Rep. Chris Collins's 2019 insider-trading plea was among the cases cited in later calls for a ban.
+L2413,bcpledge2010,bcbcacaps,timing_or_shared_actors,The 2010 Pledge's spending-cut goals led into the 2011 debt-ceiling deal that set the Budget Control Act caps.

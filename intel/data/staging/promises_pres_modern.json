@@ -463,6 +463,102 @@
      "url": "https://politifact.com/article/2012/sep/01/barack-obamas-top-10-promises-broken-kept/"
     }
    ]
+  },
+  {
+   "id": "bmtrumpmexicowall",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's promise that Mexico would pay for the border wall: Promise Broken",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2015–2021",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump's 2016 campaign repeatedly promised to build a 'big, beautiful' southern border wall and make Mexico pay for it. Mexico's leaders refused. Construction and replacement of barrier were funded by U.S. taxpayers through appropriations and military funds Trump redirected under a 2019 emergency declaration, a transfer the Ninth Circuit later ruled unlawful. PolitiFact rated the promise Promise Broken. Mexico's refusal and congressional limits on wall funding both shaped the outcome.",
+   "response": "Trump said Mexico was paying 'indirectly' through the USMCA trade deal and Mexican troops deployed to stop migrants; PolitiFact and other fact-checkers found no money from Mexico paid for the wall.",
+   "sources": [
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    },
+    {
+     "name": "PolitiFact: halftime, Trump promises hit roadblocks",
+     "url": "https://politifact.com/article/2019/jan/16/halftime-donald-trump-promises-hit-roadblocks/"
+    }
+   ]
+  },
+  {
+   "id": "bmtrumpdebt",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's pledge to eliminate the national debt in eight years; debt rises by about $7.8 trillion in his first term",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2016–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In an April 2016 interview with the Washington Post's Bob Woodward, Trump said he could eliminate the roughly $19 trillion national debt 'over a period of eight years.' Experts said at the time his plan would increase the debt by trillions. Total public debt rose from about $19.9 trillion in January 2017 to about $27.8 trillion in January 2021, driven by the 2017 tax law, spending deals and bipartisan COVID-19 relief. He served one term of the eight; Congress, including Democrats, approved the spending and pandemic laws.",
+   "response": "Trump credited economic growth and tariffs as future debt-reduction tools and blamed the pandemic and Democratic spending for the increase.",
+   "sources": [
+    {
+     "name": "PolitiFact: Trump-O-Meter tracking 102 promises",
+     "url": "https://politifact.com/article/2017/jan/17/trump-o-meter-tracking-102-promises-made-donald-tr/"
+    },
+    {
+     "name": "PolitiFact: Trump-O-Meter, where Trump's campaign promises stand (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    }
+   ]
+  },
+  {
+   "id": "bmtrumpaca",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's promise to repeal and replace Obamacare with 'something terrific': Promise Broken",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2015–2021",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump promised to repeal the Affordable Care Act and replace it with a plan covering everybody at lower cost. The House passed a repeal-and-replace bill in May 2017, but the Senate's 'skinny repeal' failed 49–51 on July 28, 2017, with Republican Senators McCain, Collins and Murkowski voting no. The 2017 tax law zeroed the individual-mandate penalty, but no replacement plan was ever enacted, and the Supreme Court rejected a Trump-backed challenge to the law in 2021. PolitiFact rated it Promise Broken. Blocked in Congress even while his party held both chambers.",
+   "response": "Trump blamed the three Republican senators and Democrats, and repeatedly said a comprehensive health plan was coming 'in two weeks.'",
+   "sources": [
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    },
+    {
+     "name": "PolitiFact: Trump-O-Meter (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    }
+   ]
+  },
+  {
+   "id": "bmtrumpinfra",
+   "area": "trump1",
+   "level": "president",
+   "title": "Trump's major infrastructure investment pledge never sent to Congress as a bill",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2016–2021",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Trump campaigned on rebuilding roads, bridges and airports, promising to invest $550 billion (and, in other remarks, a $1 trillion plan). His February 2018 framework relied mostly on state, local and private money and never became legislation; repeated 'Infrastructure Week' events produced no bill, and PolitiFact reported the administration never forwarded its promised bill to Congress, rating the $550 billion promise Broken. A 2019 deal with Democratic leaders collapsed after Trump walked out of a meeting amid House investigations. A bipartisan infrastructure law passed under Biden in 2021.",
+   "response": "Trump blamed Democratic investigations, saying he could not work on infrastructure 'under these circumstances.'",
+   "sources": [
+    {
+     "name": "PolitiFact: Trump-O-Meter (2020)",
+     "url": "https://www.politifact.com/article/2020/jul/16/trump-o-meter-where-president-donald-trumps-campai"
+    },
+    {
+     "name": "PolitiFact: how Trump performed on 11 key promises",
+     "url": "https://www.politifact.com/article/2021/jan/19/how-donald-trump-performed-11-key-promises/"
+    }
+   ]
   }
  ],
  "links": [
@@ -543,6 +639,36 @@
    "to": "bmobamakeepplan",
    "type": "t",
    "why": "Successive Democratic coverage efforts: the 1994 plan failed in Congress; the 2010 law passed but its keep-your-plan assurance proved untrue."
+  },
+  {
+   "from": "bmtrumpmexicowall",
+   "to": "pborderwall",
+   "type": "s",
+   "why": "With no money from Mexico or full appropriations, Trump redirected military funds, which courts ruled unlawful."
+  },
+  {
+   "from": "bmtrumpmexicowall",
+   "to": "tcbannonwall",
+   "type": "t",
+   "why": "The unfulfilled wall promise spawned the private 'We Build the Wall' fundraising later prosecuted as fraud."
+  },
+  {
+   "from": "bmtrumpaca",
+   "to": "paca",
+   "type": "s",
+   "why": "Trump's failed repeal effort targeted the 2010 Affordable Care Act, which survived."
+  },
+  {
+   "from": "bmtrumpdebt",
+   "to": "ptcja",
+   "type": "s",
+   "why": "CBO estimated the 2017 tax law added well over $1 trillion to deficits, moving away from the debt-elimination pledge."
+  },
+  {
+   "from": "bmobamakeepplan",
+   "to": "bmtrumpaca",
+   "type": "t",
+   "why": "Both promises about the ACA — keeping plans and replacing the law — failed under successive presidents."
   }
  ]
 }
