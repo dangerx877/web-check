@@ -191,21 +191,21 @@ cwalker	1987	state	Democratic	IL	g1	Former Gov. Dan Walker (D) pleads guilty to 
 cryan	2006	state	Republican	IL	g1	Gov. George Ryan (R) convicted in 'licenses for bribes' probe
 cblago	2011	state	Democratic	IL	g1	Gov. Rod Blagojevich (D) impeached, convicted; commuted 2020, pardoned 2025
 cedwards	2000	state	Democratic	LA	g1	Ex-Gov. Edwin Edwards (D) convicted of casino-license extortion
-csilver	2018	state	Democratic	NY	g1	NY Assembly Speaker Sheldon Silver (D) convicted twice
+csilver	2018	legislature	Democratic	NY	g1	NY Assembly Speaker Sheldon Silver (D) convicted twice
 cskelos	2018	state	Republican	NY	g1	NY Senate Majority Leader Dean Skelos (R) convicted twice
 ccuomo	2021	state	Democratic	NY	g4	Gov. Andrew Cuomo (D) resigns after attorney general report
-chouseholder	2023	state	Republican	OH	g1	Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery
+chouseholder	2023	legislature	Republican	OH	g1	Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery
 cmcdonnellva	2014	state	Republican	VA	g3	Gov. Bob McDonnell (R) convicted on gifts; vacated by Supreme Court
-ccasada	2025	state	Republican	TN	g1	Tennessee Speaker Glen Casada (R) convicted; pardoned by Trump
-cmadigan	2025	state	Democratic	IL	g1	Illinois Speaker Michael Madigan (D) convicted in ComEd bribery
-chubbard	2016	state	Republican	AL	g1	Alabama Speaker Mike Hubbard (R) convicted under ethics law
+ccasada	2025	legislature	Republican	TN	g1	Tennessee Speaker Glen Casada (R) convicted; pardoned by Trump
+cmadigan	2025	legislature	Democratic	IL	g1	Illinois Speaker Michael Madigan (D) convicted in ComEd bribery
+chubbard	2016	legislature	Republican	AL	g1	Alabama Speaker Mike Hubbard (R) convicted under ethics law
 csiegelman	2006	state	Democratic	AL	g1	Ex-Gov. Don Siegelman (D) and HealthSouth CEO Scrushy convicted
 crowland	2004	state	Republican	CT	g1	Gov. John Rowland (R) resigns, convicted twice
 cbridgegate	2016	state	Republican	NJ	g3	Bridgegate: Christie (R) aides convicted, then reversed
-cboptrot	1993	state	Both	KY	g1	Operation Boptrot: Kentucky legislators convicted
+cboptrot	1993	legislature	Both	KY	g1	Operation Boptrot: Kentucky legislators convicted
 cbonusgate	2012	state	Both	PA	g1	Pennsylvania 'Bonusgate' and 'Computergate' convictions
 csymington	1997	state	Republican	AZ	g3	Gov. Fife Symington (R) convicted, reversed, pardoned
-csansom	2009	state	Republican	FL	g3	Florida Speaker Ray Sansom (R) charged; case dropped
+csansom	2009	legislature	Republican	FL	g3	Florida Speaker Ray Sansom (R) charged; case dropped
 cgillum	2023	state	Democratic	FL	g3	Andrew Gillum (D) acquitted; fraud counts dismissed
 cmenendez	2024	congress	Democratic		g1	Sen. Bob Menendez (D) convicted in gold-bar bribery case
 ccuellar	2024	congress	Democratic		g5	Rep. Henry Cuellar (D) indicted; pardoned by Trump before trial
@@ -316,7 +316,7 @@ hsedition	1798	executive	Federalist		g4	Sedition Act prosecutions of opposition 
 hlyon	1798	congress	Democratic-Republican		g1	Rep. Matthew Lyon convicted under the Sedition Act
 hinsurrection	1807	congress	Democratic-Republican		lw	Insurrection Act of 1807
 hburr	1807	executive	Democratic-Republican		g3	Former Vice President Aaron Burr tried for treason, acquitted
-hyazoo	1795	state	None	GA	g4	Yazoo land fraud: Georgia legislators bribed
+hyazoo	1795	legislature	None	GA	g4	Yazoo land fraud: Georgia legislators bribed
 hfletcher	1810	courts	Both		lw	Fletcher v. Peck voids Georgia's repeal of Yazoo sale
 himpound1803	1803	president	Democratic-Republican		lw	Jefferson defers gunboat money, cited as first impoundment
 hlouisiana	1803	president	Democratic-Republican		ac	Louisiana Purchase
@@ -378,7 +378,7 @@ gtillman	1907	congress	Both		lw	Tillman Act of 1907 bans corporate contributions
 gpublicity	1910	congress	Both		lw	Publicity Act of 1910 and 1911 amendments: first disclosure and spending limits
 g16th	1913	congress	Both		lw	16th Amendment authorizes federal income tax
 g17th	1913	congress	Both		lw	17th Amendment: direct election of senators after legislatures were bought
-glorimer	1912	state	Republican	IL	g2	Senate voids William Lorimer's seat over legislative bribery
+glorimer	1912	legislature	Republican	IL	g2	Senate voids William Lorimer's seat over legislative bribery
 gfedres	1913	congress	Both		lw	Federal Reserve Act of 1913
 g19th	1920	congress	Both		ac	19th Amendment: women's suffrage
 gsedition	1918	president	Democratic		dt	Espionage Act 1917 and Sedition Act 1918: mass prosecutions for wartime speech
@@ -548,21 +548,21 @@ swnagin	2014	state	Democratic	LA	g1	New Orleans Mayor Ray Nagin (D) convicted of
 swmswelfare	2022	state	Republican	MS	g1	Mississippi welfare (TANF) scandal: ex-human services director John Davis pleads guilty
 swblanton	1979	state	Democratic	TN	g1	Gov. Ray Blanton (D) cash-for-clemency scandal; successor sworn in early
 swpaxton	2023	state	Republican	TX	im	Texas Attorney General Ken Paxton (R) impeached, acquitted by Senate
-swsharpstown	1972	state	Democratic	TX	g1	Sharpstown stock-fraud scandal: Speaker Gus Mutscher (D) convicted
+swsharpstown	1972	legislature	Democratic	TX	g1	Sharpstown stock-fraud scandal: Speaker Gus Mutscher (D) convicted
 swtxreform73	1973	state	Democratic	TX	ac	Texas 1973 ethics package: open records, open meetings, lobby and campaign disclosure
 swokscam	1981	state	Both	OK	g1	Oklahoma county commissioner kickback scandal (OKSCAM): about 230 convicted
-swlosttrust	1990	state	Both	SC	g1	Operation Lost Trust: 27 South Carolina legislators and lobbyists convicted
+swlosttrust	1990	legislature	Both	SC	g1	Operation Lost Trust: 27 South Carolina legislators and lobbyists convicted
 swscethics91	1991	state	Both	SC	ac	South Carolina Ethics, Government Accountability and Campaign Reform Act of 1991
 swarchmoore	1990	state	Republican	WV	g1	Ex-Gov. Arch Moore (R) pleads guilty to extortion and obstruction
 swbentley	2017	state	Republican	AL	g1	Gov. Robert Bentley (R) resigns, pleads guilty to campaign-finance misdemeanors
-swjonwoods	2018	state	Republican	AR	g1	Arkansas Sen. Jon Woods (R) gets 18 years for kickbacks on state grant money
-swyee	2016	state	Democratic	CA	g1	California Sen. Leland Yee (D) imprisoned for racketeering and arms-trafficking scheme
+swjonwoods	2018	legislature	Republican	AR	g1	Arkansas Sen. Jon Woods (R) gets 18 years for kickbacks on state grant money
+swyee	2016	legislature	Democratic	CA	g1	California Sen. Leland Yee (D) imprisoned for racketeering and arms-trafficking scheme
 swhuizar	2024	state	Democratic	CA	g1	Los Angeles Councilman José Huizar (D) gets 13 years for developer shakedowns
 swlatapes	2022	state	Democratic	CA	g4	Leaked LA council audio on redistricting; Council President Nury Martinez (D) resigns
 swmecham	1988	state	Republican	AZ	im	Arizona Gov. Evan Mecham (R) impeached and removed
-swazscam	1991	state	Both	AZ	g1	AzScam sting: seven Arizona legislators convicted for cash on camera
+swazscam	1991	legislature	Both	AZ	g1	AzScam sting: seven Arizona legislators convicted for cash on camera
 swaragon	2008	state	Democratic	NM	g1	Ex-New Mexico Senate leader Manny Aragon (D) imprisoned over courthouse kickbacks
-swveco	2007	state	Republican	AK	g1	VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes
+swveco	2007	legislature	Republican	AK	g1	VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes
 swkealoha	2019	state	None	HI	g1	Honolulu police chief Louis Kealoha and prosecutor Katherine Kealoha convicted
 swswallow	2017	state	Republican	UT	g3	Utah Attorney General John Swallow (R) charged, acquitted
 swlong	1929	state	Democratic	LA	im	Gov. Huey Long (D) impeached by Louisiana House; Senate trial ended by 'Round Robin'
@@ -608,10 +608,10 @@ xgreen	2025	congress	Democratic		g2	Rep. Al Green (D-TX) censured for interrupti
 xmciver	2025	congress	Democratic		g5	Rep. LaMonica McIver (D-NJ) indicted over clash at ICE detention center
 xtrump2025members	2025	congress	Both		g4	Trump clemency and dropped cases for former members of Congress (2025)
 sncianci	2002	state	Independent	RI	g1	Providence Mayor Buddy Cianci convicted in 'Plunder Dome' racketeering conspiracy
-snfox	2015	state	Democratic	RI	g1	Rhode Island House Speaker Gordon Fox (D) pleads guilty to bribery and fraud
-snflaherty	1996	state	Democratic	MA	g1	Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion
-snfinneran	2007	state	Democratic	MA	g1	Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony
-sndimasi	2011	state	Democratic	MA	g1	Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks
+snfox	2015	legislature	Democratic	RI	g1	Rhode Island House Speaker Gordon Fox (D) pleads guilty to bribery and fraud
+snflaherty	1996	legislature	Democratic	MA	g1	Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion
+snfinneran	2007	legislature	Democratic	MA	g1	Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony
+sndimasi	2011	legislature	Democratic	MA	g1	Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks
 snkidscash	2011	state	Democratic	PA	g1	Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks
 sncoingate	2006	state	Republican	OH	g1	Ohio 'Coingate': GOP fundraiser Tom Noe convicted of stealing from state rare-coin fund
 snkilpatrick	2013	state	Democratic	MI	g1	Detroit Mayor Kwame Kilpatrick (D) convicted of racketeering; 28 years, commuted by Trump
@@ -623,19 +623,19 @@ snhevesi	2010	state	Democratic	NY	g1	New York Comptroller Alan Hevesi (D) pleads
 snpvb	1986	state	Democratic	NY	g1	New York Parking Violations Bureau scandal: Bronx boss Stanley Friedman convicted
 sndiprete	1998	state	Republican	RI	g1	Former Rhode Island Gov. Edward DiPrete (R) pleads guilty to bribery and racketeering
 snpugh	2020	state	Democratic	MD	g1	Baltimore Mayor Catherine Pugh (D) sentenced to 3 years in 'Healthy Holly' book fraud
-sncaucus	2002	state	Both	WI	g1	Wisconsin legislative caucus scandal: leaders of both parties charged; five lawmakers convicted
+sncaucus	2002	legislature	Both	WI	g1	Wisconsin legislative caucus scandal: leaders of both parties charged; five lawmakers convicted
 sngab	2007	state	Both	WI	lw	Wisconsin creates nonpartisan Government Accountability Board after caucus scandal
 snfof	2025	state	None	MN	g1	Minnesota 'Feeding Our Future' $250M child-nutrition fraud: leader Aimee Bock convicted
 snmandel	1977	state	Democratic	MD	g3	Maryland Gov. Marvin Mandel (D) convicted of mail fraud; vacated after McNally
 sndimora	2012	state	Democratic	OH	g1	Cuyahoga County Commissioner Jimmy Dimora (D) gets 28 years in county corruption probe
 sncurley	1947	state	Democratic	MA	g1	Boston Mayor James Michael Curley (D) jailed for mail fraud while in office; Truman commutes and pardons
-snfumo	2009	state	Democratic	PA	g1	Pennsylvania state Sen. Vince Fumo (D) convicted on all 137 counts
+snfumo	2009	legislature	Democratic	PA	g1	Pennsylvania state Sen. Vince Fumo (D) convicted on all 137 counts
 sntaft	2005	state	Republican	OH	g1	Ohio Gov. Bob Taft (R) becomes first Ohio governor convicted of a crime (ethics misdemeanors)
-snhhexpel	2021	state	Republican	OH	g2	Ohio House expels ex-Speaker Larry Householder (R) over HB6 bribery charges
+snhhexpel	2021	legislature	Republican	OH	g2	Ohio House expels ex-Speaker Larry Householder (R) over HB6 bribery charges
 snoriemelvin	2013	state	Republican	PA	g1	Pennsylvania Supreme Court Justice Joan Orie Melvin (R) convicted of using state staff for campaigns
 snlarsen	1994	state	None	PA	im	Pennsylvania Supreme Court Justice Rolf Larsen impeached and removed
 snkane	2016	state	Democratic	PA	g1	Pennsylvania Attorney General Kathleen Kane (D) convicted of perjury over grand jury leak
-snmaethics	2009	state	Both	MA	lw	Massachusetts 2009 ethics and lobbying reform after Speaker DiMasi's indictment
+snmaethics	2009	legislature	Both	MA	lw	Massachusetts 2009 ethics and lobbying reform after Speaker DiMasi's indictment
 snctcfra	2005	state	Both	CT	lw	Connecticut 2005 reform: public financing and state-contractor donation ban after Rowland
 kpardonclause	1787	courts	Both		lw	Pardon Clause gives the President power to pardon federal offenses except impeachment
 kapprops	1787	courts	Both		lw	Appropriations Clause: no money from the Treasury without a law
@@ -1044,7 +1044,7 @@ cfubs	2009	business	None		g4	UBS admits aiding U.S. tax evasion, pays $780 milli
 cfbofa	2014	business	None		g4	Bank of America pays record $16.65 billion over mortgage securities
 cfmozilo	2011	business	None		nf	Countrywide CEO Angelo Mozilo: criminal probe closed without charges after $67.5 million SEC deal
 s3easley	2010	state	Democratic	NC	g1	Ex-Gov. Mike Easley (D) enters Alford plea to campaign-finance felony; federal probe dropped
-s3jimblack	2007	state	Democratic	NC	g1	N.C. House Speaker Jim Black (D) pleads guilty to federal gratuity charge over chiropractors' cash
+s3jimblack	2007	legislature	Democratic	NC	g1	N.C. House Speaker Jim Black (D) pleads guilty to federal gratuity charge over chiropractors' cash
 s3lindberg	2019	state	Republican	NC	g1	Donor Greg Lindberg convicted of trying to bribe N.C. Insurance Commissioner Mike Causey (R)
 s3hayes	2019	state	Republican	NC	g1	N.C. GOP chair Robin Hayes pleads guilty to lying to FBI in Lindberg case; Trump pardons him
 s3cannon	2014	state	Democratic	NC	g1	Charlotte Mayor Patrick Cannon (D) takes FBI sting bribes, pleads guilty
@@ -1054,7 +1054,7 @@ s3campbell	2006	state	Democratic	GA	g1	Ex-Atlanta Mayor Bill Campbell (D) acquit
 s3bickers	2022	state	Democratic	GA	g1	Atlanta City Hall pay-to-play: Mayor Kasim Reed (D) aide Mitzi Bickers convicted of bribery
 s3oxendine	2024	state	Republican	GA	g1	Ex-Georgia Insurance Commissioner John Oxendine (R) pleads guilty to federal health-care fraud
 s3hamilton	2011	state	Republican	VA	g1	Virginia Del. Phil Hamilton (R) convicted of federal bribery for ODU job tied to $500,000 earmark
-s3kelsey	2025	state	Republican	TN	g1	Tennessee Sen. Brian Kelsey (R) pleads guilty in campaign-finance scheme; Trump pardons him two weeks into sentence
+s3kelsey	2025	legislature	Republican	TN	g1	Tennessee Sen. Brian Kelsey (R) pleads guilty in campaign-finance scheme; Trump pardons him two weeks into sentence
 s3robinsmith	2025	state	Republican	TN	g1	Tennessee Rep. Robin Smith (R) pleads guilty in Casada mailer kickback scheme; spared prison after Trump pardons others
 s3bevinpardons	2019	state	Republican	KY	g5	Gov. Matt Bevin (R) issues hundreds of last-month pardons, including donor-linked killer; FBI probe
 s3baker	2021	state	None	KY	g1	Bevin-pardoned Patrick Baker convicted in federal court of the same killing
@@ -1099,7 +1099,7 @@ s4antilottery	1890	state	Both	LA	lw	Federal Anti-Lottery Act of 1890 bars Louisi
 s4ferguson	1917	state	Democratic	TX	im	Gov. James 'Pa' Ferguson (D) impeached and removed; barred from Texas office
 s4walton	1923	state	Democratic	OK	im	Gov. Jack Walton (D) impeached and removed after statewide martial law against the Klan and grand jury
 s4hall	1975	state	Democratic	OK	g1	Ex-Gov. David Hall (D) convicted under federal Hobbs Act and Travel Act days after leaving office
-s4brilab	1980	state	Democratic	TX	g3	FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted
+s4brilab	1980	legislature	Democratic	TX	g3	FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted
 s4tucker	1996	state	Democratic	AR	g1	Gov. Jim Guy Tucker (D) convicted in Whitewater fraud trial; resigns
 s4langford	2009	state	Democratic	AL	g1	Birmingham Mayor Larry Langford (D) convicted of taking bribes on Jefferson County sewer bond deals
 s4donhill	2009	state	Democratic	TX	g1	Dallas Mayor Pro Tem Don Hill (D) convicted of extorting affordable-housing developers; 18 years
@@ -1107,7 +1107,7 @@ s4broussard	2012	state	Democratic	LA	g1	Jefferson Parish President Aaron Broussa
 s4walker	2014	state	None	MS	g1	Mississippi Marine Resources director Bill Walker gets 5 years for misusing federal coastal grants
 s4noah	2014	state	None	LA	g1	New Orleans housing agency (NOAH) director Stacey Jackson gets 5 years for kickbacks from federal home-repair money
 s4robinson	2017	state	Democratic	AL	g1	Alabama Rep. Oliver Robinson (D) took bribes to fight EPA Superfund cleanup; coal executive and Balch lawyer convicted
-s4hutchinson	2019	state	Republican	AR	g1	Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare
+s4hutchinson	2019	legislature	Republican	AR	g1	Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare
 s4lumumba	2026	state	Democratic	MS	g1	Jackson Mayor Chokwe Antar Lumumba (D) and Hinds DA Jody Owens plead guilty in FBI bribery sting
 cifcadiesel	2022	business	None		g1	Fiat Chrysler's U.S. unit pleads guilty in diesel emissions fraud, pays about $300 million
 cicummins	2024	business	None		g4	Cummins agrees to record $1.675 billion Clean Air Act penalty over Ram truck defeat devices
@@ -1152,8 +1152,8 @@ s5morley	1935	state	Republican	CO	g1	Klan-backed Colorado Gov. Clarence Morley (
 s5gsting	2006	state	Both	NV	g1	Operation G-Sting: Clark County commissioners convicted of taking strip-club bribes
 s5nvgaming	1955	state	Both	NV	ac	Nevada creates Gaming Control Board (1955) and Gaming Commission (1959) under threat of federal action
 s5blackbook	1960	state	Both	NV	ac	Nevada 'Black Book' bars named mobsters from casinos
-s5shrimpscam	1988	state	Both	CA	g1	'Shrimpscam' FBI sting convicts California legislators of both parties
-s5nolan	1994	state	Republican	CA	g1	Assembly Republican leader Pat Nolan (R) pleads guilty in Shrimpscam; Trump pardons him in 2019
+s5shrimpscam	1988	legislature	Both	CA	g1	'Shrimpscam' FBI sting convicts California legislators of both parties
+s5nolan	1994	legislature	Republican	CA	g1	Assembly Republican leader Pat Nolan (R) pleads guilty in Shrimpscam; Trump pardons him in 2019
 s5kelley	2017	state	Democratic	WA	g1	Washington State Auditor Troy Kelley (D) convicted in federal court
 s5puter	1904	state	None	OR	g1	Oregon land-fraud ringleader Stephen Puter convicted; Roosevelt pardons him after he testifies
 s5mays	1905	state	Republican	OR	g1	Oregon land-fraud trials: State Sen. Franklin Mays and U.S. Attorney John Hall convicted; Taft pardons them
@@ -1196,7 +1196,7 @@ gcfisher	2021	business	None		nf	Fisher Sand & Gravel border-wall award: Pentagon
 s2mccray	1924	state	Republican	IN	g1	Indiana Gov. Warren McCray (R) convicted of federal mail fraud, resigns; Hoover pardons him
 s2langer	1934	state	Republican	ND	g3	North Dakota Gov. William Langer convicted over kickbacks from federally paid relief workers; removed, later acquitted
 s2butler	1871	state	Republican	NE	im	Nebraska Gov. David Butler (R) impeached and removed over school-land funds from the federal government
-s2sorenson	2014	state	Republican	IA	g1	Iowa state Sen. Kent Sorenson (R) pleads guilty over secret Ron Paul campaign payments; aide Jesse Benton later pardoned by Trump
+s2sorenson	2014	legislature	Republican	IA	g1	Iowa state Sen. Kent Sorenson (R) pleads guilty over secret Ron Paul campaign payments; aide Jesse Benton later pardoned by Trump
 s2portage	2019	state	Republican	IN	g1	Portage, Indiana Mayor James Snyder (R) convicted of taking $13,000 from truck dealer; Supreme Court voids the §666 count
 s2sittenfeld	2022	state	Democratic	OH	g1	Cincinnati councilman P.G. Sittenfeld (D) convicted of bribery over PAC donations; Trump pardons him
 s2stenger	2019	state	Democratic	MO	g1	St. Louis County Executive Steve Stenger (D) pleads guilty to federal pay-to-play bribery
@@ -1205,14 +1205,14 @@ s2gearup	2015	state	Republican	SD	g4	South Dakota GEAR UP scandal: federal colle
 s2duvall	1927	state	Republican	IN	g1	Indianapolis Mayor John Duvall (R) convicted under Indiana corrupt practices law in Klan-era scandal
 s2edjackson	1928	state	Republican	IN	g3	Indiana Gov. Ed Jackson (R) tried for offering a Klan-backed bribe to Gov. McCray; freed by statute of limitations
 s2greitens	2018	state	Republican	MO	g3	Missouri Gov. Eric Greitens (R) resigns in deal as felony charges are dropped
-s2rjohnson	2023	state	Republican	MI	g1	Former Michigan House Speaker Rick Johnson (R) gets 55 months for bribes as state marijuana licensing chair
+s2rjohnson	2023	legislature	Republican	MI	g1	Former Michigan House Speaker Rick Johnson (R) gets 55 months for bribes as state marijuana licensing chair
 s2burke	2023	state	Democratic	IL	g1	Chicago Ald. Ed Burke (D), longest-serving alderman, convicted of federal racketeering and bribery
 s2hodge	1956	state	Republican	IL	g1	Illinois Auditor Orville Hodge (R) pleads guilty to embezzling state funds; office later abolished
 s2lensmall	1922	state	Republican	IL	g3	Illinois Gov. Len Small (R) acquitted of embezzling state interest; civil court orders repayment
 s2pdouglas	1984	state	Republican	NE	im	Nebraska Attorney General Paul Douglas (R) impeached over Commonwealth Savings dealings; acquitted, perjury conviction reversed
 s2kssenate	1873	state	Republican	KS	g2	Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses
-s2waltz	2020	state	Republican	IN	g1	Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty
-s2eberhart	2023	state	Republican	IN	g1	Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job
+s2waltz	2020	legislature	Republican	IN	g1	Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty
+s2eberhart	2023	legislature	Republican	IN	g1	Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job
 tnthielvance	2022	business	None		nf	Peter Thiel gives $15 million to J.D. Vance's 2022 Senate super PAC; FEC dismisses complaint
 tnthielmasters	2022	business	None		dt	Thiel also bankrolls Blake Masters' losing 2022 Arizona Senate bid
 tnpalantirice	2025	business	None		dt	ICE pays Palantir about $30 million to build 'ImmigrationOS' deportation platform
@@ -1665,3 +1665,126 @@ agbates2011	2011	courts	Both		g2	FISA court finds NSA misrepresented the scope o
 agfbi702	2022	courts	Both		g2	FISA court finds FBI ran over 278,000 improper Section 702 searches, including on Jan. 6 suspects, protesters and donors
 aghemisphere	2013	executive	Democratic		g4	Hemisphere: White House-funded program gives drug agents on-demand access to trillions of AT&T call records
 agdeabulk	1992	executive	Republican		g4	Inspector general: DEA secretly collected bulk records of Americans' international calls for two decades without legal review
+agfbihair	2015	executive	Democratic		g4	FBI and Justice Department admit examiners overstated hair-match evidence in 257 of 268 trials, including 32 death-penalty cases
+agfbilab	1997	executive	Democratic		g2	Justice inspector general's FBI Laboratory report finds altered reports and flawed work but rejects perjury claims
+agatfwaco	1993	executive	Democratic		g2	Treasury review finds ATF commanders launched the Waco raid knowing surprise was lost, then misled investigators
+agsod	2013	executive	Democratic		g4	DEA's Special Operations Division told agents to hide intelligence tips through 'parallel construction'
+agmitchell	2017	business	None		g4	Psychologists who designed the CIA interrogation program settle torture suit by former detainees
+agcincinnati	1960	executive	Republican		g4	Cincinnati total-body radiation experiments on cancer patients, funded by the Pentagon; families win $5.4 million
+bqjacksonremoval	1829	president	Democratic		bp	Jackson says Indian emigration 'should be voluntary,' then oversees forced removal
+bqpolkoregon	1846	president	Democratic		bp	Polk claims 'the whole of Oregon,' then settles at the 49th parallel
+bqbuchanankansas	1857	president	Democratic		bp	Buchanan backs the Lecompton constitution after promising Kansans a full vote
+bqgrantcivil	1874	president	Republican		bp	Grant's civil service reform lapses after Congress cuts funding
+bqtrthirdterm	1912	president	Republican		bp	Theodore Roosevelt pledges no third run, then seeks the 1912 nomination
+bqwilsonwar	1917	president	Democratic		bp	Wilson re-elected on 'He kept us out of war,' asks Congress for war five months later
+bqwilsonseg	1913	president	Democratic		bp	Wilson promises Black voters 'absolute fair dealing,' then his administration segregates federal offices
+bqfdrbudget	1932	president	Democratic		bp	FDR pledges to cut federal spending 25% and balance the budget, then runs large deficits
+bqfdrgold	1933	president	Democratic		bp	1932 Democratic platform pledges 'sound currency at all hazards'; FDR leaves the gold standard in 1933
+bqfdrboys	1940	president	Democratic		bp	FDR tells mothers and fathers 'your boys are not going to be sent into any foreign wars'
+bqlincolnslavery	1863	president	Republican		bp	Lincoln disclaims any purpose to interfere with slavery in the states, then issues the Emancipation Proclamation
+bqhayesfreedmen	1877	president	Republican		bp	Hayes pledges to protect freedmen's rights, then withdraws the last federal troops from Southern statehouses
+bqjfkhousing	1962	president	Democratic		bp	Kennedy promises to end housing discrimination 'by a stroke of the presidential pen,' then waits nearly two years
+bqlbjasianboys	1964	president	Democratic		bp	Johnson: 'not about to send American boys nine or ten thousand miles away' to fight in Asia
+bqnixonplan	1969	president	Republican		bp	Nixon's implied plan to end the Vietnam War gives way to four more years of war
+bqnixonwhitewash	1973	president	Republican		bp	Nixon promises 'no whitewash at the White House'; tapes later show he joined the cover-up
+bqcarterbudget	1980	president	Democratic		bp	Carter pledges a balanced budget by fiscal 1981; the 1981 deficit is projected at $55 billion
+bqcarterkorea	1979	president	Democratic		bp	Carter pledges to withdraw U.S. ground troops from South Korea, then suspends the pullout
+bcnethercutt	2000	congress	Republican		bp	Rep. George Nethercutt (R-WA) breaks his three-term limit pledge
+bcmeehan	2000	congress	Democratic		bp	Rep. Marty Meehan (D-MA) breaks his four-term limit pledge
+bcmullin	2018	congress	Republican		bp	Rep. Markwayne Mullin (R-OK) breaks his three-term pledge
+bcronjohnson	2022	congress	Republican		bp	Sen. Ron Johnson (R-WI) breaks his two-term pledge
+bcgraham	2020	congress	Republican		bp	Sen. Lindsey Graham (R-SC) reverses his 'use my words against me' election-year court pledge
+bcmcinnis	2000	congress	Republican		bp	Rep. Scott McInnis (R-CO) breaks his eight-year limit pledge
+bcmcconnellgarland	2020	congress	Republican		bp	Senate GOP's 2016 'next president should decide' Garland standard set aside for Barrett in 2020
+bcreidnuclear	2013	congress	Democratic		bp	Majority Leader Harry Reid (D-NV) invokes the 'nuclear option' after promising not to
+bcpelosiethics	2010	congress	Democratic		bp	Speaker Nancy Pelosi's 'most honest, most open and most ethical Congress' pledge
+bcpaygo	2008	congress	Democratic		bp	House Democrats waive their own pay-as-you-go pledge
+bcacarepeal	2017	congress	Republican		bp	Republican Congress fails to 'repeal and replace' the Affordable Care Act
+bcpledge2010	2011	congress	Republican		bp	House GOP 'Pledge to America' promise of $100 billion in first-year cuts not met
+bcgrh1985	1987	congress	Both		bp	Gramm-Rudman-Hollings balanced-budget-by-1991 schedule abandoned in 1987
+bcgrh1990	1990	congress	Both		bp	Congress scraps revised Gramm-Rudman deficit targets in 1990
+bcsupercommittee	2011	congress	Both		bp	Deficit 'supercommittee' misses its legal deadline, triggering automatic cuts
+bcbcacaps	2019	congress	Both		bp	Congress repeatedly raises the 2011 Budget Control Act spending caps it promised to keep
+bcstock2013	2013	congress	Both		bp	Congress rolls back the STOCK Act's searchable online disclosure database
+bcstockban2022	2022	congress	Democratic		bp	House Democratic leaders drop promised vote on a congressional stock-trading ban
+bmreaganbudget	1983	president	Republican		bp	Reagan's balanced-budget pledge: deficits instead reach record levels
+bmreaganeddoe	1982	president	Republican		bp	Reagan pledge to abolish the Education and Energy departments not carried out
+bmreaganhostages	1987	president	Republican		bp	Reagan: 'did not trade weapons… for hostages, nor will we'; later admits arms-for-hostages
+bmreaganprayer	1984	president	Republican		bp	Reagan's school-prayer constitutional amendment fails in the Senate
+bmbushlips	1990	president	Republican		bp	George H.W. Bush: 'Read my lips: no new taxes,' then 1990 tax increases
+bmbushwetlands	1991	president	Republican		bp	George H.W. Bush 'no net loss of wetlands' pledge undercut by 1991 manual rewrite
+bmbushclimate	1992	president	Republican		bp	George H.W. Bush's 'White House effect' climate pledge; U.S. blocks binding targets at Rio
+bmclintontaxcut	1993	president	Democratic		bp	Clinton drops his 1992 middle-class tax cut pledge
+bmclintondadt	1993	president	Democratic		bp	Clinton's promise to lift the ban on gay service members ends in 'Don't Ask, Don't Tell'
+bmclintonhealth	1994	president	Democratic		bp	Clinton's universal health coverage plan dies in Congress
+bmclintonchina	1994	president	Democratic		bp	Clinton reverses pledge to tie China trade status to human rights
+bmwbushhumble	2003	president	Republican		bp	George W. Bush's 'humble' foreign policy and no nation-building pledge; Afghanistan and Iraq follow
+bmwbushco2	2001	president	Republican		bp	George W. Bush reverses campaign pledge to cap power-plant carbon dioxide
+bmwbushsocsec	2005	president	Republican		bp	George W. Bush's Social Security personal-accounts plan stalls in a Republican Congress
+bmobamagitmo	2009	president	Democratic		bp	Obama's promise to close Guantánamo within a year: Promise Broken, with congressional blocks
+bmobamakeepplan	2013	president	Democratic		bp	Obama's 'If you like your health care plan, you can keep it' named PolitiFact's 2013 Lie of the Year
+bmobamaimmig	2009	president	Democratic		bp	Obama's first-year comprehensive immigration reform pledge: Promise Broken
+bmtrumpmexicowall	2019	president	Republican		bp	Trump's promise that Mexico would pay for the border wall: Promise Broken
+bmtrumpdebt	2020	president	Republican		bp	Trump's pledge to eliminate the national debt in eight years; debt rises by about $7.8 trillion in his first term
+bmtrumpaca	2017	president	Republican		bp	Trump's promise to repeal and replace Obamacare with 'something terrific': Promise Broken
+bmtrumpinfra	2020	president	Republican		bp	Trump's major infrastructure investment pledge never sent to Congress as a bill
+bmbidenminwage	2021	president	Democratic		bp	Biden's $15 federal minimum wage promise: Promise Broken after Senate blocks it
+bmbidendrilling	2023	president	Democratic		bp	Biden's pledge of no new drilling on federal lands; Willow approved and lease sales resume
+bmbidenstudentdebt	2023	president	Democratic		bp	Biden's broad student-debt cancellation struck down by the Supreme Court
+bmtrump2grocery	2026	president	Republican		bp	Trump's promise to bring grocery prices down 'starting on day one'; prices keep rising
+bmtrump2ukraine	2025	president	Republican		bp	Trump's promise to end the Russia-Ukraine war 'in 24 hours'; war continues nearly two years later
+bmtrump2epstein	2025	president	Republican		bp	Trump's pledge to release the Epstein files reversed in 2025; release came only under a law Congress forced
+bmtrump2medicaid	2025	president	Republican		bp	Trump said Medicaid would not be 'touched'; his 2025 budget law cuts projected Medicaid spending by over $900 billion
+bswalkerjobs	2014	state	Republican	WI	bp	Gov. Scott Walker (R-WI) misses his 250,000 private-sector jobs pledge
+bsbrownback	2017	state	Republican	KS	bp	Gov. Sam Brownback (R-KS) promises tax cuts will be a 'shot of adrenaline'; growth lags and Legislature reverses them
+bschristiepension	2014	state	Republican	NJ	bp	Gov. Chris Christie (R-NJ) breaks his pledge to ramp up state pension payments
+bscuomomoreland	2014	state	Democratic	NY	bp	Gov. Andrew Cuomo (D-NY) shuts down his own Moreland anti-corruption commission despite 'most transparent' pledge
+bshsr	2026	state	Both	CA	bp	California high-speed rail: $33 billion, 2020 promise to voters becomes $231 billion, 2030s estimate
+bslightfootmap	2022	state	Democratic	IL	bp	Chicago Mayor Lori Lightfoot (D) breaks pledge for an independent ward-map commission
+bsadamsbike	2025	state	Democratic	NY	bp	NYC Mayor Eric Adams (D) falls far short of pledged 150 miles of bus lanes and 300 miles of bike lanes
+bsvisionzero	2021	state	Democratic	NY	bp	NYC Mayor Bill de Blasio (D) misses Vision Zero goal of eliminating traffic deaths by 2024
+bswhitmerroads	2019	state	Democratic	MI	bp	Gov. Gretchen Whitmer (D-MI) proposes 45-cent gas tax after calling a 20-cent hike 'ridiculous'; 'fix the damn roads' plan fails
+bshochulcp	2024	state	Democratic	NY	bp	Gov. Kathy Hochul (D-NY) indefinitely pauses congestion pricing weeks before launch
+bsrauner40	2017	state	Republican	IL	bp	Gov. Bruce Rauner (R-IL) signs abortion-funding bill HB 40 after his office said he would veto it
+bssandoval	2015	state	Republican	NV	bp	Gov. Brian Sandoval (R-NV) signs the largest tax package in Nevada history after no-new-taxes campaigns
+bsdesantiscit	2022	state	Republican	FL	bp	Gov. Ron DeSantis (R-FL): pledge to reduce the corporate income tax rated Promise Broken
+bsdesantistv	2022	state	Republican	FL	bp	Gov. Ron DeSantis (R-FL): pledge to cut Florida's TV and cell-phone tax rated Promise Broken
+bsnewsomhomes	2025	state	Democratic	CA	bp	Gov. Gavin Newsom (D-CA) falls far short of pledge to build 3.5 million homes by 2025
+bsflorio	1990	state	Democratic	NJ	bp	Gov. Jim Florio (D-NJ) signs $2.8 billion tax increase after saying there was 'no need for new taxes'
+bsweicker	1991	state	Independent	CT	bp	Gov. Lowell Weicker (I-CT) enacts a state income tax after campaigning against one
+bsbranstadmed	2018	state	Republican	IA	bp	Iowa Medicaid privatization (Govs. Branstad and Reynolds, R) misses promised $232 million first-year savings
+bsbevin	2015	state	Republican	KY	bp	Gov. Matt Bevin (R-KY) drops pledge to 'immediately' reverse Kentucky's Medicaid expansion
+bsabbottgrid	2021	state	Republican	TX	bp	Gov. Greg Abbott (R-TX) says 'everything that needed to be done was done' to fix the grid, then says no one can guarantee it
+bsblagoethics	2008	state	Democratic	IL	bp	Gov. Rod Blagojevich (D-IL) campaigns on 'ending business as usual,' then is arrested for corruption
+bsadamsparks	2023	state	Democratic	NY	bp	NYC Mayor Eric Adams (D) does not deliver campaign pledges on parks funding and property-tax reform
+bjkavanaugh	2022	courts	Republican		bp	Justice Kavanaugh: private assurances on Roe precedent cited by Sen. Collins, then joins Dobbs majority
+bjgorsuch	2022	courts	Republican		bp	Justice Gorsuch: confirmation statements on Roe as precedent cited by Sens. Collins and Manchin, then joins Dobbs majority
+bjalitovanguard	2002	courts	Republican		bp	Judge Samuel Alito sits on a Vanguard case despite his 1990 pledge to recuse
+bjwhitmanair	2003	executive	Republican		bp	EPA's Whitman says Ground Zero air 'safe to breathe'; inspector general finds no basis for the assurance
+bjvawait	2017	executive	Republican		bp	VA promises accurate wait times after the 2014 scandal; inspector general finds them still understated
+bjhcgov	2013	executive	Democratic		bp	HHS assures Congress HealthCare.gov will be ready Oct. 1, 2013; inspector general documents a failed launch
+bjfaaboeing	2024	executive	Democratic		bp	FAA pledges stronger Boeing oversight after 737 MAX crashes; inspector general finds production oversight 'not effective'
+bjartemis	2021	executive	Both		bp	NASA commits to a 2024 crewed Moon landing; inspector general finds it infeasible and landing slips to 2028
+bjepsteinbondi	2025	executive	Republican		bp	DOJ: Bondi says Epstein list is 'sitting on my desk' and promises release; July 2025 memo says no client list and no further release
+bjirsbacklog	2022	executive	Democratic		bp	IRS commissioner says tax-return backlog will 'absolutely' clear by end of 2022; millions of returns still pending
+bjuspsontime	2024	executive	None		bp	USPS 'Delivering for America' plan promises 95% on-time delivery; Postal Service lowers targets instead
+bkedlee	2011	state	Democratic	CA	bp	San Francisco: interim Mayor Ed Lee runs for a full term after pledging not to
+bkbloombergterm	2008	state	Independent	NY	bp	New York City: Mayor Michael Bloomberg and City Council override voter-approved term limits for a third term
+bkemanuel1000	2015	state	Democratic	IL	bp	Chicago: Mayor Rahm Emanuel's 2011 pledge to add 1,000 police officers goes unmet in his first term
+bknewsom10yr	2014	state	Democratic	CA	bp	San Francisco: Mayor Gavin Newsom's 10-year plan to end chronic homelessness by 2014 falls short
+bkgarcettivets	2015	state	Democratic	CA	bp	Los Angeles: Mayor Eric Garcetti misses his pledge to end veteran homelessness by the end of 2015
+bkhhh	2022	state	Democratic	CA	bp	Los Angeles: Prop HHH homeless-housing bond delivers far fewer and costlier units than promised
+bkkenneyfrisk	2016	state	Democratic	PA	bp	Philadelphia: Mayor Jim Kenney's pledge that stop-and-frisk 'will end' is recast as reform
+bkwheelershelter	2018	state	Democratic	OR	bp	Portland: Mayor Ted Wheeler's pledge of a shelter bed for everyone on the streets by the end of 2018 is not kept
+bkmplsdismantle	2021	state	Democratic	MN	bp	Minneapolis: City Council majority's June 2020 pledge to dismantle the police department is not carried out
+bkhoudrainage	2024	state	Democratic	TX	bp	Houston: City Hall underfunds voter-approved 'ReBuild Houston' drainage fund; appeals court rules charter violated
+bkriordanlapd	2001	state	Republican	CA	bp	Los Angeles: Mayor Richard Riordan's pledge to expand the LAPD to 10,000 officers is not reached in his two terms
+bkwalshbridge	2021	state	Democratic	MA	bp	Boston: Mayor Marty Walsh's pledge to rebuild the Long Island Bridge and reopen a recovery campus is unfinished when he leaves office
+bksdpropb	2021	state	Republican	CA	bp	San Diego: Proposition B pension overhaul championed by Republican city leaders is voided by the courts
+bksjmeasureb	2016	state	Democratic	CA	bp	San Jose: Mayor Chuck Reed's Measure B pension cuts are largely struck down and repealed
+bkmiamiptp	2018	state	Democratic	FL	bp	Miami-Dade: Mayor Alex Penelas's 2002 transit sales tax delivers a fraction of the promised Metrorail expansion
+bkaustinpd	2021	state	Democratic	TX	bp	Austin: City Council's 2020 police budget cut and reinvestment pledge is reversed after a state law penalizes it
+bkreedopen	2018	state	Democratic	GA	bp	Atlanta: Mayor Kasim Reed's pledge of an open, transparent City Hall is contradicted by records showing aides stalled open-records requests
+bkbuckhorn	2014	state	Democratic	FL	bp	Tampa: Mayor Bob Buckhorn's pledge of home-buying help for police officers who live in the city rated Promise Broken
+bkkrisemanpier	2015	state	Democratic	FL	bp	St. Petersburg: Mayor Rick Kriseman's promise to replace the shuttered pier by the end of 2015 rated Promise Broken
+bkbowserhomeward	2021	state	Democratic	DC	bp	Washington, D.C.: Mayor Muriel Bowser's Homeward DC goal to make homelessness 'rare, brief and nonrecurring' by 2020 is missed

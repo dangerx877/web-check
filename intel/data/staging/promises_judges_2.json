@@ -1,0 +1,182 @@
+{
+ "items": [
+  {
+   "id": "bvwynn",
+   "area": "biden",
+   "title": "Fourth Circuit Judge James Wynn (Obama appointee) rescinds announced senior status after 2024 election",
+   "date": "January–December 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In January 2024 Judge James Wynn of the Fourth Circuit, appointed by President Obama, announced he would take senior status once a successor was confirmed. President Biden nominated North Carolina Solicitor General Ryan Park, whose nomination was withdrawn on December 12, 2024 after it stalled in the Senate. The next day Wynn sent a letter rescinding his senior-status plan, leaving no vacancy for President-elect Trump to fill. Reporting described it as the first time since the November 2024 election that a Democratic-appointed appellate judge had withdrawn such a plan.",
+   "response": "Sen. Thom Tillis (R-NC), who had opposed Park, called the reversal 'brazenly partisan' and a 'slap in the face' and asked for a Judiciary Committee hearing; a complaint argued that withdrawing over an election outcome would violate Canons 2 and 5 of the judges' code. Defenders noted Wynn's notice was expressly conditioned on a successor being confirmed, which never happened, so the stated condition was not met. No finding of misconduct was reported.",
+   "sources": [
+    {
+     "name": "Sen. Thom Tillis (statement)",
+     "url": "https://www.tillis.senate.gov/2024/12/tillis-statement-on-judge-wynn-s-partisan-and-unprecedented-decision-to-rescind-his-retirement"
+    },
+    {
+     "name": "NC Newsline",
+     "url": "https://ncnewsline.com/2024/12/16/fourth-circuit-judge-reverses-retirement/"
+    },
+    {
+     "name": "White House (withdrawal sent to the Senate)",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/12/12/press-release-withdrawal-sent-to-the-senate/"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  },
+  {
+   "id": "bvseniorrescind",
+   "area": "biden",
+   "title": "Judges Cogburn, Marbley and King (Democratic appointees) reverse announced senior-status plans after Trump's 2024 win",
+   "date": "2022–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Three more Democratic-appointed judges withdrew announced moves to senior status in November–December 2024. Judge Max Cogburn Jr. (W.D.N.C., Obama appointee) had announced in February 2022 that he would take senior status and reversed it in November 2024. Judge Algenon Marbley (S.D. Ohio, Clinton appointee) said in October 2023 he would take senior status once a successor was confirmed; the White House never nominated one, reportedly because Ohio's senators disagreed, and he rescinded. Fourth Circuit Judge Robert King (Clinton appointee) also rescinded after President Biden did not name his preferred successor.",
+   "response": "The Article III Project filed a letter with the Fourth Circuit alleging Cogburn's reversal violated Canons 2 and 5; Sen. Mitch McConnell warned that circuit judges who reversed course would face ethics complaints. Marbley's and King's notices were conditioned on a successor, and no successor was confirmed in either case. No disciplinary finding was reported in the sources reviewed.",
+   "sources": [
+    {
+     "name": "Washington Times (Cogburn)",
+     "url": "https://m.washingtontimes.com/news/2024/nov/13/federal-judge-revokes-retirement-decision-trump-el/"
+    },
+    {
+     "name": "Reason / Volokh Conspiracy",
+     "url": "https://reason.com/?p=8304475"
+    },
+    {
+     "name": "AOL (third judge backtracks)",
+     "url": "https://www.aol.com/third-federal-judge-backtracks-plans-175636443.html"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  },
+  {
+   "id": "bvsotopub",
+   "area": "trump1",
+   "title": "Justice Sotomayor took part in Penguin Random House cases despite her stated practice of recusing from her publisher's cases",
+   "date": "2013–2023",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Justice Sotomayor received about $3 million or more in book advances from Knopf Doubleday, part of Penguin Random House. AP reported in 2023 that she voted on the publisher's appeals in a 2013 copyright case (Greenspan v. Random House, from which Justice Breyer recused) and a 2019–2020 children's-book case; the Court declined to hear both, leaving rulings for the publisher in place. The Court then stated she would have recused, given her close and ongoing relationship with the publisher. Justice Gorsuch, a Republican appointee, also did not recuse in a Penguin Random House matter after receiving $655,000 from it.",
+   "response": "The Court said 'an inadvertent omission' kept Penguin's participation from being brought to her attention and that chambers' conflict-check procedures had been changed. Fix the Court urged adding publishers to justices' recusal lists.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/sotomayor-and-gorsuch-didnt-recuse-in-cert-denials-involving-their-publisher"
+    },
+    {
+     "name": "Supreme Court statement (DocumentCloud)",
+     "url": "https://s3.documentcloud.org/documents/23870397/supreme-court-statement.pdf"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2023/may/4/sonia-sotomayor-got-millions-publishing-company-wh/"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  },
+  {
+   "id": "bvjacksondisc",
+   "area": "biden",
+   "title": "Justice Ketanji Brown Jackson amends years of certified disclosures that omitted her husband's consulting income",
+   "date": "2011–2024",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Each annual federal financial disclosure report carries the filer's certification that it is accurate, true and complete. When nominated to the Supreme Court in 2022, Jackson amended her 2020 report, stating that some previously filed reports 'inadvertently omitted' self-employed consulting income her husband received from medical-malpractice case reviews; she also corrected an omitted $1,765 university teaching salary from 2014. Fix the Court reported in 2024 that she amended ten disclosure reports in all. A December 2023 ethics complaint was referred to the Judicial Conference's financial-disclosure committee; no outcome was found.",
+   "response": "Jackson called the omissions inadvertent and corrected them herself. Supporters note her 2021 and 2022 nomination questionnaires listed her husband's consulting clients, and argue the income fit the 'self-employment' reporting category; critics said she never listed which years were affected. Like other disclosure lapses on the register, this is a reporting failure, not a criminal finding.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/09/jacksons-financial-disclosure-reveals-additional-income-in-previous-years"
+    },
+    {
+     "name": "Fix the Court",
+     "url": "https://fixthecourt.com/2024/04/kbj-amendments/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/us/ketanji-brown-jackson-ethics-complaints-referred-to-judicial-conference-finance-committee"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  },
+  {
+   "id": "bvjudgeshop",
+   "area": "biden",
+   "title": "Judicial Conference's 2024 anti-judge-shopping policy recast as optional; Northern District of Texas declines to change",
+   "date": "March–April 2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On March 12, 2024 the Judicial Conference, chaired by Chief Justice Roberts, announced a strengthened random-assignment policy for civil suits seeking statewide or nationwide relief against state or federal laws, aimed at single-judge divisions such as Judge Matthew Kacsmaryk's Amarillo division. Days later judicial policymakers clarified the policy was discretionary for each district court. On March 27 the Northern District of Texas judges reached a 'consensus' not to change their case-assignment process. The reform was not blocked by Congress or a court; it was left to districts, which could decline.",
+   "response": "Chief Judge David Godbey wrote to Sen. Schumer that the district saw no need for change 'at this time.' Sen. McConnell had urged district courts to ignore the guidance as an intrusion on their authority; Schumer and Senate Democrats called the refusal 'unfortunate' and urged the Conference to press courts to adopt it.",
+   "sources": [
+    {
+     "name": "U.S. Courts",
+     "url": "https://www.uscourts.gov/node/37210/"
+    },
+    {
+     "name": "KERA News",
+     "url": "https://www.keranews.org/government/2024-04-02/north-texas-federal-court-wont-adopt-guidelines-to-curb-judge-shopping-dallas-judge-says"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/us-law-week/judiciary-drops-push-to-curb-judge-shopping-after-gop-backlash"
+    }
+   ],
+   "level": "courts",
+   "grade": "bp",
+   "collection": "promises"
+  }
+ ],
+ "links": [
+  {
+   "from": "bvwynn",
+   "to": "bvseniorrescind",
+   "type": "t",
+   "why": "Same period and same kind of reversal by Democratic-appointed judges after the 2024 election; shared timing only."
+  },
+  {
+   "from": "bvsotopub",
+   "to": "scsotobooks",
+   "type": "t",
+   "why": "Same justice and same publisher relationship reported by AP in 2023; shared actors only."
+  },
+  {
+   "from": "bvsotopub",
+   "to": "bjalitovanguard",
+   "type": "t",
+   "why": "Both involve a justice sitting on a case involving an entity they had a financial tie to, then a stated recusal standard; parallel cases, no causal link."
+  },
+  {
+   "from": "bvsotopub",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "AP's 2023 book and recusal reports came in the months before the Court adopted its first code of conduct; the record does not show the reports caused it."
+  },
+  {
+   "from": "bvjacksondisc",
+   "to": "weiga",
+   "type": "t",
+   "why": "The disclosure reports Jackson amended are required under the Ethics in Government Act of 1978."
+  },
+  {
+   "from": "bvjacksondisc",
+   "to": "scthomasreal",
+   "type": "t",
+   "why": "Another justice's omitted disclosure, corrected later; parallel reporting lapse across appointing parties."
+  }
+ ]
+}

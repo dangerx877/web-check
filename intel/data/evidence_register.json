@@ -5053,7 +5053,7 @@
   {
    "id": "csilver",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "NY",
    "title": "NY Assembly Speaker Sheldon Silver (D) convicted twice",
    "grade": "g1",
@@ -5134,7 +5134,7 @@
   {
    "id": "chouseholder",
    "area": "trump1",
-   "level": "state",
+   "level": "legislature",
    "state": "OH",
    "title": "Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery",
    "grade": "g1",
@@ -5188,7 +5188,7 @@
   {
    "id": "ccasada",
    "area": "biden",
-   "level": "state",
+   "level": "legislature",
    "state": "TN",
    "title": "Tennessee Speaker Glen Casada (R) convicted; pardoned by Trump",
    "grade": "g1",
@@ -5219,7 +5219,7 @@
   {
    "id": "cmadigan",
    "area": "biden",
-   "level": "state",
+   "level": "legislature",
    "state": "IL",
    "title": "Illinois Speaker Michael Madigan (D) convicted in ComEd bribery",
    "grade": "g1",
@@ -5246,7 +5246,7 @@
   {
    "id": "chubbard",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "AL",
    "title": "Alabama Speaker Mike Hubbard (R) convicted under ethics law",
    "grade": "g1",
@@ -5354,7 +5354,7 @@
   {
    "id": "cboptrot",
    "area": "modern",
-   "level": "state",
+   "level": "legislature",
    "state": "KY",
    "title": "Operation Boptrot: Kentucky legislators convicted",
    "grade": "g1",
@@ -5435,7 +5435,7 @@
   {
    "id": "csansom",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "FL",
    "title": "Florida Speaker Ray Sansom (R) charged; case dropped",
    "grade": "g3",
@@ -8452,7 +8452,7 @@
   {
    "id": "hyazoo",
    "area": "founding",
-   "level": "state",
+   "level": "legislature",
    "state": "GA",
    "title": "Yazoo land fraud: Georgia legislators bribed",
    "grade": "g4",
@@ -10077,7 +10077,7 @@
   {
    "id": "glorimer",
    "area": "gilded",
-   "level": "state",
+   "level": "legislature",
    "state": "IL",
    "title": "Senate voids William Lorimer's seat over legislative bribery",
    "grade": "g2",
@@ -14664,7 +14664,7 @@
   {
    "id": "swsharpstown",
    "area": "watergate",
-   "level": "state",
+   "level": "legislature",
    "state": "TX",
    "title": "Sharpstown stock-fraud scandal: Speaker Gus Mutscher (D) convicted",
    "grade": "g1",
@@ -14745,7 +14745,7 @@
   {
    "id": "swlosttrust",
    "area": "modern",
-   "level": "state",
+   "level": "legislature",
    "state": "SC",
    "title": "Operation Lost Trust: 27 South Carolina legislators and lobbyists convicted",
    "grade": "g1",
@@ -14853,7 +14853,7 @@
   {
    "id": "swjonwoods",
    "area": "trump1",
-   "level": "state",
+   "level": "legislature",
    "state": "AR",
    "title": "Arkansas Sen. Jon Woods (R) gets 18 years for kickbacks on state grant money",
    "grade": "g1",
@@ -14880,7 +14880,7 @@
   {
    "id": "swyee",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "CA",
    "title": "California Sen. Leland Yee (D) imprisoned for racketeering and arms-trafficking scheme",
    "grade": "g1",
@@ -14988,7 +14988,7 @@
   {
    "id": "swazscam",
    "area": "modern",
-   "level": "state",
+   "level": "legislature",
    "state": "AZ",
    "title": "AzScam sting: seven Arizona legislators convicted for cash on camera",
    "grade": "g1",
@@ -15042,7 +15042,7 @@
   {
    "id": "swveco",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "AK",
    "title": "VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes",
    "grade": "g1",
@@ -16325,7 +16325,7 @@
      "url": "https://cbsnews.com/amp/boston/news/ex-rhode-island-speaker-fox-pleads-guilty-to-federal-charges"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -16348,7 +16348,7 @@
      "url": "https://www.bangordailynews.com/2011/07/04/news/convictions-of-3-mass-speakers-show-lure-of-power/"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "modern"
@@ -16375,7 +16375,7 @@
      "url": "https://en.wikipedia.org/wiki/Thomas_Finneran"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -16402,7 +16402,7 @@
      "url": "https://justice.gov/archive/usao/ma/news/2011/September/DimasiSentencingPR.html"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -16742,7 +16742,7 @@
      "url": "https://wpr.org/caucus-scandal-shedding-light-dark-chapter"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -16920,7 +16920,7 @@
      "url": "https://www.cbsnews.com/philadelphia/news/ex-pa-state-senator-re-sentenced-to-61-months"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -16978,7 +16978,7 @@
      "url": "https://www.statenews.org/government-politics/2021-06-16/larry-householder-becomes-first-ohio-rep-expelled-since-1857"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
@@ -17082,7 +17082,7 @@
      "url": "https://www.wamc.org/top-stories/2011-06-17/ethics-lobby-reforms-preceded-dimasi-verdict"
     }
    ],
-   "level": "state",
+   "level": "legislature",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -28122,7 +28122,7 @@
   {
    "id": "s3jimblack",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "NC",
    "title": "N.C. House Speaker Jim Black (D) pleads guilty to federal gratuity charge over chiropractors' cash",
    "grade": "g1",
@@ -28412,7 +28412,7 @@
   {
    "id": "s3kelsey",
    "area": "trump2",
-   "level": "state",
+   "level": "legislature",
    "state": "TN",
    "title": "Tennessee Sen. Brian Kelsey (R) pleads guilty in campaign-finance scheme; Trump pardons him two weeks into sentence",
    "grade": "g1",
@@ -29654,7 +29654,7 @@
   {
    "id": "s4brilab",
    "area": "watergate",
-   "level": "state",
+   "level": "legislature",
    "state": "TX",
    "title": "FBI 'Brilab' sting: Texas Speaker Billy Clayton (D) acquitted; New Orleans boss Carlos Marcello convicted",
    "grade": "g3",
@@ -29898,7 +29898,7 @@
   {
    "id": "s4hutchinson",
    "area": "trump1",
-   "level": "state",
+   "level": "legislature",
    "state": "AR",
    "title": "Arkansas Sen. Jeremy Hutchinson (R) pleads guilty to federal program bribery for Medicaid charity Preferred Family Healthcare",
    "grade": "g1",
@@ -31166,7 +31166,7 @@
   {
    "id": "s5shrimpscam",
    "area": "modern",
-   "level": "state",
+   "level": "legislature",
    "state": "CA",
    "title": "'Shrimpscam' FBI sting convicts California legislators of both parties",
    "grade": "g1",
@@ -31193,7 +31193,7 @@
   {
    "id": "s5nolan",
    "area": "modern",
-   "level": "state",
+   "level": "legislature",
    "state": "CA",
    "title": "Assembly Republican leader Pat Nolan (R) pleads guilty in Shrimpscam; Trump pardons him in 2019",
    "grade": "g1",
@@ -32413,7 +32413,7 @@
   {
    "id": "s2sorenson",
    "area": "recent",
-   "level": "state",
+   "level": "legislature",
    "state": "IA",
    "title": "Iowa state Sen. Kent Sorenson (R) pleads guilty over secret Ron Paul campaign payments; aide Jesse Benton later pardoned by Trump",
    "grade": "g1",
@@ -32676,7 +32676,7 @@
   {
    "id": "s2rjohnson",
    "area": "biden",
-   "level": "state",
+   "level": "legislature",
    "state": "MI",
    "title": "Former Michigan House Speaker Rick Johnson (R) gets 55 months for bribes as state marijuana licensing chair",
    "grade": "g1",
@@ -32838,7 +32838,7 @@
   {
    "id": "s2waltz",
    "area": "trump1",
-   "level": "state",
+   "level": "legislature",
    "state": "IN",
    "title": "Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty",
    "grade": "g1",
@@ -32861,7 +32861,7 @@
   {
    "id": "s2eberhart",
    "area": "biden",
-   "level": "state",
+   "level": "legislature",
    "state": "IN",
    "title": "Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job",
    "grade": "g1",
@@ -66966,7 +66966,9 @@
   "president": "Presidents",
   "executive": "Officials and agencies",
   "congress": "Congress",
+  "legislature": "State legislatures",
   "state": "States and cities",
+  "police": "Police",
   "business": "Business",
   "courts": "Laws and courts"
  }
