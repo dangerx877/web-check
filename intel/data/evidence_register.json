@@ -48811,6 +48811,646 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "bkedlee",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco: interim Mayor Ed Lee runs for a full term after pledging not to",
+   "grade": "bp",
+   "date": "2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "The Board of Supervisors appointed Ed Lee interim mayor in January 2011 after Gavin Newsom became lieutenant governor; Lee said at the time he had no intention of running in the November 2011 election, an assurance several supervisors cited in voting for him. After a 'Run Ed Run' petition drive and encouragement from Sen. Dianne Feinstein, Lee announced on August 8, 2011 that he would run. He won in November 2011 and was re-elected in 2015.",
+   "response": "Lee said circumstances at City Hall had changed over seven months: \"I've changed my mind, but I'm still the Ed Lee that they know.\" City Attorney Dennis Herrera, a rival candidate, said Lee had broken a promise to the supervisors who appointed him.",
+   "sources": [
+    {
+     "name": "CBS San Francisco",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/lee-changes-tune-considers-run-for-san-francisco-mayor/"
+    },
+    {
+     "name": "CBS San Francisco",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-interim-mayor-ed-lee-to-announce-hes-running/"
+    },
+    {
+     "name": "NW Asian Weekly (AP)",
+     "url": "https://nwasianweekly.com/2011/08/san-francisco%e2%80%99s-interim-mayor-goes-from-untouchable-to-target"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkbloombergterm",
+   "area": "recent",
+   "level": "state",
+   "state": "NY",
+   "title": "New York City: Mayor Michael Bloomberg and City Council override voter-approved term limits for a third term",
+   "grade": "bp",
+   "date": "2008–2009",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Independent",
+   "finding": "New York City voters approved a two-term limit for the mayor and Council by referendum in 1993 and reaffirmed it in 1996; Bloomberg had publicly supported the limits since taking office in 2002. In October 2008, citing the financial crisis, he asked the City Council to extend the limit to three terms by legislation rather than referendum, and the Council voted 29–22 to do so. Federal courts rejected a challenge, finding no constitutional bar. Bloomberg won a third term in 2009; voters restored the two-term limit by referendum in 2010.",
+   "response": "Bloomberg said the financial crisis required experienced leadership and argued \"You're not taking away term limits. You're simply going from two terms to three terms.\" Critics, including the city comptroller, called it an attempt to suspend democracy.",
+   "sources": [
+    {
+     "name": "Time",
+     "url": "https://content.time.com/time/nation/article/0,8599,1846988,00.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/transcripts/95394232"
+    },
+    {
+     "name": "Courthouse News",
+     "url": "https://courthousenews.com/Court-Backs-NYC-Law-Repealing-Term-Limits/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkemanuel1000",
+   "area": "recent",
+   "level": "state",
+   "state": "IL",
+   "title": "Chicago: Mayor Rahm Emanuel's 2011 pledge to add 1,000 police officers goes unmet in his first term",
+   "grade": "bp",
+   "date": "2011–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Running in 2011, Emanuel pledged to put 1,000 more police officers on Chicago's streets. In May 2011 he instead redeployed 500 existing officers from specialized units, calling it a 'down payment' on the pledge; critics and reporters noted this did not add officers, and through his first term hiring barely kept pace with attrition while the city relied on overtime. In September 2016, amid rising violence, he reversed course and announced a two-year plan to hire nearly 1,000 additional officers, which the city said it met by late 2018.",
+   "response": "Emanuel said the pledge was about putting more officers on the beat rather than a guarantee of new hires, and that redeployment achieved that; in 2016 he said the hiring plan reflected new needs.",
+   "sources": [
+    {
+     "name": "City of Chicago (May 2011 release)",
+     "url": "https://chicago.gov/city/en/depts/mayor/press_room/press_releases/2011/may_2011/mayor_emanuel_announcesredeploymentof500officerstoourstreetsstre.html"
+    },
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/amp/chicago/news/city-hiring-1000-new-cops-signals-political-reversal"
+    },
+    {
+     "name": "City of Chicago (Dec 2018 release)",
+     "url": "https://chicago.gov/city/en/depts/mayor/press_room/press_releases/2018/december/CPDHiringPlan.html"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bknewsom10yr",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Francisco: Mayor Gavin Newsom's 10-year plan to end chronic homelessness by 2014 falls short",
+   "grade": "bp",
+   "date": "2004–2014",
+   "year": 2014,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "In 2004 Newsom's administration adopted a Ten-Year Plan to End Chronic Homelessness, built around 3,000 new supportive-housing units. The city's own 2014 anniversary report said chronic homelessness had fallen as a share of the homeless population (62% to 31%) but did not claim it had ended; the San Francisco Public Press counted 2,699 units built or leased, short of the 3,000 target, and overall homelessness remained roughly flat. The city replaced the plan with new strategies after 2014.",
+   "response": "City officials, including Newsom's housing director, said the plan cut chronic homelessness from about 3,000 to about 2,000 people and placed thousands in housing; critics, including the chair of the city's planning council, said the plan 'fell off a cliff' after Newsom left office in 2011.",
+   "sources": [
+    {
+     "name": "SF Homelessness Dept. (Ten-Year Plan anniversary report)",
+     "url": "https://hsh.archive.sf.gov/wp-content/uploads/2016/06/Ten-Year-Plan-Anniversary-Report-Final-Draft.pdf"
+    },
+    {
+     "name": "San Francisco Public Press",
+     "url": "https://www.sfpublicpress.org/promise-of-supportive-housing-for-homeless-faces-reality-of-short-supply/"
+    },
+    {
+     "name": "Mission Local",
+     "url": "https://missionlocal.org/2014/06/san-francisco-has-new-ideas-for-homelessness/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkgarcettivets",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Mayor Eric Garcetti misses his pledge to end veteran homelessness by the end of 2015",
+   "grade": "bp",
+   "date": "2014–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "At a July 2014 event with First Lady Michelle Obama, Garcetti pledged to end veteran homelessness in Los Angeles by the end of 2015. In late August 2015 his office said the city would miss the goal; the 2015 count showed veteran homelessness had risen, even though the city housed 3,733 veterans in the first half of the year. The deadline was extended to 2016 and was missed again.",
+   "response": "Garcetti's office blamed a rise in the overall homeless population, veteran and non-veteran, and said the city still aimed for 'functional zero' and had housed thousands of veterans.",
+   "sources": [
+    {
+     "name": "LAist / KPCC",
+     "url": "https://laist.com/news/kpcc-archive/garcetti-la-will-miss-target-of-ending-veteran-hom"
+    },
+    {
+     "name": "American Homefront Project",
+     "url": "https://americanhomefront.wunc.org/local-stories/2015-09-01/garcetti-la-will-miss-target-of-ending-veteran-homelessness"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/las-ambitious-plan-house-every-homeless-veteran"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkhhh",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Prop HHH homeless-housing bond delivers far fewer and costlier units than promised",
+   "grade": "bp",
+   "date": "2016–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In November 2016 Los Angeles voters approved Proposition HHH, a $1.2 billion bond backed by Mayor Eric Garcetti and the City Council and promoted as funding up to about 10,000 supportive-housing units within a decade. City Controller Ron Galperin's audits found per-unit costs rising from about $531,000 (2020) to nearly $597,000 (2021) for projects under construction, with one project near $837,000 per unit, and only 1,142 units completed by early 2022. The controller's 2019 review had already warned the program would fall short of its unit goals because of land, construction and consultant costs.",
+   "response": "The Los Angeles Housing Department said costs reflected high land and construction prices, prevailing-wage and accessibility requirements and the services built into supportive housing, and that thousands more units were in the pipeline; Garcetti defended HHH as a historic investment that produced housing faster in later years.",
+   "sources": [
+    {
+     "name": "Los Angeles City Controller",
+     "url": "https://controller.lacity.gov/audits/problems-and-progress-of-prop-hhh"
+    },
+    {
+     "name": "Los Angeles City Controller",
+     "url": "https://controller.lacity.gov/audits/high-cost-of-homeless-housing-hhh"
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "url": "https://abc7.com/prop-hhh-housing-los-angeles-audit/11600642/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bkkenneyfrisk",
+   "area": "recent",
+   "level": "state",
+   "state": "PA",
+   "title": "Philadelphia: Mayor Jim Kenney's pledge that stop-and-frisk 'will end' is recast as reform",
+   "grade": "bp",
+   "date": "2015–2023",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Campaigning in April 2015, Kenney said \"If [I'm] mayor, stop and frisk will end in Philadelphia, no question.\" In early 2016, after taking office, he said he had never promised to end the practice entirely and would instead curb unconstitutional stops, which a federal consent decree (Bailey v. City of Philadelphia) already required. Police data reviewed by the Inquirer at the end of his tenure in 2023 showed pedestrian stops down about 95% from nearly 199,000 in 2015 to roughly 9,600, but the practice had not ended.",
+   "response": "Kenney said \"I never said stop-and-frisk was going to end entirely\" and that his goal was ending illegal, racially biased stops; Police Commissioner Richard Ross said no city has the authority to end stop and frisk, which the Supreme Court permits. Philadelphia Magazine argued calling it a broken promise was 'gotcha' politics.",
+   "sources": [
+    {
+     "name": "PolitiFact",
+     "url": "https://www.politifact.com/factchecks/2016/mar/08/jim-kenney/jim-kenney-and-stop-and-frisk-did-rookie-philly-ma"
+    },
+    {
+     "name": "Philadelphia Inquirer (2023)",
+     "url": "https://www.inquirer.com/politics/philadelphia/jim-kenney-street-sweeping-philaport-stop-and-frisk-20231222.html"
+    },
+    {
+     "name": "Philadelphia Inquirer editorial (2018)",
+     "url": "https://www.inquirer.com/philly/opinion/editorials/mayor-kenneys-promise-to-end-stop-and-frisk-somehow-got-arrested-editorial-20180608.html"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkwheelershelter",
+   "area": "trump1",
+   "level": "state",
+   "state": "OR",
+   "title": "Portland: Mayor Ted Wheeler's pledge of a shelter bed for everyone on the streets by the end of 2018 is not kept",
+   "grade": "bp",
+   "date": "2016–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "As a 2016 candidate Wheeler pledged that by the end of 2018 every person living on Portland's streets would have a safe place to sleep, estimating 1,200 to 2,000 additional shelter beds were needed. In September 2017 a memo from his office scaled the target back to about 200 more beds and shifted emphasis to permanent housing; Multnomah County then had about 1,600 shelter beds for more than 4,000 homeless people. OPB reported in 2019 that the promise had not been kept.",
+   "response": "Wheeler said the region should prioritize permanent housing over shelter and that the 2019 count of people sleeping outside did not mean more shelters were needed; his office later pointed to shelter expansions with Multnomah County.",
+   "sources": [
+    {
+     "name": "OPB (2016)",
+     "url": "https://www.opb.org/news/series/election-2016/ted-wheeler-portland-homeless-shelter-beds/"
+    },
+    {
+     "name": "Willamette Week (2017)",
+     "url": "https://www.wweek.com/news/city/2017/09/29/portland-mayor-ted-wheeler-says-only-200-more-shelter-beds-needed-to-keep-campaign-promise-on-homelessness"
+    },
+    {
+     "name": "OPB (2019)",
+     "url": "https://www.opb.org/news/article/portland-mayor-ted-wheeler-homeless-answers/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bkmplsdismantle",
+   "area": "biden",
+   "level": "state",
+   "state": "MN",
+   "title": "Minneapolis: City Council majority's June 2020 pledge to dismantle the police department is not carried out",
+   "grade": "bp",
+   "date": "2020–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "On June 7, 2020, after the police murder of George Floyd, nine of the 13 Minneapolis City Council members pledged at Powderhorn Park to begin dismantling the Minneapolis Police Department. The council voted to put a charter change on the November 2020 ballot, but the city's appointed Charter Commission blocked it in August 2020 and formally rejected it that November. A revised amendment to replace MPD with a Department of Public Safety reached the ballot in November 2021 and voters rejected it 56% to 44%, leaving the department and its charter staffing minimum in place.",
+   "response": "Several council members later said 'dismantle' meant restructuring public safety rather than abolishing policing overnight; the Charter Commission chair said the council had no detailed plan. This promise was blocked by the Charter Commission and then by voters, not abandoned by the council alone.",
+   "sources": [
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2020/11/04/charter-commission-rejects-councils-public-safety-amendment"
+    },
+    {
+     "name": "Star Tribune",
+     "url": "https://www.startribune.com/minneapolis-voters-reject-plan-to-replace-police-department/600112156"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/03/minneapolis-voters-reject-replacing-police-with-new-agency.html"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bkhoudrainage",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Houston: City Hall underfunds voter-approved 'ReBuild Houston' drainage fund; appeals court rules charter violated",
+   "grade": "bp",
+   "date": "2010–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Houston voters in 2010 approved a charter amendment, promoted by Mayor Annise Parker as a dedicated 'lockbox,' requiring drainage fees and set-aside property-tax revenue to go only to street and drainage work. Engineers Bob Jones and Allen Watson sued in 2019, alleging Mayor Sylvester Turner's administration had shortchanged the fund. A trial court sided with the city in 2023, but Texas's 14th Court of Appeals reversed in April 2024, ruling the city must spend the money as the charter requires, and the Texas Supreme Court declined review in 2025. Mayor John Whitmire then settled for phased increases reaching full compliance by 2028.",
+   "response": "The city argued in court that its drainage funding complied with the charter and won at trial before losing on appeal. Critics said the 2025 settlement would never make up past shortfalls.",
+   "sources": [
+    {
+     "name": "ABC13 Houston",
+     "url": "https://abc13.com/texas-14th-court-of-appeals-houston-drainage-fee-infrastructure-funding-john-whitmire/14723131/"
+    },
+    {
+     "name": "Houston Landing",
+     "url": "https://www.houstonlanding.org/mayor-whitmire-promised-to-stop-diverting-drainage-funds-the-courts-may-hold-him-to-it/"
+    },
+    {
+     "name": "Community Impact",
+     "url": "https://communityimpact.com/bellaire-meyerland-west-university/government/houston-reaches-deal-in-drainage-lawsuit-slashing-330m-budget-shortfall-by-a-3rd/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bkriordanlapd",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "Los Angeles: Mayor Richard Riordan's pledge to expand the LAPD to 10,000 officers is not reached in his two terms",
+   "grade": "bp",
+   "date": "1993–2001",
+   "year": 2001,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Riordan won the 1993 mayoral race promising to restore order by enlarging the LAPD, pledging 3,000 more officers in four years toward a force of 10,000. The department grew to a little over 9,000 officers during his 1993–2001 tenure but did not reach 10,000; that mark was first reached in 2013 under Mayor Antonio Villaraigosa, who raised trash fees to pay for it.",
+   "response": "None found in the sources reviewed. The force did grow substantially during his tenure, and later mayors kept the 10,000 target.",
+   "sources": [
+    {
+     "name": "CalMatters",
+     "url": "https://calmatters.org/commentary/2023/04/karen-bass-los-angeles-police/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/lapd-shrinks-9000-officers-fewest-cops-generation-rcna98672"
+    },
+    {
+     "name": "KTLA",
+     "url": "https://digital-release.ktla.com/news/local-news/l-a-spent-more-than-2-decades-aggressively-expanding-lapd-until-recent-budget-cut/amp"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkwalshbridge",
+   "area": "biden",
+   "level": "state",
+   "state": "MA",
+   "title": "Boston: Mayor Marty Walsh's pledge to rebuild the Long Island Bridge and reopen a recovery campus is unfinished when he leaves office",
+   "grade": "bp",
+   "date": "2018–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Boston closed the condemned Long Island Bridge in 2014, cutting off the city's largest homeless shelter and addiction-recovery programs on the island. In his January 2018 inaugural address Walsh committed to rebuilding the bridge and creating a comprehensive long-term recovery campus on Long Island. The City of Quincy, which controls the bridge's mainland approach, fought the project through permit denials and appeals; Boston won a Suffolk Superior Court ruling annulling Quincy's wetlands denial, but Quincy pursued other challenges. When Walsh left in March 2021 to become U.S. Labor Secretary no bridge had been built; a later City Council resolution put costs above $1 billion and the city's project page lists completion as 'to be determined.'",
+   "response": "Walsh and the city said Quincy's legal and permit challenges were the main cause of delay and that Boston kept winning in court. This promise was obstructed by a neighboring city's litigation, not abandoned by Walsh.",
+   "sources": [
+    {
+     "name": "City of Boston (Suffolk Superior Court decision)",
+     "url": "https://boston.gov/node/13676041"
+    },
+    {
+     "name": "City of Boston (recovery campus)",
+     "url": "https://boston.gov/news/recovery-campus-proposed-boston-and-surrounding-communities"
+    },
+    {
+     "name": "City of Boston (Long Island Bridge project)",
+     "url": "https://www.boston.gov/departments/public-works/project/long-island-bridge"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bksdpropb",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "San Diego: Proposition B pension overhaul championed by Republican city leaders is voided by the courts",
+   "grade": "bp",
+   "date": "2012–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In June 2012 San Diego voters approved Proposition B, a citizens' initiative led by Mayor Jerry Sanders, Councilmember Carl DeMaio and Councilmember (later Mayor) Kevin Faulconer, all Republicans, which promised large pension savings by moving most new city hires into 401(k)-style plans. The California Supreme Court ruled in 2018 that city officials violated state labor law by placing the measure on the ballot without first bargaining with unions, and in January 2021 Superior Court Judge Richard Strauss granted the City Council's request to invalidate it. The city had to restore pensions and compensate affected employees.",
+   "response": "Faulconer and supporters said the measure was a legitimate citizens' initiative and celebrated a 2017 appellate ruling upholding it; after the 2018 decision, backers argued the court had overridden voters. The promise was blocked by the courts, not abandoned by its sponsors.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/San_Diego_Pension_Reform_Initiative,_Proposition_B,_June_2012"
+    },
+    {
+     "name": "KPBS",
+     "url": "https://www.kpbs.org/news/evening-edition/2021/01/06/san-diego-county-judge-invalidates-prop-b-pension"
+    },
+    {
+     "name": "Jurist",
+     "url": "https://www.jurist.org/news/2018/08/california-supreme-court-rejects-pension-reform-measure"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bksjmeasureb",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Jose: Mayor Chuck Reed's Measure B pension cuts are largely struck down and repealed",
+   "grade": "bp",
+   "date": "2012–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Democratic Mayor Chuck Reed led San Jose's June 2012 Measure B, approved by about 69% of voters, promising to curb pension costs by requiring current employees to pay more or accept lower benefits. In 2013 Santa Clara County Superior Court Judge Patricia Lucas struck down key provisions affecting current workers' pensions as violating vested rights, while leaving some wage and health-benefit changes intact. Facing staffing losses and continued litigation, the City Council under Mayor Sam Liccardo approved a settlement, and Measure B was fully repealed through a court ruling and council resolution on May 10, 2016.",
+   "response": "Reed said Measure B was necessary to avoid service cuts and that about two-thirds of its changes survived the first ruling; he later pursued a statewide pension-reform initiative. The promise was largely blocked by the courts.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/San_Jose_Pension_Reform,_Measure_B,_June_2012"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/121816/ruling-says-san-jose-cannot-cut-employee-pensions"
+    },
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/local/san-jose-can-cut-pay-but-not-pensions/1934340/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkmiamiptp",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Miami-Dade: Mayor Alex Penelas's 2002 transit sales tax delivers a fraction of the promised Metrorail expansion",
+   "grade": "bp",
+   "date": "2002–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "In November 2002 Miami-Dade voters approved a half-cent sales tax under the People's Transportation Plan championed by Mayor Alex Penelas, promising an ambitious program including about 88 new miles of Metrorail and 635 new buses. By 2018 the tax had raised billions, but Metrorail had grown by only about three miles, chiefly a 2.4-mile airport connector opened in 2012, while bus routes were later cut and much of the money went to operations and roadway projects. County commissioners publicly acknowledged the plan had over-promised, and a 2018 lawsuit alleged the county diverted transit tax revenue.",
+   "response": "Former Commissioner Katy Sorenson said \"I'm sorry we over-promised.\" The county's Citizens' Independent Transportation Trust describes a mixed record, with some projects completed (including the airport rail link) and others unfulfilled or in progress.",
+   "sources": [
+    {
+     "name": "NBC 6 Miami",
+     "url": "https://nbcmiami.com/news/local/broken-promises-of-sales-tax-hike-loom-over-transit-debate/20594/?amp=1"
+    },
+    {
+     "name": "WLRN",
+     "url": "https://www.wlrn.org/news/2018-08-13/lawsuit-county-squandered-1-5-billion-of-transit-tax-promised-for-metrorail-growth"
+    },
+    {
+     "name": "Streetsblog USA",
+     "url": "https://usa.streetsblog.org/2014/02/07/miami-dade-squanders-transit-tax-on-roads-thanks-to-florida-dot"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bkaustinpd",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Austin: City Council's 2020 police budget cut and reinvestment pledge is reversed after a state law penalizes it",
+   "grade": "bp",
+   "date": "2020–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In August 2020 the Austin City Council voted unanimously to cut and reallocate about $150 million from the police budget, pledging to 'reimagine' public safety by moving forensics, 911 dispatch and internal affairs out of APD and redirecting money to social services. In May 2021 Gov. Greg Abbott signed HB 1900, which financially penalizes large Texas cities that reduce police budgets. In August 2021 the council adopted a record $443 million police budget and returned the shifted functions to APD's scope, while keeping some alternative public-safety programs.",
+   "response": "Council members said the state law forced the reversal and that they kept alternatives such as mental-health responders. This pledge was blocked by the state legislature, not abandoned by the council by choice.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2020/08/13/austin-city-council-cut-police-budget-defund"
+    },
+    {
+     "name": "KUT / Austin Monitor",
+     "url": "https://www.kut.org/austin/2021-08-11/last-year-austin-cut-its-police-budget-by-millions-a-new-state-law-means-itll-likely-reverse-that-move-this-week"
+    },
+    {
+     "name": "Community Impact",
+     "url": "https://communityimpact.com/austin/central-austin/2021/09/02/austin-crime-police-staffing-take-priority-as-apd-receives-record-budget"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "bkreedopen",
+   "area": "trump1",
+   "level": "state",
+   "state": "GA",
+   "title": "Atlanta: Mayor Kasim Reed's pledge of an open, transparent City Hall is contradicted by records showing aides stalled open-records requests",
+   "grade": "bp",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "In February 2017, standing before boxes of documents released in the federal City Hall bribery investigation, Reed declared his administration one of the most open and transparent in Atlanta's history and pledged continued disclosure. In March 2018 the Atlanta Journal-Constitution and WSB-TV published text messages in which Reed's former press secretary, Jenna Garland, told a Watershed Department employee to 'drag this out' in responding to a records request about water billing; the Georgia Bureau of Investigation opened a criminal inquiry. The city under Mayor Keisha Lance Bottoms later settled the news organizations' complaint alleging a 'culture of political interference' in records production and created a transparency officer post.",
+   "response": "Reed's office called the allegation 'a complete mischaracterization' of how the request was handled, and Reed said the reporting continued WSB's and the AJC's efforts to discredit his administration. Reed himself was not charged in connection with the records requests.",
+   "sources": [
+    {
+     "name": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/local-govt--politics/drag-this-out-texts-sought-block-probe-into-water-billing/BikD4b7LgcZGOAZYB0a23J/"
+    },
+    {
+     "name": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/local/torpy-large-seeing-through-reed-spirit-complete-transparency/MY6lUgGYg4KH7QDMwF0dPL/?mode=new"
+    },
+    {
+     "name": "WSB-TV",
+     "url": "https://www.wsbtv.com/news/local/city-of-atlanta-settles-abuse-of-open-records-claims-with-ajc-wsb-tv/846038904"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "bkbuckhorn",
+   "area": "recent",
+   "level": "state",
+   "state": "FL",
+   "title": "Tampa: Mayor Bob Buckhorn's pledge of home-buying help for police officers who live in the city rated Promise Broken",
+   "grade": "bp",
+   "date": "2011–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "PolitiFact Florida's Buck-O-Meter tracked 34 promises from Buckhorn's 2011 campaign. One was a vow to offer down-payment assistance and low-interest loans to Tampa police officers willing to live inside the city; PolitiFact rated it Promise Broken after no such program was created. At the end of his first term the tracker showed 21 promises kept, nine compromises and four broken.",
+   "response": "None found in the sources reviewed. PolitiFact's overall assessment was that Buckhorn kept most of his campaign promises.",
+   "sources": [
+    {
+     "name": "PolitiFact (2014 review)",
+     "url": "https://politifact.com/article/2014/nov/26/tampa-mayor-bob-buckhorn-kept-most-campaign-promis/"
+    },
+    {
+     "name": "PolitiFact (Buck-O-Meter)",
+     "url": "https://www.politifact.com/florida/promises/buck-o-meter"
+    },
+    {
+     "name": "PolitiFact (about the Buck-O-Meter)",
+     "url": "https://www.politifact.com/about/florida/about-buck-o-meter"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkkrisemanpier",
+   "area": "recent",
+   "level": "state",
+   "state": "FL",
+   "title": "St. Petersburg: Mayor Rick Kriseman's promise to replace the shuttered pier by the end of 2015 rated Promise Broken",
+   "grade": "bp",
+   "date": "2013–2020",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Campaigning in 2013, after voters rejected the 'Lens' pier design, Kriseman declared the city's closed inverted-pyramid pier would be replaced by the end of 2015. PolitiFact Florida's Krise-O-Meter rated his pier-related promises broken after the city restarted the design process; the old pier was demolished in 2015 and the new St. Pete Pier did not open until July 2020.",
+   "response": "None found in the sources reviewed. Kriseman's administration restarted design selection with public input after the Lens defeat, and PolitiFact noted his first year 'hit roadblocks' on the pier.",
+   "sources": [
+    {
+     "name": "PolitiFact (2014)",
+     "url": "https://politifact.com/article/2014/dec/23/kriseman-tackles-problems-first-year-hits-roadbloc/"
+    },
+    {
+     "name": "PolitiFact (2017 review)",
+     "url": "https://api.politifact.com/article/2017/dec/29/how-did-st-petersburg-mayor-rick-kriseman-do-his-c/"
+    },
+    {
+     "name": "PolitiFact (Krise-O-Meter)",
+     "url": "https://politifact.com/truth-o-meter/promises/krise-o-meter/"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "bkbowserhomeward",
+   "area": "biden",
+   "level": "state",
+   "state": "DC",
+   "title": "Washington, D.C.: Mayor Muriel Bowser's Homeward DC goal to make homelessness 'rare, brief and nonrecurring' by 2020 is missed",
+   "grade": "bp",
+   "date": "2015–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Bowser's 2015 Homeward DC strategic plan set a goal of making homelessness rare, brief and nonrecurring in the District by 2020. DCist reported in 2021 that the city had not met any of the plan's major population targets: overall homelessness fell about 39% from fiscal 2016, roughly 26 points short of the goal. Family homelessness fell 73%, from nearly 1,500 families on a given night to just over 400 in January 2021, while single-adult homelessness lagged. The COVID-19 pandemic also disrupted the final year; the city launched Homeward DC 2.0 for 2021–2025.",
+   "response": "Bowser's office highlighted the 73% drop in family homelessness and closure of the D.C. General family shelter, and said Homeward DC 2.0 would extend that progress to single adults; advocates said the plan focused on families at the expense of single people.",
+   "sources": [
+    {
+     "name": "DCist",
+     "url": "https://dcist.com/story/21/07/13/homeward-dc-strategy-to-end-homelessness-in-dc"
+    },
+    {
+     "name": "Mayor of D.C. (press release)",
+     "url": "https://mayor.dc.gov/release/mayor-bowser-announces-major-milestone-district-plan-end-homelessness"
+    },
+    {
+     "name": "DC Interagency Council on Homelessness",
+     "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/page_content/attachments/Homeward-DC-Report_FY2021-2025%5B1%5D.pdf"
+    }
+   ],
+   "collection": "promises",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -66159,6 +66799,62 @@
    "to": "epdojdump",
    "type": "timing_or_shared_actors",
    "why": "DOJ released millions of pages only after the 2025 law compelled it."
+  },
+  {
+   "id": "L2479",
+   "from": "bkreedopen",
+   "to": "s3bickers",
+   "type": "timing_or_shared_actors",
+   "why": "Reed's 2017 transparency pledge concerned records from the same federal City Hall bribery probe that produced the Bickers conviction."
+  },
+  {
+   "id": "L2480",
+   "from": "bknewsom10yr",
+   "to": "bkedlee",
+   "type": "timing_or_shared_actors",
+   "why": "Newsom's move to lieutenant governor in 2011 created the interim mayoralty Lee filled, and Lee's administration inherited the expiring ten-year homelessness plan."
+  },
+  {
+   "id": "L2481",
+   "from": "bkgarcettivets",
+   "to": "bkhhh",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Garcetti-era Los Angeles homelessness commitments that fell short of their stated targets."
+  },
+  {
+   "id": "L2482",
+   "from": "bkmplsdismantle",
+   "to": "bkaustinpd",
+   "type": "timing_or_shared_actors",
+   "why": "Both city councils made police-funding pledges after the 2020 murder of George Floyd; Minneapolis's was blocked by its Charter Commission and voters, Austin's by a state law."
+  },
+  {
+   "id": "L2483",
+   "from": "bksdpropb",
+   "to": "bksjmeasureb",
+   "type": "timing_or_shared_actors",
+   "why": "Both 2012 California city pension measures, one led by Republicans and one by a Democrat, were undone by courts over labor-law and vested-rights challenges."
+  },
+  {
+   "id": "L2484",
+   "from": "bkbloombergterm",
+   "to": "bkedlee",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve big-city mayors seeking terms after earlier commitments, Bloomberg's to voter-approved term limits and Lee's to serving only as interim."
+  },
+  {
+   "id": "L2485",
+   "from": "bkwheelershelter",
+   "to": "bkgarcettivets",
+   "type": "timing_or_shared_actors",
+   "why": "Both West Coast mayors set dated homelessness targets that were missed as homeless counts rose."
+  },
+  {
+   "id": "L2486",
+   "from": "bkemanuel1000",
+   "to": "bkriordanlapd",
+   "type": "timing_or_shared_actors",
+   "why": "Both big-city mayors campaigned on adding police officers and fell short of the pledged numbers in their first terms."
   }
  ],
  "threads": [
