@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "id": "crwoodard",
+   "area": "newdeal",
+   "level": "police",
+   "state": "SC",
+   "title": "Batesburg, S.C. Police Chief Lynwood Shull blinds uniformed Black veteran Isaac Woodard; all-white federal jury acquits him",
+   "grade": "g3",
+   "date": "1946",
+   "year": 1946,
+   "president": "Harry S. Truman",
+   "party": "None",
+   "finding": "On February 12, 1946, hours after his Army discharge, Sgt. Isaac Woodard, still in uniform, was taken off a Greyhound bus in Batesburg, South Carolina, after arguing with the driver. Police Chief Lynwood Shull beat him with a nightstick in custody and left him permanently blind. The Truman Justice Department indicted Shull for violating Woodard's civil rights; in November 1946 an all-white jury in Columbia acquitted him after deliberating roughly half an hour (accounts vary from under 20 to 30 minutes). Shull's party is not stated in these sources.",
+   "response": "Shull claimed Woodard was drunk and had grabbed for his nightstick; Woodard denied drinking. Trial judge J. Waties Waring later said the prosecution had been weak and became an outspoken critic of segregation.",
+   "sources": [
+    {
+     "name": "PBS American Experience: The Blinding of Isaac Woodard",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/blinding-isaac-woodard-seeing"
+    },
+    {
+     "name": "TIME",
+     "url": "https://time.com/5950641/blinding-isaac-woodard/"
+    },
+    {
+     "name": "EJI: historical marker",
+     "url": "https://eji.org/news/historical-marker-commemorates-blinding-of-sgt-isaac-woodard-by-police/"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crtrumancomm",
+   "area": "newdeal",
+   "level": "president",
+   "title": "Truman creates the President's Committee on Civil Rights; 'To Secure These Rights' report and 1948 military desegregation order follow",
+   "grade": "ac",
+   "date": "1946–1948",
+   "year": 1946,
+   "president": "Harry S. Truman",
+   "party": "Democratic",
+   "finding": "After a wave of attacks on returning Black veterans, including the blinding of Isaac Woodard, Truman signed Executive Order 9808 on December 5, 1946, creating the President's Committee on Civil Rights. Its October 1947 report, 'To Secure These Rights,' recommended federal anti-lynching and anti-poll-tax laws and an end to segregation in the armed forces. Congress passed none of the legislative proposals then; in July 1948 Truman issued Executive Order 9981 ordering equal treatment in the armed forces.",
+   "response": "Southern Democrats opposed the program; several walked out of the 1948 Democratic convention and formed the States' Rights ('Dixiecrat') ticket under Strom Thurmond. Historians treat the Woodard case as one influence on Truman, not the sole cause.",
+   "sources": [
+    {
+     "name": "U.S. Army: Blinding of soldier leads to desegregation",
+     "url": "https://www.army.mil/article/217409/blinding_of_soldier_leads_to_desegregation"
+    },
+    {
+     "name": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/blinding-isaac-woodard-seeing"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crsovcom",
+   "area": "newdeal",
+   "level": "state",
+   "state": "MS",
+   "title": "Mississippi State Sovereignty Commission spies on civil-rights workers and citizens; files opened by federal court order in 1998",
+   "grade": "g4",
+   "tag": "proven_conspiracy",
+   "date": "1956–1977",
+   "year": 1956,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "The Mississippi Legislature created the State Sovereignty Commission in 1956 to 'protect the sovereignty' of the state from federal desegregation. Under Democratic governors it ran investigators and paid informants who compiled files on civil-rights activists, journalists and ordinary citizens, passed information to local police and segregationist groups, and helped screen jurors. It was defunded in 1973 and abolished in 1977; the Legislature ordered its records sealed. After a 21-year ACLU lawsuit, U.S. District Judge William Barbour ordered the files opened, and more than 124,000 pages were released on March 17, 1998, with further releases in 2000 and 2001; the files themselves are the record confirming the surveillance.",
+   "response": "Commission officials described their work as lawful investigation to preserve segregation and public order. Journalist Bill Minor, himself a target, said many of the most damaging files were likely destroyed before release.",
+   "sources": [
+    {
+     "name": "MDAH: Sovereignty Commission chronology",
+     "url": "https://da.mdah.ms.gov/sovcom/chronology.php"
+    },
+    {
+     "name": "Mississippi History Now: agency history",
+     "url": "https://mshistory.mdah.ms.gov/issue/mississippi-sovereignty-commission-an-agency-history"
+    },
+    {
+     "name": "Spokesman-Review (NYT): Mississippi unseals files",
+     "url": "https://www.spokesman.com/stories/1998/mar/18/state-secrets-mississippi-unseals-files-of-agency"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crmanifesto",
+   "area": "newdeal",
+   "level": "congress",
+   "title": "Southern Manifesto: 19 senators and 82 House members pledge to resist Brown v. Board by 'all lawful means'",
+   "grade": "g4",
+   "date": "1956",
+   "year": 1956,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "On March 12, 1956, 101 members of Congress from the 11 former Confederate states, nearly all Democrats (two Virginia Republicans also signed), issued the 'Declaration of Constitutional Principles,' calling Brown v. Board of Education a 'clear abuse of judicial power' and commending states that resisted it. It was read into the Congressional Record. Drafters included Sens. Strom Thurmond, Richard Russell and Sam Ervin. Its legality was not adjudicated, but it gave political cover to state 'massive resistance' laws later struck down in court.",
+   "response": "Signers said they were defending states' rights and the Constitution by lawful means. Senate Majority Leader Lyndon Johnson, Sen. Albert Gore Sr. and Sen. Estes Kefauver declined to sign.",
+   "sources": [
+    {
+     "name": "House History: The Southern Manifesto of 1956",
+     "url": "https://history.house.gov/Historical-Highlights/1951-2000/The-Southern-Manifesto-of-1956/"
+    },
+    {
+     "name": "King Institute, Stanford",
+     "url": "https://kinginstitute.stanford.edu/southern-congressmen-pledge-resist-brown-decision"
+    }
+   ],
+   "theme": "civilrights"
+  },
+  {
+   "id": "crmassive",
+   "area": "newdeal",
+   "level": "legislature",
+   "state": "VA",
+   "title": "Virginia legislature's 'massive resistance' school-closing laws struck down; Prince Edward County keeps public schools shut 1959–64",
+   "grade": "g2",
+   "date": "1956–1964",
+   "year": 1959,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Under the Byrd organization, Virginia's Democratic-controlled General Assembly passed 1956 laws cutting off funds to and closing any school that integrated; Gov. J. Lindsay Almond closed schools in three localities in 1958. On January 19, 1959, the Virginia Supreme Court (Harrison v. Day) and a federal court (James v. Almond) struck the closing laws down. Prince Edward County's supervisors then refused to levy school taxes, closing all public schools from 1959 to 1964 while white students attended a private academy funded partly by state tuition grants; most Black children went without formal schooling for up to five years.",
+   "response": "Sen. Harry F. Byrd Sr. and state leaders called massive resistance a lawful defense of state authority over schools. Gov. Almond accepted the 1959 rulings and moved to a 'freedom of choice' approach.",
+   "sources": [
+    {
+     "name": "Encyclopedia Virginia: Moton school strike and Prince Edward closings",
+     "url": "https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/"
+    },
+    {
+     "name": "Library of Virginia: Massive Resistance",
+     "url": "https://lva.omeka.net/exhibits/show/law_and_justice/ordinary_people/massive_resistance"
+    }
+   ],
+   "theme": "civilrights"
+  }
+ ],
+ "links": [
+  {
+   "from": "crwoodard",
+   "to": "crtrumancomm",
+   "type": "s",
+   "why": "Truman created the civil-rights committee a month after Shull's acquittal, and sources cite the Woodard case as one prompt."
+  },
+  {
+   "from": "crmanifesto",
+   "to": "kbrown",
+   "type": "s",
+   "why": "The Manifesto was written to denounce and urge resistance to Brown v. Board of Education."
+  },
+  {
+   "from": "crmanifesto",
+   "to": "crmassive",
+   "type": "s",
+   "why": "The Manifesto commended the state resistance that Virginia's school-closing laws put into practice."
+  },
+  {
+   "from": "crmassive",
+   "to": "kbrown",
+   "type": "s",
+   "why": "Virginia's school-closing laws were passed to avoid complying with Brown."
+  },
+  {
+   "from": "crsovcom",
+   "to": "kbrown",
+   "type": "s",
+   "why": "Mississippi created the Sovereignty Commission in 1956 in response to Brown and federal desegregation pressure."
+  },
+  {
+   "from": "crmanifesto",
+   "to": "nfaubus",
+   "type": "t",
+   "why": "Gov. Faubus's 1957 defiance at Little Rock followed the Manifesto's call for resistance by a year."
+  }
+ ]
+}

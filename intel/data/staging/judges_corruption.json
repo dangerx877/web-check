@@ -631,7 +631,7 @@
    "year": 2019,
    "president": "Donald Trump",
    "party": "Democratic",
-   "finding": "Murguia, a Clinton appointee in the District of Kansas, was publicly reprimanded by the Tenth Circuit Judicial Council in September 2019 for sexually harassing judiciary employees, an extramarital relationship with a felon on probation, and habitual lateness that wasted the time of lawyers and juries. After House Judiciary members questioned whether a reprimand was enough and the Judicial Conference referred the matter onward, he announced in February 2020 he would resign effective April 1, 2020, without pension.",
+   "finding": "Murguia, a Clinton appointee in the District of Kansas, was publicly reprimanded by the Tenth Circuit Judicial Council in September 2019 for sexually harassing judiciary employees, an extramarital relationship with a felon on probation, and habitual lateness that wasted the time of lawyers and juries. After House Judiciary members questioned whether a reprimand was enough, he announced in February 2020 he would resign effective April 1, 2020, without pension.",
    "response": "Murguia apologized for his actions in his resignation letter to President Trump.",
    "sources": [
     {
@@ -643,7 +643,221 @@
      "url": "https://www.kcur.org/post/federal-judge-kansas-city-kansas-resigns-following-reprimand-sexual-harassment"
     }
    ]
+  },
+  {
+   "id": "jcceta",
+   "area": "biden",
+   "level": "justice",
+   "title": "Courthouse Ethics and Transparency Act requires federal judges to report stock trades within 45 days",
+   "grade": "ac",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "After a 2021 Wall Street Journal investigation found 131 federal judges had heard cases involving companies they or their families owned stock in, a bipartisan bill led by Sens. Chris Coons (D) and John Cornyn (R) passed both chambers and was signed by President Biden in May 2022. It applies STOCK Act-style rules to federal judges: periodic transaction reports for trades over $1,000 within 45 days, and a searchable online database of judges' financial disclosures. It does not change recusal rules or create enforcement for the Supreme Court beyond disclosure.",
+   "response": "The Judicial Conference supported the disclosure database; critics said the law left recusal enforcement to judges themselves.",
+   "sources": [
+    {
+     "name": "Sen. Coons press release (May 13, 2022)",
+     "url": "https://www.coons.senate.gov/news/press-releases/coons-cornyn-bill-to-apply-stock-act-requirements-to-federal-judges-signed-into-law"
+    },
+    {
+     "name": "Duke Judicature: CETA's new obligations",
+     "url": "https://judicature.duke.edu/articles/the-courthouse-ethics-and-transparency-act-new-obligations-for-federal-judges/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/new-law-imposes-tougher-stock-disclosure-requirements-on-judges-separate-ethics-bill-faces-steep-climb"
+    }
+   ]
+  },
+  {
+   "id": "jcclaustro",
+   "area": "trump2",
+   "level": "justice",
+   "state": "CA",
+   "title": "Orange County Judge Israel Claustro resigns and pleads guilty to workers' comp mail fraud",
+   "grade": "g1",
+   "date": "2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Federal prosecutors charged Orange County Superior Court Judge Israel Claustro on January 7, 2026, with secretly running a medical corporation that used a previously convicted, suspended physician to produce reports billed to California's Subsequent Injuries Benefits Trust Fund. He agreed to resign and pleaded guilty to one count of mail fraud on January 12, 2026; prosecutors cited a $38,670 loss. California judges are elected on nonpartisan ballots.",
+   "response": "Claustro admitted the scheme in his plea agreement; no further public statement found.",
+   "sources": [
+    {
+     "name": "U.S. Attorney C.D. Cal.",
+     "url": "https://www.justice.gov/usao-cdca/pr/orange-county-judge-agrees-plead-guilty-knowingly-paying-convicted-doctor-work-workers"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/california-judge-to-resign-after-paying-convicted-doctor-to-work-on-workers-comp-cases"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "jccollins",
+   "to": "scporteous",
+   "type": "t",
+   "why": "Porteous was appointed in 1994 to the Eastern District of Louisiana seat Collins vacated after his bribery conviction, and was later impeached and removed himself."
+  },
+  {
+   "from": "jcwrinkled",
+   "to": "scporteous",
+   "type": "s",
+   "why": "Operation Wrinkled Robe's evidence about Jefferson Parish bail-bond favors from Porteous's years on that state court fed the 2010 impeachment articles against him."
+  },
+  {
+   "from": "jcwrinkled",
+   "to": "jccollins",
+   "type": "t",
+   "why": "Both are Louisiana judicial bribery cases in the New Orleans area, a decade apart, with no shared defendants."
+  },
+  {
+   "from": "jcgreylord",
+   "to": "jcwrinkled",
+   "type": "t",
+   "why": "Both were FBI undercover probes that bugged state judges' chambers to expose case-fixing bribes."
+  },
+  {
+   "from": "jcgreylord",
+   "to": "ckerner",
+   "type": "t",
+   "why": "Both are Illinois judicial corruption cases; Kerner was a sitting Seventh Circuit judge when convicted in 1973 for racetrack-stock bribery as governor."
+  },
+  {
+   "from": "jcgarson",
+   "to": "jcgreylord",
+   "type": "t",
+   "why": "Both involve elected, party-backed state trial judges caught on hidden recordings taking payments to influence cases."
+  },
+  {
+   "from": "jctraffic",
+   "to": "snkidscash",
+   "type": "t",
+   "why": "Both are Pennsylvania judicial corruption scandals of the same era that led to court reforms."
+  },
+  {
+   "from": "jcporngate",
+   "to": "snoriemelvin",
+   "type": "t",
+   "why": "Orie Melvin's 2013 conviction and the 2014–2016 email resignations removed three Pennsylvania Supreme Court justices within four years."
+  },
+  {
+   "from": "jcporngate",
+   "to": "snlarsen",
+   "type": "t",
+   "why": "Larsen's 1994 impeachment was the earlier removal of a Pennsylvania Supreme Court justice for misconduct."
+  },
+  {
+   "from": "jcloughry",
+   "to": "jcwvimpeach",
+   "type": "s",
+   "why": "The reporting on Loughry's office renovation and state-property use triggered the 2018 legislative impeachment of the whole court."
+  },
+  {
+   "from": "jcketchum",
+   "to": "jcwvimpeach",
+   "type": "s",
+   "why": "Ketchum retired and pleaded guilty as the spending investigation that produced the impeachments widened."
+  },
+  {
+   "from": "jcbenjamin",
+   "to": "zblankenship",
+   "type": "t",
+   "why": "The same Massey CEO whose campaign spending required Benjamin's recusal was later convicted of mine-safety conspiracy after the Upper Big Branch disaster."
+  },
+  {
+   "from": "jcbenjamin",
+   "to": "jcwvimpeach",
+   "type": "t",
+   "why": "Both concern public trust in the elected West Virginia Supreme Court; no shared misconduct."
+  },
+  {
+   "from": "jcmoore16",
+   "to": "jcmoore03",
+   "type": "s",
+   "why": "Moore was re-elected after his 2003 removal and was suspended again in 2016 for a second defiance of federal constitutional rulings."
+  },
+  {
+   "from": "jcdelaughter",
+   "to": "jcminor",
+   "type": "t",
+   "why": "Both are Mississippi judicial-bribery cases involving prominent trial lawyers prosecuted in the 2000s."
+  },
+  {
+   "from": "jcceta",
+   "to": "scwsjstocks",
+   "type": "s",
+   "why": "Congress wrote the Courthouse Ethics and Transparency Act in direct response to the Wall Street Journal's findings on judges' stock conflicts."
+  },
+  {
+   "from": "jcceta",
+   "to": "scthomascrow",
+   "type": "t",
+   "why": "CETA covers trade disclosure only; the later Thomas gift revelations renewed calls for Supreme Court ethics rules it did not address."
+  },
+  {
+   "from": "jcfuller",
+   "to": "sckindred",
+   "type": "t",
+   "why": "Both are federal judges who resigned after circuit councils documented serious personal misconduct."
+  },
+  {
+   "from": "jcmurguia",
+   "to": "sckozinski",
+   "type": "t",
+   "why": "Both are federal judges whose workplace sexual-misconduct cases fueled congressional scrutiny of how the judiciary disciplines its own."
+  },
+  {
+   "from": "jccebull",
+   "to": "jcnottingham",
+   "type": "t",
+   "why": "Both cases ended when the judge retired, after which the circuit councils dismissed or withdrew misconduct findings as moot."
+  },
+  {
+   "from": "jccamp",
+   "to": "sckent",
+   "type": "t",
+   "why": "Both are federal judges who pleaded guilty to crimes and left the bench, Kent in 2009 and Camp in 2010."
+  },
+  {
+   "from": "jchumphreys",
+   "to": "jcpickering",
+   "type": "t",
+   "why": "Pickering and Humphreys were the first two federal judges removed by Senate conviction."
+  },
+  {
+   "from": "jcpeck",
+   "to": "hchase",
+   "type": "t",
+   "why": "After Chase's 1805 acquittal, Peck's 1831 acquittal was the next judicial impeachment to fail in the Senate."
+  },
+  {
+   "from": "jcswayne",
+   "to": "fearchbald",
+   "type": "t",
+   "why": "Swayne was acquitted in 1905 over expense and railroad-car favors; Archbald was removed in 1913 over business deals with litigants."
+  },
+  {
+   "from": "jcenglish",
+   "to": "jclouderback",
+   "type": "t",
+   "why": "Both were impeached over steering bankruptcy or receivership business to favored people; one resigned, one was acquitted."
+  },
+  {
+   "from": "jcclaustro",
+   "to": "scdugan",
+   "type": "t",
+   "why": "Both are state trial judges convicted in federal court in 2025–2026."
+  },
+  {
+   "from": "jcaguilar",
+   "to": "scwalternixon",
+   "type": "t",
+   "why": "Both are federal judges prosecuted while in office in the late 1980s; Nixon was convicted of perjury, while Aguilar's convictions were reversed in part."
+  }
+ ]
 }

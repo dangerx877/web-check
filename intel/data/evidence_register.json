@@ -54137,6 +54137,788 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "watergate"
+  },
+  {
+   "id": "jcpickering",
+   "area": "founding",
+   "level": "justice",
+   "state": "NH",
+   "title": "Judge John Pickering (N.H.) becomes the first federal judge impeached and removed",
+   "grade": "im",
+   "date": "1803–1804",
+   "year": 1804,
+   "president": "Thomas Jefferson",
+   "party": "Federalist",
+   "finding": "Pickering, a Washington appointee to the U.S. District Court for New Hampshire, was impeached by the House in 1803 on charges of drunkenness on the bench and unlawful handling of a ship-seizure case. The Senate convicted him on March 12, 1804, by 19–7 and removed him. Historians note evidence he was mentally ill, and the Jeffersonian Senate's vote fell largely on party lines.",
+   "response": "Pickering did not appear; his son filed a petition saying he was insane and could not be tried.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "founding"
+  },
+  {
+   "id": "jcpeck",
+   "area": "antebellum",
+   "level": "justice",
+   "state": "MO",
+   "title": "Judge James Peck impeached for jailing a lawyer who criticized him; Senate acquits",
+   "grade": "im",
+   "date": "1830–1831",
+   "year": 1831,
+   "president": "Andrew Jackson",
+   "party": "Democratic-Republican",
+   "finding": "Peck, a Monroe appointee in Missouri, jailed and suspended attorney Luke Lawless for contempt after Lawless published a criticism of his ruling. The House impeached him in 1830 for abuse of the contempt power; the Senate acquitted him in January 1831 by 21–22. Congress then passed the 1831 contempt act limiting federal judges' summary contempt power.",
+   "response": "Peck defended his contempt order as within a court's power to protect its authority.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "antebellum"
+  },
+  {
+   "id": "jchumphreys",
+   "area": "civilwar",
+   "level": "justice",
+   "state": "TN",
+   "title": "Judge West Humphreys (Tenn.) impeached and removed for joining the Confederacy",
+   "grade": "im",
+   "date": "1862",
+   "year": 1862,
+   "president": "Abraham Lincoln",
+   "party": "Democratic",
+   "finding": "Humphreys, a Pierce appointee to the federal district court in Tennessee, accepted a Confederate judgeship without resigning his U.S. post and urged secession. The House impeached him in May 1862; the Senate convicted him on June 26, 1862, removed him and barred him from future federal office.",
+   "response": "None found; Humphreys did not answer or appear.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "civilwar"
+  },
+  {
+   "id": "jcswayne",
+   "area": "gilded",
+   "level": "justice",
+   "state": "FL",
+   "title": "Judge Charles Swayne (Fla.) impeached for padded expenses and misuse of a railroad car; acquitted",
+   "grade": "im",
+   "date": "1904–1905",
+   "year": 1905,
+   "president": "Theodore Roosevelt",
+   "party": "Republican",
+   "finding": "Swayne, a Benjamin Harrison appointee in northern Florida, was impeached by the House in December 1904 on charges of filing false expense claims, using a bankrupt railroad's private car, living outside his district and abusing contempt power. The Senate acquitted him on all articles on February 27, 1905.",
+   "response": "Swayne's counsel conceded some expense claims were inaccurate but argued the acts were not impeachable 'high crimes and misdemeanors.'",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "jcenglish",
+   "area": "gilded",
+   "level": "justice",
+   "state": "IL",
+   "title": "Judge George English (Ill.) impeached for favoritism and bankruptcy patronage; resigns before trial",
+   "grade": "im",
+   "date": "1926",
+   "year": 1926,
+   "president": "Calvin Coolidge",
+   "party": "Democratic",
+   "finding": "English, a Wilson appointee in southern Illinois, was impeached by the House in April 1926 by 306–62 on charges including partiality, threatening officials and steering bankruptcy funds to a bank tied to his son. He resigned in November 1926 before trial, and the Senate dismissed the case at the House managers' request.",
+   "response": "English denied wrongdoing in his answer to the articles.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "jccollins",
+   "area": "modern",
+   "level": "justice",
+   "state": "LA",
+   "title": "Federal Judge Robert Collins (La.) convicted of taking a bribe from a drug smuggler; resigns on eve of impeachment",
+   "grade": "g1",
+   "date": "1991–1993",
+   "year": 1991,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "Collins, a Carter appointee to the Eastern District of Louisiana and the first Black federal judge in the Deep South, was convicted by a federal jury on June 29, 1991, of conspiracy, bribery and obstruction of justice for taking money to go easy on a marijuana smuggler at sentencing. He kept drawing his salary from prison until he resigned on August 6, 1993, a day before House impeachment hearings were to begin. His seat went to G. Thomas Porteous, later impeached and removed himself.",
+   "response": "Collins maintained his innocence and said he was the target of a government sting; his conviction was affirmed on appeal.",
+   "sources": [
+    {
+     "name": "Federal Judicial Center: Collins, Robert Frederick",
+     "url": "https://www.fjc.gov/history/judges/collins-robert-frederick"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "jcaguilar",
+   "area": "modern",
+   "level": "justice",
+   "state": "CA",
+   "title": "Federal Judge Robert Aguilar (Calif.) convicted of leaking a wiretap and obstruction; convictions reversed in part",
+   "grade": "g3",
+   "date": "1989–1996",
+   "year": 1990,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "Aguilar, a Carter appointee in the Northern District of California, was indicted in 1989 and convicted in 1990 of disclosing a wiretap to a target's associate and obstructing a grand jury investigation tied to a friend's case. The Ninth Circuit en banc overturned the convictions in 1994; in United States v. Aguilar (1995) the Supreme Court reinstated the wiretap-disclosure count but held his false statements to FBI agents did not meet the obstruction statute. The case returned to the lower courts and he left the bench in 1996.",
+   "response": "Aguilar denied wrongdoing and fought the charges through the Supreme Court.",
+   "sources": [
+    {
+     "name": "Ballotpedia: United States v. Robert P. Aguilar (1995)",
+     "url": "https://ballotpedia.org/UNITED_STATES_v._ROBERT_P._AGUILAR_(1995)"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "jccamp",
+   "area": "recent",
+   "level": "justice",
+   "state": "GA",
+   "title": "Federal Judge Jack Camp (Atlanta) pleads guilty to helping a stripper buy drugs; 30 days in prison",
+   "grade": "g1",
+   "date": "2010–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Camp, a Reagan appointee and senior judge in the Northern District of Georgia, was arrested in an FBI sting in October 2010 after buying cocaine and other drugs with a stripper who had become an informant. He pleaded guilty in November 2010 to aiding and abetting a felon's drug possession and resigned as part of the deal. In March 2011 he was sentenced to 30 days in prison and 400 hours of community service; prosecutors later reviewed cases he had handled.",
+   "response": "Camp apologized, and his lawyers attributed his conduct to a bicycle-accident brain injury and bipolar disorder.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/former_federal_judge_gets_30_days_for_helping_stripper_buy_drugs"
+    },
+    {
+     "name": "Ballotpedia: Jack Camp",
+     "url": "https://ballotpedia.org/Jack_Camp"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcfuller",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "Judicial Conference tells House Judge Mark Fuller's wife-beating 'might warrant impeachment' after he resigns",
+   "grade": "g2",
+   "date": "2014–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Fuller, a George W. Bush appointee in the Middle District of Alabama, was arrested in August 2014 after his wife reported he assaulted her in an Atlanta hotel; he entered a pretrial diversion program. The Eleventh Circuit Judicial Council found his conduct might constitute grounds for impeachment, and he resigned effective August 1, 2015. In September 2015 the Judicial Conference certified to the House that impeachment may be warranted, found substantial evidence of physical abuse and that he lied under oath, and said its letter could serve as a public censure.",
+   "response": "Fuller denied lying and resigned without contesting the council's process; Congress did not pursue impeachment after he left office.",
+   "sources": [
+    {
+     "name": "ABA Journal: Judicial Conference calls conduct 'reprehensible'",
+     "url": "https://www.abajournal.com/news/article/former_jurists_conduct_reprehensible_us_judicial_conference_tells_house_jud"
+    },
+    {
+     "name": "Ballotpedia: Mark Fuller",
+     "url": "https://ballotpedia.org/Mark_Fuller"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jccebull",
+   "area": "recent",
+   "level": "justice",
+   "state": "MT",
+   "title": "Ninth Circuit council finds Montana Chief Judge Richard Cebull sent racist and partisan emails; he retires",
+   "grade": "g2",
+   "date": "2012–2014",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Cebull, a George W. Bush appointee, forwarded a racist email about President Obama from his court account in 2012. A special committee found hundreds of inappropriate emails, and on March 15, 2013, the Ninth Circuit Judicial Council publicly reprimanded him and suspended new case assignments for 180 days. He retired in May 2013; the council then withdrew the order as moot, and a Judicial Conference review panel in January 2014 rebuked it for watering down the findings. The committee found no evidence of bias in his rulings.",
+   "response": "Cebull apologized to President Obama, saying the email was 'not intended to be racist' and was sent privately.",
+   "sources": [
+    {
+     "name": "U.S. Courts: Judicial Conference committee decision, complaint 13-01",
+     "url": "https://www.uscourts.gov/file/document/2014/01/complaint-judicial-misconduct-13-01"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/federal_judge_who_sent_racist_email_will_retire"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcnottingham",
+   "area": "recent",
+   "level": "justice",
+   "state": "CO",
+   "title": "Colorado Chief Judge Edward Nottingham resigns amid prostitution complaints; council says he 'may have made false statements'",
+   "grade": "g4",
+   "date": "2008",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Nottingham, a George H. W. Bush appointee and chief judge of the District of Colorado, faced misconduct complaints after reports that he was a client of a Denver prostitution business and that he asked a former escort to mislead investigators. He resigned in October 2008. The Tenth Circuit Judicial Council, after two hearings, dismissed the complaints because of his resignation while stating he may have made false statements to investigators.",
+   "response": "Nottingham said he was 'deeply remorseful for his actions' and denied asking anyone to lie.",
+   "sources": [
+    {
+     "name": "ABA Journal: resigns amid misconduct probe",
+     "url": "https://abajournal.com/news/article/qwest_judge_nottingham_resigns_amid_misconduct_probe"
+    },
+    {
+     "name": "ABA Journal: may have made false statements, order says",
+     "url": "https://www.abajournal.com/news/article/nottingham_may_have_made_false_statements_in_probe_order_says"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcgreylord",
+   "area": "modern",
+   "level": "justice",
+   "state": "IL",
+   "title": "Operation Greylord: 15 Cook County judges convicted of case-fixing bribery",
+   "grade": "g1",
+   "date": "1980–1991",
+   "year": 1984,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "An FBI and U.S. attorney undercover probe, including a bugged judge's chambers and staged fake cases, exposed bribes paid to fix cases in Cook County courts. It produced 92 indictments, including 17 judges, 48 lawyers, police officers, deputy sheriffs and court officials; 15 of the judges were convicted, most others pleaded guilty. Presiding judge Richard LeFevour was convicted on 59 counts and sentenced to 12 years. Cook County judges were then elected on partisan ballots in a Democratic-dominated system.",
+   "response": "Several judges denied wrongdoing at trial; defense lawyers attacked the FBI's use of fabricated cases, which courts upheld.",
+   "sources": [
+    {
+     "name": "FBI: Operation Greylord",
+     "url": "https://www.fbi.gov/history/famous-cases/operation-greylord"
+    },
+    {
+     "name": "Christian Science Monitor (1985)",
+     "url": "https://www.csmonitor.com/layout/set/amphtml/1985/0715/ajudge.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "jcwrinkled",
+   "area": "recent",
+   "level": "justice",
+   "state": "LA",
+   "title": "Operation Wrinkled Robe: Jefferson Parish judges Bodenheimer and Green convicted in bail-bond corruption",
+   "grade": "g1",
+   "date": "1999–2008",
+   "year": 2004,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "The FBI's nine-year probe of the Jefferson Parish, Louisiana, courthouse bugged the chambers of state judges Ronald Bodenheimer and Alan Green. Bodenheimer pleaded guilty and was sentenced to almost four years; Green, the only defendant to go to trial, was convicted of mail fraud over $10,000 from a bail-bond company and got 51 months. Bail bondsman Louis Marcotte III pleaded guilty to racketeering, the probe produced 14–17 convictions, and its evidence later fed the impeachment of federal Judge G. Thomas Porteous, a former judge on the same court.",
+   "response": "Green denied the payment was a bribe; Bodenheimer admitted his crimes at sentencing.",
+   "sources": [
+    {
+     "name": "Metropolitan Crime Commission / Nola.com: What was Operation Wrinkled Robe",
+     "url": "https://metrocrime.org/what-was-operation-wrinkled-robe-fbi-investigated-in-jefferson-parish-for-9-years/"
+    },
+    {
+     "name": "Insurance Journal (2004)",
+     "url": "https://www.insurancejournal.com/news/southcentral/2004/03/19/40290.htm"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jctraffic",
+   "area": "recent",
+   "level": "justice",
+   "state": "PA",
+   "title": "Philadelphia Traffic Court ticket-fixing: judges acquitted of fraud, four convicted of perjury or lying to FBI; court later abolished",
+   "grade": "g1",
+   "date": "2013–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "A 2013 federal indictment charged Philadelphia Traffic Court judges with fixing tickets for politically connected people. In July 2014 a jury acquitted the defendants of conspiracy and mail and wire fraud, but convicted judges Michael Lowry, Robert Mulgrew and Thomasine Tynes of perjury and Willie Singletary of lying to the FBI; two other judges, Hogeland and Miller, pleaded guilty to fraud. Pennsylvania moved the elected court's work to Philadelphia Municipal Court in 2013, and voters abolished it by constitutional amendment in 2016. The court's judges were elected on partisan ballots and were mostly Democrats.",
+   "response": "Defense lawyers argued giving insiders 'consideration' was a long tradition not seen as illegal, and prosecutors' fraud theory failed with the jury.",
+   "sources": [
+    {
+     "name": "U.S. Attorney E.D. Pa.: Jury delivers verdicts",
+     "url": "https://www.justice.gov/usao-edpa/pr/jury-delivers-verdicts-ticket-fixing-trial"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/mixed_verdict_in_traffic_court_corruption_case_2_judges_acquitted_4_convict"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jclouderback",
+   "area": "newdeal",
+   "level": "justice",
+   "state": "CA",
+   "title": "Judge Harold Louderback (Calif.) impeached for receivership favoritism; acquitted",
+   "grade": "im",
+   "date": "1933",
+   "year": 1933,
+   "president": "Franklin D. Roosevelt",
+   "party": "Republican",
+   "finding": "Louderback, a Coolidge appointee in the Northern District of California, was impeached by the House in February 1933 by 183–142 on charges of appointing favored, incompetent receivers who charged excessive fees. The Senate acquitted him on all articles in May 1933.",
+   "response": "Louderback denied favoritism and said the receivers were properly appointed.",
+   "sources": [
+    {
+     "name": "U.S. House History: Impeachment list",
+     "url": "https://history.house.gov/Institution/Impeachment/Impeachment-List/"
+    },
+    {
+     "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
+     "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "jcloughry",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia Chief Justice Allen Loughry (R) convicted of fraud and lying to the FBI; 2 years in prison",
+   "grade": "g1",
+   "date": "2018–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Loughry, elected to the West Virginia Supreme Court as a Republican in 2012, was exposed in 2017 news reports for a $363,000 office renovation, including a $32,000 couch, and for taking home a historic Cass Gilbert desk and using state cars. A federal jury convicted him in October 2018 of mail fraud, wire fraud and lying to the FBI; the judge later acquitted him of witness tampering. He resigned and was sentenced in February 2019 to two years in federal prison.",
+   "response": "Loughry denied wrongdoing and blamed court administrators and other justices for the spending.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. W.Va.: investigation concluded",
+     "url": "https://www.justice.gov/usao-sdwv/pr/us-attorneys-office-concludes-investigation-west-virginia-supreme-court-appeals"
+    },
+    {
+     "name": "WV MetroNews: Loughry sentenced",
+     "url": "https://wvmetronews.com/2019/02/13/loughry-sentenced-to-2-years-in-federal-prison/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "jcketchum",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia Justice Menis Ketchum (D) pleads guilty to wire fraud over state car and fuel card",
+   "grade": "g1",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Ketchum, elected to the West Virginia Supreme Court as a Democrat in 2008, retired in July 2018 as the spending scandal grew. In August 2018 he pleaded guilty to a federal felony wire-fraud count for personal use of a state vehicle and fuel card to commute and golf, and was sentenced to three years of probation and a fine.",
+   "response": "Ketchum accepted responsibility and repaid the state.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. W.Va.: investigation concluded",
+     "url": "https://www.justice.gov/usao-sdwv/pr/us-attorneys-office-concludes-investigation-west-virginia-supreme-court-appeals"
+    },
+    {
+     "name": "Talking Points Memo",
+     "url": "https://talkingpointsmemo.com/news/west-virginia-supreme-court-justice-menis-ketchum-pleads-guilty"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "jcwvimpeach",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia House impeaches all four sitting Supreme Court justices over spending",
+   "grade": "im",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "In August 2018 the Republican-led West Virginia House of Delegates impeached Justices Allen Loughry (R), Robin Davis (D), Margaret Workman (D) and Beth Walker (nonpartisan election) over lavish office renovations, overpayment of senior-status judges and lack of spending controls. Davis retired before trial; Walker was censured but acquitted 32–1 by the Senate; Workman's trial was blocked by an acting state Supreme Court ruling that the articles violated separation of powers. Democrats called the mass impeachment a court takeover, since Gov. Jim Justice (R) appointed the replacements.",
+   "response": "Davis called the process a 'partisan power grab'; House Republicans said it was about accountability for wasted taxpayer money.",
+   "sources": [
+    {
+     "name": "Ballotpedia: Investigation and impeachment of West Virginia justices (2018)",
+     "url": "https://ballotpedia.org/Investigation_and_impeachment_proceedings_of_West_Virginia_Supreme_Court_justices_(2018)"
+    },
+    {
+     "name": "ABA Journal: Walker acquitted",
+     "url": "https://abajournal.com/news/article/west_virginia_justice_acquitted_in_impeachment_vote_as_colleagues_criminal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "jcbenjamin",
+   "area": "recent",
+   "level": "justice",
+   "state": "WV",
+   "title": "Caperton v. Massey: Supreme Court rules Justice Brent Benjamin's refusal to recuse from his top backer's case violated due process",
+   "grade": "g2",
+   "date": "2004–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Massey Energy chairman Don Blankenship spent about $3 million, mostly through the group 'And for the Sake of the Kids,' to help elect Republican Brent Benjamin to the West Virginia Supreme Court in 2004 while Massey appealed a $50 million verdict. Benjamin refused to recuse and cast the deciding vote to overturn the verdict. On June 8, 2009, the U.S. Supreme Court ruled 5–4 that the 'serious risk of actual bias' required recusal under the Due Process Clause, while finding no proof of actual bias.",
+   "response": "Benjamin said he had no bias and that recusal would let parties pick judges; Chief Justice Roberts' dissent warned the new standard was unworkable.",
+   "sources": [
+    {
+     "name": "Justia: Caperton v. A. T. Massey Coal Co., 556 U.S. 868 (2009)",
+     "url": "https://supreme.justia.com/us/556/868/case.html"
+    },
+    {
+     "name": "Brennan Center: Caperton v. Massey",
+     "url": "https://www.brennancenter.org/content/resource/caperton_v_massey/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcmoore03",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "Alabama Chief Justice Roy Moore (R) removed for defying federal order to remove Ten Commandments monument",
+   "grade": "g2",
+   "date": "2001–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Moore, elected chief justice as a Republican in 2000, installed a 5,280-pound Ten Commandments monument in the state judicial building in 2001. After a federal court ruled it violated the Establishment Clause and ordered it removed, Moore refused; the other eight justices had it removed. In November 2003 the Alabama Court of the Judiciary unanimously removed him from office for violating judicial ethics by defying the order.",
+   "response": "Moore said he could not obey an order to deny 'the sovereignty of God' and called the ruling unlawful.",
+   "sources": [
+    {
+     "name": "SPLC report: 'Ten Commandments Judge'",
+     "url": "https://www.splcenter.org/resources/reports/ten-commandments-judge-quarter-century-roy-moores-unconstitutional-efforts-mix-law-and/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/USA/Justice/2016/0507/Why-Alabama-s-chief-justice-was-forced-to-step-down"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcmoore16",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "Roy Moore suspended again for ordering judges to defy same-sex marriage ruling; resigns 2017",
+   "grade": "g2",
+   "date": "2016–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Re-elected chief justice in 2012, Moore issued a January 6, 2016, administrative order telling probate judges they had a 'ministerial duty' not to issue same-sex marriage licenses, months after Obergefell v. Hodges. On September 30, 2016, the Alabama Court of the Judiciary unanimously suspended him without pay for the rest of his term, finding he knew of Obergefell when he issued the order. A special state Supreme Court panel upheld the suspension, and he resigned in April 2017 to run for the U.S. Senate.",
+   "response": "Moore said the order was only a status update on Alabama law and called the case a politically motivated effort by 'radical homosexual and transgender groups.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/09/30/496089488/alabamas-chief-justice-roy-moore-loses-case-over-same-sex-marriage-stance"
+    },
+    {
+     "name": "Ballotpedia: Roy Moore suspension, 2016",
+     "url": "https://ballotpedia.org/Alabama_Supreme_Court_Chief_Justice_Roy_Moore_suspension,_2016"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcgarson",
+   "area": "recent",
+   "level": "justice",
+   "state": "NY",
+   "title": "Brooklyn Supreme Court Justice Gerald Garson (D) convicted of taking bribes to fix divorce cases",
+   "grade": "g1",
+   "date": "2003–2007",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Garson, elected a New York State Supreme Court justice in Brooklyn through the Kings County Democratic organization, was caught on hidden cameras in his chambers taking cash, cigars and meals from a 'fixer' who steered divorce cases and coached a litigant's lawyer. A jury convicted him in April 2007 of third-degree bribe receiving and two counts of receiving rewards for official misconduct, acquitting him on four lesser counts. He was sentenced in June 2007 to 3 to 10 years and served until December 2009; the fixer and a court officer were also convicted.",
+   "response": "Garson's lawyers argued the gifts were friendship, not payment, and that he was entrapped; he later expressed remorse at sentencing.",
+   "sources": [
+    {
+     "name": "ABA Journal: Ex-N.Y. judge gets up to 10 years",
+     "url": "https://www.abajournal.com/news/article/ex_ny_judge_gets_up_to_10_years_in_prison"
+    },
+    {
+     "name": "New York Sun",
+     "url": "https://www.nysun.com/article/new-york-garson-is-guilty-of-bribery-for-unequal-justice"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcdelaughter",
+   "area": "recent",
+   "level": "justice",
+   "state": "MS",
+   "title": "Mississippi Judge Bobby DeLaughter pleads guilty to lying to FBI in Scruggs judicial-bribery probe",
+   "grade": "g1",
+   "date": "2008–2010",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Prosecutors alleged trial lawyer Richard Scruggs's team paid former district attorney Ed Peters $1 million to influence Hinds County Circuit Judge Bobby DeLaughter in a fee dispute, Wilson v. Scruggs, with the hope of a federal judgeship dangled. DeLaughter pleaded guilty in July 2009 to obstruction for falsely telling the FBI he never spoke to Peters about the case; conspiracy and mail-fraud counts were dropped. He was sentenced to 18 months, and the Mississippi Supreme Court removed him from the bench in 2010. Mississippi judges are elected on nonpartisan ballots.",
+   "response": "DeLaughter admitted lying to the FBI but denied taking any bribe; his lawyers said he was not paid.",
+   "sources": [
+    {
+     "name": "FBI Jackson: DeLaughter pleads guilty (2009)",
+     "url": "https://www.fbi.gov/jackson/press-releases/2009/ja073009.htm"
+    },
+    {
+     "name": "Jackson Free Press: sentenced to 18 months",
+     "url": "https://jacksonfreepress.com/news/2009/nov/13/delaughter-sentenced-to-18-months"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcminor",
+   "area": "recent",
+   "level": "justice",
+   "state": "MS",
+   "title": "Mississippi judges Whitfield and Teel convicted with lawyer Paul Minor of judicial bribery; political-prosecution claim disputed",
+   "grade": "g1",
+   "date": "2003–2009",
+   "year": 2007,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Federal prosecutors charged that Gulf Coast trial lawyer Paul Minor guaranteed loans and gave other benefits to state judges John Whitfield and Walter 'Wes' Teel in exchange for favorable rulings. After a 2005 trial ended in hung juries, a 2007 retrial convicted all three. The Fifth Circuit reversed some federal-program bribery counts in 2009 but upheld most convictions, and the Supreme Court declined review. Mississippi judges are elected on nonpartisan ballots.",
+   "response": "Minor, a major Democratic donor, told the House Judiciary Committee in 2007 he was selectively prosecuted by the Bush Justice Department; the department said the case rested on evidence of bribery.",
+   "sources": [
+    {
+     "name": "Justice Department (2007)",
+     "url": "https://www.justice.gov/archive/opa/pr/2007/September/07_crm_695.html"
+    },
+    {
+     "name": "Harper's (2007): defense critique",
+     "url": "https://harpers.org/2007/10/a-minor-injustice-why-paul-minor"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jckeller",
+   "area": "recent",
+   "level": "justice",
+   "state": "TX",
+   "title": "Texas Presiding Judge Sharon Keller (R) warned for refusing a late filing on execution day: 'We close at 5'",
+   "grade": "g3",
+   "date": "2007–2010",
+   "year": 2010,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "On September 25, 2007, lawyers for death-row prisoner Michael Richard asked to file a late appeal after the U.S. Supreme Court took up a lethal-injection case that day; Keller, elected as a Republican to the Court of Criminal Appeals, said the clerk's office closed at 5 p.m., and Richard was executed that evening. The State Commission on Judicial Conduct charged her and on July 16, 2010, issued a public warning for conduct that 'casts public discredit on the judiciary.' A special court of review later dismissed the warning on procedural grounds.",
+   "response": "Keller said she followed court procedure, that Richard's lawyers could have contacted other judges, and that she was being singled out.",
+   "sources": [
+    {
+     "name": "Death Penalty Information Center",
+     "url": "https://deathpenaltyinfo.org/news/chief-texas-judge-reprimanded-for-discrediting-the-judiciary-in-death-penalty-case"
+    },
+    {
+     "name": "Dallas Morning News",
+     "url": "https://dallasnews.com/news/texas/2010/07/16/judge-sharon-keller-reprimanded-for-conduct-related-to-2007-stay-of-execution-filing"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcporngate",
+   "area": "recent",
+   "level": "justice",
+   "state": "PA",
+   "title": "Pennsylvania 'Porngate': Justices Seamus McCaffery (D) and Michael Eakin (R) resign over lewd emails",
+   "grade": "g2",
+   "date": "2014–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Emails released from the state attorney general's office in 2014 showed officials, judges and prosecutors trading sexually explicit, racist and misogynist messages. Justice Seamus McCaffery, a Democrat, was suspended by his colleagues in October 2014 and resigned after reports he sent more than 200 explicit emails. Justice Michael Eakin, a Republican, resigned in March 2016 before trial in the Court of Judicial Discipline, which then fined him $50,000, likening it to a six-month unpaid suspension; he kept his pension.",
+   "response": "Eakin apologized and said the emails were private jokes among friends; McCaffery apologized and accused Chief Justice Castille of a vendetta.",
+   "sources": [
+    {
+     "name": "ABA Journal: Eakin fined $50K",
+     "url": "https://www.abajournal.com/news/article/former_state_supreme_court_judge_fined_50k_over_objectionable_emails_but_ke"
+    },
+    {
+     "name": "Jurist (2016)",
+     "url": "https://www.jurist.org/news/2016/03/pennsylvania-supreme-court-justice-resigns-over-e-mail-scandal/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "jcmurguia",
+   "area": "trump1",
+   "level": "justice",
+   "state": "KS",
+   "title": "Tenth Circuit reprimands Judge Carlos Murguia for sexually harassing court employees; he resigns",
+   "grade": "g2",
+   "date": "2019–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Murguia, a Clinton appointee in the District of Kansas, was publicly reprimanded by the Tenth Circuit Judicial Council in September 2019 for sexually harassing judiciary employees, an extramarital relationship with a felon on probation, and habitual lateness that wasted the time of lawyers and juries. After House Judiciary members questioned whether a reprimand was enough, he announced in February 2020 he would resign effective April 1, 2020, without pension.",
+   "response": "Murguia apologized for his actions in his resignation letter to President Trump.",
+   "sources": [
+    {
+     "name": "Tenth Circuit Judicial Council order",
+     "url": "https://www.ca10.uscourts.gov/sites/ca10/files/misconduct/10-18-90022.J.pdf"
+    },
+    {
+     "name": "KCUR",
+     "url": "https://www.kcur.org/post/federal-judge-kansas-city-kansas-resigns-following-reprimand-sexual-harassment"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "jcceta",
+   "area": "biden",
+   "level": "justice",
+   "title": "Courthouse Ethics and Transparency Act requires federal judges to report stock trades within 45 days",
+   "grade": "ac",
+   "date": "2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "After a 2021 Wall Street Journal investigation found 131 federal judges had heard cases involving companies they or their families owned stock in, a bipartisan bill led by Sens. Chris Coons (D) and John Cornyn (R) passed both chambers and was signed by President Biden in May 2022. It applies STOCK Act-style rules to federal judges: periodic transaction reports for trades over $1,000 within 45 days, and a searchable online database of judges' financial disclosures. It does not change recusal rules or create enforcement for the Supreme Court beyond disclosure.",
+   "response": "The Judicial Conference supported the disclosure database; critics said the law left recusal enforcement to judges themselves.",
+   "sources": [
+    {
+     "name": "Sen. Coons press release (May 13, 2022)",
+     "url": "https://www.coons.senate.gov/news/press-releases/coons-cornyn-bill-to-apply-stock-act-requirements-to-federal-judges-signed-into-law"
+    },
+    {
+     "name": "Duke Judicature: CETA's new obligations",
+     "url": "https://judicature.duke.edu/articles/the-courthouse-ethics-and-transparency-act-new-obligations-for-federal-judges/"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/new-law-imposes-tougher-stock-disclosure-requirements-on-judges-separate-ethics-bill-faces-steep-climb"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "jcclaustro",
+   "area": "trump2",
+   "level": "justice",
+   "state": "CA",
+   "title": "Orange County Judge Israel Claustro resigns and pleads guilty to workers' comp mail fraud",
+   "grade": "g1",
+   "date": "2026",
+   "year": 2026,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Federal prosecutors charged Orange County Superior Court Judge Israel Claustro on January 7, 2026, with secretly running a medical corporation that used a previously convicted, suspended physician to produce reports billed to California's Subsequent Injuries Benefits Trust Fund. He agreed to resign and pleaded guilty to one count of mail fraud on January 12, 2026; prosecutors cited a $38,670 loss. California judges are elected on nonpartisan ballots.",
+   "response": "Claustro admitted the scheme in his plea agreement; no further public statement found.",
+   "sources": [
+    {
+     "name": "U.S. Attorney C.D. Cal.",
+     "url": "https://www.justice.gov/usao-cdca/pr/orange-county-judge-agrees-plead-guilty-knowingly-paying-convicted-doctor-work-workers"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/california-judge-to-resign-after-paying-convicted-doctor-to-work-on-workers-comp-cases"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump2"
   }
  ],
  "links": [
@@ -72885,6 +73667,195 @@
    "to": "pbkingfed",
    "type": "timing_or_shared_actors",
    "why": "Both involve Los Angeles police-community relations; recommendations for civilian oversight of the LAPD recur from McCone to the King era."
+  },
+  {
+   "id": "L2679",
+   "from": "jccollins",
+   "to": "scporteous",
+   "type": "timing_or_shared_actors",
+   "why": "Porteous was appointed in 1994 to the Eastern District of Louisiana seat Collins vacated after his bribery conviction, and was later impeached and removed himself."
+  },
+  {
+   "id": "L2680",
+   "from": "jcwrinkled",
+   "to": "scporteous",
+   "type": "documented_sequence",
+   "why": "Operation Wrinkled Robe's evidence about Jefferson Parish bail-bond favors from Porteous's years on that state court fed the 2010 impeachment articles against him."
+  },
+  {
+   "id": "L2681",
+   "from": "jcwrinkled",
+   "to": "jccollins",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Louisiana judicial bribery cases in the New Orleans area, a decade apart, with no shared defendants."
+  },
+  {
+   "id": "L2682",
+   "from": "jcgreylord",
+   "to": "jcwrinkled",
+   "type": "timing_or_shared_actors",
+   "why": "Both were FBI undercover probes that bugged state judges' chambers to expose case-fixing bribes."
+  },
+  {
+   "id": "L2683",
+   "from": "jcgreylord",
+   "to": "ckerner",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Illinois judicial corruption cases; Kerner was a sitting Seventh Circuit judge when convicted in 1973 for racetrack-stock bribery as governor."
+  },
+  {
+   "id": "L2684",
+   "from": "jcgarson",
+   "to": "jcgreylord",
+   "type": "timing_or_shared_actors",
+   "why": "Both involve elected, party-backed state trial judges caught on hidden recordings taking payments to influence cases."
+  },
+  {
+   "id": "L2685",
+   "from": "jctraffic",
+   "to": "snkidscash",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Pennsylvania judicial corruption scandals of the same era that led to court reforms."
+  },
+  {
+   "id": "L2686",
+   "from": "jcporngate",
+   "to": "snoriemelvin",
+   "type": "timing_or_shared_actors",
+   "why": "Orie Melvin's 2013 conviction and the 2014–2016 email resignations removed three Pennsylvania Supreme Court justices within four years."
+  },
+  {
+   "id": "L2687",
+   "from": "jcporngate",
+   "to": "snlarsen",
+   "type": "timing_or_shared_actors",
+   "why": "Larsen's 1994 impeachment was the earlier removal of a Pennsylvania Supreme Court justice for misconduct."
+  },
+  {
+   "id": "L2688",
+   "from": "jcloughry",
+   "to": "jcwvimpeach",
+   "type": "documented_sequence",
+   "why": "The reporting on Loughry's office renovation and state-property use triggered the 2018 legislative impeachment of the whole court."
+  },
+  {
+   "id": "L2689",
+   "from": "jcketchum",
+   "to": "jcwvimpeach",
+   "type": "documented_sequence",
+   "why": "Ketchum retired and pleaded guilty as the spending investigation that produced the impeachments widened."
+  },
+  {
+   "id": "L2690",
+   "from": "jcbenjamin",
+   "to": "zblankenship",
+   "type": "timing_or_shared_actors",
+   "why": "The same Massey CEO whose campaign spending required Benjamin's recusal was later convicted of mine-safety conspiracy after the Upper Big Branch disaster."
+  },
+  {
+   "id": "L2691",
+   "from": "jcbenjamin",
+   "to": "jcwvimpeach",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern public trust in the elected West Virginia Supreme Court; no shared misconduct."
+  },
+  {
+   "id": "L2692",
+   "from": "jcmoore16",
+   "to": "jcmoore03",
+   "type": "documented_sequence",
+   "why": "Moore was re-elected after his 2003 removal and was suspended again in 2016 for a second defiance of federal constitutional rulings."
+  },
+  {
+   "id": "L2693",
+   "from": "jcdelaughter",
+   "to": "jcminor",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Mississippi judicial-bribery cases involving prominent trial lawyers prosecuted in the 2000s."
+  },
+  {
+   "id": "L2694",
+   "from": "jcceta",
+   "to": "scwsjstocks",
+   "type": "documented_sequence",
+   "why": "Congress wrote the Courthouse Ethics and Transparency Act in direct response to the Wall Street Journal's findings on judges' stock conflicts."
+  },
+  {
+   "id": "L2695",
+   "from": "jcceta",
+   "to": "scthomascrow",
+   "type": "timing_or_shared_actors",
+   "why": "CETA covers trade disclosure only; the later Thomas gift revelations renewed calls for Supreme Court ethics rules it did not address."
+  },
+  {
+   "id": "L2696",
+   "from": "jcfuller",
+   "to": "sckindred",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal judges who resigned after circuit councils documented serious personal misconduct."
+  },
+  {
+   "id": "L2697",
+   "from": "jcmurguia",
+   "to": "sckozinski",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal judges whose workplace sexual-misconduct cases fueled congressional scrutiny of how the judiciary disciplines its own."
+  },
+  {
+   "id": "L2698",
+   "from": "jccebull",
+   "to": "jcnottingham",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases ended when the judge retired, after which the circuit councils dismissed or withdrew misconduct findings as moot."
+  },
+  {
+   "id": "L2699",
+   "from": "jccamp",
+   "to": "sckent",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal judges who pleaded guilty to crimes and left the bench, Kent in 2009 and Camp in 2010."
+  },
+  {
+   "id": "L2700",
+   "from": "jchumphreys",
+   "to": "jcpickering",
+   "type": "timing_or_shared_actors",
+   "why": "Pickering and Humphreys were the first two federal judges removed by Senate conviction."
+  },
+  {
+   "id": "L2701",
+   "from": "jcpeck",
+   "to": "hchase",
+   "type": "timing_or_shared_actors",
+   "why": "After Chase's 1805 acquittal, Peck's 1831 acquittal was the next judicial impeachment to fail in the Senate."
+  },
+  {
+   "id": "L2702",
+   "from": "jcswayne",
+   "to": "fearchbald",
+   "type": "timing_or_shared_actors",
+   "why": "Swayne was acquitted in 1905 over expense and railroad-car favors; Archbald was removed in 1913 over business deals with litigants."
+  },
+  {
+   "id": "L2703",
+   "from": "jcenglish",
+   "to": "jclouderback",
+   "type": "timing_or_shared_actors",
+   "why": "Both were impeached over steering bankruptcy or receivership business to favored people; one resigned, one was acquitted."
+  },
+  {
+   "id": "L2704",
+   "from": "jcclaustro",
+   "to": "scdugan",
+   "type": "timing_or_shared_actors",
+   "why": "Both are state trial judges convicted in federal court in 2025–2026."
+  },
+  {
+   "id": "L2705",
+   "from": "jcaguilar",
+   "to": "scwalternixon",
+   "type": "timing_or_shared_actors",
+   "why": "Both are federal judges prosecuted while in office in the late 1980s; Nixon was convicted of perjury, while Aguilar's convictions were reversed in part."
   }
  ],
  "threads": [

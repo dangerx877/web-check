@@ -2677,3 +2677,30 @@ L2675,sw6watts,pblariots92,timing_or_shared_actors,"South Los Angeles saw major 
 L2676,sw6kernerreport,pblariots92,timing_or_shared_actors,The 1992 unrest was widely compared to the conditions and police grievances the Kerner report described.
 L2677,sw6kernerreport,ckerner,timing_or_shared_actors,"Shared actor: Otto Kerner, who chaired the commission, was later convicted over racetrack stock."
 L2678,sw6watts,pbkingfed,timing_or_shared_actors,Both involve Los Angeles police-community relations; recommendations for civilian oversight of the LAPD recur from McCone to the King era.
+L2679,jccollins,scporteous,timing_or_shared_actors,"Porteous was appointed in 1994 to the Eastern District of Louisiana seat Collins vacated after his bribery conviction, and was later impeached and removed himself."
+L2680,jcwrinkled,scporteous,documented_sequence,Operation Wrinkled Robe's evidence about Jefferson Parish bail-bond favors from Porteous's years on that state court fed the 2010 impeachment articles against him.
+L2681,jcwrinkled,jccollins,timing_or_shared_actors,"Both are Louisiana judicial bribery cases in the New Orleans area, a decade apart, with no shared defendants."
+L2682,jcgreylord,jcwrinkled,timing_or_shared_actors,Both were FBI undercover probes that bugged state judges' chambers to expose case-fixing bribes.
+L2683,jcgreylord,ckerner,timing_or_shared_actors,Both are Illinois judicial corruption cases; Kerner was a sitting Seventh Circuit judge when convicted in 1973 for racetrack-stock bribery as governor.
+L2684,jcgarson,jcgreylord,timing_or_shared_actors,"Both involve elected, party-backed state trial judges caught on hidden recordings taking payments to influence cases."
+L2685,jctraffic,snkidscash,timing_or_shared_actors,Both are Pennsylvania judicial corruption scandals of the same era that led to court reforms.
+L2686,jcporngate,snoriemelvin,timing_or_shared_actors,Orie Melvin's 2013 conviction and the 2014–2016 email resignations removed three Pennsylvania Supreme Court justices within four years.
+L2687,jcporngate,snlarsen,timing_or_shared_actors,Larsen's 1994 impeachment was the earlier removal of a Pennsylvania Supreme Court justice for misconduct.
+L2688,jcloughry,jcwvimpeach,documented_sequence,The reporting on Loughry's office renovation and state-property use triggered the 2018 legislative impeachment of the whole court.
+L2689,jcketchum,jcwvimpeach,documented_sequence,Ketchum retired and pleaded guilty as the spending investigation that produced the impeachments widened.
+L2690,jcbenjamin,zblankenship,timing_or_shared_actors,The same Massey CEO whose campaign spending required Benjamin's recusal was later convicted of mine-safety conspiracy after the Upper Big Branch disaster.
+L2691,jcbenjamin,jcwvimpeach,timing_or_shared_actors,Both concern public trust in the elected West Virginia Supreme Court; no shared misconduct.
+L2692,jcmoore16,jcmoore03,documented_sequence,Moore was re-elected after his 2003 removal and was suspended again in 2016 for a second defiance of federal constitutional rulings.
+L2693,jcdelaughter,jcminor,timing_or_shared_actors,Both are Mississippi judicial-bribery cases involving prominent trial lawyers prosecuted in the 2000s.
+L2694,jcceta,scwsjstocks,documented_sequence,Congress wrote the Courthouse Ethics and Transparency Act in direct response to the Wall Street Journal's findings on judges' stock conflicts.
+L2695,jcceta,scthomascrow,timing_or_shared_actors,CETA covers trade disclosure only; the later Thomas gift revelations renewed calls for Supreme Court ethics rules it did not address.
+L2696,jcfuller,sckindred,timing_or_shared_actors,Both are federal judges who resigned after circuit councils documented serious personal misconduct.
+L2697,jcmurguia,sckozinski,timing_or_shared_actors,Both are federal judges whose workplace sexual-misconduct cases fueled congressional scrutiny of how the judiciary disciplines its own.
+L2698,jccebull,jcnottingham,timing_or_shared_actors,"Both cases ended when the judge retired, after which the circuit councils dismissed or withdrew misconduct findings as moot."
+L2699,jccamp,sckent,timing_or_shared_actors,"Both are federal judges who pleaded guilty to crimes and left the bench, Kent in 2009 and Camp in 2010."
+L2700,jchumphreys,jcpickering,timing_or_shared_actors,Pickering and Humphreys were the first two federal judges removed by Senate conviction.
+L2701,jcpeck,hchase,timing_or_shared_actors,"After Chase's 1805 acquittal, Peck's 1831 acquittal was the next judicial impeachment to fail in the Senate."
+L2702,jcswayne,fearchbald,timing_or_shared_actors,Swayne was acquitted in 1905 over expense and railroad-car favors; Archbald was removed in 1913 over business deals with litigants.
+L2703,jcenglish,jclouderback,timing_or_shared_actors,"Both were impeached over steering bankruptcy or receivership business to favored people; one resigned, one was acquitted."
+L2704,jcclaustro,scdugan,timing_or_shared_actors,Both are state trial judges convicted in federal court in 2025–2026.
+L2705,jcaguilar,scwalternixon,timing_or_shared_actors,"Both are federal judges prosecuted while in office in the late 1980s; Nixon was convicted of perjury, while Aguilar's convictions were reversed in part."
