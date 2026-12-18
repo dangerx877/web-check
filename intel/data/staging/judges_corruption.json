@@ -313,13 +313,13 @@
    "area": "recent",
    "level": "justice",
    "state": "PA",
-   "title": "Philadelphia Traffic Court ticket-fixing: judges acquitted of fraud, four convicted of perjury or lying to FBI; court abolished",
+   "title": "Philadelphia Traffic Court ticket-fixing: judges acquitted of fraud, four convicted of perjury or lying to FBI; court later abolished",
    "grade": "g1",
    "date": "2013–2014",
    "year": 2014,
    "president": "Barack Obama",
    "party": "Democratic",
-   "finding": "A 2013 federal indictment charged Philadelphia Traffic Court judges with fixing tickets for politically connected people. In July 2014 a jury acquitted the defendants of conspiracy and mail and wire fraud, but convicted judges Michael Lowry, Robert Mulgrew and Thomasine Tynes of perjury and Willie Singletary of lying to the FBI; two other judges, Hogeland and Miller, pleaded guilty to fraud. Pennsylvania abolished the elected court in 2013, moving its work to Municipal Court. The court's judges were elected on partisan ballots and were mostly Democrats.",
+   "finding": "A 2013 federal indictment charged Philadelphia Traffic Court judges with fixing tickets for politically connected people. In July 2014 a jury acquitted the defendants of conspiracy and mail and wire fraud, but convicted judges Michael Lowry, Robert Mulgrew and Thomasine Tynes of perjury and Willie Singletary of lying to the FBI; two other judges, Hogeland and Miller, pleaded guilty to fraud. Pennsylvania moved the elected court's work to Philadelphia Municipal Court in 2013, and voters abolished it by constitutional amendment in 2016. The court's judges were elected on partisan ballots and were mostly Democrats.",
    "response": "Defense lawyers argued giving insiders 'consideration' was a long tradition not seen as illegal, and prosecutors' fraud theory failed with the jury.",
    "sources": [
     {
@@ -353,6 +353,150 @@
     {
      "name": "Constitution Annotated (Cornell LII): Judicial impeachments",
      "url": "https://law.cornell.edu/constitution-conan/article-2/section-4/judicial-impeachments"
+    }
+   ]
+  },
+  {
+   "id": "jcloughry",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia Chief Justice Allen Loughry (R) convicted of fraud and lying to the FBI; 2 years in prison",
+   "grade": "g1",
+   "date": "2018–2019",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Loughry, elected to the West Virginia Supreme Court as a Republican in 2012, was exposed in 2017 news reports for a $363,000 office renovation, including a $32,000 couch, and for taking home a historic Cass Gilbert desk and using state cars. A federal jury convicted him in October 2018 of mail fraud, wire fraud and lying to the FBI; the judge later acquitted him of witness tampering. He resigned and was sentenced in February 2019 to two years in federal prison.",
+   "response": "Loughry denied wrongdoing and blamed court administrators and other justices for the spending.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. W.Va.: investigation concluded",
+     "url": "https://www.justice.gov/usao-sdwv/pr/us-attorneys-office-concludes-investigation-west-virginia-supreme-court-appeals"
+    },
+    {
+     "name": "WV MetroNews: Loughry sentenced",
+     "url": "https://wvmetronews.com/2019/02/13/loughry-sentenced-to-2-years-in-federal-prison/"
+    }
+   ]
+  },
+  {
+   "id": "jcketchum",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia Justice Menis Ketchum (D) pleads guilty to wire fraud over state car and fuel card",
+   "grade": "g1",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Ketchum, elected to the West Virginia Supreme Court as a Democrat in 2008, retired in July 2018 as the spending scandal grew. In August 2018 he pleaded guilty to a federal felony wire-fraud count for personal use of a state vehicle and fuel card to commute and golf, and was sentenced to three years of probation and a fine.",
+   "response": "Ketchum accepted responsibility and repaid the state.",
+   "sources": [
+    {
+     "name": "U.S. Attorney S.D. W.Va.: investigation concluded",
+     "url": "https://www.justice.gov/usao-sdwv/pr/us-attorneys-office-concludes-investigation-west-virginia-supreme-court-appeals"
+    },
+    {
+     "name": "Talking Points Memo",
+     "url": "https://talkingpointsmemo.com/news/west-virginia-supreme-court-justice-menis-ketchum-pleads-guilty"
+    }
+   ]
+  },
+  {
+   "id": "jcwvimpeach",
+   "area": "trump1",
+   "level": "justice",
+   "state": "WV",
+   "title": "West Virginia House impeaches all four sitting Supreme Court justices over spending",
+   "grade": "im",
+   "date": "2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Both",
+   "finding": "In August 2018 the Republican-led West Virginia House of Delegates impeached Justices Allen Loughry (R), Robin Davis (D), Margaret Workman (D) and Beth Walker (nonpartisan election) over lavish office renovations, overpayment of senior-status judges and lack of spending controls. Davis retired before trial; Walker was censured but acquitted 32–1 by the Senate; Workman's trial was blocked by an acting state Supreme Court ruling that the articles violated separation of powers. Democrats called the mass impeachment a court takeover, since Gov. Jim Justice (R) appointed the replacements.",
+   "response": "Davis called the process a 'partisan power grab'; House Republicans said it was about accountability for wasted taxpayer money.",
+   "sources": [
+    {
+     "name": "Ballotpedia: Investigation and impeachment of West Virginia justices (2018)",
+     "url": "https://ballotpedia.org/Investigation_and_impeachment_proceedings_of_West_Virginia_Supreme_Court_justices_(2018)"
+    },
+    {
+     "name": "ABA Journal: Walker acquitted",
+     "url": "https://abajournal.com/news/article/west_virginia_justice_acquitted_in_impeachment_vote_as_colleagues_criminal"
+    }
+   ]
+  },
+  {
+   "id": "jcbenjamin",
+   "area": "recent",
+   "level": "justice",
+   "state": "WV",
+   "title": "Caperton v. Massey: Supreme Court rules Justice Brent Benjamin's refusal to recuse from his top backer's case violated due process",
+   "grade": "g2",
+   "date": "2004–2009",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Massey Energy chairman Don Blankenship spent about $3 million, mostly through the group 'And for the Sake of the Kids,' to help elect Republican Brent Benjamin to the West Virginia Supreme Court in 2004 while Massey appealed a $50 million verdict. Benjamin refused to recuse and cast the deciding vote to overturn the verdict. On June 8, 2009, the U.S. Supreme Court ruled 5–4 that the 'serious risk of actual bias' required recusal under the Due Process Clause, while finding no proof of actual bias.",
+   "response": "Benjamin said he had no bias and that recusal would let parties pick judges; Chief Justice Roberts' dissent warned the new standard was unworkable.",
+   "sources": [
+    {
+     "name": "Justia: Caperton v. A. T. Massey Coal Co., 556 U.S. 868 (2009)",
+     "url": "https://supreme.justia.com/us/556/868/case.html"
+    },
+    {
+     "name": "Brennan Center: Caperton v. Massey",
+     "url": "https://www.brennancenter.org/content/resource/caperton_v_massey/"
+    }
+   ]
+  },
+  {
+   "id": "jcmoore03",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "Alabama Chief Justice Roy Moore (R) removed for defying federal order to remove Ten Commandments monument",
+   "grade": "g2",
+   "date": "2001–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Republican",
+   "finding": "Moore, elected chief justice as a Republican in 2000, installed a 5,280-pound Ten Commandments monument in the state judicial building in 2001. After a federal court ruled it violated the Establishment Clause and ordered it removed, Moore refused; the other eight justices had it removed. In November 2003 the Alabama Court of the Judiciary unanimously removed him from office for violating judicial ethics by defying the order.",
+   "response": "Moore said he could not obey an order to deny 'the sovereignty of God' and called the ruling unlawful.",
+   "sources": [
+    {
+     "name": "SPLC report: 'Ten Commandments Judge'",
+     "url": "https://www.splcenter.org/resources/reports/ten-commandments-judge-quarter-century-roy-moores-unconstitutional-efforts-mix-law-and/"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/USA/Justice/2016/0507/Why-Alabama-s-chief-justice-was-forced-to-step-down"
+    }
+   ]
+  },
+  {
+   "id": "jcmoore16",
+   "area": "recent",
+   "level": "justice",
+   "state": "AL",
+   "title": "Roy Moore suspended again for ordering judges to defy same-sex marriage ruling; resigns 2017",
+   "grade": "g2",
+   "date": "2016–2017",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Re-elected chief justice in 2012, Moore issued a January 6, 2016, administrative order telling probate judges they had a 'ministerial duty' not to issue same-sex marriage licenses, months after Obergefell v. Hodges. On September 30, 2016, the Alabama Court of the Judiciary unanimously suspended him without pay for the rest of his term, finding he knew of Obergefell when he issued the order. A special state Supreme Court panel upheld the suspension, and he resigned in April 2017 to run for the U.S. Senate.",
+   "response": "Moore said the order was only a status update on Alabama law and called the case a politically motivated effort by 'radical homosexual and transgender groups.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/09/30/496089488/alabamas-chief-justice-roy-moore-loses-case-over-same-sex-marriage-stance"
+    },
+    {
+     "name": "Ballotpedia: Roy Moore suspension, 2016",
+     "url": "https://ballotpedia.org/Alabama_Supreme_Court_Chief_Justice_Roy_Moore_suspension,_2016"
     }
    ]
   }

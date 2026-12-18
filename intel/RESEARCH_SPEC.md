@@ -75,3 +75,5 @@ level "legislature" = state legislators and state legislatures (lane "State legi
 level "prisons" = federal and state prisons, local jails, private prison companies and their staff (lane "Prisons and jails"). Sheriffs go under "police" for policing and under "prisons" when the item is about running a jail.
 
 level "justice" = judges (federal and state) and prosecutors (U.S. attorneys, district attorneys, state attorneys general acting as prosecutors) for misconduct or corruption (lane "Judges and prosecutors"). Court rulings themselves stay under "courts". For a judge, party = party of the appointing president or governor, or of the judge if elected on a party ballot; for an elected prosecutor, their party.
+
+Optional field "theme": "civilrights" marks civil-rights-era items (1940s–1970s abuses and the responses). Unlike "collection" it does not move the item to another row; the Find panel's Topic menu filters on it.

@@ -192,7 +192,7 @@ cryan	2006	state	Republican	IL	g1	Gov. George Ryan (R) convicted in 'licenses fo
 cblago	2011	state	Democratic	IL	g1	Gov. Rod Blagojevich (D) impeached, convicted; commuted 2020, pardoned 2025
 cedwards	2000	state	Democratic	LA	g1	Ex-Gov. Edwin Edwards (D) convicted of casino-license extortion
 csilver	2018	legislature	Democratic	NY	g1	NY Assembly Speaker Sheldon Silver (D) convicted twice
-cskelos	2018	state	Republican	NY	g1	NY Senate Majority Leader Dean Skelos (R) convicted twice
+cskelos	2018	legislature	Republican	NY	g1	NY Senate Majority Leader Dean Skelos (R) convicted twice
 ccuomo	2021	state	Democratic	NY	g4	Gov. Andrew Cuomo (D) resigns after attorney general report
 chouseholder	2023	legislature	Republican	OH	g1	Ohio Speaker Larry Householder (R) convicted in $60M HB6 bribery
 cmcdonnellva	2014	state	Republican	VA	g3	Gov. Bob McDonnell (R) convicted on gifts; vacated by Supreme Court
@@ -203,7 +203,7 @@ csiegelman	2006	state	Democratic	AL	g1	Ex-Gov. Don Siegelman (D) and HealthSouth
 crowland	2004	state	Republican	CT	g1	Gov. John Rowland (R) resigns, convicted twice
 cbridgegate	2016	state	Republican	NJ	g3	Bridgegate: Christie (R) aides convicted, then reversed
 cboptrot	1993	legislature	Both	KY	g1	Operation Boptrot: Kentucky legislators convicted
-cbonusgate	2012	state	Both	PA	g1	Pennsylvania 'Bonusgate' and 'Computergate' convictions
+cbonusgate	2012	legislature	Both	PA	g1	Pennsylvania 'Bonusgate' and 'Computergate' convictions
 csymington	1997	state	Republican	AZ	g3	Gov. Fife Symington (R) convicted, reversed, pardoned
 csansom	2009	legislature	Republican	FL	g3	Florida Speaker Ray Sansom (R) charged; case dropped
 cgillum	2023	state	Democratic	FL	g3	Andrew Gillum (D) acquitted; fraud counts dismissed
@@ -1138,7 +1138,7 @@ s1vtjaypeak	2022	state	None	VT	g1	Jay Peak EB-5 fraud: owner Ariel Quiros gets 5
 s1vtrandall	2006	state	Both	VT	lw	Randall v. Sorrell: Supreme Court strikes Vermont's campaign spending and contribution limits
 s1deaddicks	1901	state	Republican	DE	g4	'Gas' Addicks's bid to buy a U.S. Senate seat leaves Delaware unrepresented
 s1demcguiness	2022	state	Democratic	DE	g1	Delaware Auditor Kathy McGuiness (D) convicted of misdemeanors over hiring her daughter
-s1nybruno	2014	state	Republican	NY	g3	NY Senate Majority Leader Joseph Bruno (R): honest-services conviction vacated after Skilling, acquitted on retrial
+s1nybruno	2014	legislature	Republican	NY	g3	NY Senate Majority Leader Joseph Bruno (R): honest-services conviction vacated after Skilling, acquitted on retrial
 s1nybenjamin	2025	state	Democratic	NY	g3	Lt. Gov. Brian Benjamin (D) resigns over federal bribery charges; case dropped in 2025
 s1nysulzer	1913	state	Democratic	NY	im	Gov. William Sulzer (D) impeached and removed after breaking with Tammany
 s1nyseabury	1931	state	Democratic	NY	g2	Seabury investigations expose Tammany-era court and city corruption in New York
@@ -1210,7 +1210,7 @@ s2burke	2023	state	Democratic	IL	g1	Chicago Ald. Ed Burke (D), longest-serving a
 s2hodge	1956	state	Republican	IL	g1	Illinois Auditor Orville Hodge (R) pleads guilty to embezzling state funds; office later abolished
 s2lensmall	1922	state	Republican	IL	g3	Illinois Gov. Len Small (R) acquitted of embezzling state interest; civil court orders repayment
 s2pdouglas	1984	state	Republican	NE	im	Nebraska Attorney General Paul Douglas (R) impeached over Commonwealth Savings dealings; acquitted, perjury conviction reversed
-s2kssenate	1873	state	Republican	KS	g2	Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses
+s2kssenate	1873	legislature	Republican	KS	g2	Kansas legislators bribed in U.S. Senate elections: Caldwell resigns, Pomeroy's bid collapses
 s2waltz	2020	legislature	Republican	IN	g1	Indiana state Sen. Brent Waltz (R) charged with funneling casino money into his congressional race; pleads guilty
 s2eberhart	2023	legislature	Republican	IN	g1	Indiana state Rep. Sean Eberhart (R) pleads guilty to honest-services fraud over promised casino job
 tnthielvance	2022	business	None		nf	Peter Thiel gives $15 million to J.D. Vance's 2022 Senate super PAC; FEC dismisses complaint
@@ -1800,3 +1800,120 @@ bvsotopub	2019	courts	Democratic		bp	Justice Sotomayor took part in Penguin Rand
 bvjacksondisc	2022	courts	Democratic		bp	Justice Ketanji Brown Jackson amends years of certified disclosures that omitted her husband's consulting income
 bvjudgeshop	2024	courts	None		bp	Judicial Conference's 2024 anti-judge-shopping policy recast as optional; Northern District of Texas declines to change
 bvginsbreyer	2023	courts	Democratic		bp	Justices Ginsburg and Breyer amend certified disclosures to add an omitted gift, a fund sale and spouse's assets
+pklexow	1894	police	None	NY	g2	New York Senate's Lexow Committee exposes NYPD extortion and election fraud tied to Tammany Hall
+pkknapp	1972	police	None	NY	g2	Knapp Commission finds widespread NYPD corruption after Frank Serpico's testimony
+pkmollen	1994	police	None	NY	g1	Mollen Commission finds NYPD officer crews stole drugs and cash in five precincts; Michael Dowd convicted
+pkrampart	2000	police	None	CA	g1	LAPD Rampart CRASH scandal: framed suspects, 100+ convictions overturned, about $125 million in settlements
+pksummerdale	1960	police	None	IL	g1	Summerdale scandal: Chicago officers ran a burglary ring with 'Babbling Burglar'; Daley fires commissioner
+pkwatts	2013	police	None	IL	g1	Chicago Sgt. Ronald Watts' team extorted dealers and planted drugs; about 200 people exonerated
+pkmiedz	2003	police	None	IL	g1	Chicago gang-crimes officer Joseph Miedzianowski gets life for running a drug ring
+pkgttf	2018	police	None	MD	g1	Baltimore Gun Trace Task Force: eight officers convicted of robbery, drug dealing and overtime fraud
+pkphil39	1995	police	None	PA	g1	Philadelphia 39th District: officers who robbed suspects and lied in court convicted; 160+ convictions overturned
+pkphilnfu	2015	police	None	PA	g3	Philadelphia Narcotics Field Unit: six officers acquitted of robbing suspects, but hundreds of convictions thrown out
+pklendavis	1996	police	None	LA	g1	New Orleans officer Len Davis, protecting cocaine traffickers, ordered killing of woman who reported him
+pktulia	2003	police	None	TX	g1	Tulia, Texas drug sting built on one agent's word; Gov. Rick Perry pardons 35, agent convicted of perjury
+pkrivercops	1988	police	None	FL	g1	Miami 'River Cops': 19 officers convicted of stealing and reselling cocaine, including a raid where smugglers drowned
+pkbaca	2017	police	Republican	CA	g1	L.A. County Sheriff Lee Baca and Undersheriff Paul Tanaka convicted of obstructing FBI jail-abuse probe
+pkarpaio	2017	police	Republican	AZ	g1	Sheriff Joe Arpaio (R) found guilty of criminal contempt for defying racial-profiling order; Trump pardons him
+pkmsptroope	2019	police	None	MA	g1	Massachusetts State Police Troop E overtime fraud: troopers convicted of billing for shifts they never worked
+pkphilforf	2018	police	None	PA	dt	Philadelphia ends forfeiture program that funded police and prosecutors; $3 million fund for owners
+pkrankin	2024	police	None	MS	g1	Rankin County 'Goon Squad': six Mississippi officers sentenced for torturing two Black men and covering it up
+pkantioch	2023	police	None	CA	g1	Antioch and Pittsburg, California: 10 officers federally charged; civil-rights and steroid convictions follow
+pkvallejo	2020	police	None	CA	g4	Vallejo police 'badge bending' to mark fatal shootings found to be misconduct by city-commissioned inquiry
+pkclevesting	1998	police	None	OH	g1	FBI sting charges 44 Cleveland-area officers and jail guards with protecting cocaine deals
+pkprpd	2011	police	None	PR	g2	DOJ finds Puerto Rico Police engaged in a pattern of unconstitutional force and searches; consent decree follows
+pkstrain	2023	police	Republican	LA	g1	St. Tammany Parish Sheriff Jack Strain (R) gets 10 years for bribes on privatized work-release program
+pkccpc	1995	police	None	NY	ac	New York creates permanent Commission to Combat Police Corruption after Mollen report
+lgriotbill	1880	legislature	Republican	PA	g1	Pennsylvania 'riot bill' bribery: ex-Treasurer William Kemble and legislators convicted, then freed by the pardon board
+lgmoboodle	1903	legislature	Democratic	MO	g3	Missouri 'baking powder' boodle: Lt. Gov. John A. Lee (D) resigns; bribery cases against state senators largely fail
+lgca1905	1905	legislature	None	CA	g2	California Senate expels four senators for taking building-and-loan bribes (1905)
+lgtnwaltz	2007	legislature	Democratic	TN	g1	Operation Tennessee Waltz: Sen. John Ford (D) and four other legislators convicted in FBI sting
+lgbryant	2008	legislature	Democratic	NJ	g1	N.J. Senate Budget Chairman Wayne Bryant (D) convicted for no-show medical-school job
+lgterrill	2013	legislature	Both	OK	g1	Oklahoma Rep. Randy Terrill (R) convicted of bribing Sen. Debbe Leftwich (D) to quit her seat for a state job
+lgmsmith	2015	legislature	Both	NY	g1	Former N.Y. Senate Majority Leader Malcolm Smith (D) gets 7 years for bribing GOP leaders to get on the mayoral ballot
+lgcalderon	2016	legislature	Democratic	CA	g1	California Sen. Ron Calderon (D) sentenced to 42 months for hospital and fake-film-studio bribes
+lgscprobe	2017	legislature	Republican	SC	g1	South Carolina Statehouse probe: Republican ex-majority leaders Jim Merrill and Rick Quinn plead guilty
+lguresti	2018	legislature	Democratic	TX	g1	Texas Sen. Carlos Uresti (D) sentenced to 12 years in FourWinds investor fraud
+lgsandoval	2020	legislature	Democratic	IL	g1	Illinois Sen. Martin Sandoval (D), Transportation chairman, pleads guilty to red-light-camera bribery
+lgevans	2022	legislature	Republican	WV	g1	West Virginia Del. Derrick Evans (R) pleads guilty to felony civil disorder for storming the Capitol on Jan. 6
+lgharding	2023	legislature	Republican	FL	g1	Florida Rep. Joe Harding (R) pleads guilty to COVID-19 relief loan fraud
+lgderges	2023	legislature	Republican	MO	g1	Missouri Rep. Tricia Derges (R) convicted of fake stem-cell and CARES Act fraud; 75 months
+lgmccleary	2015	legislature	Both	WA	g2	McCleary v. State: Washington Supreme Court finds Legislature failed its 'paramount duty' to fund schools, holds it in contempt
+lggannon	2017	legislature	Republican	KS	g2	Gannon v. State: Kansas Supreme Court repeatedly rules Republican Legislature's school funding unconstitutional
+lgabbott21	2011	legislature	Both	NJ	g2	Abbott XXI: N.J. Supreme Court rules state broke the condition that its school formula be fully funded, orders $500 million
+lgilpension	2015	legislature	Democratic	IL	g2	Illinois Supreme Court unanimously voids the Democratic Legislature's 2013 pension law under the state constitution's pension clause
+lgnjch78	2015	legislature	Both	NJ	bp	New Jersey Legislature's 2011 law guaranteeing pension payments as a 'contractual right' is broken within three years; court rules it unenforceable
+lgnyfoundation	2009	legislature	Democratic	NY	bp	New York Legislature freezes its 2007 Foundation Aid school-funding promise made after the CFE ruling
+lgfllottery	1995	legislature	Both	FL	bp	Florida Legislature uses lottery money promised to 'enhance' education to replace school funding
+lrguinn	1915	legislature	Democratic	OK	g2	Oklahoma legislature's grandfather clause struck down (Guinn v. United States)
+lrwhiteprimary	1944	legislature	Democratic	TX	g2	Texas white primary laws struck down (Nixon v. Herndon 1927 to Smith v. Allwright 1944)
+lrgomillion	1960	legislature	Democratic	AL	g2	Alabama legislature's Tuskegee boundary law struck down (Gomillion v. Lightfoot)
+lrreynolds	1964	legislature	Democratic	AL	g2	Alabama legislature's malapportionment struck down (Reynolds v. Sims, 'one person, one vote')
+lrharper	1966	legislature	Democratic	VA	g2	Virginia's poll tax in state elections struck down (Harper v. Virginia Board of Elections)
+lrmeyer	1923	legislature	Republican	NE	g2	Nebraska legislature's ban on teaching foreign languages struck down (Meyer v. Nebraska)
+lrgriswold	1965	legislature	None	CT	g2	Connecticut's 1879 ban on contraception struck down (Griswold v. Connecticut)
+lrloving	1967	legislature	Democratic	VA	g2	Virginia legislature's ban on interracial marriage struck down (Loving v. Virginia)
+lrflag	1989	legislature	Democratic	TX	g2	Texas flag-desecration law struck down (Texas v. Johnson)
+lrromer	1996	legislature	None	CO	g2	Colorado's Amendment 2, a voter initiative barring gay-rights protections, struck down (Romer v. Evans)
+lrlawrence	2003	legislature	Democratic	TX	g2	Texas 'Homosexual Conduct' law struck down (Lawrence v. Texas)
+lrobergefell	2015	legislature	Both	OH	g2	Same-sex marriage bans in Ohio, Michigan, Kentucky and Tennessee struck down (Obergefell v. Hodges)
+lrncvoting	2016	legislature	Republican	NC	g2	North Carolina's 2013 voting law struck for targeting Black voters 'with almost surgical precision'
+lrtxvoterid	2016	legislature	Republican	TX	g2	Texas voter ID law (SB 14) found to discriminate against Black and Latino voters (Veasey v. Abbott)
+lrvahouse	2019	legislature	Republican	VA	g2	Virginia House of Delegates districts ruled racial gerrymanders (Bethune-Hill)
+lrcooper	2017	legislature	Republican	NC	g2	North Carolina legislature's congressional districts 1 and 12 struck as racial gerrymanders (Cooper v. Harris)
+lrpamap	2018	legislature	Republican	PA	g2	Pennsylvania Supreme Court strikes Republican legislature's 2011 congressional map
+lrohiocong	2022	legislature	Republican	OH	g2	Ohio Supreme Court twice strikes Republican congressional map; it is used anyway
+lrohioleg	2022	legislature	Republican	OH	g2	Ohio Redistricting Commission's legislative maps struck five times by the Ohio Supreme Court
+lrnymap	2022	legislature	Democratic	NY	g2	New York's highest court strikes Democratic legislature's congressional map (Harkenrider v. Hochul)
+lrmdmap	2022	legislature	Democratic	MD	g2	Maryland judge strikes Democratic legislature's congressional map as 'extreme partisan gerrymandering' (Szeliga v. Lamone)
+lrbruen	2022	legislature	Democratic	NY	g2	New York's 'proper cause' gun-carry law struck down (NYSRPA v. Bruen)
+lrespinoza	2020	legislature	None	MT	g2	Montana's exclusion of religious schools from a scholarship tax-credit program struck down (Espinoza v. Montana)
+lrcarson	2022	legislature	None	ME	g2	Maine's 'nonsectarian' requirement for tuition aid struck down (Carson v. Makin)
+pbkingstate	1992	police	None	CA	g3	Rodney King beating: four LAPD officers acquitted in state court (1992)
+pbkingfed	1993	police	None	CA	g1	Rodney King case: Sgt. Stacey Koon and Officer Laurence Powell convicted of federal civil rights violations (1993)
+pblariots92	1992	police	None	CA	dt	1992 Los Angeles riots follow the King verdicts; Guard and federal troops deployed
+pblouima	1999	police	None	NY	g1	Abner Louima torture: NYPD officer Justin Volpe pleads guilty, gets 30 years
+pbdiallo	2000	police	None	NY	g3	Amadou Diallo shooting: four NYPD officers acquitted (2000)
+pbseanbell	2008	police	None	NY	g3	Sean Bell shooting: three NYPD detectives acquitted (2008)
+pbburge	2010	police	None	IL	g1	Chicago Police Cmdr. Jon Burge convicted of perjury over torture; city passes reparations ordinance
+pbvandyke	2018	police	None	IL	g1	Chicago officer Jason Van Dyke convicted of second-degree murder in 2014 shooting of a 17-year-old
+pbgarner	2019	police	None	NY	g2	Eric Garner chokehold death: no state or federal charges; NYPD fires officer Daniel Pantaleo (2019)
+pbferguson	2015	police	None	MO	g2	DOJ finds Ferguson police and courts violated the Constitution and policed for revenue; no charges for officer in Michael Brown shooting
+pbfreddiegray	2016	police	None	MD	g3	Freddie Gray death: six Baltimore officers charged; three acquitted, rest dropped; no federal charges
+pbbaltimoredoj	2016	police	None	MD	g2	DOJ finds Baltimore police routinely made unlawful stops and used excessive force; consent decree follows
+pbcleveland12	2016	police	None	OH	dt	Cleveland officer kills 12-year-old holding a toy gun; no charges, city pays $6 million
+pbslager	2017	police	None	SC	g1	North Charleston officer Michael Slager sentenced to 20 years for shooting Walter Scott in the back
+pbcastile	2017	police	None	MN	g3	Philando Castile shooting: St. Anthony officer Jeronimo Yanez acquitted of manslaughter (2017)
+pbhankison	2025	police	None	KY	g1	Breonna Taylor raid: ex-Louisville officer Brett Hankison convicted of federal civil rights violation; gets 33 months over DOJ request for one day
+pblouisvilledoj	2023	police	None	KY	g2	DOJ finds Louisville Metro Police used excessive force, unlawful no-knock searches and discriminated against Black residents
+pbchauvin	2021	police	None	MN	g1	George Floyd murder: Derek Chauvin convicted in state court and pleads guilty to federal civil rights charge
+pbminneapolisdoj	2023	police	None	MN	g2	DOJ finds Minneapolis police used excessive and deadly force and discriminated against Black and Native American residents
+pbdoj2025drop	2025	police	Republican	MN	dt	Trump Justice Department moves to dismiss Minneapolis and Louisville police consent decrees and retracts findings on six departments
+pbnichols	2025	police	None	TN	g1	Tyre Nichols beating: two ex-Memphis officers plead guilty; three acquitted in state court and granted a new federal trial
+pbgreene	2024	police	None	LA	g1	Ronald Greene death: Louisiana State Police trooper Kory York pleads no contest to misdemeanors; other charges dropped
+pbdanziger	2016	police	None	LA	g1	Danziger Bridge shootings after Katrina: five ex-New Orleans officers plead guilty to civil rights and cover-up charges
+pbattica	1971	police	None	NY	dt	Attica prison retaking: state police and guards kill 39; McKay Commission finds hostages died of law-enforcement gunfire
+pbmove	1985	police	Democratic	PA	g2	Philadelphia police bomb MOVE house under Mayor W. Wilson Goode (D); city commission calls it 'unconscionable'
+pbphoenixdoj	2024	police	None	AZ	g2	DOJ finds Phoenix police use excessive and deadly force, discriminate and unlawfully punish homeless people; findings retracted in 2025
+pblasdgangs	2023	police	None	CA	g2	LA County oversight panel finds tattooed deputy gangs 'run' Sheriff's stations; department later bans them
+pbpierson	1967	courts	Both		lw	Pierson v. Ray: Supreme Court creates good-faith immunity for police sued under Section 1983
+pbtngarner	1985	courts	Both		lw	Tennessee v. Garner: police may not shoot an unarmed, non-dangerous fleeing suspect
+pbgraham	1989	courts	Both		lw	Graham v. Connor: police force judged by 'objective reasonableness' from the officer's perspective
+shjenkins	2024	police	Republican	VA	g1	Culpeper County Sheriff Scott Jenkins (R) convicted of selling deputy badges for $75,000 in bribes; Trump pardons him
+shvhill	2022	prisons	Democratic	GA	g1	Clayton County Sheriff Victor Hill (D) convicted of violating detainees' rights by strapping them in restraint chairs
+shlsmith	2022	police	None	CA	g2	Santa Clara County Sheriff Laurie Smith found guilty by civil jury of corruption over concealed-gun permits; ordered removed
+shisrael	2019	police	Democratic	FL	g2	Broward Sheriff Scott Israel (D) suspended by Gov. DeSantis over Parkland response; Florida Senate removes him 25–15
+shalamance	2015	police	Republican	NC	wn	Justice Department sues Alamance County Sheriff Terry Johnson (R) over targeting Latinos; judge rules for the sheriff
+shcarona	2009	police	Republican	CA	g1	Orange County Sheriff Mike Carona (R) convicted of witness tampering in corruption probe; 5½ years
+shjgreen	2019	police	Democratic	PA	g1	Philadelphia Sheriff John Green (D) pleads guilty to taking $675,000 in bribes for sheriff-sale business; five years
+shdorsey	2002	police	Democratic	GA	g1	Ex-DeKalb County Sheriff Sidney Dorsey (D) convicted of ordering the murder of his successor, Sheriff-elect Derwin Brown
+shblakely	2021	prisons	Democratic	AL	g1	Limestone County Sheriff Mike Blakely, Alabama's longest-serving sheriff, convicted of theft and ethics felonies; removed
+shentrekin	2018	prisons	Republican	AL	g4	Etowah County Sheriff Todd Entrekin (R) legally pockets $750,000 in inmate-food money, buys $740,000 beach house
+shbartlett	2009	prisons	None	AL	g2	Morgan County Sheriff Greg Bartlett jailed overnight for contempt after skimping on inmate meals and keeping $212,000
+shscrews	1945	courts	Both	GA	lw	Screws v. United States: Supreme Court overturns Georgia sheriff's conviction for beating Robert Hall to death but upholds federal civil-rights law against officers
+shrainey	1967	police	None	MS	g3	Neshoba County Sheriff Lawrence Rainey acquitted in 'Mississippi Burning' civil-rights trial; Deputy Cecil Price convicted
+shfultonjail	2024	prisons	Democratic	GA	g2	Justice Department finds Fulton County Jail conditions under Sheriff Pat Labat (D) unconstitutional: violence, deaths, filth
+shharrisjail	2023	prisons	Democratic	TX	g2	Texas jail commission repeatedly cites Harris County Jail under Sheriff Ed Gonzalez (D) for violating state standards amid in-custody deaths
+shmcfaul	2010	police	Democratic	OH	g1	Cuyahoga County Sheriff Gerald McFaul (D) pleads guilty to theft in office and ethics violation after 32 years
+shmaketa	2018	police	Republican	CO	g3	El Paso County Sheriff Terry Maketa (R) tried twice for extortion and misconduct; acquittals, hung juries, charges dropped
+shmccall	1972	prisons	None	FL	g3	Lake County, Fla. Sheriff Willis McCall suspended by Gov. Askew after Black prisoner dies in his jail; acquitted of murder

@@ -512,7 +512,324 @@
      "url": "https://law.justia.com/cases/federal/district-courts/louisiana/laedce/2:2012cv00859/150089/1311/"
     }
    ]
+  },
+  {
+   "id": "pjlaoverdetention",
+   "area": "biden",
+   "level": "prisons",
+   "state": "LA",
+   "title": "DOJ finds Louisiana corrections 'deliberately indifferent' to holding thousands past their release dates; sues in 2024",
+   "grade": "g2",
+   "date": "2019–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The Justice Department's January 2023 findings concluded that the Louisiana Department of Public Safety and Corrections, which runs Angola and other prisons and pays parish jails to hold state prisoners, violated the Fourteenth Amendment by systematically keeping people in custody past their legal release dates, a problem the state had known about for at least ten years. On Dec. 20, 2024, DOJ sued the state, saying it continued to use outdated, error-prone systems.",
+   "response": "The findings came under Gov. John Bel Edwards (D), whose administration said it was fixing release calculations. Gov. Jeff Landry (R) and AG Liz Murrill, in office when DOJ sued, blamed 'failed criminal justice reforms' of the prior administration.",
+   "sources": [
+    {
+     "name": "DOJ: Louisiana DPSC violates Constitution",
+     "url": "https://www.justice.gov/opa/pr/justice-department-finds-louisiana-department-public-safety-and-corrections-violates"
+    },
+    {
+     "name": "DOJ: Lawsuit against Louisiana over overdetention",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-sues-state-louisiana-incarcerating-people-beyond-their-release-dates"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/louisiana-inmates-incarcerated-past-release-justice-department"
+    }
+   ]
+  },
+  {
+   "id": "pjtnexecution",
+   "area": "biden",
+   "level": "prisons",
+   "state": "TN",
+   "title": "Governor's independent review: Tennessee broke its own lethal-injection testing rules in every execution since 2018",
+   "grade": "g2",
+   "date": "2018–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "After a last-minute reprieve for a scheduled April 2022 execution because the drugs had not been properly tested, Gov. Bill Lee (R) paused executions and hired former U.S. Attorney Ed Stanton to investigate. His December 2022 report found the drugs were not tested as the protocol required before any of the seven executions since 2018, that the pharmacist was never given the protocol, and that corrections leadership viewed the process through a 'tunnel-vision, result-oriented lens.' Two top Department of Correction officials were fired.",
+   "response": "Gov. Lee accepted the findings, ordered leadership changes and a revised protocol; Tennessee resumed executions in 2025 under a new single-drug pentobarbital protocol, which defense lawyers challenged in court.",
+   "sources": [
+    {
+     "name": "Axios Nashville: Tennessee launches execution investigation",
+     "url": "https://www.axios.com/local/nashville/2022/05/03/tennessee-launches-lethal-execution-investigation"
+    },
+    {
+     "name": "Equal Justice Initiative: Officials fired after report",
+     "url": "https://eji.org/news/tennessee-officials-fired-after-report-reveals-execution-errors/"
+    },
+    {
+     "name": "WJLA/AP: Tennessee broke lethal injection rules since 2018",
+     "url": "https://wjla.com/news/nation-world/tennessee-lethal-injection-rules-execution-drugs-death-row-proper-testing-independent-review-bill-lee-murder-pharmacy-chemicals-oscar-smith-sedative-midazolam-inmate-unconscious-vecuronium-bromide-paralyze-potassium-chloride-heart"
+    }
+   ]
+  },
+  {
+   "id": "pjfulton",
+   "area": "biden",
+   "level": "prisons",
+   "state": "GA",
+   "title": "DOJ finds Fulton County Jail unconstitutional after a man's death in its psychiatric wing; consent decree (2025)",
+   "grade": "g2",
+   "date": "2022–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "The Justice Department opened an investigation of the Fulton County Jail in Atlanta in July 2023, after Lashawn Thompson died in its psychiatric wing in 2022 amid reports of insect infestation and neglect. Findings released Nov. 14, 2024 concluded that violence, inadequate mental health care, unsanitary conditions and excessive force violated detainees' constitutional and federal statutory rights. In January 2025 the county and Sheriff Pat Labat (D) entered a court-enforceable consent decree with an independent monitor.",
+   "response": "Sheriff Labat said the jail was overcrowded and underfunded and welcomed federal help; the county agreed to the decree without contesting it at trial.",
+   "sources": [
+    {
+     "name": "DOJ: Fulton County Jail findings",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-finds-conditions-fulton-county-jail-georgia-violate-constitution-and"
+    },
+    {
+     "name": "DOJ: Proposed consent decree with Fulton County",
+     "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-consent-decree-fulton-county-georgia-and-fulton-county"
+    },
+    {
+     "name": "Axios Atlanta",
+     "url": "https://axios.com/local/atlanta/2025/01/03/fulton-jail-consent-decree"
+    }
+   ]
+  },
+  {
+   "id": "pjcookcounty",
+   "area": "recent",
+   "level": "prisons",
+   "state": "IL",
+   "title": "DOJ finds Cook County Jail systematically violates detainees' rights (2008); agreed order follows",
+   "grade": "g2",
+   "date": "2007–2017",
+   "year": 2008,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "After a 17-month investigation, the Justice Department's July 11, 2008 findings letter concluded that the Cook County Jail in Chicago, the nation's largest single-site county jail, systematically violated detainees' constitutional rights, including staff beatings, failure to protect from other detainees, and inadequate medical and mental health care. The county and Sheriff Tom Dart (D) entered an agreed order in May 2010. In 2017 the jail emerged from federal oversight under decrees dating to the 1970s.",
+   "response": "Sheriff Dart said he 'categorically' rejected allegations of systemic civil rights violations but agreed to reforms; the agreed order states the defendants contest the findings.",
+   "sources": [
+    {
+     "name": "DOJ findings letter (July 11, 2008)",
+     "url": "https://www.justice.gov/sites/default/files/crt/legacy/2011/04/13/CookCountyJail_findingsletter_7-11-08.pdf"
+    },
+    {
+     "name": "DOJ: Cook County Jail agreed order (2010)",
+     "url": "https://www.justice.gov/sites/default/files/crt/legacy/2010/12/15/CookCountyJail_AgreedOrder_05-13-2010.pdf"
+    },
+    {
+     "name": "Clearinghouse: United States v. Cook County",
+     "url": "https://clearinghouse.net/case/13145/"
+    }
+   ]
+  },
+  {
+   "id": "pjgates",
+   "area": "watergate",
+   "level": "prisons",
+   "state": "MS",
+   "title": "Gates v. Collier: federal court orders end to Parchman's armed 'trusty' system and brutal conditions (1972)",
+   "grade": "g2",
+   "date": "1971–1974",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "Democratic",
+   "finding": "Prisoners at the Mississippi State Penitentiary (Parchman Farm) sued over a system in which armed inmate 'trusty-shooters' guarded other prisoners, racial segregation, corporal punishment and unsanitary conditions. In 1972 Judge William Keady ruled these conditions unconstitutional and ordered the trusty system abolished and the prison desegregated; the Fifth Circuit affirmed in 1974. Court supervision lasted decades, and DOJ's 2022 Parchman findings recount this history.",
+   "response": "Mississippi, under Gov. Bill Waller (D), did not contest many of the facts and the legislature funded hiring civilian guards; officials said reform would take time and money.",
+   "sources": [
+    {
+     "name": "DOJ: Investigation of Mississippi State Penitentiary (2022 report)",
+     "url": "https://www.justice.gov/crt/case-document/file/1495961/download"
+    },
+    {
+     "name": "Equal Justice Initiative",
+     "url": "https://eji.org/news/justice-department-finds-unconstitutional-conditions-at-mississippi-prison/"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "g13th",
+   "to": "pjconvictlease",
+   "type": "s",
+   "why": "The 13th Amendment's exception allowing involuntary servitude 'as a punishment for crime' was the legal basis Southern states used for convict leasing."
+  },
+  {
+   "from": "pjtabert",
+   "to": "pjconvictlease",
+   "type": "s",
+   "why": "Outcry over Tabert's death led Florida to abolish county convict leasing in 1923, leaving Alabama the last state to end it in 1928."
+  },
+  {
+   "from": "pjholtsarver",
+   "to": "pjruiz",
+   "type": "s",
+   "why": "Holt v. Sarver was the first ruling against an entire state prison system; Ruiz applied the same Eighth Amendment approach to Texas, including its armed inmate 'building tenders'."
+  },
+  {
+   "from": "pjholtsarver",
+   "to": "pjgates",
+   "type": "t",
+   "why": "Both early-1970s rulings struck down Southern prison-farm systems that used armed inmate trusties as guards."
+  },
+  {
+   "from": "pjgates",
+   "to": "pjparchman22",
+   "type": "s",
+   "why": "DOJ's 2022 Parchman findings recount the prison's decades under the Gates v. Collier order before finding new violations."
+  },
+  {
+   "from": "pjruiz",
+   "to": "pjplata",
+   "type": "t",
+   "why": "Both are statewide Eighth Amendment prison-conditions cases; Plata reached the Supreme Court and upheld a population cap."
+  },
+  {
+   "from": "pjepps",
+   "to": "pjparchman22",
+   "type": "t",
+   "why": "Epps ran Mississippi's prison system until 2014; DOJ's 2022 findings cite understaffing dating to 2018, so no causal link is established, only the same agency."
+  },
+  {
+   "from": "pjepps",
+   "to": "pjwalnutgrove",
+   "type": "t",
+   "why": "Walnut Grove's private operators held Mississippi DOC contracts during the years Epps was taking bribes on prison contracts; the record does not show Walnut Grove contracts were among those bribed."
+  },
+  {
+   "from": "pjparchman22",
+   "to": "pjalabamadoj",
+   "type": "t",
+   "why": "Both are DOJ CRIPA findings on understaffed Deep South state prison systems."
+  },
+  {
+   "from": "pjalabamadoj",
+   "to": "pjgeorgiadoj",
+   "type": "t",
+   "why": "DOJ's Georgia findings describe the same pattern of staffing collapse and violence found in Alabama."
+  },
+  {
+   "from": "pjgeorgiadoj",
+   "to": "pjgacontraband",
+   "type": "t",
+   "why": "DOJ's 2024 Georgia findings cite contraband control failures; guard contraband prosecutions show the same problem."
+  },
+  {
+   "from": "pjfulton",
+   "to": "pjgeorgiadoj",
+   "type": "t",
+   "why": "Both 2024 DOJ findings concern Georgia: a county jail and the state prison system."
+  },
+  {
+   "from": "pjepsteinguards",
+   "to": "epoigmcc",
+   "type": "s",
+   "why": "The inspector general's report on the MCC documented the same falsified checks for which the guards were charged."
+  },
+  {
+   "from": "pjbulger",
+   "to": "epoigmcc",
+   "type": "t",
+   "why": "Both inspector general reports found Bureau of Prisons staffing and procedure failures preceding a high-profile prisoner's death."
+  },
+  {
+   "from": "pjdublin",
+   "to": "pjbulger",
+   "type": "t",
+   "why": "Both are Bureau of Prisons failures documented by DOJ during the same period of BOP leadership turnover."
+  },
+  {
+   "from": "pjccaidaho",
+   "to": "cprisons",
+   "type": "t",
+   "why": "CoreCivic (formerly CCA), the company held in contempt in Idaho, is one of the private prison firms in the donations-and-contracts item."
+  },
+  {
+   "from": "pjwalnutgrove",
+   "to": "cprisons",
+   "type": "t",
+   "why": "GEO Group, which ran Walnut Grove, is the other major private prison firm in the donations-and-contracts item."
+  },
+  {
+   "from": "pjccaidaho",
+   "to": "zyatesmemo",
+   "type": "t",
+   "why": "The 2016 DOJ phase-out memo cited private prisons' safety and security record; the Idaho contempt is one documented example of the industry's problems, though the memo addressed federal Bureau of Prisons contracts."
+  },
+  {
+   "from": "pjwalnutgrove",
+   "to": "snkidscash",
+   "type": "t",
+   "why": "Both involve abuses in for-profit youth detention: Walnut Grove under GEO, and Pennsylvania's PA Child Care centers tied to judges' kickbacks."
+  },
+  {
+   "from": "pjfccphones",
+   "to": "contractors",
+   "type": "t",
+   "why": "Site commissions are one of the revenue streams by which private corrections vendors share income with jailers."
+  },
+  {
+   "from": "pjcorizon",
+   "to": "pjfccphones",
+   "type": "t",
+   "why": "Both show private contractors serving jails and prisons and the officials who contract with them."
+  },
+  {
+   "from": "pjrikers",
+   "to": "pjcookcounty",
+   "type": "t",
+   "why": "Both are big-city jails placed under federal oversight after findings of staff violence."
+  },
+  {
+   "from": "pjrikers",
+   "to": "adams",
+   "type": "t",
+   "why": "The court stripped control of Rikers from Mayor Eric Adams's administration in 2025, the same year his federal corruption case was dropped."
+  },
+  {
+   "from": "pkbaca",
+   "to": "pjrikers",
+   "type": "t",
+   "why": "Both involve jail staff violence: the FBI's L.A. Men's Central Jail abuse probe led to Sheriff Baca's conviction, and the Nunez monitor documented staff force at Rikers."
+  },
+  {
+   "from": "pkbaca",
+   "to": "pjcookcounty",
+   "type": "t",
+   "why": "Both are large urban county jails run by elected sheriffs and found to have staff abuse of detainees."
+  },
+  {
+   "from": "pjorleans",
+   "to": "pjfulton",
+   "type": "t",
+   "why": "Both are sheriff-run county jails placed under DOJ-backed consent decrees with independent monitors."
+  },
+  {
+   "from": "pjlaoverdetention",
+   "to": "pjorleans",
+   "type": "t",
+   "why": "Louisiana's state corrections department pays parish jails, including New Orleans', to hold state prisoners; DOJ's overdetention findings covered people held in local jails."
+  },
+  {
+   "from": "pjplata",
+   "to": "pfirststep",
+   "type": "t",
+   "why": "Both reflect the 2010s shift toward reducing incarceration: California's court-ordered reductions and the federal First Step Act."
+  },
+  {
+   "from": "pjtnexecution",
+   "to": "pjtabert",
+   "type": "t",
+   "why": "Both are cases where a state's own review exposed hidden abuse in its punishment system and the governor ordered changes."
+  },
+  {
+   "from": "zeo14006",
+   "to": "deaths",
+   "type": "t",
+   "why": "Biden's order spared ICE detention, where private contractors continued to operate; record ICE custody deaths in 2026 occurred in that system."
+  }
+ ]
 }

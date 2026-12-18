@@ -2636,3 +2636,33 @@ L2634,shblakely,chubbard,timing_or_shared_actors,Blakely and Hubbard were both c
 L2635,shfultonjail,shvhill,timing_or_shared_actors,Both are federal civil-rights findings about metro Atlanta county jails in the same years.
 L2636,shharrisjail,shfultonjail,timing_or_shared_actors,Two of the largest Southern county jails were cited by regulators in 2023–2025 over in-custody deaths and unsafe conditions.
 L2637,shdorsey,shjgreen,timing_or_shared_actors,Both were long-serving Democratic big-county sheriffs convicted in corruption cases in the 2000s–2010s.
+L2638,g13th,pjconvictlease,documented_sequence,The 13th Amendment's exception allowing involuntary servitude 'as a punishment for crime' was the legal basis Southern states used for convict leasing.
+L2639,pjtabert,pjconvictlease,documented_sequence,"Outcry over Tabert's death led Florida to abolish county convict leasing in 1923, leaving Alabama the last state to end it in 1928."
+L2640,pjholtsarver,pjruiz,documented_sequence,"Holt v. Sarver was the first ruling against an entire state prison system; Ruiz applied the same Eighth Amendment approach to Texas, including its armed inmate 'building tenders'."
+L2641,pjholtsarver,pjgates,timing_or_shared_actors,Both early-1970s rulings struck down Southern prison-farm systems that used armed inmate trusties as guards.
+L2642,pjgates,pjparchman22,documented_sequence,DOJ's 2022 Parchman findings recount the prison's decades under the Gates v. Collier order before finding new violations.
+L2643,pjruiz,pjplata,timing_or_shared_actors,Both are statewide Eighth Amendment prison-conditions cases; Plata reached the Supreme Court and upheld a population cap.
+L2644,pjepps,pjparchman22,timing_or_shared_actors,"Epps ran Mississippi's prison system until 2014; DOJ's 2022 findings cite understaffing dating to 2018, so no causal link is established, only the same agency."
+L2645,pjepps,pjwalnutgrove,timing_or_shared_actors,Walnut Grove's private operators held Mississippi DOC contracts during the years Epps was taking bribes on prison contracts; the record does not show Walnut Grove contracts were among those bribed.
+L2646,pjparchman22,pjalabamadoj,timing_or_shared_actors,Both are DOJ CRIPA findings on understaffed Deep South state prison systems.
+L2647,pjalabamadoj,pjgeorgiadoj,timing_or_shared_actors,DOJ's Georgia findings describe the same pattern of staffing collapse and violence found in Alabama.
+L2648,pjgeorgiadoj,pjgacontraband,timing_or_shared_actors,DOJ's 2024 Georgia findings cite contraband control failures; guard contraband prosecutions show the same problem.
+L2649,pjfulton,pjgeorgiadoj,timing_or_shared_actors,Both 2024 DOJ findings concern Georgia: a county jail and the state prison system.
+L2650,pjepsteinguards,epoigmcc,documented_sequence,The inspector general's report on the MCC documented the same falsified checks for which the guards were charged.
+L2651,pjbulger,epoigmcc,timing_or_shared_actors,Both inspector general reports found Bureau of Prisons staffing and procedure failures preceding a high-profile prisoner's death.
+L2652,pjdublin,pjbulger,timing_or_shared_actors,Both are Bureau of Prisons failures documented by DOJ during the same period of BOP leadership turnover.
+L2653,pjccaidaho,cprisons,timing_or_shared_actors,"CoreCivic (formerly CCA), the company held in contempt in Idaho, is one of the private prison firms in the donations-and-contracts item."
+L2654,pjwalnutgrove,cprisons,timing_or_shared_actors,"GEO Group, which ran Walnut Grove, is the other major private prison firm in the donations-and-contracts item."
+L2655,pjccaidaho,zyatesmemo,timing_or_shared_actors,"The 2016 DOJ phase-out memo cited private prisons' safety and security record; the Idaho contempt is one documented example of the industry's problems, though the memo addressed federal Bureau of Prisons contracts."
+L2656,pjwalnutgrove,snkidscash,timing_or_shared_actors,"Both involve abuses in for-profit youth detention: Walnut Grove under GEO, and Pennsylvania's PA Child Care centers tied to judges' kickbacks."
+L2657,pjfccphones,contractors,timing_or_shared_actors,Site commissions are one of the revenue streams by which private corrections vendors share income with jailers.
+L2658,pjcorizon,pjfccphones,timing_or_shared_actors,Both show private contractors serving jails and prisons and the officials who contract with them.
+L2659,pjrikers,pjcookcounty,timing_or_shared_actors,Both are big-city jails placed under federal oversight after findings of staff violence.
+L2660,pjrikers,adams,timing_or_shared_actors,"The court stripped control of Rikers from Mayor Eric Adams's administration in 2025, the same year his federal corruption case was dropped."
+L2661,pkbaca,pjrikers,timing_or_shared_actors,"Both involve jail staff violence: the FBI's L.A. Men's Central Jail abuse probe led to Sheriff Baca's conviction, and the Nunez monitor documented staff force at Rikers."
+L2662,pkbaca,pjcookcounty,timing_or_shared_actors,Both are large urban county jails run by elected sheriffs and found to have staff abuse of detainees.
+L2663,pjorleans,pjfulton,timing_or_shared_actors,Both are sheriff-run county jails placed under DOJ-backed consent decrees with independent monitors.
+L2664,pjlaoverdetention,pjorleans,timing_or_shared_actors,"Louisiana's state corrections department pays parish jails, including New Orleans', to hold state prisoners; DOJ's overdetention findings covered people held in local jails."
+L2665,pjplata,pfirststep,timing_or_shared_actors,Both reflect the 2010s shift toward reducing incarceration: California's court-ordered reductions and the federal First Step Act.
+L2666,pjtnexecution,pjtabert,timing_or_shared_actors,Both are cases where a state's own review exposed hidden abuse in its punishment system and the governor ordered changes.
+L2667,zeo14006,deaths,timing_or_shared_actors,"Biden's order spared ICE detention, where private contractors continued to operate; record ICE custody deaths in 2026 occurred in that system."

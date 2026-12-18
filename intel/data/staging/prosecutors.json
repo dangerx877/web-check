@@ -155,6 +155,137 @@
      "url": "https://abajournal.com/news/article/in_blistering_ruling_appeals_court_upholds_recusal_of_entire_orange_county"
     }
    ]
+  },
+  {
+   "id": "pqsethwilliams",
+   "area": "trump1",
+   "level": "justice",
+   "state": "PA",
+   "title": "Philadelphia DA Seth Williams (D) pleads guilty to bribery, gets five years",
+   "grade": "g1",
+   "date": "2010–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Two weeks into his federal corruption trial, Williams pleaded guilty on June 29, 2017, to one count of accepting a bribe, admitting he took gifts including trips and a used car from businessman Mohammad Ali in exchange for official help; 28 other counts were dropped. He resigned and was jailed pending sentencing. On October 24, 2017, Judge Paul Diamond imposed the five-year maximum, plus restitution of about $58,000 that included money diverted from his mother's nursing-home care fund.",
+   "response": "Williams apologized in court, saying 'I have betrayed the trust of the people of Philadelphia' and accepted responsibility.",
+   "sources": [
+    {
+     "name": "U.S. Attorney's Office, New Jersey (plea)",
+     "url": "https://www.justice.gov/usao-nj/pr/philadelphia-district-attorney-rufus-seth-williams-pleads-guilty-federal-bribery-charge"
+    },
+    {
+     "name": "U.S. Attorney's Office, New Jersey (sentence)",
+     "url": "https://www.justice.gov/usao-nj/pr/former-philadelphia-district-attorney-rufus-seth-williams-sentenced-five-years-prison"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/former-philly-da-seth-williams-sentenced-5-years-prison"
+    }
+   ]
+  },
+  {
+   "id": "pqandrewthomas",
+   "area": "recent",
+   "level": "justice",
+   "state": "AZ",
+   "title": "Ex-Maricopa County Attorney Andrew Thomas (R) disbarred for targeting political enemies with Sheriff Arpaio",
+   "grade": "g2",
+   "date": "2008–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "On April 10, 2012, a unanimous three-member disciplinary panel of the Arizona Supreme Court disbarred Thomas and his former deputy Lisa Aubuchon and suspended deputy Rachel Alexander. The panel found that Thomas, working with Sheriff Joe Arpaio's office, used his office to target political opponents, including filing unfounded criminal charges in December 2009 against two county supervisors and a sitting judge, and filed a federal racketeering suit against judges and county officials that he later dropped. It found he violated professional rules on dozens of counts.",
+   "response": "Thomas called himself an innocent victim of a corrupt political and legal system, compared himself to Gandhi, and said he was being punished for fighting corruption.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/news/article/ex-maricopa_county_attorney_and_deputy_disbarred_by_ariz._disciplinary_pane"
+    },
+    {
+     "name": "KJZZ",
+     "url": "https://kjzz.org/content/1334/former-maricopa-county-attorney-andrew-thomas-disbarred-ethics-violations"
+    },
+    {
+     "name": "Arizona PBS",
+     "url": "https://azpbs.org/horizon/2012/04/andrew-thomas-is-disbarred/"
+    }
+   ]
+  },
+  {
+   "id": "pqschuelke",
+   "area": "recent",
+   "level": "justice",
+   "title": "Schuelke report: Justice Department prosecutors of Sen. Ted Stevens intentionally concealed evidence",
+   "grade": "g2",
+   "date": "2008–2012",
+   "year": 2012,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Special counsel Henry Schuelke, appointed by Judge Emmet Sullivan after Stevens's 2008 conviction was voided, reported (released March 2012) that the investigation and prosecution were 'permeated by the systematic concealment' of exculpatory evidence and that prosecutors Joseph Bottini and James Goeke intentionally withheld information from a key witness. He recommended no criminal contempt charges because the judge had never issued a specific written disclosure order. The prosecution was brought under the Bush Justice Department (Republican administration); the report and the 2009 dismissal came under the Obama administration.",
+   "response": "The prosecutors denied intentional wrongdoing; their lawyers called the report's conclusions unfair. The Justice Department said it had adopted new discovery training and policies; its own Office of Professional Responsibility found 'reckless' misconduct and suspended two prosecutors.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2012/03/15/148668283/report-slams-sen-stevens-prosecutors"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/report_blasts_feds_for_systematic_concealment_of_significant_exculpatory_ev"
+    },
+    {
+     "name": "NPR (no charges)",
+     "url": "https://www.npr.org/sections/thetwo-way/2011/11/21/142593790/no-criminal-charges-against-justice-dept-lawyers-who-prosecuted-stevens"
+    }
+   ]
+  },
+  {
+   "id": "pqfarak",
+   "area": "trump1",
+   "level": "justice",
+   "state": "MA",
+   "title": "Judge finds Massachusetts AG's office prosecutors committed 'fraud on the court' in Farak drug-lab cases",
+   "grade": "g2",
+   "date": "2013–2022",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "After Amherst state-lab chemist Sonja Farak was caught using lab drugs in 2013, assistant attorneys general Anne Kaczmarek and Kris Foster withheld evidence showing her misconduct went back years. In June 2017 Judge Richard Carey found exculpatory material was wrongfully withheld and a fraud committed on the court, and ordered new trials; thousands of Farak-tainted convictions were later dismissed. Kaczmarek was later disbarred, Foster suspended for a year and a day, and supervisor John Verner reprimanded. The office was led by Democratic Attorneys General Martha Coakley and then Maura Healey.",
+   "response": "Kaczmarek and Foster denied intentionally hiding evidence; Foster said she relied on others' representations. Healey's office supported dismissing affected cases.",
+   "sources": [
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/former-prosecutor-is-disbarred-for-disclosure-failures-in-massachusetts-drug-lab-scandal"
+    },
+    {
+     "name": "ACLU of Massachusetts",
+     "url": "https://www.aclum.org/en/node/88"
+    }
+   ]
+  },
+  {
+   "id": "pqdookhan",
+   "area": "trump1",
+   "level": "justice",
+   "state": "MA",
+   "title": "Chemist Annie Dookhan's faked tests: Massachusetts high court dismisses 21,587 drug cases",
+   "grade": "g1",
+   "date": "2003–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Dookhan, a chemist at the Hinton State Laboratory in Boston, faked and tampered with drug tests for years affecting about 34,000 defendants; she pleaded guilty in 2013 to obstruction and evidence tampering and was sentenced to three to five years. In its 2017 Bridgeman ruling the Supreme Judicial Court ordered district attorneys to list cases they could not retry, and on April 19, 2017, 21,587 cases were dismissed, described by the ACLU as the largest dismissal of wrongful convictions in U.S. history.",
+   "response": "District attorneys said most defendants had served their sentences and that they would retry a small number of cases; civil-liberties groups said prosecutors moved too slowly.",
+   "sources": [
+    {
+     "name": "Mass.gov (SJC)",
+     "url": "https://www.mass.gov/news/supreme-judicial-court-dismisses-over-21000-cases-affected-by-the-breach-at-the-hinton-state-laboratory-institute"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/04/20/524894955/massachusetts-throws-out-more-than-21-000-convictions-in-drug-testing-scandal"
+    }
+   ]
   }
  ],
  "links": []
