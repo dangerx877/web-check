@@ -275,6 +275,301 @@
     }
    ],
    "level": "legislature"
+  },
+  {
+   "id": "lgsandoval",
+   "area": "trump1",
+   "state": "IL",
+   "title": "Illinois Sen. Martin Sandoval (D), Transportation chairman, pleads guilty to red-light-camera bribery",
+   "grade": "g1",
+   "date": "2019–2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Sandoval, chairman of the Illinois Senate Transportation Committee, pleaded guilty on January 28, 2020, to federal program bribery and filing a false tax return. He admitted taking money from a person tied to red-light-camera company SafeSpeed in return for blocking legislation harmful to the industry; prosecutors said he took about $250,000 in bribes in all, including about $70,000 tied to the camera industry. It was the first conviction in a broad federal probe of Illinois politics, and he agreed to cooperate. He died of COVID-19 complications in December 2020 before sentencing.",
+   "response": "Sandoval admitted the conduct in his plea agreement and agreed to cooperate. No SafeSpeed statement in the sources consulted.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Ill.",
+     "url": "https://www.justice.gov/usao-ndil/pr/former-illinois-state-senator-pleads-guilty-federal-bribery-and-tax-offenses"
+    },
+    {
+     "name": "NPR / WBEZ",
+     "url": "https://www.npr.org/local/309/2020/01/28/800487607/former-illinois-state-sen-martin-sandoval-pleads-guilty-to-bribery-tax-evasion"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgevans",
+   "area": "biden",
+   "state": "WV",
+   "title": "West Virginia Del. Derrick Evans (R) pleads guilty to felony civil disorder for storming the Capitol on Jan. 6",
+   "grade": "g1",
+   "date": "2021–2025",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Evans, a newly elected Republican delegate, livestreamed himself entering the U.S. Capitol with the mob on January 6, 2021, was arrested days later and resigned on January 9, 2021. He pleaded guilty to one felony count of civil disorder, and in June 2022 Judge Royce Lamberth sentenced him to three months in prison plus supervised release, restitution and fines, saying probation was not appropriate. He was among the January 6 defendants covered by President Trump's January 20, 2025 pardon proclamation.",
+   "response": "His attorney said Evans committed no violence and was heard urging others not to destroy property; Evans later expressed regret in court, then ran for Congress in 2024.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/former-west-virginia-lawmaker-derrick-evans-sentenced-storming-capitol-rcna34329"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/news/derrick-evans-former-west-virginia-lawmaker-sentenced-prison-january-6-riot/"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgharding",
+   "area": "biden",
+   "state": "FL",
+   "title": "Florida Rep. Joe Harding (R) pleads guilty to COVID-19 relief loan fraud",
+   "grade": "g1",
+   "date": "2022–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Harding, the Ocala Republican who sponsored the 2022 Parental Rights in Education law, was indicted in December 2022 for obtaining about $150,000 in pandemic Economic Injury Disaster Loans through false applications for dormant businesses, and resigned. He pleaded guilty in March 2023 to wire fraud, money laundering and false statements, and in October 2023 was sentenced to four months in federal prison and two years of supervised release.",
+   "response": "Harding pleaded guilty and resigned; no further public statement in the sources consulted.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Fla.",
+     "url": "https://www.justice.gov/usao-ndfl/pr/former-florida-state-representative-sentenced-federal-prison-wire-fraud-money"
+    },
+    {
+     "name": "WUSF",
+     "url": "https://www.wusf.org/courts-law/2023-10-20/former-florida-lawmaker-harding-sentenced-prison-pandemic-fraud"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgderges",
+   "area": "biden",
+   "state": "MO",
+   "title": "Missouri Rep. Tricia Derges (R) convicted of fake stem-cell and CARES Act fraud; 75 months",
+   "grade": "g1",
+   "date": "2021–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Derges, a Republican state representative from Nixa who ran medical clinics, was indicted in 2021 while in office. A federal jury in June 2022 convicted her of 22 counts, including wire fraud for selling amniotic fluid as a stem-cell treatment (including for COVID-19) that contained no stem cells, seeking nearly $900,000 in CARES Act funds with invoices for tests already paid for, illegally distributing prescription drugs and lying to agents. On February 28, 2023, she was sentenced to six years and three months and ordered to pay $500,600 in restitution.",
+   "response": "Derges pleaded not guilty and contested the charges at trial.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, W.D. Mo.",
+     "url": "https://www.justice.gov/usao-wdmo/pr/former-state-lawmaker-sentenced-covid-19-fraud-scheme-springfield-health-care-charity"
+    },
+    {
+     "name": "U.S. Attorney, W.D. Mo. (verdict)",
+     "url": "https://www.justice.gov/usao-wdmo/pr/jury-convicts-state-lawmaker-covid-19-fraud-scheme-springfield-health-care-charity"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgmccleary",
+   "area": "recent",
+   "state": "WA",
+   "title": "McCleary v. State: Washington Supreme Court finds Legislature failed its 'paramount duty' to fund schools, holds it in contempt",
+   "grade": "g2",
+   "date": "2012–2018",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "In January 2012 the Washington Supreme Court ruled that the state was not meeting its constitutional 'paramount duty' to amply fund basic education and kept jurisdiction to monitor the Legislature's own 2009 plan to fully fund schools by 2018. After repeated progress reports, the court found the Legislature in contempt in September 2014 and in August 2015 imposed a $100,000-a-day sanction, paid into an education account. The Legislature, split between a Democratic House and a Republican-led Senate, approved large K-12 increases and a state property-tax shift in 2017–18; on June 7, 2018, the court ruled the state had complied, lifted the sanction and ended its jurisdiction.",
+   "response": "Legislative leaders of both parties argued that the court was overstepping the separation of powers and that funding decisions belonged to lawmakers; some critics said the fine was too weak to motivate action.",
+   "sources": [
+    {
+     "name": "Washington Courts: June 7, 2018 order",
+     "url": "https://www.courts.wa.gov/content/publicUpload/McCleary/843627PublicOrderOther06072018.pdf"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/policy-politics/wash-st-supreme-court-levies-100-000-daily-fine-on-state-over-k-12-spending/2015/08"
+    },
+    {
+     "name": "Wikipedia: McCleary v. State",
+     "url": "https://en.wikipedia.org/wiki/McCleary_v._State"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lggannon",
+   "area": "trump1",
+   "state": "KS",
+   "title": "Gannon v. State: Kansas Supreme Court repeatedly rules Republican Legislature's school funding unconstitutional",
+   "grade": "g2",
+   "date": "2014–2019",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In March 2014 the Kansas Supreme Court held that the state had failed its duty under Article 6 of the state constitution to fund schools equitably, harming poorer districts; it later ruled in 2016 that fixes were inadequate and in March 2017 that overall funding was constitutionally inadequate. The rulings came as the Republican-controlled Legislature and Gov. Sam Brownback cut income taxes and trimmed school aid. In June 2018 the court again held funding inadequate; in June 2019 it ruled that Senate Bill 16's added money brought the state into substantial compliance, while keeping jurisdiction to ensure the scheduled increases were paid.",
+   "response": "Republican legislative leaders accused the court of judicial activism and pushed measures to curb its power; Brownback said the 2017 ruling ignored money already being spent on schools.",
+   "sources": [
+    {
+     "name": "Justia: Gannon v. State (2014)",
+     "url": "https://law.justia.com/cases/kansas/supreme-court/2014/109335.html"
+    },
+    {
+     "name": "Justia: Gannon v. State (2019)",
+     "url": "https://law.justia.com/cases/kansas/supreme-court/2019/113267.html"
+    },
+    {
+     "name": "Pew Stateline",
+     "url": "https://www.pewtrusts.org/research-and-analysis/blogs/stateline/2014/03/07/state-supreme-court-rules-kansas-education-funding-unconstitutional"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgabbott21",
+   "area": "recent",
+   "state": "NJ",
+   "title": "Abbott XXI: N.J. Supreme Court rules state broke the condition that its school formula be fully funded, orders $500 million",
+   "grade": "g2",
+   "date": "1985–2011",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Under the Abbott v. Burke line of cases beginning in 1985, the New Jersey Supreme Court held that the state was failing its constitutional duty to provide a 'thorough and efficient' education to poor urban districts. In 2009 the court approved the Legislature's 2008 School Funding Reform Act on the condition that it be fully funded; the FY2011 budget, passed by the Democratic Legislature on Republican Gov. Chris Christie's proposal, cut about $1 billion in aid. In May 2011, in a 3–2 ruling, the court held that the state had violated that condition and ordered about $500 million more for the 31 Abbott districts in 2011–12, while declining to order full funding for other districts.",
+   "response": "Christie called the ruling an example of an activist court and said the state could not afford the formula; dissenting justices said the court should not dictate appropriations.",
+   "sources": [
+    {
+     "name": "Justia: Abbott v. Burke (2011)",
+     "url": "https://law.justia.com/cases/new-jersey/supreme-court/2011/m-1293-09-5-opn.html"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/policy-politics/n-j-funding-decision-leaves-few-satisfied/2011/05"
+    },
+    {
+     "name": "Education Law Center: Abbott decisions",
+     "url": "https://edlawcenter.org/litigation/abbott-v-burke/abbott-decisions/"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgilpension",
+   "area": "recent",
+   "state": "IL",
+   "title": "Illinois Supreme Court unanimously voids the Democratic Legislature's 2013 pension law under the state constitution's pension clause",
+   "grade": "g2",
+   "date": "2013–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After decades of underfunding pension contributions, the Illinois General Assembly, led by Democratic House Speaker Michael Madigan and Senate President John Cullerton, passed Senate Bill 1 in December 2013, signed by Gov. Pat Quinn, cutting cost-of-living increases and raising retirement ages for current workers. On May 8, 2015, in In re Pension Reform Litigation, the Illinois Supreme Court unanimously struck down the entire law, holding that the 1970 constitution's pension clause bars diminishing or impairing benefits and that the state's claimed emergency 'police power' did not override it.",
+   "response": "Cullerton said the ruling showed the state must pursue 'true reforms'; Madigan's allies said the law had been a necessary attempt to stabilize the funds; unions said the state had broken its promise to retirees by skipping payments for years.",
+   "sources": [
+    {
+     "name": "Illinois Supreme Court opinion (Justia)",
+     "url": "https://law.justia.com/cases/illinois/supreme-court/2015/118585.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2015/05/08/405314878/illinois-high-court-tosses-out-states-pension-fix"
+    },
+    {
+     "name": "WTTW",
+     "url": "https://news.wttw.com/2015/05/08/il-supreme-court-unanimously-rules-pension-reform-law-unconstitutional"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgnjch78",
+   "area": "recent",
+   "state": "NJ",
+   "title": "New Jersey Legislature's 2011 law guaranteeing pension payments as a 'contractual right' is broken within three years; court rules it unenforceable",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2011–2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Chapter 78 of 2011, passed by the Democratic-led Legislature with Republican Gov. Chris Christie, cut workers' benefits and raised their contributions in exchange for a statutory promise: the state would phase in its full actuarial contributions over seven years, list them as a dedicated budget line, and each member would have a 'contractual right' to those payments. In 2014 and 2015 the state cut the scheduled payments by about $2.4 billion. In Burgos v. State (June 9, 2015, 5–2) the New Jersey Supreme Court did not dispute that the promise was broken but ruled that the Legislature could not create an enforceable contract to future appropriations without voter approval under the Debt Limitation and Appropriations Clauses, so the payments could not be compelled.",
+   "response": "The Christie administration said revenues fell short and that the state could not make the payments without devastating cuts; legislative Democrats blamed the governor and passed budgets with fuller payments that he vetoed.",
+   "sources": [
+    {
+     "name": "N.J. Supreme Court opinion, Burgos v. State",
+     "url": "https://www.njcourts.gov/system/files/court-opinions/2015/a_55_14.pdf"
+    },
+    {
+     "name": "Education Week",
+     "url": "https://edweek.org/policy-politics/n-j-high-court-slams-broken-promises-but-lets-state-skip-pension-payments/2015/06"
+    },
+    {
+     "name": "Center for Retirement Research at Boston College",
+     "url": "https://crr.bc.edu/surprising-decision-in-new-jersey-pension-funding-case/"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgnyfoundation",
+   "area": "recent",
+   "state": "NY",
+   "title": "New York Legislature freezes its 2007 Foundation Aid school-funding promise made after the CFE ruling",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "2007–2014",
+   "year": 2009,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "After the Court of Appeals ruled in Campaign for Fiscal Equity v. State that New York underfunded New York City schools, the Legislature and Gov. Eliot Spitzer enacted Foundation Aid in 2007, scheduling large school-aid increases to be fully phased in over four years, by the 2010–11 school year. The 2009–10 budget, passed by the newly Democratic-controlled Senate and the Democratic Assembly with Gov. David Paterson amid the recession, held Foundation Aid flat at $14.8 billion for two years and stretched the phase-in to 2013–14; later budgets delayed it further and funding fell short of the 2007 projections for years. The freeze was a choice made under a severe revenue shortfall, partly offset by federal stimulus money.",
+   "response": "Paterson and legislative leaders said the recession left a multibillion-dollar gap and that federal stimulus funds preserved overall school aid; the Senate majority said it had 'preserved education funding' against deeper cuts.",
+   "sources": [
+    {
+     "name": "N.Y. Division of the Budget: 2009-10 enacted education plan",
+     "url": "https://www.budget.ny.gov/pubs/archive/fy0910archive/enacted0910/0910enactedInitiatives/0910enacted-education.html"
+    },
+    {
+     "name": "N.Y. State Senate (2009)",
+     "url": "https://nysenate.gov/newsroom/in-the-news/2009/malcolm-smith/senate-majority-preserves-education-funding"
+    },
+    {
+     "name": "Citizens Budget Commission",
+     "url": "https://cbcny.org/sites/default/files/media/files/BetterFoundationAidFormula_0_0.pdf"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgfllottery",
+   "area": "modern",
+   "state": "FL",
+   "title": "Florida Legislature uses lottery money promised to 'enhance' education to replace school funding",
+   "grade": "bp",
+   "collection": "promises",
+   "date": "1986–1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "Both",
+   "finding": "Florida voters approved a state lottery in 1986 on the promise that proceeds would enhance education, and state law (section 24.102) declares the Legislature's intent that the lottery generate additional funds for education. Within a few years, lawmakers were using lottery profits to replace general-revenue school aid: a 1989 Education Week report said lottery money was increasingly substituting for state aid, and in 1995 Education Commissioner Frank Brogan said most lottery funds for schools had been replaced rather than supplemented and sought a law restricting their use. Later reporting found the state's general-revenue share of education fell after the lottery began, a practice continued under both parties' control of the Legislature.",
+   "response": "Legislators said lottery money did reach education through the Educational Enhancement Trust Fund, later including Bright Futures scholarships and school construction, and that overall school spending rose.",
+   "sources": [
+    {
+     "name": "Education Week (1995)",
+     "url": "https://www.edweek.org/ew/articles/1995/11/22/12fla.h15.html"
+    },
+    {
+     "name": "Education Week (1989)",
+     "url": "https://www.edweek.org/education/castor-turns-to-lottery-funds-to-finance-florida-schools/1989/11"
+    },
+    {
+     "name": "Florida Statutes s. 24.102",
+     "url": "https://www.flsenate.gov/laws/statutes/2010/24.102"
+    }
+   ],
+   "level": "legislature"
   }
  ],
  "links": [
@@ -349,6 +644,90 @@
    "to": "swokscam",
    "type": "t",
    "why": "Both are Oklahoma public-corruption prosecutions."
+  },
+  {
+   "from": "lgsandoval",
+   "to": "cmadigan",
+   "type": "t",
+   "why": "Both came out of the same wave of federal public-corruption investigations of Illinois legislators that began in 2019."
+  },
+  {
+   "from": "lgsandoval",
+   "to": "csnyder",
+   "type": "t",
+   "why": "Sandoval pleaded to federal program bribery under 18 U.S.C. 666, the statute Snyder v. United States later narrowed to exclude gratuities."
+  },
+  {
+   "from": "lgevans",
+   "to": "j6pardons",
+   "type": "s",
+   "why": "Evans's civil-disorder conviction was among those covered by the January 2025 pardon proclamation."
+  },
+  {
+   "from": "lgevans",
+   "to": "j6",
+   "type": "t",
+   "why": "Evans was a state lawmaker among the rioters on January 6, the day at the center of the federal case."
+  },
+  {
+   "from": "lgharding",
+   "to": "lgderges",
+   "type": "t",
+   "why": "Both are Republican state legislators convicted of defrauding pandemic-relief programs."
+  },
+  {
+   "from": "lgilpension",
+   "to": "cmadigan",
+   "type": "t",
+   "why": "Madigan led the House that passed the 2013 pension law; his later conviction is unrelated to it."
+  },
+  {
+   "from": "lgnjch78",
+   "to": "bschristiepension",
+   "type": "s",
+   "why": "Christie's cuts to the payments Chapter 78 scheduled prompted the union suit decided in Burgos."
+  },
+  {
+   "from": "lgabbott21",
+   "to": "bschristiepension",
+   "type": "t",
+   "why": "Both stem from Christie-era budget cuts to obligations the Legislature had set in law."
+  },
+  {
+   "from": "lggannon",
+   "to": "bsbrownback",
+   "type": "t",
+   "why": "The school-funding rulings ran in parallel with the Brownback tax cuts that reduced revenue; the Legislature reversed the cuts in 2017 and added school money."
+  },
+  {
+   "from": "lgmccleary",
+   "to": "lggannon",
+   "type": "t",
+   "why": "Both are 2010s state supreme court rulings finding legislatures failed constitutional school-funding duties."
+  },
+  {
+   "from": "lgnyfoundation",
+   "to": "lgmsmith",
+   "type": "t",
+   "why": "Malcolm Smith led the Senate majority that passed the 2009 budget freezing Foundation Aid; his later bribery case is unrelated."
+  },
+  {
+   "from": "lgnyfoundation",
+   "to": "csilver",
+   "type": "t",
+   "why": "Silver was Assembly Speaker for both the 2007 promise and the 2009 freeze."
+  },
+  {
+   "from": "lgfllottery",
+   "to": "s4lottery",
+   "type": "t",
+   "why": "Both concern state lotteries sold as public-benefit revenue sources; no direct link."
+  },
+  {
+   "from": "lgfllottery",
+   "to": "lgnyfoundation",
+   "type": "t",
+   "why": "Both are legislative school-funding pledges later scaled back in budgets."
   }
  ]
 }

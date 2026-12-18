@@ -2528,3 +2528,29 @@ L2526,pkstrain,pkarpaio,timing_or_shared_actors,Both involved elected sheriffs h
 L2527,pkprpd,fmvazquez,timing_or_shared_actors,Puerto Rico's police consent decree and the governor's later guilty plea both reflect federal oversight of Puerto Rico government.
 L2528,swkealoha,pkbaca,timing_or_shared_actors,Both are cases of top law-enforcement chiefs convicted of obstructing justice to cover up wrongdoing.
 L2529,gfwickersham,pklexow,timing_or_shared_actors,The Wickersham Commission's 1931 'third degree' findings echoed abuses Lexow documented in 1894.
+L2530,lgtnwaltz,ccasada,timing_or_shared_actors,Same legislature: the 2005 sting and the ethics commission it produced preceded the Casada mailer-kickback case 15 years later; no causal link.
+L2531,lgtnwaltz,s3kelsey,timing_or_shared_actors,Both are later chapters of Tennessee legislators convicted in federal cases.
+L2532,lgbryant,snbidrig,timing_or_shared_actors,Both are federal corruption cases from the same New Jersey U.S. Attorney's office in the 2000s.
+L2533,lgca1905,s5shrimpscam,timing_or_shared_actors,Both are bribery cases in the California Legislature; the 1905 expulsions were the Senate's last until suspensions in 2014.
+L2534,lgriotbill,s2kssenate,timing_or_shared_actors,Both are Reconstruction-era legislative bribery scandals investigated by the legislatures themselves.
+L2535,lgmoboodle,glorimer,timing_or_shared_actors,"Both are Progressive Era legislative-bribery scandals that fed demands for reform, including direct election of senators."
+L2536,lgmsmith,csilver,timing_or_shared_actors,"In 2015 the leaders or ex-leaders of both New York legislative chambers (Silver, Skelos) and former leader Smith were all convicted by the same U.S. Attorney's office."
+L2537,lgmsmith,cskelos,timing_or_shared_actors,Both were New York Senate majority leaders convicted in 2015 federal corruption cases.
+L2538,lgcalderon,swyee,timing_or_shared_actors,The California Senate suspended Calderon and Yee together in March 2014 after their separate FBI cases.
+L2539,lgscprobe,swlosttrust,timing_or_shared_actors,Both are South Carolina State House corruption cases; Lost Trust prompted the 1991 ethics law the later probe tested.
+L2540,lguresti,swsharpstown,timing_or_shared_actors,Both involve Texas legislators convicted in securities-fraud schemes.
+L2541,lgterrill,swokscam,timing_or_shared_actors,Both are Oklahoma public-corruption prosecutions.
+L2542,lgsandoval,cmadigan,timing_or_shared_actors,Both came out of the same wave of federal public-corruption investigations of Illinois legislators that began in 2019.
+L2543,lgsandoval,csnyder,timing_or_shared_actors,"Sandoval pleaded to federal program bribery under 18 U.S.C. 666, the statute Snyder v. United States later narrowed to exclude gratuities."
+L2544,lgevans,j6pardons,documented_sequence,Evans's civil-disorder conviction was among those covered by the January 2025 pardon proclamation.
+L2545,lgevans,j6,timing_or_shared_actors,"Evans was a state lawmaker among the rioters on January 6, the day at the center of the federal case."
+L2546,lgharding,lgderges,timing_or_shared_actors,Both are Republican state legislators convicted of defrauding pandemic-relief programs.
+L2547,lgilpension,cmadigan,timing_or_shared_actors,Madigan led the House that passed the 2013 pension law; his later conviction is unrelated to it.
+L2548,lgnjch78,bschristiepension,documented_sequence,Christie's cuts to the payments Chapter 78 scheduled prompted the union suit decided in Burgos.
+L2549,lgabbott21,bschristiepension,timing_or_shared_actors,Both stem from Christie-era budget cuts to obligations the Legislature had set in law.
+L2550,lggannon,bsbrownback,timing_or_shared_actors,The school-funding rulings ran in parallel with the Brownback tax cuts that reduced revenue; the Legislature reversed the cuts in 2017 and added school money.
+L2551,lgmccleary,lggannon,timing_or_shared_actors,Both are 2010s state supreme court rulings finding legislatures failed constitutional school-funding duties.
+L2552,lgnyfoundation,lgmsmith,timing_or_shared_actors,Malcolm Smith led the Senate majority that passed the 2009 budget freezing Foundation Aid; his later bribery case is unrelated.
+L2553,lgnyfoundation,csilver,timing_or_shared_actors,Silver was Assembly Speaker for both the 2007 promise and the 2009 freeze.
+L2554,lgfllottery,s4lottery,timing_or_shared_actors,Both concern state lotteries sold as public-benefit revenue sources; no direct link.
+L2555,lgfllottery,lgnyfoundation,timing_or_shared_actors,Both are legislative school-funding pledges later scaled back in budgets.

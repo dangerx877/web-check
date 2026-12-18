@@ -371,6 +371,383 @@
      "url": "https://www.insurancejournal.com/news/midwest/2017/06/27/455904.htm"
     }
    ]
+  },
+  {
+   "id": "pbhankison",
+   "area": "trump2",
+   "level": "police",
+   "state": "KY",
+   "title": "Breonna Taylor raid: ex-Louisville officer Brett Hankison convicted of federal civil rights violation; gets 33 months over DOJ request for one day",
+   "grade": "g1",
+   "date": "2020–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Louisville officers serving a no-knock-style narcotics warrant killed Breonna Taylor, 26, in her apartment on March 13, 2020, after her boyfriend fired one shot believing intruders were entering. Hankison, who fired 10 rounds blindly through a covered window and door into neighboring units, was acquitted of state wanton endangerment in 2022, but a federal jury convicted him in November 2024 of using excessive force. In July 2025 the Trump Justice Department recommended a one-day sentence; Judge Rebecca Grady Jennings rejected that and imposed 33 months. Former detective Kelly Goodlett pleaded guilty to helping falsify the warrant affidavit; Louisville paid Taylor's family $12 million in 2020.",
+   "response": "Hankison apologized to Taylor's family at sentencing but maintained he fired at a perceived threat. DOJ's filing argued he had already faced multiple trials and would be at risk in prison; Ben Crump called the recommendation 'an insult.'",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/07/22/nx-s1-5475014/former-officer-gets-33-months-in-prison-for-violating-breonna-taylors-rights"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/22/federal-judge-trump-doj-request-1-day-police-officer-breonna-taylor-raid-3-years/"
+    }
+   ]
+  },
+  {
+   "id": "pblouisvilledoj",
+   "area": "biden",
+   "level": "police",
+   "state": "KY",
+   "title": "DOJ finds Louisville Metro Police used excessive force, unlawful no-knock searches and discriminated against Black residents",
+   "grade": "g2",
+   "date": "2021–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "The Justice Department opened a pattern-or-practice investigation in April 2021 after Breonna Taylor's death. Its March 8, 2023 findings said LMPD used excessive force including unjustified neck restraints and dogs, executed search warrants without knocking and announcing, stopped and searched Black residents unlawfully and disproportionately, and violated the rights of people protesting police conduct. Louisville and DOJ agreed on a consent decree in December 2024, which was pending court approval when the department moved to drop it in May 2025.",
+   "response": "Mayor Craig Greenberg (D) accepted the findings and said the city would carry out the reforms whether or not the federal decree took effect; police leaders said many changes were already made.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/justice-department-moves-to-cancel-minneapolis-and-louisville-police-reform-settlements"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/social-justice/doj-exits-consent-decree-bid-aimed-to-reform-louisville-police"
+    }
+   ]
+  },
+  {
+   "id": "pbchauvin",
+   "area": "biden",
+   "level": "police",
+   "state": "MN",
+   "title": "George Floyd murder: Derek Chauvin convicted in state court and pleads guilty to federal civil rights charge",
+   "grade": "g1",
+   "date": "2020–2023",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "On May 25, 2020, Minneapolis officer Chauvin knelt on the neck of George Floyd, 46, for about 9½ minutes during an arrest over a suspected counterfeit $20 bill; a bystander's video led to protests nationwide. A Hennepin County jury convicted Chauvin of second- and third-degree murder and manslaughter on April 20, 2021, and he was sentenced to 22½ years. He pleaded guilty to a federal civil rights violation in December 2021 and in July 2022 Judge Paul Magnuson sentenced him to 21 years, served concurrently. Former officers Tou Thao, J. Alexander Kueng and Thomas Lane were convicted of federal civil rights violations in 2022 and also convicted or pleaded guilty in state court; the city paid Floyd's family $27 million.",
+   "response": "The Minneapolis police chief fired all four officers the day after Floyd's death and testified that Chauvin's restraint violated policy. Chauvin's lawyer argued the force was reasonable and that drug use and heart disease caused the death; his appeals have been rejected.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/derek-chauvin-gets-21-years-for-violating-george-floyds-civil-rights"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/derek-chauvin-sentenced-violating-george-floyd-civil-rights"
+    }
+   ]
+  },
+  {
+   "id": "pbminneapolisdoj",
+   "area": "biden",
+   "level": "police",
+   "state": "MN",
+   "title": "DOJ finds Minneapolis police used excessive and deadly force and discriminated against Black and Native American residents",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Opened in April 2021 the day after Chauvin's state conviction, the Justice Department's pattern-or-practice investigation reported on June 16, 2023 that Minneapolis police used excessive force including unjustified deadly force and neck restraints, unlawfully discriminated against Black and Native American people, violated protesters' and journalists' First Amendment rights and responded poorly to people in behavioral-health crises. The city agreed to a federal consent decree in January 2025; it awaited a judge's approval when DOJ moved to dismiss the case in May 2025. A separate 2023 settlement with the Minnesota Department of Human Rights, which had found race discrimination in 2022, remains in force.",
+   "response": "Mayor Jacob Frey (D) and Chief Brian O'Hara accepted the findings and pledged to implement reforms regardless of the federal outcome.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/05/21/nx-s1-5406342/doj-moves-to-dismiss-police-consent-decrees-in-louisville-and-minneapolis"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/justice-department-minneapolis-louisville-police-departments"
+    }
+   ]
+  },
+  {
+   "id": "pbdoj2025drop",
+   "area": "trump2",
+   "level": "police",
+   "state": "MN",
+   "title": "Trump Justice Department moves to dismiss Minneapolis and Louisville police consent decrees and retracts findings on six departments",
+   "grade": "dt",
+   "date": "May 21, 2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On May 21, 2025, days before the fifth anniversary of George Floyd's death, the Civil Rights Division under Assistant Attorney General Harmeet Dhillon moved to dismiss with prejudice its lawsuits seeking consent decrees with Minneapolis and Louisville, and closed investigations and retracted Biden-era findings on police in Phoenix, Trenton, Memphis, Mount Vernon (NY), Oklahoma City and Louisiana State Police. The filings said the decrees were no longer in the public interest. Neither decree had yet been approved by a judge.",
+   "response": "DOJ said the decrees would have imposed 'micromanagement' by unelected monitors and that the findings relied on flawed statistics. Civil rights groups and the Floyd and Taylor families condemned the move; Ben Crump said DOJ was 'attempting to erase truth.'",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/opa/pr/us-department-justices-civil-rights-division-dismisses-biden-era-police-investigations-and"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2025/05/21/nx-s1-5406262/trump-administration-dismisses-police-investigations-minneapolis-george-floyd"
+    }
+   ]
+  },
+  {
+   "id": "pbnichols",
+   "area": "trump2",
+   "level": "police",
+   "state": "TN",
+   "title": "Tyre Nichols beating: two ex-Memphis officers plead guilty; three acquitted in state court and granted a new federal trial",
+   "grade": "g1",
+   "date": "2023–2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "On January 7, 2023, members of the Memphis police SCORPION unit kicked, punched and struck Tyre Nichols, 29, after a traffic stop; he died three days later and the city disbanded the unit. Former officers Emmitt Martin and Desmond Mills pleaded guilty to federal charges. In October 2024 a federal jury convicted Demetrius Haley of civil rights violations and convicted Haley, Tadarrius Bean and Justin Smith of witness tampering, acquitting Bean and Smith of the civil rights counts. A state jury acquitted Haley, Bean and Smith of all charges including second-degree murder in May 2025, and on August 28, 2025 Chief U.S. District Judge Sheryl Lipman granted the three a new federal trial because the original judge had expressed a belief that one officer was linked to a gang.",
+   "response": "Memphis fired the officers within weeks. Defense lawyers argued the officers followed training and that others caused the fatal blows; Shelby County DA Steve Mulroy said he 'strongly' disagreed with the state verdict.",
+   "sources": [
+    {
+     "name": "NBC News (state verdict)",
+     "url": "https://www.nbcnews.com/news/us-news/memphis-police-officers-found-not-guilty-state-charges-tyre-nichols-be-rcna204934?rand=26684"
+    },
+    {
+     "name": "PBS NewsHour (new trial)",
+     "url": "https://www.pbs.org/newshour/nation/judge-orders-new-trial-for-3-memphis-ex-officers-convicted-over-fatal-beating-of-tyre-nichols"
+    },
+    {
+     "name": "CBS News (federal verdict)",
+     "url": "https://www.cbsnews.com/news/tyre-nichols-civil-rights-trial-memphis-officers"
+    }
+   ]
+  },
+  {
+   "id": "pbgreene",
+   "area": "biden",
+   "level": "police",
+   "state": "LA",
+   "title": "Ronald Greene death: Louisiana State Police trooper Kory York pleads no contest to misdemeanors; other charges dropped",
+   "grade": "g1",
+   "date": "2019–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Ronald Greene, 49, died after Louisiana State Police troopers stunned, punched and dragged him following a chase near Monroe on May 10, 2019; troopers first told his family he died in a car crash, and body-camera video was withheld until AP published it in 2021. A grand jury charged five officers in December 2022, but charges against most were dismissed. In October 2024 trooper Kory York, who had dragged Greene by his ankle shackles, pleaded no contest to eight misdemeanor battery counts and received a suspended sentence. Federal prosecutors did not bring charges, and DOJ opened a broader civil rights probe of the state police in 2022.",
+   "response": "York's lawyer called the plea 'clearly a victory' and 'not an admission of guilt'; Greene's mother objected to the deal. State police leaders apologized for the initial account and adopted body-camera reforms.",
+   "sources": [
+    {
+     "name": "Louisiana Illuminator",
+     "url": "https://lailluminator.com/2024/10/28/former-louisiana-state-trooper-avoids-trial-in-beating-death-of-black-motorist/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2022/12/15/1143304588/louisiana-officers-charged-ronald-greene-death"
+    }
+   ]
+  },
+  {
+   "id": "pbdanziger",
+   "area": "recent",
+   "level": "police",
+   "state": "LA",
+   "title": "Danziger Bridge shootings after Katrina: five ex-New Orleans officers plead guilty to civil rights and cover-up charges",
+   "grade": "g1",
+   "date": "2005–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "On September 4, 2005, days after Hurricane Katrina, New Orleans officers shot unarmed civilians on the Danziger Bridge, killing two, including a man with an intellectual disability, and wounding four; officers then planted a gun and invented witnesses. Five officers were convicted in 2011 and given 6 to 65 years, but a judge vacated the verdicts in 2013 over federal prosecutors' anonymous online comments. On April 20, 2016, the five pleaded guilty to reduced charges and received 3 to 12 years. The case was part of a Justice Department investigation that led to a 2013 consent decree for the New Orleans police.",
+   "response": "The officers had claimed they were fired upon; in their pleas they admitted the shootings were unjustified and the cover-up. Victims' families called the reduced sentences a disappointment.",
+   "sources": [
+    {
+     "name": "Justice Department (U.S. Attorney E.D. La.)",
+     "url": "https://www.justice.gov/usao-edla/pr/five-former-new-orleans-police-officers-plead-guilty-and-are-sentenced-danziger-bridge"
+    },
+    {
+     "name": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/five-officers-plead-guilty-in-post-katrina-shootings"
+    }
+   ]
+  },
+  {
+   "id": "pbattica",
+   "area": "watergate",
+   "level": "police",
+   "state": "NY",
+   "title": "Attica prison retaking: state police and guards kill 39; McKay Commission finds hostages died of law-enforcement gunfire",
+   "grade": "dt",
+   "date": "1971–1972",
+   "year": 1971,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "After about 1,300 inmates seized Attica Correctional Facility on September 9, 1971, Gov. Nelson Rockefeller (R) ordered it retaken. On September 13, state police and correction officers fired for about 15 minutes, killing 29 inmates and 10 hostages and wounding more than 80. State officials first said inmates had cut the hostages' throats; autopsies showed all died of gunfire. The state-appointed McKay Commission's September 1972 report called it the bloodiest one-day encounter between Americans since the Civil War and criticized the planning of the assault and Rockefeller's refusal to come to the prison.",
+   "response": "Rockefeller defended the decision as necessary to save hostages' lives and never visited the prison. New York later paid settlements to inmates (2000) and hostages' families (2005).",
+   "sources": [
+    {
+     "name": "NY State Archives",
+     "url": "https://www.archives.nysed.gov/research/nysa-collections-relating-to-the-1971-attica-correctional-faclity-uprising"
+    },
+    {
+     "name": "HISTORY.com",
+     "url": "https://www.history.com/articles/attica-uprising-impact"
+    },
+    {
+     "name": "The Marshall Project",
+     "url": "https://www.themarshallproject.org/2015/05/26/the-attica-turkey-shoot"
+    }
+   ]
+  },
+  {
+   "id": "pbmove",
+   "area": "modern",
+   "level": "police",
+   "state": "PA",
+   "title": "Philadelphia police bomb MOVE house under Mayor W. Wilson Goode (D); city commission calls it 'unconscionable'",
+   "grade": "g2",
+   "date": "1985–1996",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Democratic",
+   "finding": "On May 13, 1985, after a standoff and more than 10,000 rounds of gunfire, a police helicopter dropped a bomb on the MOVE group's row house on Osage Avenue; officials let the fire burn, killing 11 people, five of them children, and destroying 61 homes. The Philadelphia Special Investigation Commission's March 1986 report called dropping a bomb on an occupied row house 'unconscionable,' faulted the mayor, police and fire officials, and found race likely played a part. A 1988 county grand jury declined to charge anyone. A 1996 federal civil jury ordered the city to pay $1.5 million to a survivor and relatives.",
+   "response": "Mayor Goode said he took responsibility and publicly apologized ('I am sorry'); the city formally apologized in 2020 on the 35th anniversary.",
+   "sources": [
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/philadelphia-move-bombing-40th-anniversary-1985-commission"
+    },
+    {
+     "name": "Christian Science Monitor (1986)",
+     "url": "https://csmonitor.com/1986/0304/amove.html"
+    },
+    {
+     "name": "Encyclopedia of Greater Philadelphia",
+     "url": "https://philadelphiaencyclopedia.org/essays/move/"
+    }
+   ]
+  },
+  {
+   "id": "pbphoenixdoj",
+   "area": "biden",
+   "level": "police",
+   "state": "AZ",
+   "title": "DOJ finds Phoenix police use excessive and deadly force, discriminate and unlawfully punish homeless people; findings retracted in 2025",
+   "grade": "g2",
+   "date": "2021–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After a nearly three-year investigation opened in August 2021, the Justice Department reported on June 13, 2024 that the Phoenix Police Department used excessive force including unjustified deadly force, shot at people who posed no threat, delayed medical aid to injured people, discriminated against Black, Hispanic and Native American people, unlawfully detained and cited homeless people, and violated protesters' rights. It also found the city violated the rights of people with behavioral disabilities. DOJ sought a consent decree, which the city did not sign; in May 2025 the Trump Justice Department closed the case and retracted the findings.",
+   "response": "Interim Chief Michael Sullivan said the department needed time to review the report, and the city council declined to enter a consent decree, saying it would pursue its own reforms; a police union leader called the investigation a 'farce.'",
+   "sources": [
+    {
+     "name": "Justice Department",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-finds-civil-rights-violations-phoenix-police-department-and-city-phoenix"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2024/06/13/nx-s1-5005411/phoenix-police-civil-rights-violations-excessive-force"
+    },
+    {
+     "name": "Justice Department (2025 dismissal)",
+     "url": "https://www.justice.gov/opa/pr/us-department-justices-civil-rights-division-dismisses-biden-era-police-investigations-and"
+    }
+   ]
+  },
+  {
+   "id": "pblasdgangs",
+   "area": "biden",
+   "level": "police",
+   "state": "CA",
+   "title": "LA County oversight panel finds tattooed deputy gangs 'run' Sheriff's stations; department later bans them",
+   "grade": "g2",
+   "date": "2021–2024",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After hearings beginning in 2021, special counsel Bert Deixler's report to the Los Angeles County Sheriff Civilian Oversight Commission identified at least a half-dozen active deputy cliques, including the Executioners and the Banditos, with matching tattoos, and found members controlled scheduling, training and assignments at stations such as Compton and East LA, calling them a 'cancer' on the department. A RAND study had earlier reported allegations that groups encouraged shootings. On March 3, 2023, the commission adopted all 27 recommendations, including a ban on gang membership and tattoos; a state law (AB 958, 2021) already defined law-enforcement gangs, and the department adopted a ban policy in 2024.",
+   "response": "Former Sheriff Alex Villanueva, who refused subpoenas to testify, called the groups 'subgroups' and denied they were gangs. Sheriff Robert Luna thanked the commission and said he would work with oversight bodies to eliminate them.",
+   "sources": [
+    {
+     "name": "LA County: special counsel report",
+     "url": "https://file.lacounty.gov/SDSInter/bos/commissionpublications/report/1138014_DeputyGangsSpecialCounselReporttoCOC3.2.2023.PDF.PDF"
+    },
+    {
+     "name": "LA County news",
+     "url": "https://lacounty.gov/2023/03/03/civilian-oversight-panel-adopts-recommendations-to-eradicate-deputy-gangs/"
+    },
+    {
+     "name": "CBS Los Angeles",
+     "url": "https://www.cbsnews.com/amp/losangeles/news/gangs-within-los-angeles-county-sheriffs-department-are-banned-with-new-policy"
+    }
+   ]
+  },
+  {
+   "id": "pbpierson",
+   "area": "watergate",
+   "level": "courts",
+   "title": "Pierson v. Ray: Supreme Court creates good-faith immunity for police sued under Section 1983",
+   "grade": "lw",
+   "date": "April 11, 1967",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Both",
+   "finding": "Clergymen arrested in 1961 for using a segregated bus-terminal waiting room in Jackson, Mississippi, sued the officers and judge under 42 U.S.C. § 1983. The Court ruled 8–1 that the judge had absolute immunity and that officers could raise a defense of good faith and probable cause, reasoning that Congress had not abolished common-law immunities in 1871. This is generally cited as the origin of qualified immunity, later reshaped in Harlow v. Fitzgerald (1982) into an objective 'clearly established law' test.",
+   "response": "Justice William O. Douglas dissented, arguing the 1871 Civil Rights Act was written to make officials answerable. Critics across the spectrum have since argued the doctrine lacks a basis in the statute; defenders say it protects officers making split-second decisions.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/PIERSON_et_al._v._RAY_et_al._(1967)"
+    },
+    {
+     "name": "Washington University Law Review",
+     "url": "https://journals.library.wustl.edu/lawreview/article/3709/galley/20542/view"
+    }
+   ]
+  },
+  {
+   "id": "pbtngarner",
+   "area": "modern",
+   "level": "courts",
+   "title": "Tennessee v. Garner: police may not shoot an unarmed, non-dangerous fleeing suspect",
+   "grade": "lw",
+   "date": "March 27, 1985",
+   "year": 1985,
+   "president": "Ronald Reagan",
+   "party": "Both",
+   "finding": "A Memphis officer shot and killed an unarmed 15-year-old as he climbed a fence fleeing a burglary, as a Tennessee law allowing deadly force against any fleeing felon permitted. The Court ruled 6–3 (Justice Byron White writing) that deadly force to prevent escape is an unreasonable Fourth Amendment seizure unless the officer has probable cause to believe the suspect poses a significant threat of death or serious injury. The ruling invalidated or narrowed 'fleeing felon' laws in many states.",
+   "response": "Justice Sandra Day O'Connor, joined by Chief Justice Burger and Justice Rehnquist, dissented, arguing the decision second-guessed officers and states on burglary, a serious crime.",
+   "sources": [
+    {
+     "name": "Justia: Tennessee v. Garner, 471 U.S. 1",
+     "url": "https://supreme.justia.com/cases/federal/us/471/1/case.html"
+    },
+    {
+     "name": "GovInfo: U.S. Reports",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-471/pdf/USREPORTS-471-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pbgraham",
+   "area": "modern",
+   "level": "courts",
+   "title": "Graham v. Connor: police force judged by 'objective reasonableness' from the officer's perspective",
+   "grade": "lw",
+   "date": "May 15, 1989",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Both",
+   "finding": "Dethorne Graham, a diabetic having an insulin reaction, was handcuffed and injured by Charlotte officers during an investigatory stop. A unanimous Court (Chief Justice Rehnquist writing) held that excessive-force claims during arrests and stops are judged under the Fourth Amendment's 'objective reasonableness' standard, from the perspective of a reasonable officer on the scene rather than with hindsight, weighing the severity of the crime, the threat posed, and whether the person resisted or fled. The standard governs use-of-force cases, training and prosecutions nationwide.",
+   "response": "Police groups regard the standard as essential protection for split-second decisions; critics argue it lets juries and courts excuse avoidable force, and some states (e.g. California's 2019 AB 392) set stricter 'necessary' force standards.",
+   "sources": [
+    {
+     "name": "Justia: Graham v. Connor, 490 U.S. 386",
+     "url": "https://supreme.justia.com/cases/federal/us/490/386"
+    },
+    {
+     "name": "Library of Congress",
+     "url": "https://www.loc.gov/item/usrep490386"
+    }
+   ]
   }
  ],
  "links": []

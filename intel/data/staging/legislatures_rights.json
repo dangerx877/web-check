@@ -395,6 +395,138 @@
    ],
    "level": "legislature",
    "grade": "g2"
+  },
+  {
+   "id": "lrcooper",
+   "area": "trump1",
+   "state": "NC",
+   "title": "North Carolina legislature's congressional districts 1 and 12 struck as racial gerrymanders (Cooper v. Harris)",
+   "date": "2011–May 22, 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After the 2010 census, North Carolina's Republican legislature redrew the 1st and 12th congressional districts, raising their Black voting-age populations above 50%. A three-judge federal court found race predominated, and on May 22, 2017, the Supreme Court affirmed (Kagan for the Court): unanimously as to District 1 and 5–3 as to District 12, holding both violated the Equal Protection Clause. Kagan wrote that the Court would not 'approve a racial gerrymander whose necessity is supported by no evidence.' Justice Gorsuch did not participate.",
+   "response": "North Carolina argued District 1 was drawn to comply with the Voting Rights Act and District 12 was a lawful partisan gerrymander based on voting patterns, not race; Justice Alito's dissent agreed on District 12.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/05/22/529503045/supreme-court-rejects-2-congressional-districts-in-north-carolina"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Cooper_v._Harris"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/court-puts-new-limits-on-racial-gerrymandering"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrpamap",
+   "area": "trump1",
+   "state": "PA",
+   "title": "Pennsylvania Supreme Court strikes Republican legislature's 2011 congressional map",
+   "date": "2011–February 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Pennsylvania's 2011 congressional map was passed by the Republican-controlled legislature and signed by Gov. Tom Corbett (R); Republicans then won 13 of 18 seats in a closely divided state. On January 22, 2018, in League of Women Voters v. Commonwealth, the Pennsylvania Supreme Court held that the map 'clearly, plainly and palpably violates' the state constitution's Free and Equal Elections Clause and ordered a new map. The U.S. Supreme Court denied Republican leaders' request for a stay on February 5, 2018, and the state court imposed its own map for the 2018 elections after the legislature and Gov. Tom Wolf (D) did not agree on one.",
+   "response": "Republican legislative leaders argued that the U.S. Constitution's Elections Clause gives legislatures, not state courts, authority over congressional maps, and that the court was acting politically; they sought federal review and were denied.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/League_of_Women_Voters_of_Pennsylvania_v._the_Commonwealth_of_Pennsylvania"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://brennancenter.org/our-work/research-reports/status-partisan-gerrymandering-litigation-state-courts"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrohiocong",
+   "area": "biden",
+   "state": "OH",
+   "title": "Ohio Supreme Court twice strikes Republican congressional map; it is used anyway",
+   "date": "November 2021–June 2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Ohio voters adopted anti-gerrymandering amendments in 2015 and 2018, but in November 2021 the Republican-controlled legislature passed a congressional map that the Ohio Supreme Court, on January 14, 2022, struck as 'infused with undue partisan bias,' ordering a new map within 30 days. Legislative leaders said they would not redraw; the Republican-majority Redistricting Commission adopted a map in March 2022, which the court struck again on July 19, 2022, but it was used for the 2022 elections because of timing. On June 30, 2023, the U.S. Supreme Court vacated the July ruling in light of Moore v. Harper, and the challengers later dropped the case.",
+   "response": "Legislative leaders said the maps met the 2018 amendment's requirements, that the court's majority was imposing its own policy preferences, and that there was no time to redraw before the primary.",
+   "sources": [
+    {
+     "name": "Court News Ohio",
+     "url": "https://www.courtnewsohio.gov/cases/2022/SCO/114/redistricting.asp"
+    },
+    {
+     "name": "Ballotpedia: Redistricting in Ohio after the 2020 census",
+     "url": "https://ballotpedia.org/Redistricting_in_Ohio_after_the_2020_census"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/cases/league-of-women-voters-of-ohio-v-dewine"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrohioleg",
+   "area": "biden",
+   "state": "OH",
+   "title": "Ohio Redistricting Commission's legislative maps struck five times by the Ohio Supreme Court",
+   "date": "September 2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Ohio's state House and Senate maps are drawn by a seven-member Redistricting Commission that had a 5–2 Republican majority, including the Republican Senate president and House speaker. Between January and May 2022 the Ohio Supreme Court rejected five successive commission plans as violating the 2015 constitutional amendment's partisan-fairness requirements. A federal court then ordered one of the rejected plans into use for the 2022 elections, and a bipartisan commission vote adopted new maps in 2023. Filed under the legislature because legislative leaders controlled the commission's majority.",
+   "response": "Republican commission members said the maps complied with the constitution and that the court was demanding a proportional result the amendment did not require.",
+   "sources": [
+    {
+     "name": "League of Women Voters (case summary)",
+     "url": "https://lwv.org/node/941844"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://aclu.org/cases/league-women-voters-ohio-v-ohio-redistricting-commission"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrnymap",
+   "area": "biden",
+   "state": "NY",
+   "title": "New York's highest court strikes Democratic legislature's congressional map (Harkenrider v. Hochul)",
+   "date": "February–April 27, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the state's new bipartisan redistricting commission deadlocked, New York's Democratic-controlled legislature passed congressional and state Senate maps in February 2022, signed by Gov. Kathy Hochul (D). On April 27, 2022, the New York Court of Appeals ruled that the legislature had bypassed the constitutionally required process and that the congressional map was an unconstitutional partisan gerrymander under the 2014 anti-gerrymandering amendment. A court-appointed special master drew replacement maps for 2022, and Republicans gained several New York House seats that year.",
+   "response": "Democratic leaders said the legislature acted only because the commission failed to send a second plan, and that the maps were fair; Hochul and legislative leaders criticized the ruling but complied.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/new-york-court-rejects-congressional-maps-drawn-by-democrats"
+    },
+    {
+     "name": "Loyola Law School: All About Redistricting",
+     "url": "https://redistricting.lls.edu/case/harkenrider-v-hochul/"
+    },
+    {
+     "name": "Federalist Society State Court Docket Watch",
+     "url": "https://fedsoc.org/scdw/state-court-docket-watch-harkenrider-v-hochul"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
   }
  ],
  "links": [
@@ -535,6 +667,54 @@
    "to": "zcallais",
    "type": "t",
    "why": "Callais narrowed the Section 2 duty that Virginia cited to justify its racial targets."
+  },
+  {
+   "from": "lrcooper",
+   "to": "zmilligan",
+   "type": "t",
+   "why": "Cooper limits race-based districting while Milligan requires race-conscious districts under Section 2, the tension Callais later addressed."
+  },
+  {
+   "from": "lrcooper",
+   "to": "frucho",
+   "type": "s",
+   "why": "After Cooper, North Carolina's redrawn map was challenged as a partisan gerrymander, the case decided as Rucho."
+  },
+  {
+   "from": "frucho",
+   "to": "lrpamap",
+   "type": "t",
+   "why": "With federal courts closed to partisan-gerrymandering claims after Rucho, state-court rulings like Pennsylvania's became the main check."
+  },
+  {
+   "from": "frucho",
+   "to": "lrohiocong",
+   "type": "s",
+   "why": "Ohio's challenges proceeded under the state constitution because Rucho closed the federal route."
+  },
+  {
+   "from": "frucho",
+   "to": "lrnymap",
+   "type": "s",
+   "why": "New York's map fell under a state anti-gerrymandering amendment, the route Rucho left open."
+  },
+  {
+   "from": "lrnymap",
+   "to": "ztxredist",
+   "type": "t",
+   "why": "New York's lost Democratic seats in 2022 shaped the national House math behind the 2025 mid-decade redistricting race."
+  },
+  {
+   "from": "lrohiocong",
+   "to": "lrohioleg",
+   "type": "t",
+   "why": "Same court, same commission members and same year; the legislative and congressional fights ran together."
+  },
+  {
+   "from": "lrpamap",
+   "to": "ztxcourt",
+   "type": "t",
+   "why": "Both show courts finding legislative maps unlawful, with different remedies and timing."
   }
  ]
 }
