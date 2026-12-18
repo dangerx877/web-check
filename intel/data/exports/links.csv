@@ -2465,3 +2465,15 @@ L2463,bsbevin,bsbranstadmed,timing_or_shared_actors,Republican governors' Medica
 L2464,bswalkerjobs,sngab,timing_or_shared_actors,"Same state; Walker signed the 2015 law replacing the Government Accountability Board, no link to the jobs pledge."
 L2465,bshochulcp,bscuomomoreland,timing_or_shared_actors,Successive New York governors; Hochul succeeded Cuomo in 2021.
 L2466,bswhitmerroads,fmflint,timing_or_shared_actors,Michigan infrastructure: Whitmer took office as Flint prosecutions began; no causal link.
+L2467,bjkavanaugh,bjgorsuch,timing_or_shared_actors,Sen. Collins made the same charge against both justices in one statement after Dobbs.
+L2468,bjalitovanguard,scaliflags,timing_or_shared_actors,"Same justice's later recusal disputes; shared actor only, no causal link."
+L2469,bjalitovanguard,sccode2023,timing_or_shared_actors,"Recusal by self-judgment, at issue in Alito's 1990 pledge, remains the rule under the 2023 code, which has no enforcement mechanism."
+L2470,bjgorsuch,scgorsuch,timing_or_shared_actors,Shared actor: separate ethics question about the same justice.
+L2471,bjwhitmanair,nnzadroga,timing_or_shared_actors,The Zadroga Act later funded care for responders and residents exposed to the dust EPA had called safe; the law did not rest on the IG finding alone.
+L2472,yvawait,bjvawait,documented_sequence,The 2014 hidden-list scandal produced the wait-time promises the inspector general later tested.
+L2473,paca,bjhcgov,documented_sequence,The Affordable Care Act created the federal marketplace whose launch HHS promised would be ready.
+L2474,bjfaaboeing,cboeing,timing_or_shared_actors,Both concern the 737 MAX: the FAA's oversight pledges and the parallel criminal case against Boeing.
+L2475,bjepsteinbondi,epmemo,documented_sequence,The July 2025 memo is the record that reversed Bondi's February release promise.
+L2476,bjepsteinbondi,epsteinDOJ,documented_sequence,Bondi's promise and reversal are the start of DOJ's shifting handling of the Epstein files.
+L2477,bjepsteinbondi,epefta,timing_or_shared_actors,"Congress passed the Transparency Act months after the memo, amid bipartisan backlash over the reversal."
+L2478,bjepsteinbondi,epdojdump,timing_or_shared_actors,DOJ released millions of pages only after the 2025 law compelled it.

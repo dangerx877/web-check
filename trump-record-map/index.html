@@ -71,6 +71,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .res p{margin:2px 0;font-size:14px}
 .res .acts{display:flex;gap:14px;flex-wrap:wrap}
 mark{background:light-dark(#ffe58a,#6b5a00);color:inherit;padding:0 1px}
+.web{border:1px solid var(--line);border-radius:6px;background:var(--land);overflow:auto;max-height:760px}
+.web svg{display:block}
+.web .bub{cursor:pointer}
+.web .bub:focus circle.o,.web .bub:hover circle.o{stroke-width:5}
+.web text{font-family:Overpass,sans-serif;fill:var(--ink)}
+#webDet{margin-top:10px}
 .it{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
 .it p{margin:4px 0}.conn{font-size:14px;color:var(--mute)}
 svg text{font-family:Overpass,sans-serif}
@@ -103,8 +109,10 @@ svg circle.n:focus{outline:none;stroke:var(--ink);stroke-width:3}
  </div>
  <p class="mute" id="fileNote" style="font-size:14px;margin:0 0 6px"></p>
  <div class="rhead"><b id="fCount" aria-live="polite"></b><span><button class="jump" id="fCopy">Copy link to this search</button> · <button class="jump" id="fClear">Clear all</button></span></div>
- <ul class="res" id="fRes"></ul>
- <p style="margin:8px 0 0"><button class="jump" id="fMore" hidden>Show more results</button></p>
+ <div class="ctl" role="group" aria-label="View results as"><span class="mute" style="font-size:14px;align-self:center">View as:</span><button id="vList" aria-pressed="true">List</button><button id="vWeb" aria-pressed="false">Bubble web</button></div>
+ <div id="listV"><ul class="res" id="fRes"></ul>
+ <p style="margin:8px 0 0"><button class="jump" id="fMore" hidden>Show more results</button></p></div>
+ <div id="webV" hidden><p class="mute" id="webH" style="font-size:14px;margin:0 0 6px"></p><div class="web"><svg id="webS" role="img" aria-label="Bubble web of entries and their documented links"></svg></div><div id="webDet"></div></div>
 </section>
 <div class="grid">
  <div class="scroll"><div class="fig"><svg id="tl" role="img" aria-label="Timeline of graded items from 1776 to 2026 with connecting arcs"></svg></div></div>
@@ -171,7 +179,7 @@ function draw(){
  if(sel&&byId[sel]._y!=null){const s=byId[sel],right=s._x>W*.6;h+=`<text x="${s._x+(right?-10:10)}" y="${s._y-10}" text-anchor="${right?'end':'start'}" style="font-weight:800;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:4px">${esc(s.title)}</text>`}
  svg.innerHTML=h}
 function show(id){sel=id;const i=byId[id];if(!i)return;
- det.innerHTML=`${badge(i.grade)} ${i.tag==='proven_conspiracy'?'<span class="badge" style="background:var(--mag)">Proven conspiracy or cover-up</span> ':''}<span class="badge" style="background:var(--${pk(i.party)})">${esc(i.party||'')}</span><h3 style="margin-top:8px">${esc(i.title)}</h3><div class="mute" style="font-size:14px">${esc(i.date)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(i.state):''}</div><p style="font-size:15px">${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[id]||[]).length?`<h3 style="font-size:16px">Connections (${adj[id].length})</h3><ul class="links">${adj[id].map(l=>{const o=l.from===id?l.to:l.from;return `<li><b>${LT[l.type][0]}:</b> <button class="jump" data-go="${esc(o)}">${esc(byId[o]?.title||o)}</button> <span class="mute">(${esc(byId[o]?.year||'')})</span><br><span class="mute">${esc(l.why)}</span></li>`}).join('')}</ul>`:''}<p><a href="#i-${esc(id)}">Full entry</a></p>`;draw()}
+ det.innerHTML=`${badge(i.grade)} ${i.tag==='proven_conspiracy'?'<span class="badge" style="background:var(--mag)">Proven conspiracy or cover-up</span> ':''}<span class="badge" style="background:var(--${pk(i.party)})">${esc(i.party||'')}</span><h3 style="margin-top:8px">${esc(i.title)}</h3><div class="mute" style="font-size:14px">${esc(i.date)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(i.state):''}</div><p style="font-size:15px">${esc(i.finding)}</p><p class="mute" style="font-size:15px"><b>Response:</b> ${esc(i.response)}</p><p class="src">${srcs(i.sources)}</p>${(adj[id]||[]).length?`<h3 style="font-size:16px">Connections (${adj[id].length})</h3><ul class="links">${adj[id].map(l=>{const o=l.from===id?l.to:l.from;return `<li><b>${LT[l.type][0]}:</b> <button class="jump" data-go="${esc(o)}">${esc(byId[o]?.title||o)}</button> <span class="mute">(${esc(byId[o]?.year||'')})</span><br><span class="mute">${esc(l.why)}</span></li>`}).join('')}</ul>`:''}<p><a href="#i-${esc(id)}">Full entry</a> · <button class="jump" data-web="${esc(id)}">See it as a bubble web</button></p>`;draw()}
 function tally(){const gs=Object.keys(R.grades),cols=['dem','rep','oth','both'];const cnt={};R.items.filter(i=>!focus||lane(i)===focus).forEach(i=>{const k=i.grade+'|'+pk(i.party);cnt[k]=(cnt[k]||0)+1});
  document.getElementById('tallyT').innerHTML=`<thead><tr><th>Grade</th>${cols.map(c=>`<th class="n">${PN[c]}</th>`).join('')}</tr></thead><tbody>${gs.map(g=>`<tr><td>${esc(R.grades[g])}</td>${cols.map(c=>`<td class="n">${cnt[g+'|'+c]||''}</td>`).join('')}</tr>`).join('')}</tbody>`;
  document.getElementById('tallyH').textContent=focus?'Showing: '+(ROWN[focus]||focus):'Showing: all rows';}
@@ -222,13 +230,47 @@ function renderFind(){
  const active=Object.entries(F).some(([k,v])=>k!=='sort'&&k!=='any'&&v);
  $('fCount').textContent=active?`${all.length} of ${R.items.length} entries match`:`All ${R.items.length} entries. Type or pick a filter to narrow them.`;
  const t=FILES.find(x=>x[0]===F.topic);$('fileNote').textContent=t?t[2]:'';
- $('fRes').innerHTML=all.slice(0,fShown).map(i=>`<li><div>${badge(i.grade)} ${i.tag==='proven_conspiracy'?'<span class="badge" style="background:var(--mag)">Proven</span> ':''}<span class="mute" style="font-size:13px">${esc(i.year)} · ${esc(i.party)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(SN[i.state]||i.state):''} · ${esc(ROWN[lane(i)]||i.level)}</span></div><h3>${hl(i.title)}</h3><p>${hl(snip(i))}</p><div class="acts"><button class="jump" data-go="${esc(i.id)}">Show on map and read</button><a class="jump" href="#i-${esc(i.id)}" style="padding:4px 0">Full entry</a>${(adj[i.id]||[]).length?`<span class="mute" style="font-size:13px;align-self:center">${adj[i.id].length} connections</span>`:''}</div></li>`).join('')||'<li class="mute">Nothing matches. Try fewer words, or clear a filter.</li>';
+ $('fRes').innerHTML=all.slice(0,fShown).map(i=>`<li><div>${badge(i.grade)} ${i.tag==='proven_conspiracy'?'<span class="badge" style="background:var(--mag)">Proven</span> ':''}<span class="mute" style="font-size:13px">${esc(i.year)} · ${esc(i.party)}${i.president?' · '+esc(i.president):''}${i.state?' · '+esc(SN[i.state]||i.state):''} · ${esc(ROWN[lane(i)]||i.level)}</span></div><h3>${hl(i.title)}</h3><p>${hl(snip(i))}</p><div class="acts"><button class="jump" data-go="${esc(i.id)}">Show on map and read</button><button class="jump" data-web="${esc(i.id)}">Bubble web</button><a class="jump" href="#i-${esc(i.id)}" style="padding:4px 0">Full entry</a>${(adj[i.id]||[]).length?`<span class="mute" style="font-size:13px;align-self:center">${adj[i.id].length} connections</span>`:''}</div></li>`).join('')||'<li class="mute">Nothing matches. Try fewer words, or clear a filter.</li>';
  $('fMore').hidden=all.length<=fShown;$('fMore').textContent=`Show more results (${all.length-fShown} more)`;
  const ps=new URLSearchParams();Object.entries(F).forEach(([k,v])=>{if(v&&!(k==='sort'&&v==='new'))ps.set(k,v)});
  history.replaceState(null,'',ps.toString()?'#find?'+ps:location.pathname+location.search);
 }
 function syncUI(){$('fq').value=F.q;['topic','who','pres','state','party','grade','era','sort'].forEach(k=>{$('f'+k[0].toUpperCase()+k.slice(1)).value=F[k]})}
-function upd(){fShown=40;renderFind();if(sel&&!match(byId[sel]))sel=null;draw()}
+let view='list',webFocus=null;
+function setView(v){view=v;$('vList').setAttribute('aria-pressed',v==='list');$('vWeb').setAttribute('aria-pressed',v==='web');$('listV').hidden=v!=='list';$('webV').hidden=v!=='web';if(v==='web')drawWeb()}
+function wrapT(t,n,max){const w=t.split(/\s+/),L=[];let cur='';for(const x of w){if((cur+' '+x).trim().length>n&&cur){L.push(cur);cur=x}else cur=(cur+' '+x).trim();if(L.length===max)break}if(L.length<max&&cur)L.push(cur);if(L.length===max&&L.join(' ').length<t.length)L[max-1]=L[max-1].replace(/.{0,2}$/,'')+'…';return L.slice(0,max)}
+function drawWeb(){
+ const S=$('webS');let nodes,head;
+ if(webFocus&&byId[webFocus]){const seen=new Map([[webFocus,0]]);let fr=[webFocus];for(let d=1;d<=2&&seen.size<45;d++){const nx=[];fr.forEach(id=>(adj[id]||[]).forEach(l=>{const o=l.from===id?l.to:l.from;if(!seen.has(o)&&seen.size<45){seen.set(o,d);nx.push(o)}}));fr=nx}
+  nodes=[...seen.keys()].map(id=>byId[id]).filter(Boolean);head=`Centred on “${byId[webFocus].title}”: ${nodes.length-1} linked entries within two steps. Select any bubble to re-centre on it.`}
+ else{const m=R.items.filter(match).sort((a,b)=>(adj[b.id]||[]).length-(adj[a.id]||[]).length);nodes=m.slice(0,36);
+  head=m.length?`The ${nodes.length} most-connected of ${m.length} matching entries. Select a bubble to centre the web on it.`:'Nothing matches. Clear a filter or try other words.'}
+ $('webH').innerHTML=esc(head)+(webFocus?' <button class="jump" id="webBack">Back to search results</button>':'');
+ if(webFocus)$('webBack').onclick=()=>{webFocus=null;$('webDet').innerHTML='';drawWeb()};
+ const ids=new Set(nodes.map(i=>i.id)),W=Math.max(720,$('webV').clientWidth||720),L0=128,cw=126,rh=124,r=40,per=Math.max(1,Math.floor((W-L0-10)/cw));
+ const lanes=LN.filter(l=>nodes.some(i=>lane(i)===l));let y=8,h='',bands='';const pos={};
+ lanes.forEach((l,k)=>{const its=nodes.filter(i=>lane(i)===l).sort((a,b)=>a.year-b.year),rows=Math.ceil(its.length/per),bh=rows*rh+24;
+  bands+=`<rect x="4" y="${y}" width="${W-8}" height="${bh}" rx="26" style="fill:${k%2?'var(--g2)':'var(--sea)'}" fill-opacity="${k%2?.12:.45}"/><text x="16" y="${y+bh/2+5}" style="font-weight:800;font-size:14px">${esc(ROWN[l]||l)}</text>`;
+  its.forEach((i,n)=>{const row=Math.floor(n/per),col=n%per,cnt=Math.min(per,its.length-row*per),off=(per-cnt)*cw/2;pos[i.id]=[L0+off+col*cw+cw/2,y+12+row*rh+rh/2]});y+=bh+10});
+ const H=y;let e='';const drawn=new Set();
+ R.links.forEach(l=>{if(!ids.has(l.from)||!ids.has(l.to))return;const k=[l.from,l.to].sort().join('|');if(drawn.has(k))return;drawn.add(k);const [x1,y1]=pos[l.from],[x2,y2]=pos[l.to],dx=x2-x1,dy=y2-y1,d=Math.hypot(dx,dy)||1;
+  const ax=x1+dx/d*r,ay=y1+dy/d*r,bx=x2-dx/d*(r+4),by=y2-dy/d*(r+4),bend=Math.abs(dy)<4?-Math.min(60,d*.18):0,mx=(ax+bx)/2+(Math.abs(dy)<4?0:dy*.0),my=(ay+by)/2+bend;
+  const on=webFocus&&(l.from===webFocus||l.to===webFocus),c=l.type==='proven_money_flow'?'mag':l.type==='alleged_causation'?'g5':'brown';
+  e+=`<path d="M${ax},${ay} Q${mx},${my} ${bx},${by}" fill="none" style="stroke:var(--${c})" stroke-width="${on?2.6:1.4}" stroke-dasharray="${LT[l.type][1]}" opacity="${webFocus&&!on?.35:.85}" marker-end="url(#ah-${c})"><title>${esc(LT[l.type][0]+': '+l.why)}</title></path>`});
+ const mk=c=>`<marker id="ah-${c}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" style="fill:var(--${c})"/></marker>`;
+ let b='';nodes.forEach(i=>{const [x,yy]=pos[i.id],f=i.id===webFocus,ln=wrapT(i.title,15,3);
+  b+=`<g class="bub" data-wid="${esc(i.id)}" tabindex="0" role="button" aria-label="${esc(i.year+': '+i.title)}"><title>${esc(i.year+': '+i.title)}</title>${i.tag==='proven_conspiracy'?`<circle cx="${x}" cy="${yy}" r="${r+5}" fill="none" style="stroke:var(--mag)" stroke-width="2" stroke-dasharray="3 3"/>`:''}<circle class="o" cx="${x}" cy="${yy}" r="${f?r+3:r}" style="fill:var(--land);stroke:${fillOf(i)}" stroke-width="${f?5:3}"/>`+
+  ln.map((t,k)=>`<text x="${x}" y="${yy-14+k*11.5+(3-ln.length)*5}" text-anchor="middle" style="font-size:10px">${esc(t)}</text>`).join('')+`<text x="${x}" y="${yy+r-6}" text-anchor="middle" style="font-size:10px;font-weight:800">${esc(i.year)}</text></g>`});
+ S.setAttribute('width',W);S.setAttribute('height',H);S.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ S.innerHTML=`<defs>${['brown','mag','g5'].map(mk).join('')}</defs>${bands}${e}${b}`}
+function webPick(id){webFocus=id;setView('web');const i=byId[id];
+ $('webDet').innerHTML=`<div style="border-top:1px solid var(--line);padding-top:8px">${badge(i.grade)} <span class="mute" style="font-size:13px">${esc(i.year)} · ${esc(i.party)}${i.president?' · '+esc(i.president):''}</span><h3 style="margin:6px 0">${esc(i.title)}</h3><p style="font-size:15px;margin:0 0 6px">${esc(i.finding)}</p><p class="mute" style="font-size:14px;margin:0 0 6px"><b>Response:</b> ${esc(i.response)}</p><div class="acts" style="display:flex;gap:14px;flex-wrap:wrap"><button class="jump" data-go="${esc(id)}">Show on the timeline</button><a class="jump" href="#i-${esc(id)}" style="padding:4px 0">Full entry with sources</a></div></div>`;
+ $('webV').scrollIntoView({block:'start',behavior:'smooth'})}
+$('vList').onclick=()=>setView('list');$('vWeb').onclick=()=>{webFocus=null;$('webDet').innerHTML='';setView('web')};
+$('webS').addEventListener('click',e=>{const g=e.target.closest('[data-wid]');if(g)webPick(g.dataset.wid)});
+$('webS').addEventListener('keydown',e=>{const g=e.target.closest('[data-wid]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();webPick(g.dataset.wid)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-web]');if(b){e.preventDefault();webPick(b.dataset.web)}});
+function upd(){fShown=40;renderFind();if(view==='web'){webFocus=null;$('webDet').innerHTML='';drawWeb()}if(sel&&!match(byId[sel]))sel=null;draw()}
 function initFind(){
  R.items.forEach(i=>{i._h=[i.title,i.finding,i.response,i.president,i.state,SN[i.state],i.party,R.grades[i.grade],i.year,i.date,(FILES.find(x=>x[0]===i.collection)||[])[1],ROWN[lane(i)],i.tag==='proven_conspiracy'?'proven conspiracy cover-up':'',(i.sources||[]).map(x=>x.name).join(' ')].join(' ').toLowerCase()});
  const opt=(sel,arr)=>{const el=$(sel);arr.forEach(([v,l])=>{const o=document.createElement('option');o.value=v;o.textContent=l;el.appendChild(o)})};

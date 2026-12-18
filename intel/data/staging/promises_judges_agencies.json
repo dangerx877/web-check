@@ -10,7 +10,7 @@
    "year": 2022,
    "president": "Joe Biden",
    "party": "Republican",
-   "finding": "Before her decisive 2018 vote, Sen. Susan Collins (R-ME) said Brett Kavanaugh had told her in testimony and in a two-hour meeting that Roe v. Wade was 'settled law' and 'precedent on precedent' entitled to respect. In June 2022 Kavanaugh joined the 5–4 majority in Dobbs v. Jackson Women's Health Organization that overruled Roe and Casey. Collins said the ruling was 'inconsistent with what Justice Kavanaugh … said in [his] testimony and [his] meetings with me.' Kavanaugh's statements were not a pledge on how he would vote; the charge rests on Collins's account of his assurances against his later vote.",
+   "finding": "Before her decisive 2018 vote, Sen. Susan Collins (R-ME) said Brett Kavanaugh had stressed to her, in a two-hour meeting and in testimony, the importance of long-standing precedent; at his hearing he called Roe v. Wade 'settled as a precedent' and Planned Parenthood v. Casey 'precedent on precedent.' In June 2022 Kavanaugh joined the 5–4 majority in Dobbs v. Jackson Women's Health Organization that overruled Roe and Casey. Collins said the ruling was 'inconsistent with what Justice Kavanaugh … said in [his] testimony and [his] meetings with me.' Kavanaugh's statements were not a pledge on how he would vote; the charge rests on Collins's account of his assurances against his later vote.",
    "response": "Kavanaugh's Dobbs concurrence said stare decisis is not absolute and that the Court had overruled precedent many times before. Defenders, including National Review and Jonathan Turley, said nominees describe precedent but never promise votes, and that Collins's own 2018 floor speech did not claim a promise to uphold Roe.",
    "sources": [
     {
@@ -121,7 +121,7 @@
    "date": "2014–2022",
    "year": 2017,
    "president": "Donald Trump",
-   "party": "None",
+   "party": "Republican",
    "finding": "After the 2014 Phoenix hidden-list scandal, VA leaders promised accurate scheduling data and faster care, and Congress passed the Veterans Choice Act. A March 2017 VA inspector general audit of facilities in North Carolina and Virginia found 36% of new patients and referrals waited more than 30 days, while VA's system reported 10%, leaving some veterans unidentified as eligible for Choice care. A 2022 OIG advisory found VA's public wait-time website still used inconsistent start dates that 'can be misleading.'",
    "response": "VA disputed the inspector general's method of calculating wait times and pointed to new scheduler training rolled out from 2017 to 2019, which GAO acknowledged in 2019 testimony.",
    "sources": [
@@ -139,7 +139,248 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bjhcgov",
+   "area": "recent",
+   "level": "executive",
+   "title": "HHS assures Congress HealthCare.gov will be ready Oct. 1, 2013; inspector general documents a failed launch",
+   "grade": "bp",
+   "date": "2013–2016",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "At an October 29, 2013 Ways and Means hearing, members noted that HHS Secretary Kathleen Sebelius had told the committee 'a dozen times' that the administration would be ready for the October 1, 2013 opening of the federal insurance marketplace. HealthCare.gov crashed at launch and only a handful of people enrolled on the first day. A February 2016 HHS inspector general case study found HHS and CMS made 'many missteps,' had no clear leader, and 'continued on a failing path' and were 'eager to launch HealthCare.gov despite concerns shortly before launch.'",
+   "response": "Sebelius apologized at an October 30, 2013 hearing and said she was accountable for the failure; CMS administrator Marilyn Tavenner also apologized. CMS accepted the inspector general's recommendations and said the site was fixed by the end of 2013 and later enrollment periods ran smoothly.",
+   "sources": [
+    {
+     "name": "HHS OIG case study (2016)",
+     "url": "https://oig.hhs.gov/reports/all/2016/healthcaregov-case-study-of-cms-management-of-the-federal-marketplace"
+    },
+    {
+     "name": "Ways and Means hearing transcript, Oct. 29, 2013",
+     "url": "https://waysandmeans.house.gov/wp-content/uploads/2016/08/20131029FC-Transcript-Final.pdf"
+    },
+    {
+     "name": "Senate Finance Committee",
+     "url": "https://www.finance.senate.gov/chairmans-news/internal-watchdog-confirms-administrations-missteps-led-to-botched-healthcaregov-rollout"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjfaaboeing",
+   "area": "biden",
+   "level": "executive",
+   "title": "FAA pledges stronger Boeing oversight after 737 MAX crashes; inspector general finds production oversight 'not effective'",
+   "grade": "bp",
+   "date": "2021–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the 2018 and 2019 737 MAX crashes killed 346 people, the FAA agreed in February 2021 to all 14 recommendations of the Transportation Department inspector general to fix certification weaknesses, projecting completion by 2025. After a door plug blew out of an Alaska Airlines 737 MAX 9 in January 2024, an October 2024 inspector general audit found FAA oversight of Boeing's 737 and 787 production 'not effective' and that the agency had not proactively identified risks. Its 16 new recommendations were set for completion between 2025 and 2028.",
+   "response": "The FAA agreed with all of the 2024 recommendations, said it had already increased inspectors at Boeing plants and capped 737 MAX production after the door-plug incident, and said earlier reforms were substantially under way.",
+   "sources": [
+    {
+     "name": "NPR (2021 audit)",
+     "url": "https://www.npr.org/2021/02/25/971240006/watchdog-faults-faa-for-significant-misunderstanding-of-flight-system"
+    },
+    {
+     "name": "Anchorage Daily News (2024 audit)",
+     "url": "https://adn.com/nation-world/2024/10/11/faas-failing-system-of-monitoring-boeing-blasted-by-federal-watchdog"
+    },
+    {
+     "name": "Flying Magazine",
+     "url": "https://www.flyingmag.com/aircraft/dot-audit-faas-boeing-oversight-not-effective/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjartemis",
+   "area": "biden",
+   "level": "executive",
+   "title": "NASA commits to a 2024 crewed Moon landing; inspector general finds it infeasible and landing slips to 2028",
+   "grade": "bp",
+   "date": "2019–2026",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Both",
+   "finding": "In 2019 the Trump administration directed NASA to land astronauts on the Moon by 2024, and NASA adopted the goal under the Artemis program. A November 2021 NASA inspector general report found the 2024 date 'not feasible'; NASA later moved the landing to 2026, then 2027, and in 2026 reassigned the first landing to Artemis IV, targeted for 2028, after SpaceX's Starship lander fell at least two years behind. The inspector general warned 2028 could slip and that spacesuit delays could push a landing to 2031. Lander funding below requests and contractor delays contributed, so the miss was not solely NASA's choice.",
+   "response": "NASA said safety, not schedule, drives its dates and that it remains confident in a 2028 landing; it attributed delays to lander and spacesuit development, early lander funding below requests, and a 2021 bid protest.",
+   "sources": [
+    {
+     "name": "Axios (2021 OIG report)",
+     "url": "https://www.axios.com/2021/11/16/nasa-report-america-moon-return-2026?stream=top"
+    },
+    {
+     "name": "Bloomberg (2024 delay)",
+     "url": "https://www.bloomberg.com/news/articles/2024-12-05/nasa-again-delays-timeline-for-sending-humans-back-to-the-moon"
+    },
+    {
+     "name": "NASA OIG (lander audit)",
+     "url": "https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjepsteinbondi",
+   "area": "trump2",
+   "level": "executive",
+   "title": "DOJ: Bondi says Epstein list is 'sitting on my desk' and promises release; July 2025 memo says no client list and no further release",
+   "grade": "bp",
+   "date": "2025",
+   "year": 2025,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "On February 21, 2025, Attorney General Pam Bondi told Fox News an Epstein client list was 'sitting on my desk right now' for review, and the department later handed 'Phase 1' binders to conservative influencers while promising more disclosures. A July 7, 2025 Justice Department and FBI memo said no incriminating client list existed, found no credible evidence Epstein blackmailed prominent people, and said no further files would be released. Fact-checkers and lawmakers of both parties described it as a reversal; Congress later passed the Epstein Files Transparency Act to compel release.",
+   "response": "Bondi said she had been referring to the overall case file, not a client list, and press secretary Karoline Leavitt backed that account; the department said it withheld material to protect victims and child sexual-abuse imagery.",
+   "sources": [
+    {
+     "name": "PolitiFact timeline",
+     "url": "https://politifact.com/article/2025/jul/08/timeline-trump-admin-epstein-files-release/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/epstein-client-list-doesnt-exist-doj-says-walking-back-theory-bondi-promoted"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/tech/internet/doj-memo-jeffrey-epstein-theories-angers-conservatives-rcna217272"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjirsbacklog",
+   "area": "biden",
+   "level": "executive",
+   "title": "IRS commissioner says tax-return backlog will 'absolutely' clear by end of 2022; millions of returns still pending",
+   "grade": "bp",
+   "date": "2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In March 2022 IRS Commissioner Charles Rettig told House lawmakers the paper-return backlog would be cleared 'absolutely before December' and the agency would be 'healthy' entering the 2023 filing season. The National Taxpayer Advocate reported 21.3 million unprocessed paper returns at the end of May 2022, up 1.3 million from a year earlier, and House Ways and Means Republicans cited more than 17.2 million returns pending as of October 24, 2022. Pandemic-era staffing and funding limits contributed.",
+   "response": "The IRS said it finished processing all original individual returns received in 2021 by late 2022 and was on track for the 'healthy' goal; Rettig cited years of budget cuts, hiring limits and pandemic closures, and the IRS reported the backlog largely cleared in 2023 after new funding.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2022/03/18/irs-commissioner-says-tax-return-backlog-will-clear-by-end-of-2022.html"
+    },
+    {
+     "name": "Journal of Accountancy (Taxpayer Advocate)",
+     "url": "https://www.journalofaccountancy.com/news/2022/jun/national-taxpayer-advocate-report-targets-irs-service/"
+    },
+    {
+     "name": "Journal of Accountancy (Nov. 2022)",
+     "url": "https://www.journalofaccountancy.com/news/2022/nov/national-taxpayer-advocate-2022-could-be-groundhog-day-irs-backlog/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bjuspsontime",
+   "area": "biden",
+   "level": "executive",
+   "title": "USPS 'Delivering for America' plan promises 95% on-time delivery; Postal Service lowers targets instead",
+   "grade": "bp",
+   "date": "2021–2025",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Postmaster General Louis DeJoy's 10-year Delivering for America plan, issued in March 2021, set a primary goal of 95% on-time delivery for all mail and packages. The USPS inspector general reported that the Postal Service later reduced its service goals to 90% for fiscal 2024 and as low as 80% for some products in the interim, and still missed on-time goals in the 2024 peak season despite the lowered targets. The Postal Service is an independent agency governed by a board, not a cabinet department.",
+   "response": "DeJoy said 95% remained the ultimate goal but that achieving it was not financially sustainable under existing infrastructure and service standards, and that network consolidation would improve performance over time.",
+   "sources": [
+    {
+     "name": "USPS OIG white paper (2026)",
+     "url": "https://www.uspsoig.gov/sites/default/files/reports/2026-01/25-107-r26.pdf"
+    },
+    {
+     "name": "Supply Chain Dive",
+     "url": "https://www.supplychaindive.com/news/us-postal-service-louis-dejoy-congressional-hearing/735164/"
+    },
+    {
+     "name": "Supply Chain Dive (2024 peak season)",
+     "url": "https://www.supplychaindive.com/news/us-postal-service-peak-season-on-time-rate-2024/754133/"
+    }
+   ],
+   "collection": "promises"
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "bjkavanaugh",
+   "to": "bjgorsuch",
+   "type": "t",
+   "why": "Sen. Collins made the same charge against both justices in one statement after Dobbs."
+  },
+  {
+   "from": "bjalitovanguard",
+   "to": "scaliflags",
+   "type": "t",
+   "why": "Same justice's later recusal disputes; shared actor only, no causal link."
+  },
+  {
+   "from": "bjalitovanguard",
+   "to": "sccode2023",
+   "type": "t",
+   "why": "Recusal by self-judgment, at issue in Alito's 1990 pledge, remains the rule under the 2023 code, which has no enforcement mechanism."
+  },
+  {
+   "from": "bjgorsuch",
+   "to": "scgorsuch",
+   "type": "t",
+   "why": "Shared actor: separate ethics question about the same justice."
+  },
+  {
+   "from": "bjwhitmanair",
+   "to": "nnzadroga",
+   "type": "t",
+   "why": "The Zadroga Act later funded care for responders and residents exposed to the dust EPA had called safe; the law did not rest on the IG finding alone."
+  },
+  {
+   "from": "yvawait",
+   "to": "bjvawait",
+   "type": "s",
+   "why": "The 2014 hidden-list scandal produced the wait-time promises the inspector general later tested."
+  },
+  {
+   "from": "paca",
+   "to": "bjhcgov",
+   "type": "s",
+   "why": "The Affordable Care Act created the federal marketplace whose launch HHS promised would be ready."
+  },
+  {
+   "from": "bjfaaboeing",
+   "to": "cboeing",
+   "type": "t",
+   "why": "Both concern the 737 MAX: the FAA's oversight pledges and the parallel criminal case against Boeing."
+  },
+  {
+   "from": "bjepsteinbondi",
+   "to": "epmemo",
+   "type": "s",
+   "why": "The July 2025 memo is the record that reversed Bondi's February release promise."
+  },
+  {
+   "from": "bjepsteinbondi",
+   "to": "epsteinDOJ",
+   "type": "s",
+   "why": "Bondi's promise and reversal are the start of DOJ's shifting handling of the Epstein files."
+  },
+  {
+   "from": "bjepsteinbondi",
+   "to": "epefta",
+   "type": "t",
+   "why": "Congress passed the Transparency Act months after the memo, amid bipartisan backlash over the reversal."
+  },
+  {
+   "from": "bjepsteinbondi",
+   "to": "epdojdump",
+   "type": "t",
+   "why": "DOJ released millions of pages only after the 2025 law compelled it."
+  }
+ ]
 }

@@ -318,7 +318,317 @@
     }
    ],
    "collection": "promises"
+  },
+  {
+   "id": "bkwalshbridge",
+   "area": "biden",
+   "level": "state",
+   "state": "MA",
+   "title": "Boston: Mayor Marty Walsh's pledge to rebuild the Long Island Bridge and reopen a recovery campus is unfinished when he leaves office",
+   "grade": "bp",
+   "date": "2018–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Boston closed the condemned Long Island Bridge in 2014, cutting off the city's largest homeless shelter and addiction-recovery programs on the island. In his January 2018 inaugural address Walsh committed to rebuilding the bridge and creating a comprehensive long-term recovery campus on Long Island. The City of Quincy, which controls the bridge's mainland approach, fought the project through permit denials and appeals; Boston won a Suffolk Superior Court ruling annulling Quincy's wetlands denial, but Quincy pursued other challenges. When Walsh left in March 2021 to become U.S. Labor Secretary no bridge had been built; a later City Council resolution put costs above $1 billion and the city's project page lists completion as 'to be determined.'",
+   "response": "Walsh and the city said Quincy's legal and permit challenges were the main cause of delay and that Boston kept winning in court. This promise was obstructed by a neighboring city's litigation, not abandoned by Walsh.",
+   "sources": [
+    {
+     "name": "City of Boston (Suffolk Superior Court decision)",
+     "url": "https://boston.gov/node/13676041"
+    },
+    {
+     "name": "City of Boston (recovery campus)",
+     "url": "https://boston.gov/news/recovery-campus-proposed-boston-and-surrounding-communities"
+    },
+    {
+     "name": "City of Boston (Long Island Bridge project)",
+     "url": "https://www.boston.gov/departments/public-works/project/long-island-bridge"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bksdpropb",
+   "area": "biden",
+   "level": "state",
+   "state": "CA",
+   "title": "San Diego: Proposition B pension overhaul championed by Republican city leaders is voided by the courts",
+   "grade": "bp",
+   "date": "2012–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "In June 2012 San Diego voters approved Proposition B, a citizens' initiative led by Mayor Jerry Sanders, Councilmember Carl DeMaio and Councilmember (later Mayor) Kevin Faulconer, all Republicans, which promised large pension savings by moving most new city hires into 401(k)-style plans. The California Supreme Court ruled in 2018 that city officials violated state labor law by placing the measure on the ballot without first bargaining with unions, and in January 2021 Superior Court Judge Richard Strauss granted the City Council's request to invalidate it. The city had to restore pensions and compensate affected employees.",
+   "response": "Faulconer and supporters said the measure was a legitimate citizens' initiative and celebrated a 2017 appellate ruling upholding it; after the 2018 decision, backers argued the court had overridden voters. The promise was blocked by the courts, not abandoned by its sponsors.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/San_Diego_Pension_Reform_Initiative,_Proposition_B,_June_2012"
+    },
+    {
+     "name": "KPBS",
+     "url": "https://www.kpbs.org/news/evening-edition/2021/01/06/san-diego-county-judge-invalidates-prop-b-pension"
+    },
+    {
+     "name": "Jurist",
+     "url": "https://www.jurist.org/news/2018/08/california-supreme-court-rejects-pension-reform-measure"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bksjmeasureb",
+   "area": "recent",
+   "level": "state",
+   "state": "CA",
+   "title": "San Jose: Mayor Chuck Reed's Measure B pension cuts are largely struck down and repealed",
+   "grade": "bp",
+   "date": "2012–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Democratic Mayor Chuck Reed led San Jose's June 2012 Measure B, approved by about 69% of voters, promising to curb pension costs by requiring current employees to pay more or accept lower benefits. In 2013 Santa Clara County Superior Court Judge Patricia Lucas struck down key provisions affecting current workers' pensions as violating vested rights, while leaving some wage and health-benefit changes intact. Facing staffing losses and continued litigation, the City Council under Mayor Sam Liccardo approved a settlement, and Measure B was fully repealed through a court ruling and council resolution on May 10, 2016.",
+   "response": "Reed said Measure B was necessary to avoid service cuts and that about two-thirds of its changes survived the first ruling; he later pursued a statewide pension-reform initiative. The promise was largely blocked by the courts.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/San_Jose_Pension_Reform,_Measure_B,_June_2012"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/121816/ruling-says-san-jose-cannot-cut-employee-pensions"
+    },
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/local/san-jose-can-cut-pay-but-not-pensions/1934340/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkmiamiptp",
+   "area": "trump1",
+   "level": "state",
+   "state": "FL",
+   "title": "Miami-Dade: Mayor Alex Penelas's 2002 transit sales tax delivers a fraction of the promised Metrorail expansion",
+   "grade": "bp",
+   "date": "2002–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "In November 2002 Miami-Dade voters approved a half-cent sales tax under the People's Transportation Plan championed by Mayor Alex Penelas, promising an ambitious program including about 88 new miles of Metrorail and 635 new buses. By 2018 the tax had raised billions, but Metrorail had grown by only about three miles, chiefly a 2.4-mile airport connector opened in 2012, while bus routes were later cut and much of the money went to operations and roadway projects. County commissioners publicly acknowledged the plan had over-promised, and a 2018 lawsuit alleged the county diverted transit tax revenue.",
+   "response": "Former Commissioner Katy Sorenson said \"I'm sorry we over-promised.\" The county's Citizens' Independent Transportation Trust describes a mixed record, with some projects completed (including the airport rail link) and others unfulfilled or in progress.",
+   "sources": [
+    {
+     "name": "NBC 6 Miami",
+     "url": "https://nbcmiami.com/news/local/broken-promises-of-sales-tax-hike-loom-over-transit-debate/20594/?amp=1"
+    },
+    {
+     "name": "WLRN",
+     "url": "https://www.wlrn.org/news/2018-08-13/lawsuit-county-squandered-1-5-billion-of-transit-tax-promised-for-metrorail-growth"
+    },
+    {
+     "name": "Streetsblog USA",
+     "url": "https://usa.streetsblog.org/2014/02/07/miami-dade-squanders-transit-tax-on-roads-thanks-to-florida-dot"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkaustinpd",
+   "area": "biden",
+   "level": "state",
+   "state": "TX",
+   "title": "Austin: City Council's 2020 police budget cut and reinvestment pledge is reversed after a state law penalizes it",
+   "grade": "bp",
+   "date": "2020–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "In August 2020 the Austin City Council voted unanimously to cut and reallocate about $150 million from the police budget, pledging to 'reimagine' public safety by moving forensics, 911 dispatch and internal affairs out of APD and redirecting money to social services. In May 2021 Gov. Greg Abbott signed HB 1900, which financially penalizes large Texas cities that reduce police budgets. In August 2021 the council adopted a record $443 million police budget and returned the shifted functions to APD's scope, while keeping some alternative public-safety programs.",
+   "response": "Council members said the state law forced the reversal and that they kept alternatives such as mental-health responders. This pledge was blocked by the state legislature, not abandoned by the council by choice.",
+   "sources": [
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2020/08/13/austin-city-council-cut-police-budget-defund"
+    },
+    {
+     "name": "KUT / Austin Monitor",
+     "url": "https://www.kut.org/austin/2021-08-11/last-year-austin-cut-its-police-budget-by-millions-a-new-state-law-means-itll-likely-reverse-that-move-this-week"
+    },
+    {
+     "name": "Community Impact",
+     "url": "https://communityimpact.com/austin/central-austin/2021/09/02/austin-crime-police-staffing-take-priority-as-apd-receives-record-budget"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkreedopen",
+   "area": "trump1",
+   "level": "state",
+   "state": "GA",
+   "title": "Atlanta: Mayor Kasim Reed's pledge of an open, transparent City Hall is contradicted by records showing aides stalled open-records requests",
+   "grade": "bp",
+   "date": "2017–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "In February 2017, standing before boxes of documents released in the federal City Hall bribery investigation, Reed declared his administration one of the most open and transparent in Atlanta's history and pledged continued disclosure. In March 2018 the Atlanta Journal-Constitution and WSB-TV published text messages in which Reed's former press secretary, Jenna Garland, told a Watershed Department employee to 'drag this out' in responding to a records request about water billing; the Georgia Bureau of Investigation opened a criminal inquiry. The city under Mayor Keisha Lance Bottoms later settled the news organizations' complaint alleging a 'culture of political interference' in records production and created a transparency officer post.",
+   "response": "Reed's office called the allegation 'a complete mischaracterization' of how the request was handled, and Reed said the reporting continued WSB's and the AJC's efforts to discredit his administration. Reed himself was not charged in connection with the records requests.",
+   "sources": [
+    {
+     "name": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/local-govt--politics/drag-this-out-texts-sought-block-probe-into-water-billing/BikD4b7LgcZGOAZYB0a23J/"
+    },
+    {
+     "name": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/local/torpy-large-seeing-through-reed-spirit-complete-transparency/MY6lUgGYg4KH7QDMwF0dPL/?mode=new"
+    },
+    {
+     "name": "WSB-TV",
+     "url": "https://www.wsbtv.com/news/local/city-of-atlanta-settles-abuse-of-open-records-claims-with-ajc-wsb-tv/846038904"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkbuckhorn",
+   "area": "recent",
+   "level": "state",
+   "state": "FL",
+   "title": "Tampa: Mayor Bob Buckhorn's pledge of home-buying help for police officers who live in the city rated Promise Broken",
+   "grade": "bp",
+   "date": "2011–2014",
+   "year": 2014,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "PolitiFact Florida's Buck-O-Meter tracked 34 promises from Buckhorn's 2011 campaign. One was a vow to offer down-payment assistance and low-interest loans to Tampa police officers willing to live inside the city; PolitiFact rated it Promise Broken after no such program was created. At the end of his first term the tracker showed 21 promises kept, nine compromises and four broken.",
+   "response": "None found in the sources reviewed. PolitiFact's overall assessment was that Buckhorn kept most of his campaign promises.",
+   "sources": [
+    {
+     "name": "PolitiFact (2014 review)",
+     "url": "https://politifact.com/article/2014/nov/26/tampa-mayor-bob-buckhorn-kept-most-campaign-promis/"
+    },
+    {
+     "name": "PolitiFact (Buck-O-Meter)",
+     "url": "https://www.politifact.com/florida/promises/buck-o-meter"
+    },
+    {
+     "name": "PolitiFact (about the Buck-O-Meter)",
+     "url": "https://www.politifact.com/about/florida/about-buck-o-meter"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkkrisemanpier",
+   "area": "recent",
+   "level": "state",
+   "state": "FL",
+   "title": "St. Petersburg: Mayor Rick Kriseman's promise to replace the shuttered pier by the end of 2015 rated Promise Broken",
+   "grade": "bp",
+   "date": "2013–2020",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Campaigning in 2013, after voters rejected the 'Lens' pier design, Kriseman declared the city's closed inverted-pyramid pier would be replaced by the end of 2015. PolitiFact Florida's Krise-O-Meter rated his pier-related promises broken after the city restarted the design process; the old pier was demolished in 2015 and the new St. Pete Pier did not open until July 2020.",
+   "response": "None found in the sources reviewed. Kriseman's administration restarted design selection with public input after the Lens defeat, and PolitiFact noted his first year 'hit roadblocks' on the pier.",
+   "sources": [
+    {
+     "name": "PolitiFact (2014)",
+     "url": "https://politifact.com/article/2014/dec/23/kriseman-tackles-problems-first-year-hits-roadbloc/"
+    },
+    {
+     "name": "PolitiFact (2017 review)",
+     "url": "https://api.politifact.com/article/2017/dec/29/how-did-st-petersburg-mayor-rick-kriseman-do-his-c/"
+    },
+    {
+     "name": "PolitiFact (Krise-O-Meter)",
+     "url": "https://politifact.com/truth-o-meter/promises/krise-o-meter/"
+    }
+   ],
+   "collection": "promises"
+  },
+  {
+   "id": "bkbowserhomeward",
+   "area": "biden",
+   "level": "state",
+   "state": "DC",
+   "title": "Washington, D.C.: Mayor Muriel Bowser's Homeward DC goal to make homelessness 'rare, brief and nonrecurring' by 2020 is missed",
+   "grade": "bp",
+   "date": "2015–2021",
+   "year": 2021,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Bowser's 2015 Homeward DC strategic plan set a goal of making homelessness rare, brief and nonrecurring in the District by 2020. DCist reported in 2021 that the city had not met any of the plan's major population targets: overall homelessness fell about 39% from fiscal 2016, roughly 26 points short of the goal. Family homelessness fell 73%, from nearly 1,500 families on a given night to just over 400 in January 2021, while single-adult homelessness lagged. The COVID-19 pandemic also disrupted the final year; the city launched Homeward DC 2.0 for 2021–2025.",
+   "response": "Bowser's office highlighted the 73% drop in family homelessness and closure of the D.C. General family shelter, and said Homeward DC 2.0 would extend that progress to single adults; advocates said the plan focused on families at the expense of single people.",
+   "sources": [
+    {
+     "name": "DCist",
+     "url": "https://dcist.com/story/21/07/13/homeward-dc-strategy-to-end-homelessness-in-dc"
+    },
+    {
+     "name": "Mayor of D.C. (press release)",
+     "url": "https://mayor.dc.gov/release/mayor-bowser-announces-major-milestone-district-plan-end-homelessness"
+    },
+    {
+     "name": "DC Interagency Council on Homelessness",
+     "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/page_content/attachments/Homeward-DC-Report_FY2021-2025%5B1%5D.pdf"
+    }
+   ],
+   "collection": "promises"
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "bkreedopen",
+   "to": "s3bickers",
+   "type": "t",
+   "why": "Reed's 2017 transparency pledge concerned records from the same federal City Hall bribery probe that produced the Bickers conviction."
+  },
+  {
+   "from": "bknewsom10yr",
+   "to": "bkedlee",
+   "type": "t",
+   "why": "Newsom's move to lieutenant governor in 2011 created the interim mayoralty Lee filled, and Lee's administration inherited the expiring ten-year homelessness plan."
+  },
+  {
+   "from": "bkgarcettivets",
+   "to": "bkhhh",
+   "type": "t",
+   "why": "Both are Garcetti-era Los Angeles homelessness commitments that fell short of their stated targets."
+  },
+  {
+   "from": "bkmplsdismantle",
+   "to": "bkaustinpd",
+   "type": "t",
+   "why": "Both city councils made police-funding pledges after the 2020 murder of George Floyd; Minneapolis's was blocked by its Charter Commission and voters, Austin's by a state law."
+  },
+  {
+   "from": "bksdpropb",
+   "to": "bksjmeasureb",
+   "type": "t",
+   "why": "Both 2012 California city pension measures, one led by Republicans and one by a Democrat, were undone by courts over labor-law and vested-rights challenges."
+  },
+  {
+   "from": "bkbloombergterm",
+   "to": "bkedlee",
+   "type": "t",
+   "why": "Both involve big-city mayors seeking terms after earlier commitments, Bloomberg's to voter-approved term limits and Lee's to serving only as interim."
+  },
+  {
+   "from": "bkwheelershelter",
+   "to": "bkgarcettivets",
+   "type": "t",
+   "why": "Both West Coast mayors set dated homelessness targets that were missed as homeless counts rose."
+  },
+  {
+   "from": "bkemanuel1000",
+   "to": "bkriordanlapd",
+   "type": "t",
+   "why": "Both big-city mayors campaigned on adding police officers and fell short of the pledged numbers in their first terms."
+  }
+ ]
 }
