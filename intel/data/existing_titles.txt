@@ -1788,3 +1788,15 @@ bkreedopen	2018	state	Democratic	GA	bp	Atlanta: Mayor Kasim Reed's pledge of an 
 bkbuckhorn	2014	state	Democratic	FL	bp	Tampa: Mayor Bob Buckhorn's pledge of home-buying help for police officers who live in the city rated Promise Broken
 bkkrisemanpier	2015	state	Democratic	FL	bp	St. Petersburg: Mayor Rick Kriseman's promise to replace the shuttered pier by the end of 2015 rated Promise Broken
 bkbowserhomeward	2021	state	Democratic	DC	bp	Washington, D.C.: Mayor Muriel Bowser's Homeward DC goal to make homelessness 'rare, brief and nonrecurring' by 2020 is missed
+bwcurryjea	2019	state	Republican	FL	bp	Jacksonville: Mayor Lenny Curry (R) says JEA privatization is off the table in 2018; a Council committee later finds sale efforts continued through 2019
+bwgimenezaudit	2012	state	Republican	FL	bp	Miami-Dade: Mayor Carlos Giménez (R) pledge of an independent fraud audit of the Transit Department rated Promise Broken
+bwstothert	2024	state	Republican	NE	bp	Omaha: Mayor Jean Stothert (R) does not repeal the restaurant tax she campaigned to eliminate
+bwballardcoit	2011	state	Republican	IN	bp	Indianapolis: Mayor Greg Ballard (R) does not repeal the 2007 county income-tax increase he set as a goal
+bwsandersd	2010	state	Republican	CA	bp	San Diego: Mayor Jerry Sanders (R) campaigns for a sales-tax increase months after saying he would not seek one
+bvwynn	2024	courts	Democratic		bp	Fourth Circuit Judge James Wynn (Obama appointee) rescinds announced senior status after 2024 election
+bvseniorrescind	2024	courts	Democratic		bp	District Judges Cogburn and Marbley (Democratic appointees) reverse announced senior-status plans after Trump's 2024 win
+bvking	2021	courts	Democratic		bp	Fourth Circuit Judge Robert King (Clinton appointee) withdraws announced senior status when Biden does not pick his preferred successor
+bvsotopub	2019	courts	Democratic		bp	Justice Sotomayor took part in Penguin Random House cases despite her stated practice of recusing from her publisher's cases
+bvjacksondisc	2022	courts	Democratic		bp	Justice Ketanji Brown Jackson amends years of certified disclosures that omitted her husband's consulting income
+bvjudgeshop	2024	courts	None		bp	Judicial Conference's 2024 anti-judge-shopping policy recast as optional; Northern District of Texas declines to change
+bvginsbreyer	2023	courts	Democratic		bp	Justices Ginsburg and Breyer amend certified disclosures to add an omitted gift, a fund sale and spouse's assets

@@ -71,3 +71,5 @@ Grade "bp" = Broken promise (documented). Use with "collection":"promises". An i
 
 ## New levels (added 2026-12-18)
 level "legislature" = state legislators and state legislatures (lane "State legislatures"). level "police" = police departments, sheriffs, state police and individual officers (lane "Police"). A court ruling that a state law or map violated constitutional rights is graded g2 and filed under the legislature that passed it. Police items: convictions g1, DOJ pattern-or-practice findings or court rulings g2, charged then acquitted/dropped g3, settlements or documented harm dt, no charge nf. Never name victims who were minors; naming adult victims of widely reported police killings is fine when major news names them.
+
+level "prisons" = federal and state prisons, local jails, private prison companies and their staff (lane "Prisons and jails"). Sheriffs go under "police" for policing and under "prisons" when the item is about running a jail.
