@@ -2554,3 +2554,41 @@ L2552,lgnyfoundation,lgmsmith,timing_or_shared_actors,Malcolm Smith led the Sena
 L2553,lgnyfoundation,csilver,timing_or_shared_actors,Silver was Assembly Speaker for both the 2007 promise and the 2009 freeze.
 L2554,lgfllottery,s4lottery,timing_or_shared_actors,Both concern state lotteries sold as public-benefit revenue sources; no direct link.
 L2555,lgfllottery,lgnyfoundation,timing_or_shared_actors,Both are legislative school-funding pledges later scaled back in budgets.
+L2556,g15th,lrguinn,documented_sequence,Guinn was the first Supreme Court ruling to void a state voting law under the Fifteenth Amendment.
+L2557,lrguinn,kvra65,timing_or_shared_actors,Grandfather clauses and literacy tests were among the devices the Voting Rights Act later banned outright.
+L2558,g14th,lrwhiteprimary,documented_sequence,Nixon v. Herndon applied the Equal Protection Clause to strike the Texas white primary statute.
+L2559,lrwhiteprimary,kvra65,timing_or_shared_actors,"After white primaries fell, Southern states shifted to other devices that the 1965 Act targeted."
+L2560,lrgomillion,lrreynolds,documented_sequence,"Gomillion let federal courts review district lines, leading to Baker v. Carr and Reynolds v. Sims."
+L2561,lrgomillion,zmilligan,timing_or_shared_actors,"Both concern Alabama legislatures drawing lines that diluted Black votes, six decades apart."
+L2562,lrreynolds,frucho,documented_sequence,"Rucho contrasted population-based apportionment, which courts police since Reynolds, with partisan gerrymandering, which it held they cannot."
+L2563,kvra65,lrharper,documented_sequence,"The Voting Rights Act directed the Attorney General to challenge state poll taxes, and Harper struck them months later."
+L2564,lrharper,g14th,documented_sequence,Harper rested on the Equal Protection Clause of the Fourteenth Amendment.
+L2565,g14th,lrmeyer,documented_sequence,Meyer was the first time the Court used Fourteenth Amendment liberty to protect a non-economic right against a state.
+L2566,lrmeyer,lrgriswold,documented_sequence,Griswold cited Meyer as a foundation of family-privacy rights.
+L2567,lrgriswold,lrlawrence,documented_sequence,Lawrence built on the privacy line that began with Griswold.
+L2568,kbrown,lrloving,documented_sequence,Loving extended Brown's rejection of state racial classifications to marriage laws.
+L2569,kplessy,lrloving,documented_sequence,"Virginia's 'equal application' defense echoed Plessy's separate-but-equal logic, which Loving rejected."
+L2570,lrloving,lrobergefell,documented_sequence,Obergefell relied on Loving's holding that marriage is a fundamental right.
+L2571,lrromer,lrlawrence,documented_sequence,Romer's reasoning set the stage for Lawrence seven years later.
+L2572,lrlawrence,lrobergefell,documented_sequence,"Obergefell built on Lawrence's due-process reasoning, as Scalia's Lawrence dissent predicted."
+L2573,fshelby,lrncvoting,documented_sequence,North Carolina expanded its voting bill within weeks after Shelby County ended preclearance.
+L2574,fshelby,lrtxvoterid,documented_sequence,"Texas said SB 14 would take effect immediately after Shelby County, having previously been denied preclearance."
+L2575,kvra65,lrtxvoterid,documented_sequence,The binding finding against SB 14 rested on Section 2 of the Voting Rights Act.
+L2576,lrncvoting,lrcooper,timing_or_shared_actors,The same Republican legislature's 2011 congressional map was struck as a racial gerrymander the next year.
+L2577,lrvahouse,zmilligan,timing_or_shared_actors,"Both turn on how far legislatures may, or must, consider race to comply with the Voting Rights Act."
+L2578,lrvahouse,zcallais,timing_or_shared_actors,Callais narrowed the Section 2 duty that Virginia cited to justify its racial targets.
+L2579,lrcooper,zmilligan,timing_or_shared_actors,"Cooper limits race-based districting while Milligan requires race-conscious districts under Section 2, the tension Callais later addressed."
+L2580,lrcooper,frucho,documented_sequence,"After Cooper, North Carolina's redrawn map was challenged as a partisan gerrymander, the case decided as Rucho."
+L2581,frucho,lrpamap,timing_or_shared_actors,"With federal courts closed to partisan-gerrymandering claims after Rucho, state-court rulings like Pennsylvania's became the main check."
+L2582,frucho,lrohiocong,documented_sequence,Ohio's challenges proceeded under the state constitution because Rucho closed the federal route.
+L2583,frucho,lrnymap,documented_sequence,"New York's map fell under a state anti-gerrymandering amendment, the route Rucho left open."
+L2584,lrnymap,ztxredist,timing_or_shared_actors,New York's lost Democratic seats in 2022 shaped the national House math behind the 2025 mid-decade redistricting race.
+L2585,lrohiocong,lrohioleg,timing_or_shared_actors,"Same court, same commission members and same year; the legislative and congressional fights ran together."
+L2586,lrpamap,ztxcourt,timing_or_shared_actors,"Both show courts finding legislative maps unlawful, with different remedies and timing."
+L2587,frucho,lrmdmap,documented_sequence,"Rucho vacated the Maryland Benisek ruling, pushing the next challenge into state court."
+L2588,lrmdmap,zprop50,timing_or_shared_actors,"Both are moves in the redistricting fight between the parties: Maryland's Democratic map was struck in 2022, and California voters approved a Democratic counter-map in 2025."
+L2589,lrnymap,lrmdmap,timing_or_shared_actors,Both Democratic-drawn 2022 maps were struck by state courts within a month of each other.
+L2590,lrespinoza,lrcarson,documented_sequence,Carson applied Espinoza's rule to Maine's tuition program.
+L2591,lrmeyer,lrespinoza,timing_or_shared_actors,"Both concern limits on state control of private and religious schooling, a line running from Meyer and Pierce."
+L2592,lrbruen,lrcarson,timing_or_shared_actors,"Decided two days apart in June 2022, both struck laws from Democratic-led states under newly expanded constitutional tests."
+L2593,lrflag,s1vtrandall,timing_or_shared_actors,Both struck state laws restricting political expression under the First Amendment.

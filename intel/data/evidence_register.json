@@ -51182,6 +51182,714 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "modern"
+  },
+  {
+   "id": "lrguinn",
+   "area": "gilded",
+   "state": "OK",
+   "title": "Oklahoma legislature's grandfather clause struck down (Guinn v. United States)",
+   "date": "1910–June 21, 1915",
+   "year": 1915,
+   "president": "Woodrow Wilson",
+   "party": "Democratic",
+   "finding": "Oklahoma's Democratic-controlled legislature put a literacy test with a 'grandfather clause' into the state constitution in 1910; it exempted anyone whose ancestors could vote on January 1, 1866, a date before Black men could vote, so it fell almost entirely on Black voters. On June 21, 1915, the Supreme Court, in an opinion by Chief Justice Edward D. White, held the clause void under the Fifteenth Amendment; a companion case struck Maryland's version. Oklahoma responded with a new 1916 registration law, which the Court struck in Lane v. Wilson (1939).",
+   "response": "Oklahoma argued the clause did not mention race, that voter qualifications belong to the states, and that a literacy test was a lawful standard.",
+   "sources": [
+    {
+     "name": "Encyclopedia of Oklahoma History and Culture",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=GU001"
+    },
+    {
+     "name": "Library of Congress (238 U.S. 347)",
+     "url": "https://www.loc.gov/item/usrep238347"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated",
+     "url": "https://law.cornell.edu/constitution-conan/amendment-15/grandfather-clauses"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "lrwhiteprimary",
+   "area": "newdeal",
+   "state": "TX",
+   "title": "Texas white primary laws struck down (Nixon v. Herndon 1927 to Smith v. Allwright 1944)",
+   "date": "1923–April 3, 1944",
+   "year": 1944,
+   "president": "Franklin D. Roosevelt",
+   "party": "Democratic",
+   "finding": "In 1923 Texas's Democratic legislature passed a statute barring Black voters from Democratic primaries, which in the one-party South decided elections. The Supreme Court struck it unanimously in Nixon v. Herndon (1927, Holmes) under the Equal Protection Clause; the legislature then handed control to the party's executive committee, struck again in Nixon v. Condon (1932), and the party convention's own rule was upheld in Grovey v. Townsend (1935). In Smith v. Allwright (1944), argued by Thurgood Marshall and William Hastie, the Court overruled Grovey and held the white primary violated the Fifteenth Amendment; most Southern states then dropped white primaries.",
+   "response": "Texas and the party argued primaries were private party affairs, not state action, so the Fourteenth and Fifteenth Amendments did not apply.",
+   "sources": [
+    {
+     "name": "Texas Politics (UT Austin)",
+     "url": "https://texaspolitics.utexas.edu/archive/html/vce/features/0503_01/smith.html"
+    },
+    {
+     "name": "Cornell LII (321 U.S. 649)",
+     "url": "https://www.law.cornell.edu/supremecourt/text/321/649"
+    },
+    {
+     "name": "Cornell LII Constitution Annotated: the white primary",
+     "url": "https://www.law.cornell.edu/constitution-conan/amendment-15/section-1–2/the-white-primary"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "lrgomillion",
+   "area": "newdeal",
+   "state": "AL",
+   "title": "Alabama legislature's Tuskegee boundary law struck down (Gomillion v. Lightfoot)",
+   "date": "1957–November 14, 1960",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "Democratic",
+   "finding": "Alabama's Democratic legislature passed Act 140 in 1957, changing Tuskegee's boundaries from a square to a 28-sided figure that removed nearly all Black voters, and Tuskegee Institute, from the city while keeping white residents. On November 14, 1960, the Supreme Court ruled unanimously (Frankfurter for the Court, Whittaker concurring) that the redrawing violated the Fifteenth Amendment. The case opened the door for courts to review district lines, leading to Baker v. Carr (1962).",
+   "response": "Alabama argued states have unrestricted power to create, alter or abolish municipalities and that courts could not review boundary decisions.",
+   "sources": [
+    {
+     "name": "Justia (364 U.S. 339)",
+     "url": "https://supreme.justia.com/cases/federal/us/364/339/case.html"
+    },
+    {
+     "name": "Encyclopedia of Alabama",
+     "url": "https://encyclopediaofalabama.org/article/gomillion-v-lightfoot/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "lrreynolds",
+   "area": "watergate",
+   "state": "AL",
+   "title": "Alabama legislature's malapportionment struck down (Reynolds v. Sims, 'one person, one vote')",
+   "date": "June 15, 1964",
+   "year": 1964,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Alabama's Democratic-controlled legislature had not reapportioned itself since 1901 despite population shifts, and the state constitution gave each county one senator regardless of population, so rural counties held power far beyond their numbers. On June 15, 1964, the Supreme Court ruled 8–1 (Warren for the Court, Harlan dissenting) that the Equal Protection Clause requires both houses of a state legislature to be apportioned by population. Legislatures in most states had to redraw their districts.",
+   "response": "Alabama argued apportionment was a political question for the legislature and that a state senate could, like the U.S. Senate, represent geographic units rather than population.",
+   "sources": [
+    {
+     "name": "Cornell LII Wex",
+     "url": "https://www.law.cornell.edu/wex/reynolds_v._sims_(1964)"
+    },
+    {
+     "name": "Encyclopedia of Alabama",
+     "url": "https://encyclopediaofalabama.org/article/reynolds-v-sims/"
+    },
+    {
+     "name": "GovInfo (377 U.S. 533)",
+     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-377/pdf/USREPORTS-377-533.pdf"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "lrharper",
+   "area": "watergate",
+   "state": "VA",
+   "title": "Virginia's poll tax in state elections struck down (Harper v. Virginia Board of Elections)",
+   "date": "March 24, 1966",
+   "year": 1966,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Virginia, under Democratic control, required a $1.50 annual poll tax to vote in state elections; the 24th Amendment (1964) had already banned poll taxes only in federal elections. On March 24, 1966, the Supreme Court ruled 6–3 that making payment of a fee a condition of voting violates the Equal Protection Clause, overruling Breedlove v. Suttles (1937). The ruling ended poll taxes in the remaining Southern states.",
+   "response": "Virginia argued the tax was a reasonable, race-neutral revenue and qualification measure upheld in Breedlove, and that the 24th Amendment's limit to federal elections showed state poll taxes were lawful.",
+   "sources": [
+    {
+     "name": "Justia (383 U.S. 663)",
+     "url": "https://supreme.justia.com/us/383/663/case.html"
+    },
+    {
+     "name": "Encyclopedia Virginia",
+     "url": "https://encyclopediavirginia.org/primary-documents/harper-v-virginia-state-board-of-elections-march-24-1966/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "lrmeyer",
+   "area": "gilded",
+   "state": "NE",
+   "title": "Nebraska legislature's ban on teaching foreign languages struck down (Meyer v. Nebraska)",
+   "date": "April 9, 1919–June 4, 1923",
+   "year": 1923,
+   "president": "Warren G. Harding",
+   "party": "Republican",
+   "finding": "Amid anti-German sentiment after World War I, Nebraska's Republican-majority legislature passed the 1919 Siman Act, barring instruction in any language other than English to children who had not finished eighth grade, in public and private schools alike. Teacher Robert Meyer was convicted for teaching German at a Lutheran parochial school. On June 4, 1923, the Supreme Court ruled 7–2 (McReynolds for the Court; Holmes and Sutherland dissenting) that the law violated the liberty protected by the Fourteenth Amendment's Due Process Clause; a companion ruling (Bartels v. Iowa) voided similar Iowa and Ohio laws.",
+   "response": "Nebraska argued the law promoted civic unity and ensured children of immigrants learned English as their mother tongue, a valid exercise of the state's power over education.",
+   "sources": [
+    {
+     "name": "Justia (262 U.S. 390)",
+     "url": "https://supreme.justia.com/us/262/390/case.html"
+    },
+    {
+     "name": "Encyclopedia of the Great Plains",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.law.032.html"
+    },
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/meyer-v-nebraska/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "lrgriswold",
+   "area": "watergate",
+   "state": "CT",
+   "title": "Connecticut's 1879 ban on contraception struck down (Griswold v. Connecticut)",
+   "date": "1879–June 7, 1965",
+   "year": 1965,
+   "president": "Lyndon B. Johnson",
+   "party": "None",
+   "finding": "An 1879 Connecticut statute made it a crime for any person, married or not, to use any drug or device to prevent conception, and to assist anyone in doing so. Planned Parenthood League director Estelle Griswold and Dr. C. Lee Buxton were convicted for running a New Haven clinic; the Court had dismissed earlier challenges because the law was rarely enforced. On June 7, 1965, the Supreme Court ruled 7–2 that the law violated a constitutional right of marital privacy. Party is set to None: the sources reviewed do not establish which party controlled the 1879 General Assembly, and repeated repeal efforts failed in later Democratic and Republican legislatures.",
+   "response": "Connecticut argued the law was a valid exercise of its police power to regulate morals and that the Constitution contains no explicit right to privacy; dissenting Justices Black and Stewart called the law 'uncommonly silly' but constitutional.",
+   "sources": [
+    {
+     "name": "Supreme Court Historical Society",
+     "url": "https://civics.supremecourthistory.org/article/griswold-v-connecticut/"
+    },
+    {
+     "name": "Embryo Project, Arizona State University",
+     "url": "https://embryo.asu.edu/pages/griswold-v-connecticut-1965"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "lrloving",
+   "area": "watergate",
+   "state": "VA",
+   "title": "Virginia legislature's ban on interracial marriage struck down (Loving v. Virginia)",
+   "date": "March 20, 1924–June 12, 1967",
+   "year": 1967,
+   "president": "Lyndon B. Johnson",
+   "party": "Democratic",
+   "finding": "Virginia's Democratic-controlled General Assembly passed the Racial Integrity Act on March 20, 1924, banning marriage between white people and anyone with any nonwhite ancestry. Richard and Mildred Loving were sentenced in 1959 to a year in jail, suspended if they left the state for 25 years. On June 12, 1967, the Supreme Court unanimously held that the law violated the Equal Protection and Due Process Clauses; Virginia was one of 16 states with such bans, all made unenforceable.",
+   "response": "Virginia argued the law applied equally to both races, so it did not discriminate, and that marriage was reserved to state regulation; trial judge Leon Bazile wrote that God 'did not intend for the races to mix.'",
+   "sources": [
+    {
+     "name": "Encyclopedia Virginia",
+     "url": "https://encyclopediavirginia.org/entries/loving-v-virginia-1967/"
+    },
+    {
+     "name": "Encyclopedia Virginia: Racial Integrity Laws",
+     "url": "https://encyclopediavirginia.org/entries/racial-integrity-laws-1924-1930/"
+    },
+    {
+     "name": "National Park Service",
+     "url": "https://www.nps.gov/articles/000/racial-integrity-act.htm"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "lrflag",
+   "area": "modern",
+   "state": "TX",
+   "title": "Texas flag-desecration law struck down (Texas v. Johnson)",
+   "date": "1984–June 21, 1989",
+   "year": 1989,
+   "president": "George H. W. Bush",
+   "party": "Democratic",
+   "finding": "Gregory Lee Johnson burned an American flag outside the 1984 Republican National Convention in Dallas and was convicted under a Texas statute, enacted by the Democratic-controlled legislature in the 1973 Penal Code, against desecrating a 'venerated object' in a way likely to anger others. The Texas Court of Criminal Appeals reversed, and on June 21, 1989, the Supreme Court affirmed 5–4 (Brennan, joined by Marshall, Blackmun, Scalia and Kennedy) that the law violated the First Amendment. Congress passed the Flag Protection Act of 1989 in response, which the Court struck in United States v. Eichman (1990).",
+   "response": "Texas argued the law preserved the flag as a symbol of national unity and prevented breaches of the peace; Chief Justice Rehnquist's dissent said the flag deserved unique protection.",
+   "sources": [
+    {
+     "name": "U.S. Courts: Facts and Case Summary",
+     "url": "https://www.uscourts.gov/educational-resources/get-involved/constitution-activities/first-amendment/free-speech-flag-burning/facts-case-summary.aspx"
+    },
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/texas-v-johnson"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/texas-v-johnson"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "lrromer",
+   "area": "modern",
+   "state": "CO",
+   "title": "Colorado's Amendment 2, a voter initiative barring gay-rights protections, struck down (Romer v. Evans)",
+   "date": "November 1992–May 20, 1996",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Amendment 2 was not passed by the legislature: Colorado voters approved it as a citizen-initiated constitutional amendment in November 1992, repealing local ordinances in Denver, Boulder and Aspen and barring any state or local protection based on sexual orientation. It is filed here because it was state law struck as unconstitutional; party is None because it was a ballot initiative. Colorado courts blocked it, and on May 20, 1996, the Supreme Court ruled 6–3 (Kennedy for the Court) that it failed even rational-basis review under the Equal Protection Clause.",
+   "response": "Colorado, defending through Gov. Roy Romer (D), who had opposed the measure, argued it merely denied 'special rights' and protected freedom of association; Justice Scalia's dissent called it a modest attempt to preserve traditional sexual mores.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/looking-back-at-a-huge-victory-for-gays-in-the-supreme-court"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Romer_v._Evans"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "lrlawrence",
+   "area": "recent",
+   "state": "TX",
+   "title": "Texas 'Homosexual Conduct' law struck down (Lawrence v. Texas)",
+   "date": "1973–June 26, 2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Texas's Democratic-controlled legislature made same-sex sodomy a crime in its 1973 Penal Code revision while decriminalizing the same acts between opposite-sex couples. John Lawrence and Tyron Garner were arrested in Houston in 1998 and fined. On June 26, 2003, the Supreme Court ruled 6–3 (Kennedy for the Court, O'Connor concurring on equal-protection grounds) that the law violated the Due Process Clause, overruling Bowers v. Hardwick (1986) and voiding similar laws in about a dozen states.",
+   "response": "Texas, through Harris County prosecutors, argued the law reflected the legislature's moral judgment and was valid under Bowers; Justice Scalia's dissent warned the ruling would undermine state laws based on morality, including bans on same-sex marriage.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/lawrence-v-texas"
+    },
+    {
+     "name": "FindLaw",
+     "url": "https://supreme.findlaw.com/supreme-court-insights/the-lawrence-v-texas-decision-explained.html"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "lrobergefell",
+   "area": "recent",
+   "state": "OH",
+   "title": "Same-sex marriage bans in Ohio, Michigan, Kentucky and Tennessee struck down (Obergefell v. Hodges)",
+   "date": "2004–June 26, 2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The four states' bans were constitutional amendments approved by voters in 2004–2006, some placed on the ballot by citizen initiative (Ohio, Michigan) and some by the legislature (Kentucky, Tennessee, whose chambers were split or changing between parties); party is set to Both. After the Sixth Circuit upheld the bans, the Supreme Court consolidated the cases and on June 26, 2015, ruled 5–4 (Kennedy for the Court) that the Fourteenth Amendment's Due Process and Equal Protection Clauses require states to license and recognize same-sex marriages, voiding bans in all remaining states.",
+   "response": "The states argued marriage policy belonged to voters and legislatures, that the traditional definition was rational, and that change should come through the democratic process; Chief Justice Roberts's dissent said the Constitution 'had nothing to do with it.'",
+   "sources": [
+    {
+     "name": "Cornell LII Wex",
+     "url": "https://law.cornell.edu/wex/obergefell_v._hodges"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-to-know-about-the-supreme-court-ruling-that-legalized-same-sex-marriage-10-years-ago"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Obergefell_v._Hodges"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "lrncvoting",
+   "area": "recent",
+   "state": "NC",
+   "title": "North Carolina's 2013 voting law struck for targeting Black voters 'with almost surgical precision'",
+   "date": "2013–July 29, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Weeks after Shelby County v. Holder ended preclearance, North Carolina's Republican legislature passed House Bill 589 (2013), requiring photo ID, cutting early voting, and ending same-day registration and out-of-precinct voting; lawmakers had first requested data on how each practice was used by race. On July 29, 2016, a Fourth Circuit panel (opinion by Judge Diana Gribbon Motz) found the law was enacted with discriminatory intent, saying its provisions 'target African Americans with almost surgical precision,' and enjoined five provisions. In September 2016 a 4–4 Supreme Court declined to stay the ruling, and in 2017 it denied review.",
+   "response": "Gov. Pat McCrory (R) and legislative leaders said the law protected election integrity, that similar rules existed in other states, and that the court had insulted North Carolina; they sought Supreme Court review.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/07/29/487935700/u-s-appeals-court-strikes-down-north-carolinas-voter-id-law"
+    },
+    {
+     "name": "WUNC",
+     "url": "https://www.wunc.org/politics/2016-07-29/federal-appeals-court-strikes-down-ncs-voter-id-law"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/attorney-general-loretta-e-lynch-statement-court-appeals-ruling-north-carolina-voting-case"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "lrtxvoterid",
+   "area": "recent",
+   "state": "TX",
+   "title": "Texas voter ID law (SB 14) found to discriminate against Black and Latino voters (Veasey v. Abbott)",
+   "date": "2011–July 20, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Texas's Republican legislature passed Senate Bill 14 in 2011, one of the strictest photo-ID laws in the country, accepting concealed-handgun licenses but not student IDs. A federal district court found it was passed with discriminatory purpose, had a discriminatory effect, and was an unconstitutional burden and poll tax. On July 20, 2016, the en banc Fifth Circuit (9–6) affirmed that it had a discriminatory effect under Section 2 of the Voting Rights Act, vacated the poll-tax holding, and sent the intent finding back; the district court again found intent, and the legislature replaced the law with SB 5 in 2017, which the Fifth Circuit later accepted. The binding ruling was statutory (Voting Rights Act) rather than a final constitutional holding.",
+   "response": "Texas, through Gov. Greg Abbott (R) and Attorney General Ken Paxton (R), said photo ID prevents in-person voter fraud and protects election integrity, and that free election IDs removed any burden.",
+   "sources": [
+    {
+     "name": "Justia (5th Cir. en banc, 2016)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca5/14-41127/14-41127-2016-07-20.html"
+    },
+    {
+     "name": "U.S. Court of Appeals for the Fifth Circuit (opinion)",
+     "url": "https://www.ca5.uscourts.gov/opinions/pub/14/14-41127-CV3.pdf"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "lrvahouse",
+   "area": "trump1",
+   "state": "VA",
+   "title": "Virginia House of Delegates districts ruled racial gerrymanders (Bethune-Hill)",
+   "date": "2011–June 17, 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The 2011 House of Delegates map was drawn by the chamber's Republican majority (the state Senate was then Democratic, and the House plan passed with bipartisan votes) and packed Black voters into districts using a 55% Black-population floor. Voters sued in 2014; after a Supreme Court remand in 2017, a three-judge court ruled in June 2018 that 11 districts were unconstitutional racial gerrymanders under the Equal Protection Clause and later imposed a remedial map. Virginia's Democratic attorney general declined to appeal, and on June 17, 2019, the Supreme Court dismissed the House's own appeal 5–4 for lack of standing (Ginsburg for the Court).",
+   "response": "House Speaker Kirk Cox (R) argued the 55% target was needed to comply with the Voting Rights Act and protect Black voters' ability to elect candidates, and that only the House, not the attorney general, was defending the map.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Virginia_House_of_Delegates_v._Bethune-Hill"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/?p=502506"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/supreme-court-finds-no-standing-in-racial-gerrymandering-case-with-unusual-split"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "lrcooper",
+   "area": "trump1",
+   "state": "NC",
+   "title": "North Carolina legislature's congressional districts 1 and 12 struck as racial gerrymanders (Cooper v. Harris)",
+   "date": "2011–May 22, 2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After the 2010 census, North Carolina's Republican legislature redrew the 1st and 12th congressional districts, raising their Black voting-age populations above 50%. A three-judge federal court found race predominated, and on May 22, 2017, the Supreme Court affirmed (Kagan for the Court): unanimously as to District 1 and 5–3 as to District 12, holding both violated the Equal Protection Clause. Kagan wrote that the Court would not 'approve a racial gerrymander whose necessity is supported by no evidence.' Justice Gorsuch did not participate.",
+   "response": "North Carolina argued District 1 was drawn to comply with the Voting Rights Act and District 12 was a lawful partisan gerrymander based on voting patterns, not race; Justice Alito's dissent agreed on District 12.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/05/22/529503045/supreme-court-rejects-2-congressional-districts-in-north-carolina"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Cooper_v._Harris"
+    },
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/court-puts-new-limits-on-racial-gerrymandering"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "lrpamap",
+   "area": "trump1",
+   "state": "PA",
+   "title": "Pennsylvania Supreme Court strikes Republican legislature's 2011 congressional map",
+   "date": "2011–February 2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "Pennsylvania's 2011 congressional map was passed by the Republican-controlled legislature and signed by Gov. Tom Corbett (R); Republicans then won 13 of 18 seats in a closely divided state. On January 22, 2018, in League of Women Voters v. Commonwealth, the Pennsylvania Supreme Court held that the map 'clearly, plainly and palpably violates' the state constitution's Free and Equal Elections Clause and ordered a new map. The U.S. Supreme Court denied Republican leaders' request for a stay on February 5, 2018, and the state court imposed its own map for the 2018 elections after the legislature and Gov. Tom Wolf (D) did not agree on one.",
+   "response": "Republican legislative leaders argued that the U.S. Constitution's Elections Clause gives legislatures, not state courts, authority over congressional maps, and that the court was acting politically; they sought federal review and were denied.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/League_of_Women_Voters_of_Pennsylvania_v._the_Commonwealth_of_Pennsylvania"
+    },
+    {
+     "name": "Brennan Center",
+     "url": "https://brennancenter.org/our-work/research-reports/status-partisan-gerrymandering-litigation-state-courts"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "lrohiocong",
+   "area": "biden",
+   "state": "OH",
+   "title": "Ohio Supreme Court twice strikes Republican congressional map; it is used anyway",
+   "date": "November 2021–June 2023",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Ohio voters adopted anti-gerrymandering amendments in 2015 and 2018, but in November 2021 the Republican-controlled legislature passed a congressional map that the Ohio Supreme Court, on January 14, 2022, struck as 'infused with undue partisan bias,' ordering a new map within 30 days. Legislative leaders said they would not redraw; the Republican-majority Redistricting Commission adopted a map in March 2022, which the court struck again on July 19, 2022, but it was used for the 2022 elections because of timing. On June 30, 2023, the U.S. Supreme Court vacated the July ruling in light of Moore v. Harper, and the challengers later dropped the case.",
+   "response": "Legislative leaders said the maps met the 2018 amendment's requirements, that the court's majority was imposing its own policy preferences, and that there was no time to redraw before the primary.",
+   "sources": [
+    {
+     "name": "Court News Ohio",
+     "url": "https://www.courtnewsohio.gov/cases/2022/SCO/114/redistricting.asp"
+    },
+    {
+     "name": "Ballotpedia: Redistricting in Ohio after the 2020 census",
+     "url": "https://ballotpedia.org/Redistricting_in_Ohio_after_the_2020_census"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://www.aclu.org/cases/league-of-women-voters-of-ohio-v-dewine"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "lrohioleg",
+   "area": "biden",
+   "state": "OH",
+   "title": "Ohio Redistricting Commission's legislative maps struck five times by the Ohio Supreme Court",
+   "date": "September 2021–2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Ohio's state House and Senate maps are drawn by a seven-member Redistricting Commission that had a 5–2 Republican majority, including the Republican Senate president and House speaker. Between January and May 2022 the Ohio Supreme Court rejected five successive commission plans as violating the 2015 constitutional amendment's partisan-fairness requirements. A federal court then ordered one of the rejected plans into use for the 2022 elections, and a bipartisan commission vote adopted new maps in 2023. Filed under the legislature because legislative leaders controlled the commission's majority.",
+   "response": "Republican commission members said the maps complied with the constitution and that the court was demanding a proportional result the amendment did not require.",
+   "sources": [
+    {
+     "name": "League of Women Voters (case summary)",
+     "url": "https://lwv.org/node/941844"
+    },
+    {
+     "name": "ACLU",
+     "url": "https://aclu.org/cases/league-women-voters-ohio-v-ohio-redistricting-commission"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "lrnymap",
+   "area": "biden",
+   "state": "NY",
+   "title": "New York's highest court strikes Democratic legislature's congressional map (Harkenrider v. Hochul)",
+   "date": "February–April 27, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "After the state's new bipartisan redistricting commission deadlocked, New York's Democratic-controlled legislature passed congressional and state Senate maps in February 2022, signed by Gov. Kathy Hochul (D). On April 27, 2022, the New York Court of Appeals ruled that the legislature had bypassed the constitutionally required process and that the congressional map was an unconstitutional partisan gerrymander under the 2014 anti-gerrymandering amendment. A court-appointed special master drew replacement maps for 2022, and Republicans gained several New York House seats that year.",
+   "response": "Democratic leaders said the legislature acted only because the commission failed to send a second plan, and that the maps were fair; Hochul and legislative leaders criticized the ruling but complied.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/new-york-court-rejects-congressional-maps-drawn-by-democrats"
+    },
+    {
+     "name": "Loyola Law School: All About Redistricting",
+     "url": "https://redistricting.lls.edu/case/harkenrider-v-hochul/"
+    },
+    {
+     "name": "Federalist Society State Court Docket Watch",
+     "url": "https://fedsoc.org/scdw/state-court-docket-watch-harkenrider-v-hochul"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "lrmdmap",
+   "area": "biden",
+   "state": "MD",
+   "title": "Maryland judge strikes Democratic legislature's congressional map as 'extreme partisan gerrymandering' (Szeliga v. Lamone)",
+   "date": "2011–March 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "Maryland's Democratic-controlled General Assembly passed a new congressional map in a December 2021 special session over Gov. Larry Hogan's (R) veto. On March 25, 2022, Senior Judge Lynne Battaglia of Anne Arundel County Circuit Court ruled it a 'product of extreme partisan gerrymandering' that violated the state constitution, the first Democratic-drawn map struck that cycle, and ordered a new one by March 30; the legislature passed a revised map that Hogan signed. Earlier, a federal three-judge court had ruled in 2018 (Benisek) that the Democrats' 2011 redrawing of the 6th District violated Republican voters' First Amendment rights, but the Supreme Court vacated that ruling in 2019 together with Rucho, holding such claims non-justiciable in federal court.",
+   "response": "The state argued that Democrats heavily outnumber Republicans in Maryland, that the map was not 'extreme,' and that the state constitution provides no standard for partisan-fairness claims; the attorney general appealed before the legislature redrew.",
+   "sources": [
+    {
+     "name": "Maryland Matters",
+     "url": "https://marylandmatters.org/2022/03/25/judge-throws-out-congressional-map-orders-legislature-to-try-again-next-week/"
+    },
+    {
+     "name": "Loyola Law School: All About Redistricting",
+     "url": "https://redistricting.lls.edu/case/szeliga-v-lamone/"
+    },
+    {
+     "name": "CBS Baltimore",
+     "url": "https://www.cbsnews.com/amp/baltimore/news/maryland-judge-rules-new-congressional-map-unconstitutional"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "lrbruen",
+   "area": "biden",
+   "state": "NY",
+   "title": "New York's 'proper cause' gun-carry law struck down (NYSRPA v. Bruen)",
+   "date": "1911–June 23, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "Democratic",
+   "finding": "New York's Democratic-controlled legislature passed the Sullivan Act in 1911, and from 1913 the state required applicants for a license to carry a concealed handgun to show 'proper cause,' a special need for self-defense. On June 23, 2022, the Supreme Court ruled 6–3 (Thomas for the Court) that the requirement violated the Second Amendment, which protects carrying a handgun in public for self-defense, and replaced lower courts' balancing tests with a test based on historical tradition. It was the Court's first major Second Amendment ruling since District of Columbia v. Heller (2008), which struck the D.C. Council's handgun ban, and McDonald v. Chicago (2010), which applied the right to states and cities; about seven other states with similar rules were affected.",
+   "response": "New York argued the law was a century-old public-safety measure consistent with historical regulation of carrying in crowded places; Gov. Kathy Hochul (D) called the ruling 'reprehensible,' and the legislature passed the Concealed Carry Improvement Act days later.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/06/in-6-3-ruling-court-strikes-down-new-yorks-concealed-carry"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://abajournal.com/web/article/supreme-court-rules-in-concealed-carry-case"
+    },
+    {
+     "name": "Duke Center for Firearms Law",
+     "url": "https://firearmslaw.duke.edu/2022/06/bruen-analogies-and-the-quest-for-goldilocks-history"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "lrespinoza",
+   "area": "trump1",
+   "state": "MT",
+   "title": "Montana's exclusion of religious schools from a scholarship tax-credit program struck down (Espinoza v. Montana)",
+   "date": "2015–June 30, 2020",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Montana's Republican-majority legislature created a tax credit for donations to private-school scholarship groups in 2015; the state Department of Revenue barred use at religious schools under the 1972 state constitution's 'no-aid' clause, and the Montana Supreme Court then struck the entire program. On June 30, 2020, the U.S. Supreme Court ruled 5–4 (Roberts for the Court) that applying the no-aid clause to exclude religious schools 'solely because of the religious character of the schools' violated the Free Exercise Clause. Party is None: the provision struck was written by the 1972 constitutional convention, not by a party-controlled legislature, and the legislature had itself included religious schools.",
+   "response": "Montana argued its no-aid clause, like those in many states, kept public money from funding religious instruction, and that the state court's ruling ended the program for all schools, so no one was treated unequally.",
+   "sources": [
+    {
+     "name": "Education Week",
+     "url": "https://www.edweek.org/policy-politics/u-s-supreme-court-rejects-prohibition-on-tax-credit-scholarships-for-religious-schools/2020/06"
+    },
+    {
+     "name": "Education Next",
+     "url": "https://www.educationnext.org/landmark-ruling-for-religious-schools-espinoza-v-montana/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "lrcarson",
+   "area": "biden",
+   "state": "ME",
+   "title": "Maine's 'nonsectarian' requirement for tuition aid struck down (Carson v. Makin)",
+   "date": "1981–June 21, 2022",
+   "year": 2022,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "Maine pays private-school tuition for students in rural towns without public high schools; since 1981 state law has limited the program to 'nonsectarian' schools. On June 21, 2022, the Supreme Court ruled 6–3 (Roberts for the Court; Breyer, Kagan and Sotomayor dissenting) that the exclusion violated the Free Exercise Clause, extending Espinoza: once a state funds private schools, it cannot exclude religious ones. Party is None because the sources reviewed do not establish which party controlled the 1981 legislature; the Democratic legislature responded in 2021–2022 by applying the state Human Rights Act to schools receiving funds.",
+   "response": "Maine argued it was funding a public-education equivalent, not religion, and that the excluded schools used funds to teach religion and discriminated in admissions and hiring; the First Circuit had agreed.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2022/06/court-strikes-down-maines-ban-on-using-public-funds-at-religious-schools"
+    },
+    {
+     "name": "Free Speech Center, MTSU",
+     "url": "https://firstamendment.mtsu.edu/article/carson-v-makin/"
+    },
+    {
+     "name": "Education Commission of the States",
+     "url": "https://www.ecs.org/can-religious-schools-use-public-funds-carson-v-makin-explained/"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2",
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
   }
  ],
  "links": [
@@ -69069,6 +69777,272 @@
    "to": "lgnyfoundation",
    "type": "timing_or_shared_actors",
    "why": "Both are legislative school-funding pledges later scaled back in budgets."
+  },
+  {
+   "id": "L2556",
+   "from": "g15th",
+   "to": "lrguinn",
+   "type": "documented_sequence",
+   "why": "Guinn was the first Supreme Court ruling to void a state voting law under the Fifteenth Amendment."
+  },
+  {
+   "id": "L2557",
+   "from": "lrguinn",
+   "to": "kvra65",
+   "type": "timing_or_shared_actors",
+   "why": "Grandfather clauses and literacy tests were among the devices the Voting Rights Act later banned outright."
+  },
+  {
+   "id": "L2558",
+   "from": "g14th",
+   "to": "lrwhiteprimary",
+   "type": "documented_sequence",
+   "why": "Nixon v. Herndon applied the Equal Protection Clause to strike the Texas white primary statute."
+  },
+  {
+   "id": "L2559",
+   "from": "lrwhiteprimary",
+   "to": "kvra65",
+   "type": "timing_or_shared_actors",
+   "why": "After white primaries fell, Southern states shifted to other devices that the 1965 Act targeted."
+  },
+  {
+   "id": "L2560",
+   "from": "lrgomillion",
+   "to": "lrreynolds",
+   "type": "documented_sequence",
+   "why": "Gomillion let federal courts review district lines, leading to Baker v. Carr and Reynolds v. Sims."
+  },
+  {
+   "id": "L2561",
+   "from": "lrgomillion",
+   "to": "zmilligan",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern Alabama legislatures drawing lines that diluted Black votes, six decades apart."
+  },
+  {
+   "id": "L2562",
+   "from": "lrreynolds",
+   "to": "frucho",
+   "type": "documented_sequence",
+   "why": "Rucho contrasted population-based apportionment, which courts police since Reynolds, with partisan gerrymandering, which it held they cannot."
+  },
+  {
+   "id": "L2563",
+   "from": "kvra65",
+   "to": "lrharper",
+   "type": "documented_sequence",
+   "why": "The Voting Rights Act directed the Attorney General to challenge state poll taxes, and Harper struck them months later."
+  },
+  {
+   "id": "L2564",
+   "from": "lrharper",
+   "to": "g14th",
+   "type": "documented_sequence",
+   "why": "Harper rested on the Equal Protection Clause of the Fourteenth Amendment."
+  },
+  {
+   "id": "L2565",
+   "from": "g14th",
+   "to": "lrmeyer",
+   "type": "documented_sequence",
+   "why": "Meyer was the first time the Court used Fourteenth Amendment liberty to protect a non-economic right against a state."
+  },
+  {
+   "id": "L2566",
+   "from": "lrmeyer",
+   "to": "lrgriswold",
+   "type": "documented_sequence",
+   "why": "Griswold cited Meyer as a foundation of family-privacy rights."
+  },
+  {
+   "id": "L2567",
+   "from": "lrgriswold",
+   "to": "lrlawrence",
+   "type": "documented_sequence",
+   "why": "Lawrence built on the privacy line that began with Griswold."
+  },
+  {
+   "id": "L2568",
+   "from": "kbrown",
+   "to": "lrloving",
+   "type": "documented_sequence",
+   "why": "Loving extended Brown's rejection of state racial classifications to marriage laws."
+  },
+  {
+   "id": "L2569",
+   "from": "kplessy",
+   "to": "lrloving",
+   "type": "documented_sequence",
+   "why": "Virginia's 'equal application' defense echoed Plessy's separate-but-equal logic, which Loving rejected."
+  },
+  {
+   "id": "L2570",
+   "from": "lrloving",
+   "to": "lrobergefell",
+   "type": "documented_sequence",
+   "why": "Obergefell relied on Loving's holding that marriage is a fundamental right."
+  },
+  {
+   "id": "L2571",
+   "from": "lrromer",
+   "to": "lrlawrence",
+   "type": "documented_sequence",
+   "why": "Romer's reasoning set the stage for Lawrence seven years later."
+  },
+  {
+   "id": "L2572",
+   "from": "lrlawrence",
+   "to": "lrobergefell",
+   "type": "documented_sequence",
+   "why": "Obergefell built on Lawrence's due-process reasoning, as Scalia's Lawrence dissent predicted."
+  },
+  {
+   "id": "L2573",
+   "from": "fshelby",
+   "to": "lrncvoting",
+   "type": "documented_sequence",
+   "why": "North Carolina expanded its voting bill within weeks after Shelby County ended preclearance."
+  },
+  {
+   "id": "L2574",
+   "from": "fshelby",
+   "to": "lrtxvoterid",
+   "type": "documented_sequence",
+   "why": "Texas said SB 14 would take effect immediately after Shelby County, having previously been denied preclearance."
+  },
+  {
+   "id": "L2575",
+   "from": "kvra65",
+   "to": "lrtxvoterid",
+   "type": "documented_sequence",
+   "why": "The binding finding against SB 14 rested on Section 2 of the Voting Rights Act."
+  },
+  {
+   "id": "L2576",
+   "from": "lrncvoting",
+   "to": "lrcooper",
+   "type": "timing_or_shared_actors",
+   "why": "The same Republican legislature's 2011 congressional map was struck as a racial gerrymander the next year."
+  },
+  {
+   "id": "L2577",
+   "from": "lrvahouse",
+   "to": "zmilligan",
+   "type": "timing_or_shared_actors",
+   "why": "Both turn on how far legislatures may, or must, consider race to comply with the Voting Rights Act."
+  },
+  {
+   "id": "L2578",
+   "from": "lrvahouse",
+   "to": "zcallais",
+   "type": "timing_or_shared_actors",
+   "why": "Callais narrowed the Section 2 duty that Virginia cited to justify its racial targets."
+  },
+  {
+   "id": "L2579",
+   "from": "lrcooper",
+   "to": "zmilligan",
+   "type": "timing_or_shared_actors",
+   "why": "Cooper limits race-based districting while Milligan requires race-conscious districts under Section 2, the tension Callais later addressed."
+  },
+  {
+   "id": "L2580",
+   "from": "lrcooper",
+   "to": "frucho",
+   "type": "documented_sequence",
+   "why": "After Cooper, North Carolina's redrawn map was challenged as a partisan gerrymander, the case decided as Rucho."
+  },
+  {
+   "id": "L2581",
+   "from": "frucho",
+   "to": "lrpamap",
+   "type": "timing_or_shared_actors",
+   "why": "With federal courts closed to partisan-gerrymandering claims after Rucho, state-court rulings like Pennsylvania's became the main check."
+  },
+  {
+   "id": "L2582",
+   "from": "frucho",
+   "to": "lrohiocong",
+   "type": "documented_sequence",
+   "why": "Ohio's challenges proceeded under the state constitution because Rucho closed the federal route."
+  },
+  {
+   "id": "L2583",
+   "from": "frucho",
+   "to": "lrnymap",
+   "type": "documented_sequence",
+   "why": "New York's map fell under a state anti-gerrymandering amendment, the route Rucho left open."
+  },
+  {
+   "id": "L2584",
+   "from": "lrnymap",
+   "to": "ztxredist",
+   "type": "timing_or_shared_actors",
+   "why": "New York's lost Democratic seats in 2022 shaped the national House math behind the 2025 mid-decade redistricting race."
+  },
+  {
+   "id": "L2585",
+   "from": "lrohiocong",
+   "to": "lrohioleg",
+   "type": "timing_or_shared_actors",
+   "why": "Same court, same commission members and same year; the legislative and congressional fights ran together."
+  },
+  {
+   "id": "L2586",
+   "from": "lrpamap",
+   "to": "ztxcourt",
+   "type": "timing_or_shared_actors",
+   "why": "Both show courts finding legislative maps unlawful, with different remedies and timing."
+  },
+  {
+   "id": "L2587",
+   "from": "frucho",
+   "to": "lrmdmap",
+   "type": "documented_sequence",
+   "why": "Rucho vacated the Maryland Benisek ruling, pushing the next challenge into state court."
+  },
+  {
+   "id": "L2588",
+   "from": "lrmdmap",
+   "to": "zprop50",
+   "type": "timing_or_shared_actors",
+   "why": "Both are moves in the redistricting fight between the parties: Maryland's Democratic map was struck in 2022, and California voters approved a Democratic counter-map in 2025."
+  },
+  {
+   "id": "L2589",
+   "from": "lrnymap",
+   "to": "lrmdmap",
+   "type": "timing_or_shared_actors",
+   "why": "Both Democratic-drawn 2022 maps were struck by state courts within a month of each other."
+  },
+  {
+   "id": "L2590",
+   "from": "lrespinoza",
+   "to": "lrcarson",
+   "type": "documented_sequence",
+   "why": "Carson applied Espinoza's rule to Maine's tuition program."
+  },
+  {
+   "id": "L2591",
+   "from": "lrmeyer",
+   "to": "lrespinoza",
+   "type": "timing_or_shared_actors",
+   "why": "Both concern limits on state control of private and religious schooling, a line running from Meyer and Pierce."
+  },
+  {
+   "id": "L2592",
+   "from": "lrbruen",
+   "to": "lrcarson",
+   "type": "timing_or_shared_actors",
+   "why": "Decided two days apart in June 2022, both struck laws from Democratic-led states under newly expanded constitutional tests."
+  },
+  {
+   "id": "L2593",
+   "from": "lrflag",
+   "to": "s1vtrandall",
+   "type": "timing_or_shared_actors",
+   "why": "Both struck state laws restricting political expression under the First Amendment."
   }
  ],
  "threads": [

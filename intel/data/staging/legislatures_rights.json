@@ -834,7 +834,7 @@
    "from": "lrmdmap",
    "to": "zprop50",
    "type": "t",
-   "why": "Both are Democratic responses in the redistricting arms race; Maryland's 2022 court loss is a precedent cited in later Democratic redraw debates."
+   "why": "Both are moves in the redistricting fight between the parties: Maryland's Democratic map was struck in 2022, and California voters approved a Democratic counter-map in 2025."
   },
   {
    "from": "lrnymap",
@@ -865,12 +865,6 @@
    "to": "s1vtrandall",
    "type": "t",
    "why": "Both struck state laws restricting political expression under the First Amendment."
-  },
-  {
-   "from": "cbuckley",
-   "to": "s1vtrandall",
-   "type": "s",
-   "why": "Randall applied Buckley to strike Vermont's spending and contribution limits."
   }
  ]
 }
