@@ -8188,7 +8188,7 @@
   {
    "id": "hchase",
    "area": "founding",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Samuel Chase impeached, acquitted",
    "grade": "im",
    "date": "1804–1805",
@@ -15073,7 +15073,7 @@
   {
    "id": "swkealoha",
    "area": "trump1",
-   "level": "state",
+   "level": "justice",
    "state": "HI",
    "title": "Honolulu police chief Louis Kealoha and prosecutor Katherine Kealoha convicted",
    "grade": "g1",
@@ -16433,7 +16433,7 @@
      "url": "https://www.nbcnews.com/id/wbna33539621"
     }
    ],
-   "level": "state",
+   "level": "justice",
    "subject": "us-presidency",
    "hub": false,
    "era": "recent"
@@ -20671,7 +20671,7 @@
   {
    "id": "scfortas",
    "area": "watergate",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal",
    "grade": "g4",
    "date": "1966–1969",
@@ -20757,7 +20757,7 @@
   {
    "id": "scthomascrow",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Clarence Thomas took decades of undisclosed luxury travel from Harlan Crow",
    "grade": "g4",
    "date": "1997–2023",
@@ -20783,7 +20783,7 @@
   {
    "id": "scthomasreal",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Thomas did not report $133,363 sale of his mother's home and lots to Harlan Crow",
    "grade": "g4",
    "date": "2014–2023",
@@ -20809,7 +20809,7 @@
   {
    "id": "scthomastuition",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Harlan Crow paid private-school tuition for Thomas's grandnephew",
    "grade": "g4",
    "date": "2006–2023",
@@ -20835,7 +20835,7 @@
   {
    "id": "scthomasrv",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Senate Finance: most of Thomas's $267,230 RV loan from Anthony Welters was forgiven",
    "grade": "g4",
    "date": "1999–2024",
@@ -20865,7 +20865,7 @@
   {
    "id": "scsjcreport",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Senate Judiciary Democrats' report: Thomas took gifts worth over $4.75 million, much undisclosed",
    "grade": "g4",
    "date": "2023–2024",
@@ -20925,7 +20925,7 @@
   {
    "id": "scginni",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Thomas sits on January 6 cases despite Ginni Thomas's texts urging the election be overturned",
    "grade": "g4",
    "date": "2020–2024",
@@ -20951,7 +20951,7 @@
   {
    "id": "scalitoalaska",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Samuel Alito's undisclosed 2008 Alaska fishing trip with Paul Singer",
    "grade": "g4",
    "date": "2008–2023",
@@ -20981,7 +20981,7 @@
   {
    "id": "scaliflags",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Alito declines recusal from January 6 and Trump cases after flag reports",
    "grade": "g4",
    "date": "2021–2024",
@@ -21011,7 +21011,7 @@
   {
    "id": "scsotobooks",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Sotomayor's court staff prodded colleges and libraries to buy her books",
    "grade": "g4",
    "date": "2017–2023",
@@ -21037,7 +21037,7 @@
   {
    "id": "scginsburg",
    "area": "recent",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Ginsburg criticizes candidate Trump, then apologizes",
    "grade": "g4",
    "date": "2016",
@@ -21093,7 +21093,7 @@
   {
    "id": "scdouglas",
    "area": "watergate",
-   "level": "courts",
+   "level": "justice",
    "title": "House Republican leader Gerald Ford's 1970 push to impeach Justice William O. Douglas fails",
    "grade": "nf",
    "date": "1970",
@@ -21123,7 +21123,7 @@
   {
    "id": "scmanton",
    "area": "newdeal",
-   "level": "courts",
+   "level": "justice",
    "title": "Second Circuit Judge Martin Manton convicted of selling justice",
    "grade": "g1",
    "date": "1930–1939",
@@ -21153,7 +21153,7 @@
   {
    "id": "scritter",
    "area": "newdeal",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Halsted Ritter impeached and removed on catch-all article",
    "grade": "im",
    "date": "1936",
@@ -21183,7 +21183,7 @@
   {
    "id": "scclaiborne",
    "area": "modern",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Harry Claiborne, imprisoned for tax evasion, impeached and removed",
    "grade": "im",
    "date": "1984–1986",
@@ -21213,7 +21213,7 @@
   {
    "id": "schastings",
    "area": "modern",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Alcee Hastings, acquitted of bribery, impeached and removed",
    "grade": "im",
    "date": "1981–1989",
@@ -21243,7 +21243,7 @@
   {
    "id": "scwalternixon",
    "area": "modern",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Walter Nixon impeached and removed after perjury conviction; Nixon v. United States",
    "grade": "im",
    "date": "1986–1993",
@@ -21273,7 +21273,7 @@
   {
    "id": "scporteous",
    "area": "recent",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Thomas Porteous impeached, removed and barred from office",
    "grade": "im",
    "date": "2008–2010",
@@ -21303,7 +21303,7 @@
   {
    "id": "sckent",
    "area": "recent",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Samuel Kent pleads guilty to obstruction, impeached, resigns",
    "grade": "g1",
    "date": "2007–2009",
@@ -21333,7 +21333,7 @@
   {
    "id": "sccannon",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Judge Aileen Cannon dismisses Trump classified-documents case",
    "grade": "g4",
    "date": "2023–2025",
@@ -21389,7 +21389,7 @@
   {
    "id": "scleoginni",
    "area": "recent",
-   "level": "courts",
+   "level": "justice",
    "title": "Leonard Leo directed $25,000 to Ginni Thomas with 'no mention of Ginni'",
    "grade": "g4",
    "date": "2011–2023",
@@ -21415,7 +21415,7 @@
   {
    "id": "scscalia",
    "area": "recent",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Scalia refuses to recuse from Cheney case after duck-hunting trip",
    "grade": "g4",
    "date": "2004",
@@ -21445,7 +21445,7 @@
   {
    "id": "scgorsuch",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Justice Gorsuch sold Colorado property to law-firm CEO without naming buyer",
    "grade": "g4",
    "date": "2017–2023",
@@ -21497,7 +21497,7 @@
   {
    "id": "scwsjstocks",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "WSJ: 131 federal judges heard cases involving companies they or families owned stock in",
    "grade": "g4",
    "date": "2010–2021",
@@ -21579,7 +21579,7 @@
   {
    "id": "screferral",
    "area": "trump2",
-   "level": "courts",
+   "level": "justice",
    "title": "Judicial Conference declines to refer Justice Thomas to the Justice Department",
    "grade": "nf",
    "date": "2023–2025",
@@ -21605,7 +21605,7 @@
   {
    "id": "sckozinski",
    "area": "trump1",
-   "level": "courts",
+   "level": "justice",
    "title": "Ninth Circuit Judge Alex Kozinski retires amid sexual-misconduct accusations",
    "grade": "g5",
    "date": "2017",
@@ -21631,7 +21631,7 @@
   {
    "id": "sckindred",
    "area": "biden",
-   "level": "courts",
+   "level": "justice",
    "title": "Ninth Circuit council finds Judge Joshua Kindred harassed a clerk and lied; he resigns",
    "grade": "g2",
    "date": "2023",
@@ -21653,7 +21653,7 @@
   {
    "id": "scdugan",
    "area": "trump2",
-   "level": "courts",
+   "level": "justice",
    "title": "Milwaukee Judge Hannah Dugan convicted of obstructing ICE arrest",
    "grade": "g1",
    "date": "2025–2026",
@@ -43632,7 +43632,7 @@
   {
    "id": "fearchbald",
    "area": "gilded",
-   "level": "courts",
+   "level": "justice",
    "title": "Commerce Court Judge Robert Archbald impeached and removed for deals with litigants",
    "grade": "im",
    "date": "1912–1913",
@@ -49816,6 +49816,738 @@
    "subject": "us-presidency",
    "hub": false,
    "era": "biden"
+  },
+  {
+   "id": "pklexow",
+   "area": "gilded",
+   "level": "police",
+   "state": "NY",
+   "title": "New York Senate's Lexow Committee exposes NYPD extortion and election fraud tied to Tammany Hall",
+   "grade": "g2",
+   "date": "1894–1895",
+   "year": 1894,
+   "president": "Grover Cleveland",
+   "party": "None",
+   "finding": "A Republican-led New York State Senate committee chaired by Sen. Clarence Lexow documented NYPD officers extorting payoffs from gambling and brothel operators, buying promotions, and intimidating voters on behalf of Tammany Hall. In the aftermath about 40 officers, including an inspector and 14 captains, were indicted for bribery, extortion and neglect of duty. Historians note few convictions stuck and the department's long-term change was limited.",
+   "response": "Tammany leaders called the inquiry a partisan Republican attack; Tammany's mayor lost the 1894 election to reform candidate William L. Strong.",
+   "sources": [
+    {
+     "name": "Wikipedia: Lexow Committee",
+     "url": "https://en.wikipedia.org/wiki/Lexow_Committee"
+    },
+    {
+     "name": "Time: NYPD scandal history",
+     "url": "https://time.com/4384963/nypd-scandal-history"
+    },
+    {
+     "name": "Gotham Center",
+     "url": "https://www.gothamcenter.org/blog/a-lexow-effect-daniel-czitroms-new-york-exposed"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "gilded"
+  },
+  {
+   "id": "pkknapp",
+   "area": "watergate",
+   "level": "police",
+   "state": "NY",
+   "title": "Knapp Commission finds widespread NYPD corruption after Frank Serpico's testimony",
+   "grade": "g2",
+   "date": "1970–1972",
+   "year": 1972,
+   "president": "Richard Nixon",
+   "party": "None",
+   "finding": "Mayor John V. Lindsay created the Commission to Investigate Alleged Police Corruption in May 1970 after Patrolman Frank Serpico and Sgt. David Durk reported organized payoffs that superiors ignored. Its December 1972 final report found corruption widespread, distinguishing 'grass eaters' who passively took payoffs from 'meat eaters' who actively sought them. It recommended holding commanders accountable for subordinates and a special state prosecutor for criminal-justice corruption.",
+   "response": "Commissioner Patrick Murphy, appointed in 1970, adopted commander-accountability reforms; the police unions disputed the scale of the findings.",
+   "sources": [
+    {
+     "name": "EBSCO Research Starters: Knapp Commission",
+     "url": "https://www.ebsco.com/research-starters/politics-and-government/knapp-commission"
+    },
+    {
+     "name": "Wikipedia: Knapp Commission",
+     "url": "https://en.wikipedia.org/wiki/Knapp_Commission"
+    },
+    {
+     "name": "John Jay College: NYPD oversight",
+     "url": "https://lib.jjay.cuny.edu/nypd/oversight"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "watergate"
+  },
+  {
+   "id": "pkmollen",
+   "area": "modern",
+   "level": "police",
+   "state": "NY",
+   "title": "Mollen Commission finds NYPD officer crews stole drugs and cash in five precincts; Michael Dowd convicted",
+   "grade": "g1",
+   "date": "1992–1994",
+   "year": 1994,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "After Suffolk County police arrested NYPD officer Michael Dowd in 1992 for running a drug ring, Mayor David Dinkins created the Mollen Commission to learn why superiors ignored 16 complaints against him. Its July 7, 1994 report found that since the mid-1980s groups of officers in five precincts, including Harlem's 30th ('Dirty Thirty'), robbed dealers, beat suspects and resold narcotics, while internal affairs avoided finding corruption. Dowd pleaded guilty and was sentenced to 14 years; dozens of 30th Precinct officers were charged.",
+   "response": "The city created the permanent Commission to Combat Police Corruption in 1995; the NYPD reorganized its Internal Affairs Bureau.",
+   "sources": [
+    {
+     "name": "Wikipedia: Mollen Commission",
+     "url": "https://en.wikipedia.org/wiki/Mollen_Commission"
+    },
+    {
+     "name": "NYC Commission to Combat Police Corruption",
+     "url": "https://www.nyc.gov/site/ccpc/about/about.page"
+    },
+    {
+     "name": "NYC Municipal Archives: Mollen records",
+     "url": "https://a860-collectionguides.nyc.gov/repositories/2/accessions/5846"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkrampart",
+   "area": "modern",
+   "level": "police",
+   "state": "CA",
+   "title": "LAPD Rampart CRASH scandal: framed suspects, 100+ convictions overturned, about $125 million in settlements",
+   "grade": "g1",
+   "date": "1998–2009",
+   "year": 2000,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Officer Rafael Pérez, caught stealing about a million dollars' worth of cocaine from an LAPD evidence room, pleaded guilty in 1999 and told investigators that anti-gang CRASH officers in the Rampart Division planted evidence, lied in court and shot unarmed people. About 106 convictions were overturned and more than 140 lawsuits cost the city an estimated $125 million. A jury convicted three officers in 2000, but the judge overturned those verdicts; the DOJ imposed a consent decree on the LAPD from 2001 to 2013.",
+   "response": "The LAPD's Board of Inquiry blamed lax supervision; Chief Bernard Parks disbanded CRASH. Defenders of the officers questioned Pérez's credibility.",
+   "sources": [
+    {
+     "name": "PBS Frontline: Rampart outcome",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/shows/lapd/later/outcome.html"
+    },
+    {
+     "name": "Wikipedia: Rampart scandal",
+     "url": "https://en.wikipedia.org/wiki/Rampart_scandal"
+    },
+    {
+     "name": "National Registry of Exonerations: Rampart",
+     "url": "https://exonerationregistry.org/files/2024-03/Rampart_Exonerations_3.27.2024.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pksummerdale",
+   "area": "newdeal",
+   "level": "police",
+   "state": "IL",
+   "title": "Summerdale scandal: Chicago officers ran a burglary ring with 'Babbling Burglar'; Daley fires commissioner",
+   "grade": "g1",
+   "date": "1959–1960",
+   "year": 1960,
+   "president": "Dwight D. Eisenhower",
+   "party": "None",
+   "finding": "Burglar Richard Morrison told prosecutors in January 1960 that officers of the North Side Summerdale district helped him burglarize stores and hauled away stolen goods in squad cars. Eight officers were charged and several convicted; Mayor Richard J. Daley removed Commissioner Timothy O'Connor and named criminologist O.W. Wilson superintendent, who professionalized the department.",
+   "response": "Daley called it a disgrace and promised reform; Wilson centralized command and created an internal investigations division.",
+   "sources": [
+    {
+     "name": "Time (1960): Chicago — Cops Under Fire",
+     "url": "https://content.time.com/time/subscriber/article/0,33009,910325,00.html"
+    },
+    {
+     "name": "University of Chicago: Policing history",
+     "url": "https://southside.uchicago.edu/History/Policing.html"
+    },
+    {
+     "name": "Richard Lindberg: Summerdale",
+     "url": "https://richardlindberg.net/articles/summerdale.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "newdeal"
+  },
+  {
+   "id": "pkwatts",
+   "area": "recent",
+   "level": "police",
+   "state": "IL",
+   "title": "Chicago Sgt. Ronald Watts' team extorted dealers and planted drugs; about 200 people exonerated",
+   "grade": "g1",
+   "date": "2003–2024",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "Watts and officer Kallatt Mohammed pleaded guilty in 2013 to stealing money from an FBI informant they believed was a drug courier at the Ida B. Wells housing project; Watts got 22 months. Residents said his team had for years framed people who refused to pay protection. Starting with 15 men in 2017, Cook County's Conviction Integrity Unit vacated convictions in batches, reaching nearly 200 people, the largest series of exonerations in Chicago history.",
+   "response": "The Cook County State's Attorney said it could no longer stand behind the cases; the city has faced dozens of wrongful-conviction suits, and the CPD said accused officers were placed on desk duty.",
+   "sources": [
+    {
+     "name": "Innocence Project: second mass exoneration",
+     "url": "https://www.innocenceproject.org/second-mass-exoneration-in-chicago/"
+    },
+    {
+     "name": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/news/states-attorney-vacates-convictions-for-cases-tied-to-corrupt-cop-ronald-watts/"
+    },
+    {
+     "name": "CBS Chicago",
+     "url": "https://www.cbsnews.com/chicago/news/ronald-watts-mass-exonerations-drug-charges-framed-corrupt-police-sergeant/"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pkmiedz",
+   "area": "recent",
+   "level": "police",
+   "state": "IL",
+   "title": "Chicago gang-crimes officer Joseph Miedzianowski gets life for running a drug ring",
+   "grade": "g1",
+   "date": "1998–2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "Federal prosecutors charged the veteran gang-crimes specialist in 2001 with running a crack and cocaine operation with gang members, supplying them ammunition and revealing the identities of undercover officers and informants. Convicted of racketeering and drug conspiracy, he was sentenced to life in 2003; a judge denied his First Step Act bid for a reduced sentence in 2021.",
+   "response": "The CPD broke up its anti-gang unit after the case; Miedzianowski maintained he was not the ringleader.",
+   "sources": [
+    {
+     "name": "Wikipedia: Joseph Miedzianowski",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Miedzianowski"
+    },
+    {
+     "name": "Chicago Sun-Times (2021)",
+     "url": "https://chicago.suntimes.com/crime/2021/7/7/22567247/judge-denies-sentencing-break-corrupt-ex-chicago-cop-joseph-miedzianowski"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pkgttf",
+   "area": "trump1",
+   "level": "police",
+   "state": "MD",
+   "title": "Baltimore Gun Trace Task Force: eight officers convicted of robbery, drug dealing and overtime fraud",
+   "grade": "g1",
+   "date": "2015–2022",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Federal prosecutors charged members of the elite plainclothes unit in 2017 with robbing citizens, reselling seized drugs, planting evidence and claiming fraudulent overtime. Six pleaded guilty and two were convicted at trial in February 2018; Sgt. Wayne Jenkins was sentenced to 25 years. More than 800 cases were dropped or tainted, and a 515-page independent review led by Michael Bromwich (2022) found the department lacked the ability to detect misconduct for years.",
+   "response": "Baltimore officials apologized and the department, already under a 2017 DOJ consent decree, said it had overhauled plainclothes units and internal affairs.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Md.: Jenkins sentenced",
+     "url": "https://justice.gov/usao-md/pr/former-gttf-baltimore-city-sergeant-sentenced-25-years-prison-racketeering-robberies"
+    },
+    {
+     "name": "CBS Baltimore: Bromwich report",
+     "url": "https://www.cbsnews.com/baltimore/news/new-report-sheds-light-on-bpds-disgraced-gun-trace-task-force/"
+    },
+    {
+     "name": "CBS Baltimore: what happened to the officers",
+     "url": "https://www.cbsnews.com/amp/baltimore/news/inside-the-gttf-what-happened-to-the-officers-in-baltimores-biggest-police-corruption-scandal"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkphil39",
+   "area": "modern",
+   "level": "police",
+   "state": "PA",
+   "title": "Philadelphia 39th District: officers who robbed suspects and lied in court convicted; 160+ convictions overturned",
+   "grade": "g1",
+   "date": "1995–1998",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Federal prosecutors charged a group of officers from the North Philadelphia 39th District in 1995 with robbing drug suspects, planting evidence and committing perjury; officers including John Baird pleaded guilty and served prison terms. Nearly 1,400 cases were reviewed and by 1997 roughly 160 or more convictions were overturned, releasing more than 100 people. The city settled a class action in 1996 that imposed reforms monitored by civil-rights groups.",
+   "response": "City and department leaders called the officers rogue; critics, including Human Rights Watch, said supervisors who ignored complaints were merely transferred.",
+   "sources": [
+    {
+     "name": "Wikipedia: 39th District corruption scandal",
+     "url": "https://en.wikipedia.org/wiki/39th_District_corruption_scandal"
+    },
+    {
+     "name": "Philadelphia Inquirer (2015)",
+     "url": "https://inquirer.com/philly/news/20150808_Phila__judge_overturns_158_convictions_tied_to_rogue_narcotics_cops.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkphilnfu",
+   "area": "recent",
+   "level": "police",
+   "state": "PA",
+   "title": "Philadelphia Narcotics Field Unit: six officers acquitted of robbing suspects, but hundreds of convictions thrown out",
+   "grade": "g3",
+   "date": "2014–2017",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "In 2014 federal prosecutors charged six narcotics officers led by Thomas Liciardello with robbing and beating suspects and falsifying reports, based largely on testimony of former colleague Jeffrey Walker, who pleaded guilty. A jury acquitted all six in May 2015, and an arbitrator later returned them to their jobs. Prosecutors nonetheless conceded the squad's credibility: judges overturned more than 160 related convictions, including 158 in one day in August 2015, and the city settled most of about 135 civil suits.",
+   "response": "Commissioner Charles Ramsey had called the indictment one of the worst cases of corruption he had seen; the officers' lawyers said the jury vindicated them.",
+   "sources": [
+    {
+     "name": "WHYY: drug cases reversed after acquittals",
+     "url": "https://whyy.org/articles/more-drug-cases-reversed-after-ex-squad-members-acquitted"
+    },
+    {
+     "name": "WHYY: officers reinstated through arbitration",
+     "url": "https://whyy.org/articles/cleared-of-corruption-6-philly-cops-get-jobs-back-through-arbitration"
+    },
+    {
+     "name": "Philadelphia Inquirer: settling narcotics cases",
+     "url": "https://www.inquirer.com/philly/news/crime/philly-settling-cases-narcotics-police-officers-20171126.html"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pklendavis",
+   "area": "modern",
+   "level": "police",
+   "state": "LA",
+   "title": "New Orleans officer Len Davis, protecting cocaine traffickers, ordered killing of woman who reported him",
+   "grade": "g1",
+   "date": "1994–2024",
+   "year": 1996,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Davis was among NOPD officers caught in a 1994 FBI sting guarding what they believed were cocaine shipments. Wiretaps captured him arranging, through drug dealer Paul Hardy, the October 1994 murder of Kim Groves, hours after she filed a brutality complaint that another officer leaked to him. A federal jury convicted him of civil-rights murder in 1996; he was resentenced to death in 2005, and President Biden commuted the sentence to life without parole in December 2024. The case was part of a 1990s NOPD crisis in which dozens of officers were charged.",
+   "response": "The NOPD under Superintendent Richard Pennington purged officers and rebuilt its internal affairs unit; Davis has denied guilt and later sought reinstatement of the death sentence to keep his appeals.",
+   "sources": [
+    {
+     "name": "Wikipedia: Len Davis",
+     "url": "https://en.wikipedia.org/wiki/Len_Davis"
+    },
+    {
+     "name": "U.S. Attorney, E.D. La.: Hardy sentenced",
+     "url": "https://www.justice.gov/archive/usao/lae/news/2011/2011_12_21_paul_hardy_sent.html"
+    },
+    {
+     "name": "DOJ Civil Rights appellate brief",
+     "url": "https://www.justice.gov/crt/about/app/briefs/davis_brief.pdf"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pktulia",
+   "area": "modern",
+   "level": "police",
+   "state": "TX",
+   "title": "Tulia, Texas drug sting built on one agent's word; Gov. Rick Perry pardons 35, agent convicted of perjury",
+   "grade": "g1",
+   "date": "1999–2005",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "None",
+   "finding": "In July 1999 sheriff's deputies arrested 47 people, most of them Black residents of the small town, on the uncorroborated testimony of undercover agent Tom Coleman of a federally funded regional narcotics task force. After a 2003 hearing exposed Coleman's record and lack of corroboration, the Texas Board of Pardons and Paroles recommended pardons and Gov. Rick Perry (R) pardoned 35 people on August 22, 2003. Defendants received a $6 million settlement, and Coleman was convicted of aggravated perjury in January 2005.",
+   "response": "Perry cited questions about Coleman's testimony; Swisher County officials initially defended the operation, and Coleman maintained he did nothing wrong.",
+   "sources": [
+    {
+     "name": "Wikipedia: 1999 Tulia drug arrests",
+     "url": "https://en.wikipedia.org/wiki/1999_Tulia_drug_arrests"
+    },
+    {
+     "name": "ACLU: Racist arrests in Tulia",
+     "url": "https://www.aclu.org/documents/racist-arrests-tulia-texas"
+    },
+    {
+     "name": "NBC News: undercover cop convicted of perjury",
+     "url": "https://www.nbcnews.com/news/amp/wbna6827494"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkrivercops",
+   "area": "modern",
+   "level": "police",
+   "state": "FL",
+   "title": "Miami 'River Cops': 19 officers convicted of stealing and reselling cocaine, including a raid where smugglers drowned",
+   "grade": "g1",
+   "date": "1985–1988",
+   "year": 1988,
+   "president": "Ronald Reagan",
+   "party": "None",
+   "finding": "A group of Miami Police officers, many hired during a rapid 1980s expansion, robbed drug smugglers on the Miami River and resold the cocaine; during a July 1985 raid on the boat Mary C, three smugglers jumped into the river and drowned. In February 1988 ten officers pleaded guilty and others were convicted at trial on racketeering and drug charges, with sentences averaging about 23 years; about 19 were convicted in all. Nearly 100 officers were ultimately arrested, fired, suspended or reprimanded.",
+   "response": "The Miami Police Department said the conviction relieved the force and tightened hiring and background checks.",
+   "sources": [
+    {
+     "name": "Wikipedia: Miami River Cops Scandal",
+     "url": "https://en.wikipedia.org/wiki/Miami_River_Cops_Scandal"
+    },
+    {
+     "name": "UPI (1988)",
+     "url": "https://www.upi.com/Archives/1988/02/09/River-Cops-conviction-relieves-police/7977571381200/"
+    },
+    {
+     "name": "OJP: drug-related police corruption, the Miami experience",
+     "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/drug-related-police-corruption-miami-experience-police-misconduct"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkbaca",
+   "area": "trump1",
+   "level": "police",
+   "state": "CA",
+   "title": "L.A. County Sheriff Lee Baca and Undersheriff Paul Tanaka convicted of obstructing FBI jail-abuse probe",
+   "grade": "g1",
+   "date": "2011–2017",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "After the FBI smuggled a phone to an informant inside Men's Central Jail in 2011 to investigate deputy abuse, sheriff's officials hid the informant from federal agents, pressured witnesses and confronted an FBI agent at her home. Tanaka was convicted in 2016 and sentenced to five years; Baca was convicted in 2017 of conspiracy, obstruction and lying to investigators and sentenced to three years. Ten other deputies and supervisors were also convicted.",
+   "response": "Baca, an elected Republican sheriff, said he was not involved in directing the scheme and his lawyers cited his Alzheimer's diagnosis; the department created an inspector general and civilian oversight commission.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, C.D. Cal.: Baca sentenced",
+     "url": "https://justice.gov/usao-cdca/pr/former-la-county-sheriff-lee-baca-sentence-3-years-federal-prison-leading-scheme"
+    },
+    {
+     "name": "ABC7: Tanaka sentenced",
+     "url": "https://abc7.com/post/ex-lasd-undersheriff-sentenced-to-5-years-in-federal-prison/1403100/"
+    },
+    {
+     "name": "LAist",
+     "url": "https://laist.com/news/lee-baca-sentenced"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkarpaio",
+   "area": "trump1",
+   "level": "police",
+   "state": "AZ",
+   "title": "Sheriff Joe Arpaio (R) found guilty of criminal contempt for defying racial-profiling order; Trump pardons him",
+   "grade": "g1",
+   "date": "2007–2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "In Melendres v. Arpaio a federal court found in 2013 that the Maricopa County Sheriff's Office racially profiled Latino drivers and ordered it to stop detaining people solely on suspicion of immigration status. On July 31, 2017 Judge Susan Bolton found Arpaio guilty of criminal contempt for knowingly continuing those detentions. President Trump pardoned him on August 25, 2017, before sentencing, his first pardon; Bolton dismissed the case but declined to vacate the guilty verdict, and the Ninth Circuit later declined to erase it. County taxpayers have paid well over $100 million in Melendres compliance costs.",
+   "response": "Arpaio called the case a political witch hunt and said he was enforcing the law; Trump said he had kept Arizona safe.",
+   "sources": [
+    {
+     "name": "NPR: Trump pardons Arpaio",
+     "url": "https://www.npr.org/2017/08/25/545282459/president-trump-pardons-former-sheriff-joe-arpaio"
+    },
+    {
+     "name": "NPR: judge will not void guilty ruling",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/10/20/558978896/federal-judge-will-not-void-guilty-ruling-on-arpaio-despite-trumps-pardon"
+    },
+    {
+     "name": "Wikipedia: Pardon of Joe Arpaio",
+     "url": "https://en.wikipedia.com/wiki/Pardon_of_Joe_Arpaio"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkmsptroope",
+   "area": "trump1",
+   "level": "police",
+   "state": "MA",
+   "title": "Massachusetts State Police Troop E overtime fraud: troopers convicted of billing for shifts they never worked",
+   "grade": "g1",
+   "date": "2015–2020",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "An internal audit in 2017–2018 found troopers in Troop E, which patrolled the Massachusetts Turnpike, collected pay for overtime traffic-enforcement shifts they skipped or cut short, implicating 46 current and retired troopers. Federal prosecutors convicted eight troopers of embezzlement, with sentences from one day to 90 days in prison plus restitution, and the state Attorney General convicted several lieutenants, including former barracks commander David Keefe, who received probation. Troop E was disbanded.",
+   "response": "Gov. Charlie Baker and the State Police disbanded the troop and added GPS tracking to cruisers; lawyers for troopers said supervisors had tolerated the practice for years.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, D. Mass.: trooper sentenced",
+     "url": "https://www.justice.gov/usao-ma/pr/former-massachusetts-state-trooper-sentenced-overtime-abuse"
+    },
+    {
+     "name": "Mass.gov: lieutenant pleads guilty",
+     "url": "https://www.mass.gov/news/former-state-police-lieutenant-pleads-guilty-in-troop-e-overtime-abuse-case"
+    },
+    {
+     "name": "WBUR (2019)",
+     "url": "https://www.wbur.org/news/2019/03/26/trooper-sentenced-supervised-release-overtime-probe"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkphilforf",
+   "area": "trump1",
+   "level": "police",
+   "state": "PA",
+   "title": "Philadelphia ends forfeiture program that funded police and prosecutors; $3 million fund for owners",
+   "grade": "dt",
+   "date": "2014–2023",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "A federal class action (Sourovelis v. City of Philadelphia), filed in 2014 after the city tried to seize a family's home over their son's $40 drug sale, challenged a program in which police and prosecutors kept proceeds from seized cash, cars and houses, often without a conviction. In September 2018 the city and District Attorney agreed to two federal consent decrees that sharply restricted forfeiture, barred using proceeds for law-enforcement budgets, and created a $3 million compensation fund; the court gave final approval in 2019–2021.",
+   "response": "District Attorney Larry Krasner and Mayor Jim Kenney said the settlement ended 'policing for profit'; the city did not admit liability.",
+   "sources": [
+    {
+     "name": "Institute for Justice: settlement",
+     "url": "https://ij.org/press-release/institute-for-justice-dismantles-philadelphia-forfeiture-machine/"
+    },
+    {
+     "name": "WHYY",
+     "url": "https://whyy.org/articles/philadelphia-reaches-settlement-agrees-to-change-civil-forfeiture-program"
+    },
+    {
+     "name": "Justia: Sourovelis v. City of Philadelphia docket",
+     "url": "https://docs.justia.com/cases/federal/district-courts/pennsylvania/paedce/2:2014cv04687/494489/365"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkrankin",
+   "area": "biden",
+   "level": "police",
+   "state": "MS",
+   "title": "Rankin County 'Goon Squad': six Mississippi officers sentenced for torturing two Black men and covering it up",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In January 2023 five Rankin County sheriff's deputies and a Richland police officer, some of whom called themselves the 'Goon Squad,' entered a Braxton home without a warrant and tortured Michael Jenkins and Eddie Parker, shooting Jenkins in the mouth in a mock execution, then planted evidence and lied to cover it up. All six pleaded guilty to federal and state charges; in March 2024 federal judge Tom Lee sentenced them to 10 to 40 years, and a state judge imposed 15 to 45 years. The DOJ described the group as known for using excessive force and not reporting it.",
+   "response": "Sheriff Bryan Bailey fired the deputies and apologized, but rejected calls to resign; the victims sued the county.",
+   "sources": [
+    {
+     "name": "DOJ: six officers sentenced",
+     "url": "https://www.justice.gov/archives/opa/pr/six-former-mississippi-law-enforcement-officers-sentenced-torturing-and-abusing-two-black"
+    },
+    {
+     "name": "NBC News: state sentences",
+     "url": "https://www.nbcnews.com/news/amp/rcna147171"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/USA/2024/0320/Mississippi-court-sentences-Goon-Squad-officers-for-torturing-Black-men?icid=rss"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pkantioch",
+   "area": "biden",
+   "level": "police",
+   "state": "CA",
+   "title": "Antioch and Pittsburg, California: 10 officers federally charged; civil-rights and steroid convictions follow",
+   "grade": "g1",
+   "date": "2023–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After an FBI and county investigation, a federal grand jury in August 2023 indicted 10 current and former Antioch and Pittsburg officers on charges ranging from civil-rights violations (excessive force, including siccing a police dog on people) to steroid distribution and a scheme to obtain college-degree pay bonuses fraudulently. Antioch officer Morteza Amiri was sentenced to 84 months on civil-rights charges, and Devon Wenger was convicted at trial in April 2025 of steroid conspiracy and obstruction and sentenced to 90 months. Earlier released texts showed officers using racist slurs and boasting about violence.",
+   "response": "Antioch officials called the conduct a betrayal and accepted a DOJ review and reform agreement; defense lawyers disputed the civil-rights charges.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Cal.: charges",
+     "url": "https://justice.gov/usao-ndca/pr/antioch-and-pittsburg-police-officers-and-employee-charged-various-crimes-ranging"
+    },
+    {
+     "name": "FBI: Antioch and Pittsburg officers charged",
+     "url": "https://www.fbi.gov/news/stories/antioch-pittsburg-police-officers-charged-with-public-corruption-crimes"
+    },
+    {
+     "name": "U.S. Attorney, N.D. Cal.: Wenger found guilty",
+     "url": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-found-guilty-conspiracy-distribute-anabolic-steroids-and"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pkvallejo",
+   "area": "trump1",
+   "level": "police",
+   "state": "CA",
+   "title": "Vallejo police 'badge bending' to mark fatal shootings found to be misconduct by city-commissioned inquiry",
+   "grade": "g4",
+   "date": "2003–2026",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Open Vallejo reported in 2020 that some Vallejo officers bent the tips of their star badges to mark fatal shootings; former Capt. John Whitney said he learned of it after the 2019 killing of Willie McCoy and was fired for raising it, and the city later paid him nearly $1 million. An independent investigation led by former Sonoma County Sheriff Robert Giordano placed the practice between 2003 and 2019, found violations by six of 14 accused officers, and cleared eight. The Solano County District Attorney found no criminal liability.",
+   "response": "The city long withheld the report as a confidential personnel record; implicated officers denied that badge bending celebrated killings.",
+   "sources": [
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/local/vallejo-police-badge-bending-scandal/4103883/"
+    },
+    {
+     "name": "ABC7: whistleblower settlement",
+     "url": "https://abc7news.com/amp/post/vallejo-police-department-whistleblower-settlement-badge-bending-lawsuit/13780117/"
+    },
+    {
+     "name": "NBC News (2020)",
+     "url": "https://www.nbcnews.com/news/us-news/officers-vallejo-california-bent-badges-mark-each-fatal-police-killing-n1235374"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "trump1"
+  },
+  {
+   "id": "pkclevesting",
+   "area": "modern",
+   "level": "police",
+   "state": "OH",
+   "title": "FBI sting charges 44 Cleveland-area officers and jail guards with protecting cocaine deals",
+   "grade": "g1",
+   "date": "1996–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Beginning in 1996 with a crack sale by a Cuyahoga County jail guard, an FBI undercover operation offered payment for armed protection of what officers believed were cocaine deals. In January 1998 authorities charged 44 officers, deputies and corrections guards from Cleveland, East Cleveland, Cleveland Heights, Brooklyn and the county jail, later rising to about 51 law-enforcement defendants; most pleaded guilty and were sentenced in 1998. It was described as possibly the largest police-corruption case in the country in years.",
+   "response": "FBI Director Louis Freeh said such corruption erodes public confidence in police; local chiefs suspended the officers.",
+   "sources": [
+    {
+     "name": "Prison Legal News: sting nabs 53",
+     "url": "https://prisonlegalnews.org/news/1998/jul/15/fbi-law-enforcement-sting-nabs-53-in-ohio"
+    },
+    {
+     "name": "Prison Legal News: sentenced",
+     "url": "https://www.prisonlegalnews.org/news/1998/dec/15/corrupt-cleveland-copsguards-sentenced/"
+    },
+    {
+     "name": "CBS News: FBI sting",
+     "url": "https://www.cbsnews.com/news/fbi-sting-brings-down-corrupt-cops"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
+  },
+  {
+   "id": "pkprpd",
+   "area": "recent",
+   "level": "police",
+   "state": "PR",
+   "title": "DOJ finds Puerto Rico Police engaged in a pattern of unconstitutional force and searches; consent decree follows",
+   "grade": "g2",
+   "date": "2008–2013",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A three-year Civil Rights Division investigation produced a 116-page report in September 2011 finding a pattern and practice of excessive force, unlawful searches and suppression of free speech by the Puerto Rico Police Department, worsened by weak accountability and widespread officer criminality. The DOJ sued in December 2012 and a federal court approved a sweeping reform agreement in 2013, overseen by a technical compliance adviser.",
+   "response": "Gov. Luis Fortuño's administration agreed to the reform agreement while disputing some findings; reform remains under court supervision.",
+   "sources": [
+    {
+     "name": "DOJ: findings on Puerto Rico Police",
+     "url": "https://www.justice.gov/archives/opa/pr/department-justice-releases-investigative-findings-puerto-rico-police-department"
+    },
+    {
+     "name": "DOJ: United States v. Commonwealth of Puerto Rico",
+     "url": "https://justice.gov/crt/case/united-states-v-commonwealth-puerto-rico"
+    },
+    {
+     "name": "ACLU: Island of Impunity",
+     "url": "https://aclu.org/report/island-impunity-puerto-ricos-outlaw-police-force"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "recent"
+  },
+  {
+   "id": "pkstrain",
+   "area": "biden",
+   "level": "police",
+   "state": "LA",
+   "title": "St. Tammany Parish Sheriff Jack Strain (R) gets 10 years for bribes on privatized work-release program",
+   "grade": "g1",
+   "date": "2013–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Federal prosecutors charged the longtime sheriff in a 16-count indictment with taking kickbacks and bribes from deputies to whom his office awarded the parish's privatized work-release program. Strain pleaded guilty to one count and was sentenced to 120 months, concurrent with state life sentences for child sex crimes; two former deputies, David Hanson and Clifford 'Skip' Keen, received 50 months each. Separately, Plaquemines Parish Sheriff Irvin Hingle had earlier received 46 months for taking contractor bribes.",
+   "response": "Strain long denied wrongdoing before pleading guilty; his successor ended the privatized program.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, E.D. La.: Strain sentenced",
+     "url": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after"
+    },
+    {
+     "name": "U.S. Attorney, E.D. La.: deputies sentenced",
+     "url": "https://justice.gov/usao-edla/pr/two-former-st-tammany-parish-sheriff-s-deputies-sentenced-50-months-imprisonment-their"
+    },
+    {
+     "name": "U.S. Attorney, E.D. La.: Hingle sentenced",
+     "url": "https://www.justice.gov/usao-edla/pr/sheriff-irvin-f-hingle-sentenced-conspiracy-commit-mail-fraud-and-bribery"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "biden"
+  },
+  {
+   "id": "pkccpc",
+   "area": "modern",
+   "level": "police",
+   "state": "NY",
+   "title": "New York creates permanent Commission to Combat Police Corruption after Mollen report",
+   "grade": "ac",
+   "date": "1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Following the Mollen Commission's recommendation for permanent outside oversight, Mayor Rudolph Giuliani established the Commission to Combat Police Corruption by executive order in 1995. It monitors and audits the NYPD's anti-corruption systems, including the Internal Affairs Bureau, and issues public reports, though Mollen had recommended a body with independent subpoena power.",
+   "response": "Critics said the commission lacked the independent investigative powers Mollen proposed; the city said it gave continuous oversight.",
+   "sources": [
+    {
+     "name": "NYC Commission to Combat Police Corruption",
+     "url": "https://www.nyc.gov/site/ccpc/about/about.page"
+    },
+    {
+     "name": "Wikipedia: Mollen Commission",
+     "url": "https://en.wikipedia.org/wiki/Mollen_Commission"
+    }
+   ],
+   "subject": "us-presidency",
+   "hub": false,
+   "era": "modern"
   }
  ],
  "links": [
@@ -67311,6 +68043,216 @@
    "to": "scthomasreal",
    "type": "timing_or_shared_actors",
    "why": "Another justice's omitted disclosure, corrected later; parallel reporting lapse across appointing parties."
+  },
+  {
+   "id": "L2500",
+   "from": "pklexow",
+   "to": "ctweed",
+   "type": "timing_or_shared_actors",
+   "why": "Lexow documented the same Tammany Hall machine whose earlier boss, Tweed, had been convicted two decades before."
+  },
+  {
+   "id": "L2501",
+   "from": "pklexow",
+   "to": "s1nyseabury",
+   "type": "timing_or_shared_actors",
+   "why": "Seabury's 1930s inquiries again exposed Tammany-linked graft in New York's police and courts, following the Lexow pattern."
+  },
+  {
+   "id": "L2502",
+   "from": "s1nyseabury",
+   "to": "s1nyodwyer",
+   "type": "timing_or_shared_actors",
+   "why": "Police-graft scandals recurred in New York, from Seabury to the 1950 Gross bookmaking probe that shadowed Mayor O'Dwyer."
+  },
+  {
+   "id": "L2503",
+   "from": "pklexow",
+   "to": "pkknapp",
+   "type": "timing_or_shared_actors",
+   "why": "NYPD corruption commissions recurred roughly every 20 years, from Lexow to Knapp."
+  },
+  {
+   "id": "L2504",
+   "from": "pkknapp",
+   "to": "pkmollen",
+   "type": "timing_or_shared_actors",
+   "why": "The Mollen Commission revisited NYPD corruption two decades after Knapp and found it had shifted from payoffs to violent drug crews."
+  },
+  {
+   "id": "L2505",
+   "from": "pkmollen",
+   "to": "pkccpc",
+   "type": "documented_sequence",
+   "why": "The Mollen report recommended permanent outside oversight, which led to the 1995 Commission to Combat Police Corruption."
+  },
+  {
+   "id": "L2506",
+   "from": "pkmollen",
+   "to": "fmkerik",
+   "type": "timing_or_shared_actors",
+   "why": "Kerik led the NYPD (2000–2001) within the post-Mollen oversight regime and later pleaded guilty to felonies including accepting renovations from a contractor."
+  },
+  {
+   "id": "L2507",
+   "from": "pksummerdale",
+   "to": "fdaley",
+   "type": "timing_or_shared_actors",
+   "why": "The Summerdale scandal hit Mayor Richard J. Daley's administration, and he responded by firing the commissioner and hiring O.W. Wilson."
+  },
+  {
+   "id": "L2508",
+   "from": "pksummerdale",
+   "to": "pkmiedz",
+   "type": "timing_or_shared_actors",
+   "why": "Chicago police corruption recurred after Summerdale reforms, including Miedzianowski's gang-crimes-unit drug ring."
+  },
+  {
+   "id": "L2509",
+   "from": "pkmiedz",
+   "to": "pkwatts",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involved Chicago officers protecting drug operations while using police power against rivals and residents."
+  },
+  {
+   "id": "L2510",
+   "from": "pkwatts",
+   "to": "bkemanuel1000",
+   "type": "timing_or_shared_actors",
+   "why": "Watts' exonerations unfolded during Mayor Emanuel's tenure as Chicago debated police staffing and accountability."
+  },
+  {
+   "id": "L2511",
+   "from": "pkgttf",
+   "to": "snpugh",
+   "type": "timing_or_shared_actors",
+   "why": "The Gun Trace Task Force trial and Mayor Pugh's book-fraud scandal hit Baltimore's government in overlapping years."
+  },
+  {
+   "id": "L2512",
+   "from": "pkrampart",
+   "to": "pkphil39",
+   "type": "timing_or_shared_actors",
+   "why": "Both scandals involved officers fabricating evidence against drug suspects, leading to mass overturned convictions."
+  },
+  {
+   "id": "L2513",
+   "from": "pkphil39",
+   "to": "pkphilnfu",
+   "type": "timing_or_shared_actors",
+   "why": "Philadelphia narcotics corruption recurred two decades after the 39th District case, again forcing mass reversals of convictions."
+  },
+  {
+   "id": "L2514",
+   "from": "pkphilnfu",
+   "to": "bkkenneyfrisk",
+   "type": "timing_or_shared_actors",
+   "why": "The narcotics-squad reversals and Mayor Kenney's policing pledges overlapped in Philadelphia's police-reform debate."
+  },
+  {
+   "id": "L2515",
+   "from": "pkphilforf",
+   "to": "pkphilnfu",
+   "type": "timing_or_shared_actors",
+   "why": "Both Philadelphia cases ended with city settlements over police and prosecutorial practices in drug enforcement."
+  },
+  {
+   "id": "L2516",
+   "from": "pklendavis",
+   "to": "swnagin",
+   "type": "timing_or_shared_actors",
+   "why": "The 1990s NOPD crisis and Mayor Nagin's later bribery conviction both fed long-running federal scrutiny of New Orleans government."
+  },
+  {
+   "id": "L2517",
+   "from": "pkrivercops",
+   "to": "pklendavis",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involved officers protecting or stealing cocaine during the 1980s–90s drug trade."
+  },
+  {
+   "id": "L2518",
+   "from": "pkclevesting",
+   "to": "pklendavis",
+   "type": "timing_or_shared_actors",
+   "why": "Both were FBI stings in which officers agreed to protect what they believed were cocaine shipments."
+  },
+  {
+   "id": "L2519",
+   "from": "pkbaca",
+   "to": "agconnolly",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases involved law-enforcement officials obstructing or corrupting federal investigations; Connolly corrupted the FBI from inside, while Baca's office obstructed the FBI."
+  },
+  {
+   "id": "L2520",
+   "from": "pkarpaio",
+   "to": "kpardonclause",
+   "type": "documented_sequence",
+   "why": "Trump used the Pardon Clause to pardon Arpaio's criminal contempt before sentencing, and courts held the pardon valid."
+  },
+  {
+   "id": "L2521",
+   "from": "pkarpaio",
+   "to": "j6pardons",
+   "type": "timing_or_shared_actors",
+   "why": "Arpaio's 2017 pardon of a contempt-of-court conviction was an early instance of Trump pardoning political allies, later followed by the January 6 pardons."
+  },
+  {
+   "id": "L2522",
+   "from": "pkarpaio",
+   "to": "pkrankin",
+   "type": "timing_or_shared_actors",
+   "why": "Both involved elected-sheriff departments where federal courts found deputies violated constitutional rights."
+  },
+  {
+   "id": "L2523",
+   "from": "pkmsptroope",
+   "to": "pkgttf",
+   "type": "timing_or_shared_actors",
+   "why": "Overtime fraud was also among the crimes of Baltimore's Gun Trace Task Force."
+  },
+  {
+   "id": "L2524",
+   "from": "pktulia",
+   "to": "pkwatts",
+   "type": "timing_or_shared_actors",
+   "why": "Both cases produced mass exonerations of people convicted on the uncorroborated word of officers."
+  },
+  {
+   "id": "L2525",
+   "from": "pkantioch",
+   "to": "pkvallejo",
+   "type": "timing_or_shared_actors",
+   "why": "Both are Bay Area departments where 2020s investigations found officer misconduct tied to violence."
+  },
+  {
+   "id": "L2526",
+   "from": "pkstrain",
+   "to": "pkarpaio",
+   "type": "timing_or_shared_actors",
+   "why": "Both involved elected sheriffs held criminally accountable while in or after office."
+  },
+  {
+   "id": "L2527",
+   "from": "pkprpd",
+   "to": "fmvazquez",
+   "type": "timing_or_shared_actors",
+   "why": "Puerto Rico's police consent decree and the governor's later guilty plea both reflect federal oversight of Puerto Rico government."
+  },
+  {
+   "id": "L2528",
+   "from": "swkealoha",
+   "to": "pkbaca",
+   "type": "timing_or_shared_actors",
+   "why": "Both are cases of top law-enforcement chiefs convicted of obstructing justice to cover up wrongdoing."
+  },
+  {
+   "id": "L2529",
+   "from": "gfwickersham",
+   "to": "pklexow",
+   "type": "timing_or_shared_actors",
+   "why": "The Wickersham Commission's 1931 'third degree' findings echoed abuses Lexow documented in 1894."
   }
  ],
  "threads": [
@@ -67426,6 +68368,7 @@
   "state": "States and cities",
   "police": "Police",
   "prisons": "Prisons and jails",
+  "justice": "Judges and prosecutors",
   "business": "Business",
   "courts": "Laws and courts"
  }

@@ -446,7 +446,7 @@
    "level": "police",
    "state": "PA",
    "title": "Philadelphia ends forfeiture program that funded police and prosecutors; $3 million fund for owners",
-   "grade": "g2",
+   "grade": "dt",
    "date": "2014–2023",
    "year": 2018,
    "president": "Donald Trump",
@@ -467,7 +467,380 @@
      "url": "https://docs.justia.com/cases/federal/district-courts/pennsylvania/paedce/2:2014cv04687/494489/365"
     }
    ]
+  },
+  {
+   "id": "pkrankin",
+   "area": "biden",
+   "level": "police",
+   "state": "MS",
+   "title": "Rankin County 'Goon Squad': six Mississippi officers sentenced for torturing two Black men and covering it up",
+   "grade": "g1",
+   "date": "2023–2024",
+   "year": 2024,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "In January 2023 five Rankin County sheriff's deputies and a Richland police officer, some of whom called themselves the 'Goon Squad,' entered a Braxton home without a warrant and tortured Michael Jenkins and Eddie Parker, shooting Jenkins in the mouth in a mock execution, then planted evidence and lied to cover it up. All six pleaded guilty to federal and state charges; in March 2024 federal judge Tom Lee sentenced them to 10 to 40 years, and a state judge imposed 15 to 45 years. The DOJ described the group as known for using excessive force and not reporting it.",
+   "response": "Sheriff Bryan Bailey fired the deputies and apologized, but rejected calls to resign; the victims sued the county.",
+   "sources": [
+    {
+     "name": "DOJ: six officers sentenced",
+     "url": "https://www.justice.gov/archives/opa/pr/six-former-mississippi-law-enforcement-officers-sentenced-torturing-and-abusing-two-black"
+    },
+    {
+     "name": "NBC News: state sentences",
+     "url": "https://www.nbcnews.com/news/amp/rcna147171"
+    },
+    {
+     "name": "Christian Science Monitor",
+     "url": "https://www.csmonitor.com/USA/2024/0320/Mississippi-court-sentences-Goon-Squad-officers-for-torturing-Black-men?icid=rss"
+    }
+   ]
+  },
+  {
+   "id": "pkantioch",
+   "area": "biden",
+   "level": "police",
+   "state": "CA",
+   "title": "Antioch and Pittsburg, California: 10 officers federally charged; civil-rights and steroid convictions follow",
+   "grade": "g1",
+   "date": "2023–2025",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "None",
+   "finding": "After an FBI and county investigation, a federal grand jury in August 2023 indicted 10 current and former Antioch and Pittsburg officers on charges ranging from civil-rights violations (excessive force, including siccing a police dog on people) to steroid distribution and a scheme to obtain college-degree pay bonuses fraudulently. Antioch officer Morteza Amiri was sentenced to 84 months on civil-rights charges, and Devon Wenger was convicted at trial in April 2025 of steroid conspiracy and obstruction and sentenced to 90 months. Earlier released texts showed officers using racist slurs and boasting about violence.",
+   "response": "Antioch officials called the conduct a betrayal and accepted a DOJ review and reform agreement; defense lawyers disputed the civil-rights charges.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, N.D. Cal.: charges",
+     "url": "https://justice.gov/usao-ndca/pr/antioch-and-pittsburg-police-officers-and-employee-charged-various-crimes-ranging"
+    },
+    {
+     "name": "FBI: Antioch and Pittsburg officers charged",
+     "url": "https://www.fbi.gov/news/stories/antioch-pittsburg-police-officers-charged-with-public-corruption-crimes"
+    },
+    {
+     "name": "U.S. Attorney, N.D. Cal.: Wenger found guilty",
+     "url": "https://www.justice.gov/usao-ndca/pr/former-antioch-police-officer-found-guilty-conspiracy-distribute-anabolic-steroids-and"
+    }
+   ]
+  },
+  {
+   "id": "pkvallejo",
+   "area": "trump1",
+   "level": "police",
+   "state": "CA",
+   "title": "Vallejo police 'badge bending' to mark fatal shootings found to be misconduct by city-commissioned inquiry",
+   "grade": "g4",
+   "date": "2003–2026",
+   "year": 2020,
+   "president": "Donald Trump",
+   "party": "None",
+   "finding": "Open Vallejo reported in 2020 that some Vallejo officers bent the tips of their star badges to mark fatal shootings; former Capt. John Whitney said he learned of it after the 2019 killing of Willie McCoy and was fired for raising it, and the city later paid him nearly $1 million. An independent investigation led by former Sonoma County Sheriff Robert Giordano placed the practice between 2003 and 2019, found violations by six of 14 accused officers, and cleared eight. The Solano County District Attorney found no criminal liability.",
+   "response": "The city long withheld the report as a confidential personnel record; implicated officers denied that badge bending celebrated killings.",
+   "sources": [
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/local/vallejo-police-badge-bending-scandal/4103883/"
+    },
+    {
+     "name": "ABC7: whistleblower settlement",
+     "url": "https://abc7news.com/amp/post/vallejo-police-department-whistleblower-settlement-badge-bending-lawsuit/13780117/"
+    },
+    {
+     "name": "NBC News (2020)",
+     "url": "https://www.nbcnews.com/news/us-news/officers-vallejo-california-bent-badges-mark-each-fatal-police-killing-n1235374"
+    }
+   ]
+  },
+  {
+   "id": "pkclevesting",
+   "area": "modern",
+   "level": "police",
+   "state": "OH",
+   "title": "FBI sting charges 44 Cleveland-area officers and jail guards with protecting cocaine deals",
+   "grade": "g1",
+   "date": "1996–1998",
+   "year": 1998,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Beginning in 1996 with a crack sale by a Cuyahoga County jail guard, an FBI undercover operation offered payment for armed protection of what officers believed were cocaine deals. In January 1998 authorities charged 44 officers, deputies and corrections guards from Cleveland, East Cleveland, Cleveland Heights, Brooklyn and the county jail, later rising to about 51 law-enforcement defendants; most pleaded guilty and were sentenced in 1998. It was described as possibly the largest police-corruption case in the country in years.",
+   "response": "FBI Director Louis Freeh said such corruption erodes public confidence in police; local chiefs suspended the officers.",
+   "sources": [
+    {
+     "name": "Prison Legal News: sting nabs 53",
+     "url": "https://prisonlegalnews.org/news/1998/jul/15/fbi-law-enforcement-sting-nabs-53-in-ohio"
+    },
+    {
+     "name": "Prison Legal News: sentenced",
+     "url": "https://www.prisonlegalnews.org/news/1998/dec/15/corrupt-cleveland-copsguards-sentenced/"
+    },
+    {
+     "name": "CBS News: FBI sting",
+     "url": "https://www.cbsnews.com/news/fbi-sting-brings-down-corrupt-cops"
+    }
+   ]
+  },
+  {
+   "id": "pkprpd",
+   "area": "recent",
+   "level": "police",
+   "state": "PR",
+   "title": "DOJ finds Puerto Rico Police engaged in a pattern of unconstitutional force and searches; consent decree follows",
+   "grade": "g2",
+   "date": "2008–2013",
+   "year": 2011,
+   "president": "Barack Obama",
+   "party": "None",
+   "finding": "A three-year Civil Rights Division investigation produced a 116-page report in September 2011 finding a pattern and practice of excessive force, unlawful searches and suppression of free speech by the Puerto Rico Police Department, worsened by weak accountability and widespread officer criminality. The DOJ sued in December 2012 and a federal court approved a sweeping reform agreement in 2013, overseen by a technical compliance adviser.",
+   "response": "Gov. Luis Fortuño's administration agreed to the reform agreement while disputing some findings; reform remains under court supervision.",
+   "sources": [
+    {
+     "name": "DOJ: findings on Puerto Rico Police",
+     "url": "https://www.justice.gov/archives/opa/pr/department-justice-releases-investigative-findings-puerto-rico-police-department"
+    },
+    {
+     "name": "DOJ: United States v. Commonwealth of Puerto Rico",
+     "url": "https://justice.gov/crt/case/united-states-v-commonwealth-puerto-rico"
+    },
+    {
+     "name": "ACLU: Island of Impunity",
+     "url": "https://aclu.org/report/island-impunity-puerto-ricos-outlaw-police-force"
+    }
+   ]
+  },
+  {
+   "id": "pkstrain",
+   "area": "biden",
+   "level": "police",
+   "state": "LA",
+   "title": "St. Tammany Parish Sheriff Jack Strain (R) gets 10 years for bribes on privatized work-release program",
+   "grade": "g1",
+   "date": "2013–2023",
+   "year": 2023,
+   "president": "Joe Biden",
+   "party": "Republican",
+   "finding": "Federal prosecutors charged the longtime sheriff in a 16-count indictment with taking kickbacks and bribes from deputies to whom his office awarded the parish's privatized work-release program. Strain pleaded guilty to one count and was sentenced to 120 months, concurrent with state life sentences for child sex crimes; two former deputies, David Hanson and Clifford 'Skip' Keen, received 50 months each. Separately, Plaquemines Parish Sheriff Irvin Hingle had earlier received 46 months for taking contractor bribes.",
+   "response": "Strain long denied wrongdoing before pleading guilty; his successor ended the privatized program.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, E.D. La.: Strain sentenced",
+     "url": "https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after"
+    },
+    {
+     "name": "U.S. Attorney, E.D. La.: deputies sentenced",
+     "url": "https://justice.gov/usao-edla/pr/two-former-st-tammany-parish-sheriff-s-deputies-sentenced-50-months-imprisonment-their"
+    },
+    {
+     "name": "U.S. Attorney, E.D. La.: Hingle sentenced",
+     "url": "https://www.justice.gov/usao-edla/pr/sheriff-irvin-f-hingle-sentenced-conspiracy-commit-mail-fraud-and-bribery"
+    }
+   ]
+  },
+  {
+   "id": "pkccpc",
+   "area": "modern",
+   "level": "police",
+   "state": "NY",
+   "title": "New York creates permanent Commission to Combat Police Corruption after Mollen report",
+   "grade": "ac",
+   "date": "1995",
+   "year": 1995,
+   "president": "Bill Clinton",
+   "party": "None",
+   "finding": "Following the Mollen Commission's recommendation for permanent outside oversight, Mayor Rudolph Giuliani established the Commission to Combat Police Corruption by executive order in 1995. It monitors and audits the NYPD's anti-corruption systems, including the Internal Affairs Bureau, and issues public reports, though Mollen had recommended a body with independent subpoena power.",
+   "response": "Critics said the commission lacked the independent investigative powers Mollen proposed; the city said it gave continuous oversight.",
+   "sources": [
+    {
+     "name": "NYC Commission to Combat Police Corruption",
+     "url": "https://www.nyc.gov/site/ccpc/about/about.page"
+    },
+    {
+     "name": "Wikipedia: Mollen Commission",
+     "url": "https://en.wikipedia.org/wiki/Mollen_Commission"
+    }
+   ]
   }
  ],
- "links": []
+ "links": [
+  {
+   "from": "pklexow",
+   "to": "ctweed",
+   "type": "t",
+   "why": "Lexow documented the same Tammany Hall machine whose earlier boss, Tweed, had been convicted two decades before."
+  },
+  {
+   "from": "pklexow",
+   "to": "s1nyseabury",
+   "type": "t",
+   "why": "Seabury's 1930s inquiries again exposed Tammany-linked graft in New York's police and courts, following the Lexow pattern."
+  },
+  {
+   "from": "s1nyseabury",
+   "to": "s1nyodwyer",
+   "type": "t",
+   "why": "Police-graft scandals recurred in New York, from Seabury to the 1950 Gross bookmaking probe that shadowed Mayor O'Dwyer."
+  },
+  {
+   "from": "pklexow",
+   "to": "pkknapp",
+   "type": "t",
+   "why": "NYPD corruption commissions recurred roughly every 20 years, from Lexow to Knapp."
+  },
+  {
+   "from": "pkknapp",
+   "to": "pkmollen",
+   "type": "t",
+   "why": "The Mollen Commission revisited NYPD corruption two decades after Knapp and found it had shifted from payoffs to violent drug crews."
+  },
+  {
+   "from": "pkmollen",
+   "to": "pkccpc",
+   "type": "s",
+   "why": "The Mollen report recommended permanent outside oversight, which led to the 1995 Commission to Combat Police Corruption."
+  },
+  {
+   "from": "pkmollen",
+   "to": "fmkerik",
+   "type": "t",
+   "why": "Kerik led the NYPD (2000–2001) within the post-Mollen oversight regime and later pleaded guilty to felonies including accepting renovations from a contractor."
+  },
+  {
+   "from": "pksummerdale",
+   "to": "fdaley",
+   "type": "t",
+   "why": "The Summerdale scandal hit Mayor Richard J. Daley's administration, and he responded by firing the commissioner and hiring O.W. Wilson."
+  },
+  {
+   "from": "pksummerdale",
+   "to": "pkmiedz",
+   "type": "t",
+   "why": "Chicago police corruption recurred after Summerdale reforms, including Miedzianowski's gang-crimes-unit drug ring."
+  },
+  {
+   "from": "pkmiedz",
+   "to": "pkwatts",
+   "type": "t",
+   "why": "Both cases involved Chicago officers protecting drug operations while using police power against rivals and residents."
+  },
+  {
+   "from": "pkwatts",
+   "to": "bkemanuel1000",
+   "type": "t",
+   "why": "Watts' exonerations unfolded during Mayor Emanuel's tenure as Chicago debated police staffing and accountability."
+  },
+  {
+   "from": "pkgttf",
+   "to": "snpugh",
+   "type": "t",
+   "why": "The Gun Trace Task Force trial and Mayor Pugh's book-fraud scandal hit Baltimore's government in overlapping years."
+  },
+  {
+   "from": "pkrampart",
+   "to": "pkphil39",
+   "type": "t",
+   "why": "Both scandals involved officers fabricating evidence against drug suspects, leading to mass overturned convictions."
+  },
+  {
+   "from": "pkphil39",
+   "to": "pkphilnfu",
+   "type": "t",
+   "why": "Philadelphia narcotics corruption recurred two decades after the 39th District case, again forcing mass reversals of convictions."
+  },
+  {
+   "from": "pkphilnfu",
+   "to": "bkkenneyfrisk",
+   "type": "t",
+   "why": "The narcotics-squad reversals and Mayor Kenney's policing pledges overlapped in Philadelphia's police-reform debate."
+  },
+  {
+   "from": "pkphilforf",
+   "to": "pkphilnfu",
+   "type": "t",
+   "why": "Both Philadelphia cases ended with city settlements over police and prosecutorial practices in drug enforcement."
+  },
+  {
+   "from": "pklendavis",
+   "to": "swnagin",
+   "type": "t",
+   "why": "The 1990s NOPD crisis and Mayor Nagin's later bribery conviction both fed long-running federal scrutiny of New Orleans government."
+  },
+  {
+   "from": "pkrivercops",
+   "to": "pklendavis",
+   "type": "t",
+   "why": "Both cases involved officers protecting or stealing cocaine during the 1980s–90s drug trade."
+  },
+  {
+   "from": "pkclevesting",
+   "to": "pklendavis",
+   "type": "t",
+   "why": "Both were FBI stings in which officers agreed to protect what they believed were cocaine shipments."
+  },
+  {
+   "from": "pkbaca",
+   "to": "agconnolly",
+   "type": "t",
+   "why": "Both cases involved law-enforcement officials obstructing or corrupting federal investigations; Connolly corrupted the FBI from inside, while Baca's office obstructed the FBI."
+  },
+  {
+   "from": "pkarpaio",
+   "to": "kpardonclause",
+   "type": "s",
+   "why": "Trump used the Pardon Clause to pardon Arpaio's criminal contempt before sentencing, and courts held the pardon valid."
+  },
+  {
+   "from": "pkarpaio",
+   "to": "j6pardons",
+   "type": "t",
+   "why": "Arpaio's 2017 pardon of a contempt-of-court conviction was an early instance of Trump pardoning political allies, later followed by the January 6 pardons."
+  },
+  {
+   "from": "pkarpaio",
+   "to": "pkrankin",
+   "type": "t",
+   "why": "Both involved elected-sheriff departments where federal courts found deputies violated constitutional rights."
+  },
+  {
+   "from": "pkmsptroope",
+   "to": "pkgttf",
+   "type": "t",
+   "why": "Overtime fraud was also among the crimes of Baltimore's Gun Trace Task Force."
+  },
+  {
+   "from": "pktulia",
+   "to": "pkwatts",
+   "type": "t",
+   "why": "Both cases produced mass exonerations of people convicted on the uncorroborated word of officers."
+  },
+  {
+   "from": "pkantioch",
+   "to": "pkvallejo",
+   "type": "t",
+   "why": "Both are Bay Area departments where 2020s investigations found officer misconduct tied to violence."
+  },
+  {
+   "from": "pkstrain",
+   "to": "pkarpaio",
+   "type": "t",
+   "why": "Both involved elected sheriffs held criminally accountable while in or after office."
+  },
+  {
+   "from": "pkprpd",
+   "to": "fmvazquez",
+   "type": "t",
+   "why": "Puerto Rico's police consent decree and the governor's later guilty plea both reflect federal oversight of Puerto Rico government."
+  },
+  {
+   "from": "swkealoha",
+   "to": "pkbaca",
+   "type": "t",
+   "why": "Both are cases of top law-enforcement chiefs convicted of obstructing justice to cover up wrongdoing."
+  },
+  {
+   "from": "gfwickersham",
+   "to": "pklexow",
+   "type": "t",
+   "why": "The Wickersham Commission's 1931 'third degree' findings echoed abuses Lexow documented in 1894."
+  }
+ ]
 }

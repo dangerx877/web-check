@@ -263,6 +263,138 @@
    ],
    "level": "legislature",
    "grade": "g2"
+  },
+  {
+   "id": "lrlawrence",
+   "area": "recent",
+   "state": "TX",
+   "title": "Texas 'Homosexual Conduct' law struck down (Lawrence v. Texas)",
+   "date": "1973–June 26, 2003",
+   "year": 2003,
+   "president": "George W. Bush",
+   "party": "Democratic",
+   "finding": "Texas's Democratic-controlled legislature made same-sex sodomy a crime in its 1973 Penal Code revision while decriminalizing the same acts between opposite-sex couples. John Lawrence and Tyron Garner were arrested in Houston in 1998 and fined. On June 26, 2003, the Supreme Court ruled 6–3 (Kennedy for the Court, O'Connor concurring on equal-protection grounds) that the law violated the Due Process Clause, overruling Bowers v. Hardwick (1986) and voiding similar laws in about a dozen states.",
+   "response": "Texas, through Harris County prosecutors, argued the law reflected the legislature's moral judgment and was valid under Bowers; Justice Scalia's dissent warned the ruling would undermine state laws based on morality, including bans on same-sex marriage.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/lawrence-v-texas"
+    },
+    {
+     "name": "FindLaw",
+     "url": "https://supreme.findlaw.com/supreme-court-insights/the-lawrence-v-texas-decision-explained.html"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrobergefell",
+   "area": "recent",
+   "state": "OH",
+   "title": "Same-sex marriage bans in Ohio, Michigan, Kentucky and Tennessee struck down (Obergefell v. Hodges)",
+   "date": "2004–June 26, 2015",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "The four states' bans were constitutional amendments approved by voters in 2004–2006, some placed on the ballot by citizen initiative (Ohio, Michigan) and some by the legislature (Kentucky, Tennessee, whose chambers were split or changing between parties); party is set to Both. After the Sixth Circuit upheld the bans, the Supreme Court consolidated the cases and on June 26, 2015, ruled 5–4 (Kennedy for the Court) that the Fourteenth Amendment's Due Process and Equal Protection Clauses require states to license and recognize same-sex marriages, voiding bans in all remaining states.",
+   "response": "The states argued marriage policy belonged to voters and legislatures, that the traditional definition was rational, and that change should come through the democratic process; Chief Justice Roberts's dissent said the Constitution 'had nothing to do with it.'",
+   "sources": [
+    {
+     "name": "Cornell LII Wex",
+     "url": "https://law.cornell.edu/wex/obergefell_v._hodges"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/what-to-know-about-the-supreme-court-ruling-that-legalized-same-sex-marriage-10-years-ago"
+    },
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Obergefell_v._Hodges"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrncvoting",
+   "area": "recent",
+   "state": "NC",
+   "title": "North Carolina's 2013 voting law struck for targeting Black voters 'with almost surgical precision'",
+   "date": "2013–July 29, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Weeks after Shelby County v. Holder ended preclearance, North Carolina's Republican legislature passed House Bill 589 (2013), requiring photo ID, cutting early voting, and ending same-day registration and out-of-precinct voting; lawmakers had first requested data on how each practice was used by race. On July 29, 2016, a Fourth Circuit panel (opinion by Judge Diana Gribbon Motz) found the law was enacted with discriminatory intent, saying its provisions 'target African Americans with almost surgical precision,' and enjoined five provisions. In September 2016 a 4–4 Supreme Court declined to stay the ruling, and in 2017 it denied review.",
+   "response": "Gov. Pat McCrory (R) and legislative leaders said the law protected election integrity, that similar rules existed in other states, and that the court had insulted North Carolina; they sought Supreme Court review.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/07/29/487935700/u-s-appeals-court-strikes-down-north-carolinas-voter-id-law"
+    },
+    {
+     "name": "WUNC",
+     "url": "https://www.wunc.org/politics/2016-07-29/federal-appeals-court-strikes-down-ncs-voter-id-law"
+    },
+    {
+     "name": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/attorney-general-loretta-e-lynch-statement-court-appeals-ruling-north-carolina-voting-case"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrtxvoterid",
+   "area": "recent",
+   "state": "TX",
+   "title": "Texas voter ID law (SB 14) found to discriminate against Black and Latino voters (Veasey v. Abbott)",
+   "date": "2011–July 20, 2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Republican",
+   "finding": "Texas's Republican legislature passed Senate Bill 14 in 2011, one of the strictest photo-ID laws in the country, accepting concealed-handgun licenses but not student IDs. A federal district court found it was passed with discriminatory purpose, had a discriminatory effect, and was an unconstitutional burden and poll tax. On July 20, 2016, the en banc Fifth Circuit (9–6) affirmed that it had a discriminatory effect under Section 2 of the Voting Rights Act, vacated the poll-tax holding, and sent the intent finding back; the district court again found intent, and the legislature replaced the law with SB 5 in 2017, which the Fifth Circuit later accepted. The binding ruling was statutory (Voting Rights Act) rather than a final constitutional holding.",
+   "response": "Texas, through Gov. Greg Abbott (R) and Attorney General Ken Paxton (R), said photo ID prevents in-person voter fraud and protects election integrity, and that free election IDs removed any burden.",
+   "sources": [
+    {
+     "name": "Justia (5th Cir. en banc, 2016)",
+     "url": "https://law.justia.com/cases/federal/appellate-courts/ca5/14-41127/14-41127-2016-07-20.html"
+    },
+    {
+     "name": "U.S. Court of Appeals for the Fifth Circuit (opinion)",
+     "url": "https://www.ca5.uscourts.gov/opinions/pub/14/14-41127-CV3.pdf"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
+  },
+  {
+   "id": "lrvahouse",
+   "area": "trump1",
+   "state": "VA",
+   "title": "Virginia House of Delegates districts ruled racial gerrymanders (Bethune-Hill)",
+   "date": "2011–June 17, 2019",
+   "year": 2019,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "The 2011 House of Delegates map was drawn by the chamber's Republican majority (the state Senate was then Democratic, and the House plan passed with bipartisan votes) and packed Black voters into districts using a 55% Black-population floor. Voters sued in 2014; after a Supreme Court remand in 2017, a three-judge court ruled in June 2018 that 11 districts were unconstitutional racial gerrymanders under the Equal Protection Clause and later imposed a remedial map. Virginia's Democratic attorney general declined to appeal, and on June 17, 2019, the Supreme Court dismissed the House's own appeal 5–4 for lack of standing (Ginsburg for the Court).",
+   "response": "House Speaker Kirk Cox (R) argued the 55% target was needed to comply with the Voting Rights Act and protect Black voters' ability to elect candidates, and that only the House, not the attorney general, was defending the map.",
+   "sources": [
+    {
+     "name": "Ballotpedia",
+     "url": "https://ballotpedia.org/Virginia_House_of_Delegates_v._Bethune-Hill"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/?p=502506"
+    },
+    {
+     "name": "ABA Journal",
+     "url": "https://www.abajournal.com/news/article/supreme-court-finds-no-standing-in-racial-gerrymandering-case-with-unusual-split"
+    }
+   ],
+   "level": "legislature",
+   "grade": "g2"
   }
  ],
  "links": [
@@ -361,6 +493,48 @@
    "to": "lrlawrence",
    "type": "s",
    "why": "Romer's reasoning set the stage for Lawrence seven years later."
+  },
+  {
+   "from": "lrlawrence",
+   "to": "lrobergefell",
+   "type": "s",
+   "why": "Obergefell built on Lawrence's due-process reasoning, as Scalia's Lawrence dissent predicted."
+  },
+  {
+   "from": "fshelby",
+   "to": "lrncvoting",
+   "type": "s",
+   "why": "North Carolina expanded its voting bill within weeks after Shelby County ended preclearance."
+  },
+  {
+   "from": "fshelby",
+   "to": "lrtxvoterid",
+   "type": "s",
+   "why": "Texas said SB 14 would take effect immediately after Shelby County, having previously been denied preclearance."
+  },
+  {
+   "from": "kvra65",
+   "to": "lrtxvoterid",
+   "type": "s",
+   "why": "The binding finding against SB 14 rested on Section 2 of the Voting Rights Act."
+  },
+  {
+   "from": "lrncvoting",
+   "to": "lrcooper",
+   "type": "t",
+   "why": "The same Republican legislature's 2011 congressional map was struck as a racial gerrymander the next year."
+  },
+  {
+   "from": "lrvahouse",
+   "to": "zmilligan",
+   "type": "t",
+   "why": "Both turn on how far legislatures may, or must, consider race to comply with the Voting Rights Act."
+  },
+  {
+   "from": "lrvahouse",
+   "to": "zcallais",
+   "type": "t",
+   "why": "Callais narrowed the Section 2 duty that Virginia cited to justify its racial targets."
   }
  ]
 }

@@ -306,7 +306,7 @@ hbarreme	1804	courts	Federalist		g2	Little v. Barreme: Adams order exceeded what
 hwar1812	1812	congress	Democratic-Republican		lw	Congress declares war on Britain, first formal declaration
 himpclause	1787	courts	None		lw	Impeachment clause and its first uses (1789–1860)
 hblount	1797	congress	Democratic-Republican		im	Senator William Blount impeached and expelled over plot
-hchase	1805	courts	Federalist		im	Justice Samuel Chase impeached, acquitted
+hchase	1805	justice	Federalist		im	Justice Samuel Chase impeached, acquitted
 htyler	1843	congress	Whig		nf	House rejects first move to impeach a president (Tyler)
 hwhiskeypardon	1795	president	None		lw	Washington issues first pardons and amnesty to Whiskey rebels
 hbillofrights	1791	congress	Both		ac	Bill of Rights ratified
@@ -563,7 +563,7 @@ swmecham	1988	state	Republican	AZ	im	Arizona Gov. Evan Mecham (R) impeached and 
 swazscam	1991	legislature	Both	AZ	g1	AzScam sting: seven Arizona legislators convicted for cash on camera
 swaragon	2008	state	Democratic	NM	g1	Ex-New Mexico Senate leader Manny Aragon (D) imprisoned over courthouse kickbacks
 swveco	2007	legislature	Republican	AK	g1	VECO 'Corrupt Bastards Club': Alaska legislators convicted for oil-tax bribes
-swkealoha	2019	state	None	HI	g1	Honolulu police chief Louis Kealoha and prosecutor Katherine Kealoha convicted
+swkealoha	2019	justice	None	HI	g1	Honolulu police chief Louis Kealoha and prosecutor Katherine Kealoha convicted
 swswallow	2017	state	Republican	UT	g3	Utah Attorney General John Swallow (R) charged, acquitted
 swlong	1929	state	Democratic	LA	im	Gov. Huey Long (D) impeached by Louisiana House; Senate trial ended by 'Round Robin'
 swedwards85	1986	state	Democratic	LA	g3	Gov. Edwin Edwards (D) tried for hospital-permit racketeering: mistrial, then acquittal
@@ -612,7 +612,7 @@ snfox	2015	legislature	Democratic	RI	g1	Rhode Island House Speaker Gordon Fox (D
 snflaherty	1996	legislature	Democratic	MA	g1	Massachusetts House Speaker Charles Flaherty (D) pleads guilty to tax evasion
 snfinneran	2007	legislature	Democratic	MA	g1	Massachusetts House Speaker Thomas Finneran (D) pleads guilty to obstruction over redistricting testimony
 sndimasi	2011	legislature	Democratic	MA	g1	Massachusetts House Speaker Sal DiMasi (D) convicted in Cognos software-contract kickbacks
-snkidscash	2011	state	Democratic	PA	g1	Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks
+snkidscash	2011	justice	Democratic	PA	g1	Pennsylvania 'Kids for Cash': judges Ciavarella and Conahan convicted for detention-center kickbacks
 sncoingate	2006	state	Republican	OH	g1	Ohio 'Coingate': GOP fundraiser Tom Noe convicted of stealing from state rare-coin fund
 snkilpatrick	2013	state	Democratic	MI	g1	Detroit Mayor Kwame Kilpatrick (D) convicted of racketeering; 28 years, commuted by Trump
 snaddonizio	1970	state	Democratic	NJ	g1	Newark Mayor Hugh Addonizio (D) convicted of extortion conspiracy
@@ -767,42 +767,42 @@ hashoemaker	1930	congress	Independent		g1	Rep. Francis Shoemaker (Farmer-Labor-M
 harowbottom	1931	congress	Republican		g1	Rep. Harry Rowbottom (R-IN) convicted of taking bribes for post office jobs
 hasnow	1935	congress	Republican		g1	Former Rep. Donald F. Snow (R-ME) imprisoned for embezzling estate funds; pardoned
 hahoeppel	1936	congress	Democratic		g1	Rep. John H. Hoeppel (D-CA) convicted of conspiring to sell a West Point appointment
-scfortas	1969	courts	Democratic		g4	Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal
+scfortas	1969	justice	Democratic		g4	Justice Abe Fortas resigns over $20,000-a-year Wolfson Foundation deal
 schaynsworth	1969	courts	Republican		g2	Senate rejects Nixon nominee Clement Haynsworth over stock-holding conflicts
 sccarswell	1970	courts	Republican		g2	Senate rejects Nixon nominee G. Harrold Carswell
-scthomascrow	2023	courts	Republican		g4	Justice Clarence Thomas took decades of undisclosed luxury travel from Harlan Crow
-scthomasreal	2023	courts	Republican		g4	Thomas did not report $133,363 sale of his mother's home and lots to Harlan Crow
-scthomastuition	2023	courts	Republican		g4	Harlan Crow paid private-school tuition for Thomas's grandnephew
-scthomasrv	2023	courts	Republican		g4	Senate Finance: most of Thomas's $267,230 RV loan from Anthony Welters was forgiven
-scsjcreport	2024	courts	Both		g4	Senate Judiciary Democrats' report: Thomas took gifts worth over $4.75 million, much undisclosed
+scthomascrow	2023	justice	Republican		g4	Justice Clarence Thomas took decades of undisclosed luxury travel from Harlan Crow
+scthomasreal	2023	justice	Republican		g4	Thomas did not report $133,363 sale of his mother's home and lots to Harlan Crow
+scthomastuition	2023	justice	Republican		g4	Harlan Crow paid private-school tuition for Thomas's grandnephew
+scthomasrv	2023	justice	Republican		g4	Senate Finance: most of Thomas's $267,230 RV loan from Anthony Welters was forgiven
+scsjcreport	2024	justice	Both		g4	Senate Judiciary Democrats' report: Thomas took gifts worth over $4.75 million, much undisclosed
 scthomasamend	2024	courts	Republican		ac	Thomas amends filings to list Crow-paid 2019 trips and the house sale
-scginni	2022	courts	Republican		g4	Thomas sits on January 6 cases despite Ginni Thomas's texts urging the election be overturned
-scalitoalaska	2023	courts	Republican		g4	Justice Samuel Alito's undisclosed 2008 Alaska fishing trip with Paul Singer
-scaliflags	2024	courts	Republican		g4	Alito declines recusal from January 6 and Trump cases after flag reports
-scsotobooks	2023	courts	Democratic		g4	Justice Sotomayor's court staff prodded colleges and libraries to buy her books
-scginsburg	2016	courts	Democratic		g4	Justice Ginsburg criticizes candidate Trump, then apologizes
+scginni	2022	justice	Republican		g4	Thomas sits on January 6 cases despite Ginni Thomas's texts urging the election be overturned
+scalitoalaska	2023	justice	Republican		g4	Justice Samuel Alito's undisclosed 2008 Alaska fishing trip with Paul Singer
+scaliflags	2024	justice	Republican		g4	Alito declines recusal from January 6 and Trump cases after flag reports
+scsotobooks	2023	justice	Democratic		g4	Justice Sotomayor's court staff prodded colleges and libraries to buy her books
+scginsburg	2016	justice	Democratic		g4	Justice Ginsburg criticizes candidate Trump, then apologizes
 sccode2023	2023	courts	Both		lw	Supreme Court adopts first code of conduct, with no enforcement mechanism
-scdouglas	1970	courts	Democratic		nf	House Republican leader Gerald Ford's 1970 push to impeach Justice William O. Douglas fails
-scmanton	1939	courts	Democratic		g1	Second Circuit Judge Martin Manton convicted of selling justice
-scritter	1936	courts	Republican		im	Judge Halsted Ritter impeached and removed on catch-all article
-scclaiborne	1986	courts	Democratic		im	Judge Harry Claiborne, imprisoned for tax evasion, impeached and removed
-schastings	1989	courts	Democratic		im	Judge Alcee Hastings, acquitted of bribery, impeached and removed
-scwalternixon	1989	courts	Democratic		im	Judge Walter Nixon impeached and removed after perjury conviction; Nixon v. United States
-scporteous	2010	courts	Democratic		im	Judge Thomas Porteous impeached, removed and barred from office
-sckent	2009	courts	Republican		g1	Judge Samuel Kent pleads guilty to obstruction, impeached, resigns
-sccannon	2024	courts	Republican		g4	Judge Aileen Cannon dismisses Trump classified-documents case
+scdouglas	1970	justice	Democratic		nf	House Republican leader Gerald Ford's 1970 push to impeach Justice William O. Douglas fails
+scmanton	1939	justice	Democratic		g1	Second Circuit Judge Martin Manton convicted of selling justice
+scritter	1936	justice	Republican		im	Judge Halsted Ritter impeached and removed on catch-all article
+scclaiborne	1986	justice	Democratic		im	Judge Harry Claiborne, imprisoned for tax evasion, impeached and removed
+schastings	1989	justice	Democratic		im	Judge Alcee Hastings, acquitted of bribery, impeached and removed
+scwalternixon	1989	justice	Democratic		im	Judge Walter Nixon impeached and removed after perjury conviction; Nixon v. United States
+scporteous	2010	justice	Democratic		im	Judge Thomas Porteous impeached, removed and barred from office
+sckent	2009	justice	Republican		g1	Judge Samuel Kent pleads guilty to obstruction, impeached, resigns
+sccannon	2024	justice	Republican		g4	Judge Aileen Cannon dismisses Trump classified-documents case
 sctrumpvus	2024	courts	Both		lw	Trump v. United States: presidents immune from prosecution for official acts
-scleoginni	2012	courts	Republican		g4	Leonard Leo directed $25,000 to Ginni Thomas with 'no mention of Ginni'
-scscalia	2004	courts	Republican		g4	Justice Scalia refuses to recuse from Cheney case after duck-hunting trip
-scgorsuch	2023	courts	Republican		g4	Justice Gorsuch sold Colorado property to law-firm CEO without naming buyer
+scleoginni	2012	justice	Republican		g4	Leonard Leo directed $25,000 to Ginni Thomas with 'no mention of Ginni'
+scscalia	2004	justice	Republican		g4	Justice Scalia refuses to recuse from Cheney case after duck-hunting trip
+scgorsuch	2023	justice	Republican		g4	Justice Gorsuch sold Colorado property to law-firm CEO without naming buyer
 scanderl	2022	courts	Both		lw	Daniel Anderl Judicial Security and Privacy Act shields judges' personal data
-scwsjstocks	2021	courts	Both		g4	WSJ: 131 federal judges heard cases involving companies they or families owned stock in
+scwsjstocks	2021	justice	Both		g4	WSJ: 131 federal judges heard cases involving companies they or families owned stock in
 scroberts25	2025	courts	Democratic		dt	Trump and House Republicans call to impeach judges; Roberts: 'not an appropriate response'
 scthreats25	2025	courts	None		dt	Marshals log more than 500 threats against federal judges in 2025; 'pizza doxxing'
-screferral	2025	courts	Republican		nf	Judicial Conference declines to refer Justice Thomas to the Justice Department
-sckozinski	2017	courts	Republican		g5	Ninth Circuit Judge Alex Kozinski retires amid sexual-misconduct accusations
-sckindred	2023	courts	Republican		g2	Ninth Circuit council finds Judge Joshua Kindred harassed a clerk and lied; he resigns
-scdugan	2025	courts	None		g1	Milwaukee Judge Hannah Dugan convicted of obstructing ICE arrest
+screferral	2025	justice	Republican		nf	Judicial Conference declines to refer Justice Thomas to the Justice Department
+sckozinski	2017	justice	Republican		g5	Ninth Circuit Judge Alex Kozinski retires amid sexual-misconduct accusations
+sckindred	2023	justice	Republican		g2	Ninth Circuit council finds Judge Joshua Kindred harassed a clerk and lied; he resigns
+scdugan	2025	justice	None		g1	Milwaukee Judge Hannah Dugan convicted of obstructing ICE arrest
 hmpowell	1967	congress	Democratic		g2	House excludes Rep. Adam Clayton Powell Jr. (D-NY) over misuse of committee funds
 hmpowellvmc	1969	courts	Both		lw	Powell v. McCormack: House may exclude only for constitutional qualifications
 hmmyers	1980	congress	Democratic		g1	Rep. Michael 'Ozzie' Myers (D-PA) convicted in Abscam and expelled 376–30
@@ -1592,7 +1592,7 @@ fedixonyates	1955	executive	Republican		g2	Dixon-Yates power contract cancelled 
 fehoffa	1964	business	None		g1	Teamsters chief Jimmy Hoffa convicted of jury tampering and fraud; Nixon commutes with union-office ban
 felincolnconsp	1865	courts	None		g1	Lincoln assassination conspiracy: military commission convicts eight; four hanged
 fesacco	1927	state	None	MA	g4	Sacco and Vanzetti executed after trial Massachusetts later says was 'permeated by prejudice'
-fearchbald	1913	courts	None		im	Commerce Court Judge Robert Archbald impeached and removed for deals with litigants
+fearchbald	1913	justice	None		im	Commerce Court Judge Robert Archbald impeached and removed for deals with litigants
 fekcvote	1937	state	Democratic	MO	g1	Kansas City 1936 vote fraud: 259 Pendergast machine workers convicted
 fmbcci	1992	business	None		g1	BCCI pleads guilty to racketeering and forfeits $550 million in U.S. assets
 fmrobbsilberman	2005	executive	Republican		g2	Robb-Silberman commission: prewar Iraq WMD intelligence 'dead wrong'

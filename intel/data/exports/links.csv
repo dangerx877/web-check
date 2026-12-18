@@ -2498,3 +2498,33 @@ L2496,bvsotopub,bjalitovanguard,timing_or_shared_actors,"Both involve a justice 
 L2497,bvsotopub,sccode2023,timing_or_shared_actors,AP's 2023 book and recusal reports came in the months before the Court adopted its first code of conduct; the record does not show the reports caused it.
 L2498,bvjacksondisc,weiga,timing_or_shared_actors,The disclosure reports Jackson amended are required under the Ethics in Government Act of 1978.
 L2499,bvjacksondisc,scthomasreal,timing_or_shared_actors,"Another justice's omitted disclosure, corrected later; parallel reporting lapse across appointing parties."
+L2500,pklexow,ctweed,timing_or_shared_actors,"Lexow documented the same Tammany Hall machine whose earlier boss, Tweed, had been convicted two decades before."
+L2501,pklexow,s1nyseabury,timing_or_shared_actors,"Seabury's 1930s inquiries again exposed Tammany-linked graft in New York's police and courts, following the Lexow pattern."
+L2502,s1nyseabury,s1nyodwyer,timing_or_shared_actors,"Police-graft scandals recurred in New York, from Seabury to the 1950 Gross bookmaking probe that shadowed Mayor O'Dwyer."
+L2503,pklexow,pkknapp,timing_or_shared_actors,"NYPD corruption commissions recurred roughly every 20 years, from Lexow to Knapp."
+L2504,pkknapp,pkmollen,timing_or_shared_actors,The Mollen Commission revisited NYPD corruption two decades after Knapp and found it had shifted from payoffs to violent drug crews.
+L2505,pkmollen,pkccpc,documented_sequence,"The Mollen report recommended permanent outside oversight, which led to the 1995 Commission to Combat Police Corruption."
+L2506,pkmollen,fmkerik,timing_or_shared_actors,Kerik led the NYPD (2000–2001) within the post-Mollen oversight regime and later pleaded guilty to felonies including accepting renovations from a contractor.
+L2507,pksummerdale,fdaley,timing_or_shared_actors,"The Summerdale scandal hit Mayor Richard J. Daley's administration, and he responded by firing the commissioner and hiring O.W. Wilson."
+L2508,pksummerdale,pkmiedz,timing_or_shared_actors,"Chicago police corruption recurred after Summerdale reforms, including Miedzianowski's gang-crimes-unit drug ring."
+L2509,pkmiedz,pkwatts,timing_or_shared_actors,Both cases involved Chicago officers protecting drug operations while using police power against rivals and residents.
+L2510,pkwatts,bkemanuel1000,timing_or_shared_actors,Watts' exonerations unfolded during Mayor Emanuel's tenure as Chicago debated police staffing and accountability.
+L2511,pkgttf,snpugh,timing_or_shared_actors,The Gun Trace Task Force trial and Mayor Pugh's book-fraud scandal hit Baltimore's government in overlapping years.
+L2512,pkrampart,pkphil39,timing_or_shared_actors,"Both scandals involved officers fabricating evidence against drug suspects, leading to mass overturned convictions."
+L2513,pkphil39,pkphilnfu,timing_or_shared_actors,"Philadelphia narcotics corruption recurred two decades after the 39th District case, again forcing mass reversals of convictions."
+L2514,pkphilnfu,bkkenneyfrisk,timing_or_shared_actors,The narcotics-squad reversals and Mayor Kenney's policing pledges overlapped in Philadelphia's police-reform debate.
+L2515,pkphilforf,pkphilnfu,timing_or_shared_actors,Both Philadelphia cases ended with city settlements over police and prosecutorial practices in drug enforcement.
+L2516,pklendavis,swnagin,timing_or_shared_actors,The 1990s NOPD crisis and Mayor Nagin's later bribery conviction both fed long-running federal scrutiny of New Orleans government.
+L2517,pkrivercops,pklendavis,timing_or_shared_actors,Both cases involved officers protecting or stealing cocaine during the 1980s–90s drug trade.
+L2518,pkclevesting,pklendavis,timing_or_shared_actors,Both were FBI stings in which officers agreed to protect what they believed were cocaine shipments.
+L2519,pkbaca,agconnolly,timing_or_shared_actors,"Both cases involved law-enforcement officials obstructing or corrupting federal investigations; Connolly corrupted the FBI from inside, while Baca's office obstructed the FBI."
+L2520,pkarpaio,kpardonclause,documented_sequence,"Trump used the Pardon Clause to pardon Arpaio's criminal contempt before sentencing, and courts held the pardon valid."
+L2521,pkarpaio,j6pardons,timing_or_shared_actors,"Arpaio's 2017 pardon of a contempt-of-court conviction was an early instance of Trump pardoning political allies, later followed by the January 6 pardons."
+L2522,pkarpaio,pkrankin,timing_or_shared_actors,Both involved elected-sheriff departments where federal courts found deputies violated constitutional rights.
+L2523,pkmsptroope,pkgttf,timing_or_shared_actors,Overtime fraud was also among the crimes of Baltimore's Gun Trace Task Force.
+L2524,pktulia,pkwatts,timing_or_shared_actors,Both cases produced mass exonerations of people convicted on the uncorroborated word of officers.
+L2525,pkantioch,pkvallejo,timing_or_shared_actors,Both are Bay Area departments where 2020s investigations found officer misconduct tied to violence.
+L2526,pkstrain,pkarpaio,timing_or_shared_actors,Both involved elected sheriffs held criminally accountable while in or after office.
+L2527,pkprpd,fmvazquez,timing_or_shared_actors,Puerto Rico's police consent decree and the governor's later guilty plea both reflect federal oversight of Puerto Rico government.
+L2528,swkealoha,pkbaca,timing_or_shared_actors,Both are cases of top law-enforcement chiefs convicted of obstructing justice to cover up wrongdoing.
+L2529,gfwickersham,pklexow,timing_or_shared_actors,The Wickersham Commission's 1931 'third degree' findings echoed abuses Lexow documented in 1894.

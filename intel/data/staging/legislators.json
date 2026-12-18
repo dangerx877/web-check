@@ -139,6 +139,142 @@
      "url": "https://www.justice.gov/archive/usao/nj/Press/files/pdffiles/Older/brya0329rel.pdf"
     }
    ]
+  },
+  {
+   "id": "lgterrill",
+   "area": "recent",
+   "state": "OK",
+   "title": "Oklahoma Rep. Randy Terrill (R) convicted of bribing Sen. Debbe Leftwich (D) to quit her seat for a state job",
+   "grade": "g1",
+   "date": "2010–2015",
+   "year": 2013,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Prosecutors said Republican Rep. Randy Terrill arranged an $80,000-a-year job at the state medical examiner's office for Democratic Sen. Debbe Leftwich if she would not seek re-election in 2010, clearing the seat for a Republican. An Oklahoma County jury convicted Terrill in October 2013 of offering a bribe for withdrawal of candidacy and recommended one year in prison and a $5,000 fine; Leftwich was convicted in December 2013 of accepting and received a one-year suspended sentence. The Oklahoma Court of Criminal Appeals upheld both convictions in May 2015.",
+   "response": "Terrill denied wrongdoing and called the prosecution political; Leftwich said she did nothing illegal.",
+   "sources": [
+    {
+     "name": "KGOU",
+     "url": "https://www.kgou.org/politics-and-government/2015-05-22/court-upholds-former-ok-lawmakers-bribery-convictions"
+    },
+    {
+     "name": "Public Radio Tulsa",
+     "url": "https://www.publicradiotulsa.org/local-regional/2013-10-29/terrill-found-guilty-of-offering-bribe"
+    },
+    {
+     "name": "KGOU (Leftwich verdict)",
+     "url": "https://www.kgou.org/politics-and-government/2013-12-05/former-sen-leftwich-guilty-in-bribery-case"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgmsmith",
+   "area": "recent",
+   "state": "NY",
+   "title": "Former N.Y. Senate Majority Leader Malcolm Smith (D) gets 7 years for bribing GOP leaders to get on the mayoral ballot",
+   "grade": "g1",
+   "date": "2013–2016",
+   "year": 2015,
+   "president": "Barack Obama",
+   "party": "Both",
+   "finding": "Smith, a Democrat who led the state Senate in 2009–10, was caught in an FBI sting paying cash bribes, through Republican New York City Councilman Daniel Halloran, to Republican county leaders, including Queens GOP vice chairman Vincent Tabone, for permission to run in the 2013 Republican mayoral primary; he also steered state road money to a Spring Valley real-estate project. He was convicted in February 2015 and sentenced in July 2015 to seven years. Halloran got 10 years and Tabone 42 months. The Second Circuit upheld Smith's conviction in October 2016.",
+   "response": "Smith's lawyers argued he was entrapped and that the plot was about helping others, not personal greed.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, S.D.N.Y.",
+     "url": "https://www.justice.gov/usao-sdny/pr/former-state-senate-leader-malcolm-smith-and-former-queens-gop-leader-vincent-tabone"
+    },
+    {
+     "name": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/malcolm-smith-sentence"
+    },
+    {
+     "name": "Washington Times (AP, appeal)",
+     "url": "https://m.washingtontimes.com/news/2016/oct/20/ex-ny-senators-conviction-and-7-year-sentence-uphe/"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgcalderon",
+   "area": "recent",
+   "state": "CA",
+   "title": "California Sen. Ron Calderon (D) sentenced to 42 months for hospital and fake-film-studio bribes",
+   "grade": "g1",
+   "date": "2013–2016",
+   "year": 2016,
+   "president": "Barack Obama",
+   "party": "Democratic",
+   "finding": "Calderon took more than $150,000 in bribes, according to federal prosecutors, from Long Beach hospital owner Michael Drobot to protect a workers'-compensation billing loophole, and from undercover FBI agents posing as independent film-studio backers seeking a tax credit. His brother, former Assemblyman Tom Calderon, laundered payments. Ron Calderon pleaded guilty to mail fraud and was sentenced in October 2016 to 42 months; the judge said he showed little remorse. In 2014 the Senate suspended him along with Sens. Leland Yee and Rod Wright.",
+   "response": "Calderon accepted responsibility at his plea; earlier he had said he was targeted after refusing to wear a wire.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, C.D. Cal.",
+     "url": "https://www.justice.gov/usao-cdca/pr/former-state-senator-ronald-calderon-sentenced-42-months-federal-prison-receiving-over"
+    },
+    {
+     "name": "CalWatchdog",
+     "url": "https://calwatchdog.com/2016/10/27/former-state-senator-sentenced-42-months-prison-corruption"
+    },
+    {
+     "name": "KSL (AP, 2014 suspensions)",
+     "url": "https://www.ksl.com/article/29244681"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lgscprobe",
+   "area": "trump1",
+   "state": "SC",
+   "title": "South Carolina Statehouse probe: Republican ex-majority leaders Jim Merrill and Rick Quinn plead guilty",
+   "grade": "g1",
+   "date": "2016–2018",
+   "year": 2017,
+   "president": "Donald Trump",
+   "party": "Republican",
+   "finding": "A special-prosecutor investigation of the South Carolina State House, centered on lobbying and consulting money tied to political consultant Richard Quinn, produced guilty pleas from Republican lawmakers. Former House Majority Leader Jim Merrill pleaded guilty to misconduct in office in September 2017, resigned and got probation; former Majority Leader Rick Quinn, accused of taking about $4 million in unreported money from lobbyists' clients, pleaded guilty in December 2017. Former Rep. Jim Harrison was convicted at trial and imprisoned.",
+   "response": "Merrill had adamantly denied illegal conduct before his plea; Richard Quinn's allies called the probe politically driven.",
+   "sources": [
+    {
+     "name": "SCETV",
+     "url": "https://scetv.org/stories/2017/former-rep-jim-merrill-pleads-guilty-cooperates-corruption-probe"
+    },
+    {
+     "name": "SCETV (Quinn plea)",
+     "url": "https://www.scetv.org/stories/2017/former-rep-rick-quinn-pleads-guilty-ongoing-corruption-case"
+    },
+    {
+     "name": "Washington Times (AP)",
+     "url": "https://m.washingtontimes.com/news/2018/feb/12/former-south-carolina-lawmaker-avoids-prison-for-m/"
+    }
+   ],
+   "level": "legislature"
+  },
+  {
+   "id": "lguresti",
+   "area": "trump1",
+   "state": "TX",
+   "title": "Texas Sen. Carlos Uresti (D) sentenced to 12 years in FourWinds investor fraud",
+   "grade": "g1",
+   "date": "2014–2018",
+   "year": 2018,
+   "president": "Donald Trump",
+   "party": "Democratic",
+   "finding": "Uresti, a San Antonio state senator and lawyer, recruited investors, including a client whose children died in a car crash, into FourWinds Logistics, a fracking-sand company prosecutors called a Ponzi scheme, while taking commissions. A federal jury convicted him in February 2018 on 11 counts including securities fraud, wire fraud and money laundering. On June 26, 2018, Judge David Ezra sentenced him to 12 years and ordered $6.3 million in restitution, joint with consultant Gary Cain; CEO Stanley Bates got 15 years.",
+   "response": "Uresti maintained he was a victim of the company's executives and said he would appeal.",
+   "sources": [
+    {
+     "name": "U.S. Attorney, W.D. Tex.",
+     "url": "https://www.justice.gov/usao-wdtx/pr/former-state-senator-carlos-uresti-sentenced-12-years-federal-prison"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2018/06/26/state-sen-carlos-uresti-sentenced-felony-fourwinds/"
+    }
+   ],
+   "level": "legislature"
   }
  ],
  "links": [
@@ -177,6 +313,42 @@
    "to": "glorimer",
    "type": "t",
    "why": "Both are Progressive Era legislative-bribery scandals that fed demands for reform, including direct election of senators."
+  },
+  {
+   "from": "lgmsmith",
+   "to": "csilver",
+   "type": "t",
+   "why": "In 2015 the leaders or ex-leaders of both New York legislative chambers (Silver, Skelos) and former leader Smith were all convicted by the same U.S. Attorney's office."
+  },
+  {
+   "from": "lgmsmith",
+   "to": "cskelos",
+   "type": "t",
+   "why": "Both were New York Senate majority leaders convicted in 2015 federal corruption cases."
+  },
+  {
+   "from": "lgcalderon",
+   "to": "swyee",
+   "type": "t",
+   "why": "The California Senate suspended Calderon and Yee together in March 2014 after their separate FBI cases."
+  },
+  {
+   "from": "lgscprobe",
+   "to": "swlosttrust",
+   "type": "t",
+   "why": "Both are South Carolina State House corruption cases; Lost Trust prompted the 1991 ethics law the later probe tested."
+  },
+  {
+   "from": "lguresti",
+   "to": "swsharpstown",
+   "type": "t",
+   "why": "Both involve Texas legislators convicted in securities-fraud schemes."
+  },
+  {
+   "from": "lgterrill",
+   "to": "swokscam",
+   "type": "t",
+   "why": "Both are Oklahoma public-corruption prosecutions."
   }
  ]
 }

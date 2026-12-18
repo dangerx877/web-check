@@ -32,9 +32,9 @@ p{max-width:72ch;margin:0 0 12px}
 .top{background:var(--sea)}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;margin-top:20px}
 .scroll{overflow-x:auto}
-.fig{position:relative;min-height:1000px;min-width:740px;background:var(--land);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.fig{position:relative;min-height:1150px;min-width:740px;background:var(--land);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.panel{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:1000px;overflow:auto}
+.panel{background:var(--land);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:1150px;overflow:auto}
 .ctl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .ctl label,.ctl button{display:flex;gap:6px;align-items:center;font:14px Overpass,sans-serif;border:1px solid var(--line);border-radius:16px;padding:4px 10px;min-height:36px;cursor:pointer;background:none;color:var(--ink)}
 .ctl button[aria-pressed=true]{background:var(--ink);color:var(--land)}
@@ -150,7 +150,7 @@ const PC={Democratic:'dem',Republican:'rep',Both:'both'};
 const pk=p=>PC[p]||'oth';
 const PN={dem:'Democratic',rep:'Republican',oth:'Other or none',both:'Laws and rulings (both)'};
 const LT={proven_money_flow:['Money',''],documented_sequence:['Sequence',''],timing_or_shared_actors:['Timing','6 4'],alleged_causation:['Alleged','2 4']};
-const LN=['president','executive','congress','legislature','state','police','prisons','business','files','promises','courts'];const lane=i=>i.collection==='promises'?'promises':i.collection?'files':i.level;
+const LN=['president','executive','congress','legislature','state','police','prisons','justice','business','files','promises','courts'];const lane=i=>i.collection==='promises'?'promises':i.collection?'files':i.level;
 const ERA=[['founding',1776,1828],['antebellum',1829,1860],['civilwar',1861,1877],['gilded',1878,1932],['newdeal',1933,1960],['watergate',1961,1980],['modern',1981,2000],['recent',2001,2016],['trump1',2017,2021],['biden',2021,2024],['trump2',2025,2026]];
 const BX=[1776,1860,1932,1980,2000,2016,2027],BF=[0,.12,.26,.44,.58,.74,1];
 const xf=y=>{for(let i=1;i<BX.length;i++)if(y<=BX[i])return BF[i-1]+(BF[i]-BF[i-1])*(y-BX[i-1])/(BX[i]-BX[i-1]);return 1};
@@ -163,10 +163,10 @@ const eraOf=i=>i.era&&ERA.find(e=>e[0]===i.era)?i.era:(ERA.find(e=>i.year>=e[1]&
 function key(){document.getElementById('key').innerHTML=mode==='party'?Object.entries(PN).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${v}</li>`).join(''):Object.entries(R.grades).map(([k,v])=>`<li><span class="dot" style="background:var(--${k})"></span>${esc(v)}</li>`).join('')}
 function draw(){
  const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
- const RS=focus?[focus]:LN;const L=130,P=16,top=34,lh=(H-top-20)/RS.length,X=y=>L+xf(y)*(W-L-P);
+ const RS=focus?[focus]:LN;const L=150,P=16,top=34,lh=(H-top-20)/RS.length,X=y=>L+xf(y)*(W-L-P);
  let h='';
  [1776,1830,1880,1932,1960,1980,2000,2016,2026].forEach(y=>{const x=X(y);h+=`<line x1="${x}" y1="${top-6}" x2="${x}" y2="${H-14}" style="stroke:var(--line)"/><text class="yr" x="${x}" y="${top-12}" text-anchor="middle">${y}</text>`});
- RS.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials',legislature:'State legislatures',police:'Police',prisons:'Prisons and jails',files:'Conspiracy files',promises:'Broken promises'}[l]||(R.levels||{})[l]||l)}</text>`});
+ RS.forEach((l,k)=>{const y=top+k*lh;h+=`<rect x="0" y="${y}" width="${W}" height="${lh}" style="fill:var(--sea)" fill-opacity="${k%2?0:.28}"/><text class="lane" x="8" y="${y+lh/2+4}">${esc({executive:'Officials',legislature:'State legislatures',police:'Police',prisons:'Prisons and jails',justice:'Judges and prosecutors',files:'Conspiracy files',promises:'Broken promises'}[l]||(R.levels||{})[l]||l)}</text>`});
  const vis=R.items.filter(i=>RS.includes(lane(i))&&showP[pk(i.party)]&&!(wOnly&&NEUTRAL.has(i.grade))&&!(pOnly&&i.tag!=='proven_conspiracy')&&match(i));const buckets={};R.items.forEach(i=>{i._y=null});
  vis.sort((a,b)=>a.year-b.year).forEach(i=>{const k=Math.max(0,RS.indexOf(lane(i)));const bx=Math.round(X(i.year)/9);const key=k+':'+bx;const n=buckets[key]=(buckets[key]||0)+1;const step=8,rows=Math.max(1,Math.floor((lh-12)/step)),r=(n-1)%rows,c=Math.floor((n-1)/rows),off=(r%2?1:-1)*Math.ceil(r/2)*step;i._y=top+k*lh+lh/2+off;i._x=X(i.year)-c*step});
  const lit=new Set();if(sel){lit.add(sel);let fr=[sel];for(let d=0;d<depth;d++){const nx=[];fr.forEach(id=>(adj[id]||[]).forEach(l=>{const o=l.from===id?l.to:l.from;if(!lit.has(o)){lit.add(o);nx.push(o)}}));fr=nx}}
@@ -200,7 +200,7 @@ svg.addEventListener('click',e=>{const c=e.target.closest('circle.n');if(c)show(
 svg.addEventListener('keydown',e=>{const c=e.target.closest('circle.n');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(c.dataset.id)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){show(b.dataset.go);document.querySelector('.fig').scrollIntoView({block:'center'})}});
 document.getElementById('parties').addEventListener('change',e=>{const p=e.target.dataset.p;if(p){showP[p]=e.target.checked;draw()}});
-let focus=null;const ROWN={president:'Presidents',executive:'Officials',congress:'Congress',legislature:'State legislatures',state:'States and cities',police:'Police',prisons:'Prisons and jails',business:'Business',files:'Conspiracy files',promises:'Broken promises',courts:'Courts'};
+let focus=null;const ROWN={president:'Presidents',executive:'Officials',congress:'Congress',legislature:'State legislatures',state:'States and cities',police:'Police',prisons:'Prisons and jails',justice:'Judges and prosecutors',business:'Business',files:'Conspiracy files',promises:'Broken promises',courts:'Courts'};
 document.getElementById('rowsC').insertAdjacentHTML('beforeend',[['','All']].concat(Object.entries(ROWN)).map(([k,v])=>`<button data-row="${k}" aria-pressed="${k===''}">${v}</button>`).join(''));
 document.getElementById('rowsC').addEventListener('click',e=>{const b=e.target.closest('[data-row]');if(!b)return;focus=b.dataset.row||null;document.querySelectorAll('[data-row]').forEach(x=>x.setAttribute('aria-pressed',x===b));tally();draw()});
 let depth=1;document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{depth=+b.dataset.d;document.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
