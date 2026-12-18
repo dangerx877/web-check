@@ -65,3 +65,6 @@ Never tag or include theories that no official record confirmed. If a claim is p
 
 ## File sections (added 2026-12-16)
 Optional item field "collection": one of jfk, watergate, agencies, sept11, epstein, moon, ufo, area51. The main map's Files menu filters on it.
+
+## Broken promises (added 2026-12-18)
+Grade "bp" = Broken promise (documented). Use with "collection":"promises". An item needs (1) the promise itself, quoted or closely paraphrased, with the date and a source that records it, and (2) a record showing it was not kept (official action, data, a vote, or a fact-checker's "Promise Broken" rating). In the response field give the official's stated reason or defence. Distinguish a promise broken by the official's own choice from one blocked by Congress, courts or events: if blocked, say so in the finding. Apply the same standard to every party. A broken promise is not a crime; never imply one.

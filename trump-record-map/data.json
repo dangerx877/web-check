@@ -12,7 +12,8 @@
   "nf": "No charge or finding",
   "im": "Impeachment",
   "ac": "Documented accomplishment or reform",
-  "lw": "Law, constitutional rule or court precedent"
+  "lw": "Law, constitutional rule or court precedent",
+  "bp": "Broken promise (documented)"
  },
  "areas": {
   "courts": "Courts and crimes",
