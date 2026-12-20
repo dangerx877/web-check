@@ -109,7 +109,7 @@ def parse_whois(text: str) -> dict:
 
 
 def whois_referral(text: str) -> str | None:
-    m = re.search(r"^\s*(?:refer|whois|registrar whois server|whois server)\s*:\s*([A-Za-z0-9.-]{3,253})\s*$",
+    m = re.search(r"^[ \t]*(?:refer|whois|registrar whois server|whois server)[ \t]*:[ \t]*([A-Za-z0-9.-]{3,253})[ \t\r]*$",
                   text[:WHOIS_MAX], re.I | re.M)
     return m.group(1).lower() if m else None
 
@@ -203,6 +203,10 @@ class WhoisRdap(BaseModule):
             nxt = whois_referral(resp)
             if not nxt or nxt in seen:
                 break
+            try:   # the referral comes from a WHOIS response: never follow it into private address space
+                self.ctx.check_scope(f"whois://{nxt}/")
+            except Exception:  # noqa: BLE001 - BlockedRequest
+                break
             server = nxt
         if not best.strip():
             raise RuntimeError("empty WHOIS response")
@@ -211,10 +215,13 @@ class WhoisRdap(BaseModule):
 
 def whois_query(server: str, query: str, timeout: float = WHOIS_TIMEOUT) -> str:
     buf = bytearray()
+    deadline = time.monotonic() + max(timeout * 3, 15)   # total budget: defeats slow-trickle servers
     with socket.create_connection((server, 43), timeout=timeout) as s:
         s.settimeout(timeout)
         s.sendall((query + "\r\n").encode("idna"))
         while len(buf) < WHOIS_MAX:
+            if time.monotonic() > deadline:
+                break
             chunk = s.recv(8192)
             if not chunk:
                 break

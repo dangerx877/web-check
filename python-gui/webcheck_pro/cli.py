@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import sys
 import threading
 from typing import Any, Sequence, TextIO
@@ -23,6 +24,27 @@ EXIT_OK, EXIT_ERROR, EXIT_FINDINGS, EXIT_CANCELLED = 0, 1, 2, 130
 _ANSI = {"INFO": "90", "LOW": "34", "MEDIUM": "33", "HIGH": "38;5;208", "CRITICAL": "1;31",
          "ok": "32", "err": "31", "skip": "90", "bold": "1", "warn": "33",
          "A": "1;32", "B": "32", "C": "33", "D": "38;5;208", "E": "31", "F": "1;31"}
+
+
+# Target-derived strings (titles, errors, URLs, log lines) are hostile: a page title or server error
+# could carry ANSI/OSC escape sequences (clear screen, fake output, OSC 8 links, OSC 52 clipboard writes)
+# or bidi overrides. Strip C0/C1 controls, DEL and bidi/zero-width formatting chars before printing.
+_UNSAFE_CHARS = re.compile("[\x00-\x1f\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+_JSON_UNSAFE = re.compile("[\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+
+
+def safe_text(value: Any, limit: int = 2000) -> str:
+    """Single-line, terminal-safe rendering of an untrusted value."""
+    s = str(value)
+    if len(s) > limit:
+        s = s[:limit] + "…"
+    return _UNSAFE_CHARS.sub("\uFFFD", s.replace("\r\n", " ").replace("\n", " ").replace("\t", " "))
+
+
+def safe_json(text: str) -> str:
+    """json.dumps(ensure_ascii=False) escapes C0 controls but not DEL/C1/bidi; escape those too.
+    They can only occur inside JSON strings, so \\uXXXX escapes keep the document valid."""
+    return _JSON_UNSAFE.sub(lambda m: f"\\u{ord(m.group()):04x}", text)
 
 
 class _Out:
@@ -94,9 +116,9 @@ def list_modules(out: _Out) -> None:
 
 def _progress_line(out: _Out, r: ModuleResult) -> str:
     if r.error:
-        status, style, extra = "ERR ", "err", r.error
+        status, style, extra = "ERR ", "err", safe_text(r.error, 500)
     elif r.skipped:
-        status, style, extra = "SKIP", "skip", r.skipped
+        status, style, extra = "SKIP", "skip", safe_text(r.skipped, 500)
     else:
         status, style = "OK  ", "ok"
         if r.findings:
@@ -106,7 +128,7 @@ def _progress_line(out: _Out, r: ModuleResult) -> str:
         else:
             extra = "no findings"
         extra += f"  [{r.duration:.1f}s]"
-    return f"  {out.c(status, style)} {r.module:<24} {extra}"
+    return f"  {out.c(status, style)} {safe_text(r.module, 100):<24} {extra}"
 
 
 def print_summary(out: _Out, report: ScanReport, top: int = 10) -> None:
@@ -117,8 +139,8 @@ def print_summary(out: _Out, report: ScanReport, top: int = 10) -> None:
     n_skip = sum(1 for r in report.results if r.skipped)
     out.print()
     out.print(out.c("=" * 64, "bold"))
-    out.print(f" Target : {report.target}")
-    out.print(f" Profile: {report.profile}    Modules: {n_ok} ok, {n_err} errored, {n_skip} skipped")
+    out.print(f" Target : {safe_text(report.target, 500)}")
+    out.print(f" Profile: {safe_text(report.profile, 50)}    Modules: {n_ok} ok, {n_err} errored, {n_skip} skipped")
     out.print(f" Grade  : {out.c(grade, grade)}    Score: {report.score()}/100")
     sev_line = "   ".join(out.c(f"{s.label}: {counts[s.name]}", s.name) for s in sorted(Severity, reverse=True))
     out.print(f" {sev_line}")
@@ -127,7 +149,8 @@ def print_summary(out: _Out, report: ScanReport, top: int = 10) -> None:
         out.print(out.c("-" * 64, "bold"))
         out.print(" Top findings:")
         for f in findings[:top]:
-            out.print(f"  {out.c(f'{f.severity.label:<8}', f.severity.name)} {f.module:<20} {f.title}")
+            out.print(f"  {out.c(f'{f.severity.label:<8}', f.severity.name)} {safe_text(f.module, 100):<20} "
+                      f"{safe_text(f.title, 300)}")
         if len(findings) > top:
             out.print(f"  … and {len(findings) - top} more")
     out.print(out.c("=" * 64, "bold"))
@@ -163,7 +186,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         target = Target.parse(args.target)
     except ValueError as e:
-        err.print(f"error: invalid target: {e}")
+        err.print(f"error: invalid target: {safe_text(e)}")
         return EXIT_ERROR
 
     registry = load_all()
@@ -200,7 +223,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     def on_log(msg: str) -> None:
         if not args.quiet and not msg.startswith("["):
-            err.print(err.c(msg, "skip"))
+            err.print(err.c(safe_text(msg), "skip"))
 
     try:
         scanner = Scanner(target, config, modules=modules, on_log=on_log, on_result=on_result)
@@ -234,7 +257,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             return EXIT_CANCELLED
 
     if "error" in result or "report" not in result:
-        err.print(f"error: scan failed: {result.get('error')!r}")
+        err.print(f"error: scan failed: {safe_text(repr(result.get('error')))}")
         return EXIT_ERROR
     report: ScanReport = result["report"]
 
@@ -249,7 +272,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             err.print(f"Report written to {args.output} ({fmt})")
 
     if args.json:
-        out.print(reports.to_json(report))
+        out.print(safe_json(reports.to_json(report)))
 
     if not args.quiet:
         print_summary(err if args.json else out, report)

@@ -88,8 +88,8 @@ def render_markdown(report: Any) -> str:
             out.append(f"### {md_escape(r.get('label') or r.get('module', ''), 100)}\n")
             try:
                 dumped = json.dumps(r["data"], indent=2, ensure_ascii=False, default=str)
-            except (TypeError, ValueError):
-                dumped = str(r["data"])
+            except (TypeError, ValueError, RecursionError):   # hostile / hand-edited report data
+                dumped = "(data not serialisable)"
             out.append(md_code_block(dumped, 20000) + "\n")
 
     out.append("---\n")

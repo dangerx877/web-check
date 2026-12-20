@@ -175,8 +175,11 @@ class ResultsView(QWidget):
                     top.setExpanded(True)
         try:
             self.raw.setPlainText(json.dumps(r.data, indent=2, ensure_ascii=False, default=str))
-        except (TypeError, ValueError):
-            self.raw.setPlainText(repr(r.data)[:1_000_000])
+        except (TypeError, ValueError, RecursionError):   # hostile / hand-edited report data
+            try:
+                self.raw.setPlainText(repr(r.data)[:1_000_000])
+            except RecursionError:
+                self.raw.setPlainText("(data too deeply nested to display)")
 
     def _toggle_raw(self, on: bool) -> None:
         self.stack.setCurrentIndex(1 if on else 0)

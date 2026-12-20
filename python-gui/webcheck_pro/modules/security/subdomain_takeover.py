@@ -103,7 +103,8 @@ class SubdomainTakeover(BaseModule):
             subs, source = [], f"subdomain enumeration failed: {type(e).__name__}"
         for s in subs:
             s = str(s).lower().strip().rstrip(".")
-            if s and s not in hosts and not s.startswith("*"):
+            # CT / passive-DNS data is third-party controlled: only hosts inside the target's domain
+            if s and s not in hosts and not s.startswith("*") and (s == t.apex or s.endswith("." + t.apex)):
                 hosts.append(s)
         truncated = len(hosts) > MAX_HOSTS
         hosts = hosts[:MAX_HOSTS]
@@ -165,7 +166,9 @@ class SubdomainTakeover(BaseModule):
         nx = self._nxdomain(chain[-1])
         row["target_nxdomain"] = nx
         body = None
-        if fp and fp["body"] and not nx:
+        # HTTP fingerprinting sends requests to the subdomains: only when SAFE probes are allowed
+        # (this module is PASSIVE: DNS + third-party data only under the passive profile).
+        if fp and fp["body"] and not nx and self.ctx.config.max_level >= Intrusiveness.SAFE:
             for scheme in ("https", "http"):
                 r = safe_request(self.ctx, "GET", f"{scheme}://{host}/", max_body=65536, follow_redirects=False,
                                  verify=False)

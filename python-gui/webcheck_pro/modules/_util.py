@@ -276,14 +276,15 @@ def fetch_json(ctx, url: str, *, tries: int = 1, backoff: float = 2.0, headers: 
         if attempt:
             _sleep(ctx, backoff * attempt)
         try:
-            r = ctx.get(url, headers=hdrs, max_body=max_body)
+            # third-party APIs: always verify TLS, even when the user disabled verification for the target
+            r = ctx.get(url, headers=hdrs, max_body=max_body, verify=True)
         except Exception as e:  # noqa: BLE001
             last = f"{type(e).__name__}: {e}"[:200]
             continue
         if r.status in ok_statuses:
             try:
                 return json.loads(r.text) if r.text.strip() else None
-            except ValueError:
+            except (ValueError, RecursionError):   # RecursionError: hostile deeply-nested JSON
                 raise RuntimeError(f"{host_of(url)} returned invalid JSON") from None
         last = f"HTTP {r.status}"
         if r.status not in (429, 500, 502, 503, 504):

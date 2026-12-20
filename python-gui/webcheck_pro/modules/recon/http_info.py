@@ -28,5 +28,27 @@ class HttpInfo(BaseModule):
             "redirect_chain": r.history,
             "content_type": r.headers.get("content-type"),
             "body_bytes": len(r.content),
-            "headers": dict(r.headers.multi_items()),
+            "headers": _masked_headers(r.headers),
         }
+
+
+_SENSITIVE_HEADERS = ("set-cookie", "authorization", "proxy-authorization", "cookie")
+
+
+def _mask_cookie(raw: str) -> str:
+    name, sep, rest = raw.partition("=")
+    value, semi, attrs = rest.partition(";")
+    v = value.strip()
+    return f"{name}{sep}{v[:4]}{'…' if len(v) > 4 else ''}{semi}{attrs}" if sep else raw[:4] + "…"
+
+
+def _masked_headers(headers) -> dict[str, str]:
+    """Raw response headers for display/storage with secret values (session cookies) masked.
+    Repeated headers (e.g. several Set-Cookie) are joined instead of silently keeping only the last."""
+    out: dict[str, str] = {}
+    for k, v in headers.multi_items():
+        k = k.lower()
+        if k in _SENSITIVE_HEADERS:
+            v = _mask_cookie(v)
+        out[k] = f"{out[k]}\n{v}" if k in out else v
+    return out

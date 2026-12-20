@@ -7,7 +7,7 @@ import re
 
 from webcheck_pro.core.models import Category, Intrusiveness, Severity
 from webcheck_pro.core.module import BaseModule, register
-from webcheck_pro.modules._util import host_of, is_soft404_text, parse_iso_date, resolve_url
+from webcheck_pro.modules._util import host_of, is_same_site, is_soft404_text, parse_iso_date, resolve_url
 
 MAX_TXT = 512_000
 INTERESTING = re.compile(r"admin|backup|bak|private|secret|config|internal|staging|dev\b|test|debug|"
@@ -127,7 +127,11 @@ class CrawlFiles(BaseModule):
 
         # sitemap
         candidates = [resolve_url(self.ctx.target.origin + "/", s) for s in (robots or {}).get("sitemaps", [])][:2]
-        candidates = [c for c in candidates if c] or ["/sitemap.xml"]
+        # robots.txt is attacker-controlled: never let its Sitemap: lines steer us to other sites
+        # (e.g. http://169.254.169.254/); only same-site http(s) sitemaps are fetched.
+        candidates = [c for c in candidates if c and c.lower().startswith(("http://", "https://"))
+                      and (host_of(c) == self.ctx.target.host or is_same_site(host_of(c), self.ctx.target.apex))]
+        candidates = candidates or ["/sitemap.xml"]
         sm = None
         for c in candidates:
             try:
@@ -147,7 +151,7 @@ class CrawlFiles(BaseModule):
         sec = None
         for path in ("/.well-known/security.txt", "/security.txt"):
             r, url = self._fetch_text(path)
-            if r is not None and re.search(r"^\s*contact\s*:", r.text[:MAX_TXT], re.I | re.M):
+            if r is not None and re.search(r"^[ \t]*contact[ \t]*:", r.text[:MAX_TXT], re.I | re.M):
                 sec = {"url": url, **parse_security_txt(r.text)}
                 break
         out["security_txt"] = sec or {"found": False}

@@ -10,16 +10,16 @@ from webcheck_pro.core.module import BaseModule, register
 
 from ._common import fetch_script, main_page_parsed, mask_secret, rand_token, safe_request, same_origin_scripts
 
-VERSION_RE = re.compile(r"\d+\.\d+")
+VERSION_RE = re.compile(r"\d{1,12}\.\d")   # bounded: \d+\.\d+ is quadratic on long digit runs
 BANNER_HEADERS = ("server", "x-powered-by", "x-aspnet-version", "x-aspnetmvc-version", "x-generator",
                   "x-drupal-cache", "x-runtime", "x-version", "x-owa-version", "liferay-portal")
 
 ERROR_PATTERNS = [
     ("Python traceback", re.compile(r"Traceback \(most recent call last\)")),
-    ("Java stack trace", re.compile(r"Exception in thread \"|\n\s*at (java|javax|org\.springframework|"
+    ("Java stack trace", re.compile(r"Exception in thread \"|\n[ \t]*at (java|javax|org\.springframework|"
                                     r"org\.apache|com\.sun)\.[\w$.]+\(")),
-    (".NET stack trace", re.compile(r"(Server Error in '/' Application|System\.[A-Za-z.]+Exception:|"
-                                    r"\[[A-Za-z.]+Exception\]:|Stack Trace:\s*</b>)")),
+    (".NET stack trace", re.compile(r"(Server Error in '/' Application|System\.[A-Za-z.]{1,200}Exception:|"
+                                    r"\[[A-Za-z.]{1,200}Exception\]:|Stack Trace:\s*</b>)")),
     ("PHP error", re.compile(r"(<b>(Warning|Fatal error|Parse error|Notice)</b>:.{0,300} on line <b>\d+</b>|"
                              r"(Warning|Fatal error|Parse error): .{0,300} in /[\w/.-]+\.php on line \d+)")),
     ("Oracle DB error", re.compile(r"\bORA-\d{5}\b")),
@@ -27,10 +27,10 @@ ERROR_PATTERNS = [
                              r"Unclosed quotation mark after the character string|PG::SyntaxError|"
                              r"SQLite3::|psycopg2\.errors\.)")),
     ("Generic stack trace", re.compile(r"(?i)<h\d>\s*stack trace\s*</h\d>|\bstack trace:\s*\n")),
-    ("Ruby/Rails error", re.compile(r"(ActionController::RoutingError|ActiveRecord::\w+Error|\.rb:\d+:in `)")),
-    ("Node.js stack trace", re.compile(r"\n\s*at [\w.<>]+ \((/[\w./-]+|node:internal/[\w/]+)\.js:\d+:\d+\)")),
+    ("Ruby/Rails error", re.compile(r"(ActionController::RoutingError|ActiveRecord::\w{1,100}Error|\.rb:\d+:in `)")),
+    ("Node.js stack trace", re.compile(r"\n[ \t]*at [\w.<>]{1,300} \((/[\w./-]+|node:internal/[\w/]+)\.js:\d+:\d+\)")),
     ("Django debug page", re.compile(r"You're seeing this error because you have <code>DEBUG = True</code>")),
-    ("Laravel/Symfony debug", re.compile(r"(Whoops! There was an error|Symfony\\Component\\[\w\\]+Exception)")),
+    ("Laravel/Symfony debug", re.compile(r"(Whoops! There was an error|Symfony\\Component\\[\w\\]{1,200}Exception)")),
 ]
 
 COMMENT_RE = re.compile(r"\b(password|passwd|pwd|secret|api[_-]?key|token|todo|fixme|debug|hack|credentials?)\b",
@@ -62,6 +62,8 @@ def find_secrets(text: str, limit: int = 20) -> list[dict]:
             masked = val if name == "Private key block" else mask_secret(val, 6 if name != "JSON Web Token" else 10)
             start = max(0, m.start() - 40)
             ctx_snip = text[start:m.start()].replace("\n", " ")[-40:]
+            for _n, rx2, _s in SECRET_PATTERNS:   # never leak a neighbouring secret through the context
+                ctx_snip = rx2.sub(lambda mm: mask_secret(mm.group(1), 6), ctx_snip)
             out.append({"type": name, "masked": masked, "severity": sev, "context": ctx_snip + masked})
             if len(out) >= limit:
                 return out

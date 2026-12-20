@@ -15,6 +15,12 @@ Dependencies (already installed): PySide6, httpx, dnspython, cryptography, pytes
     ctx.dns(name, rtype) -> list[str] (cached; [] on NXDOMAIN/NoAnswer),
     ctx.memo(key, factory) (per-scan thread-safe cache), ctx.resolver (dnspython Resolver).
   Response: .url .status .headers(httpx.Headers) .text .content .elapsed_ms .history .cookies_raw .http_version
+  Hardening built into ctx.request (do not bypass): body cap on DECODED bytes (own bounded gzip/deflate
+  decoder; only `gzip, deflate` advertised), total wall-clock deadline per request incl. redirects
+  (`ScanConfig.request_deadline`, default max(30, 3*timeout)), non-http(s) redirects refused, and a scope
+  guard: hosts other than the target that resolve to private/loopback/link-local/reserved IPs are refused
+  (`BlockedRequest`) unless `ScanConfig.allow_private_redirects` is True (default None = only when the target
+  itself is private). Third-party API calls pass `verify=True` so `--insecure` never applies to them.
 - `core/module.py`  BaseModule (name, label, category, level, description, third_party, order;
   run() -> dict; self.add(title, severity, description, evidence, recommendation, references); self.log()),
   `Skip` exception, `@register`, `load_all()`.

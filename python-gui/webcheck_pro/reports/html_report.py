@@ -8,15 +8,15 @@ import urllib.parse
 from typing import Any
 
 from .. import __version__
-from ._common import (GRADE_COLORS, MAX_DEPTH, MAX_ITEMS, SEV_COLORS, SEVERITIES, norm_sev, to_report_dict,
-                      truncate)
+from ._common import (GRADE_COLORS, MAX_DEPTH, MAX_ITEMS, SEV_COLORS, SEVERITIES, norm_sev, strip_controls,
+                      to_report_dict, truncate)
 
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:"
 _URL_RE = re.compile(r"^https?://[^\s<>\"'`\x00-\x1f\x7f]{1,2048}$", re.I)
 
 
 def esc(v: Any) -> str:
-    return html.escape(str(v), quote=True)
+    return html.escape(strip_controls(str(v)), quote=True)
 
 
 def safe_link(url: Any, text: Any = None) -> str:

@@ -1,38 +1,92 @@
-# PyWebCheck – GUI Website OSINT Tool (Python)
+# WebCheck Pro – Website OSINT & Security Testing Suite (Python)
 
-A desktop GUI (tkinter) for gathering open-source intelligence about a website or domain.
-It uses **only the Python standard library**, with nothing to `pip install`.
+A desktop app (PySide6/Qt) and CLI that gathers open-source intelligence about a website and runs
+**non-destructive** security checks, then grades the target and exports professional reports.
 
-## Run
+> The original single-file tkinter version is still here as `web_check_gui.py` / `osint_checks.py`
+> (standard library only).
+
+![Dashboard](docs/screenshots/gui_dashboard.png)
+
+## Install & run
 
 ```bash
-python web_check_gui.py
+cd python-gui
+pip install -r requirements.txt        # PySide6-Essentials, httpx, dnspython, cryptography
+python run_gui.py                      # GUI
+python webcheck_cli.py example.com     # CLI
+python -m webcheck_pro --cli --list-modules
 ```
 
-Requires Python 3.9+ with tkinter. tkinter ships with the python.org installers for Windows and macOS.
-On Debian/Ubuntu: `sudo apt install python3-tk`.
+## Scan profiles
 
-## Checks
+| Profile | What touches the target | Use |
+|---|---|---|
+| **Passive** | One normal page load + DNS + third-party sources (CT logs, RDAP, ip-api, Wayback, Shodan InternetDB) | Any site |
+| **Standard** | + a few dozen benign GET/OPTIONS/TRACE probes (sensitive files, CORS, methods, redirects, TLS handshakes) | Sites you're responsible for |
+| **Active** | + TCP port scan with banner grabbing | **Only with written permission.** Requires the "I own / have permission" checkbox (GUI) or `--authorized` (CLI) |
 
-| Check | What it does |
-|---|---|
-| HTTP / Headers | Status, response time, redirect chain, all response headers |
-| DNS Records | A, AAAA, CNAME, MX, NS, TXT, SOA, CAA (built-in UDP DNS client) |
-| SSL Certificate | Issuer, subject, SANs, validity, days remaining, TLS version, cipher |
-| WHOIS | Registrar, dates, name servers, status (via IANA referral, port 43) |
-| IP / Geolocation | IP, reverse DNS, ISP/ASN/location (ip-api.com) |
-| Security Headers | Scores HSTS, CSP, X-Frame-Options, etc.; flags info-leaking headers |
-| HSTS | HSTS policy and preload readiness |
-| Email Security | SPF, DMARC, BIMI, MTA-STS, site-verification TXT records |
-| Cookies | Secure / HttpOnly / SameSite flags |
-| Tech Stack | Heuristic fingerprinting of CMS, frameworks, CDNs, servers, analytics |
-| Page Info | Title, meta/OpenGraph tags, link counts, social links, emails on page |
-| robots / sitemap | robots.txt (disallowed paths), sitemap.xml, security.txt, humans.txt, ads.txt |
-| Wayback Machine | Latest and first archive.org snapshot |
-| Open Ports | TCP connect test of ~23 common ports (**off by default; asks for confirmation**) |
+## Modules (29)
 
-Checks run in parallel. Results appear in tabs as they finish and can be exported to JSON or TXT.
+**Recon:** HTTP overview · DNS records · DNSSEC & zone-transfer (AXFR) test · WHOIS/RDAP · IP, ASN,
+geolocation & Shodan InternetDB · TLS certificate (chain, key, SANs, expiry) · HTTP→HTTPS redirects ·
+HSTS preload · technology stack (~96 signatures with versions) · CDN/WAF detection · page content
+(meta, OpenGraph, links, social profiles, emails, forms) · robots.txt / sitemap / security.txt ·
+subdomains (crt.sh, Certspotter, HackerTarget) · Wayback Machine history.
+
+**Security:** Mozilla-Observatory-style header grading (A+…F) · TLS protocol/cipher/forward-secrecy
+probes · CORS misconfiguration · cookie flags · HTTP methods / TRACE · exposed sensitive files
+(.git, .env, backups, SQL dumps, keys, phpinfo, actuator…) with soft-404 false-positive filtering ·
+directory listing · information disclosure (stack traces, banners, comments, hard-coded secrets) ·
+vulnerable JavaScript libraries (CVE database) · mixed content & missing SRI · email spoofing
+(SPF/DMARC/DKIM/MTA-STS/BIMI) · subdomain takeover fingerprints · open redirects · WAF probe ·
+port scan (active only).
+
+Every finding has a severity, evidence (discovered secrets are masked), a recommendation and
+references. The overall score and grade are calculated from the findings.
+
+## GUI
+
+Dashboard (grade, severity cards, live module status, top findings) · filterable/sortable findings
+table with a detail pane · per-module results tree and raw JSON · live log · scan history ·
+settings (timeouts, workers, request delay, TLS verification, third-party toggle, user agent) ·
+dark/light theme · export to HTML / Markdown / JSON.
+
+## CLI
+
+```bash
+python webcheck_cli.py example.com -p standard -o report.html
+python webcheck_cli.py example.com -p active --authorized --delay 0.2 --fail-on high   # CI gate
+python webcheck_cli.py example.com -m security_headers,cookies,cors --json
+```
+Exit codes: 0 ok · 1 error · 2 `--fail-on` threshold hit · 130 cancelled.
+
+## Architecture
+
+```
+webcheck_pro/
+  core/       models, target parsing, ScanContext (shared HTTP/DNS, caching, politeness), engine
+  modules/    recon/*.py, security/*.py  – one plugin per file (@register)
+  reports/    HTML (self-contained, CSP, no JS), Markdown, JSON
+  gui/        PySide6 app (QThread worker, models/views, theme)
+  cli.py
+tests/        pytest suite + deliberately vulnerable / hardened / soft-404 local servers
+docs/         ARCHITECTURE.md (plugin contract), RESEARCH.md (feature & fingerprint research)
+```
+Adding a check: drop a file in `modules/security/`, subclass `BaseModule`, decorate with `@register`.
+
+## Tests
+
+```bash
+QT_QPA_PLATFORM=offscreen python -m pytest tests -q
+```
+Security modules are tested against local servers (`tests/vulnerable_server.py`): a vulnerable server
+(every check must fire), a hardened server (no medium+ findings) and a server that returns 200 for
+every path (false-positive trap). The GUI is tested headless.
 
 ## Responsible use
-Only actively probe (port scan) systems you own or are authorised to test. The other checks only
-read publicly available information.
+
+Only scan systems you own or have explicit permission to test. Passive checks read public
+information; Standard and Active profiles send probes that may show up in the target's logs or IDS.
+Third-party services (crt.sh, ip-api.com, archive.org, Shodan InternetDB, HackerTarget, rdap.org) get
+the target's domain/IP. You can turn them off in Settings or with `--no-third-party`.

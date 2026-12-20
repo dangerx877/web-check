@@ -26,8 +26,10 @@ CWE_538 = "https://cwe.mitre.org/data/definitions/538.html"
 CWE_527 = "https://cwe.mitre.org/data/definitions/527.html"
 CWE_200 = "https://cwe.mitre.org/data/definitions/200.html"
 
-SECRET_KEY_RE = re.compile(r"^\s*(?:export\s+)?[A-Z0-9_]*(PASSWORD|PASSWD|SECRET|KEY|TOKEN|CREDENTIAL)[A-Z0-9_]*"
-                           r"\s*=\s*\S+", re.M)
+# Linear-time: horizontal whitespace only (\s would span lines -> catastrophic backtracking on hostile
+# bodies) and a bounded variable name; the secret keyword is checked on the captured name.
+SECRET_KEY_RE = re.compile(r"^[ \t]*(?:export[ \t]+)?([A-Z0-9_]{1,128})[ \t]*=[ \t]*\S", re.M)
+_SECRET_WORD_RE = re.compile(r"PASSWORD|PASSWD|SECRET|KEY|TOKEN|CREDENTIAL")
 ENV_LINE_RE = re.compile(r"^(?:export\s+)?[A-Z_][A-Z0-9_]*=", re.M)
 
 
@@ -35,7 +37,11 @@ ENV_LINE_RE = re.compile(r"^(?:export\s+)?[A-Z_][A-Z0-9_]*=", re.M)
 def sig_env(b: bytes, t: str):
     if len(ENV_LINE_RE.findall(t)) < 2 or "<html" in t[:500].lower():
         return None
-    return C if SECRET_KEY_RE.search(t) else H
+    return C if has_secret_assignment(t) else H
+
+
+def has_secret_assignment(t: str) -> bool:
+    return any(_SECRET_WORD_RE.search(m.group(1)) for m in SECRET_KEY_RE.finditer(t[:MAX_BODY]))
 
 
 def sig_regex(rx: str, flags=re.M, sev: Severity | None = None) -> Callable[[bytes, str], Severity | bool | None]:
@@ -169,7 +175,7 @@ def build_probes(host: str) -> list[Probe]:
         P("/.npmrc", "npm credentials file exposed", H, sig_regex(r"_(authToken|auth|password)\s*=")),
         P("/.pypirc", "PyPI credentials file exposed", H, sig_all(r"^\[(distutils|pypi)\]", r"password\s*[=:]")),
         P("/docker-compose.yml", "docker-compose file exposed", L,
-          lambda b, t: (M if re.search(r"(PASSWORD|SECRET)\w*\s*[:=]\s*\S", t) else L)
+          lambda b, t: (M if re.search(r"(PASSWORD|SECRET)\w{0,64}[ \t]*[:=][ \t]*\S", t) else L)
           if re.search(r"^services:\s*$", t, re.M) else None),
         P("/Dockerfile", "Dockerfile exposed", L, sig_regex(r"\A(?:#.*\n|\s*\n)*FROM\s+\S+", re.M)),
         P("/.idea/workspace.xml", "JetBrains project files exposed", L, sig_all(r"<project version=", r"<component")),

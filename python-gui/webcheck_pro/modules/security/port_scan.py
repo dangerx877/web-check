@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Any
 
 from webcheck_pro.core.models import Category, Intrusiveness, Severity
-from webcheck_pro.core.module import BaseModule, register
+from webcheck_pro.core.module import BaseModule, Skip, register
 
 SERVICES: dict[int, str] = {
     21: "FTP", 22: "SSH", 23: "Telnet", 25: "SMTP", 53: "DNS", 80: "HTTP", 81: "HTTP-alt", 110: "POP3",
@@ -80,6 +80,11 @@ class PortScan(BaseModule):
 
     def run(self):
         t = self.ctx.target
+        cfg = self.ctx.config
+        # defence in depth: the engine already refuses ACTIVE modules without authorisation, but the
+        # module must not run if instantiated directly with an unauthorised / lower-level config.
+        if not cfg.authorized or cfg.max_level < Intrusiveness.ACTIVE:
+            raise Skip("active module: authorisation not confirmed")
         try:
             infos = socket.getaddrinfo(t.host, None, socket.AF_INET, socket.SOCK_STREAM)
         except socket.gaierror as e:

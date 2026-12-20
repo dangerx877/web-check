@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 SEVERITIES = ["CRITICAL", "HIGH", "MEDIUM", "LOW", "INFO"]
@@ -43,6 +44,16 @@ def to_report_dict(report: Any) -> dict[str, Any]:
     return d
 
 
+# C0 controls (except tab/newline), DEL, C1 controls (incl. 8-bit CSI \x9b) and bidi/zero-width format
+# characters: target-derived text must not carry terminal escape sequences or trojan-source style
+# reordering into report files (people `cat` Markdown/HTML reports).
+_CTRL_RE = re.compile("[\x00-\x08\x0b-\x1f\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+
+
+def strip_controls(s: str) -> str:
+    return _CTRL_RE.sub("\ufffd", s)
+
+
 def norm_sev(s: Any) -> str:
     s = str(s or "INFO").upper()
     return s if s in SEV_RANK else "INFO"
@@ -53,7 +64,7 @@ def sev_rank(s: Any) -> int:
 
 
 def truncate(s: Any, limit: int = MAX_STR) -> str:
-    s = str(s)
+    s = strip_controls(str(s))
     if len(s) > limit:
         return s[:limit] + f"… [truncated, {len(s) - limit} more chars]"
     return s

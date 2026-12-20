@@ -82,7 +82,7 @@ def _collect(ctx) -> dict:
             tries=1), apex)
 
     def hackertarget():
-        r = ctx.get(f"https://api.hackertarget.com/hostsearch/?q={apex}", max_body=2_000_000)
+        r = ctx.get(f"https://api.hackertarget.com/hostsearch/?q={apex}", max_body=2_000_000, verify=True)
         if r.status != 200:
             raise RuntimeError(f"hackertarget: HTTP {r.status}")
         return parse_hackertarget(r.text, apex)

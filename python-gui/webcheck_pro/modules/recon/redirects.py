@@ -40,7 +40,7 @@ class Redirects(BaseModule):
     name = "redirects"
     label = "Redirects & Canonical Host"
     category = Category.RECON
-    level = Intrusiveness.PASSIVE
+    level = Intrusiveness.SAFE   # sends extra GETs (plain-HTTP and www/non-www variants)
     description = "Checks HTTP to HTTPS redirection, the redirect chain and www / non-www canonicalisation."
     order = 45
 

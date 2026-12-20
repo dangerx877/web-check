@@ -246,7 +246,9 @@ class EmailSecurity(BaseModule):
                              if not dkim else None)
         sts = get_txt(dns, f"_mta-sts.{domain}", "v=stsv1")
         data["mta_sts"] = {"txt": sts, "policy": None}
-        if sts:
+        if sts and self.ctx.config.max_level < Intrusiveness.SAFE:
+            data["mta_sts"]["note"] = "Policy file not fetched (needs the 'standard' profile)."
+        elif sts:
             r = safe_request(self.ctx, "GET", f"https://mta-sts.{domain}/.well-known/mta-sts.txt", max_body=8192,
                              follow_redirects=False)
             if r is not None and r.status == 200 and "version" in r.text.lower():
