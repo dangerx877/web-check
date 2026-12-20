@@ -58,3 +58,7 @@ Dependencies (already installed): PySide6, httpx, dnspython, cryptography, pytes
   Functions accept a ScanReport or the dict from ScanReport.to_dict() (history reload uses dicts).
 
 Research notes: see docs/RESEARCH.md.
+
+## Platform foundation (WebCheck Pro 3)
+Shared services (database, migrations, search, jobs, security, HTTP, connectors, privacy, ...) live in
+`webcheck_pro/platform/`; see `docs/PLATFORM.md` for the API and `docs/PLATFORM_PLAN.md` for the rules.
