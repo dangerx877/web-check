@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webcheck-pro"
+version = "2.0.0"
+description = "Website OSINT and security testing tool (PySide6 GUI + CLI)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6-Essentials>=6.6",
+    "httpx>=0.27",
+    "dnspython>=2.6",
+    "cryptography>=42",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+webcheck-pro = "webcheck_pro.cli:main"
+
+[project.gui-scripts]
+webcheck-pro-gui = "webcheck_pro.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["webcheck_pro*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
