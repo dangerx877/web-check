@@ -1,0 +1,17 @@
+{
+ "0": {
+  "cik_str": 320193,
+  "ticker": "AAPL",
+  "title": "Apple Inc."
+ },
+ "1": {
+  "cik_str": 789019,
+  "ticker": "MSFT",
+  "title": "MICROSOFT CORP"
+ },
+ "2": {
+  "cik_str": 1418091,
+  "ticker": "APLE",
+  "title": "Apple Hospitality REIT, Inc."
+ }
+}

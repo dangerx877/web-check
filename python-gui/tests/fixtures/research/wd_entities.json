@@ -1,0 +1,29 @@
+{
+ "entities": {
+  "Q487494": {
+   "type": "item",
+   "id": "Q487494",
+   "labels": {
+    "en": {
+     "language": "en",
+     "value": "Tesco"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "British multinational retailer"
+    }
+   },
+   "aliases": {
+    "en": [
+     {
+      "language": "en",
+      "value": "Tesco plc"
+     }
+    ]
+   }
+  }
+ },
+ "success": 1
+}

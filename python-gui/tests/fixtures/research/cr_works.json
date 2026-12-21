@@ -1,0 +1,55 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "total-results": 1,
+  "items-per-page": 20,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  },
+  "items": [
+   {
+    "DOI": "10.1037/0003-066X.59.1.29",
+    "title": [
+     "How the Mind Hurts and Heals the Body."
+    ],
+    "container-title": [
+     "American Psychologist"
+    ],
+    "publisher": "American Psychological Association (APA)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1037/0003-066x.59.1.29",
+    "is-referenced-by-count": 100,
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       1
+      ]
+     ]
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2004
+      ]
+     ]
+    },
+    "author": [
+     {
+      "given": "Oakley",
+      "family": "Ray",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Vanderbilt University"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

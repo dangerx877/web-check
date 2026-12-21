@@ -1,0 +1,46 @@
+{
+ "api_version": "0.4",
+ "results": {
+  "companies": [
+   {
+    "company": {
+     "name": "TESCO PLC",
+     "company_number": "00445790",
+     "jurisdiction_code": "gb",
+     "incorporation_date": "1947-11-27",
+     "dissolution_date": null,
+     "company_type": "Public Limited Company",
+     "registry_url": "https://find-and-update.company-information.service.gov.uk/company/00445790",
+     "branch": null,
+     "branch_status": null,
+     "inactive": false,
+     "current_status": "Active",
+     "opencorporates_url": "https://opencorporates.com/companies/gb/00445790",
+     "previous_names": [],
+     "registered_address_in_full": "Tesco House, Shire Park, Welwyn Garden City, AL7 1GA",
+     "registered_address": {
+      "street_address": "Tesco House, Shire Park",
+      "locality": "Welwyn Garden City",
+      "region": null,
+      "postal_code": "AL7 1GA",
+      "country": "England"
+     },
+     "industry_codes": [
+      {
+       "industry_code": {
+        "code": "47.11",
+        "description": "Retail sale in non-specialised stores",
+        "code_scheme_id": "eu_nace_2",
+        "code_scheme_name": "European Community NACE Rev 2"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "page": 1,
+  "per_page": 30,
+  "total_pages": 1,
+  "total_count": 1
+ }
+}

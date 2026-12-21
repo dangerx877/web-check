@@ -1,0 +1,135 @@
+# WebCheck Pro 3 – server stack: PostgreSQL 16 + REST API + background workers + scheduler.
+#
+#   cd python-gui/deploy/docker
+#   cp webcheck.env.example webcheck.env          # non-secret settings (edit)
+#   mkdir -p secrets && chmod 700 secrets
+#   python3 -c "import secrets;print(secrets.token_urlsafe(32))" > secrets/db_password
+#   python3 -c "import secrets;print(secrets.token_urlsafe(32))" > secrets/master_passphrase
+#   printf '%s' 'a-long-admin-password' > secrets/admin_password
+#   chmod 644 secrets/*     # plain `docker compose` bind-mounts secret files with their host mode; the
+#                           # app runs as uid 10001 and postgres as uid 999, so they must be readable –
+#                           # the 0700 secrets/ directory keeps them private on the host.
+#   docker compose up -d --build                 # bootstrap runs once, then api/worker/scheduler start
+#   docker compose up -d --scale worker=4         # more workers
+#
+# No secret values live in this file: they are read from ./secrets/* (Docker secrets, mounted at
+# /run/secrets/<name>) and passed to the app through *_FILE variables.
+name: webcheck-pro
+
+x-app: &app
+  image: webcheck-pro:${WCP_VERSION:-3.0.0}
+  build:
+    context: ../..
+    dockerfile: deploy/docker/Dockerfile
+  env_file:
+    - path: ./webcheck.env
+      required: false
+  environment: &app-env
+    WCP_HOME: /data
+    WCP_DB_HOST: db
+    WCP_DB_PORT: "5432"
+    WCP_DB_NAME: ${WCP_DB_NAME:-webcheck}
+    WCP_DB_USER: ${WCP_DB_USER:-webcheck}
+    WCP_DB_PASSWORD_FILE: /run/secrets/db_password
+    WCP_MASTER_PASSPHRASE_FILE: /run/secrets/master_passphrase
+  secrets:
+    - db_password
+    - master_passphrase
+  volumes:
+    - wcp-data:/data
+  tmpfs:
+    - /tmp:size=256m,mode=1777
+  read_only: true
+  init: true                  # tini as PID 1: forwards SIGTERM, reaps children
+  security_opt:
+    - no-new-privileges:true
+  cap_drop:
+    - ALL
+  restart: unless-stopped
+  depends_on:
+    db:
+      condition: service_healthy
+    bootstrap:
+      condition: service_completed_successfully
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${WCP_DB_NAME:-webcheck}
+      POSTGRES_USER: ${WCP_DB_USER:-webcheck}
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    secrets:
+      - db_password
+    volumes:
+      - wcp-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    shm_size: 256m
+
+  # One-shot: config + master key + schema migrations (+ admin user on first run). Idempotent;
+  # re-run after an upgrade with:  docker compose run --rm bootstrap
+  bootstrap:
+    <<: *app
+    command: ["bootstrap"]
+    restart: "no"
+    environment:
+      <<: *app-env
+      WCP_ADMIN_USER: ${WCP_ADMIN_USER:-admin}
+      WCP_ADMIN_PASSWORD_FILE: /run/secrets/admin_password
+    secrets:
+      - db_password
+      - master_passphrase
+      - admin_password
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      disable: true
+
+  api:
+    <<: *app
+    command: ["api"]
+    ports:
+      - "${WCP_API_BIND:-127.0.0.1}:${WCP_API_PUBLISH_PORT:-8765}:8765"
+    healthcheck:
+      test: ["CMD", "python", "/app/healthcheck.py"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+  worker:
+    <<: *app
+    command: ["worker"]
+    deploy:
+      replicas: ${WCP_WORKER_REPLICAS:-2}
+    stop_grace_period: 60s    # let running jobs finish / be released
+    healthcheck:
+      disable: true
+
+  scheduler:
+    <<: *app
+    command: ["scheduler"]
+    healthcheck:
+      disable: true
+
+secrets:
+  db_password:
+    file: ./secrets/db_password
+  master_passphrase:
+    file: ./secrets/master_passphrase
+  admin_password:
+    file: ./secrets/admin_password
+
+volumes:
+  wcp-data:
+  wcp-pgdata:

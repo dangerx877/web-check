@@ -1,0 +1,19 @@
+# Fixture in the real robots.txt format (RFC 9309 examples + common wildcard extensions)
+User-agent: *
+Disallow: /search
+Allow: /search/about
+Disallow: /*.json$
+Disallow: /tmp/*/cache
+Crawl-delay: 2
+
+User-agent: WebCheckPro
+Disallow: /no-wcp/
+Allow: /no-wcp/public
+Request-rate: 1/5s
+
+User-agent: otherbot
+User-agent: OtherBot2
+Disallow: /
+
+Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://www.example.com/news-sitemap.xml

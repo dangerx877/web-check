@@ -1,0 +1,14 @@
+# Upper bounds known to break nothing as of WebCheck Pro 3.0.0 (Dec 2026). Use for reproducible installs:
+#   pip install -r requirements.txt -c constraints.txt
+# The lower bounds live in pyproject.toml / requirements*.txt. Notes:
+# * PySide6 6.6+ is the first series with stable QtWebEngine wheels for Windows ARM64 and macOS arm64.
+# * SQLAlchemy 2.x API is used throughout (1.4 is NOT supported).
+# * psycopg 3 (not psycopg2) is the PostgreSQL driver; the [binary] wheels need no compiler or libpq.
+# * uvloop (from uvicorn[standard]) is skipped on Windows automatically – asyncio's default loop is used.
+# * tzdata is installed on Windows only, where the OS has no IANA tz database (zoneinfo needs it).
+PySide6<7
+SQLAlchemy<3
+psycopg<4
+fastapi<1
+cryptography<60
+httpx<1

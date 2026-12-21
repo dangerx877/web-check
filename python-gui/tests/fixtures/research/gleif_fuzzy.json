@@ -1,0 +1,19 @@
+{
+ "data": [
+  {
+   "type": "fuzzycompletions",
+   "attributes": {
+    "value": "APPLE INC."
+   },
+   "relationships": {
+    "lei-records": {
+     "data": {
+      "type": "lei-records",
+      "id": "HWUPKR0MPOU8FGXBT394"
+     },
+     "links": {}
+    }
+   }
+  }
+ ]
+}

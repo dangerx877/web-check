@@ -1,37 +1,125 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=64", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "webcheck-pro"
-version = "2.0.0"
-description = "Website OSINT and security testing tool (PySide6 GUI + CLI)"
+version = "3.0.0"
+description = "Research, website analysis, defensive security and information management platform (PySide6 GUI, CLI, REST API)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+authors = [{ name = "WebCheck Pro contributors" }]
+keywords = ["osint", "security", "crawler", "vulnerability-management", "cve", "sbom", "research"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Environment :: X11 Applications :: Qt",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: MacOS X",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+    "Topic :: Security",
+    "Topic :: System :: Monitoring",
+]
+# Keep in sync with requirements.txt (runtime) and requirements-server.txt (= this list minus PySide6).
 dependencies = [
-    "PySide6-Essentials>=6.6",
+    # GUI (full PySide6: the visualisations need QtWebEngine from PySide6-Addons).
+    # Headless/server installs: see docs/INSTALL.md ("server / headless install").
+    "PySide6>=6.6",
+    # scanner + platform foundation
     "httpx>=0.27",
     "dnspython>=2.6",
     "cryptography>=42",
     "SQLAlchemy>=2.0",
-    "psycopg[binary]>=3.1",
     "argon2-cffi>=23.1",
     "pyotp>=2.9",
     "platformdirs>=3.0",
+    "tomli>=2.0; python_version < '3.11'",
+    "tzdata; sys_platform == 'win32'",
+    # REST API (uvicorn[standard] installs uvloop only off Windows via its own markers)
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "python-multipart>=0.0.9",
+    "PyJWT>=2.8",
+    # exports, analysis, visualisation helpers
+    "openpyxl>=3.1",
+    "reportlab>=4.0",
+    "rapidfuzz>=3.0",
+    "networkx>=3.0",
+    "qrcode[pil]>=7.4",
+    # PostgreSQL driver (binary wheels exist for Windows, macOS and Linux). Kept as a core dependency
+    # for compatibility with 2.x installs; the [postgres] extra is the documented way to ask for it.
+    "psycopg[binary]>=3.1",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest"]
+postgres = ["psycopg[binary]>=3.1"]
+dev = [
+    "pytest>=7.4",
+    "pytest-benchmark>=4.0",
+    "bandit>=1.7",
+]
+build = ["pyinstaller>=6.3"]
+
+[project.urls]
+Documentation = "https://github.com/Lissy93/web-check/tree/master/python-gui/docs"
+Source = "https://github.com/Lissy93/web-check/tree/master/python-gui"
 
 [project.scripts]
-webcheck-pro = "webcheck_pro.cli:main"
+# Platform CLI: init, migrate, api, worker, scheduler, user, backup, ..., and `scan` (classic scanner).
+# Pure CLI (never opens the GUI, works in the headless server image).
+webcheck-pro = "webcheck_pro.platform.cli:main"
+# Classic scanner CLI (same as webcheck_cli.py / `webcheck-pro scan`).
+webcheck-pro-scan = "webcheck_pro.cli:main"
 
 [project.gui-scripts]
 webcheck-pro-gui = "webcheck_pro.gui.app:main"
 
+[tool.setuptools]
+include-package-data = false
+zip-safe = false
+
 [tool.setuptools.packages.find]
 include = ["webcheck_pro*"]
 
+[tool.setuptools.package-data]
+# Every non-Python data file below webcheck_pro (viz assets + vendored JS/CSS/GeoJSON + licences, and
+# any JSON/CSV data files other packages ship). Checked by tests/deploy/test_deploy_packaging.py.
+"*" = [
+    "**/*.json", "**/*.js", "**/*.css", "**/*.md", "**/*.geojson", "**/*.txt", "**/*.csv", "**/*.html",
+    "**/*.svg", "**/*.png", "**/*.ico", "**/*.toml", "**/*.sql", "**/*.xml", "**/*.xsd", "**/*.json.gz",
+    "**/LICENSE", "**/LICENSE-*", "**/NOTICE", "**/*LICENCE*",
+]
+"webcheck_pro.viz" = ["assets/*", "vendor/*.md", "vendor/**/*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = [
+    "live: needs real internet access to third-party services (deselect with -m 'not live')",
+    "benchmark: performance benchmark (pytest-benchmark); deselect with -m 'not benchmark'",
+    "postgres: needs a PostgreSQL server (WCP_TEST_PG_URL)",
+    "browser: needs node + playwright (headless browser rendering)",
+    "slow: slow test (installation/upgrade tests, builds a wheel and a venv)",
+    "gui: needs a Qt platform plugin (use QT_QPA_PLATFORM=offscreen when headless)",
+]
+
+[tool.bandit]
+exclude_dirs = ["tests", "build", "dist"]
+# B108 (hard-coded /tmp): only false positives – URL paths probed by the directory-listing module.
+skips = ["B108"]

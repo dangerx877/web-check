@@ -1,0 +1,15 @@
+{
+ "login": "octodev",
+ "id": 5,
+ "name": "Octo Dev",
+ "company": "@tesco",
+ "blog": "https://octo.example",
+ "location": "Somewhere 1",
+ "email": "octo@private.example",
+ "twitter_username": "octo",
+ "bio": "Engineer",
+ "public_repos": 3,
+ "html_url": "https://github.com/octodev",
+ "created_at": "2015-01-01T00:00:00Z",
+ "type": "User"
+}

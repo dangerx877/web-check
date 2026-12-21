@@ -404,7 +404,7 @@ class BackupManager:
         if self.platform.db.schema:
             args.append(f"--schema={self.platform.db.schema}")
         args.append(dsn)
-        r = subprocess.run(args, env=env, capture_output=True, text=True, timeout=3600)
+        r = subprocess.run(args, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3600)
         if r.returncode != 0:
             raise BackupError(f"pg_dump failed: {r.stderr.strip()[:2000]}")
 
@@ -500,7 +500,7 @@ class BackupManager:
                         raise BackupError("pg_restore not found on PATH")
                     db.dispose()
                     r = subprocess.run([tool, "--clean", "--if-exists", "--no-owner", f"--dbname={dsn}", str(dump)],
-                                       env=env, capture_output=True, text=True, timeout=3600)
+                                       env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3600)
                     if r.returncode != 0:
                         raise BackupError(f"pg_restore failed: {r.stderr.strip()[:2000]}")
                 elif "database.jsonl" in names:

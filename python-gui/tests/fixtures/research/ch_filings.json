@@ -1,0 +1,18 @@
+{
+ "total_count": 1,
+ "items_per_page": 25,
+ "start_index": 0,
+ "items": [
+  {
+   "date": "2024-06-12",
+   "category": "accounts",
+   "type": "AA",
+   "description": "accounts-with-accounts-type-group",
+   "transaction_id": "MzQ",
+   "links": {
+    "self": "/company/00445790/filing-history/MzQ",
+    "document_metadata": "https://document-api/x"
+   }
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+"""robots.txt (RFC 9309) parsing and matching, plus robots meta / X-Robots-Tag directives (pure).
+
+Why not only :mod:`urllib.robotparser`? It applies the *first* matching rule instead of the RFC's
+*longest* match, does not understand the ``*`` / ``$`` wildcards used by most large sites, and treats
+fetch failures differently from RFC 9309. This module implements the RFC (allow wins on equal length)
+and additionally extracts ``Crawl-delay``, ``Request-rate`` and ``Sitemap`` lines. Matching is linear
+in practice (iterative wildcard matcher, no regular expressions → no ReDoS).
+"""
+
+from __future__ import annotations
+
+import re
+import urllib.parse
+from dataclasses import dataclass, field
+
+MAX_ROBOTS_BYTES = 512 * 1024        # RFC 9309: parse at least 500 KiB
+MAX_RULES = 5000
+MAX_PATTERN = 1000
+
+
+@dataclass
+class RobotsGroup:
+    agents: list[str] = field(default_factory=list)
+    rules: list[tuple[bool, str]] = field(default_factory=list)      # (allow, pattern)
+    crawl_delay: float | None = None
+    request_rate: float | None = None                                 # seconds per request
+
+
+@dataclass
+class RobotsRules:
+    """Parsed robots.txt. ``mode``: ``rules`` (parsed), ``allow_all`` (4xx / missing),
+    ``disallow_all`` (5xx / unreachable – RFC 9309 §2.3.1.4)."""
+
+    groups: list[RobotsGroup] = field(default_factory=list)
+    sitemaps: list[str] = field(default_factory=list)
+    mode: str = "rules"
+    status: int | None = None
+    note: str = ""
+
+    @classmethod
+    def allow_all(cls, status: int | None = None, note: str = "") -> "RobotsRules":
+        return cls(mode="allow_all", status=status, note=note)
+
+    @classmethod
+    def disallow_all(cls, status: int | None = None, note: str = "") -> "RobotsRules":
+        return cls(mode="disallow_all", status=status, note=note)
+
+    # --------------------------------------------------------------- parse --
+    @classmethod
+    def parse(cls, text: str | bytes, status: int | None = 200) -> "RobotsRules":
+        if isinstance(text, bytes):
+            text = text[:MAX_ROBOTS_BYTES].decode("utf-8", errors="replace")
+        text = text[:MAX_ROBOTS_BYTES].lstrip("\ufeff")
+        groups: list[RobotsGroup] = []
+        sitemaps: list[str] = []
+        cur: RobotsGroup | None = None
+        last_was_agent = False
+        nrules = 0
+        for raw in text.splitlines():
+            line = raw.split("#", 1)[0].strip()
+            if not line or ":" not in line:
+                continue
+            key, _, val = line.partition(":")
+            key = key.strip().lower().replace("_", "-")
+            val = val.strip()
+            if key in ("user-agent", "useragent"):
+                if cur is None or not last_was_agent:
+                    cur = RobotsGroup()
+                    groups.append(cur)
+                cur.agents.append(val.lower())
+                last_was_agent = True
+                continue
+            if key == "sitemap":
+                if val and len(sitemaps) < 100:
+                    sitemaps.append(val)
+                continue        # sitemap lines do not end a group's agent list per common practice
+            last_was_agent = False
+            if cur is None:
+                continue
+            if key in ("allow", "disallow"):
+                if nrules >= MAX_RULES:
+                    continue
+                if key == "disallow" and not val:
+                    continue                    # "Disallow:" = allow everything
+                cur.rules.append((key == "allow", _normalise_pattern(val)[:MAX_PATTERN]))
+                nrules += 1
+            elif key == "crawl-delay":
+                try:
+                    d = float(val)
+                    if 0 <= d < 86400:
+                        cur.crawl_delay = d
+                except ValueError:
+                    pass
+            elif key == "request-rate":
+                m = re.fullmatch(r"\s*(\d{1,6})\s*/\s*(\d{1,6})\s*([smhd]?)\s*(?:\S.*)?", val)
+                if m and int(m.group(1)) > 0:
+                    mult = {"": 1, "s": 1, "m": 60, "h": 3600, "d": 86400}[m.group(3)]
+                    cur.request_rate = int(m.group(2)) * mult / int(m.group(1))
+        return cls(groups=groups, sitemaps=sitemaps, mode="rules", status=status)
+
+    # ------------------------------------------------------------- matching --
+    def group_for(self, user_agent: str) -> RobotsGroup | None:
+        """Rules for our product token (RFC 9309 §2.2.1: exact, case-insensitive token match; all
+        groups naming it are merged); falls back to the merged ``*`` groups."""
+        token = product_token(user_agent)
+        agent = token if any(token in g.agents for g in self.groups) else "*"
+        matching = [g for g in self.groups if agent in g.agents]
+        if not matching:
+            return None
+        merged = RobotsGroup(agents=[agent])
+        for g in matching:
+            merged.rules.extend(g.rules)
+            if merged.crawl_delay is None:
+                merged.crawl_delay = g.crawl_delay
+            if merged.request_rate is None:
+                merged.request_rate = g.request_rate
+        return merged
+
+    def can_fetch(self, user_agent: str, url: str) -> bool:
+        if self.mode == "allow_all":
+            return True
+        if self.mode == "disallow_all":
+            return False
+        parts = urllib.parse.urlsplit(url)
+        path = parts.path or "/"
+        if parts.query:
+            path += "?" + parts.query
+        if path == "/robots.txt":
+            return True
+        g = self.group_for(user_agent)
+        if g is None:
+            return True
+        best_len, allowed = -1, True
+        target = _normalise_pattern(path)
+        for allow, pat in g.rules:
+            if pat and _wildcard_match(pat, target):
+                ln = len(pat)
+                if ln > best_len or (ln == best_len and allow):
+                    best_len, allowed = ln, allow
+        return allowed
+
+    def crawl_delay(self, user_agent: str) -> float | None:
+        """Effective minimum seconds between requests (max of Crawl-delay and Request-rate)."""
+        if self.mode != "rules":
+            return None
+        g = self.group_for(user_agent)
+        if g is None:
+            return None
+        vals = [v for v in (g.crawl_delay, g.request_rate) if v is not None]
+        return max(vals) if vals else None
+
+    def to_dict(self, user_agent: str = "") -> dict:
+        g = self.group_for(user_agent) if (user_agent and self.mode == "rules") else None
+        return {"mode": self.mode, "status": self.status, "note": self.note, "sitemaps": self.sitemaps[:100],
+                "groups": len(self.groups), "matched_group": g.agents if g else None,
+                "rules": len(g.rules) if g else 0, "crawl_delay": self.crawl_delay(user_agent) if user_agent else None}
+
+
+def product_token(user_agent: str) -> str:
+    """``"WebCheckPro/3.0 (+contact)"`` -> ``"webcheckpro"``."""
+    tok = (user_agent or "").strip().split(" ", 1)[0].split("/", 1)[0].lower()
+    return re.sub(r"[^a-z0-9_\-]", "", tok) or "*"
+
+
+def _normalise_pattern(p: str) -> str:
+    """Percent-encode characters that are not URL-safe so patterns and paths compare equal, and
+    normalise escapes to upper case (RFC 9309 §2.2.2)."""
+    p = urllib.parse.quote(p, safe="/?=&;:@!$'()*+,-._~%")
+    return re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), p)
+
+
+def _wildcard_match(pattern: str, path: str) -> bool:
+    """Prefix match with ``*`` (any sequence) and trailing ``$`` (end anchor); O(len(p)*len(s)) worst."""
+    anchored = pattern.endswith("$")
+    if anchored:
+        pattern = pattern[:-1]
+    if "*" not in pattern:
+        return path == pattern if anchored else path.startswith(pattern)
+    pi = si = 0
+    star_p, star_s = -1, 0
+    n, m = len(pattern), len(path)
+    while True:
+        if pi == n:
+            if not anchored or si == m:
+                return True
+        elif pattern[pi] == "*":
+            star_p, star_s = pi, si
+            pi += 1
+            continue
+        elif si < m and pattern[pi] == path[si]:
+            pi += 1
+            si += 1
+            continue
+        if star_p < 0 or star_s >= m:
+            return False
+        star_s += 1
+        pi, si = star_p + 1, star_s
+
+
+# ------------------------------------------------------- page-level directives --
+def parse_robots_directives(values: list[str], user_agent: str = "") -> dict[str, bool]:
+    """Combine ``<meta name=robots>`` contents / ``X-Robots-Tag`` header values.
+
+    Returns ``{"noindex": bool, "nofollow": bool, "noarchive": bool}``. Values prefixed with a user
+    agent (``"googlebot: noindex"``) apply only if it is our product token."""
+    token = product_token(user_agent) if user_agent else ""
+    out = {"noindex": False, "nofollow": False, "noarchive": False, "nosnippet": False}
+    for v in values[:20]:
+        v = (v or "")[:500].strip().lower()
+        if not v:
+            continue
+        m = re.match(r"^([a-z0-9_\-]+)\s*:\s*(.*)$", v)
+        if m and m.group(1) not in ("unavailable_after", "max-snippet", "max-image-preview", "max-video-preview"):
+            if m.group(1) not in (token, "robots", "*"):
+                continue
+            v = m.group(2)
+        for d in re.split(r"[,\s]+", v):
+            if d == "none":
+                out["noindex"] = out["nofollow"] = True
+            elif d in out:
+                out[d] = True
+    return out

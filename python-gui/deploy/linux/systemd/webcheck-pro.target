@@ -1,0 +1,7 @@
+[Unit]
+Description=WebCheck Pro (API, workers, scheduler)
+Documentation=file:///opt/webcheck-pro/share/doc/INSTALL.md
+Wants=webcheck-pro-api.service webcheck-pro-scheduler.service
+
+[Install]
+WantedBy=multi-user.target

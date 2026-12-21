@@ -1,0 +1,74 @@
+{
+ "target": "https://shop.example.org/",
+ "host": "shop.example.org",
+ "profile": "standard",
+ "started_at": "2026-12-01T10:00:00",
+ "finished_at": "2026-12-01T10:01:00",
+ "results": [
+  {
+   "module": "tech_stack",
+   "label": "Technology Stack",
+   "category": "recon",
+   "data": {
+    "count": 3,
+    "technologies": [
+     {
+      "name": "Apache",
+      "category": "Web server",
+      "version": "2.4.49",
+      "evidence": [
+       "header server: Apache/2.4.49 (Unix)"
+      ],
+      "label": "Apache 2.4.49"
+     },
+     {
+      "name": "PHP",
+      "category": "Programming language",
+      "version": null,
+      "evidence": [
+       "header x-powered-by: PHP"
+      ],
+      "label": "PHP"
+     },
+     {
+      "name": "jQuery",
+      "category": "JavaScript library",
+      "version": "3.4.1",
+      "evidence": [
+       "script /js/jquery-3.4.1.min.js"
+      ],
+      "label": "jQuery 3.4.1"
+     }
+    ]
+   },
+   "findings": [],
+   "error": null,
+   "skipped": null,
+   "duration": 0.2
+  },
+  {
+   "module": "js_libraries",
+   "label": "JavaScript Libraries",
+   "category": "security",
+   "data": {
+    "libraries": [
+     {
+      "library": "jQuery",
+      "key": "jquery",
+      "version": "3.4.1",
+      "vulnerable": true,
+      "sources": [
+       "https://shop.example.org/js/jquery-3.4.1.min.js"
+      ]
+     }
+    ],
+    "scripts": [],
+    "banners_fetched": []
+   },
+   "findings": [],
+   "error": null,
+   "skipped": null,
+   "duration": 0.1
+  }
+ ]
+}

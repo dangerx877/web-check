@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.4" serialNumber="urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79" version="1">
+  <components>
+    <component type="library" bom-ref="log4j-core">
+      <group>org.apache.logging.log4j</group><name>log4j-core</name><version>2.14.1</version>
+      <licenses><license><id>Apache-2.0</id></license></licenses>
+      <purl>pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1</purl>
+    </component>
+    <component type="application"><name>Apache HTTP Server</name><version>2.4.49</version><cpe>cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*</cpe></component>
+  </components>
+</bom>

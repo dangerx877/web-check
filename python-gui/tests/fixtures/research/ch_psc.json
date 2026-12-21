@@ -1,0 +1,46 @@
+{
+ "kind": "persons-with-significant-control#list",
+ "total_results": 2,
+ "items_per_page": 100,
+ "start_index": 0,
+ "items": [
+  {
+   "kind": "corporate-entity-person-with-significant-control",
+   "name": "Tesco Holdings Limited",
+   "natures_of_control": [
+    "ownership-of-shares-75-to-100-percent",
+    "voting-rights-75-to-100-percent"
+   ],
+   "notified_on": "2016-04-06",
+   "identification": {
+    "legal_form": "Private Limited Company",
+    "country_registered": "England",
+    "place_registered": "Companies House",
+    "registration_number": "00519500"
+   },
+   "links": {
+    "self": "/company/00445790/persons-with-significant-control/corporate-entity/XYZ"
+   }
+  },
+  {
+   "kind": "individual-person-with-significant-control",
+   "name": "Mr John Example Smith",
+   "natures_of_control": [
+    "ownership-of-shares-25-to-50-percent"
+   ],
+   "notified_on": "2017-01-01",
+   "date_of_birth": {
+    "month": 1,
+    "year": 1970
+   },
+   "nationality": "British",
+   "address": {
+    "premises": "1",
+    "locality": "Hometown"
+   },
+   "links": {
+    "self": "/company/00445790/persons-with-significant-control/individual/PSC1"
+   }
+  }
+ ]
+}

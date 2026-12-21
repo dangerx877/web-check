@@ -1,0 +1,18 @@
+{
+ "total_count": 1,
+ "incomplete_results": false,
+ "items": [
+  {
+   "login": "tesco",
+   "id": 1234,
+   "type": "Organization",
+   "html_url": "https://github.com/tesco"
+  },
+  {
+   "login": "someone",
+   "id": 99,
+   "type": "User",
+   "html_url": "https://github.com/someone"
+  }
+ ]
+}

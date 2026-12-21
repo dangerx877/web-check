@@ -446,6 +446,14 @@ class Scheduler:
             pass
 
     def run_forever(self) -> None:
+        import signal
+        if threading.current_thread() is threading.main_thread():
+            for sig in ("SIGTERM", "SIGBREAK"):   # SIGBREAK: Ctrl+Break on Windows
+                if hasattr(signal, sig):
+                    try:
+                        signal.signal(getattr(signal, sig), lambda *_a: self._stop.set())
+                    except (ValueError, OSError):
+                        pass
         try:
             self._loop()
         except KeyboardInterrupt:

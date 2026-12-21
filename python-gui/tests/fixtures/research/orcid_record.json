@@ -1,0 +1,105 @@
+{
+ "orcid-identifier": {
+  "uri": "https://orcid.org/0000-0002-1825-0097",
+  "path": "0000-0002-1825-0097",
+  "host": "orcid.org"
+ },
+ "person": {
+  "name": {
+   "given-names": {
+    "value": "Josiah"
+   },
+   "family-name": {
+    "value": "Carberry"
+   },
+   "credit-name": null,
+   "visibility": "public"
+  },
+  "emails": {
+   "email": [
+    {
+     "email": "j.carberry@private.example"
+    }
+   ]
+  },
+  "addresses": {
+   "address": [
+    {
+     "country": {
+      "value": "US"
+     }
+    }
+   ]
+  }
+ },
+ "activities-summary": {
+  "employments": {
+   "affiliation-group": [
+    {
+     "summaries": [
+      {
+       "employment-summary": {
+        "put-code": 1,
+        "department-name": "Psychoceramics",
+        "role-title": "Professor",
+        "start-date": {
+         "year": {
+          "value": "2001"
+         },
+         "month": null,
+         "day": null
+        },
+        "end-date": null,
+        "organization": {
+         "name": "Brown University",
+         "address": {
+          "city": "Providence",
+          "region": "RI",
+          "country": "US"
+         },
+         "disambiguated-organization": {
+          "disambiguated-organization-identifier": "https://ror.org/05gq02987",
+          "disambiguation-source": "ROR"
+         }
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "works": {
+   "group": [
+    {
+     "work-summary": [
+      {
+       "put-code": 2,
+       "title": {
+        "title": {
+         "value": "Developing Thin Clients Using Amphibious Epistemologies"
+        }
+       },
+       "external-ids": {
+        "external-id": [
+         {
+          "external-id-type": "doi",
+          "external-id-value": "10.5555/12345679"
+         }
+        ]
+       },
+       "publication-date": {
+        "year": {
+         "value": "2012"
+        }
+       },
+       "journal-title": {
+        "value": "Journal of Psychoceramics"
+       },
+       "type": "journal-article"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

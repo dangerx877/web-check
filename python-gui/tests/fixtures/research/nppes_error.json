@@ -1,0 +1,9 @@
+{
+ "Errors": [
+  {
+   "description": "No valid search criteria provided",
+   "field": "generic",
+   "number": "04"
+  }
+ ]
+}

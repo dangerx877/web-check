@@ -25,7 +25,12 @@ _SAFE_RE = re.compile(r"[^A-Za-z0-9._-]+")
 
 def app_home() -> Path:
     base = os.environ.get("WEBCHECK_PRO_HOME")
-    return Path(base).expanduser() if base else Path.home() / ".webcheck_pro"
+    if base:
+        return Path(base).expanduser()
+    platform_home = os.environ.get("WCP_HOME")   # keep GUI data with the platform data when relocated
+    if platform_home:
+        return Path(platform_home).expanduser() / "gui"
+    return Path.home() / ".webcheck_pro"
 
 
 def _ensure_dir(path: Path) -> Path:

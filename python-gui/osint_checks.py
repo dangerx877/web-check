@@ -110,7 +110,7 @@ _QTYPE_NAMES = {v: k for k, v in QTYPES.items()}
 def _system_nameservers() -> list[str]:
     servers = []
     try:
-        with open("/etc/resolv.conf") as fh:
+        with open("/etc/resolv.conf", encoding="utf-8", errors="replace") as fh:
             for line in fh:
                 parts = line.split()
                 if len(parts) >= 2 and parts[0] == "nameserver" and ":" not in parts[1]:

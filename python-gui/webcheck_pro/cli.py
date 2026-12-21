@@ -67,8 +67,24 @@ def _use_color(stream: TextIO, disabled: bool) -> bool:
     if disabled or os.environ.get("NO_COLOR"):
         return False
     try:
-        return stream.isatty()
+        if not stream.isatty():
+            return False
     except (AttributeError, ValueError):
+        return False
+    return _enable_windows_ansi() if os.name == "nt" else True
+
+
+def _enable_windows_ansi() -> bool:
+    """Turn on VT100 escape processing in the Windows console; False if unsupported."""
+    try:
+        import ctypes
+        kernel32 = ctypes.windll.kernel32  # type: ignore[attr-defined]
+        handle = kernel32.GetStdHandle(-11)  # STD_OUTPUT_HANDLE
+        mode = ctypes.c_uint32()
+        if not kernel32.GetConsoleMode(handle, ctypes.byref(mode)):
+            return False
+        return bool(kernel32.SetConsoleMode(handle, mode.value | 0x0004))  # ENABLE_VIRTUAL_TERMINAL_PROCESSING
+    except Exception:  # noqa: BLE001 - any failure: fall back to plain text
         return False
 
 
@@ -240,9 +256,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             result["error"] = e
 
     worker = threading.Thread(target=_run, name="wcp-scan", daemon=True)
-    worker.start()
     cancelled = False
     try:
+        worker.start()  # inside the try: a Ctrl-C right after start must still cancel cleanly
         while worker.is_alive():
             worker.join(0.2)
     except KeyboardInterrupt:

@@ -1,0 +1,28 @@
+{
+ "kind": "search#companies",
+ "total_results": 1,
+ "items_per_page": 20,
+ "start_index": 0,
+ "page_number": 1,
+ "items": [
+  {
+   "kind": "searchresults#company",
+   "company_number": "00445790",
+   "title": "TESCO PLC",
+   "company_status": "active",
+   "company_type": "plc",
+   "date_of_creation": "1947-11-27",
+   "address_snippet": "Tesco House, Shire Park, Kestrel Way, Welwyn Garden City, AL7 1GA",
+   "address": {
+    "premises": "Tesco House",
+    "address_line_1": "Shire Park, Kestrel Way",
+    "locality": "Welwyn Garden City",
+    "postal_code": "AL7 1GA"
+   },
+   "description": "00445790 - Incorporated on 27 November 1947",
+   "links": {
+    "self": "/company/00445790"
+   }
+  }
+ ]
+}

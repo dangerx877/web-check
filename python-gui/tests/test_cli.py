@@ -119,6 +119,8 @@ def test_bad_input(capsys):
 
 
 def test_ctrl_c_cancels_cleanly(dummy, capsys):
+    if os.name == "nt":
+        pytest.skip("os.kill(SIGINT) terminates the whole process on Windows")
     if threading.current_thread() is not threading.main_thread() or not hasattr(signal, "SIGINT"):
         pytest.skip("needs main thread signals")
     started = threading.Event()

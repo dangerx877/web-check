@@ -1,0 +1,127 @@
+{
+ "head": {
+  "vars": [
+   "p",
+   "v",
+   "vLabel",
+   "pct",
+   "start",
+   "end",
+   "coord",
+   "vcoord",
+   "vcountry"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "p": {
+     "type": "literal",
+     "value": "P355"
+    },
+    "v": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7705794"
+    },
+    "vLabel": {
+     "type": "literal",
+     "value": "Tesco Bank"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P127"
+    },
+    "v": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1000001"
+    },
+    "vLabel": {
+     "type": "literal",
+     "value": "Example Pension Fund"
+    },
+    "pct": {
+     "type": "literal",
+     "value": "0.05"
+    },
+    "start": {
+     "type": "literal",
+     "value": "2019-01-01T00:00:00Z"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P159"
+    },
+    "v": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1000002"
+    },
+    "vLabel": {
+     "type": "literal",
+     "value": "Welwyn Garden City"
+    },
+    "coord": {
+     "type": "literal",
+     "value": "Point(-0.2 51.8)"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P452"
+    },
+    "v": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q126793"
+    },
+    "vLabel": {
+     "type": "literal",
+     "value": "retail"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P856"
+    },
+    "v": {
+     "type": "uri",
+     "value": "https://www.tesco.com/"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P571"
+    },
+    "v": {
+     "type": "literal",
+     "value": "1919-01-01T00:00:00Z"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P1278"
+    },
+    "v": {
+     "type": "literal",
+     "value": "2138002P5RNKC5W2JZ46"
+    }
+   },
+   {
+    "p": {
+     "type": "literal",
+     "value": "P2037"
+    },
+    "v": {
+     "type": "literal",
+     "value": "tesco"
+    }
+   }
+  ]
+ }
+}
