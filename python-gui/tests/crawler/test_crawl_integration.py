@@ -116,7 +116,10 @@ def test_page_limit_and_rate_and_crawl_delay(splatform, site):
     assert len(gets) == 6
     times = [t for _, t in gets]
     gaps = [b - a for a, b in zip(times, times[1:])]
-    assert min(gaps) >= 0.15, gaps                           # Crawl-delay 0.2 honoured (with jitter slack)
+    # Crawl-delay 0.2 honoured. The pacer spaces request *starts*; arrival times at the server jitter with
+    # connection latency (one late arrival shortens the next gap), so check the overall span plus a floor.
+    assert times[-1] - times[0] >= 0.2 * (len(times) - 1) - 0.05, gaps
+    assert min(gaps) >= 0.08, gaps
     rob = svc.get_crawl(cid)
     assert list(svc.get_crawl_report(cid)["robots"].values())[0]["crawl_delay"] == 0.2
     assert rob["stats"]["pages_fetched"] == 6

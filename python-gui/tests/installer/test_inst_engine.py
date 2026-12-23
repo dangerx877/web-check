@@ -220,7 +220,10 @@ def test_repair_checks_on_broken_install(tmp_path):
     assert checks["installer"].fix == "installer"
     assert checks["package"].status == "skipped" and checks["database"].status == "skipped"
     assert checks["archive"].status == "warning"
-    assert "registry" not in checks
+    if sys.platform == "win32":        # the real HKCU entry is checked on Windows (none for this fake install)
+        assert checks["registry"].status == "problem" and checks["registry"].fix == "registry"
+    else:
+        assert "registry" not in checks
 
 
 def test_repair_registry_check_with_fake_winreg(tmp_path):

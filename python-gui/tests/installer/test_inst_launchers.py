@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import base64
 import json
 import plistlib
@@ -126,7 +127,8 @@ def test_macos_launcher(tmp_path):
     info = plistlib.loads((app / "Contents" / "Info.plist").read_bytes())
     assert info["CFBundleExecutable"] == "launcher" and info["CFBundleShortVersionString"] == "3.0.0"
     exe = app / "Contents" / "MacOS" / "launcher"
-    assert exe.stat().st_mode & stat.S_IXUSR
+    if os.name != "nt":                # Windows has no executable bit; the bundle is only used on macOS
+        assert exe.stat().st_mode & stat.S_IXUSR
     if subprocess.run(["sh", "-n", str(exe)]).returncode != 0:
         pytest.fail("launcher is not valid sh")
 
