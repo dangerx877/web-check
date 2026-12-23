@@ -1,7 +1,7 @@
 """``python -m webcheck_pro <command>`` – platform administration CLI.
 
 Built-in commands: init, migrate, worker, scheduler, user, token, backup, restore, audit, config,
-secrets, jobs, schedules, connectors, privacy, plugins, scan (= the classic scanner CLI), version.
+secrets, jobs, schedules, connectors, privacy, plugins, scan (= the classic scanner CLI), version, doctor.
 Domain packages add commands through ``platform.cli.register_command`` (see :mod:`.cli_registry`).
 
 Global options (before the command): ``--home DIR`` (like ``WCP_HOME``), ``--config FILE``,
@@ -685,6 +685,126 @@ def _run_plugins(ctx: CliContext, a: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+# ------------------------------------------------------------------ doctor --
+def _cfg_doctor(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--json", action="store_true", help="machine-readable JSON report")
+
+
+def doctor_report(home: str | None = None, config_file: str | None = None,
+                  database_url: str | None = None) -> dict[str, Any]:
+    """Read-only health report: config, paths, database (+ SQLite ``PRAGMA integrity_check``),
+    migrations, audit chain and backups. Never creates a database or a master key and never migrates
+    (used by the installer's Repair mode)."""
+    import sqlite3
+    from pathlib import Path
+    from .config import Config, ConfigError
+    from .paths import AppPaths
+    paths = AppPaths.default(home)
+    rep: dict[str, Any] = {"ok": False, "paths": {k: str(getattr(paths, k)) for k in
+                                                   ("config_dir", "data_dir", "cache_dir", "log_dir", "key_file")}}
+    cfg_path = Path(config_file) if config_file else paths.config_file
+    c: dict[str, Any] = {"path": str(cfg_path), "exists": cfg_path.is_file(), "ok": False, "error": None, "warnings": []}
+    rep["config"] = c
+    try:
+        cfg = Config.load(cfg_path, paths=paths)
+        c["ok"], c["warnings"] = c["exists"], list(cfg.warnings)
+        if not c["exists"]:
+            c["error"] = "config file does not exist (run init)"
+    except (ConfigError, ValueError) as e:
+        c["error"] = str(e)
+        cfg = Config.from_dict({}, paths=paths)
+        cfg.path = cfg_path
+    if database_url:
+        cfg.database.url = database_url
+    rep["paths"]["backup_dir"] = str(cfg.backup_dir)
+    rep["paths"]["key_file_exists"] = paths.key_file.is_file()
+    from sqlalchemy.engine import make_url
+    d: dict[str, Any] = {"url": make_url(cfg.database_url).render_as_string(hide_password=True),
+                         "dialect": make_url(cfg.database_url).get_backend_name(), "sqlite_path": None,
+                         "exists": None, "reachable": False, "integrity": None, "error": None}
+    rep["database"] = d
+    rep["migrations"] = {"current": {}, "latest": {}, "pending": [], "problems": []}
+    rep["audit"] = {"ok": None, "checked": 0, "problems": []}
+    bdir = cfg.backup_dir
+    backups = sorted([f for f in bdir.iterdir() if f.is_file() and f.name.startswith("wcp-backup-")
+                      and f.suffix in (".zip", ".wcpbak")], key=lambda f: f.name, reverse=True) if bdir.is_dir() else []
+    rep["backups"] = {"dir": str(bdir), "count": len(backups), "latest": str(backups[0]) if backups else None}
+    can_open = True
+    if d["dialect"] == "sqlite":
+        from .db import _sqlite_path
+        sp = _sqlite_path(cfg.database_url)
+        d["sqlite_path"] = sp
+        if sp:
+            d["exists"] = Path(sp).is_file()
+            if not d["exists"]:
+                d["error"], can_open = "database file does not exist (run init)", False
+            else:
+                try:
+                    con = sqlite3.connect(Path(sp).resolve().as_uri() + "?mode=ro", uri=True)
+                    try:
+                        rows = [r[0] for r in con.execute("PRAGMA integrity_check").fetchall()]
+                    finally:
+                        con.close()
+                    d["integrity"] = "ok" if rows == ["ok"] else "; ".join(map(str, rows[:20]))
+                except sqlite3.DatabaseError as e:
+                    d["integrity"] = f"corrupt: {e}"
+                if d["integrity"] != "ok":
+                    d["error"], can_open = "SQLite integrity check failed", False
+    if can_open and not paths.key_file.is_file():
+        d["error"], can_open = "master key file is missing (opening would create a new key)", False
+    if can_open:
+        from .migrations import GLOBAL_REGISTRY
+        from .services import Platform
+        try:
+            p = Platform.open(cfg, migrate=False)
+        except Exception as e:  # noqa: BLE001 - reported, not raised
+            d["error"] = f"{type(e).__name__}: {e}"
+        else:
+            try:
+                from sqlalchemy import text
+                with p.db.engine.connect() as conn:
+                    conn.execute(text("SELECT 1"))
+                d["reachable"] = True
+                p.migrations.merge(GLOBAL_REGISTRY)
+                m = rep["migrations"]
+                m["current"] = p.migrations.current_versions(p.db.engine)
+                m["latest"] = p.migrations.latest()
+                m["pending"] = [f"{x.domain}#{x.version} {x.description}" for x in p.migrations.pending(p.db.engine)]
+                m["problems"] = p.migrations.verify(p.db.engine)
+                try:
+                    r = p.audit.verify_chain()
+                    rep["audit"] = {"ok": r.ok, "checked": r.checked, "problems": r.problems[:20]}
+                except Exception as e:  # noqa: BLE001 - e.g. tables not created yet
+                    rep["audit"] = {"ok": None, "checked": 0, "problems": [f"not checked: {type(e).__name__}: {e}"]}
+            except Exception as e:  # noqa: BLE001
+                d["error"] = f"{type(e).__name__}: {e}"
+            finally:
+                p.close()
+    rep["ok"] = bool(c["ok"] and d["reachable"] and not rep["migrations"]["pending"]
+                     and not rep["migrations"]["problems"] and rep["audit"]["ok"] is not False)
+    return rep
+
+
+def _run_doctor(ctx: CliContext, a: argparse.Namespace) -> int:
+    g = ctx.gopts
+    rep = doctor_report(g.home, g.config, g.database_url)
+    if a.json:
+        ctx.print(json.dumps(rep, indent=2, default=str))
+    else:
+        c, d, m, au = rep["config"], rep["database"], rep["migrations"], rep["audit"]
+        ctx.print(f"config:     {'OK' if c['ok'] else 'PROBLEM'}  {c['path']}" + (f"  ({c['error']})" if c["error"] else ""))
+        ctx.print(f"database:   {'OK' if d['reachable'] else 'PROBLEM'}  {d['url']}" + (f"  ({d['error']})" if d["error"] else ""))
+        if d["integrity"] is not None:
+            ctx.print(f"integrity:  {d['integrity']}")
+        ctx.print(f"migrations: {len(m['pending'])} pending" + "".join(f"\n  pending: {x}" for x in m["pending"])
+                  + "".join(f"\n  WARNING: {x}" for x in m["problems"]))
+        ctx.print(f"audit:      {'not checked' if au['ok'] is None else 'OK' if au['ok'] else 'TAMPERING DETECTED'}"
+                  f" ({au['checked']} entries)")
+        ctx.print(f"backups:    {rep['backups']['count']} in {rep['backups']['dir']}")
+        ctx.print("overall:    " + ("OK" if rep["ok"] else "PROBLEMS FOUND"))
+    return EXIT_OK if rep["ok"] else EXIT_ERROR
+
+
 def _noargs(p: argparse.ArgumentParser) -> None:
     pass
 
@@ -707,6 +827,7 @@ BUILTINS: dict[str, tuple[Callable, Callable, str]] = {
     "privacy": (_cfg_privacy, _run_privacy, "retention purge and data-subject requests"),
     "plugins": (_noargs, _run_plugins, "show plugin status"),
     "version": (_noargs, _run_version, "show version information"),
+    "doctor": (_cfg_doctor, _run_doctor, "read-only health check: config, database, migrations, audit chain"),
 }
 PASSTHROUGH = {"scan": "run the website scanner CLI (same options as webcheck_cli.py)"}
 

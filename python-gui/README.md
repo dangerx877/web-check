@@ -14,7 +14,7 @@ It runs on **Windows, macOS and Linux** as a desktop app, CLI, REST API and Dock
 | Platform | SQLite or PostgreSQL, job workers + scheduler, encrypted secrets, hash-chained audit log, RBAC + MFA, privacy controls, backups | `docs/PLATFORM.md` |
 | REST API & exports | FastAPI `/api/v1` with MFA/RBAC/tokens; PDF, CSV, Excel, JSON | `docs/API.md` |
 | Desktop app | Sidebar workspace for every area, dashboards, live job progress, settings, admin | `docs/GUI.md` |
-| Install | Windows installer + PyInstaller, Linux systemd, Docker Compose, CI on all three OSes | `docs/INSTALL.md`, `docs/WINDOWS_COMPAT.md` |
+| Install | Graphical installer/repair/uninstaller (`setup_gui.py`), Windows installer + PyInstaller + Inno Setup, Linux systemd, Docker Compose, CI on all three OSes | `docs/INSTALL.md`, `docs/INSTALLER.md`, `docs/WINDOWS_COMPAT.md` |
 
 Quick start (any OS, Python 3.10+):
 
@@ -25,6 +25,8 @@ python run_gui.py                  # desktop app
 python -m webcheck_pro --help      # all platform commands (crawl, vuln-sync, research-search, api, worker ...)
 ```
 Windows: `powershell -ExecutionPolicy Bypass -File deploy\windows\install.ps1`.
+Guided per-user install on any OS (with Repair / Uninstall, standard library only): `python setup_gui.py`
+(see `docs/INSTALLER.md`).
 
 **People data policy:** research is about organisations. Individuals appear only in a published professional
 role (registry officers, publication authors, GitHub profiles), with the source shown. There is no person

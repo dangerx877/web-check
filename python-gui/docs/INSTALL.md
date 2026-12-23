@@ -6,7 +6,8 @@ PostgreSQL recommended) under Docker or systemd.
 
 | Use | Recommended | Section |
 |---|---|---|
-| Desktop, Windows | `deploy\windows\install.ps1` or the frozen `WebCheckPro.exe` build | [Windows](#windows) |
+| Desktop, any OS, guided | `python setup_gui.py` – graphical installer with Repair / Uninstall (stdlib only) | `docs/INSTALLER.md` |
+| Desktop, Windows | `deploy\windows\install.ps1`, the frozen `WebCheckPro.exe` build or its `Setup.exe` (Inno Setup) | [Windows](#windows) |
 | Desktop, macOS / Linux | `pip install` into a venv | [macOS](#macos), [Linux desktop](#linux-desktop) |
 | Server, any OS with Docker | `deploy/docker/docker-compose.yml` | [Docker](#docker-compose) |
 | Server, Linux without Docker | `deploy/linux/install.sh` (systemd) | [Linux server](#linux-server-systemd) |
@@ -238,7 +239,10 @@ newer major version than the server. Tests against PostgreSQL: `WCP_TEST_PG_URL=
 
 ## Uninstall
 
-* Windows: delete `%LOCALAPPDATA%\WebCheckPro\venv` and the "WebCheck Pro" shortcuts; your data stays in
+* Installed with `setup_gui.py`: Start Menu / app menu › *Uninstall WebCheck Pro*, Settings › Apps, or
+  `python <location>/installer/setup_gui.py --uninstall [--remove-data]` (keeps your data by default;
+  see `docs/INSTALLER.md`). `Setup.exe` (Inno Setup) installs: Settings › Apps › Uninstall.
+* Windows (`install.ps1`): delete `%LOCALAPPDATA%\WebCheckPro\venv` and the "WebCheck Pro" shortcuts; your data stays in
   `%LOCALAPPDATA%\WebCheckPro\webcheck-pro` until you delete it. Frozen build: delete the folder.
 * pip/venv: delete the venv; data in the platform directories listed above.
 * Linux server: `sudo ./deploy/linux/uninstall.sh` (keeps `/etc/webcheck-pro` and
@@ -247,6 +251,9 @@ newer major version than the server. Tests against PostgreSQL: `WCP_TEST_PG_URL=
   data volumes irreversibly.
 
 ## Verifying an installation
+
+`webcheck-pro doctor` (`--json`) is a read-only health check of config, database (SQLite integrity),
+migrations and the audit chain; `python setup_gui.py --repair` also verifies the installed files.
 
 ```bash
 pip install -r requirements-dev.txt

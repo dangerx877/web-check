@@ -5,6 +5,8 @@ rights are needed; everything is installed per user.
 
 | File | Purpose |
 |---|---|
+| `../../setup_gui.py` | Graphical per-user installer with Repair / Uninstall and an Apps & features entry (`docs/INSTALLER.md`). |
+| `WebCheckPro.iss` | Inno Setup script: packages the PyInstaller build into `dist\WebCheckPro-<version>-Setup.exe` (`iscc /DAppVersion=3.0.0 deploy\windows\WebCheckPro.iss`; per-user; Repair = run Setup again; uninstall asks before deleting data). Built in CI. |
 | `install.ps1` | Per-user installer: venv in `%LOCALAPPDATA%\WebCheckPro\venv`, pip install, `init` + `migrate`, Start Menu / Desktop shortcuts. Re-run to upgrade. |
 | `run_gui.bat` | Start the GUI (installer venv, or this checkout via the `py` launcher). |
 | `run_cli.bat` | Platform CLI (`run_cli.bat --help`, `run_cli.bat scan example.com -p passive`). |
