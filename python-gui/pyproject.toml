@@ -59,7 +59,7 @@ dependencies = [
     "PyJWT>=2.15",
     # exports, analysis, visualisation helpers
     "openpyxl>=3.1",
-    "reportlab>=4.0",
+    "reportlab>=4.0.4",
     "rapidfuzz>=3.0",
     "networkx>=3.0",
     "qrcode[pil]>=7.4",

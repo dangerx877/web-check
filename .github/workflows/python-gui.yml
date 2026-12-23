@@ -116,7 +116,7 @@ jobs:
       - name: Install the oldest allowed versions of the direct dependencies
         run: |
           python -m pip install uv
-          uv pip install --system --resolution lowest-direct -r requirements.txt
+          uv pip install --system --no-build --resolution lowest-direct -r requirements.txt
           uv pip install --system pytest pytest-benchmark
           python -m pip list --format=freeze | grep -iE '^(pyside6|fastapi|starlette|sqlalchemy|cryptography|pyjwt|httpx)=='
       - name: Tests
