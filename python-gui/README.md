@@ -1,3 +1,38 @@
+# WebCheck Pro 3 – Research, Website Analysis & Defensive Security Platform
+
+Version 3 builds a modular platform around the original scanner (described below, unchanged).
+It runs on **Windows, macOS and Linux** as a desktop app, CLI, REST API and Docker services.
+
+| Area | What it does | Docs |
+|---|---|---|
+| Website scan | 29 recon + security checks, grading, HTML/MD/JSON reports | below |
+| Crawler | Authorised recursive crawling, robots.txt, sitemaps, structured data, broken links, duplicates, snapshots and change detection, full-text search | `docs/PLATFORM.md` |
+| Vulnerability intelligence | NVD, CVE List, CWE, CVSS, EPSS, CISA KEV, OSV/GHSA sync; asset inventory, SBOM (CycloneDX/SPDX), matching, risk ranking, remediation, alerts | `docs/VULNINTEL.md` |
+| Business research | SEC EDGAR, GLEIF, Companies House, OpenCorporates, Wikidata, GitHub, OpenAlex, ORCID, Crossref, NPPES, approved directories; ownership graphs, maps, timelines | `docs/RESEARCH_SOURCES.md` |
+| Search & analysis | Boolean/fuzzy/phonetic/geo queries, entity resolution with human review, source reliability, confidence, conflicts, history | `docs/ANALYSIS.md` |
+| AI assistant | Local models (Ollama, LM Studio, llama.cpp) or optional cloud; cited answers, summaries, reports, fact checks | `docs/AI.md` |
+| Platform | SQLite or PostgreSQL, job workers + scheduler, encrypted secrets, hash-chained audit log, RBAC + MFA, privacy controls, backups | `docs/PLATFORM.md` |
+| REST API & exports | FastAPI `/api/v1` with MFA/RBAC/tokens; PDF, CSV, Excel, JSON | `docs/API.md` |
+| Desktop app | Sidebar workspace for every area, dashboards, live job progress, settings, admin | `docs/GUI.md` |
+| Install | Windows installer + PyInstaller, Linux systemd, Docker Compose, CI on all three OSes | `docs/INSTALL.md`, `docs/WINDOWS_COMPAT.md` |
+
+Quick start (any OS, Python 3.10+):
+
+```bash
+pip install -r requirements.txt
+python -m webcheck_pro init        # creates config, database and the first admin
+python run_gui.py                  # desktop app
+python -m webcheck_pro --help      # all platform commands (crawl, vuln-sync, research-search, api, worker ...)
+```
+Windows: `powershell -ExecutionPolicy Bypass -File deploy\windows\install.ps1`.
+
+**People data policy:** research is about organisations. Individuals appear only in a published professional
+role (registry officers, publication authors, GitHub profiles), with the source shown. There is no person
+search by name and location, no merging of a person's profiles across sites, no collection of personal
+contact details, and no LinkedIn or Facebook scraping.
+
+---
+
 # WebCheck Pro – Website OSINT & Security Testing Suite (Python)
 
 A desktop app (PySide6/Qt) and CLI that gathers open-source intelligence about a website and runs

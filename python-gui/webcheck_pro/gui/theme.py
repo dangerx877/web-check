@@ -154,6 +154,19 @@ QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 4px; color:
 #Console { font-family: "DejaVu Sans Mono", "Menlo", "Consolas", monospace; font-size: 9pt; }
 #RawJson { font-family: "DejaVu Sans Mono", "Menlo", "Consolas", monospace; font-size: 9pt; }
 #ElapsedLabel { color: $muted; font-family: "DejaVu Sans Mono", monospace; min-width: 52px; }
+QTabBar { qproperty-usesScrollButtons: false; }
+#Sidebar { background: $surface; border-right: 1px solid $border; }
+#SidebarTitle { font-size: 13pt; font-weight: 800; color: $text; padding: 2px 4px; }
+#SidebarSection { color: $muted; font-size: 8pt; font-weight: 700; letter-spacing: 1px; padding: 8px 6px 2px 6px; }
+#NavList, #WorkspaceList { background: transparent; border: none; }
+#NavList::item, #WorkspaceList::item { padding: 7px 8px; border-radius: 6px; margin: 1px 4px; color: $text; }
+#NavList::item:selected, #WorkspaceList::item:selected { background: $selection; color: $selection_text; }
+#NavList::item:hover:!selected, #WorkspaceList::item:hover:!selected { background: $surface2; }
+#NavList::item:disabled { color: $muted; }
+#UserBadge { color: $muted; padding: 6px; }
+#PageTitle { font-size: 16pt; font-weight: 700; color: $text; }
+#Page { background: $bg; }
+#LoginTitle { font-size: 16pt; font-weight: 800; }
 """)
 
 

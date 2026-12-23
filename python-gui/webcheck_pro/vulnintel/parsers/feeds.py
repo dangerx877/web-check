@@ -319,8 +319,9 @@ def iter_cwe_xml(data: bytes) -> Iterator[dict[str, Any]]:
         from defusedxml.ElementTree import iterparse  # type: ignore
     except ImportError:  # pragma: no cover - stdlib expat does not resolve external entities
         from xml.etree.ElementTree import iterparse  # noqa: S405
-    if b"<!ENTITY" in data[:4096]:
-        raise FeedFormatError("CWE XML with entity declarations refused")
+    upper = data.upper()
+    if b"<!DOCTYPE" in upper or b"<!ENTITY" in upper:   # anywhere, not just the header
+        raise FeedFormatError("CWE XML with DTD/entity declarations refused")
 
     def local(tag: str) -> str:
         return tag.rsplit("}", 1)[-1]
@@ -328,7 +329,8 @@ def iter_cwe_xml(data: bytes) -> Iterator[dict[str, Any]]:
     def text_of(el: Any) -> str:
         return " ".join(" ".join(el.itertext()).split()) if el is not None else ""
 
-    for _ev, el in iterparse(io.BytesIO(data), events=("end",)):
+    # DTD/entity declarations rejected above, so no entity expansion/XXE is possible.
+    for _ev, el in iterparse(io.BytesIO(data), events=("end",)):  # nosec B314
         tag = local(el.tag)
         if tag not in ("Weakness", "Category", "View"):
             continue

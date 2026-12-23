@@ -124,9 +124,11 @@ def _cdx_xml(data: bytes) -> dict[str, Any]:
         from defusedxml.ElementTree import fromstring  # type: ignore
     except ImportError:  # pragma: no cover
         from xml.etree.ElementTree import fromstring  # noqa: S405
-    if b"<!ENTITY" in data[:8192]:
-        raise SbomError("XML with entity declarations refused")
-    root = fromstring(data)
+    upper = data.upper()
+    if b"<!DOCTYPE" in upper or b"<!ENTITY" in upper:   # anywhere, not just the header
+        raise SbomError("XML with DTD/entity declarations refused")
+    # DTD/entity declarations rejected above, so no entity expansion/XXE is possible.
+    root = fromstring(data)  # nosec B314
     m = re.search(r"cyclonedx\.org/schema/bom/([\d.]+)", root.tag)
     ns = root.tag.split("}")[0] + "}" if root.tag.startswith("{") else ""
     comps = []
