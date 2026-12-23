@@ -98,6 +98,13 @@ services:
   api:
     <<: *app
     command: ["api"]
+    environment:
+      <<: *app-env
+      # The API speaks plain HTTP inside the container. That is only safe because the port below is
+      # published on the HOST's loopback address by default. Before exposing it (WCP_API_BIND=0.0.0.0),
+      # put a TLS-terminating reverse proxy in front, or mount a certificate and set
+      # WCP__API__TLS_CERT / WCP__API__TLS_KEY and WCP_API_ALLOW_INSECURE_HTTP=false.
+      WCP_API_ALLOW_INSECURE_HTTP: "${WCP_API_ALLOW_INSECURE_HTTP:-true}"
     ports:
       - "${WCP_API_BIND:-127.0.0.1}:${WCP_API_PUBLISH_PORT:-8765}:8765"
     healthcheck:

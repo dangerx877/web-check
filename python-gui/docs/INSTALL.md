@@ -126,7 +126,10 @@ mkdir -p secrets && chmod 700 secrets
 python3 -c "import secrets;print(secrets.token_urlsafe(32))" > secrets/db_password
 python3 -c "import secrets;print(secrets.token_urlsafe(32))" > secrets/master_passphrase
 printf '%s' 'choose-a-long-admin-password' > secrets/admin_password
-chmod 644 secrets/*                                   # readable inside the containers (see compose header)
+# The app containers run as UID/GID 10001 and Docker mounts secret files with their HOST owner and mode,
+# so give them to that user and keep them private (Linux):
+sudo chown 10001:10001 secrets/* && sudo chmod 400 secrets/*
+# Docker Desktop (Windows/macOS) maps file ownership differently; there use: chmod 644 secrets/*
 docker compose up -d --build
 docker compose ps                                     # api becomes "healthy"
 curl http://127.0.0.1:8765/api/v1/health

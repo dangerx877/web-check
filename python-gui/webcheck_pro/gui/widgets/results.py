@@ -21,6 +21,16 @@ MAX_DISPLAY = 400          # characters shown in the value column (full value co
 VALUE_ROLE = Qt.UserRole + 1
 
 
+class _Ref:
+    """Opaque holder for an item's full value. Storing a dict/list directly with setData() makes PySide6
+    convert the whole nested structure to a QVariant recursively in C++, which overflows the (small,
+    1 MB) Windows thread stack on deeply nested data before Python's recursion limit can intervene."""
+    __slots__ = ("value",)
+
+    def __init__(self, value: Any) -> None:
+        self.value = value
+
+
 def _short(v: str) -> str:
     v = v.replace("\r", "\\r").replace("\n", "\\n")
     return v if len(v) <= MAX_DISPLAY else v[:MAX_DISPLAY] + "…"
@@ -43,7 +53,7 @@ def populate(parent: QTreeWidgetItem | QTreeWidget, key: str, value: Any, depth:
         parent.addChild(item)
     if isinstance(value, dict):
         item.setText(1, f"{{{len(value)}}}")
-        item.setData(1, VALUE_ROLE, value)      # serialised lazily on copy
+        item.setData(1, VALUE_ROLE, _Ref(value))      # serialised lazily on copy
         if depth >= MAX_DEPTH:
             return item
         for i, (k, v) in enumerate(value.items()):
@@ -53,7 +63,7 @@ def populate(parent: QTreeWidgetItem | QTreeWidget, key: str, value: Any, depth:
             populate(item, str(k), v, depth + 1)
     elif isinstance(value, (list, tuple)):
         item.setText(1, f"[{len(value)}]")
-        item.setData(1, VALUE_ROLE, list(value))
+        item.setData(1, VALUE_ROLE, _Ref(list(value)))
         if depth >= MAX_DEPTH:
             return item
         for i, v in enumerate(value):
@@ -187,6 +197,8 @@ class ResultsView(QWidget):
     @staticmethod
     def value_text(item: QTreeWidgetItem) -> str:
         v = item.data(1, VALUE_ROLE)
+        if isinstance(v, _Ref):
+            v = v.value
         if isinstance(v, (dict, list)):
             try:
                 return json.dumps(v, indent=2, default=str, ensure_ascii=False)

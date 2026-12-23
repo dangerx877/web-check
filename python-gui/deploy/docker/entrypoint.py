@@ -33,7 +33,12 @@ def _load_secret_files(env: dict[str, str]) -> None:
             with open(path, encoding="utf-8") as fh:
                 env[target] = fh.read().rstrip("\r\n")
         except OSError as e:
-            sys.exit(f"entrypoint: cannot read {key}={path}: {e}")
+            hint = ""
+            if isinstance(e, PermissionError):
+                hint = (f" -- the container runs as UID {os.getuid()}; on the host run "
+                        "'sudo chown 10001:10001 secrets/* && sudo chmod 400 secrets/*' "
+                        "(Docker Desktop: chmod 644 secrets/*)")
+            sys.exit(f"entrypoint: cannot read {key}={path}: {e}{hint}")
         del env[key]
 
 
