@@ -1,0 +1,3 @@
+# Test fixtures are byte-exact inputs: never convert their line endings on checkout (Windows autocrlf).
+python-gui/tests/**/fixtures/** -text
+python-gui/tests/**/data/** -text

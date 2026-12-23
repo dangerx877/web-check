@@ -276,6 +276,10 @@ def iter_epss_csv(text: str) -> tuple[dict[str, Any], Iterator[dict[str, Any]]]:
             meta[k.strip()] = v.strip()
     else:
         lines.seek(0)
+    pos = lines.tell()                 # skip blank lines before the header (e.g. CR CR LF line endings)
+    while (line := lines.readline()) and not line.strip():
+        pos = lines.tell()
+    lines.seek(pos)
     score_date = (meta.get("score_date") or "")[:10] or None
 
     def rows() -> Iterator[dict[str, Any]]:

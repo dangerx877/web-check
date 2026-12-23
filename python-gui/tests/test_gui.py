@@ -166,7 +166,8 @@ def test_scan_against_vulnerable_server(window, vuln_url):
     # log + history
     assert "Finished" in window.log_view.text()
     assert window.last_history_path is not None and window.last_history_path.exists()
-    assert stat.S_IMODE(window.last_history_path.stat().st_mode) == 0o600
+    if os.name != "nt":                # Windows has no POSIX mode bits; the profile directory's ACL applies
+        assert stat.S_IMODE(window.last_history_path.stat().st_mode) == 0o600
     assert stat.S_IMODE(window.last_history_path.parent.stat().st_mode) == 0o700
 
     # screenshots for visual review
