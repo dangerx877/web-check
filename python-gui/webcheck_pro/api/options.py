@@ -49,6 +49,7 @@ class ApiOptions:
     trust_proxy_headers: bool = False         # honour X-Forwarded-For / X-Forwarded-Proto
     tls_cert: str = ""
     tls_key: str = ""
+    allow_insecure_http: bool = False         # same as --insecure-http (containers behind a TLS proxy)
     behind_tls: bool = False                  # TLS terminated by a reverse proxy -> send HSTS
     hsts_max_age: int = 31536000
     metrics_public: bool = False              # /metrics without authentication (loopback scrapers)

@@ -12,6 +12,7 @@ python -m webcheck_pro user add admin --roles admin        # first user (passwor
 python -m webcheck_pro api                                 # 127.0.0.1:8765, in-process worker
 python -m webcheck_pro api --host 0.0.0.0 --port 8443 --tls-cert cert.pem --tls-key key.pem
 python -m webcheck_pro api --host 0.0.0.0 --insecure-http  # ONLY behind a TLS reverse proxy
+WCP_API_HOST=0.0.0.0 WCP_API_ALLOW_INSECURE_HTTP=true python -m webcheck_pro api   # Docker equivalent
 python -m webcheck_pro api --rotate-jwt-secret             # new signing key; old one still verifies
 ```
 

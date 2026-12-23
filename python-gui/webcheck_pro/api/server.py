@@ -2,7 +2,7 @@
 
 Runs uvicorn programmatically with the default asyncio loop (no uvloop; works on Windows). Binding to a
 non-loopback address requires TLS (``--tls-cert/--tls-key`` or ``api.tls_cert/tls_key``) or the explicit
-``--insecure-http`` flag (e.g. behind a TLS-terminating reverse proxy – then also set
+``--insecure-http`` flag / ``WCP_API_ALLOW_INSECURE_HTTP=true`` (e.g. in a container behind a TLS-terminating reverse proxy – then also set
 ``WCP_API_BEHIND_TLS=true`` for HSTS and ``WCP_API_TRUST_PROXY_HEADERS=true`` for client IPs).
 """
 
@@ -63,11 +63,12 @@ def run_command(platform: Any, args: argparse.Namespace) -> int:
     if bool(cert) != bool(key):
         print("error: --tls-cert and --tls-key must be given together", file=sys.stderr)
         return 2
-    err = check_bind(host, bool(cert), args.insecure_http)
+    insecure = args.insecure_http or opts.allow_insecure_http
+    err = check_bind(host, bool(cert), insecure)
     if err:
         print(f"error: {err}", file=sys.stderr)
         return 2
-    if args.insecure_http and not is_loopback(host) and not cert:
+    if insecure and not is_loopback(host) and not cert:
         print("WARNING: serving plain HTTP on a public interface; credentials are only protected if a TLS "
               "reverse proxy terminates connections in front of this server.", file=sys.stderr)
     import uvicorn

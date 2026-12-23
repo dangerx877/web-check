@@ -52,17 +52,20 @@ def test_resolve_20k_records_with_blocking(benchmark):
 
 
 def test_search_latency_50k_docs(an_sqlite, benchmark):
+    """50k documents over a 5000-word synthetic vocabulary (realistic term selectivity)."""
     p, svc = an_sqlite
     rnd = random.Random(3)
+    vocab = [f"{rnd.choice(WORDS)}{i}" for i in range(5000)]
     docs = []
     for i in range(50_000):
-        words = " ".join(rnd.choice(WORDS) for _ in range(30))
+        words = " ".join(rnd.choice(vocab) for _ in range(40))
         docs.append(Document("bench", str(i), f"{rnd.choice(WORDS).title()} {rnd.choice(SECTOR)} {i}", words,
                              {"country": rnd.choice(COUNTRIES), "epss": round(rnd.random(), 3)}))
     for i in range(0, len(docs), 5000):
         p.search.index_many(docs[i:i + 5000])
     assert p.search.count("bench") == 50_000
-    res = benchmark(lambda: svc.search("orion AND vega country:DE epss:>0.5", ["bench"], page_size=20))
+    q = f"({vocab[10]} OR {vocab[20]} OR {vocab[30]}) country:DE epss:>0.3"
+    res = benchmark(lambda: svc.search(q, ["bench"], page_size=20))
     assert res["total"] > 0
-    assert all(r["fields"]["country"] == "DE" and r["fields"]["epss"] > 0.5 for r in res["results"])
-    assert benchmark.stats.stats.median < 5.0
+    assert all(r["fields"]["country"] == "DE" and r["fields"]["epss"] > 0.3 for r in res["results"])
+    assert benchmark.stats.stats.median < 2.0
