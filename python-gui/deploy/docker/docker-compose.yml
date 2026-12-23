@@ -1,4 +1,4 @@
-# WebCheck Pro 3 – server stack: PostgreSQL 16 + REST API + background workers + scheduler.
+# WebCheck Pro 3 – server stack: PostgreSQL 18 + REST API + background workers + scheduler.
 #
 #   cd python-gui/deploy/docker
 #   cp webcheck.env.example webcheck.env          # non-secret settings (edit)
@@ -54,7 +54,9 @@ x-app: &app
 
 services:
   db:
-    image: postgres:16
+    # Major version: set WCP_PG_IMAGE to keep an existing cluster on its version (e.g. postgres:16);
+    # moving between majors needs a dump/restore - see docs/INSTALL.md, "Upgrading PostgreSQL".
+    image: ${WCP_PG_IMAGE:-postgres:18}
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${WCP_DB_NAME:-webcheck}
@@ -64,7 +66,9 @@ services:
     secrets:
       - db_password
     volumes:
-      - wcp-pgdata:/var/lib/postgresql/data
+      # PostgreSQL 18+ images keep the cluster in a versioned subdirectory (/var/lib/postgresql/<major>/docker),
+      # so the volume is mounted one level up. Images up to 17 used .../data: set WCP_PG_MOUNT for those.
+      - wcp-pgdata:${WCP_PG_MOUNT:-/var/lib/postgresql}
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
       interval: 5s

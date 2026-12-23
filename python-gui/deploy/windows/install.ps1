@@ -4,7 +4,7 @@
     Installs WebCheck Pro 3 for the current Windows user (no administrator rights needed).
 
 .DESCRIPTION
-    * finds Python 3.10+ through the "py" launcher (or python.exe on PATH),
+    * finds Python 3.11+ through the "py" launcher (or python.exe on PATH),
     * creates a virtual environment in %LOCALAPPDATA%\WebCheckPro\venv,
     * installs WebCheck Pro and its dependencies with pip,
     * creates Start Menu and (optionally) Desktop shortcuts for the GUI,
@@ -61,24 +61,24 @@ $AppDir = Join-Path $env:LOCALAPPDATA 'WebCheckPro'
 $VenvDir = Join-Path $AppDir 'venv'
 $VenvPy = Join-Path $VenvDir 'Scripts\python.exe'
 
-# ------------------------------------------------------------------ find Python 3.10+ --
+# ------------------------------------------------------------------ find Python 3.11+ --
 function Test-PythonVersion([string[]]$Cmd) {
     try {
         $exe = $Cmd[0]
         $rest = @()
         if ($Cmd.Length -gt 1) { $rest = $Cmd[1..($Cmd.Length - 1)] }
-        $out = & $exe @rest -c 'import sys; print("%d.%d" % sys.version_info[:2]); sys.exit(0 if sys.version_info >= (3, 10) else 1)' 2>$null
+        $out = & $exe @rest -c 'import sys; print("%d.%d" % sys.version_info[:2]); sys.exit(0 if sys.version_info >= (3, 11) else 1)' 2>$null
         return ($LASTEXITCODE -eq 0) -and $out
     } catch { return $false }
 }
 
 $PyCmd = $null
 if ($Python) {
-    if (-not (Test-PythonVersion @($Python))) { throw "$Python is not Python 3.10 or newer" }
+    if (-not (Test-PythonVersion @($Python))) { throw "$Python is not Python 3.11 or newer" }
     $PyCmd = @($Python)
 } else {
     if (Get-Command py -ErrorAction SilentlyContinue) {
-        foreach ($v in @('-3.13', '-3.12', '-3.11', '-3.10', '-3')) {
+        foreach ($v in @('-3.15', '-3.14', '-3.13', '-3.12', '-3.11', '-3')) {
             if (Test-PythonVersion @('py', $v)) { $PyCmd = @('py', $v); break }
         }
     }
@@ -89,7 +89,7 @@ if ($Python) {
     }
 }
 if (-not $PyCmd) {
-    throw "Python 3.10+ not found. Install it from https://www.python.org/downloads/windows/ " +
+    throw "Python 3.11+ not found. Install it from https://www.python.org/downloads/windows/ " +
           "(tick 'py launcher'), or: winget install Python.Python.3.12"
 }
 $pyExe = $PyCmd[0]

@@ -52,11 +52,10 @@ CATEGORICAL_DARK = ("#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aa
 LIB_SCRIPTS: dict[str, tuple[str, ...]] = {
     "vis-network": ("vis-network/vis-network.min.js",),
     "echarts": ("echarts/echarts.min.js",),
-    "leaflet": ("leaflet/leaflet.js", "leaflet.markercluster/leaflet.markercluster.js"),
+    "leaflet": ("leaflet/leaflet.js", "leaflet.markercluster/leaflet.markercluster-global.js"),
 }
 LIB_STYLES: dict[str, tuple[str, ...]] = {
-    "leaflet": ("leaflet/leaflet.css", "leaflet.markercluster/MarkerCluster.css",
-                "leaflet.markercluster/MarkerCluster.Default.css"),
+    "leaflet": ("leaflet/leaflet.css", "leaflet.markercluster/MarkerCluster.Default.css"),
 }
 BASEMAP_FILE = "naturalearth/ne_110m_countries.geojson"
 

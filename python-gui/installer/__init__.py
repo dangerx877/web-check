@@ -15,7 +15,7 @@ PUBLISHER = "WebCheck Pro contributors"
 MANIFEST_NAME = "install.json"
 MANIFEST_SCHEMA = 1
 INSTALLER_VERSION = "1.0.0"
-MIN_PYTHON = (3, 10)
+MIN_PYTHON = (3, 11)
 LICENSE_NAME = "MIT"
 LICENSE_SUMMARY = (
     "WebCheck Pro is free software under the MIT licence: you may use, copy, modify and distribute it, "

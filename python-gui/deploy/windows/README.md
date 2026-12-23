@@ -1,6 +1,6 @@
 # WebCheck Pro on Windows
 
-Tested on Windows 10 22H2 / Windows 11 (x64) with Python 3.10 – 3.13 from python.org. No administrator
+Tested on Windows 10 22H2 / Windows 11 (x64) with Python 3.11 – 3.15 from python.org. No administrator
 rights are needed; everything is installed per user.
 
 | File | Purpose |
@@ -20,7 +20,7 @@ powershell -ExecutionPolicy Bypass -File deploy\windows\install.ps1
 # options: -Minimal (no QtWebEngine, ~300 MB smaller) -NoDesktopShortcut -Dev -WithPostgres
 ```
 
-The script finds Python through the `py` launcher (`py -3.13` … `py -3.10`), ignoring the Microsoft
+The script finds Python through the `py` launcher (`py -3.15` … `py -3.11`), ignoring the Microsoft
 Store `python.exe` alias. Install Python with `winget install Python.Python.3.12` if it is missing.
 
 ## Where things are

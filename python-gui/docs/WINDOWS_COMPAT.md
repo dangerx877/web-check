@@ -44,9 +44,9 @@ Microsoft Store `python.exe` alias; tests use `pathlib`, `venv` `Scripts\` vs `b
   use the default asyncio loop (tested by `test_uvicorn_standard_skips_uvloop_on_windows`).
 * **tzdata**: required on Windows for `zoneinfo` (no system tz database) – added with a
   `sys_platform == "win32"` marker.
-* **tomllib**: Python 3.10 lacks it – `tomli; python_version < "3.11"`.
+* **tomllib**: in the standard library since Python 3.11 (the minimum).
 * **psycopg[binary]**, **argon2-cffi**, **cryptography**, **rapidfuzz**, **PySide6** ship Windows
-  x64 wheels for Python 3.10–3.13 (no compiler needed).
+  x64 wheels for Python 3.11–3.15 (no compiler needed).
 * **SQLite** default database: WAL mode works on local NTFS; do not put `WCP_HOME` on a network share
   (SQLite locking over SMB is unreliable – use PostgreSQL for shared installs).
 * **Signals**: Windows has no `SIGTERM` delivery from other processes; Ctrl+C / Ctrl+Break stop the

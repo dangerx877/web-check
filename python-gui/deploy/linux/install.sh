@@ -12,7 +12,7 @@
 #
 # Options:
 #   --source DIR        python-gui source tree or a built wheel file (default: this checkout)
-#   --python EXE        Python 3.10+ interpreter used to create the venv (default: python3)
+#   --python EXE        Python 3.11+ interpreter used to create the venv (default: python3)
 #   --workers N         number of worker instances to enable (default: 2)
 #   --database-url URL  store this database URL in webcheck-pro.env (e.g. PostgreSQL; default SQLite)
 #   --admin-user NAME   create this admin user on first install (password read from WCP_ADMIN_PASSWORD
@@ -62,9 +62,9 @@ done
 [ "$(id -u)" -eq 0 ] || die "run as root (sudo $0)"
 case "${WORKERS}" in ''|*[!0-9]*) die "--workers must be a number" ;; esac
 command -v systemctl >/dev/null 2>&1 || die "systemd (systemctl) is required; use Docker otherwise"
-command -v "${PYTHON}" >/dev/null 2>&1 || die "${PYTHON} not found (install python3 >= 3.10 and python3-venv)"
-"${PYTHON}" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)' \
-    || die "Python 3.10+ required, found $("${PYTHON}" -V 2>&1)"
+command -v "${PYTHON}" >/dev/null 2>&1 || die "${PYTHON} not found (install python3 >= 3.11 and python3-venv)"
+"${PYTHON}" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)' \
+    || die "Python 3.11+ required, found $("${PYTHON}" -V 2>&1)"
 "${PYTHON}" -c 'import venv, ensurepip' 2>/dev/null \
     || die "the venv module is missing (Debian/Ubuntu: apt install python3-venv)"
 [ -e "${SOURCE}" ] || die "source not found: ${SOURCE}"

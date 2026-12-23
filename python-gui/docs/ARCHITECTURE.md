@@ -1,6 +1,6 @@
 # WebCheck Pro – architecture contract (read before writing code)
 
-Package: `python-gui/webcheck_pro/` (run everything from `python-gui/`). Python 3.10+.
+Package: `python-gui/webcheck_pro/` (run everything from `python-gui/`). Python 3.11+.
 Dependencies (already installed): PySide6, httpx, dnspython, cryptography, pytest. Don't add others.
 
 ## Core (DONE – do not modify without being asked; report needed changes instead)

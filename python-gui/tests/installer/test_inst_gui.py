@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 def tk_python() -> str | None:
     for cand in (sys.executable, "/usr/bin/python3.12", "/usr/bin/python3"):
         if cand and Path(cand).exists():
-            r = subprocess.run([cand, "-c", "import sys, tkinter; sys.exit(0 if sys.version_info >= (3, 10) else 1)"],
+            r = subprocess.run([cand, "-c", "import sys, tkinter; sys.exit(0 if sys.version_info >= (3, 11) else 1)"],
                                capture_output=True)
             if r.returncode == 0:
                 return cand
@@ -30,7 +30,7 @@ def runner():
         pytest.skip("needs Linux + xvfb-run")
     py = tk_python()
     if not py:
-        pytest.skip("no Python >= 3.10 with tkinter")
+        pytest.skip("no Python >= 3.11 with tkinter")
     return py
 
 

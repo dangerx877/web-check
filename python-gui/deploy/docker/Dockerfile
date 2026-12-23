@@ -4,7 +4,7 @@
 #
 # Build (from python-gui/):   docker build -f deploy/docker/Dockerfile -t webcheck-pro:3.0.0 .
 # Run:                        see deploy/docker/docker-compose.yml and docs/INSTALL.md
-ARG PYTHON_IMAGE=python:3.12-slim
+ARG PYTHON_IMAGE=python:3.14-slim
 
 # --------------------------------------------------------------------------- builder --
 FROM ${PYTHON_IMAGE} AS builder

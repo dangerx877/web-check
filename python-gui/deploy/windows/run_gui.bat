@@ -10,7 +10,7 @@ where pyw >nul 2>nul
 if not errorlevel 1 goto launcher
 where pythonw >nul 2>nul
 if not errorlevel 1 goto plain
-echo Python 3.10+ not found. Run deploy\windows\install.ps1 or install Python from python.org.
+echo Python 3.11+ not found. Run deploy\windows\install.ps1 or install Python from python.org.
 pause
 exit /b 1
 

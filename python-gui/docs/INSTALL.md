@@ -12,7 +12,7 @@ PostgreSQL recommended) under Docker or systemd.
 | Server, any OS with Docker | `deploy/docker/docker-compose.yml` | [Docker](#docker-compose) |
 | Server, Linux without Docker | `deploy/linux/install.sh` (systemd) | [Linux server](#linux-server-systemd) |
 
-Requirements: **Python 3.10 – 3.13** (64-bit). About 600 MB disk for the full GUI (PySide6 with
+Requirements: **Python 3.11 – 3.15** (64-bit). About 600 MB disk for the full GUI (PySide6 with
 QtWebEngine), ~150 MB for a headless server install.
 
 ### Requirement files
@@ -47,7 +47,7 @@ cd python-gui                               # the extracted zip / git checkout
 powershell -ExecutionPolicy Bypass -File deploy\windows\install.ps1
 ```
 
-The script finds Python 3.10+ through the `py` launcher (install Python from python.org with the
+The script finds Python 3.11+ through the `py` launcher (install Python from python.org with the
 "py launcher" option, or `winget install Python.Python.3.12`), creates
 `%LOCALAPPDATA%\WebCheckPro\venv`, installs the dependencies, runs `webcheck-pro init` and `migrate`,
 and creates Start Menu and Desktop shortcuts. No administrator rights are needed.
@@ -115,9 +115,9 @@ Headless machines: `QT_QPA_PLATFORM=offscreen` for tests; servers use the headle
 
 ## Docker compose
 
-Files: `deploy/docker/Dockerfile` (multi-stage, `python:3.12-slim`, non-root uid 10001, no Qt,
+Files: `deploy/docker/Dockerfile` (multi-stage, `python:3.14-slim`, non-root uid 10001, no Qt,
 `HEALTHCHECK` on `/api/v1/health`, read-only root FS, state in the `/data` volume = `WCP_HOME`),
-`deploy/docker/docker-compose.yml` (PostgreSQL 16 with healthcheck + named volume, one-shot
+`deploy/docker/docker-compose.yml` (PostgreSQL 18 with healthcheck + named volume, one-shot
 `bootstrap`, `api`, scalable `worker`, `scheduler`).
 
 ```bash
@@ -147,6 +147,36 @@ docker compose run --rm api user list                 # any CLI command: docker 
   PostgreSQL versions and into SQLite). For native dumps use `docker compose exec db pg_dump ...`.
 * Automatic backups: `WCP__BACKUPS__SCHEDULE=15 3 * * *` in `webcheck.env` (run by the scheduler into
   `/data/data/backups`). Back up the `wcp-data` volume too (it contains `config/master.key`).
+
+
+### Upgrading PostgreSQL (major version)
+
+New stacks use PostgreSQL 18. A volume created by an older stack (PostgreSQL 16, WebCheck Pro 3.0.0) keeps
+working unchanged if you pin it in `deploy/docker/.env`. Compose reads that file for the variables used in
+`docker-compose.yml` itself; `webcheck.env` only configures the app containers:
+
+```bash
+WCP_PG_IMAGE=postgres:16
+WCP_PG_MOUNT=/var/lib/postgresql/data
+```
+
+To move it to 18 (PostgreSQL data files are not compatible between major versions), use the app's own
+portable backup. Use `docker compose run`, not `exec`: `run` goes through the image's entrypoint, which
+loads the secrets.
+
+```bash
+cd python-gui/deploy/docker
+docker compose run --rm api backup --method logical --dir /data/upgrade create
+#   -> prints "backup written: /data/upgrade/wcp-backup-<timestamp>.wcpbak": note the file name
+docker compose down                                   # keeps the wcp-data volume with /data/upgrade
+docker volume rm webcheck-pro_wcp-pgdata              # only the PostgreSQL volume
+# remove WCP_PG_IMAGE / WCP_PG_MOUNT from .env, then:
+docker compose up -d
+docker compose run --rm api restore --yes /data/upgrade/wcp-backup-<timestamp>.wcpbak
+docker compose run --rm api audit verify              # the audit hash chain must verify
+```
+
+This exact sequence was tested from PostgreSQL 16.16 to 18.7 (scans and audit log restored, chain intact).
 
 ## Linux server (systemd)
 

@@ -1,0 +1,29 @@
+# Dependabot: free automatic update pull requests. Security updates are also enabled per repository in
+# Settings > Code security ("Dependabot security updates").
+version: 2
+updates:
+  # WebCheck Pro Python dependencies (pyproject.toml + requirements*.txt). Minimum versions only move
+  # when a pull request is merged; CI tests both the newest and the oldest allowed versions.
+  - package-ecosystem: pip
+    directory: /python-gui
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      python-minor-and-patch:
+        update-types: [minor, patch]
+
+  # Pinned GitHub Actions (SHA + version comment) in all workflows.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # Base image of the WebCheck Pro container.
+  - package-ecosystem: docker
+    directory: /python-gui/deploy/docker
+    schedule:
+      interval: weekly

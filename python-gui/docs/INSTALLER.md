@@ -5,7 +5,7 @@ and Linux, repairs an installation and removes it again. It runs **before** the 
 only the Python standard library (tkinter/ttk, venv, subprocess, json, hashlib, zipfile, shutil). Every
 step really runs; pip's output is streamed live into the window and into a log file.
 
-Requirements: Python **3.10+** (64-bit). tkinter ships with the python.org installers for Windows and
+Requirements: Python **3.11+** (64-bit). tkinter ships with the python.org installers for Windows and
 macOS. Some Linux distributions package it separately – Setup prints the exact fix
 (`sudo apt install python3-tk`, `sudo dnf install python3-tkinter`, `sudo pacman -S tk`, ...) and offers
 the console mode instead.
@@ -75,7 +75,7 @@ On Linux the program is deliberately *not* put into `~/.local/share/webcheck-pro
 data folder (database, backups), and keeping them apart means removing the program can never touch
 user data by accident. `WCP_HOME` relocates the data as usual.
 
-Install steps (each shown with its real output): check Python ≥ 3.10 and venv/ensurepip → prepare the
+Install steps (each shown with its real output): check Python ≥ 3.11 and venv/ensurepip → prepare the
 folder → `python -m venv <location>/venv` (the interpreter running Setup) → upgrade pip → build the
 wheel from the source folder (a copy, so the checkout stays clean; kept in `installer/packages/` for
 Repair) → `pip install --force-reinstall --no-deps <wheel>` → `pip install -r requirements-selected.txt`

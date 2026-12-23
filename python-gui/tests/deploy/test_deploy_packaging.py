@@ -37,10 +37,11 @@ def _req_lines(path: Path) -> list[str]:
 def test_project_metadata():
     assert PROJECT["name"] == "webcheck-pro"
     assert PROJECT["version"] == "3.0.0"
-    assert PROJECT["requires-python"] == ">=3.10"
+    assert PROJECT["requires-python"] == ">=3.11"
     cls = PROJECT["classifiers"]
     for c in ("Operating System :: Microsoft :: Windows", "Operating System :: MacOS",
-              "Operating System :: POSIX :: Linux", "Programming Language :: Python :: 3.10"):
+              "Operating System :: POSIX :: Linux", "Programming Language :: Python :: 3.11",
+              "Programming Language :: Python :: 3.15"):
         assert c in cls
 
 
@@ -48,11 +49,10 @@ def test_dependencies_platform_markers():
     deps = PROJECT["dependencies"]
     names = {_req_name(d) for d in deps}
     for n in ("pyside6", "httpx", "fastapi", "uvicorn", "openpyxl", "reportlab", "rapidfuzz", "networkx",
-              "qrcode", "pyjwt", "python-multipart", "sqlalchemy", "cryptography", "tomli", "tzdata"):
+              "qrcode", "pyjwt", "python-multipart", "sqlalchemy", "cryptography", "starlette", "tzdata"):
         assert n in names, n
     assert "pyside6-essentials" not in names          # full PySide6 (QtWebEngine for viz)
-    tomli = next(d for d in deps if _req_name(d) == "tomli")
-    assert "python_version < '3.11'" in tomli
+    assert "tomli" not in names                       # tomllib is in the standard library from 3.11
     tz = next(d for d in deps if _req_name(d) == "tzdata")
     assert "sys_platform == 'win32'" in tz
     extras = PROJECT["optional-dependencies"]
@@ -143,7 +143,9 @@ def test_compose_file_structure():
     doc = yaml.safe_load((DEPLOY / "docker" / "docker-compose.yml").read_text(encoding="utf-8"))
     svc = doc["services"]
     assert set(svc) >= {"db", "bootstrap", "api", "worker", "scheduler"}
-    assert svc["db"]["image"] == "postgres:16" and "healthcheck" in svc["db"]
+    assert svc["db"]["image"] == "${WCP_PG_IMAGE:-postgres:18}" and "healthcheck" in svc["db"]
+    # PostgreSQL 18+ images keep PGDATA under /var/lib/postgresql/<major>/docker: mount the parent
+    assert "wcp-pgdata:${WCP_PG_MOUNT:-/var/lib/postgresql}" in svc["db"]["volumes"]
     assert any("pgdata" in v for v in svc["db"]["volumes"])
     assert svc["worker"]["deploy"]["replicas"]
     assert svc["api"]["depends_on"]["bootstrap"]["condition"] == "service_completed_successfully"
@@ -162,7 +164,7 @@ def test_compose_file_structure():
 
 def test_dockerfile_conventions():
     df = (DEPLOY / "docker" / "Dockerfile").read_text(encoding="utf-8")
-    assert "python:3.12-slim" in df
+    assert "python:3.14-slim" in df
     assert df.count("FROM ") >= 2                       # multi-stage
     assert re.search(r"^USER\s+webcheck", df, re.M)
     assert "HEALTHCHECK" in df and "VOLUME [\"/data\"]" in df and "WCP_HOME=/data" in df
@@ -249,7 +251,7 @@ def test_install_ps1():
     data.decode("ascii")             # Windows PowerShell 5.1 reads BOM-less scripts as ANSI
     text = data.decode("ascii")
     for needle in ("LOCALAPPDATA", "WebCheckPro", "venv", "WScript.Shell", "py", "-m venv", "WithPostgres",
-                   "init", "migrate", "(3, 10)"):
+                   "init", "migrate", "(3, 11)"):
         assert needle in text, needle
 
 
@@ -273,10 +275,28 @@ def test_ci_workflow():
     doc = yaml.safe_load(wf.read_text(encoding="utf-8"))
     on = doc.get("on", doc.get(True))
     assert "python-gui/**" in on["push"]["paths"]
-    m = doc["jobs"]["test"]["strategy"]["matrix"]
-    assert set(m["os"]) == {"ubuntu-latest", "windows-latest", "macos-latest"}
-    assert set(m["python"]) == {"3.10", "3.12"}
+    jobs = doc["jobs"]
+    inc = jobs["test"]["strategy"]["matrix"]["include"]
+    assert {(i["os"], i["python"]) for i in inc} >= {("ubuntu-latest", "3.11"), ("ubuntu-latest", "3.15"),
+                                                       ("windows-latest", "3.11"), ("windows-latest", "3.15")}
+    assert set(jobs["test-macos"]["strategy"]["matrix"]["python"]) == {"3.11", "3.15"}
+    # the Windows Setup.exe build must not wait for (often scarce) macOS runners
+    assert "test-macos" not in jobs["build"]["needs"] and "test" in jobs["build"]["needs"]
+    assert "lowest-direct" in str(jobs["lowest-deps"]["steps"])
     assert doc["defaults"]["run"]["working-directory"] == "python-gui"
-    assert doc["jobs"]["postgres"]["services"]["postgres"]["image"] == "postgres:16"
-    assert "WCP_TEST_PG_URL" in doc["jobs"]["postgres"]["env"]
+    assert jobs["postgres"]["services"]["postgres"]["image"] == "postgres:${{ matrix.pg }}"
+    assert {"15", "18", "19"} <= set(jobs["postgres"]["strategy"]["matrix"]["pg"])
+    assert "WCP_TEST_PG_URL" in jobs["postgres"]["env"]
     assert {"lint", "build", "docker"} <= set(doc["jobs"])
+
+
+def test_workflow_actions_pinned_to_commit_sha():
+    """Third-party code in CI runs with repository tokens: every `uses:` is pinned to a full commit SHA."""
+    import re
+    wfdir = ROOT.parent / ".github" / "workflows"
+    files = [wfdir / n for n in ("python-gui.yml", "python-gui-release.yml", "codeql.yml", "scorecard.yml")]
+    if not all(f.is_file() for f in files):
+        pytest.skip("not in the full repository checkout")
+    for f in files:
+        for ref in re.findall(r"^\s*(?:-\s*)?uses:\s*(\S+)", f.read_text(encoding="utf-8"), re.M):
+            assert re.fullmatch(r"[\w.-]+/[\w./-]+@[0-9a-f]{40}", ref), f"{f.name}: {ref} is not SHA-pinned"

@@ -1,8 +1,9 @@
 # Development, CI and packaging tools (on top of requirements.txt).
 #   pip install -r requirements.txt -r requirements-dev.txt
 -r requirements.txt
-pytest>=7.4
+pytest>=8.0
 pytest-benchmark>=4.0
-bandit>=1.7
+bandit>=1.8
+pip-audit>=2.9
 # PyInstaller is only needed for deploy/pyinstaller/build.py (frozen Windows/macOS/Linux builds).
-pyinstaller>=6.3; python_version < "3.14"
+pyinstaller>=6.22

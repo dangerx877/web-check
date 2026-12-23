@@ -14,9 +14,9 @@ It runs on **Windows, macOS and Linux** as a desktop app, CLI, REST API and Dock
 | Platform | SQLite or PostgreSQL, job workers + scheduler, encrypted secrets, hash-chained audit log, RBAC + MFA, privacy controls, backups | `docs/PLATFORM.md` |
 | REST API & exports | FastAPI `/api/v1` with MFA/RBAC/tokens; PDF, CSV, Excel, JSON | `docs/API.md` |
 | Desktop app | Sidebar workspace for every area, dashboards, live job progress, settings, admin | `docs/GUI.md` |
-| Install | Graphical installer/repair/uninstaller (`setup_gui.py`), Windows installer + PyInstaller + Inno Setup, Linux systemd, Docker Compose, CI on all three OSes | `docs/INSTALL.md`, `docs/INSTALLER.md`, `docs/WINDOWS_COMPAT.md` |
+| Install | Graphical installer/repair/uninstaller (`setup_gui.py`), Windows installer + PyInstaller + Inno Setup, Linux systemd, Docker Compose, CI on all three OSes | `docs/INSTALL.md`, `docs/INSTALLER.md`, `docs/WINDOWS_COMPAT.md`, `docs/RELEASING.md` |
 
-Quick start (any OS, Python 3.10+):
+Quick start (any OS, Python 3.11+):
 
 ```bash
 pip install -r requirements.txt
