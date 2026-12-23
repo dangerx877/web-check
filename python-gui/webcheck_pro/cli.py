@@ -248,26 +248,31 @@ def main(argv: Sequence[str] | None = None) -> int:
         return EXIT_ERROR
 
     result: dict[str, Any] = {}
+    # An explicit "finished" event, not Thread.is_alive(): a Ctrl-C that interrupts Thread.join() can leave
+    # the thread reported as dead while it is still running (seen on macOS CI), losing the partial report.
+    finished = threading.Event()
 
     def _run() -> None:
         try:
             result["report"] = scanner.run()
         except BaseException as e:  # noqa: BLE001
             result["error"] = e
+        finally:
+            finished.set()
 
     worker = threading.Thread(target=_run, name="wcp-scan", daemon=True)
     cancelled = False
     try:
         worker.start()  # inside the try: a Ctrl-C right after start must still cancel cleanly
-        while worker.is_alive():
-            worker.join(0.2)
+        while not finished.wait(0.2):
+            pass
     except KeyboardInterrupt:
         cancelled = True
         err.print(err.c("\nCancelling scan… (press Ctrl-C again to abort immediately)", "warn"))
         scanner.cancel()
         try:
-            while worker.is_alive():
-                worker.join(0.2)
+            while not finished.wait(0.2):
+                pass
         except KeyboardInterrupt:
             err.print("Aborted.")
             return EXIT_CANCELLED

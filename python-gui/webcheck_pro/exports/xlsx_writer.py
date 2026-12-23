@@ -74,7 +74,8 @@ def _cell(ws: Any, value: Any, col: Column) -> WriteOnlyCell:
         c = WriteOnlyCell(ws, v)
         c.number_format = "yyyy-mm-dd"
         return c
-    text = _clean_str(to_text(v))
+    # CR/CRLF -> LF: openpyxl versions differ in how they store a bare CR, so normalise ourselves
+    text = _clean_str(to_text(v)).replace("\r\n", "\n").replace("\r", "\n")
     c = WriteOnlyCell(ws, text)
     c.data_type = "s"           # never a formula, whatever the text starts with
     if "\n" in text:

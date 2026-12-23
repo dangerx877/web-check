@@ -73,7 +73,11 @@ class VizError(ValueError):
 def clean_value(value: Any, *, depth: int = 0) -> Any:
     """Convert arbitrary Python data into JSON-safe primitives (bounded, NaN-free)."""
     if depth > 12:
-        return str(value)[:MAX_STRING]
+        if isinstance(value, Mapping):
+            return f"{{… {len(value)} keys}}"
+        if isinstance(value, (list, tuple, set, frozenset)):
+            return f"[… {len(value)} items]"
+        return value[:MAX_STRING] if isinstance(value, str) else type(value).__name__
     if value is None or isinstance(value, bool):
         return value
     if isinstance(value, int):

@@ -310,11 +310,14 @@ class BackupManager:
             raise BackupError("including the master key requires passphrase encryption")
         if method == "auto":
             method = "sqlite" if db.is_sqlite and db.sqlite_path else (
-                "pg_dump" if db.is_postgres and shutil.which("pg_dump") else "logical")
+                "pg_dump" if db.is_postgres and self.pg_tools_match() else "logical")
         if method == "sqlite" and not (db.is_sqlite and db.sqlite_path):
             raise BackupError("method 'sqlite' needs a file-based SQLite database")
         if method == "pg_dump" and not db.is_postgres:
             raise BackupError("method 'pg_dump' needs PostgreSQL")
+        if method == "pg_dump" and not self.pg_tools_match():
+            raise BackupError(f"pg_dump {self.pg_tool_major() or 'not found'} does not match PostgreSQL server "
+                              f"{self.pg_server_major()}: install the matching client tools or use method='logical'")
         dest = ensure_dir(dest_dir or self.directory)
         now = _dt.datetime.now(_dt.timezone.utc)
         stem = f"wcp-backup-{now.strftime('%Y%m%dT%H%M%S')}-{uuid.uuid4().hex[:6]}"
@@ -397,6 +400,39 @@ class BackupManager:
             env["PGPASSWORD"] = u.password
         dsn = u.set(drivername="postgresql", password=None).render_as_string(hide_password=False)
         return dsn, env
+
+    def pg_tool_major(self, tool: str = "pg_dump") -> int | None:
+        """Major version of the pg_dump/pg_restore on PATH (``pg_dump (PostgreSQL) 17.2`` -> 17)."""
+        exe = shutil.which(tool)
+        if not exe:
+            return None
+        try:
+            r = subprocess.run([exe, "--version"], capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", timeout=30)
+        except (OSError, subprocess.SubprocessError):
+            return None
+        for tok in r.stdout.split():
+            head = tok.split(".")[0]
+            if head.isdigit():
+                return int(head)
+        return None
+
+    def pg_server_major(self) -> int | None:
+        from sqlalchemy import text
+        try:
+            with self.platform.db.engine.connect() as conn:
+                return int(conn.execute(text("SHOW server_version_num")).scalar()) // 10000
+        except Exception:  # noqa: BLE001
+            return None
+
+    def pg_tools_match(self) -> bool:
+        """pg_dump/pg_restore are only safe at the server's major version: a newer pg_dump writes settings
+        (e.g. ``transaction_timeout`` in 17) that an older server rejects on restore, and an older one
+        refuses to dump a newer server. On a mismatch, automatic backups use the portable logical export."""
+        if not self.platform.db.is_postgres:
+            return False
+        server = self.pg_server_major()
+        return server is not None and self.pg_tool_major("pg_dump") == server == self.pg_tool_major("pg_restore")
 
     def _pg_dump(self, out: Path) -> None:
         dsn, env = self._pg_url_env()

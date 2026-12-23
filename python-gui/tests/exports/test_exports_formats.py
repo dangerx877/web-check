@@ -70,7 +70,7 @@ def test_xlsx_types_no_formulas_and_styling(tmp_path):
     assert ws.freeze_panes == "A2" and ws.auto_filter.ref == f"A1:F{len(DANGEROUS) + 1}"
     for i, d in enumerate(DANGEROUS, start=2):
         c = ws.cell(i, 1)
-        assert c.data_type == "s" and c.value == d.replace("\r", "_x000D_") or c.value == d
+        assert c.data_type == "s" and c.value == d.replace("\r\n", "\n").replace("\r", "\n")
     assert ws["B2"].value == "HIGH" and isinstance(ws["C2"].value, int) and ws["D2"].value == 1.5
     assert ws["E2"].value is True and isinstance(ws["F2"].value, dt.datetime)
     assert ws.conditional_formatting and ws.column_dimensions["A"].width >= 8

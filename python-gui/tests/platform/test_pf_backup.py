@@ -119,6 +119,17 @@ def test_pg_dump_roundtrip(make_platform, backend, tmp_path):
     if backend[0] is None:
         pytest.skip("PostgreSQL only")
     p = make_platform()
+    if not p.backup.pg_tools_match():
+        # auto mode must then fall back to the portable logical export (and still round-trip)
+        _seed(p)
+        info = p.backup.create(tmp_path / "bk")
+        assert info.method == "logical"
+        with pytest.raises(BackupError, match="does not match"):
+            p.backup.create(tmp_path / "bk2", method="pg_dump")
+        p.security.delete_user("alice")
+        p.backup.restore(info.path)
+        _check(p)
+        return
     _seed(p)
     info = p.backup.create(tmp_path / "bk")
     assert info.method == "pg_dump"
@@ -142,3 +153,20 @@ def test_prune_and_scheduled_backup(sqlite_platform, tmp_path):
     job = p.jobs.get(jid)
     assert job.status == "succeeded", job.error
     assert len(p.backup.list()) == 2 and job.result["pruned"]
+
+
+def test_pg_version_mismatch_falls_back_to_logical(make_platform, backend, tmp_path, monkeypatch):
+    """A pg_dump newer than the server (e.g. 17 vs 16 on CI) must not be used automatically."""
+    if backend[0] is None:
+        pytest.skip("PostgreSQL only")
+    p = make_platform()
+    monkeypatch.setattr(type(p.backup), "pg_tool_major", lambda self, tool="pg_dump": 99)
+    assert not p.backup.pg_tools_match()
+    _seed(p)
+    info = p.backup.create(tmp_path / "bk")
+    assert info.method == "logical"
+    with pytest.raises(BackupError, match="does not match"):
+        p.backup.create(tmp_path / "bk2", method="pg_dump")
+    p.security.delete_user("alice")
+    p.backup.restore(info.path)
+    _check(p)
