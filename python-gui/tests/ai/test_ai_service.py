@@ -7,7 +7,7 @@ import re
 
 import pytest
 
-from conftest import MockLLM, source_ids, source_text
+from ai_helpers import MockLLM, source_ids, source_text
 from webcheck_pro.ai import AIInvalidOutput, AIPrivacyRefused, AIService
 
 

@@ -71,7 +71,8 @@ class Matcher:
             for name in filter(None, [f"{c.vendor} {c.product}".strip(), c.product, pkg.split(":")[-1] if pkg else ""]):
                 al = lookup_alias(name)
                 if al:
-                    cpes.append((al.vendor, al.product, 0.85, f"name '{name}' -> {al.vendor}:{al.product}"))
+                    if al.vendor and al.product:      # package-only aliases carry no CPE
+                        cpes.append((al.vendor, al.product, 0.85, f"name '{name}' -> {al.vendor}:{al.product}"))
                     if not eco and al.ecosystem:
                         eco, pkg = al.ecosystem, al.package
                     break

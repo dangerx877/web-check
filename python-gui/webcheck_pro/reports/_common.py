@@ -5,10 +5,13 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from ..core.models import Severity
+
 SEVERITIES = ["CRITICAL", "HIGH", "MEDIUM", "LOW", "INFO"]
 SEV_RANK = {s: i for i, s in enumerate(reversed(SEVERITIES))}   # INFO=0 .. CRITICAL=4
-SEV_COLORS = {"INFO": "#6e7781", "LOW": "#2f81f7", "MEDIUM": "#d29922", "HIGH": "#f0883e", "CRITICAL": "#da3633"}
-GRADE_COLORS = {"A": "#1a7f37", "B": "#4c9a2a", "C": "#d29922", "D": "#f0883e", "E": "#e5534b", "F": "#da3633"}
+SEV_COLORS = {s.name: s.color for s in Severity}   # white text on these reaches WCAG AA (4.5:1)
+# grade badges carry white text (the 12px score too), so each colour reaches WCAG AA (4.5:1) with white
+GRADE_COLORS = {"A": "#1a7f37", "B": "#3b7d23", "C": "#9a6700", "D": "#bc4c00", "E": "#b62324", "F": "#da3633"}
 
 MAX_STR = 2000        # characters shown for a single string value
 MAX_ITEMS = 200       # list items / dict keys rendered per container

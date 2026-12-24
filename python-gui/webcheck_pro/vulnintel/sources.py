@@ -331,6 +331,8 @@ class Syncer:
         except Exception as e:
             self.state.save(key, last_error=f"{type(e).__name__}: {e}"[:4000])
             raise
+        if isinstance(stats, dict) and stats.get("skipped"):
+            log.warning("vulnintel sync %s: skipped %d malformed record(s)", source, stats["skipped"])
         self.state.save(key, last_success=utcnow(), last_error="", last_stats=stats)
         return stats
 
@@ -340,7 +342,8 @@ class Syncer:
         totals: dict[str, int] = {"pages": 0}
         if payload.get("cve_ids"):
             for cid in payload["cve_ids"]:
-                advs, _ = P.parse_nvd_page(conn.page({"cveId": cid}))
+                advs, meta = P.parse_nvd_page(conn.page({"cveId": cid}))
+                totals["skipped"] = totals.get("skipped", 0) + int(meta.get("skipped") or 0)
                 self._upsert(advs, totals)
             return totals
         st = self.state.get("nvd")
@@ -371,15 +374,17 @@ class Syncer:
                     params.update(lastModStartDate=ws, lastModEndDate=we)
                 data = conn.page(params)
                 advs, meta = P.parse_nvd_page(data)
+                skipped = int(meta.get("skipped") or 0)
+                totals["skipped"] = totals.get("skipped", 0) + skipped
                 self._upsert(advs, totals)
                 totals["pages"] += 1
                 total = int(meta.get("totalResults") or 0)
-                idx += int(meta.get("resultsPerPage") or len(advs) or per_page)
+                idx += int(meta.get("resultsPerPage") or (len(advs) + skipped) or per_page)
                 cursor.update(window=wi, start_index=idx)
                 self.state.save("nvd", cursor=dict(cursor))
                 frac = (wi + min(1.0, idx / total if total else 1.0)) / len(windows)
                 self.progress(frac, f"NVD window {wi + 1}/{len(windows)}: {min(idx, total)}/{total}")
-                if idx >= total or not advs:
+                if idx >= total or not (advs or skipped):
                     break
         self.state.save("nvd", cursor={"last_modified": started})
         return totals
@@ -393,7 +398,7 @@ class Syncer:
             for cid in payload["cve_ids"]:
                 rec = conn.fetch(cid)
                 if rec:
-                    a = P.parse_cve5(rec)
+                    a = _parse_or_skip(P.parse_cve5, rec, totals)
                     if a:
                         advs.append(a)
                         totals["fetched"] += 1
@@ -421,7 +426,7 @@ class Syncer:
             self.check()
             rec = conn.fetch(cid)
             if rec:
-                a = P.parse_cve5(rec)
+                a = _parse_or_skip(P.parse_cve5, rec, totals)
                 if a:
                     batch.append(a)
                     totals["fetched"] += 1
@@ -447,10 +452,7 @@ class Syncer:
             members = archives.iter_zip(src, name_filter=lambda n: "/CVE-" in n and n.endswith(".json"))
             for name, data in members:
                 self.check()
-                try:
-                    a = P.parse_cve5(json.loads(data))
-                except (ValueError, FeedFormatError):
-                    continue
+                a = _parse_or_skip(lambda d: P.parse_cve5(json.loads(d)), data, totals)
                 if a:
                     batch.append(a)
                     totals["fetched"] += 1
@@ -593,7 +595,8 @@ class Syncer:
                 last_err = HttpStatusError(r)
                 continue
             advs, meta = P.parse_kev(r.json())
-            totals: dict[str, Any] = {"entries": len(advs), "url": url, "catalogVersion": meta.get("catalogVersion")}
+            totals: dict[str, Any] = {"entries": len(advs), "url": url, "catalogVersion": meta.get("catalogVersion"),
+                                      "skipped": int(meta.get("skipped") or 0)}
             for i in range(0, len(advs), BATCH):
                 self.check()
                 self._upsert(advs[i:i + BATCH], totals)
@@ -618,7 +621,8 @@ class Syncer:
             self.check()
             self.progress(i / max(1, len(ecos)), f"OSV {eco}")
             if payload.get("ids"):
-                advs = [P.parse_osv(r) for r in (conn.record(eco, vid) for vid in payload["ids"]) if r]
+                advs = [a for a in (_parse_or_skip(P.parse_osv, r, totals)
+                                    for r in (conn.record(eco, vid) for vid in payload["ids"]) if r) if a]
                 self._upsert(advs, totals)
                 continue
             self._osv_ecosystem(conn, eco, totals, bool(payload.get("full")))
@@ -646,8 +650,8 @@ class Syncer:
                     for vid in ids:
                         self.check()
                         rec = conn.record(eco, vid.split("/")[-1])
-                        if rec:
-                            a = P.parse_osv(rec)
+                        a = _parse_or_skip(P.parse_osv, rec, totals) if rec else None
+                        if a:
                             batch.append(a)
                             newest = max(newest, a.modified or newest)
                         if len(batch) >= BATCH:
@@ -670,9 +674,8 @@ class Syncer:
             n = 0
             members = archives.iter_zip(dl.path, name_filter=lambda nm: nm.endswith(".json"))
             for _name, data in members:
-                try:
-                    a = P.parse_osv(json.loads(data))
-                except (ValueError, FeedFormatError):
+                a = _parse_or_skip(lambda d: P.parse_osv(json.loads(d)), data, totals)
+                if a is None:
                     continue
                 batch.append(a)
                 n += 1
@@ -704,7 +707,8 @@ class Syncer:
         totals: dict[str, Any] = {"pages": 0}
         for page in conn.pages(params):
             self.check()
-            advs = [P.parse_ghsa_rest(item) for item in page if isinstance(item, dict) and item.get("ghsa_id")]
+            advs = [a for a in (_parse_or_skip(P.parse_ghsa_rest, item, totals) for item in page
+                                if isinstance(item, dict) and item.get("ghsa_id")) if a]
             self._upsert(advs, totals)
             totals["pages"] += 1
             self.progress(0.5, f"GitHub advisories: page {totals['pages']}")
@@ -712,6 +716,16 @@ class Syncer:
                 break
         self.state.save("ghsa", cursor={"updated": started})
         return totals
+
+
+def _parse_or_skip(fn: Any, rec: Any, totals: dict[str, Any]) -> Any:
+    """Parse one feed record; a malformed one (bad JSON, wrong field types, not a record of this feed) is
+    counted in ``totals["skipped"]`` and ignored, so one bad file cannot abort a whole bulk import."""
+    try:
+        return fn(rec)
+    except (ValueError, FeedFormatError, RecursionError):
+        totals["skipped"] = totals.get("skipped", 0) + 1
+        return None
 
 
 SOURCES = ("kev", "epss", "nvd", "cvelist", "osv", "ghsa", "cwe")

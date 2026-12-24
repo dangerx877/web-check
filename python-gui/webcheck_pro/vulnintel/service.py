@@ -657,14 +657,14 @@ class VulnIntelService:
                 comp: dict[str, Any] = {"product": f.get("label") or f["name"], "version": ver,
                                         "meta": {"evidence": f["evidence"][:5], "category": f["category"],
                                                  "detected_name": f["name"]}}
-                if al:
+                if al and al.vendor and al.product:
                     comp["vendor"] = al.vendor
                     comp["cpe"] = Cpe.from_parts("a", al.vendor, al.product.replace("\\", ""), ver or "").to_fs() \
                         if "\\" not in al.product else f"cpe:2.3:a:{al.vendor}:{al.product}:{ver or '*'}:*:*:*:*:*:*:*"
-                    if al.ecosystem:
-                        p = purl_for(al.ecosystem, al.package, ver or None)
-                        if p:
-                            comp["purl"] = str(p)
+                if al and al.ecosystem:
+                    p = purl_for(al.ecosystem, al.package, ver or None)
+                    if p:
+                        comp["purl"] = str(p)
                 c = self._upsert_component(s, a.id, comp, "scan", ref, versionless=True)
                 seen.add(c.id)
                 added += 1

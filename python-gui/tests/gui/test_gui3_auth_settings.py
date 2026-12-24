@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 
 import pyotp
-from conftest import settle, shot, wait_until
+from gui_helpers import settle, shot, wait_until
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QDialog, QLineEdit
 
