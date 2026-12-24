@@ -164,7 +164,7 @@ class SecuritySettings:
     argon2_memory_kib: int = 65536
     argon2_parallelism: int = 4
     token_default_days: int = 90
-    scrypt_n: int = 2 ** 15
+    scrypt_n: int = 2 ** 17             # OWASP Password Storage Cheat Sheet minimum for scrypt
 
 
 @dataclass
@@ -536,8 +536,8 @@ class Config:
             p.append("security.password_min_classes must be 1-4")
         if self.security.argon2_memory_kib < 8 * self.security.argon2_parallelism:
             p.append("security.argon2_memory_kib must be >= 8 * argon2_parallelism")
-        if self.security.scrypt_n < 2 or self.security.scrypt_n & (self.security.scrypt_n - 1):
-            p.append("security.scrypt_n must be a power of two")
+        if not 2 ** 10 <= self.security.scrypt_n <= 2 ** 20 or self.security.scrypt_n & (self.security.scrypt_n - 1):
+            p.append("security.scrypt_n must be a power of two between 2^10 and 2^20 (OWASP minimum 2^17)")
         for k, v in self.privacy.retention_days.items():
             if v < 0:
                 p.append(f"privacy.retention_days.{k} must be >= 0 (0 = keep forever)")

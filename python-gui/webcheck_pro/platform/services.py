@@ -81,7 +81,8 @@ class Platform:
                            busy_timeout_ms=dbc.sqlite_busy_timeout_ms)
         self.migrations = MigrationRegistry()
         _platform_migrations(self.migrations)
-        self.audit = AuditLog(self.db)
+        self.audit = AuditLog(self.db, anchor_key=lambda kid: self.keys.ring.raw_key(kid),
+                              anchor_file=self.paths.data_dir / "audit_anchors.jsonl")
         rec = self.audit.record
         self.secrets = SecretStore(self.db, audit=rec)
         self.search = SearchIndex(self.db, default_language=config.search.default_language,
@@ -160,6 +161,28 @@ class Platform:
             p.migrate()
             p.ready()
         return p
+
+    def _notify_safely(self, title: str, message: str, severity: str, category: str) -> None:
+        try:
+            self.notifications.notify(title, message[:2000], severity=severity, category=category)
+        except Exception:  # noqa: BLE001 - a broken channel must not hide the original failure
+            log.exception("notification %r failed", title)
+
+    def audit_checkpoint(self, *, actor: str = "system") -> dict[str, Any]:
+        """Verify all anchors and the chain since the newest valid anchor; anchor the head only if
+        everything verified (never anchor a tampered chain). Raises ``PermanentJobError`` on failure."""
+        av = self.audit.verify_anchors()
+        cv = self.audit.verify_chain(since=av.last)
+        problems = av.problems + cv.problems
+        if problems:
+            from .jobs import PermanentJobError
+            self.audit.record(actor, "audit.verify_failed", "audit_log", "", {"problems": problems[:20]})
+            self._notify_safely("Audit log verification failed", "; ".join(problems[:5]), "critical",
+                                "platform.audit")
+            raise PermanentJobError("audit verification failed: " + "; ".join(problems[:5]))
+        rec = self.audit.anchor()
+        return {"anchors_checked": av.checked, "entries_checked": cv.checked,
+                "anchor": {"id": rec["id"], "hash": rec["hash"]} if rec else None}
 
     # ------------------------------------------------------------- plugins --
     def plugin_candidates(self) -> list[str]:
@@ -270,15 +293,27 @@ class Platform:
         def _backup(ctx: Any, payload: dict) -> dict:
             ctx.progress(0.1, "creating backup")
             info = self.backup.create(actor="scheduler")
+            ctx.progress(0.7, "verifying backup")
+            vr = self.backup.verify(info.path)     # restore verification: decrypt, checksums, integrity
+            if not vr.ok:
+                from .jobs import PermanentJobError
+                self._notify_safely("Backup verification failed", "; ".join(vr.problems), "high", "platform.backup")
+                raise PermanentJobError("backup verification failed: " + "; ".join(vr.problems)[:2000])
             removed = self.backup.prune()
-            return {"path": str(info.path), "size": info.size, "pruned": [p.name for p in removed]}
+            return {"path": str(info.path), "size": info.size, "verified": True,
+                    "pruned": [p.name for p in removed]}
+
+        @jobs.handler("platform.audit_anchor", max_attempts=1,
+                      description="Verify the audit chain since the last anchor, then anchor the new head")
+        def _audit_anchor(ctx: Any, payload: dict) -> dict:
+            return self.audit_checkpoint(actor="scheduler")
 
         @jobs.handler("platform.cache_purge", description="Remove expired cache entries")
         def _cache(ctx: Any, payload: dict) -> dict:
             return {"deleted": self.cache.purge_expired()}
 
         def _purge_jobs(p: "Platform", cutoff: _dt.datetime) -> int:
-            return p.jobs.purge(_dt.datetime.now(_dt.timezone.utc) - cutoff)
+            return p.jobs.purge(before=cutoff)
 
         def _purge_cache(p: "Platform", cutoff: _dt.datetime) -> int:
             from sqlalchemy import delete
@@ -289,6 +324,9 @@ class Platform:
 
         self.privacy.register_retention_handler("jobs", _purge_jobs, "finished background jobs and their logs")
         self.privacy.register_retention_handler("cache", _purge_cache, "HTTP/API response cache")
+        self.privacy.register_retention_handler(
+            "backups", lambda p, c: len(p.backup.prune_older_than(c)),
+            "backup archives (they hold copies of erased data; the newest archive is always kept)")
         self.privacy.register_retention_handler("notifications", lambda p, c: p.notifications.purge(c),
                                                 "notification centre history")
 
@@ -296,6 +334,8 @@ class Platform:
             p.security.sync_roles()
             p.scheduler.ensure("platform.retention", "privacy.retention_purge", cron="23 2 * * *",
                                description="Daily data-retention purge")
+            p.scheduler.ensure("platform.audit-anchor", "platform.audit_anchor", cron="41 3 * * *",
+                               description="Verify the audit chain incrementally and anchor its head")
             p.scheduler.ensure("platform.cache-purge", "platform.cache_purge", interval=6 * 3600,
                                description="Remove expired cache entries")
             sched = p.config.backups.schedule

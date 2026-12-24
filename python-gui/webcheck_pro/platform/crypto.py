@@ -3,6 +3,9 @@
 * A **key ring** (one active AES-256-GCM key + older keys for decryption) lives in
   ``<config_dir>/master.key`` (owner-only permissions, best effort). If ``WCP_MASTER_PASSPHRASE`` is
   set, the key file is itself encrypted with a scrypt-derived key, so a stolen file alone is useless.
+  scrypt defaults to N=2^17, r=8, p=1 (OWASP Password Storage Cheat Sheet minimum); files written with
+  weaker parameters are re-wrapped with the configured ones on the next successful unlock. Cost
+  parameters read from files are bounded (N <= 2^20) so a crafted file cannot exhaust memory.
 * Tokens look like ``wcp1.<kid>.<base64url(nonce || ciphertext+tag)>``; the key id makes rotation
   possible (:meth:`KeyManager.rotate` + :func:`reencrypt_all`).
 * :class:`EncryptedText` / :class:`EncryptedJSON` SQLAlchemy column types encrypt transparently using
@@ -124,14 +127,34 @@ class KeyRing:
         return cls({k: _b64d(v) for k, v in d["keys"].items()}, d["active"])
 
 
-def derive_key(passphrase: str, salt: bytes, n: int = 2 ** 15) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 17       # OWASP minimum for scrypt (r=8, p=1): 128 MiB per derivation
+MIN_SCRYPT_N = 2 ** 10           # accepted when reading (test configurations use it)
+MAX_SCRYPT_N = 2 ** 20           # 1 GiB: refuse larger values from untrusted files (memory DoS)
+
+
+def check_scrypt_n(n: Any) -> int:
+    """Validate a scrypt cost parameter taken from a file or header."""
+    try:
+        n = int(n)
+    except (TypeError, ValueError):
+        raise CryptoError("invalid scrypt cost parameter") from None
+    if n < MIN_SCRYPT_N or n > MAX_SCRYPT_N or n & (n - 1):
+        raise CryptoError(f"scrypt cost parameter {n} outside the accepted range 2^10..2^20 (power of two)")
+    return n
+
+
+def derive_key(passphrase: str, salt: bytes, n: int = DEFAULT_SCRYPT_N) -> bytes:
+    n = check_scrypt_n(n)
+    if len(salt) < 16:
+        raise CryptoError("scrypt salt must be at least 16 bytes")
     return Scrypt(salt=salt, length=32, n=n, r=8, p=1).derive(passphrase.encode("utf-8"))
 
 
 class KeyManager:
     """Loads/creates/rotates the key ring stored in ``key_file``."""
 
-    def __init__(self, key_file: str | os.PathLike, passphrase: str | None = None, scrypt_n: int = 2 ** 15):
+    def __init__(self, key_file: str | os.PathLike, passphrase: str | None = None,
+                 scrypt_n: int = DEFAULT_SCRYPT_N):
         self.key_file = Path(key_file)
         self.passphrase = passphrase if passphrase is not None else (os.environ.get(PASSPHRASE_ENV) or None)
         self.scrypt_n = scrypt_n
@@ -164,12 +187,19 @@ class KeyManager:
         if doc.get("protected"):
             if not self.passphrase:
                 raise CryptoError(f"{self.key_file} is passphrase-protected; set {PASSPHRASE_ENV}")
-            key = derive_key(self.passphrase, _b64d(doc["salt"]), int(doc.get("n", self.scrypt_n)))
+            file_n = check_scrypt_n(doc.get("n", self.scrypt_n))
+            key = derive_key(self.passphrase, _b64d(doc["salt"]), file_n)
             try:
                 plain = AESGCM(key).decrypt(_b64d(doc["nonce"]), _b64d(doc["ciphertext"]), b"wcp-keyring")
             except InvalidTag:
                 raise CryptoError("wrong master passphrase") from None
-            return KeyRing.from_json(json.loads(plain))
+            ring = KeyRing.from_json(json.loads(plain))
+            if file_n < self.scrypt_n:
+                try:   # upgrade the KDF cost transparently (like argon2 check_needs_rehash)
+                    self._write(ring)
+                except OSError:
+                    pass
+            return ring
         return KeyRing.from_json(doc["keyring"])
 
     def _write(self, ring: KeyRing) -> None:
@@ -195,10 +225,16 @@ class KeyManager:
             self._write(ring)
         return kid
 
-    def retire(self, kid: str) -> None:
+    def retire(self, kid: str, db: Database | None = None, metadata: Any = None) -> None:
+        """Remove an old key. With ``db``, refuse while encrypted columns still use it (run
+        :func:`reencrypt_all` first) – retiring a key in use makes that data unreadable forever."""
         ring = self.ring
         if kid == ring.active:
             raise CryptoError("cannot retire the active key")
+        if db is not None:
+            used = keys_in_use(db, ring, metadata).get(kid, 0)
+            if used:
+                raise CryptoError(f"key {kid} still encrypts {used} value(s); run reencrypt_all() first")
         with self._lock:
             ring.keys.pop(kid, None)
             self._write(ring)
@@ -273,6 +309,24 @@ def encrypted_columns(metadata: Any = None) -> list[tuple[Any, Any]]:
             if isinstance(c.type, EncryptedText):
                 out.append((t, c))
     return out
+
+
+def keys_in_use(db: Database, ring: KeyRing | None = None, metadata: Any = None) -> dict[str, int]:
+    """``{key id: number of stored Encrypted* values}`` across all encrypted columns."""
+    from sqlalchemy import column, table
+    from sqlalchemy import inspect as sa_inspect
+    ring = ring or get_default_keyring()
+    counts: dict[str, int] = {}
+    existing = set(sa_inspect(db.engine).get_table_names())
+    for t, c in encrypted_columns(metadata):
+        if t.name not in existing:
+            continue
+        raw_t = table(t.name, column(c.name))
+        with db.connect(readonly=True) as conn:
+            for (token,) in conn.execute(select(raw_t.c[c.name]).where(raw_t.c[c.name].isnot(None))):
+                kid = ring.key_id_of(token) or "?"
+                counts[kid] = counts.get(kid, 0) + 1
+    return counts
 
 
 def reencrypt_all(db: Database, ring: KeyRing | None = None, metadata: Any = None) -> int:

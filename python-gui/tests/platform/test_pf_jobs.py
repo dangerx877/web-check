@@ -148,6 +148,9 @@ def test_stale_lock_recovery(platform):
     assert q.recover_stale(60) == 1
     assert q.get(jid).status == "queued" and q.get(jid).locked_by is None
     assert q.complete(job, "late result") is False       # the dead worker's token is no longer valid
+    assert q.get(jid).run_after > job.locked_at          # recovered jobs wait the retry backoff
+    with platform.db.session_scope() as s:
+        s.execute(update(Job).where(Job.id == jid).values(run_after=utcnow() - dt.timedelta(seconds=1)))
     job2 = q.claim("w2", ["demo.crash"])
     with platform.db.session_scope() as s:
         s.execute(update(Job).where(Job.id == jid).values(heartbeat=utcnow() - dt.timedelta(minutes=10)))
