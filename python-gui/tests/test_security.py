@@ -268,7 +268,9 @@ def test_csp_parser_and_grading():
     assert analyze_csp("default-src 'self'; img-src http://x.example")["modifier"] == -10
     assert analyze_csp("default-src 'self'; style-src 'self' 'unsafe-inline'")["modifier"] == 0
     assert analyze_csp("img-src 'self'")["modifier"] == -20       # scripts unrestricted
-    assert analyze_csp("default-src 'self'; bad_directive!")["result"] == "csp-header-invalid"
+    # browsers ignore a malformed directive instead of discarding the policy
+    assert analyze_csp("default-src 'self'; bad_directive!")["result"] == "csp-implemented-with-no-unsafe"
+    assert analyze_csp("bad_directive!")["result"] == "csp-header-invalid"
     missing = analyze_csp("script-src 'self'")["missing"]
     assert {"object-src", "base-uri", "frame-ancestors"} <= set(missing)
 
@@ -290,8 +292,8 @@ def test_observatory_score_and_grades():
     assert analyze_referrer("unsafe-url")["modifier"] == -5
     assert analyze_referrer("unsafe-url, strict-origin-when-cross-origin")["modifier"] == 5
     assert analyze_referrer("bogus")["modifier"] == -5
-    assert analyze_xfo("DENY", {"policy": {}, "source": "header"})["modifier"] == 0
-    assert analyze_xfo("ALLOW-FROM x", {"policy": {}, "source": "header"})["modifier"] == -20
+    assert analyze_xfo("DENY", {"policy": {}, "source": "header"})["modifier"] == 5      # Observatory v6
+    assert analyze_xfo("ALLOW-FROM x", {"policy": {}, "source": "header"})["pass"] is False
     assert analyze_xfo(None, {"policy": {"frame-ancestors": ["'none'"]}, "source": "header"})["modifier"] == 5
 
 
