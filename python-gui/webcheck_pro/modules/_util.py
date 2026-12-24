@@ -11,6 +11,8 @@ Everything here is pure / side-effect free unless it takes a ``ctx`` argument.
     is_same_site(host, apex)    -> bool   host == apex or host endswith .apex
     resolve_url(base, href)     -> str    urljoin, '' for javascript:/data: etc.
     fetch_json(ctx, url, ...)   -> Any    GET + json with retry/backoff (third-party APIs)
+    parse_json_body(bytes, ct)  -> Any    RFC 8259 JSON decoding of a response body
+    retry_after(header, cap)    -> float | None  parsed Retry-After
     require_domain(ctx)         -> None   raise Skip for IP targets
     parse_iso_date(s)           -> datetime | None (UTC aware)
     parse_x509(der)             -> dict   certificate summary via cryptography
@@ -267,29 +269,66 @@ def is_soft404_text(resp) -> bool:
 # ------------------------------------------------------------------- third-party --
 def fetch_json(ctx, url: str, *, tries: int = 1, backoff: float = 2.0, headers: dict | None = None,
                ok_statuses: tuple[int, ...] = (200,), max_body: int = 5_000_000) -> Any:
-    """GET a JSON API with retries on 429/5xx/network errors. Raises RuntimeError with a clean message."""
+    """GET a JSON API with retries on 429/5xx/network errors (exponential backoff; a server's Retry-After
+    is honoured up to 30 s). Raises RuntimeError with a clean message. Cancellation and scope refusals
+    are never retried."""
+    from webcheck_pro.core.context import BlockedRequest, RequestBudgetExceeded, ScanCancelled
     hdrs = {"Accept": "application/json"}
     hdrs.update(headers or {})
     last = ""
+    wait: float | None = None
     for attempt in range(max(1, tries)):
         ctx.check_cancelled()
         if attempt:
-            _sleep(ctx, backoff * attempt)
+            _sleep(ctx, wait if wait is not None else backoff * (2 ** (attempt - 1)))
+        wait = None
         try:
             # third-party APIs: always verify TLS, even when the user disabled verification for the target
             r = ctx.get(url, headers=hdrs, max_body=max_body, verify=True)
+        except ScanCancelled:
+            raise
+        except (BlockedRequest, RequestBudgetExceeded) as e:
+            raise RuntimeError(f"{host_of(url)}: {e}") from None
         except Exception as e:  # noqa: BLE001
             last = f"{type(e).__name__}: {e}"[:200]
             continue
         if r.status in ok_statuses:
-            try:
-                return json.loads(r.text) if r.text.strip() else None
-            except (ValueError, RecursionError):   # RecursionError: hostile deeply-nested JSON
-                raise RuntimeError(f"{host_of(url)} returned invalid JSON") from None
+            content = getattr(r, "content", None)
+            if not isinstance(content, (bytes, bytearray)):      # duck-typed responses: use .text
+                content = str(getattr(r, "text", "") or "").encode("utf-8")
+            headers = getattr(r, "headers", None) or {}
+            return parse_json_body(bytes(content), headers.get("content-type", ""), host_of(url))
         last = f"HTTP {r.status}"
         if r.status not in (429, 500, 502, 503, 504):
             break
+        wait = retry_after(r.headers.get("retry-after"), cap=30.0)
     raise RuntimeError(f"{host_of(url)}: {last}")
+
+
+def parse_json_body(content: bytes, content_type: str = "", source: str = "server") -> Any:
+    """Decode a JSON body: UTF-8 per RFC 8259 (BOM tolerated) unless the Content-Type names another
+    charset. None for an empty body; RuntimeError for invalid or hostile (deeply nested) JSON."""
+    charset = ""
+    for part in (content_type or "").split(";")[1:]:
+        k, _, v = part.strip().partition("=")
+        if k.strip().lower() == "charset":
+            charset = v.strip().strip("\"'")
+    try:
+        text = content.decode(charset or "utf-8-sig", errors="replace")
+    except LookupError:
+        text = content.decode("utf-8-sig", errors="replace")
+    if not text.strip():
+        return None
+    try:
+        return json.loads(text)
+    except (ValueError, RecursionError):   # RecursionError: hostile deeply-nested JSON
+        raise RuntimeError(f"{source} returned invalid JSON") from None
+
+
+def retry_after(value: str | None, cap: float = 30.0) -> float | None:
+    """Seconds to wait from a Retry-After header (delta-seconds or HTTP-date), capped; None if absent."""
+    from webcheck_pro.core.context import _retry_after_seconds
+    return _retry_after_seconds(value, cap)
 
 
 def _sleep(ctx, seconds: float) -> None:
