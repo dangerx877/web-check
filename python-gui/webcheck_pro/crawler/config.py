@@ -14,7 +14,8 @@ LIMITS = {
     "max_depth": 50, "max_pages": 200_000, "concurrency": 32, "rate": 100.0, "timeout": 120.0,
     "max_body_bytes": 50_000_000, "max_external_checks": 20_000, "max_sitemap_urls": 200_000,
     "max_sitemaps": 500, "max_text_chars": 2_000_000, "max_links_per_page": 5000, "max_crawl_delay": 600.0,
-    "seeds": 100,
+    "seeds": 100, "max_path_segments": 1000, "max_segment_repeats": 100, "max_query_params": 500,
+    "max_urls_per_template": 200_000,
 }
 
 
@@ -46,6 +47,8 @@ class CrawlConfig:
     user_agent: str = ""                    # "" = platform user agent
     respect_robots: bool = True
     authorized_owner: bool = False          # required to disable robots.txt (recorded in the audit log)
+    allow_private_seeds: bool = False       # crawl seeds on private/loopback/link-local addresses (needs
+                                            # authorized_owner; audited). Off: the SSRF guard refuses them
     follow_nofollow: bool = False
     strip_tracking_params: bool = True
     extra_tracking_params: list[str] = field(default_factory=list)
@@ -65,6 +68,11 @@ class CrawlConfig:
     near_dup_threshold: int = 3             # simhash Hamming distance for near duplicates
     max_text_chars: int = 200_000
     max_links_per_page: int = 1000
+    auto_throttle: bool = True              # slow down for slow servers (AutoThrottle) and on 429/503
+    max_path_segments: int = 20             # crawl-trap guards for discovered links (0 = off)
+    max_segment_repeats: int = 2
+    max_query_params: int = 25
+    max_urls_per_template: int = 1000       # URLs per shape (digits folded, query values ignored)
     name: str = ""
 
     # ------------------------------------------------------------ helpers --
@@ -148,9 +156,14 @@ class CrawlConfig:
         rng("max_text_chars", 1000, LIMITS["max_text_chars"])
         rng("max_links_per_page", 10, LIMITS["max_links_per_page"])
         rng("max_crawl_delay", 0, LIMITS["max_crawl_delay"])
+        for name in ("max_path_segments", "max_segment_repeats", "max_query_params", "max_urls_per_template"):
+            rng(name, 0, LIMITS[name])
         if not self.respect_robots and not self.authorized_owner:
             p.append("respect_robots=False requires authorized_owner=True (you must own or be authorised "
                      "to audit the site); the override is recorded in the audit log")
+        if self.allow_private_seeds and not self.authorized_owner:
+            p.append("allow_private_seeds=True requires authorized_owner=True (internal hosts may only be crawled "
+                     "by their owner); the override is recorded in the audit log")
         if len(self.user_agent) > 300 or any(c in self.user_agent for c in "\r\n"):
             p.append("user_agent must be a single line of at most 300 characters")
         self.name = (self.name or "")[:200]

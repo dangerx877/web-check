@@ -52,7 +52,8 @@ def test_benchmark_crawl_300_pages(splatform, benchmark):
 
     def run():
         cfg = svc.make_config(url + "/", max_depth=50, max_pages=300, rate=100, concurrency=8,
-                              use_sitemaps=False, check_links=False)
+                              use_sitemaps=False, check_links=False, allow_private_seeds=True,
+                              authorized_owner=True)
         cid = svc.create_crawl(cfg, "bench")
         results.append(svc.run_crawl(cid))
 

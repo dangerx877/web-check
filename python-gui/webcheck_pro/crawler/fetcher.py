@@ -1,8 +1,11 @@
-"""Polite fetching on top of ``platform.http``: per-host pacing (rate + Crawl-delay), manual redirect
-tracking (chains, loops, scope), robots.txt cache, error classification."""
+"""Polite fetching on top of ``platform.http``: per-host pacing (rate + Crawl-delay), adaptive
+throttling (Scrapy AutoThrottle-style latency tracking, ``Retry-After`` / 429 / 503 back-off), manual
+redirect tracking (chains, loops, scope), robots.txt cache (RFC 9309), error classification."""
 
 from __future__ import annotations
 
+import datetime
+import email.utils
 import threading
 import time
 import urllib.parse
@@ -17,6 +20,8 @@ from .urls import host_of, try_canonicalize
 
 REDIRECTS = {301, 302, 303, 307, 308}
 MAX_HOPS = 10
+BACKOFF_STATUSES = {429, 503}
+MAX_BACKOFF = 600.0
 
 
 @dataclass
@@ -49,9 +54,31 @@ def classify_status(status: int | None) -> str:
         return ""
     if 300 <= status < 400:
         return "redirect"
+    if status == 429:
+        return "rate_limited"           # the server is throttling us: not evidence of a broken link
     if 400 <= status < 500:
         return "http_4xx"
+    if status >= 600:
+        return "error"                  # non-standard (e.g. 999 anti-bot responses)
     return "http_5xx"
+
+
+def parse_retry_after(value: str | None, now: float | None = None) -> float | None:
+    """``Retry-After`` (RFC 9110 §10.2.3): delta-seconds or an HTTP-date -> seconds to wait."""
+    v = (value or "").strip()[:100]
+    if not v:
+        return None
+    if v.isdigit():
+        return float(min(int(v), 10**7))
+    try:
+        when = email.utils.parsedate_to_datetime(v)
+    except (TypeError, ValueError, IndexError):
+        return None
+    if when is None:
+        return None
+    if when.tzinfo is None:              # "-0000" zone: RFC 5322 says UTC with unknown local zone
+        when = when.replace(tzinfo=datetime.timezone.utc)
+    return max(0.0, when.timestamp() - (time.time() if now is None else now))
 
 
 def classify_exception(e: BaseException) -> str:
@@ -73,24 +100,57 @@ def classify_exception(e: BaseException) -> str:
 
 
 class HostPacer:
-    """Minimum interval between request *starts* per host; waits are interruptible."""
+    """Minimum interval between request *starts* per host; waits are interruptible.
+
+    The effective interval is ``max(configured interval, throttle)``. With ``auto_throttle`` the
+    throttle follows the server's latency like Scrapy's AutoThrottle (target concurrency 1: new delay
+    = mean of old delay and the last latency; error responses never lower it), so a slow server is
+    automatically given more room. ``backoff()`` handles 429/503: it honours ``Retry-After`` (capped)
+    or doubles the throttle, and pushes the host's next slot out."""
 
     def __init__(self, default_interval: float, cancel: threading.Event | None = None,
-                 clock: Callable[[], float] = time.monotonic):
+                 clock: Callable[[], float] = time.monotonic, *, auto_throttle: bool = False,
+                 max_delay: float = 60.0):
         self.default_interval = max(0.0, default_interval)
         self.intervals: dict[str, float] = {}
+        self.throttle: dict[str, float] = {}
         self._next: dict[str, float] = {}
         self._lock = threading.Lock()
         self.cancel = cancel or threading.Event()
         self.clock = clock
         self.requests: dict[str, int] = {}
+        self.auto_throttle = auto_throttle
+        self.max_delay = max(0.0, max_delay)
+        self.backoffs: dict[str, int] = {}
 
     def set_interval(self, host: str, interval: float) -> None:
         with self._lock:
             self.intervals[host] = max(0.0, interval)
 
     def interval(self, host: str) -> float:
-        return self.intervals.get(host, self.default_interval)
+        return max(self.intervals.get(host, self.default_interval), self.throttle.get(host, 0.0))
+
+    def observe(self, host: str, latency: float, status: int | None) -> None:
+        """Feed one response's latency (seconds) into the AutoThrottle estimate."""
+        if not self.auto_throttle or latency < 0:
+            return
+        with self._lock:
+            old = self.throttle.get(host, 0.0)
+            new = min((old + latency) / 2.0, self.max_delay)
+            if status is None or not 200 <= status < 400:
+                new = max(new, old)           # errors (often fast) must not speed us up
+            self.throttle[host] = new
+
+    def backoff(self, host: str, retry_after: float | None) -> float:
+        """Slow down after 429/503; returns the pause (seconds) applied before the next request."""
+        with self._lock:
+            base = max(self.intervals.get(host, self.default_interval), self.throttle.get(host, 0.0), 0.5)
+            cap = max(self.max_delay, base)
+            pause = min(retry_after, cap) if retry_after is not None else min(base * 2, cap)
+            self.throttle[host] = min(max(self.throttle.get(host, 0.0), base * 2), cap)
+            self._next[host] = max(self._next.get(host, 0.0), self.clock() + pause)
+            self.backoffs[host] = self.backoffs.get(host, 0) + 1
+            return pause
 
     def wait(self, host: str) -> bool:
         """Reserve the next slot for ``host`` and sleep until it; False if cancelled meanwhile."""
@@ -117,23 +177,28 @@ class Fetcher:
         self.accept = accept
 
     def fetch(self, url: str, *, method: str = "GET", max_bytes: int | None = None,
-              hop_allowed: Callable[[str], str | None] | None = None, max_hops: int = MAX_HOPS) -> FetchResult:
+              hop_allowed: Callable[[str], str | None] | None = None, max_hops: int = MAX_HOPS,
+              extra_headers: dict[str, str] | None = None) -> FetchResult:
         """Fetch with manual redirects. ``hop_allowed(next_url)`` may return a category string to
         stop following (e.g. ``"robots_disallowed"``/``"out_of_scope"``); the chain is still recorded."""
         res = FetchResult(url=url, method=method)
         cur = url
         seen = {url}
         start = time.monotonic()
-        headers = {"User-Agent": self.user_agent, "Accept": self.accept}
+        headers = {"User-Agent": self.user_agent, "Accept": self.accept, **(extra_headers or {})}
         try:
             for _hop in range(max_hops + 1):
                 host = host_of(cur)
                 if not self.pacer.wait(host):
                     res.category, res.error = "cancelled", "cancelled"
                     return res
+                t_req = time.monotonic()
                 r = self.client.request(method, cur, headers=headers, timeout=self.timeout,
                                         deadline=self.timeout * 2 + 5, max_bytes=max_bytes or self.max_bytes,
                                         retries=1, follow_redirects=False)
+                self.pacer.observe(host, time.monotonic() - t_req, r.status)
+                if r.status in BACKOFF_STATUSES:
+                    self.pacer.backoff(host, parse_retry_after(r.headers.get("retry-after")))
                 res.status = r.status
                 res.headers = {k.lower(): v for k, v in r.headers.items()}
                 if r.status in REDIRECTS and r.headers.get("location"):
@@ -213,7 +278,14 @@ class RobotsCache:
     def _fetch(self, origin: str) -> RobotsRules:
         r = self.fetcher.fetch(origin + "/robots.txt", max_bytes=MAX_ROBOTS_BYTES * 4, max_hops=5)
         if r.category == "too_large":
-            return RobotsRules.disallow_all(None, "robots.txt too large")
+            # RFC 9309 §2.5: parse at least the first 500 KiB. Ask for just that much; a server that
+            # ignores Range and sends the whole oversized file leaves us with the conservative choice.
+            r = self.fetcher.fetch(origin + "/robots.txt", max_bytes=MAX_ROBOTS_BYTES * 4, max_hops=5,
+                                   extra_headers={"Range": f"bytes=0-{MAX_ROBOTS_BYTES - 1}"})
+            if r.status == 206:
+                return RobotsRules.parse(r.content[:MAX_ROBOTS_BYTES], 200)
+            if r.category == "too_large":
+                return RobotsRules.disallow_all(None, "robots.txt too large (server ignored Range)")
         if r.status is None:
             if r.category == "scope_blocked":
                 return RobotsRules.disallow_all(None, r.error)
