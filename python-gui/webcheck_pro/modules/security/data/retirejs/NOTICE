@@ -1,0 +1,15 @@
+retire.js vulnerability repository (jsrepository.json)
+
+Source:    https://github.com/RetireJS/retire.js/blob/master/repository/jsrepository.json
+Raw URL:   https://raw.githubusercontent.com/RetireJS/retire.js/master/repository/jsrepository.json
+Licence:   Apache License 2.0 (see LICENSE in this directory)
+Copyright: Erlend Oftedal and the retire.js contributors
+Retrieved: 2026-12-24 (UTC), unmodified
+SHA-256:   0f07fa54e93cd18d8f185182b5bfd1189fcca05476ebec6e494dd6c2c229a95f
+
+WebCheck Pro reads this file at run time (webcheck_pro/modules/security/_retire.py) and matches it
+offline. The file is redistributed unchanged. To refresh it run:
+
+    python -m webcheck_pro.modules.security._retire --update
+
+and record the new date and SHA-256 above.

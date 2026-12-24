@@ -14,12 +14,15 @@ PROVIDERS: list[tuple[str, str, dict[str, str], list[str]]] = [
     ("Akamai", "CDN + WAF", {"server": r"AkamaiGHost|AkamaiNetStorage", "x-akamai-transformed": "",
                              "akamai-grn": "", "x-akamai-request-id": "", "akamai-cache-status": ""},
      [r"^ak_bmsc$", r"^bm_sz$", r"^_abck$"]),
-    ("Fastly", "CDN", {"x-fastly-request-id": "", "fastly-debug-digest": "", "x-served-by": r"cache-[a-z0-9]+",
-                       "via": r"\bvarnish\b.*\bfastly|1\.1 varnish"}, []),
+    # plain Varnish also sends "Via: 1.1 varnish": that alone is not Fastly
+    ("Fastly", "CDN", {"x-fastly-request-id": "", "fastly-debug-digest": "",
+                       "x-served-by": r"^cache-[a-z0-9]+-[A-Z]{3}\b"}, []),
     ("Amazon CloudFront", "CDN", {"x-amz-cf-id": "", "x-amz-cf-pop": "", "via": r"CloudFront",
-                                  "x-cache": r"cloudfront"}, []),
-    ("AWS (WAF / ALB / API Gateway)", "WAF / load balancer", {"x-amzn-waf-action": "", "x-amzn-requestid": "",
-                                              "server": r"^awselb"}, [r"^AWSALB", r"^aws-waf-token$"]),
+                                  "x-cache": r"cloudfront", "server": r"^CloudFront$"}, []),
+    # split: an API Gateway request id or an ALB cookie is not evidence of a WAF
+    ("AWS WAF", "WAF", {"x-amzn-waf-action": ""}, [r"^aws-waf-token$"]),
+    ("AWS Elastic Load Balancing", "Load balancer", {"server": r"^awselb"}, [r"^AWSALB"]),
+    ("AWS API Gateway", "API gateway", {"x-amz-apigw-id": "", "x-amzn-requestid": ""}, []),
     ("Imperva Incapsula", "CDN + WAF", {"x-iinfo": "", "x-cdn": r"Incapsula|Imperva"},
      [r"^incap_ses_", r"^visid_incap_", r"^nlbi_"]),
     ("Sucuri", "WAF", {"x-sucuri-id": "", "x-sucuri-cache": "", "server": r"Sucuri/Cloudproxy"},
@@ -46,6 +49,12 @@ PROVIDERS: list[tuple[str, str, dict[str, str], list[str]]] = [
     ("Wordfence", "WAF", {}, [r"^wfvt_", r"^wordfence_verifiedHuman"]),
     ("DDoS-Guard", "CDN + WAF", {"server": r"^ddos-guard"}, [r"^__ddg"]),
     ("Reblaze", "WAF", {"server": r"Reblaze"}, [r"^rbzid"]),
+    ("DataDome", "Bot protection", {"x-datadome": "", "x-datadome-cid": ""}, [r"^datadome$"]),
+    ("PerimeterX / HUMAN", "Bot protection", {}, [r"^_px(?:hd|vid|3|2)?$"]),
+    ("Huawei Cloud WAF", "WAF", {}, [r"^HWWAFSES(?:ID|TIME)$"]),
+    ("Qrator", "CDN + WAF", {"server": r"^QRATOR"}, []),
+    ("ArvanCloud", "CDN + WAF", {"server": r"^ArvanCloud"}, []),
+    ("CDN77", "CDN", {"server": r"^CDN77"}, []),
 ]
 
 _COMPILED = [(n, k, {h: re.compile(v, re.I) for h, v in hs.items()}, [re.compile(c, re.I) for c in cs])
