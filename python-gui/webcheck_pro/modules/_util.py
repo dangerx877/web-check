@@ -26,7 +26,7 @@ import json
 import re
 import time
 import urllib.parse
-from html.parser import HTMLParser
+from .._vendor.cpython_html import HTMLParser  # fixed tokenizer on every Python, see _vendor/cpython_html
 from typing import Any
 
 from webcheck_pro.core.module import Skip

@@ -11,7 +11,6 @@ from __future__ import annotations
 import hashlib
 import socket
 import ssl
-import warnings
 from typing import Any
 
 MAX_LINE = 1024
@@ -45,24 +44,28 @@ def _command(sock, f, cmd: str) -> tuple[int, list[str]]:
 
 def _tls_handshake(sock: socket.socket, host: str, verify: bool, cafile: str | None,
                    timeout: float) -> ssl.SSLSocket:
+    """TLS 1.2+ only, also for the unverified retry: a server that offers nothing newer is recognised from
+    the protocol-version failure (see is_legacy_only), so we never need to negotiate an obsolete version."""
     if verify:
         ctx = ssl.create_default_context(cafile=cafile)
-        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
     else:
-        # observation only (no data is sent over it): accept any certificate and legacy versions so a
-        # weak server is reported instead of failing silently
+        # observation only (no data is sent over it): accept any certificate so its details are reported
         ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
         ctx.check_hostname = False
         ctx.verify_mode = ssl.CERT_NONE  # nosec B504
-        with warnings.catch_warnings():
-            warnings.simplefilter("ignore", DeprecationWarning)
-            try:
-                ctx.minimum_version = ssl.TLSVersion.TLSv1
-                ctx.set_ciphers("DEFAULT:@SECLEVEL=0")
-            except (ssl.SSLError, ValueError):
-                pass
+    ctx.minimum_version = ssl.TLSVersion.TLSv1_2
     sock.settimeout(timeout)
     return ctx.wrap_socket(sock, server_hostname=host)
+
+
+_LEGACY_MARKERS = ("UNSUPPORTED_PROTOCOL", "PROTOCOL_VERSION", "WRONG_VERSION_NUMBER", "NO_PROTOCOLS_AVAILABLE",
+                   "VERSION_TOO_LOW", "TLSV1_ALERT_PROTOCOL_VERSION")
+
+
+def is_legacy_only(exc: ssl.SSLError) -> bool:
+    """True when a TLS 1.2+ handshake failed because the server only speaks an older protocol version."""
+    text = f"{getattr(exc, 'reason', '') or ''} {exc}".upper()
+    return any(m in text for m in _LEGACY_MARKERS)
 
 
 def _session(ip: str, host: str, port: int, timeout: float, verify: bool, cafile: str | None) -> dict[str, Any]:
@@ -123,7 +126,10 @@ def starttls_probe(ip: str, host: str, port: int = 25, timeout: float = 8.0,
                    verify_error=str(e.verify_message or e)[:200])
     except ssl.SSLError as e:
         out.update(connected=True, starttls=True, error=f"TLS handshake failed: {e.reason or e}"[:200])
-        # a server that only speaks TLS < 1.2 fails the verified (TLS 1.2+) attempt: retry unverified
+        if is_legacy_only(e):
+            # no TLS 1.2+ on offer: report it without negotiating the obsolete version
+            out.update(tls_version="TLS < 1.2", legacy_tls_only=True)
+            return out
     except (OSError, SMTPProbeError, UnicodeError) as e:
         out["error"] = f"{type(e).__name__}: {e}"[:200]
         return out

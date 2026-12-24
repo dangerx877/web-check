@@ -292,7 +292,13 @@ def test_pdf_unicode_text_is_extractable(tmp_path):
                           timeout=60).stdout.decode("utf-8")
     assert "Ελληνικά" in text
     if get_font().unicode and any(f.embedded for f in get_fallback_fonts()):
-        assert "漢字" in text and "한국어" in text and "?????" not in text
+        if not ("漢字" in text and "한국어" in text and "?????" not in text):
+            fonts = subprocess.run(["pdffonts", str(p)], capture_output=True, timeout=60).stdout.decode(  # nosec B603 B607
+                "utf-8", "replace")
+            used = [(f.regular, f.embedded, getattr(f, "path", "")) for f in get_fallback_fonts()]
+            snippet = [ln for ln in text.splitlines() if "Ελληνικά" in ln]
+            pytest.fail(f"CJK/Hangul text not extractable.\nmain font: {get_font().regular}\nfallbacks: {used}\n"
+                        f"pdffonts:\n{fonts}\nline with the sample: {snippet}")
 
 
 def test_column_minimum_widths_keep_severity_whole():

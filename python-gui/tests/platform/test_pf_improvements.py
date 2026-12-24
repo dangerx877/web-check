@@ -673,6 +673,10 @@ def test_deadline_error_does_not_leak_query_credentials(tmp_path):
     def handler(request):
         raise httpx.ConnectError("connection refused for " + str(request.url))
     p = Platform.for_testing(tmp_path / "h", transport=httpx.MockTransport(handler))
+    # A clock that moves 1 s per reading: deterministic on Windows, whose monotonic clock only ticks every ~15 ms
+    # (a 1 ns deadline would otherwise not have passed yet at the first check).
+    ticks = iter(range(10**6))
+    p.http.clock = lambda: float(next(ticks))
     try:
         c = p.http.client("leak-test")
         with pytest.raises(DeadlineExceeded) as ei:

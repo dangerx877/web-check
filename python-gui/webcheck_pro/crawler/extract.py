@@ -11,7 +11,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import asdict, dataclass, field
-from html.parser import HTMLParser
+from .._vendor.cpython_html import HTMLParser  # fixed tokenizer on every Python, see _vendor/cpython_html
 from typing import Any
 
 MAX_HTML_CHARS = 3_000_000

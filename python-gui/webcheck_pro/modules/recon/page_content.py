@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import json
 import re
-from html.parser import HTMLParser
+from ..._vendor.cpython_html import HTMLParser  # fixed tokenizer on every Python, see _vendor/cpython_html
 
 from webcheck_pro.core.models import Category, Intrusiveness, Severity
 from webcheck_pro.core.module import BaseModule, register

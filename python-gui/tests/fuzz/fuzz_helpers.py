@@ -9,6 +9,7 @@ regression test.
 from __future__ import annotations
 
 import random
+import gc
 import time
 import tracemalloc
 from collections.abc import Callable, Iterable, Sequence
@@ -150,9 +151,18 @@ def collect_crashes(fn: Callable[[Any], Any], inputs: Iterable[Any],
 
 
 def timed(fn: Callable[[], Any]) -> float:
-    t = time.perf_counter()
-    fn()
-    return time.perf_counter() - t
+    """Wall time of fn() with the cyclic GC paused, as timeit does: a full collection scans every live object
+    in the test process, so it would make the larger input look super-linear on a big heap (seen on 3.11)."""
+    gc.collect()
+    was_enabled = gc.isenabled()
+    gc.disable()
+    try:
+        t = time.perf_counter()
+        fn()
+        return time.perf_counter() - t
+    finally:
+        if was_enabled:
+            gc.enable()
 
 
 def assert_linear(fn: Callable[[Any], Any], make: Callable[[int], Any], n: int, *, factor: int = 4,

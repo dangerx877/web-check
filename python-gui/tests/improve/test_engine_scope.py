@@ -303,6 +303,11 @@ def test_303_switches_to_get(server):
 
 def test_per_host_politeness(server):
     ctx = _ctx(f"http://127.0.0.1:{server}/", request_delay=0.3, trust_env=False)
+    # The test server listens on IPv4 only. Windows resolves localhost to ::1 first and only reports the
+    # refused IPv6 connect after ~2 s of SYN retransmits, so pin localhost to 127.0.0.1: the test is about
+    # two host *names* having separate politeness clocks, not about dual-stack fallback.
+    resolve = ctx._resolve_host
+    ctx._resolve_host = lambda h: ["127.0.0.1"] if h == "localhost" else resolve(h)
     try:
         t0 = time.monotonic()
         for _ in range(2):

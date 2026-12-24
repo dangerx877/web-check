@@ -254,12 +254,18 @@ class HttpClient:
             raise ScopeError("URL has no host")
         if self.allow_private or host in self.allow_hosts:
             return
+        import ipaddress
+
+        from ..core.target import canonical_ipv4
         try:
-            import ipaddress
             ipaddress.ip_address(host.strip("[]").split("%")[0])
             ips = [host.strip("[]")]
         except ValueError:
-            ips = self.factory.resolver(host)
+            try:
+                canon = canonical_ipv4(host)       # 0177.0.0.1, 0x7f.1, 2130706433: what getaddrinfo would dial
+            except ValueError:
+                raise ScopeError(f"refusing malformed numeric host {host!r}") from None
+            ips = [canon] if canon else self.factory.resolver(host)
         bad = [ip for ip in ips if _ip_is_non_public(ip)]
         if bad:
             raise ScopeError(f"refusing request to {host}: resolves to non-public address {bad[0]} "

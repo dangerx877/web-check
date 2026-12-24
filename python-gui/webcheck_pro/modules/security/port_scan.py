@@ -27,6 +27,7 @@ import errno
 import ipaddress
 import re
 import socket
+import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -110,6 +111,8 @@ def classify_connect_error(exc: BaseException) -> tuple[str, str]:
     code = getattr(exc, "errno", None) or getattr(exc, "winerror", None)
     if code in FILTERED_ERRNOS:
         name = errno.errorcode.get(code, str(code)).lower() if isinstance(code, int) else str(code)
+        if name.startswith("wsae"):        # Windows names the same errno WSAENETUNREACH etc.
+            name = name[3:]
         return "filtered", name
     if code in (errno.ECONNRESET,):
         return "closed", "reset"
@@ -190,6 +193,10 @@ class PortScan(BaseModule):
     PORTS: list[int] = DEFAULT_PORTS     # tests may monkeypatch this
     TIMEOUT = 0.8          # minimum connect timeout (s); raised from the measured RTT up to MAX_TIMEOUT
     MAX_TIMEOUT = 3.0
+    # Windows answers a SYN->RST (closed port) only after retransmitting the SYN for about 2 s, even on
+    # loopback (https://daniel.haxx.se/blog/2024/08/14/slow-tcp-connect-on-windows/). A shorter timeout
+    # would report every closed port as "filtered", so the minimum is raised there.
+    WINDOWS_MIN_TIMEOUT = 2.5
     BANNER_TIMEOUT = 2.0   # per-port probe budget
     WORKERS = 32
     RATE = 100.0           # connection attempts per second (all addresses together)
@@ -227,9 +234,10 @@ class PortScan(BaseModule):
         state, _reason, sock, rtt = self._connect(ip, self.ctx.target.port, self.MAX_TIMEOUT)
         if sock is not None:
             sock.close()
+        low = max(self.TIMEOUT, self.WINDOWS_MIN_TIMEOUT) if sys.platform == "win32" else self.TIMEOUT
         if state == "filtered":
-            return self.TIMEOUT
-        return round(min(self.MAX_TIMEOUT, max(self.TIMEOUT, rtt * 6)), 3)
+            return low
+        return round(min(self.MAX_TIMEOUT, max(low, rtt * 6)), 3)
 
     def _scan_address(self, ip: str, ports: list[int], limiter: RateLimiter, deadline: float,
                       pool: ThreadPoolExecutor) -> dict[str, Any]:

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import errno
+import ipaddress
 import socket
 import time
 from pathlib import Path
@@ -117,7 +118,9 @@ def test_scope_policy_pure():
     allowed, refused = sa(False, ["10.0.0.5"], None)        # public-looking name -> private address
     assert allowed == [] and "non-public" in refused[0]["reason"]
     allowed, refused = sa(False, ["93.184.216.34", "192.168.1.1", "::ffff:127.0.0.1"], None)
-    assert allowed == ["93.184.216.34"] and {r["ip"] for r in refused} == {"192.168.1.1", "::ffff:127.0.0.1"}
+    # compare addresses, not spellings: Python 3.11.9 prints ::ffff:7f00:1, newer versions ::ffff:127.0.0.1
+    assert allowed == ["93.184.216.34"] and {ipaddress.ip_address(r["ip"]) for r in refused} == {
+        ipaddress.ip_address("192.168.1.1"), ipaddress.ip_address("::ffff:127.0.0.1")}
     assert sa(True, ["127.0.0.1", "::1"], None) == (["127.0.0.1", "::1"], [])   # user typed a private target
     assert sa(True, ["127.0.0.1"], False)[0] == []                               # explicit opt-out
     assert sa(False, ["10.1.2.3", "100.64.0.1", "169.254.169.254"], True)[0] == ["10.1.2.3", "100.64.0.1",

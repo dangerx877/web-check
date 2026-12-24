@@ -10,7 +10,7 @@ import re
 import secrets
 import urllib.parse
 from dataclasses import dataclass, field
-from html.parser import HTMLParser
+from ..._vendor.cpython_html import HTMLParser  # fixed tokenizer on every Python, see _vendor/cpython_html
 from typing import Any
 
 MAX_HTML = 2_000_000          # never parse more than this many characters of target HTML

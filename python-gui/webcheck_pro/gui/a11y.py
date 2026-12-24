@@ -51,6 +51,9 @@ def _is_internal(w: QWidget) -> bool:
     from PySide6.QtWidgets import QHeaderView, QScrollBar, QTabWidget
     if isinstance(w, (QHeaderView, QScrollBar)):
         return True
+    if isinstance(w, QAbstractButton) and isinstance(p, QAbstractItemView):
+        return True       # the table's corner ("select all") button: older PySide6 exposes it as plain
+        #                   QAbstractButton; cell widgets live on the viewport, never directly on the view
     if isinstance(w, QTabBar) and isinstance(p, QTabWidget):
         return True       # tabs are announced by their own titles
     return bool(w.objectName().startswith("qt_"))

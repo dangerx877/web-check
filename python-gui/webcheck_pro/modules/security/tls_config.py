@@ -57,6 +57,7 @@ class NotTestable(Exception):
 
 def _base_ctx() -> ssl.SSLContext:
     ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ctx.minimum_version = ssl.TLSVersion.TLSv1_2   # legacy versions are only probed by _tls_hello's raw hello
     ctx.check_hostname = False
     ctx.verify_mode = ssl.CERT_NONE       # configuration probe; trust is evaluated separately with verify on
     return ctx

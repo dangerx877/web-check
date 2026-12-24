@@ -22,6 +22,15 @@ from dataclasses import dataclass
 
 _HOST_RE = re.compile(r"^(?=.{1,253}$)(?!-)[a-z0-9-]{1,63}(?<!-)(\.(?!-)[a-z0-9-]{1,63}(?<!-))*$")
 
+# Non-global special-purpose blocks from the IANA IPv4/IPv6 Special-Purpose Address Registries (RFC 6890 and
+# updates), listed explicitly so the guard does not depend on the Python version: ipaddress.is_global changed
+# between 3.11 and 3.13 (e.g. 192.0.0.0/24). Partly-global blocks (192.0.0.0/24, 2001::/23) are refused whole.
+_SPECIAL_NETS = tuple(ipaddress.ip_network(n) for n in (
+    "0.0.0.0/8", "10.0.0.0/8", "100.64.0.0/10", "127.0.0.0/8", "169.254.0.0/16", "172.16.0.0/12",
+    "192.0.0.0/24", "192.0.2.0/24", "192.31.196.0/24", "192.52.193.0/24", "192.88.99.0/24", "192.168.0.0/16",
+    "192.175.48.0/24", "198.18.0.0/15", "198.51.100.0/24", "203.0.113.0/24", "224.0.0.0/4", "240.0.0.0/4",
+    "::/128", "::1/128", "64:ff9b:1::/48", "100::/64", "2001::/23", "2001:db8::/32", "2002::/16", "2620:4f:8000::/48",
+    "3fff::/20", "5f00::/16", "fc00::/7", "fe80::/10", "fec0::/10", "ff00::/8"))
 _NAT64 = ipaddress.ip_network("64:ff9b::/96")
 _NAT64_LOCAL = ipaddress.ip_network("64:ff9b:1::/48")
 
@@ -93,6 +102,10 @@ def _embedded_ipv4(addr: ipaddress.IPv6Address) -> ipaddress.IPv4Address | None:
     return None
 
 
+def _in_special(addr: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
+    return any(addr.version == n.version and addr in n for n in _SPECIAL_NETS)
+
+
 def ip_is_non_public(ip: str) -> bool:
     """True for loopback / private / link-local / reserved / CGNAT / multicast / unspecified addresses,
     incl. IPv4 embedded in IPv6 (``::ffff:169.254.169.254``, 6to4, NAT64) and legacy numeric forms
@@ -108,6 +121,12 @@ def ip_is_non_public(ip: str) -> bool:
         if canon is None:
             return True
         addr = ipaddress.IPv4Address(canon)
+    if isinstance(addr, ipaddress.IPv6Address):
+        embedded = _embedded_ipv4(addr)
+        if embedded is not None and _in_special(embedded):
+            return True
+    if _in_special(addr):
+        return True
     if isinstance(addr, ipaddress.IPv6Address):
         if addr.is_multicast or not addr.is_global:
             return True

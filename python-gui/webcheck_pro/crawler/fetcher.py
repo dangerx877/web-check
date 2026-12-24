@@ -153,16 +153,23 @@ class HostPacer:
             return pause
 
     def wait(self, host: str) -> bool:
-        """Reserve the next slot for ``host`` and sleep until it; False if cancelled meanwhile."""
-        with self._lock:
-            now = self.clock()
-            slot = max(now, self._next.get(host, 0.0))
-            self._next[host] = slot + self.interval(host)
-            self.requests[host] = self.requests.get(host, 0) + 1
-        delay = slot - self.clock()
-        if delay > 0:
-            return not self.cancel.wait(delay)
-        return not self.cancel.is_set()
+        """Sleep until ``host`` may receive the next request; False if cancelled meanwhile.
+
+        Spacing is measured between the moments requests are actually *released*, not between reserved
+        slots: a worker that wakes up late (busy machine, coarse timers) pushes the following request out
+        instead of letting it go early, so the gap a server sees never shrinks below the interval because
+        of our own scheduling."""
+        while True:
+            with self._lock:
+                now = self.clock()
+                ready = self._next.get(host, 0.0)
+                if now >= ready:
+                    self._next[host] = now + self.interval(host)
+                    self.requests[host] = self.requests.get(host, 0) + 1
+                    return not self.cancel.is_set()
+                delay = ready - now
+            if self.cancel.wait(delay):
+                return False
 
 
 class Fetcher:

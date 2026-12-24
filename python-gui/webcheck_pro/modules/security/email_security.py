@@ -744,7 +744,8 @@ class EmailSecurity(BaseModule):
                      "Mail to this server travels unencrypted and can be read or altered in transit.",
                      evidence=", ".join(no_tls), recommendation="Enable STARTTLS with a valid certificate.",
                      references=["https://datatracker.ietf.org/doc/html/rfc3207", REF_OWASP])
-        old = [f"{r['host']}: {r['tls_version']}" for r in probed if r.get("tls_version") in ("TLSv1", "TLSv1.1", "SSLv3")]
+        old = [f"{r['host']}: {'no TLS 1.2 or newer offered' if r.get('legacy_tls_only') else r['tls_version']}"
+               for r in probed if r.get("legacy_tls_only") or r.get("tls_version") in ("TLSv1", "TLSv1.1", "SSLv3")]
         if old:
             self.add("MX host negotiates an obsolete TLS version", Severity.LOW,
                      "TLS 1.0/1.1 are deprecated (RFC 8996).", evidence=", ".join(old),

@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import ssl
+import sys
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -328,7 +329,9 @@ def test_dns_helpers():
 
 
 def test_axfr_attempt_fails_cleanly():
-    r = dns_security.axfr_attempt("127.0.0.1", "example.test", timeout=1, lifetime=2)
+    # Windows reports a refused TCP connect only after ~2 s of SYN retransmits, so give it time to see the RST.
+    t = 3 if sys.platform == "win32" else 1
+    r = dns_security.axfr_attempt("127.0.0.1", "example.test", timeout=t, lifetime=t + 1)
     assert r["result"] == "refused" and r["detail"]
 
 
