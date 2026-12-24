@@ -138,19 +138,45 @@ class FirstRunDialog(QDialog):
         lay.addWidget(bb)
 
     def create_admin(self) -> None:
+        if getattr(self, "_busy", False):
+            return
+        if not self.username.text().strip():
+            self._show("Enter a user name for the administrator.")
+            self.username.setFocus()
+            return
         if self.password.text() != self.password2.text():
-            self.message.setText("Passwords do not match.")
-            self.message.show()
+            self._show("Passwords do not match.")
+            self.password2.setFocus()
+            self.password2.selectAll()
             return
         sec = self.platform.security
-        try:
-            sec.create_user(self.username.text(), self.password.text(), ["admin"], actor="first-run")
-            self.principal = sec.authenticate(self.username.text(), self.password.text(), source="desktop")
-        except Exception as e:  # noqa: BLE001 - policy violations are shown to the user
-            self.message.setText(str(e))
-            self.message.show()
-            return
-        self.accept()
+        user, pw = self.username.text().strip(), self.password.text()
+        self._busy = True
+        self.create_btn.setEnabled(False)
+        self.local_btn.setEnabled(False)
+        self._show("Creating the administrator account…")
+
+        def work() -> Any:      # password hashing is deliberately slow: keep it off the UI thread
+            sec.create_user(user, pw, ["admin"], actor="first-run")
+            return sec.authenticate(user, pw, source="desktop")
+
+        def done(principal: Any) -> None:
+            self._busy = False
+            self.principal = principal
+            self.accept()
+
+        def failed(err: Any) -> None:  # policy violations are shown to the user
+            self._busy = False
+            self.create_btn.setEnabled(True)
+            self.local_btn.setEnabled(True)
+            self._show(str(getattr(err, "exc", err)))
+            self.password.setFocus()
+
+        run_task(self, work, done, failed)
+
+    def _show(self, text: str) -> None:
+        self.message.setText(text)
+        self.message.show()
 
     def use_local(self) -> None:
         self.principal = self.platform.security.local_principal()

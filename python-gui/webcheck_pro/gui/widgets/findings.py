@@ -6,12 +6,13 @@ import html
 from urllib.parse import urlsplit
 
 from PySide6.QtCore import QAbstractTableModel, QModelIndex, QSortFilterProxyModel, Qt, QUrl, Signal
-from PySide6.QtGui import QDesktopServices
+from PySide6.QtGui import QAction, QDesktopServices, QGuiApplication, QKeySequence
 from PySide6.QtWidgets import (QAbstractItemView, QCheckBox, QComboBox, QHBoxLayout, QHeaderView,
-                               QLineEdit, QSplitter, QTableView, QTextBrowser, QVBoxLayout, QWidget)
+                               QLineEdit, QMenu, QPushButton, QSplitter, QTableView, QTextBrowser, QVBoxLayout,
+                               QWidget)
 
 from ...core.models import Finding, Severity
-from ..theme import color
+from ..theme import color, pill_background
 from .common import PillDelegate, plain_label
 
 SEV_ROLE = Qt.UserRole + 1
@@ -126,7 +127,7 @@ def finding_html(f: Finding, module_label: str = "") -> str:
     border = color("border")
     muted = color("muted")
     parts = [
-        f"<div style='margin-bottom:6px'><span style='background:{f.severity.color};color:#fff;"
+        f"<div style='margin-bottom:6px'><span style='background:{pill_background(f.severity.color)};color:#fff;"
         f"font-weight:bold;padding:2px 8px;border-radius:8px'>&nbsp;{e(f.severity.label.upper())}&nbsp;</span>"
         f"&nbsp;&nbsp;<span style='color:{muted}'>{e(module_label or f.module)}</span></div>",
         f"<h3 style='margin:4px 0 8px 0'>{e(f.title)}</h3>",
@@ -177,8 +178,22 @@ class FindingDetail(QTextBrowser):
             QDesktopServices.openUrl(url)
 
 
+def finding_text(f: Finding, module_label: str = "") -> str:
+    """Plain-text rendering of a finding (clipboard / tickets)."""
+    parts = [f"[{f.severity.label.upper()}] {f.title}", f"Module: {module_label or f.module}"]
+    for name, value in (("Description", f.description), ("Evidence", f.evidence),
+                        ("Recommendation", f.recommendation)):
+        if value:
+            parts.append(f"{name}:\n{value}")
+    if f.references:
+        parts.append("References:\n" + "\n".join(f.references))
+    return "\n\n".join(parts)
+
+
 class FindingsView(QWidget):
     count_changed = Signal(int)
+    #: module name whose full result (the raw evidence) the user wants to see
+    module_requested = Signal(str)
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -200,6 +215,7 @@ class FindingsView(QWidget):
             cb.setStyleSheet(f"QCheckBox::indicator:checked {{ background:{s.color}; border:1px solid {s.color};"
                              f" border-radius:3px; }}")
             cb.toggled.connect(self._update_filter)
+            cb.setAccessibleName(f"Show {s.label.lower()} findings")
             self.sev_checks[int(s)] = cb
             bar.addWidget(cb)
         bar.addSpacing(12)
@@ -207,11 +223,14 @@ class FindingsView(QWidget):
         self.module_combo.addItem("All modules", "")
         self.module_combo.setMinimumWidth(170)
         self.module_combo.currentIndexChanged.connect(self._update_filter)
+        self.module_combo.setAccessibleName("Filter findings by module")
         bar.addWidget(self.module_combo)
         self.search = QLineEdit()
         self.search.setPlaceholderText("Search findings…")
         self.search.setClearButtonEnabled(True)
         self.search.textChanged.connect(self._update_filter)
+        self.search.setAccessibleName("Search findings")
+        self.search.setToolTip("Search title, description, evidence and module (Ctrl+F)")
         bar.addWidget(self.search, 1)
         self.count_label = plain_label("0 findings", "Muted")
         bar.addWidget(self.count_label)
@@ -241,13 +260,47 @@ class FindingsView(QWidget):
         hdr.resizeSection(3, 100)
         hdr.setHighlightSections(False)
         self.table.selectionModel().currentRowChanged.connect(self._on_current)
+        self.table.setAccessibleName("Findings")
+        self.table.setAccessibleDescription("Sortable list of findings. Enter or double-click shows the module "
+                                            "result with the full evidence.")
+        self.table.doubleClicked.connect(lambda _i: self.request_module())
+        self.table.setContextMenuPolicy(Qt.CustomContextMenu)
+        self.table.customContextMenuRequested.connect(self._context_menu)
+        for seq, slot in ((QKeySequence(Qt.Key_Return), self.request_module),
+                          (QKeySequence(Qt.Key_Enter), self.request_module),
+                          (QKeySequence.Copy, self.copy_current)):
+            act = QAction(self.table)
+            act.setShortcut(seq)
+            act.setShortcutContext(Qt.WidgetShortcut)
+            act.triggered.connect(lambda *_, f=slot: f())
+            self.table.addAction(act)
         split.addWidget(self.table)
+        detail_box = QWidget()
+        dl = QVBoxLayout(detail_box)
+        dl.setContentsMargins(0, 4, 0, 0)
+        dl.setSpacing(4)
+        actions = QHBoxLayout()
+        actions.addStretch(1)
+        self.copy_btn = QPushButton("Copy finding")
+        self.copy_btn.setObjectName("LinkButton")
+        self.copy_btn.setToolTip("Copy the selected finding as text (Ctrl+C)")
+        self.copy_btn.clicked.connect(self.copy_current)
+        actions.addWidget(self.copy_btn)
+        self.evidence_btn = QPushButton("Show module result ›")
+        self.evidence_btn.setObjectName("LinkButton")
+        self.evidence_btn.setToolTip("Open the full data the module collected for this finding (Enter)")
+        self.evidence_btn.clicked.connect(self.request_module)
+        actions.addWidget(self.evidence_btn)
+        dl.addLayout(actions)
         self.detail = FindingDetail()
-        split.addWidget(self.detail)
+        self.detail.setAccessibleName("Finding details")
+        dl.addWidget(self.detail, 1)
+        split.addWidget(detail_box)
         split.setStretchFactor(0, 3)
         split.setStretchFactor(1, 2)
         split.setSizes([380, 260])
         lay.addWidget(split, 1)
+        self._set_actions_enabled(False)
 
     # ---------------------------------------------------------------- api --
     def clear(self) -> None:
@@ -258,6 +311,7 @@ class FindingsView(QWidget):
         self.module_combo.addItem("All modules", "")
         self.module_combo.blockSignals(False)
         self.detail.show_placeholder()
+        self._set_actions_enabled(False)
         self._update_count()
 
     def add_result(self, result) -> None:
@@ -279,6 +333,35 @@ class FindingsView(QWidget):
                     return True
         return False
 
+    def current_finding(self) -> tuple[Finding, str] | None:
+        idx = self.table.currentIndex()
+        if not idx.isValid():
+            return None
+        f, mod_label, _cat = self.model._rows[self.proxy.mapToSource(idx).row()]
+        return f, mod_label
+
+    def request_module(self) -> None:
+        cur = self.current_finding()
+        if cur is not None and cur[0].module:
+            self.module_requested.emit(cur[0].module)
+
+    def copy_current(self) -> None:
+        cur = self.current_finding()
+        if cur is not None:
+            QGuiApplication.clipboard().setText(finding_text(*cur))
+
+    def _context_menu(self, pos) -> None:
+        if not self.table.indexAt(pos).isValid():
+            return
+        menu = QMenu(self)
+        menu.addAction("Show module result (evidence)").triggered.connect(lambda *_: self.request_module())
+        menu.addAction("Copy finding").triggered.connect(lambda *_: self.copy_current())
+        menu.exec(self.table.viewport().mapToGlobal(pos))
+
+    def _set_actions_enabled(self, on: bool) -> None:
+        self.copy_btn.setEnabled(on)
+        self.evidence_btn.setEnabled(on)
+
     # ------------------------------------------------------------- internals --
     def _update_filter(self, *_):
         sev = [k for k, cb in self.sev_checks.items() if cb.isChecked()]
@@ -291,6 +374,7 @@ class FindingsView(QWidget):
         self.count_changed.emit(total)
 
     def _on_current(self, current: QModelIndex, _prev=None):
+        self._set_actions_enabled(current.isValid())
         if not current.isValid():
             self.detail.show_placeholder()
             return

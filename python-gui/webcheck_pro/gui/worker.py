@@ -1,8 +1,14 @@
-"""Background scan worker: runs core.engine.Scanner in a QThread and relays callbacks as Qt signals.
+"""Background scan worker: runs core.engine.Scanner in a daemon Python thread and relays callbacks as Qt
+signals.
 
 Scanner callbacks fire from the worker thread and from the engine's pool threads; emitting a signal
-is thread-safe and the (auto/queued) connections deliver them in the GUI thread, so widgets are
+is thread-safe and the (auto -> queued) connections deliver them in the GUI thread, so widgets are
 only ever touched from the main thread.
+
+Why not a QThread: a module that ignores cancellation (blocked in a socket read, a slow third-party API)
+keeps the scan running after the user closes the window. Destroying a running QThread aborts the whole
+process ("QThread: Destroyed while thread is still running"), and waiting for it froze the UI. A daemon
+thread can simply be abandoned: its results are dropped and it never blocks interpreter exit.
 """
 
 from __future__ import annotations
@@ -11,11 +17,20 @@ import threading
 import traceback
 from typing import Iterable
 
-from PySide6.QtCore import QObject, QThread, Signal, Slot
+from PySide6.QtCore import QObject, Signal
 
 from ..core.context import ScanConfig
 from ..core.engine import Scanner
 from ..core.target import Target
+
+#: Workers still running after their window went away (kept referenced until their thread ends).
+_ABANDONED: set["ScanWorker"] = set()
+_ABANDONED_LOCK = threading.Lock()
+
+
+def abandoned_count() -> int:
+    with _ABANDONED_LOCK:
+        return len(_ABANDONED)
 
 
 class ScanWorker(QObject):
@@ -34,24 +49,35 @@ class ScanWorker(QObject):
         self._scanner: Scanner | None = None
         self._lock = threading.Lock()
         self._cancelled = False
+        self.finished_running = False
 
-    @Slot()
     def run(self) -> None:
         try:
             scanner = Scanner(self.target, self.config, self.modules,
-                              on_log=self.log.emit, on_start=self.module_started.emit,
-                              on_result=self.module_result.emit)
+                              on_log=lambda m: self._emit(self.log, m),
+                              on_start=lambda n: self._emit(self.module_started, n),
+                              on_result=lambda r: self._emit(self.module_result, r))
             with self._lock:
                 self._scanner = scanner
                 if self._cancelled:
                     scanner.cancel()
             report = scanner.run()
-            self.finished.emit(report, int(scanner.ctx.request_count))
+            self._emit(self.finished, report, int(scanner.ctx.request_count))
         except Exception as e:  # noqa: BLE001
-            self.log.emit("".join(traceback.format_exception_only(type(e), e)).strip())
-            self.failed.emit(f"{type(e).__name__}: {e}")
+            self._emit(self.log, "".join(traceback.format_exception_only(type(e), e)).strip())
+            self._emit(self.failed, f"{type(e).__name__}: {e}")
         finally:
-            self.done.emit()
+            with _ABANDONED_LOCK:
+                self.finished_running = True
+                _ABANDONED.discard(self)
+            self._emit(self.done)
+
+    @staticmethod
+    def _emit(signal, *args) -> None:
+        try:
+            signal.emit(*args)
+        except RuntimeError:   # the receiving window (and with it the C++ side) is already gone
+            pass
 
     def cancel(self) -> None:
         """Thread-safe; may be called from the GUI thread at any time."""
@@ -66,18 +92,18 @@ class ScanWorker(QObject):
 
 
 class ScanController(QObject):
-    """Owns the QThread + worker pair and keeps Python references alive until the thread ends."""
+    """Owns the scan thread + worker pair; ``stopped`` is emitted (in the GUI thread) when the thread ends."""
 
     module_started = Signal(str)
     module_result = Signal(object)
     log = Signal(str)
     finished = Signal(object, int)
     failed = Signal(str)
-    stopped = Signal()                    # thread fully finished
+    stopped = Signal()                    # worker fully finished
 
     def __init__(self, parent: QObject | None = None):
         super().__init__(parent)
-        self.thread: QThread | None = None
+        self.thread: threading.Thread | None = None
         self.worker: ScanWorker | None = None
 
     @property
@@ -87,18 +113,14 @@ class ScanController(QObject):
     def start(self, target: Target | str, config: ScanConfig, modules: Iterable[str]) -> None:
         if self.running:
             raise RuntimeError("A scan is already running")
-        thread = QThread()
-        thread.setObjectName("wcp-scan")
         worker = ScanWorker(target, config, modules)
-        worker.moveToThread(thread)
         worker.module_started.connect(self.module_started)
         worker.module_result.connect(self.module_result)
         worker.log.connect(self.log)
         worker.finished.connect(self.finished)
         worker.failed.connect(self.failed)
-        worker.done.connect(thread.quit)
-        thread.started.connect(worker.run)
-        thread.finished.connect(self._on_thread_finished)
+        worker.done.connect(self._on_done)
+        thread = threading.Thread(target=worker.run, name="wcp-scan", daemon=True)
         self.thread, self.worker = thread, worker
         thread.start()
 
@@ -107,13 +129,33 @@ class ScanController(QObject):
             self.worker.cancel()
 
     def wait(self, msecs: int = 5000) -> bool:
-        return self.thread.wait(msecs) if self.thread is not None else True
+        """Block until the worker thread ended (True) or ``msecs`` passed (False). Prefer ``stopped``."""
+        t = self.thread
+        if t is None:
+            return True
+        t.join(max(0, msecs) / 1000)
+        return not t.is_alive()
 
-    def _on_thread_finished(self) -> None:
-        thread, worker = self.thread, self.worker
+    def abandon(self) -> None:
+        """Cancel and detach a running scan (window closing): the daemon thread finishes on its own and its
+        results are discarded. Never blocks."""
+        worker = self.worker
+        if worker is None:
+            return
+        worker.cancel()
+        for sig in (worker.module_started, worker.module_result, worker.log, worker.finished, worker.failed,
+                    worker.done):
+            try:
+                sig.disconnect()
+            except (RuntimeError, TypeError):
+                pass
+        with _ABANDONED_LOCK:
+            if not worker.finished_running:
+                _ABANDONED.add(worker)
         self.thread = self.worker = None
-        if worker is not None:
-            worker.deleteLater()
-        if thread is not None:
-            thread.deleteLater()
+
+    def _on_done(self) -> None:
+        if self.thread is not None:
+            self.thread.join(1.0)          # run() has returned; the thread is exiting
+        self.thread = self.worker = None
         self.stopped.emit()

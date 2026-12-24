@@ -52,7 +52,8 @@ class Chip(QLabel):
         self.setTextFormat(Qt.PlainText)
         self.state = state
         self.setText(text)
-        color = STATE_COLORS.get(state, "#8b949e")
+        from ..theme import readable
+        color = readable(STATE_COLORS.get(state, "#8b949e"), "bg")
         self.setStyleSheet(f"QLabel {{ border: 1px solid {color}; color: {color}; border-radius: 10px;"
                            f" padding: 2px 9px; font-size: 9pt; font-weight: 600; }}")
         if tooltip:
@@ -196,6 +197,8 @@ def card(title: str, value: str = "", parent: QWidget | None = None) -> tuple[QF
 
 
 def kv_html(pairs: Iterable[tuple[str, Any]]) -> str:
-    rows = "".join(f"<tr><td style='padding:2px 12px 2px 0;color:#8b949e'>{esc(str(k))}</td>"
+    from ..theme import color
+    muted = color("muted")     # theme-aware: #8b949e is below 4.5:1 on the light theme's white
+    rows = "".join(f"<tr><td style='padding:2px 12px 2px 0;color:{muted}'>{esc(str(k))}</td>"
                    f"<td style='padding:2px 0'>{esc('' if v is None else str(v))}</td></tr>" for k, v in pairs)
     return f"<table>{rows}</table>"

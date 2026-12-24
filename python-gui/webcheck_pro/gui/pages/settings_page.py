@@ -10,7 +10,7 @@ import typing
 from typing import Any
 
 from PySide6.QtCore import Qt
-from PySide6.QtWidgets import (QCheckBox, QFormLayout, QHBoxLayout, QInputDialog, QLineEdit, QListWidget,
+from PySide6.QtWidgets import (QCheckBox, QFormLayout, QHBoxLayout, QInputDialog, QLabel, QLineEdit, QListWidget,
                                QMessageBox, QPushButton, QScrollArea, QSplitter, QTabWidget, QTextBrowser,
                                QVBoxLayout, QWidget)
 
@@ -62,6 +62,8 @@ class SettingsPage(Page):
             self.section_stack.addTab(self._section_form(name), name)
         self.section_list.currentRowChanged.connect(self.section_stack.setCurrentIndex)
         self.section_list.setCurrentRow(0)
+        self.section_list.setMinimumWidth(min(180, self.section_list.sizeHintForColumn(0) + 36))
+        self.section_list.setAccessibleName("Configuration sections")
         split.addWidget(self.section_list)
         split.addWidget(self.section_stack)
         split.setSizes([170, 900])
@@ -103,7 +105,11 @@ class SettingsPage(Page):
                              else ""))
             ed.setProperty("dotted", dotted)
             self.editors[dotted] = ed
-            form.addRow(f.name, ed)
+            label = QLabel(f.name.replace("_", " ").capitalize())
+            label.setToolTip(dotted)
+            label.setBuddy(ed)
+            ed.setAccessibleName(f"{section} {f.name.replace('_', ' ')}")
+            form.addRow(label, ed)
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
         scroll.setWidget(inner)

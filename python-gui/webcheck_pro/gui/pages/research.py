@@ -257,7 +257,10 @@ class ResearchPage(Page):
             label = field + ("   ⚠ conflicting values" if field in conflicts else "")
             top = QTreeWidgetItem([label, f"{len(values)} value(s)", "", "", ""])
             if field in conflicts:
-                top.setForeground(0, Qt.GlobalColor.darkYellow)
+                from PySide6.QtGui import QColor as _QColor
+
+                from ..theme import readable as _readable
+                top.setForeground(0, _QColor(_readable("#d29922")))
                 top.setToolTip(0, "Sources disagree on this single-valued field – both values are kept.")
             for v in values:
                 it = QTreeWidgetItem([fmt_value(v.get("value")), str(v.get("source") or ""),
@@ -268,7 +271,8 @@ class ResearchPage(Page):
                 from PySide6.QtGui import QColor
                 c = STATE_COLORS.get(str(v.get("verification")))
                 if c:
-                    it.setForeground(3, QColor(c))
+                    from ..theme import readable
+                    it.setForeground(3, QColor(readable(c)))
                 top.addChild(it)
             self.facts.addTopLevelItem(top)
             top.setExpanded(field in conflicts or len(values) <= 3)

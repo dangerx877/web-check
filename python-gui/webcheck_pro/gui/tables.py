@@ -117,7 +117,10 @@ class DictTableModel(QAbstractTableModel):
         if role == Qt.ForegroundRole and col.color and v is not None:
             table = SEVERITY_COLORS if col.color == "severity" else STATE_COLORS
             c = table.get(str(v).lower())
-            return QColor(c) if c else None
+            if not c:
+                return None
+            from .theme import readable
+            return QColor(readable(c))     # WCAG AA (4.5:1) against the table background in either theme
         if role == Qt.TextAlignmentRole and isinstance(v, (int, float)) and not isinstance(v, bool):
             return int(Qt.AlignRight | Qt.AlignVCenter)
         return None
@@ -223,6 +226,9 @@ class DataTable(QWidget):
         self.quick.setPlaceholderText("Filter rows…")
         self.quick.setClearButtonEnabled(True)
         self.quick.textChanged.connect(self._on_quick)
+        what = title or export_name.replace("_", " ")
+        self.quick.setAccessibleName(f"Filter {what}")
+        self.quick.setToolTip("Filter rows: text in any column (Ctrl+F)")
         bar.addWidget(self.quick, 1)
         self.count_label = QLabel("0 rows")
         self.count_label.setObjectName("Muted")
@@ -280,16 +286,30 @@ class DataTable(QWidget):
         self.view.horizontalScrollBar().valueChanged.connect(lambda *_: self._layout_filters())
         self.view.doubleClicked.connect(self._on_double)
         self.view.selectionModel().selectionChanged.connect(lambda *_: self.selection_changed.emit(self.selected_row()))
+        self.view.setAccessibleName(what.capitalize() if what else "Table")
+        find = QAction(self)
+        find.setShortcut(QKeySequence.Find)
+        find.setShortcutContext(Qt.WidgetWithChildrenShortcut)
+        find.triggered.connect(lambda *_: (self.quick.setFocus(Qt.ShortcutFocusReason), self.quick.selectAll()))
+        self.addAction(find)
         copy = QAction("Copy", self.view)
         copy.setShortcut(QKeySequence.Copy)
         copy.triggered.connect(self.copy_selection)
         self.view.addAction(copy)
         lay.addWidget(self.view, 1)
+        self.empty_text = "No rows yet."
+        self.empty_label = QLabel(self.view.viewport())
+        self.empty_label.setObjectName("Muted")
+        self.empty_label.setTextFormat(Qt.PlainText)
+        self.empty_label.setAlignment(Qt.AlignCenter)
+        self.empty_label.setWordWrap(True)
+        self.empty_label.setAttribute(Qt.WA_TransparentForMouseEvents)
         self.proxy.rowsInserted.connect(self._update_count)
         self.proxy.rowsRemoved.connect(self._update_count)
         self.proxy.modelReset.connect(self._update_count)
         self.proxy.layoutChanged.connect(self._update_count)
         self._build_columns()
+        self._update_count()
 
     # --------------------------------------------------------------- columns --
     def _build_columns(self) -> None:
@@ -304,11 +324,14 @@ class DataTable(QWidget):
             act.toggled.connect(lambda on, col=i: self.set_column_visible(col, on))
             self.view.setColumnHidden(i, c.hidden)
             if c.width:
-                self.view.setColumnWidth(i, c.width)
+                # never narrower than the header text plus the sort indicator ("Pri▲" was cut off)
+                hh = self.view.horizontalHeader()
+                self.view.setColumnWidth(i, max(c.width, hh.fontMetrics().horizontalAdvance(c.label) + 34))
             edit = QLineEdit(self.filter_row)
             edit.setPlaceholderText(c.label)
             edit.setClearButtonEnabled(True)
             edit.setToolTip(f"Filter {c.label}: text, !text, =text, >n, <n")
+            edit.setAccessibleName(f"Filter column {c.label}")
             edit.textChanged.connect(lambda t, col=i: self.proxy.set_column_filter(col, t))
             self.filter_edits.append(edit)
         self._layout_filters()
@@ -340,6 +363,8 @@ class DataTable(QWidget):
     def resizeEvent(self, ev) -> None:  # noqa: N802
         super().resizeEvent(ev)
         self._layout_filters()
+        if self.empty_label.isVisible():
+            self._place_empty_label()
 
     # ------------------------------------------------------------------ data --
     def set_rows(self, rows: Iterable[Mapping[str, Any]]) -> None:
@@ -355,9 +380,25 @@ class DataTable(QWidget):
         self.model.endResetModel()
         self._build_columns()
 
+    def set_empty_text(self, text: str) -> None:
+        """Message shown inside the table while it has no rows (e.g. what to do to get some)."""
+        self.empty_text = text
+        self._update_count()
+
     def _update_count(self, *_: Any) -> None:
         n, total = self.proxy.rowCount(), self.model.rowCount()
-        self.count_label.setText(f"{n} rows" if n == total else f"{n} of {total} rows")
+        self.count_label.setText(rows_text(n, total))
+        if n == 0:
+            self.empty_label.setText(self.empty_text if total == 0 else
+                                     f"No rows match the filter ({total} hidden).")
+            self._place_empty_label()
+            self.empty_label.show()
+        else:
+            self.empty_label.hide()
+
+    def _place_empty_label(self) -> None:
+        vp = self.view.viewport()
+        self.empty_label.setGeometry(12, 12, max(40, vp.width() - 24), max(40, min(120, vp.height() - 24)))
 
     def _on_quick(self, text: str) -> None:
         self.proxy.set_global(text)
@@ -426,6 +467,11 @@ class DataTable(QWidget):
             self.export(path, fmt)
         except Exception as e:  # noqa: BLE001
             show_error(self, "Export failed", e)
+
+
+def rows_text(shown: int, total: int) -> str:
+    noun = "row" if total == 1 else "rows"
+    return f"{shown} {noun}" if shown == total else f"{shown} of {total} {noun}"
 
 
 def _export_value(v: Any) -> Any:
