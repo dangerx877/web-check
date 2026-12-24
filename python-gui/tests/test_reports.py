@@ -8,6 +8,7 @@ import re
 import pytest
 
 from webcheck_pro import reports
+from webcheck_pro.reports import html_report
 from webcheck_pro.core.models import Category, Finding, ModuleResult, ScanReport, Severity
 
 XSS = '<script>alert("x")</script><img src=x onerror=alert(1)>'
@@ -58,11 +59,12 @@ def test_html_escapes_everything(as_dict):
     _no_raw_payload(out)
     assert "&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;" in out
     # CSP present, no javascript at all
-    assert ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; '
-            'style-src \'unsafe-inline\'; img-src data:">') in out
+    assert f'<meta http-equiv="Content-Security-Policy" content="{html_report.CSP}">' in out
+    assert "'unsafe-inline'" not in html_report.CSP
     tags = re.findall(r"<[a-zA-Z][^>]*>", out)
     for t in tags:
         assert not re.search(r"\son[a-z]+\s*=", t, re.I), t
+        assert not re.search(r"\sstyle\s*=", t, re.I), t          # hash-based CSP: no inline styles
     # safe links only for http(s)
     hrefs = re.findall(r'href="([^"]*)"', out)
     assert hrefs, "expected https links to be rendered"
