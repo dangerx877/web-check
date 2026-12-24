@@ -6,7 +6,8 @@ is down or rate-limits.
 
 Data: ``data/rdap_dns.json`` is a verbatim (re-serialised, compact) copy of
 https://data.iana.org/rdap/dns.json (publication date inside the file). IANA publishes its protocol
-registries for free reuse; licensing terms: https://www.iana.org/help/licensing-terms . The snapshot was
+registries under the Creative Commons CC0 1.0 public-domain dedication (joint IANA/IETF statement of
+10 Nov 2021, https://www.iana.org/help/licensing-terms): no conditions, no attribution required. The snapshot was
 taken from two independent GitHub mirrors of the IANA file that agreed entry for entry, because
 data.iana.org is not reachable from the build sandbox; run the ``--update`` command below to replace it
 with a copy fetched directly from IANA.

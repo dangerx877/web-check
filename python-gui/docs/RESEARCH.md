@@ -11,7 +11,7 @@
 - CORS: arbitrary origin reflected WITH credentials High; `null` origin allowed w/ creds High; `*` w/o creds Low/Info.
 - Session cookie missing Secure/HttpOnly Medium; missing SameSite Low.
 - Exposed sensitive files (.git, .env, backups, keys): High/Critical. phpinfo/server-status: Medium.
-- HTTP methods: only send OPTIONS (+ TRACE probe). TRACE enabled Low; PUT/DELETE advertised Medium (Low if only in Allow).
+- HTTP methods: OPTIONS always; TRACE and a guarded, non-writing conditional PUT (empty body, impossible `If-Match`) only in authorised active scans. TRACE enabled Low; PUT handled for anonymous clients (412) Medium, PUT stored (2xx) High; methods only advertised in Allow Low.
 - Outdated JS library with known CVE: Medium/High.
 - Mixed content: active (script/iframe/form action) Medium; passive (img) Low.
 - Missing SRI on third-party scripts: Low.

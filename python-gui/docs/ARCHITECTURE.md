@@ -32,8 +32,12 @@ Dependencies (already installed): PySide6, httpx, dnspython, cryptography, pytes
 2. ALL target HTTP goes through `ctx.request/get/main_page` (politeness, caps, cancellation). Third-party APIs
    may also use ctx.get (absolute URL). Set `third_party = True` on modules that call external services.
 3. Set `level` honestly: PASSIVE = main page + DNS + third-party only; SAFE = a handful of extra benign
-   GET/HEAD/OPTIONS/TRACE requests; ACTIVE = port scans / many requests. Never send destructive methods
-   (PUT/DELETE/POST with payloads), never brute-force credentials, never exploit.
+   GET/HEAD/OPTIONS requests; ACTIVE = port scans / many requests, and only for scans the user has
+   authorised. TRACE, the open-redirect canary and the single guarded PUT probe of `http_methods` run only
+   in authorised ACTIVE scans. The PUT probe targets a new random path with an empty body and an `If-Match`
+   that can never match, so a standards-compliant server stores nothing; a server that ignores the
+   precondition may create an empty file, which the finding tells the owner to remove. Never send DELETE,
+   PATCH, WebDAV writes or PUT/POST with payloads, never brute-force credentials, never exploit.
 4. Raise `Skip("reason")` when not applicable (e.g. IP target for DNS/WHOIS, http target for TLS checks).
    Targets may be `http://127.0.0.1:PORT` (tests) – handle gracefully.
 5. Return JSON-serialisable data only (str/int/float/bool/None/list/dict).

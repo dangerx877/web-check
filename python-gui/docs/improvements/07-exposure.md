@@ -105,19 +105,12 @@ files: no issues.
   canonical_matches, signed, signature_verified, unknown_fields, requested_url, …}`;
   `crawl_files.sitemap.compressed`.
 
-## Suggested shared-doc updates
+## Shared-doc updates (applied)
 
-- README.md line 63, the "Standard" profile row: replace "GET/OPTIONS/TRACE probes (…, methods, redirects, …)"
-  with "GET/OPTIONS probes"; mention that TRACE, the guarded PUT check and open-redirect canary probes run only
-  in an authorised **Active** scan.
-- docs/ARCHITECTURE.md module rule 3 says "SAFE = … GET/HEAD/OPTIONS/TRACE" and "Never send destructive methods
-  (PUT/DELETE/POST with payloads)". Suggested wording: "SAFE = GET/HEAD/OPTIONS. TRACE and the single guarded
-  PUT probe of `http_methods` (empty body, impossible `If-Match`, so a compliant server cannot store anything)
-  run only for authorised ACTIVE scans. Never send DELETE or POST/PUT with payloads." **Please review this
-  rule change.** The coordinator's brief asked for a PUT check, but the current ARCHITECTURE text forbids PUT.
-  If the owner prefers the strict rule, remove `_put_probe()` from `http_methods.py` (the tests in
-  `test_exposure.py` that mention PUT then need deleting).
-- docs/RESEARCH.md line 14: "TRACE probe (active only); PUT verified with a non-writing conditional request".
+README.md (Standard profile row), docs/ARCHITECTURE.md module rule 3 and docs/RESEARCH.md were updated: TRACE,
+the open-redirect canary and the guarded PUT probe run only in authorised **Active** scans. The project owner
+chose to keep the PUT probe; ARCHITECTURE rule 3 now describes exactly what it sends and still forbids DELETE,
+PATCH, WebDAV writes and PUT/POST with payloads.
 
 ## Dependencies
 

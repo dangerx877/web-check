@@ -11,8 +11,10 @@ files: `_rdap_bootstrap.py`, `data/rdap_dns.json`, `favicon.py`.
 - IANA bootstrap file https://data.iana.org/rdap/dns.json. It cannot be reached from the sandbox, so I took it
   from two independent GitHub mirrors (reg233/whois-domain-lookup, lordbasex/LordOS). Their entries matched,
   apart from two TLDs added to the newer copy. The bundled copy is publication 2026-12-02 and 594 services.
-  Licensing terms: https://www.iana.org/help/licensing-terms. **Check these terms before release.** Better
-  still, run the `--update` command below so the file comes straight from IANA.
+  Licence: IANA and the IETF dedicate the protocol registries, this bootstrap file included, to the public domain
+  under CC0 1.0 (https://www.iana.org/help/licensing-terms, joint statement of 10 November 2021). Bundling it is
+  allowed and needs no attribution. Before a release, run the `--update` command below so the file comes
+  straight from IANA rather than from the mirrors.
 - Wayback CDX server docs: https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server
   (collapse, filter, `fastLatest`, `limit=-N`, resume key). I also compared with how waybackurls and gau use it.
 - Shodan/FOFA favicon hash: MurmurHash3 x86_32 of `base64.encodebytes(icon)`. MurmurHash3 is public domain
