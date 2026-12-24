@@ -73,6 +73,16 @@
   W.otherColor = function () { return W.css("--c-other", "#8c959f"); };
   W.sevColor = function (sev) { return W.css("--sev-" + sev, W.css("--sev-info")); };
   W.SEVERITIES = ["info", "low", "medium", "high", "critical"];
+  /** Redundant (non-colour) severity encoding: orange "high" and yellow "medium" are nearly identical for
+   * deuteranopes, so every severity mark also gets its own shape (ECharts symbol names). */
+  W.SEV_SYMBOLS = {critical: "triangle", high: "diamond", medium: "rect", low: "circle", info: "emptyCircle"};
+  /** Legend swatch class for each severity shape (see .wc-swatch.* in base.css). */
+  W.SEV_SWATCH = {critical: "triangle", high: "diamond", medium: "square", low: "round", info: "ring"};
+
+  /** True when the user asked the OS to minimise motion: animations are switched off. */
+  W.reducedMotion = function () {
+    return !!(global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  };
 
   /** Stable category -> colour assignment (fixed order; >8 categories fold into "other" grey). */
   W.categoryColors = function (categories, explicit) {
@@ -91,6 +101,28 @@
     var n = parseInt(h.slice(0, 6), 16);
     return isNaN(n) ? [128, 128, 128] : [(n >> 16) & 255, (n >> 8) & 255, n & 255];
   }
+  function channel(c) { c = c / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+  function parseColor(c) {
+    var m = /^rgba?\((\d+)\s*,\s*(\d+)\s*,\s*(\d+)/.exec(String(c).trim());
+    if (m) { return [+m[1], +m[2], +m[3]]; }
+    m = /^color\(srgb\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)/.exec(String(c).trim());  // computed color-mix()
+    return m ? [m[1] * 255, m[2] * 255, m[3] * 255] : hexRgb(c);
+  }
+  /** WCAG 2.x relative luminance of a #hex or rgb() colour. */
+  W.luminance = function (c) {
+    var x = parseColor(c);
+    return 0.2126 * channel(x[0]) + 0.7152 * channel(x[1]) + 0.0722 * channel(x[2]);
+  };
+  /** WCAG 2.x contrast ratio (1..21) between two colours. */
+  W.contrast = function (a, b) {
+    var x = W.luminance(a), y = W.luminance(b);
+    return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+  };
+  /** Near-black or white, whichever has the higher contrast on `bg` (text on coloured fills). */
+  W.readableText = function (bg) {
+    return W.contrast(bg, "#ffffff") >= W.contrast(bg, "#111418") ? "#ffffff" : "#111418";
+  };
+
   /** Linear mix of two hex colours (t=0 -> a, t=1 -> b). */
   W.mixColor = function (a, b, t) {
     var x = hexRgb(a), y = hexRgb(b);
@@ -104,8 +136,8 @@
     var ul = W.el("ul");
     items.forEach(function (it) {
       ul.appendChild(W.el("li", {style: "display:flex;align-items:center;gap:6px;padding:2px 4px"}, [
-        W.el("span", {class: "wc-swatch" + (it.round ? " round" : "") + (it.diamond ? " diamond" : ""),
-          style: "background:" + it.color, "aria-hidden": "true"}), W.el("span", {class: "wc-legend-label", text: it.label, title: it.label})]));
+        W.el("span", {class: "wc-swatch" + (it.round ? " round" : "") + (it.diamond ? " diamond" : "") + (it.shape ? " " + it.shape : ""),
+          style: "background:" + it.color + ";color:" + it.color, "aria-hidden": "true"}), W.el("span", {class: "wc-legend-label", text: it.label, title: it.label})]));
     });
     box.appendChild(ul);
     container.appendChild(box);
@@ -202,6 +234,22 @@
     var base = (W.data && W.data.title || "visualisation").replace(/[^A-Za-z0-9._-]+/g, "_").slice(0, 80);
     return (base || "visualisation") + "." + ext;
   };
+  /** Download generated text (SVG, CSV, JSON) through a local blob: URL. */
+  W.downloadText = function (content, mime, filename) {
+    var url = URL.createObjectURL(new Blob([content], {type: mime}));
+    W.download(url, filename);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  };
+  /** One CSV cell (RFC 4180 quoting).  Cells that a spreadsheet would run as a formula (leading =, +, -, @,
+   * tab or CR; OWASP "CSV injection") are prefixed with an apostrophe, unless they are plain numbers. */
+  W.csvCell = function (v) {
+    var s = v == null ? "" : (typeof v === "object" ? JSON.stringify(v) : String(v));
+    if (/^[=+\-@\t\r]/.test(s) && !/^[+-]?\d+(\.\d+)?([eE][+-]?\d+)?$/.test(s)) { s = "'" + s; }
+    return /[",\r\n]/.test(s) ? "\"" + s.replace(/"/g, "\"\"") + "\"" : s;
+  };
+  W.toCsv = function (columns, rows) {
+    return [columns].concat(rows).map(function (r) { return r.map(W.csvCell).join(","); }).join("\r\n") + "\r\n";
+  };
   /** Copy a canvas onto an opaque background and download it as PNG. */
   W.exportCanvas = function (canvas) {
     var c = document.createElement("canvas");
@@ -216,12 +264,32 @@
     container.appendChild(W.el("div", {class: "wc-empty", text: msg || "No data to display."}));
   };
 
-  /** Sortable table from columns + rows (all cells as text). */
+  /** Severity badge: tinted fill + coloured border + text in the normal text colour (WCAG AA in both
+   * themes; a solid fill with white text fails 4.5:1 for low/medium/high). */
+  W.sevBadge = function (sev) {
+    var s = String(sev).toLowerCase();
+    return W.el("span", {class: "wc-sev wc-sev-" + s, text: String(sev)});
+  };
+
+  /** Sortable table from columns + rows (all cells as text).  Returns a scrolling wrapper; pass
+   * `opts.bare` to get just the <table> (several tables in one wrapper). */
   W.table = function (columns, rows, opts) {
     opts = opts || {};
+    var table = W.tableEl(columns, rows, opts);
+    if (opts.bare) { return table; }
     var wrap = W.el("div", {class: "wc-table-wrap"});
+    if (opts.csv !== false) {
+      wrap.appendChild(W.el("div", {class: "wc-table-tools"}, [W.button("CSV", function () {
+        W.downloadText(W.toCsv(columns, rows), "text/csv;charset=utf-8", W.fileName("csv"));
+      }, {title: "Download this table as CSV"})]));
+    }
+    wrap.appendChild(table);
+    return wrap;
+  };
+  W.tableEl = function (columns, rows, opts) {
+    opts = opts || {};
     var table = W.el("table", {class: "wc-table"});
-    if (opts.caption) { table.appendChild(W.el("caption", {class: "wc-visually-hidden", text: opts.caption})); }
+    if (opts.caption) { table.appendChild(W.el("caption", {class: opts.visibleCaption ? "wc-caption" : "wc-visually-hidden", text: opts.caption})); }
     var thead = W.el("thead"), tr = W.el("tr"), tbody = W.el("tbody");
     var state = {col: -1, asc: true};
     function fill(data) {
@@ -232,7 +300,7 @@
           var v = row[i];
           var td = W.el("td", {class: typeof v === "number" ? "num" : null});
           if (opts.severityColumn === i && typeof v === "string" && W.SEVERITIES.indexOf(v.toLowerCase()) >= 0) {
-            td.appendChild(W.el("span", {class: "wc-sev", style: "background:" + W.sevColor(v.toLowerCase()), text: v}));
+            td.appendChild(W.sevBadge(v));
           } else { td.appendChild(W.valueNode(v)); }
           r.appendChild(td);
         });
@@ -259,8 +327,30 @@
     });
     thead.appendChild(tr); table.appendChild(thead); table.appendChild(tbody);
     fill(rows);
-    wrap.appendChild(table);
-    return wrap;
+    if (rows.length > (opts.limit || 5000)) {
+      table.appendChild(W.el("tfoot", null, [W.el("tr", null, [W.el("td", {colspan: String(columns.length),
+        text: "Showing " + (opts.limit || 5000) + " of " + rows.length + " rows (CSV contains all rows)."})])]));
+    }
+    return table;
+  };
+
+  /** Toolbar toggle that overlays `main` with a data table (text alternative for every chart).
+   * `build()` returns the table node (built lazily). */
+  W.tableToggle = function (main, build, opts) {
+    opts = opts || {};
+    var btn = W.button(opts.label || "Table", function () {
+      var on = btn.getAttribute("aria-pressed") !== "true";
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      var existing = main.querySelector(":scope > .wc-table-wrap");
+      if (existing) { existing.remove(); }
+      if (on) {
+        var t = build();
+        main.appendChild(t);
+        var first = t.querySelector("th"); if (first && opts.focus !== false) { first.focus(); }
+      }
+    }, {pressed: false, title: opts.title || "Show the data as a table"});
+    (opts.into || W.toolbar()).appendChild(btn);
+    return btn;
   };
 
   W.resizeAll = function () {
@@ -277,6 +367,7 @@
   W.boot = function () {
     var data = W.data = W.readJSON("wcviz-data") || {};
     W.applyTheme(data.theme);
+    W.motion = !W.reducedMotion();
     document.getElementById("wc-title").textContent = data.title || "";
     var main = document.getElementById("wc-main");
     if (data.description) { main.setAttribute("aria-description", data.description); }

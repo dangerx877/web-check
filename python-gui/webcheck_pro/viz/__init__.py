@@ -19,11 +19,13 @@ from .charts import (aggregate_records, bar_chart, build_bar_chart_html, build_h
 from .dashboard import (WIDGET_TYPES, build_dashboard_html, dashboard_spec_from_json, dashboard_spec_to_json,
                         normalize_dashboard_spec)
 from .geo import DEFAULT_TILE_ATTRIBUTION, DEFAULT_TILE_URL, build_map_html
-from .graph import TOPOLOGY_TYPES, build_graph_html, build_topology_html
+from .graph import (DEFAULT_MAX_RENDER_NODES, TOPOLOGY_TYPES, aggregate_graph, build_graph_html, build_topology_html,
+                    topology_from_inventory)
 
 __all__ = [
     "VizError", "SEVERITY_COLORS", "SEVERITY_ORDER", "CATEGORICAL_LIGHT", "CATEGORICAL_DARK", "VENDOR_DIR",
-    "build_graph_html", "build_topology_html", "TOPOLOGY_TYPES",
+    "build_graph_html", "build_topology_html", "TOPOLOGY_TYPES", "aggregate_graph", "topology_from_inventory",
+    "DEFAULT_MAX_RENDER_NODES",
     "build_ownership_tree_html", "build_timeline_html", "build_heatmap_html", "aggregate_records",
     "build_map_html", "DEFAULT_TILE_URL", "DEFAULT_TILE_ATTRIBUTION",
     "build_dashboard_html", "normalize_dashboard_spec", "dashboard_spec_to_json", "dashboard_spec_from_json",

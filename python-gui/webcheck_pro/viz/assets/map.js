@@ -71,18 +71,22 @@
       overlays[c] = groups[c];
     });
     var bounds = [];
+    var sevUsed = {};
     points.forEach(function (p) {
       var c = p.category || "Location";
       var col = p.severity ? W.sevColor(p.severity) : colors[c];
+      if (p.severity) { sevUsed[p.severity] = 1; }
       var m = L.circleMarker([p.lat, p.lon], {radius: p.radius || 8, color: W.css("--surface"), weight: 2,
         fillColor: col, fillOpacity: 0.92, keyboard: true});
       var rows = [c];
+      if (p.severity) { rows.push("Severity: " + p.severity); }
       if (p.address) { rows.push(p.address); }
       m.bindTooltip(W.tooltipNode(p.label, rows), {direction: "top", offset: [0, -6]});
       if (o.popups !== false) {
         var box = W.el("div", {class: "wc-tooltip"});
         box.appendChild(W.el("b", {text: p.label}));
         var f = {Category: c, Coordinates: p.lat.toFixed(5) + ", " + p.lon.toFixed(5)};
+        if (p.severity) { f.Severity = p.severity; }
         if (p.address) { f.Address = p.address; }
         var url = W.safeUrl(p.url); if (url) { f.URL = url; }
         Object.keys(p.details || {}).forEach(function (k) { f[k] = p.details[k]; });
@@ -105,9 +109,20 @@
     });
     L.control.layers(bases, overlayLabels, {collapsed: false, position: "topright"}).addTo(map);
     L.control.scale({imperial: false}).addTo(map);
+    // Severity colours override category colours on markers: say so in a legend (was missing).
+    var sevItems = W.SEVERITIES.slice().reverse().filter(function (s) { return sevUsed[s]; }).map(function (s) {
+      return {label: s, color: W.sevColor(s), round: true};
+    });
+    if (sevItems.length) { W.legendBox(main, "Marker colour = severity", sevItems).classList.add("wc-legend-map"); }
     W.status(points.length + " location" + (points.length === 1 ? "" : "s") + (payload.skipped ? " \u00b7 " + payload.skipped + " without valid coordinates skipped" : ""));
     W.toolbar().appendChild(W.button("Fit", function () {
       if (bounds.length) { map.fitBounds(bounds, {padding: [30, 30]}); }
     }, {title: "Zoom to all locations"}));
+    // Text alternative: every location as a sortable table (with CSV export).
+    W.tableToggle(main, function () {
+      return W.table(["Location", "Category", "Severity", "Latitude", "Longitude", "Address", "URL"], points.map(function (p) {
+        return [p.label, p.category || "Location", p.severity || "", p.lat, p.lon, p.address || "", p.url || ""];
+      }), {caption: "Locations", severityColumn: 2});
+    }, {title: "Show locations as a table"});
   };
 })(window);
