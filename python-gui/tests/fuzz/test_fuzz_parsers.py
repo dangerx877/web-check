@@ -527,9 +527,7 @@ def test_sbom_parser_text_mutations():
     """Syntactic mutations: only SbomError may escape (an import of a broken file must be a clean 400,
     not an unhandled 500)."""
     from webcheck_pro.vulnintel.sbom import parse_sbom
-    # ET.ParseError escaping is a known bug pinned by test_sbom_malformed_xml_regression; allow it here so
-    # this test keeps hunting for other crash types.
-    _no_crash(parse_sbom, _sbom_inputs(50), allowed=_sbom_documented() + (ET.ParseError,))
+    _no_crash(parse_sbom, _sbom_inputs(50), allowed=_sbom_documented())
 
 
 def _type_confused(doc, r, depth=0):
@@ -542,11 +540,6 @@ def _type_confused(doc, r, depth=0):
     return doc
 
 
-SBOM_TYPE_BUG = ("sbom._cdx_json/_spdx_pkg assume dict/list/str field types; a type-confused but valid JSON "
-                 "SBOM raises AttributeError/TypeError instead of SbomError; " + REPORT)
-
-
-@pytest.mark.xfail(strict=True, reason=SBOM_TYPE_BUG)
 def test_sbom_parser_type_confusion():
     from webcheck_pro.vulnintel.sbom import parse_sbom
     r = rng(51)
@@ -555,7 +548,6 @@ def test_sbom_parser_type_confusion():
     _no_crash(parse_sbom, inputs, allowed=_sbom_documented())
 
 
-@pytest.mark.xfail(strict=True, reason=SBOM_TYPE_BUG)
 @pytest.mark.parametrize("doc", [
     {"bomFormat": "CycloneDX", "components": [{"name": "a", "licenses": ["MIT"]}]},
     {"bomFormat": "CycloneDX", "components": [{"name": "a", "hashes": ["x"]}]},
@@ -574,7 +566,6 @@ def test_sbom_type_confusion_regressions(doc):
         pass
 
 
-@pytest.mark.xfail(strict=True, reason="sbom: deeply nested JSON raises RecursionError (not SbomError); " + REPORT)
 def test_sbom_deep_json_regression():
     from webcheck_pro.vulnintel.sbom import SbomError, parse_sbom
     try:
@@ -583,8 +574,6 @@ def test_sbom_deep_json_regression():
         pass
 
 
-@pytest.mark.xfail(strict=True, reason="sbom._cdx_xml: malformed XML raises xml ParseError (not SbomError); "
-                   + REPORT)
 def test_sbom_malformed_xml_regression():
     from webcheck_pro.vulnintel.sbom import SbomError, parse_sbom
     try:
@@ -725,12 +714,6 @@ def test_feed_parsers_on_hostile_strings():
         _no_crash(fn, inputs, allowed=(FeedFormatError,))
 
 
-FEED_TYPE_BUG = ("vulnintel.parsers.feeds assume dict/list field types; one type-confused record raises "
-                 "AttributeError/TypeError, which the bulk OSV/CVE importers (sources.py) do not catch, "
-                 "aborting a whole feed import; " + REPORT)
-
-
-@pytest.mark.xfail(strict=True, reason=FEED_TYPE_BUG)
 @pytest.mark.parametrize("name", ["nvd", "osv", "cve5", "ghsa", "kev"])
 def test_feed_parsers_type_confusion(name):
     from webcheck_pro.vulnintel.parsers import FeedFormatError
@@ -740,7 +723,6 @@ def test_feed_parsers_type_confusion(name):
     _no_crash(fn, inputs, allowed=(FeedFormatError, ValueError))
 
 
-@pytest.mark.xfail(strict=True, reason=FEED_TYPE_BUG)
 @pytest.mark.parametrize("rec", [
     {"id": "GHSA-x", "affected": ["x"]},
     {"id": "GHSA-x", "references": ["https://e/"]},

@@ -12,7 +12,7 @@ from webcheck_pro.research.connectors.gleif import valid_lei
 from webcheck_pro.research.connectors.nppes import valid_npi
 from webcheck_pro.research.connectors.scholarly import valid_orcid
 
-from conftest import fixture_json  # noqa: E402
+from research_helpers import fixture_json  # noqa: E402
 
 SEC_UA = "Example Research Ltd research@example.org"
 

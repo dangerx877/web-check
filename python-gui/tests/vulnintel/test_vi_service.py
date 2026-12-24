@@ -10,7 +10,7 @@ import zipfile
 
 import httpx
 import pytest
-from conftest import FIX, fixture_bytes
+from vi_helpers import FIX, fixture_bytes
 
 from webcheck_pro.vulnintel import VulnIntelError, VulnIntelService
 from webcheck_pro.vulnintel.sources import CveListConnector, KevConnector, NvdConnector, OsvConnector, Syncer

@@ -33,7 +33,9 @@ class Severity(IntEnum):
 
     @property
     def color(self) -> str:
-        return {0: "#6e7781", 1: "#2f81f7", 2: "#d29922", 3: "#f0883e", 4: "#da3633"}[int(self)]
+        """Badge colour. Every shade reaches WCAG AA (4.5:1) with white text, as used for severity pills in
+        the HTML report and the GUI (GitHub Primer light-theme hues: blue / amber / orange / red)."""
+        return {0: "#6e7781", 1: "#0969da", 2: "#9a6700", 3: "#bc4c00", 4: "#da3633"}[int(self)]
 
     @classmethod
     def coerce(cls, value: Any) -> "Severity":

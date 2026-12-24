@@ -8,7 +8,7 @@ import os
 import httpx
 import pytest
 
-from conftest import FIXTURES, MockLLM
+from ai_helpers import FIXTURES, MockLLM
 from webcheck_pro.ai import (AINotConfigured, AIProviderError, AITimeout, AICancelled, AIService, AIConfig,
                              build_provider, Message)
 from webcheck_pro.ai.streaming import CancelToken

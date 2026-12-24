@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import codecs
 import ipaddress
+import os
 import random
 import re
 import socket
@@ -43,6 +44,37 @@ RETRY_STATUSES = frozenset({429, 503})
 _CREDENTIAL_HEADERS = ("authorization", "cookie", "proxy-authorization")
 
 
+_PORT_RANGE = re.compile(r"([0-9]{1,5})(?:-([0-9]{1,5}))?")
+PORT_SPEC_KEYWORDS = ("default", "top100", "top-100", "top1000", "top-1000")
+
+
+def validate_port_spec(spec: Any) -> str | None:
+    """Normalise and check a port specification: '' / 'default' -> None, 'top100' / 'top1000' (nmap's most
+    common ports), or comma-separated ports and ranges ('22,80,8000-8100', 1..65535, low <= high).
+    Raises ValueError for anything else."""
+    if spec is None:
+        return None
+    if isinstance(spec, (list, tuple, set, frozenset)):
+        spec = ",".join(str(p) for p in spec)
+    if not isinstance(spec, str):
+        raise ValueError("port specification must be text")
+    s = re.sub(r"\s+", "", spec).lower()
+    if s in ("", "default"):
+        return None
+    if s in PORT_SPEC_KEYWORDS:
+        return s.replace("-", "")
+    if len(s) > 2000:
+        raise ValueError("port specification too long")
+    for part in s.split(","):
+        m = _PORT_RANGE.fullmatch(part)
+        if not m:
+            raise ValueError(f"invalid port specification: {part[:30]!r}")
+        lo, hi = int(m.group(1)), int(m.group(2) or m.group(1))
+        if not 1 <= lo <= hi <= 65535:
+            raise ValueError(f"invalid port range: {part[:30]!r}")
+    return s
+
+
 @dataclass
 class ScanConfig:
     profile: str = "standard"                     # passive | standard | active
@@ -68,12 +100,31 @@ class ScanConfig:
     proxy: str | None = None                      # http(s)://[user:pass@]host:port for all requests
     trust_env: bool = True                        # honour HTTP(S)_PROXY / NO_PROXY / SSL_CERT_FILE
     scan_timeout: float | None = None             # wall-clock limit for the whole scan (None = none)
+    port_spec: str | None = None                  # port_scan ports: None/"default", "top100", "top1000" or
+                                                  # "22,80,8000-8100" (port_scan caps the list at 2048)
+    nmap_xml: str | bytes | None = None           # nmap -oX file (path, or the XML bytes) whose open ports
+                                                  # on the target's own addresses port_scan re-verifies
 
     PROFILES = {
         "passive": Intrusiveness.PASSIVE,
         "standard": Intrusiveness.SAFE,
         "active": Intrusiveness.ACTIVE,
     }
+
+    def __post_init__(self) -> None:
+        if self.port_spec is not None:
+            self.port_spec = validate_port_spec(self.port_spec)
+        if self.nmap_xml is not None:
+            if isinstance(self.nmap_xml, os.PathLike):
+                self.nmap_xml = os.fspath(self.nmap_xml)
+            if isinstance(self.nmap_xml, bytearray):
+                self.nmap_xml = bytes(self.nmap_xml)
+            if not isinstance(self.nmap_xml, (str, bytes)):
+                raise ValueError("nmap_xml must be a file path or the XML bytes")
+            if isinstance(self.nmap_xml, str) and ("\x00" in self.nmap_xml or len(self.nmap_xml) > 4096):
+                raise ValueError("invalid nmap_xml path")
+            if not self.nmap_xml:
+                self.nmap_xml = None
 
     @classmethod
     def for_profile(cls, profile: str, **kw) -> "ScanConfig":

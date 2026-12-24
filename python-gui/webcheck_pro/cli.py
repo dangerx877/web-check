@@ -20,7 +20,7 @@ import urllib.parse
 from typing import Any, Sequence, TextIO
 
 from . import __version__
-from .core.context import ScanConfig
+from .core.context import ScanConfig, validate_port_spec
 from .core.models import Intrusiveness, ModuleResult, ScanReport, Severity
 from .core.module import load_all
 from .core.target import Target
@@ -126,6 +126,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--retries", type=int,
                    help="retries for GET/HEAD on network errors, 429 and 503, with backoff (default 0)")
     p.add_argument("--scan-timeout", type=float, help="wall-clock limit for the whole scan in seconds")
+    p.add_argument("--ports", metavar="SPEC",
+                   help="ports for the port_scan module (active profile + --authorized): 'top100', 'top1000' "
+                        "or a list such as '22,80,443,8000-8100' (at most 2048 ports)")
+    p.add_argument("--nmap-xml", metavar="FILE",
+                   help="nmap XML report (nmap -oX); port_scan re-verifies the open ports it lists for the "
+                        "target's own addresses (other hosts in the file are ignored)")
     p.add_argument("--proxy", help="send all HTTP(S) requests through this proxy (http://host:port)")
     p.add_argument("--no-env-proxy", action="store_true",
                    help="ignore HTTP(S)_PROXY / NO_PROXY environment variables")
@@ -310,6 +316,20 @@ def main(argv: Sequence[str] | None = None) -> int:
             err.print(f"error: {problem}")
             return EXIT_ERROR
         kw["proxy"] = args.proxy
+    if args.ports is not None:
+        try:
+            kw["port_spec"] = validate_port_spec(args.ports)
+        except ValueError as e:
+            err.print(f"error: --ports: {safe_text(e)}")
+            return EXIT_ERROR
+    if args.nmap_xml:
+        if not os.path.isfile(args.nmap_xml):
+            err.print(f"error: --nmap-xml: no such file: {safe_text(args.nmap_xml, 300)}")
+            return EXIT_ERROR
+        kw["nmap_xml"] = os.path.abspath(args.nmap_xml)
+    if (args.ports is not None or args.nmap_xml) and not (args.profile == "active" and args.authorized):
+        err.print(err.c("warning: --ports / --nmap-xml are used by the port_scan module, which runs only with "
+                        "--profile active --authorized", "warn"))
     to_stdout = args.output == "-"
     if to_stdout and args.json:
         err.print("error: use either --json or '-o -', not both")

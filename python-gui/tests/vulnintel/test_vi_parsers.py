@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 
 import pytest
-from conftest import fixture_bytes
+from vi_helpers import fixture_bytes
 
 from webcheck_pro.vulnintel.parsers import FeedFormatError, iso
 from webcheck_pro.vulnintel.parsers import feeds as P

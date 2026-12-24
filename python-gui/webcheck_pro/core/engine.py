@@ -10,6 +10,9 @@ Scheduling model (compare nuclei's worker pools and ZAP's scanner threads):
   ``ctx`` call raises ScanCancelled) and its slot is freed;
 * ``scan_timeout`` bounds the whole scan: when it expires, running modules are cancelled and queued ones
   are reported as skipped;
+* after ``cancel()`` (or the scan time limit) running modules get ``CANCEL_GRACE`` seconds to notice their
+  cancel token; modules that ignore it are then abandoned (their daemon threads keep running detached, any
+  late result is discarded) and reported as cancelled, so cancellation never waits for ``module_timeout``;
 * identical findings reported twice by one module are merged (same fingerprint).
 """
 
@@ -27,6 +30,7 @@ from .module import BaseModule, Skip, load_all
 from .target import Target
 
 _POLL = 0.25
+CANCEL_GRACE = 2.0      # seconds running modules get to stop after cancel() / the scan time limit
 
 
 class _Running:
@@ -52,6 +56,8 @@ def dedupe_findings(findings: list[Finding]) -> list[Finding]:
 
 
 class Scanner:
+    cancel_grace: float = CANCEL_GRACE
+
     def __init__(self, target: Target | str, config: ScanConfig | None = None,
                  modules: Iterable[str] | None = None,
                  on_log: Callable[[str], None] | None = None,
@@ -134,6 +140,7 @@ class Scanner:
         pending = list(runnable)
         scan_deadline = (time.monotonic() + self.config.scan_timeout) if self.config.scan_timeout else None
         stop_reason: str | None = None
+        stop_deadline: float | None = None
         workers = max(1, int(self.config.workers))
         try:
             while pending or running:
@@ -142,6 +149,10 @@ class Scanner:
                 if stop_reason is None and scan_deadline is not None and time.monotonic() > scan_deadline:
                     stop_reason = f"scan time limit ({self.config.scan_timeout:g}s) reached"
                     self.on_log(f"Scan time limit reached; stopping {len(running)} running module(s)")
+                    for job in running.values():
+                        job.cancel.set()
+                if stop_reason is not None and stop_deadline is None:
+                    stop_deadline = time.monotonic() + self.cancel_grace
                     for job in running.values():
                         job.cancel.set()
                 if stop_reason is not None:
@@ -176,6 +187,15 @@ class Scanner:
                         r.skipped = stop_reason
                     self._emit(report, r)
                 now = time.monotonic()
+                if stop_deadline is not None and now >= stop_deadline and running:
+                    self.on_log(f"Abandoning {len(running)} module(s) that ignored cancellation: "
+                                f"{', '.join(sorted(running))}")
+                    for name, job in list(running.items()):
+                        del running[name]          # a late result from its thread is discarded below
+                        self._emit(report, ModuleResult(job.cls.name, job.cls.label, job.cls.category,
+                                                        skipped=stop_reason,
+                                                        duration=now - (job.started or now)))
+                    break
                 for name, job in list(running.items()):
                     if job.started is not None and now - job.started > self.config.module_timeout:
                         job.cancel.set()          # its next ctx call raises ScanCancelled

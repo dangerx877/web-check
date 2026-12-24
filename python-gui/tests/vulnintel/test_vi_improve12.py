@@ -11,7 +11,7 @@ import json
 from types import SimpleNamespace
 
 import pytest
-from conftest import FIX
+from vi_helpers import FIX
 from test_vi_service import AUTH, serve_osv
 
 from webcheck_pro.vulnintel import cvss as C

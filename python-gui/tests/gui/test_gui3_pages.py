@@ -5,7 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 
-from conftest import FIX, settle, shot, wait_until
+from gui_helpers import FIX, settle, shot, wait_until
 from PySide6.QtCore import Qt
 
 AUTH = "Owned by the test team; assessment authorised (test fixture)"

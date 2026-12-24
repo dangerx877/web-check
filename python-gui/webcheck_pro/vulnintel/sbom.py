@@ -21,6 +21,23 @@ class SbomError(ValueError):
     pass
 
 
+# Type-tolerant accessors: SBOMs are untrusted input, and a wrongly typed field (``"licenses": ["MIT"]``,
+# ``"supplier": "Acme"``, ``"name": 5``) must degrade to "field missing", never to AttributeError/TypeError.
+def _d(x: Any) -> dict[str, Any]:
+    return x if isinstance(x, dict) else {}
+
+
+def _l(x: Any) -> list[Any]:
+    return x if isinstance(x, list) else []
+
+
+def _s(x: Any) -> str:
+    """Scalars (str/int/float) as text; containers, booleans and null as ''."""
+    if isinstance(x, bool) or x is None:
+        return ""
+    return str(x) if isinstance(x, (str, int, float)) else ""
+
+
 def _component(name: str, version: str = "", *, vendor: str = "", purl: str = "", cpe: str = "",
                bom_ref: str = "", licenses: list[str] | None = None, hashes: dict[str, str] | None = None,
                ctype: str = "") -> dict[str, Any] | None:
@@ -50,6 +67,13 @@ def _component(name: str, version: str = "", *, vendor: str = "", purl: str = ""
 
 
 def detect_format(data: bytes) -> str:
+    try:
+        return _detect_format(data)
+    except RecursionError:
+        raise SbomError("SBOM nesting too deep") from None
+
+
+def _detect_format(data: bytes) -> str:
     head = data[:4096].lstrip()
     if head.startswith(b"\xef\xbb\xbf"):
         head = head[3:]
@@ -80,6 +104,18 @@ def parse_sbom(data: bytes) -> dict[str, Any]:
     """Returns ``{"format", "spec_version", "name", "components": [...]}``."""
     if len(data) > MAX_SBOM_BYTES:
         raise SbomError("SBOM too large")
+    try:
+        return _parse_sbom(data)
+    except SbomError:
+        raise
+    except RecursionError:
+        raise SbomError("SBOM nesting too deep") from None
+    except (TypeError, AttributeError, KeyError, ValueError, UnicodeError, SyntaxError) as e:
+        # SyntaxError covers xml.etree.ElementTree.ParseError (and defusedxml's errors derive from ValueError)
+        raise SbomError(f"malformed SBOM: {type(e).__name__}: {str(e)[:200]}") from None
+
+
+def _parse_sbom(data: bytes) -> dict[str, Any]:
     fmt = detect_format(data)
     if fmt == "cyclonedx-json":
         res = _cdx_json(json.loads(data.decode("utf-8-sig")))
@@ -103,26 +139,29 @@ def _cdx_json(doc: dict[str, Any]) -> dict[str, Any]:
     def walk(items: list[Any], depth: int = 0) -> None:
         if depth > 20:
             return
-        for c in items or []:
+        for c in _l(items):
             if not isinstance(c, dict):
                 continue
             lic = []
-            for l_ in c.get("licenses") or []:
-                lid = (l_.get("license") or {}).get("id") or (l_.get("license") or {}).get("name") or l_.get("expression")
+            for l_ in _l(c.get("licenses")):
+                l_ = _d(l_)
+                lo = _d(l_.get("license"))
+                lid = _s(lo.get("id")) or _s(lo.get("name")) or _s(l_.get("expression"))
                 if lid:
-                    lic.append(str(lid))
-            hashes = {h.get("alg"): h.get("content") for h in c.get("hashes") or [] if h.get("alg")}
-            vendor = c.get("group") or (c.get("supplier") or {}).get("name") or c.get("publisher") or ""
-            e = _component(c.get("name", ""), c.get("version", ""), vendor=vendor, purl=c.get("purl", ""),
-                           cpe=c.get("cpe", ""), bom_ref=c.get("bom-ref", ""), licenses=lic, hashes=hashes,
-                           ctype=c.get("type", ""))
+                    lic.append(lid)
+            hashes = {_s(h.get("alg")): _s(h.get("content")) for h in map(_d, _l(c.get("hashes")))
+                      if _s(h.get("alg"))}
+            vendor = _s(c.get("group")) or _s(_d(c.get("supplier")).get("name")) or _s(c.get("publisher"))
+            e = _component(_s(c.get("name")), _s(c.get("version")), vendor=vendor, purl=_s(c.get("purl")),
+                           cpe=_s(c.get("cpe")), bom_ref=_s(c.get("bom-ref")), licenses=lic, hashes=hashes,
+                           ctype=_s(c.get("type")))
             if e:
                 comps.append(e)
-            walk(c.get("components") or [], depth + 1)
+            walk(c.get("components"), depth + 1)
 
-    walk(doc.get("components") or [])
-    meta = doc.get("metadata") or {}
-    return {"spec_version": str(doc.get("specVersion", "")), "name": (meta.get("component") or {}).get("name", ""),
+    walk(doc.get("components"))
+    meta = _d(doc.get("metadata"))
+    return {"spec_version": _s(doc.get("specVersion")), "name": _s(_d(meta.get("component")).get("name")),
             "components": comps}
 
 
@@ -164,23 +203,25 @@ def _cdx_xml(data: bytes) -> dict[str, Any]:
 
 def _spdx_pkg(p: dict[str, Any]) -> dict[str, Any] | None:
     purl = cpe = ""
-    for r in p.get("externalRefs") or []:
-        t = r.get("referenceType", "")
+    for r in map(_d, _l(p.get("externalRefs"))):
+        t = _s(r.get("referenceType"))
         if t == "purl" and not purl:
-            purl = r.get("referenceLocator", "")
+            purl = _s(r.get("referenceLocator"))
         elif t in ("cpe23Type", "cpe22Type") and not cpe:
-            cpe = r.get("referenceLocator", "")
-    supplier = str(p.get("supplier") or "")
+            cpe = _s(r.get("referenceLocator"))
+    supplier = _s(p.get("supplier"))
     vendor = re.sub(r"^(Organization|Person):\s*", "", supplier) if supplier not in ("NOASSERTION", "") else ""
-    lic = [p[k] for k in ("licenseConcluded", "licenseDeclared") if p.get(k) and p[k] not in ("NOASSERTION", "NONE")]
-    hashes = {c.get("algorithm"): c.get("checksumValue") for c in p.get("checksums") or [] if c.get("algorithm")}
-    return _component(p.get("name", ""), p.get("versionInfo", ""), vendor=vendor, purl=purl, cpe=cpe,
-                      bom_ref=p.get("SPDXID", ""), licenses=lic[:1], hashes=hashes, ctype="library")
+    lic = [_s(p.get(k)) for k in ("licenseConcluded", "licenseDeclared")
+           if _s(p.get(k)) and _s(p.get(k)) not in ("NOASSERTION", "NONE")]
+    hashes = {_s(c.get("algorithm")): _s(c.get("checksumValue")) for c in map(_d, _l(p.get("checksums")))
+              if _s(c.get("algorithm"))}
+    return _component(_s(p.get("name")), _s(p.get("versionInfo")), vendor=vendor, purl=purl, cpe=cpe,
+                      bom_ref=_s(p.get("SPDXID")), licenses=lic[:1], hashes=hashes, ctype="library")
 
 
 def _spdx_json(doc: dict[str, Any]) -> dict[str, Any]:
-    comps = [c for c in (_spdx_pkg(p) for p in doc.get("packages") or [] if isinstance(p, dict)) if c]
-    return {"spec_version": doc.get("spdxVersion", ""), "name": doc.get("name", ""), "components": comps}
+    comps = [c for c in (_spdx_pkg(p) for p in _l(doc.get("packages")) if isinstance(p, dict)) if c]
+    return {"spec_version": _s(doc.get("spdxVersion")), "name": _s(doc.get("name")), "components": comps}
 
 
 def _spdx_tag(text: str) -> dict[str, Any]:
