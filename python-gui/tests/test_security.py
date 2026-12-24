@@ -406,7 +406,7 @@ def test_subdomain_fingerprints():
     assert match_fingerprint(["www.example.com"]) is None
     v = classify("docs.example.com", ["x.github.io"], False, "<h1>There isn't a GitHub Pages site here.</h1>",
                  "example.com")
-    assert v["severity"] == Severity.HIGH
+    assert v["severity"] == Severity.MEDIUM   # GitHub Pages is an "edge case" in can-i-take-over-xyz
     assert classify("docs.example.com", ["x.github.io"], False, "<h1>Welcome</h1>", "example.com") is None
     assert classify("a.example.com", ["gone.cloudapp.net"], True, None, "example.com")["severity"] == Severity.HIGH
     assert classify("a.example.com", ["gone.other-saas.example"], True, None, "example.com")["severity"] == Severity.MEDIUM
