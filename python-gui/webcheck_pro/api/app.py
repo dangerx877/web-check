@@ -27,6 +27,7 @@ class ApiState:
     login_limiter: TokenBucketLimiter
     route_paths: dict = field(default_factory=dict)
     domain_status: dict = field(default_factory=dict)
+    sse_streams: dict = field(default_factory=dict)     # principal -> open SSE streams
 
 
 def iter_routes(app: FastAPI) -> list[tuple[str, set[str], Any, Any]]:
@@ -37,6 +38,48 @@ def iter_routes(app: FastAPI) -> list[tuple[str, set[str], Any, Any]]:
         return [(r.path, set(getattr(r, "methods", None) or ()), getattr(r, "endpoint", None), r) for r in app.routes]
     return [(c.path, set(getattr(c.original_route, "methods", None) or ()), c.endpoint, c.original_route)
             for c in iter_route_contexts(app.routes)]
+
+
+_PROBLEM_REF = {"$ref": "#/components/schemas/Problem"}
+_ERRORS = {
+    "401": "Missing, invalid or expired credentials",
+    "403": "Authenticated but not allowed (permission, step-up, MFA enrolment)",
+    "413": "Request body too large",
+    "422": "Request validation failed (`errors` lists the problems)",
+    "429": "Rate limit exceeded (see `Retry-After`)",
+}
+
+
+def _document_problems(spec: dict) -> dict:
+    """Make the OpenAPI document match what the API really returns for errors: every error is
+    ``application/problem+json`` (``errors.py``), not FastAPI's default ``HTTPValidationError`` JSON."""
+    from . import schemas as S
+    comps = spec.setdefault("components", {}).setdefault("schemas", {})
+    comps["Problem"] = S.Problem.model_json_schema(ref_template="#/components/schemas/{model}")
+    for path_item in (spec.get("paths") or {}).values():
+        for method, op in path_item.items():
+            if not isinstance(op, dict) or "responses" not in op:
+                continue
+            resp = op["responses"]
+            codes = ["422", "429"]
+            if op.get("security"):
+                codes += ["401", "403"]
+            if method in ("post", "put", "patch"):
+                codes.append("413")
+            for code in codes:
+                entry = resp.setdefault(code, {"description": _ERRORS[code]})
+                if code == "422" and entry.get("description") == "Validation Error":
+                    entry["description"] = _ERRORS[code]
+                entry["content"] = {"application/problem+json": {"schema": _PROBLEM_REF}}
+            for code, entry in resp.items():
+                if code[:1] in ("4", "5") and isinstance(entry, dict) and entry.get("content") in (None, {}):
+                    entry["content"] = {"application/problem+json": {"schema": _PROBLEM_REF}}
+    # FastAPI's default validation schemas are no longer referenced
+    text = __import__("json").dumps(spec.get("paths", {}))
+    for name in ("HTTPValidationError", "ValidationError"):
+        if f"/{name}\"" not in text:
+            comps.pop(name, None)
+    return spec
 
 
 def create_app(platform: Any, **overrides: Any) -> FastAPI:
@@ -81,4 +124,12 @@ def create_app(platform: Any, **overrides: Any) -> FastAPI:
                                           "If-None-Match", "Last-Event-ID"],
                            expose_headers=["X-Request-ID", "ETag", "Retry-After", "Content-Disposition"], max_age=600)
     app.add_middleware(ApiMiddleware, state=st)
+
+    base_openapi = app.openapi
+
+    def openapi() -> dict:
+        if app.openapi_schema is None:
+            app.openapi_schema = _document_problems(base_openapi())
+        return app.openapi_schema
+    app.openapi = openapi  # type: ignore[method-assign]
     return app

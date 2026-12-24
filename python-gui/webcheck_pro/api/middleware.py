@@ -27,6 +27,21 @@ DOCS_CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.j
 API_CSP = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; sandbox"
 
 
+def forwarded_client(xff: str, trusted_proxies: int = 1) -> str:
+    """Client address from ``X-Forwarded-For`` behind ``trusted_proxies`` reverse proxies.
+
+    Every proxy *appends* the address it received the request from, so only the right-most
+    ``trusted_proxies`` entries were written by infrastructure we trust; everything to the left was sent by
+    the client and can be forged. Taking the left-most entry (a common mistake) lets any client pick its
+    own rate-limit / audit identity by sending ``X-Forwarded-For: <random>``.
+    """
+    hops = [h.strip() for h in xff.split(",")[-64:] if h.strip()]
+    if not hops:
+        return ""
+    idx = max(0, len(hops) - max(1, trusted_proxies))
+    return hops[idx][:64]
+
+
 class BodyTooLarge(HTTPException):
     def __init__(self, limit: int):
         super().__init__(413, f"request body exceeds {limit} bytes")
@@ -59,7 +74,7 @@ class ApiMiddleware:
         if opts.trust_proxy_headers:
             xff = headers.get("x-forwarded-for", "")
             if xff:
-                ip = xff.split(",")[0].strip()[:64]
+                ip = forwarded_client(xff, opts.trusted_proxy_count) or ip
             proto_https = proto_https or headers.get("x-forwarded-proto", "") == "https"
         state = scope.setdefault("state", {})
         state["request_id"] = rid
@@ -75,6 +90,7 @@ class ApiMiddleware:
             add = [(b"x-request-id", rid.encode()), (b"x-content-type-options", b"nosniff"),
                    (b"x-frame-options", b"DENY"), (b"referrer-policy", b"no-referrer"),
                    (b"cross-origin-opener-policy", b"same-origin"),
+                   (b"cross-origin-resource-policy", b"same-origin"),
                    (b"permissions-policy", b"geolocation=(), camera=(), microphone=()")]
             if b"content-security-policy" not in have:
                 add.append((b"content-security-policy", (DOCS_CSP if is_docs else API_CSP).encode()))

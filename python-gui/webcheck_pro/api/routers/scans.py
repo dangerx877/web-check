@@ -8,7 +8,7 @@ from typing import Any
 
 from fastapi import APIRouter, Depends, Query, Request
 from fastapi.responses import Response
-from sqlalchemy import select
+from sqlalchemy import func, select
 from starlette.concurrency import run_in_threadpool
 
 from webcheck_pro.platform.jobs import Job
@@ -19,6 +19,7 @@ from ..deps import Page, actor, api_state, pagination, parse_sort, require
 from ..errors import ApiError, not_found
 from ..scan_job import KIND
 from ._util import download, page_out, paged
+from .jobs import StatusFilter
 
 router = APIRouter(prefix="/scans", tags=["scans"])
 
@@ -94,19 +95,19 @@ async def start_scan(body: S.ScanRequest, request: Request, info: AuthInfo = Dep
 
 
 @router.get("", response_model=S.Page[S.ScanOut])
-def list_scans(request: Request, page: Page = Depends(pagination), status: list[str] | None = Query(None),
-               target: str | None = Query(None, max_length=200), sort: str | None = None,
+def list_scans(request: Request, page: Page = Depends(pagination), status: list[StatusFilter] | None = Query(None, max_length=5),
+               target: str | None = Query(None, max_length=200), sort: str | None = Query(None, max_length=200),
                _: AuthInfo = Depends(require("data:read"))) -> dict:
     st = api_state(request)
     q = select(Job).where(Job.kind == KIND)
     if status:
         q = q.where(Job.status.in_(status))
+    if target:
+        # filter in SQL (json_extract on SQLite, ->> on PostgreSQL) so ``total`` and paging are correct
+        q = q.where(func.lower(Job.payload["target"].as_string()).contains(target.lower(), autoescape=True))
     rows, total = paged(st.platform, q, page, parse_sort(sort, {"id": Job.id, "created_at": Job.created_at,
                                                                 "status": Job.status}, "-id"))
-    items = [_scan_dict(j) for j in rows]
-    if target:   # payload is JSON: filter in Python on the current page
-        items = [i for i in items if target.lower() in i["target"].lower()]
-    return page_out(items, total, page)
+    return page_out([_scan_dict(j) for j in rows], total, page)
 
 
 @router.get("/{scan_id}", response_model=S.ScanOut)
