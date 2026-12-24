@@ -311,6 +311,7 @@ def check_whois(t: Target) -> dict:
 
 def check_ssl(t: Target) -> dict:
     ctx = ssl.create_default_context()
+    ctx.minimum_version = ssl.TLSVersion.TLSv1_2
     port = t.port if t.scheme == "https" else 443
     verified, verify_error = True, None
     try:
@@ -320,6 +321,7 @@ def check_ssl(t: Target) -> dict:
     except ssl.SSLCertVerificationError as e:
         verified, verify_error = False, str(e)
         ctx = ssl._create_unverified_context()
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
         with socket.create_connection((t.host, port), timeout=TIMEOUT) as raw:
             with ctx.wrap_socket(raw, server_hostname=t.host) as s:
                 der, version, cipher = s.getpeercert(binary_form=True), s.version(), s.cipher()

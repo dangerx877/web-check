@@ -463,3 +463,21 @@ def test_secret_context_does_not_leak_neighbouring_secret():
     out = find_secrets(text)
     blob = json.dumps(out)
     assert "A" * 24 not in blob and "B" * 16 not in blob
+
+
+def test_sensitive_files_signatures_linear_on_hostile_bodies():
+    """A scanned site controls the response body: no probe signature may backtrack catastrophically
+    (the old Dockerfile pattern took hours on ~40 leading newlines)."""
+    import time
+    from webcheck_pro.modules.security.sensitive_files import build_probes
+    probes = build_probes("example.com")
+    docker = next(p for p in probes if p.path == "/Dockerfile")
+    assert docker.check(b"", "# base\n\n  FROM python:3.12-slim\nRUN x\n")
+    assert not docker.check(b"", "<html>FROM x</html>")
+    hostile = ["\n" * 50_000 + "x", "\r\n" * 50_000 + "x", " \n" * 50_000 + "x", "#\n" * 50_000 + "x",
+               "a" * 100_000, "PASSWORD" * 20_000]
+    for p in probes:
+        for body in hostile:
+            t = time.perf_counter()
+            p.check(body.encode(), body)
+            assert time.perf_counter() - t < 2.0, (p.path, body[:10])

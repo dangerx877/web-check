@@ -177,7 +177,10 @@ def build_probes(host: str) -> list[Probe]:
         P("/docker-compose.yml", "docker-compose file exposed", L,
           lambda b, t: (M if re.search(r"(PASSWORD|SECRET)\w{0,64}[ \t]*[:=][ \t]*\S", t) else L)
           if re.search(r"^services:\s*$", t, re.M) else None),
-        P("/Dockerfile", "Dockerfile exposed", L, sig_regex(r"\A(?:#.*\n|\s*\n)*FROM\s+\S+", re.M)),
+        # Leading comment/blank lines, then FROM. Each line alternative is unambiguous, so this is linear
+        # on hostile input (the old "(?:#.*\n|\s*\n)*" backtracked exponentially on runs of newlines).
+        P("/Dockerfile", "Dockerfile exposed", L,
+          sig_regex(r"\A(?:[ \t]*#[^\n]*\n|[ \t]*\r?\n)*[ \t]*FROM[ \t]+\S+", re.M)),
         P("/.idea/workspace.xml", "JetBrains project files exposed", L, sig_all(r"<project version=", r"<component")),
         P("/phpinfo.php", "phpinfo() page exposed", M, sig_all(r"PHP Version", r"phpinfo\(\)"), "phpinfo", True),
         P("/info.php", "phpinfo() page exposed", M, sig_all(r"PHP Version", r"phpinfo\(\)"), "phpinfo", True),

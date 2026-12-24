@@ -47,7 +47,7 @@ def to_report_dict(report: Any) -> dict[str, Any]:
 # C0 controls (except tab/newline), DEL, C1 controls (incl. 8-bit CSI \x9b) and bidi/zero-width format
 # characters: target-derived text must not carry terminal escape sequences or trojan-source style
 # reordering into report files (people `cat` Markdown/HTML reports).
-_CTRL_RE = re.compile("[\x00-\x08\x0b-\x1f\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+_CTRL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 
 
 def strip_controls(s: str) -> str:

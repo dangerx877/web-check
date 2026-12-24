@@ -36,6 +36,8 @@ def tls_handshake(host: str, port: int, verify: bool, timeout: float = CONNECT_T
         c = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
         c.check_hostname = False
         c.verify_mode = ssl.CERT_NONE
+    # Certificate reading only; offering deprecated TLS 1.0/1.1 is the job of security/tls_config.
+    c.minimum_version = ssl.TLSVersion.TLSv1_2
     c.set_alpn_protocols(["h2", "http/1.1"])
     with socket.create_connection((host, port), timeout=timeout) as raw:
         with c.wrap_socket(raw, server_hostname=host) as s:

@@ -70,7 +70,8 @@ def export_audit(request: Request, format: str = Query("jsonl", pattern="^(jsonl
                  info: AuthInfo = Depends(require("audit:read"))) -> FileResponse:
     from webcheck_pro.exports import CONTENT_TYPES, content_disposition
     st = api_state(request)
-    fd, tmp = tempfile.mkstemp(suffix="." + format)
+    suffix = {"jsonl": ".jsonl", "csv": ".csv"}[format]     # fixed values, never the raw parameter
+    fd, tmp = tempfile.mkstemp(suffix=suffix)
     os.close(fd)
     st.platform.audit.export(tmp, format)
     st.platform.audit.record(actor(info), "audit.export", "audit_log", "", {"format": format})

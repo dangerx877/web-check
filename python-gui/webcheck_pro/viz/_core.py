@@ -361,4 +361,4 @@ def extract_csp(html_doc: str) -> str | None:
 
 def inline_scripts(html_doc: str) -> list[str]:
     """Bodies of executable inline ``<script>`` elements (no ``type``/``src``)."""
-    return re.findall(r"<script>(.*?)</script>", html_doc, flags=re.DOTALL)
+    return re.findall(r"<script>(.*?)</script>", html_doc, flags=re.DOTALL | re.IGNORECASE)
