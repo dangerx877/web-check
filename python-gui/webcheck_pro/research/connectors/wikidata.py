@@ -6,7 +6,11 @@
   "organization") and facts: parent organisation (P749), subsidiary (P355), owned by (P127, with
   proportion P1107 / start P580 / end P582 qualifiers), headquarters (P159, coordinates P625),
   industry (P452), website (P856), inception (P571), dissolved (P576), country (P17), ISIN (P946),
-  LEI (P1278), SEC CIK (P5531), OpenCorporates ID (P1320), ROR (P6782), GitHub username (P2037)
+  LEI (P1278), SEC CIK (P5531), OpenCorporates ID (P1320), ROR (P6782), GitHub username (P2037),
+  UK Companies House ID (P2622)
+
+Identifier claims are crowd-sourced, so each value is validated (LEI check digits, ROR/QID syntax,
+numeric CIK) before it is used: an invalid claim must not merge two different organisations.
 
 No key. Wikimedia's User-Agent policy requires a descriptive UA with contact (set ``http.contact``).
 Data CC0. Crowd-sourced → default reliability 0.6, ``unconfirmed``.
@@ -17,14 +21,17 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from ..records import Address, EventRecord, IndustryCode, OrgBundle, OrgRecord, OrgRef, RelationshipRecord, dedupe
+from ..records import (Address, EventRecord, IndustryCode, OrgBundle, OrgRecord, OrgRef, RelationshipRecord, dedupe,
+                       normalize_identifier)
 from .._util import clean, iso_date, to_float, valid_coords
 from .base import ResearchConnector, ResearchError, ResearchInputError
+from .gleif import valid_lei
 
 API = "https://www.wikidata.org/w/api.php"
 SPARQL = "https://query.wikidata.org/sparql"
 ENTITY = "http://www.wikidata.org/entity/"
 _QID_RE = re.compile(r"^Q[1-9]\d{0,11}$")
+_CH_RE = re.compile(r"^[A-Z0-9]{8}$")
 _POINT_RE = re.compile(r"^Point\(\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)\s*\)$")
 
 ORG_FILTER = """SELECT DISTINCT ?item WHERE {{
@@ -53,7 +60,7 @@ DETAIL_QUERY = """SELECT ?p ?v ?vLabel ?pct ?start ?end ?coord ?vcoord ?vcountry
   UNION {{ ?item wdt:P1320 ?v . BIND("P1320" AS ?p) }}
   UNION {{ ?item wdt:P6782 ?v . BIND("P6782" AS ?p) }}
   UNION {{ ?item wdt:P2037 ?v . BIND("P2037" AS ?p) }}
-  UNION {{ ?item wdt:P297 ?v . BIND("P297" AS ?p) }}
+  UNION {{ ?item wdt:P2622 ?v . BIND("P2622" AS ?p) }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{lang},en". }}
 }} LIMIT 2000"""
 
@@ -212,18 +219,18 @@ def parse_wikidata(conn: ResearchConnector, qid: str, label: str, aliases: list[
             org.status = "dissolved"
         elif p == "P17":
             countries[qid_of(v)] = vlabel
-        elif p == "P297" and v:
-            pass
-        elif p == "P946" and v:
-            org.identifiers.setdefault("isin", v)
-        elif p == "P1278" and v:
+        elif p == "P946" and len(v) == 12 and v.isalnum():
+            org.identifiers.setdefault("isin", v.upper())
+        elif p == "P1278" and valid_lei(v):
             org.identifiers.setdefault("lei", v.upper())
-        elif p == "P5531" and v.isdigit():
-            org.identifiers.setdefault("cik", v.zfill(10))
-        elif p == "P1320" and v:
-            org.identifiers.setdefault("opencorporates_url", f"https://opencorporates.com/companies/{v}")
-        elif p == "P6782" and v:
-            org.identifiers.setdefault("ror", f"https://ror.org/{v}")
+        elif p == "P5531" and normalize_identifier("cik", v):
+            org.identifiers.setdefault("cik", normalize_identifier("cik", v))
+        elif p == "P1320" and normalize_identifier("opencorporates_url", v):
+            org.identifiers.setdefault("opencorporates_url", normalize_identifier("opencorporates_url", v))
+        elif p == "P6782" and normalize_identifier("ror", v):
+            org.identifiers.setdefault("ror", normalize_identifier("ror", v))
+        elif p == "P2622" and _CH_RE.match(v.upper()):
+            org.identifiers.setdefault("uk_company_number", v.upper())
         elif p == "P2037" and v:
             org.identifiers.setdefault("github_login", v)
     if countries:

@@ -49,7 +49,8 @@ class GitHubConnector(ResearchConnector):
     reliability = 0.6
     capabilities = ("search_organisations", "fetch_organisation")
     people_connector = "github_people"
-    attribution = "GitHub"
+    attribution = "GitHub (public data via the GitHub REST API)"
+    license = "GitHub Terms of Service (public profile and repository metadata)"
 
     def _headers(self) -> dict[str, str]:
         h = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}

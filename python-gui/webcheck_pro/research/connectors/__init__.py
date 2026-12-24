@@ -7,6 +7,8 @@ from .github import GitHubConnector
 from .gleif import GleifConnector
 from .nppes import NppesConnector
 from .opencorporates import OpenCorporatesConnector
+from .opensanctions import OpenSanctionsConnector
+from .ror import RorConnector
 from .scholarly import CrossrefConnector, OpenAlexConnector, OrcidConnector
 from .sec_edgar import SecEdgarConnector
 from .web import ApprovedDirectoryConnector, CompanyWebsiteConnector, DirectorySource, NominatimConnector
@@ -14,7 +16,7 @@ from .wikidata import WikidataConnector
 
 ORG_CONNECTORS: list[type[ResearchConnector]] = [
     SecEdgarConnector, GleifConnector, CompaniesHouseConnector, OpenCorporatesConnector, WikidataConnector,
-    GitHubConnector, OpenAlexConnector, NppesConnector, CompanyWebsiteConnector]
+    GitHubConnector, OpenAlexConnector, RorConnector, NppesConnector, CompanyWebsiteConnector, OpenSanctionsConnector]
 OTHER_CONNECTORS: list[type[ResearchConnector]] = [CrossrefConnector, OrcidConnector, ApprovedDirectoryConnector,
                                                    NominatimConnector]
 
@@ -39,4 +41,4 @@ __all__ = ["ResearchConnector", "PeopleCompanion", "ResearchError", "ResearchAut
            "ALL_CONNECTORS", "DirectorySource", "SecEdgarConnector", "GleifConnector", "CompaniesHouseConnector",
            "OpenCorporatesConnector", "WikidataConnector", "GitHubConnector", "OpenAlexConnector", "NppesConnector",
            "CompanyWebsiteConnector", "CrossrefConnector", "OrcidConnector", "ApprovedDirectoryConnector",
-           "NominatimConnector"]
+           "NominatimConnector", "RorConnector", "OpenSanctionsConnector"]
