@@ -63,12 +63,37 @@ def _unescape_txt(s: str) -> str:
     return out.decode("utf-8", "replace")
 
 
+def _quoted_strings(record: str) -> list[str]:
+    """The raw contents (escapes kept) of the ``"..."`` strings in ``record``, in one linear pass.
+    An unterminated final string is ignored. Replaces ``re.findall(r'"((?:[^"\\\\]|\\\\.)*)"')``, which
+    restarts at every quote and is quadratic on ``'"\\\\' * n``."""
+    out: list[str] = []
+    i, n = 0, len(record)
+    while True:
+        start = record.find('"', i)
+        if start < 0:
+            return out
+        j = start + 1
+        while j < n:
+            ch = record[j]
+            if ch == "\\":
+                j += 2
+                continue
+            if ch == '"':
+                break
+            j += 1
+        if j >= n:
+            return out                      # unterminated string
+        out.append(record[start + 1:j])
+        i = j + 1
+
+
 def txt_join(record: str) -> str:
     """dnspython TXT ``to_text()`` -> plain string (``'"v=spf1 " "-all"'`` -> ``'v=spf1 -all'``).
 
     The character-strings of one TXT record are concatenated without separators (RFC 7208 §3.3)."""
     record = (record or "")[:MAX_RECORD * 2]
-    parts = re.findall(r'"((?:[^"\\]|\\.)*)"', record)
+    parts = _quoted_strings(record)
     if not parts:
         return record.strip()[:MAX_RECORD]
     return "".join(_unescape_txt(p) for p in parts)[:MAX_RECORD]

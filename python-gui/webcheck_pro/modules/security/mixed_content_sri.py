@@ -26,7 +26,9 @@ from ._headers_util import (
 
 MDN_MIXED = "https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content"
 MDN_SRI = "https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity"
-UPGRADEABLE_KINDS = {"img", "audio", "video", "source"}
+# Mixed Content Level 2 "upgradeable" content: image / audio / video destinations, except image-set
+# (srcset) requests. https://www.w3.org/TR/mixed-content/#category-upgradeable
+UPGRADEABLE_KINDS = {"img", "audio", "video", "source", "poster", "input-image", "icon"}
 
 
 def _is_insecure(url: str) -> bool:

@@ -155,35 +155,102 @@ def resolve(base: str, ref: str) -> str:
         return ""
 
 
+MAX_SRCSET = 4096        # characters of one srcset attribute that are parsed
+MAX_SRCSET_URLS = 32
+
+
+def srcset_urls(value: str) -> list[str]:
+    """URLs of an ``srcset`` attribute (HTML "parse a srcset attribute", descriptors dropped), linear."""
+    s = (value or "")[:MAX_SRCSET]
+    out: list[str] = []
+    i, n = 0, len(s)
+    while i < n and len(out) < MAX_SRCSET_URLS:
+        while i < n and (s[i].isspace() or s[i] == ","):
+            i += 1
+        start = i
+        while i < n and not s[i].isspace():
+            i += 1
+        url = s[start:i]
+        ended = url.endswith(",")
+        url = url.rstrip(",")
+        if url:
+            out.append(url)
+        if ended:
+            continue
+        depth = 0                           # skip descriptors up to the next top-level comma
+        while i < n:
+            ch = s[i]
+            if ch == "(":
+                depth += 1
+            elif ch == ")" and depth:
+                depth -= 1
+            elif ch == "," and not depth:
+                break
+            i += 1
+    return out
+
+
+#: <link rel=preload as=...> destinations that are images / media (upgradeable mixed content)
+_PRELOAD_MEDIA = {"image": "img", "audio": "audio", "video": "video"}
+
+
 def page_resources(page: Page, base: str) -> list[dict[str, Any]]:
-    """All sub-resources referenced by the page: [{kind, tag, url, integrity, active}]."""
+    """All sub-resources referenced by the page: [{kind, tag, url, integrity, active}].
+
+    Covers scripts, stylesheets, preloads, icons and manifests, frames, objects/embeds, media ``src``,
+    ``srcset`` candidates (kind ``srcset``), ``<video poster>`` (kind ``poster``) and
+    ``<input type=image>`` (kind ``input-image``)."""
     out = []
 
-    def add(tag: Tag, attr: str, kind: str, active: bool):
-        ref = tag.attrs.get(attr, "").strip()
-        if not ref or ref.startswith(("data:", "javascript:", "#", "about:", "blob:")):
+    def add_ref(tag: Tag, ref: str, kind: str, active: bool):
+        ref = (ref or "").strip()
+        if not ref or ref.lower().startswith(("data:", "javascript:", "#", "about:", "blob:")):
             return
         out.append({"kind": kind, "tag": tag.name, "raw": ref, "url": resolve(base, ref),
                     "integrity": tag.attrs.get("integrity", ""), "active": active})
+
+    def add(tag: Tag, attr: str, kind: str, active: bool):
+        add_ref(tag, tag.attrs.get(attr, ""), kind, active)
 
     for t in page.tags:
         n = t.name
         if n == "script":
             add(t, "src", "script", True)
         elif n == "link":
-            rel = t.attrs.get("rel", "").lower()
+            rel = set(t.attrs.get("rel", "").lower().split())
+            as_ = t.attrs.get("as", "").strip().lower()
             if "stylesheet" in rel:
                 add(t, "href", "stylesheet", True)
-            elif rel in ("preload", "modulepreload") and t.attrs.get("as", "") in ("script", "style"):
+            elif "modulepreload" in rel or ("preload" in rel and as_ in ("script", "style")):
                 add(t, "href", "preload", True)
+            elif "preload" in rel and as_ in _PRELOAD_MEDIA:
+                add(t, "href", _PRELOAD_MEDIA[as_], False)
+            elif "preload" in rel:
+                add(t, "href", "preload", True)     # font, fetch, track, document, ...: blockable
+            elif "manifest" in rel:
+                add(t, "href", "manifest", True)
+            elif rel & {"icon", "apple-touch-icon", "apple-touch-icon-precomposed", "mask-icon"}:
+                add(t, "href", "icon", False)
+            if "preload" in rel and as_ == "image" and t.attrs.get("imagesrcset"):
+                for u in srcset_urls(t.attrs["imagesrcset"]):
+                    add_ref(t, u, "srcset", True)
         elif n in ("iframe", "frame"):
             add(t, "src", "iframe", True)
         elif n == "object":
             add(t, "data", "object", True)
         elif n == "embed":
             add(t, "src", "embed", True)
+        elif n == "input":
+            if t.attrs.get("type", "").strip().lower() == "image":
+                add(t, "src", "input-image", False)
         elif n in ("img", "audio", "video", "source", "track"):
             add(t, "src", n, False)
+            if n == "video":
+                add(t, "poster", "poster", False)
+            if n in ("img", "source") and t.attrs.get("srcset"):
+                # Mixed Content Level 2: image-set requests are blockable, not upgradeable
+                for u in srcset_urls(t.attrs["srcset"]):
+                    add_ref(t, u, "srcset", True)
     return out
 
 
@@ -319,8 +386,10 @@ def same_origin_scripts(ctx, page: Page, base: str, limit: int = 10) -> list[str
     return urls
 
 
-def cors_probe(ctx, origin: str):
-    """GET the target URL with an Origin header; memoised per origin. Returns Response or None."""
-    return ctx.memo(f"sec:cors:{origin}",
-                    lambda: safe_request(ctx, "GET", ctx.target.url, headers={"Origin": origin},
+def cors_probe(ctx, origin: str, url: str | None = None):
+    """GET ``url`` (default: the target URL) with an Origin header; memoised per (url, origin).
+    Returns Response or None."""
+    url = url or ctx.target.url
+    return ctx.memo(f"sec:cors:{url}\x00{origin}",
+                    lambda: safe_request(ctx, "GET", url, headers={"Origin": origin},
                                          follow_redirects=False, max_body=65536))

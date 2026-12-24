@@ -282,15 +282,11 @@ def test_canonicalize_properties():
         [h.encode("utf-8", "surrogatepass").decode("utf-8", "replace") for h in HOSTILE]
     bad = collect_crashes(canonicalize, inputs, allowed=(InvalidUrl,), check=check)
     assert not bad, "\n".join(bad)
-    # with a base: urljoin's ValueError is a known bug (test_canonicalize_with_base_malformed_regression)
     bad = collect_crashes(lambda u: canonicalize(u, base="https://example.com/dir/page"), inputs,
-                          allowed=(InvalidUrl, ValueError), check=check)
+                          allowed=(InvalidUrl,), check=check)
     assert not bad, "\n".join(bad)
 
 
-@pytest.mark.xfail(strict=True, raises=ValueError, reason="crawler.urls.canonicalize: urljoin(base, url) runs "
-                   "outside the try, so a malformed bracketed host raises plain ValueError, not InvalidUrl "
-                   "(try_canonicalize still copes); " + REPORT)
 def test_canonicalize_with_base_malformed_regression():
     from webcheck_pro.crawler.urls import InvalidUrl, canonicalize
     try:
@@ -337,12 +333,7 @@ def test_compile_safe_regex_refuses_classic_redos(pattern):
         compile_safe_regex(pattern)
 
 
-POLY_BUG = ("crawler.urls.compile_safe_regex accepts adjacent overlapping unbounded quantifiers such as "
-            "'.*.*.*x' or '\\d*\\d*\\d*x', which backtrack polynomially (O(n^4) with search): ~15 s on an "
-            "800-char URL, hours at MAX_URL_LENGTH; " + REPORT)
-
-
-@pytest.mark.xfail(strict=True, reason=POLY_BUG)
+# Formerly a strict xfail (docs/improvements/20-fuzz.md O1); fixed in 21-fixes-parsers.
 @pytest.mark.parametrize("pattern", [r".*.*.*x", r"\d*\d*\d*x", r"a*b?a*b?a*x"])
 def test_compile_safe_regex_polynomial_regression(pattern):
     from webcheck_pro.crawler.urls import UnsafeRegex, compile_safe_regex
@@ -362,10 +353,7 @@ def _random_pattern(r):
 
 def test_compile_safe_regex_accepted_patterns_are_fast():
     """Every random pattern the compiler accepts must stay fast on adversarial subjects of URL length.
-    Patterns that would be slow are collected; the known polynomial class (adjacent overlapping unbounded
-    quantifiers, see test_compile_safe_regex_polynomial_regression) is excluded here and pinned there."""
-    import re as _re
-
+    Patterns that would be slow are collected."""
     from webcheck_pro.crawler.urls import UnsafeRegex, compile_safe_regex
     r = rng(112)
     slow = []
@@ -375,8 +363,6 @@ def test_compile_safe_regex_accepted_patterns_are_fast():
             rx = compile_safe_regex(pat)
         except UnsafeRegex:
             continue
-        if len(_re.findall(r"(?<!\\)(?:\*|\+|\{\d+,\})", pat)) > 1:
-            continue        # known bug class, pinned separately
         for subj in ("a" * 400, "1" * 400, "ab" * 200, "/" * 400):
             t = time.perf_counter()
             rx.search(subj)

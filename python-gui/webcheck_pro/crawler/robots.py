@@ -139,7 +139,10 @@ class RobotsRules:
             return True
         if self.mode == "disallow_all":
             return False
-        parts = urllib.parse.urlsplit(url)
+        try:
+            parts = urllib.parse.urlsplit(url)
+        except ValueError:
+            return False                    # unparsable URL (e.g. "http://[::1/x"): never fetchable
         path = parts.path or "/"
         if parts.query:
             path += "?" + parts.query

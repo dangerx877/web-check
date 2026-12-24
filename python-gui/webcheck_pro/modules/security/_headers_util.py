@@ -1,9 +1,9 @@
 """Small pure helpers shared by the header / cookie / CORS / mixed-content modules.
 
 * ``header_values``: every value of a header, one entry per header line (like a browser sees them).
-* ``registrable_domain`` / ``same_site``: best-effort "site" (eTLD+1) comparison without a full
-  Public Suffix List, with the common shared-hosting suffixes treated as public suffixes so that
-  ``a.github.io`` and ``b.github.io`` are NOT the same site.
+* ``registrable_domain`` / ``same_site``: "site" (eTLD+1) comparison with the bundled Public Suffix
+  List (``webcheck_pro.core.psl``, PRIVATE section included, as browsers do), so ``a.github.io`` and
+  ``b.github.io`` are NOT the same site.
 * ``is_potentially_trustworthy_http``: http:// URLs that browsers do not treat as mixed content.
 * ``valid_integrity``: whether an ``integrity`` attribute contains metadata browsers can use.
 """
@@ -16,20 +16,6 @@ import urllib.parse
 from typing import Any
 
 MAX_HEADER_VALUE = 16_384   # never analyse more than this many characters of one header value
-
-# Two-label public suffixes under country codes (co.uk, com.au, ...), as in core.target.
-_TWO_LEVEL = {"co", "com", "org", "net", "gov", "ac", "edu", "ltd", "plc", "sch", "nhs", "or", "ne", "go"}
-# Common shared-hosting domains from the PSL "private" section: every customer subdomain is its own site.
-SHARED_HOSTING_SUFFIXES = frozenset({
-    "github.io", "gitlab.io", "herokuapp.com", "herokussl.com", "netlify.app", "netlify.com", "vercel.app",
-    "now.sh", "pages.dev", "workers.dev", "cloudfront.net", "azurewebsites.net", "azureedge.net",
-    "blob.core.windows.net", "web.core.windows.net", "trafficmanager.net", "cloudapp.net", "appspot.com",
-    "firebaseapp.com", "web.app", "blogspot.com", "s3.amazonaws.com", "elasticbeanstalk.com", "amplifyapp.com",
-    "onrender.com", "fly.dev", "glitch.me", "repl.co", "wixsite.com", "wordpress.com", "squarespace.com",
-    "myshopify.com", "surge.sh", "bitbucket.io", "readthedocs.io", "ngrok.io", "ngrok-free.app",
-    "fastly.net", "global.ssl.fastly.net", "akamaihd.net", "rackcdn.com", "googleusercontent.com",
-    "storage.googleapis.com", "translate.goog", "r2.dev", "deno.dev", "pythonanywhere.com",
-})
 
 
 def header_values(headers: Any, name: str) -> list[str]:
@@ -67,18 +53,15 @@ def _is_ip(host: str) -> bool:
 
 
 def registrable_domain(host: str) -> str:
-    """Best-effort registrable domain (eTLD+1) of ``host``; IPs are returned unchanged."""
+    """Registrable domain (eTLD+1) of ``host`` from the Public Suffix List; IPs are returned unchanged."""
     host = (host or "").lower().rstrip(".")
-    if not host or _is_ip(host):
+    if not host or _is_ip(host) or "." not in host:
         return host
-    labels = host.split(".")
-    for i in range(1, len(labels)):
-        suffix = ".".join(labels[i:])
-        if suffix in SHARED_HOSTING_SUFFIXES:
-            return ".".join(labels[i - 1:])
-    if len(labels) >= 3 and labels[-2] in _TWO_LEVEL and len(labels[-1]) == 2:
-        return ".".join(labels[-3:])
-    return ".".join(labels[-2:])
+    try:
+        from webcheck_pro.core.psl import registrable_domain as psl_registrable
+        return psl_registrable(host) or host        # a public suffix itself (github.io) stays as is
+    except OSError:   # PSL data file missing (broken install): last two labels
+        return ".".join(host.split(".")[-2:])
 
 
 def same_site(url_a: str, url_b: str) -> bool:

@@ -195,7 +195,8 @@ def parse_sitemap(data: bytes, url: str = "", *, max_entries: int = MAX_SITEMAP_
                 el.clear()
             elif depth <= 1 and cur is None:
                 el.clear()                  # keep memory flat for large files
-    except ET.ParseError as e:
+    except (ET.ParseError, LookupError, ValueError) as e:
+        # LookupError: unknown encoding= in the XML declaration; ValueError: undecodable bytes
         sm.problems.append(f"XML parse error: {e}")
         if sm.kind == "invalid":
             return sm
