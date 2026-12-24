@@ -36,6 +36,13 @@ KNOWN_CAA_TAGS = {"issue", "issuewild", "iodef", "contactemail", "contactphone",
 _CAA_DOMAIN_RE = re.compile(r"^(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}"
                             r"[a-z0-9])?)*$")
 _CAA_PARAM_RE = re.compile(r"^[a-z0-9]{1,64}=[\x21-\x3a\x3c-\x7e]*$", re.IGNORECASE)
+
+
+def _isnum(s: str) -> bool:
+    """ASCII digits only: str.isdigit() also accepts '²' or '①', which int() then rejects."""
+    return s.isascii() and s.isdigit()
+
+
 _LABEL_RE = re.compile(r"^[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?$")
 
 
@@ -59,7 +66,7 @@ def parse_mx(records: list[str]) -> list[dict]:
     out = []
     for r in records:
         parts = r.split()
-        if len(parts) == 2 and parts[0].isdigit():
+        if len(parts) == 2 and _isnum(parts[0]):
             out.append({"priority": int(parts[0]), "host": parts[1].rstrip(".").lower()})
     return sorted(out, key=lambda m: m["priority"])
 
@@ -77,7 +84,7 @@ def parse_soa(record: str) -> dict:
     d = dict(zip(keys, p))
     d["mname"], d["rname"] = d["mname"].rstrip("."), d["rname"].rstrip(".")
     for k in keys[2:]:
-        d[k] = int(d[k]) if d[k].isdigit() else d[k]
+        d[k] = int(d[k]) if _isnum(d[k]) else d[k]
     return d
 
 
@@ -117,7 +124,7 @@ def unquote_txt(record: str) -> str:
         ch = r[i]
         if ch == "\\" and i + 1 < n:
             nxt = r[i + 1:i + 4]
-            if len(nxt) == 3 and nxt.isdigit() and int(nxt) < 256:
+            if len(nxt) == 3 and _isnum(nxt) and int(nxt) < 256:
                 cur.append(int(nxt))
                 i += 4
                 continue
@@ -140,7 +147,7 @@ def parse_caa(records: list[str]) -> list[dict]:
     out = []
     for r in records[:50]:
         parts = r.split(None, 2)
-        if len(parts) < 2 or not parts[0].isdigit():
+        if len(parts) < 2 or not _isnum(parts[0]):
             continue
         flags = int(parts[0])
         value = unquote_txt(parts[2]) if len(parts) == 3 else ""

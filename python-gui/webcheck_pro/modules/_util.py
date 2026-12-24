@@ -378,9 +378,18 @@ def _name_attr(name, oid) -> str:
         return ""
 
 
+def _spki_oid(cert) -> str:
+    """Dotted OID of the certificate's public-key algorithm, best effort."""
+    try:
+        return str(cert.public_key_algorithm_oid.dotted_string)
+    except Exception:  # noqa: BLE001 - older cryptography or undecodable SPKI
+        return "unknown"
+
+
 def parse_x509(der: bytes, now: dt.datetime | None = None) -> dict[str, Any]:
     """Summarise a DER certificate (subject, issuer, SANs, validity, key, signature, SCTs, OCSP/CRL)."""
     from cryptography import x509
+    from cryptography.exceptions import UnsupportedAlgorithm
     from cryptography.hazmat.primitives import hashes
     from cryptography.hazmat.primitives.asymmetric import dsa, ec, ed448, ed25519, rsa
     from cryptography.x509.oid import ExtensionOID, NameOID, AuthorityInformationAccessOID
@@ -405,8 +414,13 @@ def parse_x509(der: bytes, now: dt.datetime | None = None) -> dict[str, Any]:
         sans = [str(n) for n in san.get_values_for_type(x509.DNSName)][:500]
         ip_sans = [str(n) for n in san.get_values_for_type(x509.IPAddress)][:50]
 
-    key = cert.public_key()
-    if isinstance(key, rsa.RSAPublicKey):
+    try:
+        key = cert.public_key()
+    except (UnsupportedAlgorithm, ValueError):
+        key = None                          # unknown curve / key algorithm: keep the rest of the report
+    if key is None:
+        key_type, key_size = f"unsupported ({_spki_oid(cert)})", None
+    elif isinstance(key, rsa.RSAPublicKey):
         key_type, key_size = "RSA", key.key_size
     elif isinstance(key, ec.EllipticCurvePublicKey):
         key_type, key_size = f"EC ({key.curve.name})", key.curve.key_size

@@ -97,8 +97,6 @@ def test_crawler_robots_parse_and_match_never_crash():
     _no_crash(run, _texts(ROBOTS, 1, ROBOT_TOKENS))
 
 
-@pytest.mark.xfail(strict=True, raises=ValueError,
-                   reason="RobotsRules.can_fetch: urlsplit ValueError on a malformed URL escapes; " + REPORT)
 def test_robots_can_fetch_malformed_url_regression():
     from webcheck_pro.crawler.robots import RobotsRules
     assert RobotsRules.parse("User-agent: *\nDisallow: /x\n").can_fetch("ua", "http://[::1/x") in (True, False)
@@ -182,15 +180,10 @@ def test_sitemap_parser_never_raises():
         assert len(sm.entries) <= 50_000 and len(sm.sitemaps) <= 50_000
         for e in sm.entries + sm.sitemaps:
             assert len(e.loc) <= 4096
-    # LookupError (unknown encoding= in the XML declaration) is a known bug pinned by
-    # test_sitemap_unknown_encoding_regression; allowed here so the fuzzer keeps looking for others.
     _no_crash(lambda b: parse_sitemap(b, "https://example.com/sitemap.xml", max_entries=1000), _sitemap_inputs(),
-              allowed=(LookupError,), check=check)
+              check=check)
 
 
-@pytest.mark.xfail(strict=True, raises=LookupError,
-                   reason="crawler.sitemaps.parse_sitemap: an unknown encoding= in the XML declaration raises "
-                          "LookupError although the function promises never to raise; " + REPORT)
 def test_sitemap_unknown_encoding_regression():
     from webcheck_pro.crawler.sitemaps import parse_sitemap
     sm = parse_sitemap(b'<?xml version="1.0" encoding="x-bogus"?><urlset><url><loc>http://e/</loc></url></urlset>')
@@ -403,8 +396,6 @@ def test_txt_join_linear(unit):
     assert_linear(txt_join, lambda n: unit * n, 20_000, label=f"txt_join {unit!r}")
 
 
-@pytest.mark.xfail(strict=True, reason="email_security.txt_join: regex '\"((?:[^\"\\\\]|\\\\.)*)\"' is quadratic on "
-                   "'\"\\\\' * n (unterminated quotes; 64 KB TXT answer ~ 6 s); " + REPORT)
 def test_txt_join_quadratic_regression():
     from webcheck_pro.modules.security.email_security import txt_join
     assert_linear(txt_join, lambda n: '"\\' * n, 2_000, floor=0.05, label="txt_join '\"\\\\'")
@@ -424,8 +415,6 @@ def test_dns_record_parsers_never_crash():
                      ("1", " ", ".")))
 
 
-@pytest.mark.xfail(strict=True, raises=ValueError,
-                   reason="dns_records.parse_mx/parse_soa use str.isdigit() then int(): '²' crashes; " + REPORT)
 @pytest.mark.parametrize("call", ["mx", "soa"])
 def test_dns_non_ascii_digit_regression(call):
     from webcheck_pro.modules.recon.dns_records import parse_mx, parse_soa
@@ -470,18 +459,15 @@ def test_parse_x509_on_mutated_der(cert_der):
     inputs = [mutate_bytes(cert_der, r, rounds=3) for _ in range(ITERATIONS)] + [b"", b"\x30", b"\x30\x80",
                                                                                    rand_bytes(r, 2000)]
     # cryptography raises ValueError for undecodable DER; that is the documented error of parse_x509.
-    # UnsupportedAlgorithm is a known bug pinned by test_parse_x509_unknown_key_regression.
-    from cryptography.exceptions import UnsupportedAlgorithm
-    _no_crash(run, inputs, allowed=(ValueError, UnsupportedAlgorithm))
+    _no_crash(run, inputs, allowed=(ValueError,))
 
 
-@pytest.mark.xfail(strict=True, reason="modules._util.parse_x509: cert.public_key() raises UnsupportedAlgorithm "
-                   "for an unknown key type / curve, so the SSL module loses the whole certificate report; " + REPORT)
 def test_parse_x509_unknown_key_regression(cert_der):
     from webcheck_pro.modules._util import parse_x509
     oid_p256 = bytes.fromhex("06082a8648ce3d030107")           # 1.2.840.10045.3.1.7 (prime256v1)
     assert oid_p256 in cert_der
-    bogus = cert_der.replace(oid_p256, bytes.fromhex("06082a8648ce3d030199"), 1)
+    # 1.2.840.10045.3.1.127: a well-formed but unknown curve OID (0x99 as last byte was not valid DER)
+    bogus = cert_der.replace(oid_p256, bytes.fromhex("06082a8648ce3d03017f"), 1)
     info = parse_x509(bogus, now=dt.datetime(2026, 2, 1, tzinfo=dt.UTC))
     assert info["common_name"] == "*.example.com"
 
