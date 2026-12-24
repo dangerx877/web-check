@@ -160,12 +160,18 @@ _CID_FALLBACKS = (   # ReportLab built-in Adobe CID fonts (never embedded): last
 )
 
 
+# A further fallback font must add at least this many characters the earlier ones lack (e.g. a Hangul
+# font after a Chinese one); otherwise it would only take one of the three slots.
+_MIN_NEW_GLYPHS = 500
+
+
 def _windows_fallbacks() -> list[tuple[str, int]]:
     windir = os.environ.get("WINDIR") or os.environ.get("SystemRoot")
     if not windir:
         return []
     fd = Path(windir) / "Fonts"
-    return [(str(fd / n), 0) for n in ("msyh.ttc", "msyh.ttf", "simsun.ttc", "msgothic.ttc", "malgun.ttf",
+    # Han (YaHei), Hangul (Malgun) and kana (MS Gothic) first: YaHei has no Hangul, and only three are kept
+    return [(str(fd / n), 0) for n in ("msyh.ttc", "msyh.ttf", "malgun.ttf", "msgothic.ttc", "simsun.ttc",
                                        "arialuni.ttf")]
 
 
@@ -200,7 +206,8 @@ def get_fallback_fonts(use_cid: bool = True) -> list[FontInfo]:
                     for i in (0, 1):
                         addMapping(name, b, i, name)
                 cmap = set(getattr(f.face, "charToGlyph", {}).keys())
-                if cmap:
+                covered = set().union(*(x.charmap or () for x in found))
+                if cmap and (not found or len(cmap - covered) >= _MIN_NEW_GLYPHS):
                     found.append(FontInfo(name, name, cmap))
             for name, pred in _CID_FALLBACKS:
                 try:

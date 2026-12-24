@@ -293,8 +293,14 @@ def test_pdf_unicode_text_is_extractable(tmp_path):
     assert "Ελληνικά" in text
     if get_font().unicode and any(f.embedded for f in get_fallback_fonts()):
         if not ("漢字" in text and "한국어" in text and "?????" not in text):
-            fonts = subprocess.run(["pdffonts", str(p)], capture_output=True, timeout=60).stdout.decode(  # nosec B603 B607
-                "utf-8", "replace")
+            from pypdf import PdfReader
+            fonts = []
+            for page in PdfReader(str(p)).pages:
+                for name, ref in (page.get("/Resources", {}).get("/Font", {}) or {}).items():
+                    fd = ref.get_object()
+                    fonts.append(f"{name} {fd.get('/BaseFont')} {fd.get('/Subtype')} "
+                                 f"ToUnicode={'/ToUnicode' in fd}")
+            fonts = "\n".join(sorted(set(fonts)))
             used = [(f.regular, f.embedded, getattr(f, "path", "")) for f in get_fallback_fonts()]
             snippet = [ln for ln in text.splitlines() if "Ελληνικά" in ln]
             pytest.fail(f"CJK/Hangul text not extractable.\nmain font: {get_font().regular}\nfallbacks: {used}\n"
@@ -370,3 +376,24 @@ def test_markdown_description_cannot_start_block():
     md = render_markdown(rep)
     assert "\n\\--- \\# heading - list\n" in md
     assert "\n- list" not in md and "\n# heading" not in md and "\n---\n# " not in md
+
+
+def test_fallback_font_that_adds_no_coverage_is_skipped(monkeypatch):
+    import os
+
+    from webcheck_pro.exports import pdf_writer as pw
+    reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    cjk = "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"
+    if not all(os.path.isfile(f) for f in (reg, bold, cjk)):
+        pytest.skip("needs DejaVu Sans and WenQuanYi Zen Hei")
+    monkeypatch.setattr(pw, "_fallbacks", None)
+    monkeypatch.setattr(pw, "_FALLBACK_CANDIDATES", [])
+    monkeypatch.setattr(pw, "_windows_fallbacks", lambda: [])
+    monkeypatch.setenv("WCP_PDF_FONT_FALLBACK", os.pathsep.join([reg, bold, cjk]))
+    try:
+        fonts = pw.get_fallback_fonts(use_cid=False)
+        assert len(fonts) == 2                       # the bold face repeats the regular one's coverage
+        assert ord("漢") in fonts[1].charmap
+    finally:
+        pw._fallbacks = None
