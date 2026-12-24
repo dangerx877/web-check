@@ -76,7 +76,9 @@ def merge(vuln_id: str, by_source: dict[str, list[dict[str, Any]]]) -> dict[str,
                 metrics.setdefault((m.get("source"), m.get("version"), m.get("vector")), m)
             for c in p.get("configurations") or []:
                 confs.setdefault(_hash(c), c)
-            for a in p.get("affected") or []:
+            # a withdrawn OSV/GHSA advisory must not keep matching through a record that other sources
+            # (NVD, CVE List, another OSV id) keep alive
+            for a in ([] if p.get("withdrawn") else p.get("affected") or []):
                 affected.setdefault((a.get("source"), a.get("ecosystem"), a.get("name"), _hash(a.get("ranges"))), a)
             for a in p.get("cna_affected") or []:
                 if a not in cna:
@@ -101,7 +103,10 @@ def merge(vuln_id: str, by_source: dict[str, list[dict[str, Any]]]) -> dict[str,
     kev = ((first.get("kev") or {}).get("kev") or (first.get("nvd") or {}).get("kev")
            or (first.get("cvelist") or {}).get("kev") or None)   # CISA catalog first, then NVD cisa* / CVE ADP
     status = (first.get("nvd") or {}).get("status") or (first.get("cvelist") or {}).get("status") or ""
-    withdrawn = any(p.get("withdrawn") for p in allp if p.get("source") in ("osv", "ghsa")) and not (
+    # withdrawn only when every advisory-database record is withdrawn (a GHSA withdrawal must not hide the
+    # still-valid PYSEC/OSV record of the same CVE) and no CVE source vouches for it
+    adv_db = [p for p in allp if p.get("source") in ("osv", "ghsa")]
+    withdrawn = bool(adv_db) and all(p.get("withdrawn") for p in adv_db) and not (
         "nvd" in first or "cvelist" in first)
     return {
         "aliases": sorted(aliases), "title": _first(first, TITLE_ORDER, "title")[:500],
