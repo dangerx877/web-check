@@ -129,7 +129,7 @@ def build_probes(host: str) -> list[Probe]:
                     r"(ERROR|WARN|INFO|DEBUG|Exception|Stack trace))")
     return [
         P("/.git/HEAD", "Git repository exposed", H, sig_git_head, "git"),
-        P("/.git/config", "Git repository exposed", H, sig_all(r"^\s*\[core\]"), "git"),
+        P("/.git/config", "Git repository exposed", H, sig_all(r"^[ \t]*\[core\]"), "git"),
         P("/.svn/entries", "Subversion metadata exposed", H, sig_regex(r"\A(?:\d{1,2}\s*\Z|(?:8|9|10)\s*\n\s*\ndir\n)"), "svn"),
         P("/.svn/wc.db", "Subversion metadata exposed", H, sig_magic(b"SQLite format 3\x00"), "svn"),
         P("/.hg/requires", "Mercurial repository exposed", H,

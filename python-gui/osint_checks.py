@@ -291,7 +291,7 @@ def check_whois(t: Target) -> dict:
 
     def grab(*keys):
         for k in keys:
-            mm = re.search(rf"^\s*{k}\s*:\s*(.+)$", raw, re.M | re.I)
+            mm = re.search(rf"^[ \t]*{k}[ \t]*:[ \t]*(.+)$", raw, re.M | re.I)
             if mm:
                 return mm.group(1).strip()
         return None
@@ -303,8 +303,8 @@ def check_whois(t: Target) -> dict:
         "created": grab("Creation Date", "created", "Registered on", "Registration Time"),
         "updated": grab("Updated Date", "last-modified", "changed", "Last updated"),
         "expires": grab("Registry Expiry Date", "Registrar Registration Expiration Date", "Expiry Date", "expires", "paid-till"),
-        "name_servers": sorted(set(re.findall(r"^\s*Name Server:\s*(\S+)", raw, re.M | re.I))) or None,
-        "status": sorted(set(s.split()[0] for s in re.findall(r"^\s*(?:Domain )?Status:\s*(.+)$", raw, re.M | re.I))) or None,
+        "name_servers": sorted(set(re.findall(r"^[ \t]*Name Server:[ \t]*(\S+)", raw, re.M | re.I))) or None,
+        "status": sorted(set(s.split()[0] for s in re.findall(r"^[ \t]*(?:Domain )?Status:[ \t]*(.+)$", raw, re.M | re.I))) or None,
         "raw": raw.strip()[:6000],
     }
 
@@ -430,8 +430,8 @@ def check_crawl_files(t: Target) -> dict:
             out[path] = f"error: {e}"
     robots = out.get("/robots.txt", "")
     if isinstance(robots, str) and not robots.startswith(("not found", "error")):
-        out["robots_disallowed_paths"] = re.findall(r"^\s*Disallow:\s*(\S+)", robots, re.M | re.I)
-        out["robots_sitemaps"] = re.findall(r"^\s*Sitemap:\s*(\S+)", robots, re.M | re.I)
+        out["robots_disallowed_paths"] = re.findall(r"^[ \t]*Disallow:[ \t]*(\S+)", robots, re.M | re.I)
+        out["robots_sitemaps"] = re.findall(r"^[ \t]*Sitemap:[ \t]*(\S+)", robots, re.M | re.I)
     return out
 
 

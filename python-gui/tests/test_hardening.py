@@ -466,18 +466,39 @@ def test_secret_context_does_not_leak_neighbouring_secret():
 
 
 def test_sensitive_files_signatures_linear_on_hostile_bodies():
-    """A scanned site controls the response body: no probe signature may backtrack catastrophically
-    (the old Dockerfile pattern took hours on ~40 leading newlines)."""
+    """A scanned site controls the response body: no probe signature may backtrack super-linearly
+    (the old Dockerfile pattern took hours on ~40 leading newlines; ^\\s* under re.M was quadratic)."""
     import time
     from webcheck_pro.modules.security.sensitive_files import build_probes
     probes = build_probes("example.com")
     docker = next(p for p in probes if p.path == "/Dockerfile")
     assert docker.check(b"", "# base\n\n  FROM python:3.12-slim\nRUN x\n")
     assert not docker.check(b"", "<html>FROM x</html>")
-    hostile = ["\n" * 50_000 + "x", "\r\n" * 50_000 + "x", " \n" * 50_000 + "x", "#\n" * 50_000 + "x",
-               "a" * 100_000, "PASSWORD" * 20_000]
+    git = next(p for p in probes if p.path == "/.git/config")
+    assert git.check(b"", "  [core]\n\trepositoryformatversion = 0\n")
+
+    def cost(fn, unit, n):
+        body = unit * n + "x"
+        t = time.perf_counter()
+        fn(body)
+        return time.perf_counter() - t
+
+    units = ["\n", "\r\n", " \n", "#\n", "\t", "a", "PASSWORD"]
     for p in probes:
-        for body in hostile:
-            t = time.perf_counter()
-            p.check(body.encode(), body)
-            assert time.perf_counter() - t < 2.0, (p.path, body[:10])
+        for unit in units:
+            small, big = cost(lambda b: p.check(b.encode(), b), unit, 20_000), \
+                cost(lambda b: p.check(b.encode(), b), unit, 80_000)
+            # 4x the input: linear ~4x; quadratic ~16x. Tiny timings are noise, so only judge real work.
+            assert big < 0.5 or big < 8 * small, (p.path, repr(unit), small, big)
+
+
+def test_osint_text_parsers_linear_on_hostile_input():
+    import re
+    import time
+    import osint_checks
+    src = open(osint_checks.__file__, encoding="utf-8").read()
+    assert "^\\s*" not in src                  # ^\s* under re.M re-scans every following blank line
+    body = "\n" * 200_000 + "Disallow: /x"
+    t = time.perf_counter()
+    assert re.findall(r"^[ \t]*Disallow:[ \t]*(\S+)", body, re.M | re.I) == ["/x"]
+    assert time.perf_counter() - t < 1.0
