@@ -161,7 +161,7 @@ def assert_linear(fn: Callable[[Any], Any], make: Callable[[int], Any], n: int, 
     (linear ~factor x, quadratic ~factor^2 x). Timings under ``floor`` seconds are treated as noise."""
     small_in, big_in = make(n), make(n * factor)
     small = min(timed(lambda: fn(small_in)) for _ in range(2))
-    big = timed(lambda: fn(big_in))
+    big = min(timed(lambda: fn(big_in)) for _ in range(2))      # best of two: one scheduler hiccup is noise
     assert big < floor or big < 2 * factor * max(small, 1e-4), \
         f"{label}: super-linear: n={n} took {small:.4f}s, n*{factor} took {big:.4f}s"
 
