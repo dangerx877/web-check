@@ -20,7 +20,8 @@ from typing import Any, Callable, Iterator, Sequence
 
 from ..platform.http import DeadlineExceeded, HttpClient, HttpError, ScopeError, TransportError
 from .config import ANTHROPIC_API_VERSION, AIConfig, host_is_local
-from .errors import (AICancelled, AINotConfigured, AIProviderError, AITimeout, AIUnsupported)
+from .errors import (AICancelled, AIInvalidOutput, AINotConfigured, AIProviderError, AITimeout, AIUnsupported)
+from .jsonutil import provider_schema
 from .streaming import CancelToken, as_cancel_token, iter_ndjson, iter_sse, stream_lines
 
 
@@ -320,8 +321,16 @@ class OpenAICompatibleProvider(LLMProvider):
         if stream:
             body["stream_options"] = {"include_usage": True}
         if json_schema is not None and self.config.structured_output:
-            body["response_format"] = {"type": "json_schema",
-                                       "json_schema": {"name": "result", "schema": json_schema, "strict": True}}
+            if self.cloud:
+                # OpenAI strict mode: closed objects, every property required, no length/range keywords
+                remote = provider_schema(json_schema, "openai")
+                if remote is not None:
+                    body["response_format"] = {"type": "json_schema",
+                                               "json_schema": {"name": "result", "schema": remote, "strict": True}}
+            else:
+                # llama.cpp / vLLM / LM Studio compile the full schema to a grammar (non-strict)
+                body["response_format"] = {"type": "json_schema",
+                                           "json_schema": {"name": "result", "schema": json_schema}}
         if tools:
             body["tools"] = tools
         return body
@@ -391,8 +400,9 @@ class OpenAICompatibleProvider(LLMProvider):
 
 
 # ================================================================ Anthropic ==
-#: Models that accept the server-side refusal ``fallbacks`` parameter.
-_FALLBACK_MODELS = ("claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5")
+#: Models that accept the server-side refusal ``fallbacks`` parameter (Anthropic docs, 2026-12).
+_FALLBACK_MODELS = ("claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-6", "claude-opus-5-5", "claude-opus-5",
+                    "claude-sonnet-5-6", "claude-sonnet-5-5")
 _FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
 
@@ -429,7 +439,10 @@ class AnthropicProvider(LLMProvider):
         if self.config.anthropic_effort:
             oc["effort"] = self.config.anthropic_effort
         if json_schema is not None and self.config.structured_output:
-            oc["format"] = {"type": "json_schema", "schema": json_schema}
+            # raw schemas are sent unchanged by the API: drop keywords it rejects (enforced locally)
+            remote = provider_schema(json_schema, "anthropic")
+            if remote is not None:
+                oc["format"] = {"type": "json_schema", "schema": remote}
         if oc:
             body["output_config"] = oc
         if self._use_fallbacks():
@@ -440,6 +453,10 @@ class AnthropicProvider(LLMProvider):
         return body
 
     def _check_stop(self, reason: str, details: Any) -> None:
+        if reason == "schema_enforcement_failed":
+            # Opus/Sonnet 5.6: the output never matched the schema; content may be empty or cut short
+            raise AIInvalidOutput("anthropic: the model output did not match the requested JSON schema "
+                                  "(schema_enforcement_failed); the response was discarded")
         if reason == "refusal":
             cat = (details or {}).get("category") if isinstance(details, dict) else None
             raise AIProviderError(f"anthropic: request declined by the model (category: {cat or 'unspecified'})",

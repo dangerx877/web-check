@@ -36,6 +36,18 @@ log = logging.getLogger(__name__)
 NO_MODEL = "no model configured"
 
 
+MIN_WORDS, MAX_WORDS = 20, 2000
+
+
+def _clamp_words(n: Any, lo: int = MIN_WORDS, hi: int = MAX_WORDS) -> int:
+    """Bound user-supplied answer lengths (they are formatted into prompts and drive output size)."""
+    try:
+        v = int(n)
+    except (TypeError, ValueError):
+        raise ValueError("max_words must be an integer") from None
+    return max(lo, min(hi, v))
+
+
 def _now() -> str:
     return _dt.datetime.now(_dt.timezone.utc).isoformat()
 
@@ -241,6 +253,7 @@ class AIService:
         """Citation-backed answer over indexed documents.
         ``scope``: ``{"namespaces": [...], "filters": {...}, "doc_ids": ["ns:id", ...], "query": "..."}``."""
         question = (question or "").strip()
+        max_words = _clamp_words(max_words)
         if not question:
             raise ValueError("question is empty")
         if len(question) > 4000:
@@ -346,9 +359,9 @@ class AIService:
         user = f"Request: {sanitize_untrusted(text)}"
         last: AIInvalidOutput | None = None
         for attempt in range(2):
-            res = self._llm("nl_query", sys_p, user, personal=False, actor=actor, json_schema=self.NL_SCHEMA,
-                            max_tokens=400, audit_text=text)
             try:
+                res = self._llm("nl_query", sys_p, user, personal=False, actor=actor, json_schema=self.NL_SCHEMA,
+                                max_tokens=400, audit_text=text)
                 q = self.validate_nl_query(res.text, known)
                 break
             except AIInvalidOutput as e:
@@ -372,6 +385,7 @@ class AIService:
                   max_words: int = 200, personal_data: bool | None = None, actor: str = "system", cancel: Any = None,
                   progress: Callable[[float, str], None] | None = None) -> dict[str, Any]:
         token = as_cancel_token(cancel)
+        max_words = _clamp_words(max_words)
         provider = self.provider()
         r = self.retriever(None)
         chunks: list[RetrievedChunk] = []
@@ -494,6 +508,7 @@ class AIService:
                         progress: Callable[[float, str], None] | None = None) -> dict[str, Any]:
         if not (topic or workspace_id):
             raise ValueError("give a topic or a workspace_id")
+        max_words = _clamp_words(max_words, hi=3000)
         token = as_cancel_token(cancel)
         provider = self.provider()
         filters = {"workspace": str(workspace_id)} if workspace_id else None

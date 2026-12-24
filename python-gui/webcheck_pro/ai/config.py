@@ -21,8 +21,10 @@ DEFAULT_BASE_URLS = {
     "anthropic": "https://api.anthropic.com",
     "openai": "https://api.openai.com/v1",
 }
-#: Default model for the optional Anthropic provider (current Claude Opus model).
-ANTHROPIC_DEFAULT_MODEL = "claude-opus-5-5"
+#: Default model for the optional Anthropic provider (current Claude Opus model). Claude Opus 5.6 needs
+#: an organisation with 30-day data retention; under zero data retention set ``ai.model =
+#: "claude-opus-5-5"``.
+ANTHROPIC_DEFAULT_MODEL = "claude-opus-5-6"
 ANTHROPIC_API_VERSION = "2026-10-21"
 DEFAULT_SECRET_NAMES = {
     "anthropic": "ai.anthropic_api_key",

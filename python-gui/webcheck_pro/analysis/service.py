@@ -9,6 +9,7 @@ import datetime as _dt
 import hashlib
 import json
 import logging
+import re
 import threading
 import time
 from collections import defaultdict
@@ -31,7 +32,8 @@ from .query import (ParsedQuery, Proximity, QueryError, SortKey, conjunctive_tex
                     parse, parse_sort, to_platform_ast, validate, walk)
 from .records import (DECISIVE_IDENTIFIERS, IDENTIFIER_FIELDS, NAME_FIELDS, NON_CONFLICT_FIELDS, WEBSITE_FIELDS,
                       FieldValue, Record, RecordProvider, field_severity, host_of, normalize_value, to_jsonable)
-from .resolution import REVIEW_THRESHOLD, ERRecord, find_candidates, normalize_postcode, score_pair
+from .resolution import (REVIEW_THRESHOLD, ERRecord, find_candidates, guard_transitive_links, normalize_postcode,
+                         score_pair)
 from .scoring import (AGREEMENT_HALF_LIFE_DAYS, DEFAULT_GRADES, Assertion, admiralty_base,
                       combine_record_confidence, effective_reliability, recency_weight, value_confidence)
 from .text import fold, metaphone, normalize_org_name, normalize_text, soundex, spelling_variants, tokens
@@ -973,7 +975,8 @@ class AnalysisService:
             recs = s.execute(select(AnalysisRecord).where(AnalysisRecord.record_type == entity_type)).scalars().all()
             ers = [ERRecord(r.id, r.source, (r.payload or {}).get("name") or r.title,
                             {k: v for k, v in (r.identifiers or {}).items()}, r.country, r.postcode, r.domain,
-                            normalize_text(_addr_text(r.payload)), r.city, r.personal_data, r.cluster_id)
+                            normalize_text(_addr_text(r.payload)), r.city, r.personal_data, r.cluster_id,
+                            _jurisdiction(r.payload))
                    for r in recs]
             decided = {(a, b): st for a, b, st in s.execute(select(AnalysisCandidate.record_a_id,
                                                                      AnalysisCandidate.record_b_id,
@@ -982,6 +985,7 @@ class AnalysisService:
         progress(0.1, f"blocking {len(ers)} records")
         pairs = find_candidates(ers, review_threshold=review_threshold,
                                 progress=lambda f: progress(0.1 + 0.6 * f, "scoring pairs"))
+        blocked = guard_transitive_links(pairs, ers)
         progress(0.7, f"{len(pairs)} candidate pairs")
         queued = updated = linked = 0
         auto_links: list[tuple[int, int, int]] = []
@@ -1021,7 +1025,7 @@ class AnalysisService:
                 progress(0.7 + 0.3 * i / max(1, len(auto_links)), "linking identifier matches")
         progress(1.0, "done")
         return {"records": len(ers), "excluded_personal": excluded, "pairs": len(pairs), "queued": queued,
-                "updated": updated, "auto_linked": linked}
+                "updated": updated, "auto_linked": linked, "auto_link_blocked": len(blocked)}
 
     def list_candidates(self, status: str | None = "pending", entity_type: str | None = None, *,
                         limit: int = 50, offset: int = 0, min_score: float | None = None) -> list[dict[str, Any]]:
@@ -1602,6 +1606,17 @@ def _vocab_tokens(text_: str) -> list[str]:
         if f != raw:
             out.append(raw)
     return out
+
+
+def _jurisdiction(payload: Mapping[str, Any] | None) -> str:
+    """Registry jurisdiction code of a record (OpenCorporates style ``gb`` / ``us_de``), lower case."""
+    for k in ("jurisdiction_code", "jurisdiction", "registered_jurisdiction", "registry_jurisdiction"):
+        v = (payload or {}).get(k)
+        if isinstance(v, list):
+            v = v[0] if v else ""
+        if isinstance(v, str) and v.strip():
+            return re.sub(r"[^a-z0-9_]+", "_", v.strip().lower())[:40]
+    return ""
 
 
 def _addr_text(payload: Mapping[str, Any] | None) -> str:
