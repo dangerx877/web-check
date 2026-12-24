@@ -197,14 +197,15 @@ def test_parse_x509_self_signed(tmp_path):
     json.dumps(info)
     sev = {(t[1], t[0].split(":")[0]) for t in ssl_certificate.assess_cert(info, "self-signed")}
     assert (Severity.HIGH, "TLS certificate not trusted") in sev
-    assert any(s == Severity.MEDIUM and "expires" in t for s, t in sev)
+    assert not any("expires" in t for s, t in sev)   # 11-day lifetime, 10 days left: a fresh short-lived cert
 
 
 def test_assess_weak_cert(tmp_path):
     der, _, _ = _make_cert(tmp_path, days=20)
     info = _util.parse_x509(der)
     # modern OpenSSL refuses to create SHA-1/1024-bit certs: simulate a weak CA-issued cert
-    info.update(self_signed=False, key_size=1024, signature_hash="sha1")
+    info.update(self_signed=False, key_size=1024, signature_hash="sha1",
+                not_before=(dt.datetime.now(UTC) - dt.timedelta(days=345)).isoformat())   # 1-year lifetime
     titles = {t[0]: t[1] for t in ssl_certificate.assess_cert(info, None)}
     assert titles["Weak RSA key"] == Severity.MEDIUM
     assert titles["Weak certificate signature algorithm"] == Severity.MEDIUM
