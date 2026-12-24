@@ -40,9 +40,18 @@ _TOKEN_RE = re.compile(r"\d+|[a-zA-Z]+")
 
 def _generic_tokens(v: str) -> list[tuple[int, Any]]:
     out: list[tuple[int, Any]] = []
-    for t in _TOKEN_RE.findall(v[:MAX_VERSION_LEN].lower()):
+    s = v[:MAX_VERSION_LEN].lower()
+    if len(s) > 1 and s[0] == "v" and s[1].isdigit():      # "v1.2.3" == "1.2.3"
+        s = s[1:]
+    for m in _TOKEN_RE.finditer(s):
+        t = m.group()
         if t.isdigit():
             out.append((2, int(t)))
+        elif (len(t) == 1 and m.start() > 0 and s[m.start() - 1].isdigit()
+              and (m.end() == len(s) or not s[m.end()].isdigit())):
+            # a single letter glued to a number and not followed by one is a letter *release* suffix,
+            # as in OpenSSL 1.1.1k, NTP 4.2.8 or Alpine 1.2.3a: 1.1.1 < 1.1.1a < 1.1.1b < 1.1.2
+            out.append((1, t))
         elif t in _PRE_WORDS:
             out.append((0, _PRE_WORDS[t]))
         elif t in _POST_WORDS:
@@ -181,7 +190,16 @@ def _mvn_string_key(s: str) -> str:
     return f"{len(_MVN_QUALIFIERS)}-{s}"
 
 
+def _mvn_item(tok: str, digit: bool, followed_by_digit: bool = False) -> Any:
+    if digit:
+        return int(tok)
+    if followed_by_digit and len(tok) == 1:
+        tok = {"a": "alpha", "b": "beta", "m": "milestone"}.get(tok, tok)
+    return _MVN_ALIASES.get(tok, tok)
+
+
 def _mvn_parse(v: str) -> _MList:
+    """Port of ``ComparableVersion.parseVersion`` (Apache Maven 3.9.x, Apache-2.0)."""
     v = v[:MAX_VERSION_LEN].lower()
     root = _MList()
     lst = root
@@ -189,47 +207,39 @@ def _mvn_parse(v: str) -> _MList:
     is_digit = False
     start = 0
 
-    def item(tok: str, digit: bool, followed_by_digit: bool = False) -> Any:
-        if digit:
-            return int(tok)
-        if followed_by_digit and len(tok) == 1:
-            tok = {"a": "alpha", "b": "beta", "m": "milestone"}.get(tok, tok)
-        return tok
+    def push() -> None:
+        nonlocal lst
+        sub = _MList()
+        lst.append(sub)
+        lst = sub
+        stack.append(sub)
 
-    i = 0
-    while i < len(v):
-        c = v[i]
+    for i, c in enumerate(v):
         if c == ".":
-            lst.append(0 if i == start else item(v[start:i], is_digit))
+            lst.append(0 if i == start else _mvn_item(v[start:i], is_digit))
             start = i + 1
         elif c == "-":
-            lst.append(0 if i == start else item(v[start:i], is_digit))
+            lst.append(0 if i == start else _mvn_item(v[start:i], is_digit))
             start = i + 1
-            sub = _MList()
-            lst.append(sub)
-            lst = sub
-            stack.append(sub)
-        elif c.isdigit():
+            push()
+        elif "0" <= c <= "9":
             if not is_digit and i > start:
-                lst.append(item(v[start:i], False, True))
+                if lst:
+                    push()
+                lst.append(_mvn_item(v[start:i], False, True))
                 start = i
-                sub = _MList()
-                lst.append(sub)
-                lst = sub
-                stack.append(sub)
+                push()
             is_digit = True
         else:
             if is_digit and i > start:
-                lst.append(item(v[start:i], True))
+                lst.append(_mvn_item(v[start:i], True))
                 start = i
-                sub = _MList()
-                lst.append(sub)
-                lst = sub
-                stack.append(sub)
+                push()
             is_digit = False
-        i += 1
     if len(v) > start:
-        lst.append(item(v[start:], is_digit))
+        if not is_digit and lst:      # 1.0.0.X1 < 1.0.0-X2: treat .X as -X for a string qualifier X
+            push()
+        lst.append(_mvn_item(v[start:], is_digit))
     for l_ in reversed(stack):
         _mvn_normalize(l_)
     return root
@@ -273,9 +283,11 @@ def _mvn_cmp(a: Any, b: Any) -> int:
         return -1   # string < list
     # list
     if b is None:
-        if not a:
-            return 0
-        return _mvn_cmp(a[0], None)
+        for x in a:
+            c = _mvn_cmp(x, None)
+            if c:
+                return c
+        return 0
     if isinstance(b, int):
         return -1
     if isinstance(b, str):
@@ -435,10 +447,94 @@ def compare_rubygems(a: str, b: str) -> int:
     return 0
 
 
+# ==================================================================== Alpine ===
+# Alpine / apk version format ``digit{.digit}...{letter}{_suffix{#}}...{~hash}{-r#}`` (also used by Wolfi,
+# Chainguard and other apk based distributions). Token order and suffix ranks follow the documented apk
+# semantics: alpha < beta < pre < rc < (no suffix) < cvs < svn < git < hg < p; a digit with a leading zero is
+# compared as a string; when one version runs out of tokens the longer one is newer, unless its next token is
+# a pre-release suffix. Independent implementation (behaviour checked against apk-tools' unit test data).
+_APK_SUFFIX = {"alpha": 0, "beta": 1, "pre": 2, "rc": 3, "cvs": 5, "svn": 6, "git": 7, "hg": 8, "p": 9}
+_APK_NONE = 4
+(_T_INIT, _T_DIGIT, _T_LETTER, _T_SUFFIX, _T_SUFNO, _T_HASH, _T_REV, _T_END, _T_BAD) = range(9)
+_APK_DIGITS = re.compile(r"[0-9]+")
+
+
+def _apk_tokens(v: str) -> list[tuple[int, Any, str]]:
+    v = v[:MAX_VERSION_LEN]
+    out: list[tuple[int, Any, str]] = []
+    m = _APK_DIGITS.match(v)
+    if not m:
+        return [(_T_BAD, 0, v)]
+    out.append((_T_INIT, int(m[0]), m[0]))
+    i, last = m.end(), _T_INIT
+    while True:
+        if i >= len(v):
+            out.append((_T_END, 0, ""))
+            return out
+        c = v[i]
+        tok: tuple[int, Any, str] | None = None
+        if "a" <= c <= "z" and last <= _T_DIGIT:
+            tok, i = (_T_LETTER, ord(c), c), i + 1
+        elif (c == "." and last <= _T_DIGIT) or ("0" <= c <= "9" and last in (_T_INIT, _T_DIGIT, _T_SUFFIX)):
+            j = i + 1 if c == "." else i
+            d = _APK_DIGITS.match(v, j)
+            if d:
+                typ = _T_SUFNO if last == _T_SUFFIX else _T_DIGIT
+                tok, i = (typ, int(d[0]), d[0]), d.end()
+        elif c == "_" and last <= _T_SUFNO:
+            j = i + 1
+            while j < len(v) and "a" <= v[j] <= "z":
+                j += 1
+            name = v[i + 1:j]
+            if name in _APK_SUFFIX:
+                tok, i = (_T_SUFFIX, _APK_SUFFIX[name], name), j
+        elif c == "~" and last < _T_HASH:
+            j = i + 1
+            while j < len(v) and v[j] in "0123456789abcdefABCDEF":
+                j += 1
+            if j > i + 1:
+                tok, i = (_T_HASH, 0, v[i + 1:j]), j
+        elif c == "-" and last < _T_REV and v.startswith("-r", i):
+            d = _APK_DIGITS.match(v, i + 2)
+            if d:
+                tok, i = (_T_REV, int(d[0]), d[0]), d.end()
+        if tok is None:
+            out.append((_T_BAD, 0, v[i:]))
+            return out
+        out.append(tok)
+        last = tok[0]
+
+
+def compare_alpine(a: str, b: str) -> int:
+    ta, tb = _apk_tokens(a), _apk_tokens(b)
+    n = min(len(ta), len(tb))
+    k = 0
+    while k < n and ta[k][0] == tb[k][0] and ta[k][0] < _T_END:
+        x, y = ta[k], tb[k]
+        if x[0] == _T_DIGIT and (x[2].startswith("0") or y[2].startswith("0")):
+            c = _cmp(x[2], y[2])
+        elif x[0] == _T_HASH:
+            c = _cmp(x[2], y[2])
+        else:
+            c = _cmp(x[1], y[1])
+        if c:
+            return c
+        k += 1
+    x = ta[k] if k < len(ta) else (_T_END, 0, "")
+    y = tb[k] if k < len(tb) else (_T_END, 0, "")
+    if x[0] == y[0]:
+        return 0
+    if x[0] == _T_SUFFIX and x[1] < _APK_NONE:
+        return -1
+    if y[0] == _T_SUFFIX and y[1] < _APK_NONE:
+        return 1
+    return -1 if x[0] > y[0] else 1
+
+
 # ==================================================================== lookup ===
 COMPARATORS: dict[str, Callable[[str, str], int]] = {
     "semver": compare_semver, "pep440": compare_pep440, "maven": compare_maven, "debian": compare_debian,
-    "rpm": compare_rpm, "rubygems": compare_rubygems, "generic": compare_generic,
+    "rpm": compare_rpm, "rubygems": compare_rubygems, "alpine": compare_alpine, "generic": compare_generic,
 }
 
 _ECOSYSTEM_SCHEMES = {
@@ -446,7 +542,8 @@ _ECOSYSTEM_SCHEMES = {
     "rubygems": "rubygems", "nuget": "semver", "packagist": "generic", "hex": "semver", "pub": "semver",
     "swifturl": "semver", "debian": "debian", "ubuntu": "debian", "red hat": "rpm", "almalinux": "rpm",
     "rocky linux": "rpm", "suse": "rpm", "opensuse": "rpm", "mageia": "rpm", "openeuler": "rpm",
-    "azure linux": "rpm", "alpine": "generic", "wolfi": "generic", "chainguard": "generic",
+    "azure linux": "rpm", "photon os": "rpm", "alpine": "alpine", "wolfi": "alpine", "chainguard": "alpine",
+    "alpaquita": "alpine", "bellsoft hardened containers": "alpine", "minimos": "alpine",
     "github actions": "semver", "cran": "generic", "hackage": "generic", "bitnami": "semver",
 }
 
@@ -519,7 +616,64 @@ def osv_affected(version: str, affected: dict[str, Any], ecosystem: str | None =
                 return True, f"{version} within {typ} range {describe_events(evs)}"
         except (VersionError, ValueError, TypeError):
             continue
+    # enumerated versions spelled differently (PyPI "1.0" vs "1.0.0", Go "v1.2.3" vs "1.2.3")
+    if versions and len(versions) <= 5000:
+        for listed in versions:
+            try:
+                if compare(version, str(listed), scheme) == 0:
+                    return True, f"version {version} listed as affected ({listed})"
+            except (VersionError, ValueError, TypeError):
+                continue
     return False, ""
+
+
+def distro_release(distro: str) -> str:
+    """Release from a purl ``distro`` qualifier: ``debian-12.4`` -> ``12``, ``ubuntu-22.04`` -> ``22.04``,
+    ``alpine-3.18.4`` -> ``3.18``, ``bookworm`` -> ``12``. '' when unknown."""
+    d = (distro or "").strip().lower()[:64]
+    if not d:
+        return ""
+    if d in _DEBIAN_CODENAMES:
+        return _DEBIAN_CODENAMES[d]
+    if d in _UBUNTU_CODENAMES:
+        return _UBUNTU_CODENAMES[d]
+    m = re.match(r"^([a-z]+)[-:]?v?(\d+(?:\.\d+)*)", d)
+    if not m:
+        return ""
+    name, num = m[1], m[2].split(".")
+    if name == "debian":
+        return num[0]
+    if name == "ubuntu":
+        return ".".join(num[:2])
+    if name in ("alpine", "rhel", "redhat", "centos", "almalinux", "rocky"):
+        return ".".join(num[:2]) if name == "alpine" else num[0]
+    return ""
+
+
+_DEBIAN_CODENAMES = {"buster": "10", "bullseye": "11", "bookworm": "12", "trixie": "13", "forky": "14",
+                     "stretch": "9", "jessie": "8"}
+_UBUNTU_CODENAMES = {"bionic": "18.04", "focal": "20.04", "jammy": "22.04", "noble": "24.04", "xenial": "16.04",
+                     "oracular": "24.10", "plucky": "25.04", "questing": "25.10"}
+
+
+def release_matches(release: str, ecosystem: str) -> bool:
+    """Does an OSV distribution ecosystem (``Debian:12``, ``Ubuntu:22.04:LTS``, ``Ubuntu:Pro:18.04:LTS``,
+    ``Alpine:v3.18``) apply to the component's release? True when either side has no release information."""
+    if not release or ":" not in (ecosystem or ""):
+        return True
+    base, _, rest = ecosystem.partition(":")
+    b = base.strip().lower()
+    if b not in ("debian", "ubuntu", "alpine"):
+        return True
+    parts = [x.strip().lower().lstrip("v") for x in rest.split(":")]
+    nums = [x for x in parts if re.fullmatch(r"\d+(?:\.\d+)*", x)]
+    if not nums:
+        return True
+    if b == "debian":
+        return nums[0].split(".")[0] == release
+    if b == "alpine":
+        return ".".join(nums[0].split(".")[:2]) == release
+    return nums[0] == release
 
 
 def describe_events(events: Iterable[dict[str, str]]) -> str:

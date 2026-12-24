@@ -44,7 +44,7 @@ def test_cvss_v2_and_v4():
     assert C.parse_v2("AV:N/AC:M/Au:N/C:C/I:C/A:C").base_score == 9.3     # CVE-2021-44228 v2
     assert C.parse_v2("(AV:N/AC:L/Au:N/C:P/I:P/A:P)").base_score == 7.5
     r = C.parse_v4("CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N", 9.3)
-    assert r.base_score == 9.3 and r.base_severity == "critical" and not r.computed
+    assert r.base_score == 9.3 and r.base_severity == "critical" and r.computed   # v4.0 now scored
     with pytest.raises(C.CvssError):
         C.parse_v4("CVSS:4.0/AV:N/AC:L")
     with pytest.raises(C.CvssError):
@@ -187,8 +187,8 @@ def test_cpe_criteria(crit, target, ver, ok):
      "pkg:golang/google.golang.org/genproto#googleapis/api/annotations", "Go", "google.golang.org/genproto"),
     ("pkg:deb/debian/curl@7.50.3-1?distro=jessie&arch=i386", "pkg:deb/debian/curl@7.50.3-1?arch=i386&distro=jessie",
      "Debian", "curl"),
-    ("pkg:docker/customer/dockerimage@sha256%3A244fd47e07d10?repository_url=gcr.io",
-     "pkg:docker/customer/dockerimage@sha256%3A244fd47e07d10?repository_url=gcr.io", None, "customer/dockerimage"),
+    ("pkg:docker/customer/dockerimage@sha256%3A244fd47e07d10?repository_url=gcr.io",   # purl-spec canonical form keeps ":" unencoded
+     "pkg:docker/customer/dockerimage@sha256:244fd47e07d10?repository_url=gcr.io", None, "customer/dockerimage"),
     ("pkg:GITHUB/Package-url/purl-spec@244fd47e07d1004f0aed9c", "pkg:github/package-url/purl-spec@244fd47e07d1004f0aed9c",
      "GitHub Actions", "package-url/purl-spec"),
     ("pkg:nuget/EnterpriseLibrary.Common@6.0.1304", "pkg:nuget/EnterpriseLibrary.Common@6.0.1304", "NuGet",

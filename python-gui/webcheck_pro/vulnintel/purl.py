@@ -46,6 +46,8 @@ class PackageURL:
         object.__setattr__(self, "type", t)
         object.__setattr__(self, "namespace", ns or None)
         object.__setattr__(self, "name", name)
+        if t == "huggingface" and self.version:
+            object.__setattr__(self, "version", self.version.lower())
         object.__setattr__(self, "qualifiers", {k.lower(): v for k, v in sorted(self.qualifiers.items()) if v})
         if self.subpath is not None:
             segs = [s for s in self.subpath.strip("/").split("/") if s not in ("", ".", "..")]
@@ -87,7 +89,9 @@ class PackageURL:
         version = None
         if "@" in remainder:
             head, _, ver = remainder.rpartition("@")
-            if head and "/" not in ver:
+            if "/" not in ver:
+                if not head.strip("/"):
+                    raise PurlError(f"purl name is required: {s!r}")
                 remainder, version = head, urllib.parse.unquote(ver) or None
         segs = [p for p in remainder.strip("/").split("/") if p]
         if not segs:
@@ -103,9 +107,9 @@ class PackageURL:
             out += "/".join(_quote(p) for p in self.namespace.split("/")) + "/"
         out += _quote(self.name)
         if self.version:
-            out += "@" + _quote(self.version)
+            out += "@" + _quote(self.version, safe=":")
         if self.qualifiers:
-            out += "?" + "&".join(f"{k}={_quote(v, safe='/')}" for k, v in sorted(self.qualifiers.items()))
+            out += "?" + "&".join(f"{k}={_quote(v, safe='/:')}" for k, v in sorted(self.qualifiers.items()))
         if self.subpath:
             out += "#" + "/".join(_quote(p) for p in self.subpath.split("/"))
         return out
