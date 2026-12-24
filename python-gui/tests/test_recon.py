@@ -128,11 +128,9 @@ def test_page_summary_and_contacts():
     assert s["links"]["internal"] == 2 and s["links"]["external"] == 2
     assert s["forms"][0]["insecure_action"] and s["forms"][0]["has_password"]
     assert s["comments_count"] == 1
-    phones = page_content.extract_phones("Call +44 20 7946 0958 or (555) 123-4567. Version 1.2.3.4 on 2024-01-15, "
-                                         "id 123456789012345678", ["tel:+1-202-555-0143"])
-    assert "+1-202-555-0143" in phones and "+44 20 7946 0958" in phones and "(555) 123-4567" in phones
-    assert not any("2024" in p or "1.2.3" in p for p in phones)
-    assert page_content.extract_emails("logo@2x.png me@site.org", []) == ["me@site.org"]
+    # people-data policy: phones only from tel: links / org JSON-LD, e-mails only role mailboxes
+    assert page_content.extract_phones(["tel:+1-202-555-0143", "/x"]) == ["+1-202-555-0143"]
+    assert page_content.extract_emails("logo@2x.png info@site.org jane.doe@site.org", []) == ["info@site.org"]
 
 
 # --------------------------------------------------------------------- crawl files --
