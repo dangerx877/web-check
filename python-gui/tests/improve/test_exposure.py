@@ -296,7 +296,7 @@ def _methods_route(put_status):
     return route
 
 
-def test_trace_only_with_authorised_active_scan(server):
+def test_trace_and_put_only_with_authorised_active_scan(server):
     srv, url = server(_methods_route(412))
     r = scan(url, ["http_methods"], profile="standard", authorized=False)["http_methods"]
     assert r.error is None and r.data["active_checks"] is False
@@ -308,17 +308,32 @@ def test_trace_only_with_authorised_active_scan(server):
     assert {m for m, _p, _h in srv.log} <= {"OPTIONS"}
 
 
-def test_no_state_changing_method_is_ever_sent(server):
-    srv, url = server(_methods_route(201))
+def test_put_probe_is_guarded_and_classified(server):
+    srv, url = server(_methods_route(412))
     r = scan(url, ["http_methods"])["http_methods"]
     t = {f.title: f.severity for f in r.findings}
+    assert t["HTTP PUT handled for anonymous clients"] == Severity.MEDIUM
     assert t["HTTP TRACE method enabled"] == Severity.LOW
-    assert t["Potentially dangerous HTTP methods advertised"] == Severity.LOW
-    assert {m for m, _p, _h in srv.log} <= {"OPTIONS", "TRACE"}
-    assert not hasattr(http_methods, "classify_put")
+    assert "Potentially dangerous HTTP methods advertised" not in t   # superseded by the confirmed result
+    put = [hd for m, _p, hd in srv.log if m == "PUT"]
+    assert len(put) == 1 and put[0]["If-Match"].startswith('"wcp-nonexistent-')
+    assert put[0].get("Content-Length") == "0"
+
+
+def test_put_classification():
+    c = http_methods.classify_put
+    assert (c(201), c(204), c(412), c(401), c(405), c(501), c(None), c(500)) == \
+        ("written", "written", "accepted", "auth", "rejected", "rejected", "unknown", "unknown")
     assert http_methods.trace_echoes(200, "TRACE / HTTP/1.1\r\nx-wcp-trace: wcp-1\r\n", "wcp-1")
     assert not http_methods.trace_echoes(200, "<p>wcp-1</p>", "wcp-1")
     assert not http_methods.trace_echoes(405, "X-WCP-Trace: wcp-1", "wcp-1")
+
+
+def test_put_written_is_high(server):
+    _srv, url = server(_methods_route(201))
+    r = scan(url, ["http_methods"])["http_methods"]
+    assert any(f.title == "HTTP PUT accepted without authentication" and f.severity == Severity.HIGH
+               for f in r.findings)
 
 
 # ============================================================================== open_redirect --
