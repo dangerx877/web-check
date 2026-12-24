@@ -103,7 +103,7 @@ def test_vuln_js_libraries(vuln_report):
     assert has(r, "jQuery 1.8.3", Severity.MEDIUM)
     assert has(r, "AngularJS 1.5.8", Severity.HIGH)
     jq = next(f for f in r.findings if "jQuery 1.8.3" in f.title)
-    for cve in ("CVE-2012-6708", "CVE-2015-9251", "CVE-2020-11022", "CVE-2019-11358"):
+    for cve in ("CVE-2012-6708", "CVE-2015-9251", "CVE-2020-11023", "CVE-2019-11358"):  # retire.js ranges
         assert cve in jq.description
 
 
@@ -395,7 +395,7 @@ def test_js_library_detection_and_assessment():
     assert "CVE-2019-8331" not in assess("bootstrap", "3.4.1")["cves"]
     assert assess("bootstrap", "5.3.0")["severity"] is None
     assert "CVE-2022-31129" in assess("moment", "2.29.3")["cves"]
-    assert assess("moment", "2.29.4")["severity"] is None
+    assert assess("moment", "2.31.0")["severity"] is None  # 2.29.4 < 2.31.0 has CVE-2026-17495 (retire.js)
     assert assess("vue", "2.7.16")["eol"] and assess("vue", "3.4.0")["severity"] is None
 
 
