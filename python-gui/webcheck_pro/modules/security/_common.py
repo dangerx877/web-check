@@ -131,15 +131,21 @@ def parse_html(html: str) -> Page:
 
 # --------------------------------------------------------------------------- URL helpers --
 def origin_of(url: str) -> str:
-    p = urllib.parse.urlsplit(url)
-    scheme = (p.scheme or "").lower()
-    host = (p.hostname or "").lower()
-    port = p.port or (443 if scheme == "https" else 80 if scheme == "http" else None)
+    """'scheme://host:port' of a URL; '' when the URL is malformed (bad port, broken IPv6 literal),
+    which hostile pages can easily produce."""
+    try:
+        p = urllib.parse.urlsplit(url or "")
+        scheme = (p.scheme or "").lower()
+        host = (p.hostname or "").lower().rstrip(".")
+        port = p.port or (443 if scheme == "https" else 80 if scheme == "http" else None)
+    except ValueError:
+        return ""
     return f"{scheme}://{host}:{port}"
 
 
 def same_origin(a: str, b: str) -> bool:
-    return origin_of(a) == origin_of(b)
+    oa = origin_of(a)
+    return bool(oa) and oa == origin_of(b)
 
 
 def resolve(base: str, ref: str) -> str:
