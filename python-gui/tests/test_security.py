@@ -244,9 +244,9 @@ def test_tls_config_against_local_tls_server(tls_url):
     p = r.data["protocols"]
     assert p["TLSv1.2"]["supported"] is True and p["TLSv1.3"]["supported"] is True
     assert p["TLSv1.0"]["supported"] in (False, None) and p["TLSv1.1"]["supported"] in (False, None)
-    assert p["SSLv3"]["supported"] is None          # not testable with modern OpenSSL
+    assert p["SSLv3"]["supported"] is False         # probed with a raw ClientHello, independent of local OpenSSL
     assert r.data["forward_secrecy"]["forward_secrecy"] is True
-    assert has(r, "certificate verification failed", Severity.HIGH)   # self-signed
+    assert r.data["certificate_verified"] is False   # self-signed; the finding itself belongs to ssl_certificate
     assert not has(r, "Deprecated TLS")
     assert not has(r, "Weak cipher")
 
