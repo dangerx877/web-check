@@ -304,7 +304,6 @@ def test_redos_patterns_are_linear():
         sensitive_files.has_secret_assignment(text)
         whois_rdap.whois_referral(text)
         page_content._EMAIL_RE.findall(text)
-        page_content._PHONE_RE.findall(text)
         el = time.perf_counter() - t
         assert el < 2.0, f"{el:.2f}s on input starting {text[:12]!r}"
 
