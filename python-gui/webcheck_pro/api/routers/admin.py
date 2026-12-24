@@ -469,7 +469,7 @@ def export_report_ep(body: S.ReportExportIn, request: Request, info: AuthInfo = 
 
 
 @exports.get("/jobs/{job_id}", response_class=Response, summary="Export a finished job's result as a report")
-def export_job(job_id: int, request: Request, format: str = Query("pdf", pattern="^(pdf|xlsx|csv|json|html|md)$"),
+def export_job(job_id: int, request: Request, format: str = Query("pdf", pattern="^(pdf|xlsx|csv|json|html|md|sarif|stix|vex|defectdojo)$"),
                kind: str | None = Query(None, max_length=40),
                info: AuthInfo = Depends(require("data:read", "data:export"))) -> Response:
     from webcheck_pro.exports import export_report

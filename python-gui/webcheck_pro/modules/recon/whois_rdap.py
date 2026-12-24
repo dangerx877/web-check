@@ -493,7 +493,7 @@ class WhoisRdap(BaseModule):
             return parse_rdap(data)
         if t.is_private or "." not in t.host:
             raise Skip("local hostname has no public registration data")
-        apex = t.apex
+        apex = t.icann_apex      # registries know ICANN domains: alice.github.io -> github.io
         self.boot: dict = {}
         rdap_error = None
         try:

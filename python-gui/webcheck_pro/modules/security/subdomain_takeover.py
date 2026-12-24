@@ -158,9 +158,10 @@ def http_matches(fp: dict[str, Any], http: dict[str, Any] | str | None) -> str |
 
 
 def registrable_domain(name: str) -> str:
-    """Best-effort registrable domain of a host name (same heuristic as Target.apex)."""
+    """Domain registered at a registry (ICANN section of the Public Suffix List): foo.herokuapp.com ->
+    herokuapp.com, so an unregistered-domain check never fires on a provider's sub-name."""
     try:
-        return Target.parse("http://" + name.strip(".")).apex
+        return Target.parse("http://" + name.strip(".")).icann_apex
     except Exception:  # noqa: BLE001 - odd names from DNS
         return name
 

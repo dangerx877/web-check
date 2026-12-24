@@ -439,7 +439,7 @@ class TableExportIn(RequestModel):
 
 
 class ReportExportIn(RequestModel):
-    format: Literal["csv", "json", "xlsx", "pdf", "html", "md"] = "pdf"
+    format: Literal["csv", "json", "xlsx", "pdf", "html", "md", "sarif", "stix", "vex", "defectdojo"] = "pdf"
     kind: str | None = Field(None, max_length=40)
     title: str | None = Field(None, max_length=200)
     report: dict[str, Any]

@@ -45,7 +45,7 @@ VERIFIED_FLOOR = 0.95
 DEFAULT_GRADES: dict[str, tuple[str, int]] = {
     "gleif": ("A", 2), "sec_edgar": ("A", 2), "companies_house": ("A", 2), "nppes": ("A", 2),
     "nvd": ("A", 2), "cisa_kev": ("A", 1), "cve": ("A", 2), "epss": ("B", 2), "osv": ("B", 2),
-    "ghsa": ("B", 2), "opencorporates": ("B", 2), "ror": ("B", 2), "crossref": ("B", 3), "openalex": ("B", 3),
+    "ghsa": ("B", 2), "opencorporates": ("B", 2), "opensanctions": ("B", 2), "ror": ("B", 2), "crossref": ("B", 3), "openalex": ("B", 3),
     "orcid": ("B", 3), "wikidata": ("C", 3), "github": ("C", 3), "company_website": ("B", 3),
     "crawler": ("C", 3), "crawl": ("C", 3), "manual": ("C", 3), "import": ("D", 3), "ai": ("E", 4),
 }
