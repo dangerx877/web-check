@@ -33,7 +33,7 @@ from sqlalchemy.orm import Mapped, mapped_column
 
 from .config import SecuritySettings
 from .crypto import EncryptedText
-from .db import Base, BigIntPK, Database, JSONType, UTCDateTime, utcnow
+from .db import Base, BigIntPK, Database, JSONType, UTCDateTime, lock_key, utcnow
 
 log = logging.getLogger(__name__)
 
@@ -251,11 +251,31 @@ class SecurityService:
     def create_role(self, name: str, permissions: Iterable[str], description: str = "", *, actor: str = "system") -> None:
         if name in self.role_defaults:
             raise ValueError("cannot redefine a built-in role")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,63}", name or ""):
+            raise ValueError("role names: 1-64 chars of lowercase letters, digits, . _ - (starting alphanumeric)")
+        permissions = list(permissions)
+        unknown = [p for p in permissions if not self.is_known_permission(p)]
+        if unknown:   # a typo would otherwise silently grant nothing (or something unintended later)
+            raise ValueError(f"unknown permissions: {sorted(set(unknown))}")
         with self.db.session_scope() as s:
             role = s.get(Role, name) or Role(name=name, builtin=False)
             role.permissions, role.description = sorted(set(permissions)), description
             s.add(role)
         self._audit(actor, "role.save", "role", name, {"permissions": sorted(set(permissions))})
+
+    def is_known_permission(self, perm: str) -> bool:
+        """``*``, ``domain:*`` for a domain that has permissions, or a registered permission."""
+        if perm == "*" or perm in self.permissions:
+            return True
+        if perm.endswith(":*"):
+            return any(p.startswith(perm[:-1]) for p in self.permissions)
+        return False
+
+    def permission_matrix(self) -> dict[str, dict[str, bool]]:
+        """``{role: {permission: granted}}`` for every stored role and registered permission – for
+        reviews/exports of the RBAC configuration."""
+        perms = sorted(self.permissions)
+        return {r.name: {p: permission_matches(r.permissions or [], p) for p in perms} for r in self.list_roles()}
 
     def list_roles(self) -> list[Role]:
         with self.db.session_scope(readonly=True) as s:
@@ -349,6 +369,7 @@ class SecurityService:
     def set_roles(self, username: str, roles: Iterable[str], *, actor: str = "system") -> None:
         roles = list(dict.fromkeys(roles))
         with self.db.session_scope() as s:
+            self.db.advisory_lock(s, lock_key("wcp:admins"))
             u = self._user(s, username)
             self._check_roles(s, roles)
             if "admin" not in roles and self._is_last_admin(s, u.id):
@@ -359,12 +380,15 @@ class SecurityService:
         self._audit(actor, "user.roles", "user", username, {"roles": roles})
 
     def _is_last_admin(self, s: Any, user_id: int) -> bool:
+        # callers hold the "wcp:admins" advisory lock: on PostgreSQL (READ COMMITTED) two concurrent
+        # demotions could otherwise each see the other admin and leave none
         admins = s.execute(select(UserRole.user_id).join(User, User.id == UserRole.user_id).where(
             UserRole.role == "admin", User.is_active.is_(True))).scalars().all()
         return list(admins) == [user_id]
 
     def set_active(self, username: str, active: bool, *, actor: str = "system") -> None:
         with self.db.session_scope() as s:
+            self.db.advisory_lock(s, lock_key("wcp:admins"))
             u = self._user(s, username)
             if not active and self._is_last_admin(s, u.id):
                 raise ValueError("cannot disable the last active admin")
@@ -373,6 +397,7 @@ class SecurityService:
 
     def delete_user(self, username: str, *, actor: str = "system") -> None:
         with self.db.session_scope() as s:
+            self.db.advisory_lock(s, lock_key("wcp:admins"))
             u = self._user(s, username)
             if self._is_last_admin(s, u.id):
                 raise ValueError("cannot delete the last active admin")
@@ -432,11 +457,14 @@ class SecurityService:
             if u is None:
                 self.verify_password(self._dummy_hash, password)
                 reason = "invalid_credentials"
-            elif u.locked_until is not None and u.locked_until > now:
-                reason = "locked"
             elif not self.verify_password(u.password_hash, password):
+                # checked before the lock state: a wrong password on a locked account gets the same
+                # generic answer as on any other account (no account-existence oracle via "locked")
                 reason = "invalid_credentials"
-                self._register_failure(u, now)
+                if not (u.locked_until is not None and u.locked_until > now):
+                    self._register_failure(u, now)
+            elif u.locked_until is not None and u.locked_until > now:
+                reason = "locked"           # only revealed to someone who knows the password
             elif not u.is_active:
                 reason = "disabled"
             elif u.mfa_enabled and not totp and not recovery_code:
@@ -493,14 +521,24 @@ class SecurityService:
 
     def confirm_mfa(self, username: str, code: str, *, actor: str | None = None) -> list[str]:
         """Activate the pending TOTP secret if ``code`` is valid; returns fresh recovery codes."""
+        failed = False
         with self.db.session_scope() as s:
             u = self._user(s, username)
             if not u.mfa_pending_secret:
                 raise ValueError("no MFA enrolment in progress")
+            now = self._now()
+            if u.locked_until is not None and u.locked_until > now:
+                raise AuthenticationError("locked")
             if not self._verify_totp(u, code, u.mfa_pending_secret):
-                raise AuthenticationError("mfa_invalid")
-            u.mfa_secret, u.mfa_pending_secret, u.mfa_enabled = u.mfa_pending_secret, None, True
-            codes = self._new_recovery_codes(s, u)
+                self._register_failure(u, now)      # committed: enrolment codes cannot be brute-forced
+                failed = True
+            else:
+                u.mfa_secret, u.mfa_pending_secret, u.mfa_enabled = u.mfa_pending_secret, None, True
+                u.failed_logins = 0
+                codes = self._new_recovery_codes(s, u)
+        if failed:
+            self._audit(actor or username, "mfa.enrol_failure", "user", username, {})
+            raise AuthenticationError("mfa_invalid")
         self._audit(actor or username, "mfa.enabled", "user", username, {})
         return codes
 

@@ -7,6 +7,10 @@
       # purge_old_pages(platform, cutoff: datetime) -> int  (rows deleted)
 
 * **Consent** records (subject / source / purpose, granted & revoked timestamps, evidence).
+* The audit log is append-only and cannot be erased, so it never receives a data subject's identifier:
+  entries reference consent/request ids and a keyed pseudonym (:meth:`PrivacyService.subject_ref`,
+  HMAC-SHA256 under a key derived from the master key) that lets an auditor link entries about the same
+  subject without storing who it is.
 * **Data-subject requests** (erasure / correction / access) with a workflow table; domains register
   executors, e.g. ``register_erasure_handler("research_records", fn)`` where
   ``fn(session, request) -> int`` deletes everything matching ``request.subject`` /
@@ -19,8 +23,11 @@
 
 from __future__ import annotations
 
+import bisect
 import datetime as _dt
 import enum
+import hashlib
+import hmac
 import logging
 import re
 from dataclasses import asdict, dataclass, field
@@ -190,19 +197,29 @@ def detect_sensitive(text: str, kinds: Iterable[str] | None = None) -> list[Sens
     """Find sensitive values (earlier kinds in :data:`SENSITIVE_KINDS` win on overlap)."""
     text = text[:MAX_SCAN_CHARS]
     wanted = set(kinds) if kinds else set(SENSITIVE_KINDS)
-    taken: list[tuple[int, int]] = []
+    # accepted spans never overlap, so sorted starts/ends answer "overlaps anything?" in O(log n)
+    # (a linear scan per match made large inputs quadratic)
+    starts: list[int] = []
+    ends: list[int] = []
     out: list[SensitiveMatch] = []
     for kind, rx, check in _PATTERNS:
         if kind not in wanted:
             continue
+        new: list[tuple[int, int]] = []        # finditer matches never overlap each other
         for m in rx.finditer(text):
             v = m.group()
             if check and not check(v):
                 continue
-            if any(m.start() < e and s < m.end() for s, e in taken):
+            ms, me = m.start(), m.end()
+            i = bisect.bisect_left(starts, me)          # earlier kinds' spans starting before our end
+            if i and ends[i - 1] > ms:                  # the closest one still reaches into ours
                 continue
-            taken.append((m.start(), m.end()))
-            out.append(SensitiveMatch(kind, m.start(), m.end(), v))
+            new.append((ms, me))
+            out.append(SensitiveMatch(kind, ms, me, v))
+        if new:
+            merged = sorted(list(zip(starts, ends)) + new)
+            starts = [a for a, _ in merged]
+            ends = [b for _, b in merged]
     return sorted(out, key=lambda x: x.start)
 
 
@@ -230,10 +247,25 @@ RequestHandler = Callable[[Any, DataSubjectRequest], Any]
 class PrivacyService:
     def __init__(self, platform: "Platform"):
         self.platform = platform
+        self._ref_key: bytes | None = None
         self._retention: dict[str, tuple[RetentionHandler, str]] = {}
         self._erasure: dict[str, RequestHandler] = {}
         self._correction: dict[str, RequestHandler] = {}
         self._access: dict[str, RequestHandler] = {}
+
+    def subject_ref(self, subject: str) -> str:
+        """Stable keyed pseudonym of a data subject for the immutable audit log (no plain identifier,
+        not reversible by hashing guesses without the master key)."""
+        if self._ref_key is None:
+            from cryptography.hazmat.primitives import hashes
+            from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            ring = self.platform.keys.ring
+            first = next(iter(ring.keys), ring.active)     # key ring keeps insertion (= age) order
+            # derive from the oldest retained key so the pseudonym survives rotation (until it is retired)
+            self._ref_key = HKDF(algorithm=hashes.SHA256(), length=32, salt=None,
+                                 info=b"wcp-privacy-subject-ref").derive(ring.keys[first])
+        norm = " ".join(subject.split()).casefold()
+        return "subj:" + hmac.new(self._ref_key, norm.encode("utf-8"), hashlib.sha256).hexdigest()[:24]
 
     # ---------------------------------------------------------- retention --
     def register_retention_handler(self, data_type: str, fn: RetentionHandler, description: str = "") -> None:
@@ -274,8 +306,8 @@ class PrivacyService:
             s.add(c)
             s.flush()
             cid = c.id
-        self.platform.audit.record(actor, "consent.grant", "consent", str(cid), {"subject": subject, "purpose": purpose,
-                                                                              "source": source})
+        self.platform.audit.record(actor, "consent.grant", "consent", str(cid),
+                                   {"subject_ref": self.subject_ref(subject), "purpose": purpose, "source": source})
         return cid
 
     def revoke_consent(self, subject: str, purpose: str | None = None, *, source: str | None = None,
@@ -290,9 +322,11 @@ class PrivacyService:
             rows = list(s.execute(q).scalars())
             for c in rows:
                 c.revoked_at = now
+            ids = [c.id for c in rows]
         if rows:
-            self.platform.audit.record(actor, "consent.revoke", "consent_subject", subject,
-                                       {"purpose": purpose, "count": len(rows)})
+            self.platform.audit.record(actor, "consent.revoke", "consent", ",".join(map(str, ids[:50])),
+                                       {"subject_ref": self.subject_ref(subject), "purpose": purpose,
+                                        "count": len(rows)})
         return len(rows)
 
     def has_consent(self, subject: str, purpose: str, *, source: str | None = None,
@@ -340,7 +374,7 @@ class PrivacyService:
             s.flush()
             rid = r.id
         self.platform.audit.record(requested_by or "system", "privacy.request_submit", "privacy_request", str(rid),
-                                   {"kind": kind})
+                                   {"kind": kind, "subject_ref": self.subject_ref(subject)})
         return rid
 
     def get_request(self, request_id: int) -> DataSubjectRequest | None:
@@ -356,15 +390,20 @@ class PrivacyService:
 
     def execute_request(self, request_id: int, *, actor: str = "system") -> DataSubjectRequest:
         """Run every registered handler for the request's kind (each in its own transaction) and
-        record per-data-type results."""
+        record per-data-type results. A ``partial`` request (some handler failed) can be executed
+        again; erasure handlers must therefore be idempotent (deleting nothing the second time)."""
         req = self.get_request(request_id)
         if req is None:
             raise KeyError(request_id)
-        if req.status != RequestStatus.OPEN.value:
+        if req.status not in (RequestStatus.OPEN.value, RequestStatus.PARTIAL.value):
             raise ValueError(f"request {request_id} is already {req.status}")
         handlers = {"erasure": self._erasure, "correction": self._correction, "access": self._access}[req.kind]
         results: dict[str, Any] = {}
         ok = True
+        if req.kind != "access" and not handlers:
+            # nothing could act on the request: do not report an erasure/correction as completed
+            ok = False
+            results["_warning"] = {"error": f"no {req.kind} handlers are registered (plugins not loaded?)"}
         for dt_name, fn in sorted(handlers.items()):
             try:
                 with self.platform.db.session_scope() as s:
@@ -388,6 +427,8 @@ class PrivacyService:
             r.status, r.result, r.handled_by, r.completed_at = status, results, actor, utcnow()
         summary = {k: (v if req.kind != "access" else {"records": len(v) if isinstance(v, list) else 0})
                    for k, v in results.items()}
+        if req.status == RequestStatus.PARTIAL.value:
+            summary["_rerun"] = {"previous_status": req.status}
         self.platform.audit.record(actor, f"privacy.request_{req.kind}", "privacy_request", str(request_id),
                                    {"status": status, "results": summary})
         return self.get_request(request_id)  # type: ignore[return-value]

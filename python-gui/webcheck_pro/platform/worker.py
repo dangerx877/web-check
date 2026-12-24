@@ -44,11 +44,13 @@ class Worker:
         self.stale_after = stale_after or (wcfg.stale_after if wcfg else 120.0)
         self._kinds = list(kinds) if kinds is not None else None
         self.worker_id = worker_id or default_worker_id()
-        self._stop = threading.Event()
+        self._stop = threading.Event()            # stop claiming new jobs
+        self._hb_stop = threading.Event()         # stop heartbeating (only after running jobs drained)
         self._active: dict[int, threading.Event] = {}     # job id -> cancel flag
         self._futures: dict[int, Future] = {}
         self._lock = threading.Lock()
         self._pool: ThreadPoolExecutor | None = None
+        self._jobs: dict[int, Any] = {}               # job id -> claimed Job (for release on shutdown)
         self._threads: list[threading.Thread] = []
         self.processed = 0
 
@@ -84,6 +86,7 @@ class Worker:
             with self._lock:
                 self._active.pop(job.id, None)
                 self._futures.pop(job.id, None)
+                self._jobs.pop(job.id, None)
                 self.processed += 1
             self.queue.wakeup.set()
 
@@ -115,6 +118,7 @@ class Worker:
         if self._threads:
             return self
         self._stop.clear()
+        self._hb_stop.clear()
         self._pool = ThreadPoolExecutor(max_workers=self.concurrency, thread_name_prefix="wcp-job")
         for target, name in ((self._dispatch_loop, "wcp-dispatch"), (self._heartbeat_loop, "wcp-heartbeat")):
             t = threading.Thread(target=target, name=name, daemon=True)
@@ -124,18 +128,41 @@ class Worker:
         return self
 
     def stop(self, wait: bool = True, timeout: float | None = 30.0, cancel_running: bool = False) -> None:
+        """Graceful shutdown: stop claiming, let running jobs finish (or ask them to cancel with
+        ``cancel_running``) while **heartbeats continue**, so a long drain is not mistaken for a dead
+        worker and re-run elsewhere. Jobs claimed but not yet started are released to the queue."""
         self._stop.set()
         self.queue.wakeup.set()
         if cancel_running:
             with self._lock:
                 for flag in self._active.values():
                     flag.set()
-        for t in self._threads:
+        threads = list(self._threads)
+        for t in threads:
+            if t.name == "wcp-dispatch":
+                t.join(timeout)
+        pool, self._pool = self._pool, None
+        if pool:
+            with self._lock:
+                pending = {jid: f for jid, f in self._futures.items() if not f.running() and not f.done()}
+            pool.shutdown(wait=False, cancel_futures=True)
+            for jid, f in pending.items():
+                if f.cancelled():
+                    job = self._jobs.pop(jid, None)
+                    if job is not None:
+                        try:
+                            self.queue.release(job)
+                        except Exception:  # noqa: BLE001 - stale recovery will pick it up
+                            log.exception("worker %s: could not release job %s", self.worker_id, jid)
+                    with self._lock:
+                        self._active.pop(jid, None)
+                        self._futures.pop(jid, None)
+            if wait:
+                pool.shutdown(wait=True)
+        self._hb_stop.set()
+        for t in threads:
             t.join(timeout)
         self._threads.clear()
-        if self._pool:
-            self._pool.shutdown(wait=wait, cancel_futures=True)
-            self._pool = None
 
     def run_forever(self) -> None:
         """Blocking loop for the standalone worker process (Ctrl+C / SIGTERM to stop)."""
@@ -173,10 +200,14 @@ class Worker:
                 job = self.queue.claim(self.worker_id, self.kinds) if free > 0 else None
                 if job is not None:
                     flag = threading.Event()
+                    pool = self._pool
+                    if pool is None:                # stop() raced with this claim
+                        self.queue.release(job)
+                        break
                     with self._lock:
                         self._active[job.id] = flag
-                    assert self._pool is not None
-                    self._futures[job.id] = self._pool.submit(self._run, job, flag)
+                        self._jobs[job.id] = job
+                        self._futures[job.id] = pool.submit(self._run, job, flag)
                     continue
             except Exception:  # noqa: BLE001 - e.g. database temporarily unavailable
                 log.exception("worker %s: dispatch error", self.worker_id)
@@ -185,7 +216,7 @@ class Worker:
             self.queue.wakeup.clear()
 
     def _heartbeat_loop(self) -> None:
-        while not self._stop.wait(self.heartbeat_interval):
+        while not self._hb_stop.wait(self.heartbeat_interval):
             try:
                 ids = self.active_jobs()
                 for jid in self.queue.heartbeat(self.worker_id, ids):

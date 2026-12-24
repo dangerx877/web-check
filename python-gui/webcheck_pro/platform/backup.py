@@ -11,6 +11,11 @@ Optionally ``config.toml`` (never contains secrets) and – only for passphrase-
 master key file. Archives are encrypted (``backups.encrypt``) with the master key or a passphrase using
 chunked AES-256-GCM (``.wcpbak``); truncation and reordering are detected.
 
+Consistency: the logical export reads every table inside one snapshot (PostgreSQL ``REPEATABLE READ
+READ ONLY``; SQLite a deferred read transaction, which in WAL mode does not block writers), so
+foreign keys between tables stay consistent. Restores re-apply data-subject erasures that were
+completed *after* the backup was taken, so restoring an old archive cannot resurrect erased data.
+
     info = platform.backup.create()                 # -> BackupInfo(path=..., ...)
     platform.backup.verify(info.path).ok
     platform.backup.restore(info.path)
@@ -42,7 +47,7 @@ from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from sqlalchemy import MetaData, text
 
-from .crypto import derive_key
+from .crypto import CryptoError, check_scrypt_n, derive_key
 from .paths import ensure_dir
 
 if TYPE_CHECKING:  # pragma: no cover
@@ -195,7 +200,11 @@ SKIP_COLUMNS = {("search_documents", "tsv")}
 
 def export_logical(engine: Any, out: io.TextIOBase) -> dict[str, int]:
     counts: dict[str, int] = {}
-    with engine.connect() as conn:
+    if engine.dialect.name == "postgresql":
+        opts: dict[str, Any] = {"isolation_level": "REPEATABLE READ", "postgresql_readonly": True}
+    else:
+        opts = {"sqlite_begin": "DEFERRED"}     # one read snapshot, never takes the write lock
+    with engine.execution_options(**opts).connect() as conn, conn.begin():
         excluded = _excluded_tables(conn)
         md = MetaData()
         md.reflect(conn, only=lambda name, _m: name not in excluded and not name.startswith("sqlite_"))
@@ -385,7 +394,10 @@ class BackupManager:
         if header.get("mode") == "passphrase":
             if not passphrase:
                 raise BackupError("this backup is passphrase-encrypted; a passphrase is required")
-            return derive_key(passphrase, base64.b64decode(header["salt"]), int(header["n"]))
+            try:   # header values are untrusted: bound the scrypt cost before deriving
+                return derive_key(passphrase, base64.b64decode(header["salt"]), check_scrypt_n(header.get("n")))
+            except (CryptoError, KeyError, ValueError) as e:
+                raise BackupError(f"corrupt backup header: {e}") from None
         ring = self.platform.keys.ring
         kid = header.get("kid")
         if kid not in ring.keys:
@@ -468,10 +480,15 @@ class BackupManager:
                     manifest = json.loads(zf.read("manifest.json"))
                     for name, meta in manifest.get("files", {}).items():
                         try:
-                            data_path = Path(zf.extract(name, work))
+                            zinfo = zf.getinfo(name)
                         except KeyError:
                             problems.append(f"{name} missing from archive")
                             continue
+                        if zinfo.file_size != meta.get("size"):
+                            # also stops decompression bombs before anything is extracted
+                            problems.append(f"{name}: size {zinfo.file_size} differs from manifest")
+                            continue
+                        data_path = Path(zf.extract(zinfo, work))
                         if _sha256_file(data_path) != meta["sha256"]:
                             problems.append(f"{name}: checksum mismatch")
                         if name == "database.sqlite":
@@ -509,6 +526,7 @@ class BackupManager:
         db = self.platform.db
         work = Path(tempfile.mkdtemp(prefix=".wcp-restore-", dir=p.parent))
         result: dict[str, Any] = {"method": manifest["method"]}
+        erasures = self._completed_erasures()
         try:
             zpath = self._open_zip(p, passphrase, work)
             with zipfile.ZipFile(zpath) as zf:
@@ -550,8 +568,59 @@ class BackupManager:
             result["migrated"] = self.platform.migrate()     # upgrade older backups to the current schema
         finally:
             shutil.rmtree(work, ignore_errors=True)
+        result["erasures_reapplied"] = self._reapply_erasures(erasures, actor)
+        result["anchors_archived"] = self._archive_anchors()
         self.platform.audit.record(actor, "backup.restore", "backup", p.name, {"method": manifest["method"]})
         return result
+
+    # ------------------------------------------------- privacy on restore --
+    def _completed_erasures(self) -> list[dict[str, Any]]:
+        """Completed erasure requests in the current database (read before it is replaced)."""
+        from sqlalchemy import select
+
+        from .privacy import DataSubjectRequest, RequestKind, RequestStatus
+        try:
+            with self.platform.db.session_scope(readonly=True) as s:
+                rows = s.execute(select(DataSubjectRequest).where(
+                    DataSubjectRequest.kind == RequestKind.ERASURE.value,
+                    DataSubjectRequest.status == RequestStatus.COMPLETED.value)).scalars().all()
+                return [{"id": r.id, "subject": r.subject, "identifiers": dict(r.identifiers or {}),
+                         "created_at": r.created_at} for r in rows]
+        except Exception:  # noqa: BLE001 - empty/unmigrated target database
+            return []
+
+    def _reapply_erasures(self, erasures: list[dict[str, Any]], actor: str) -> list[int]:
+        """Execute again every erasure that the restored database does not know as completed."""
+        if not erasures:
+            return []
+        from sqlalchemy import select
+
+        from .privacy import DataSubjectRequest, RequestKind, RequestStatus
+        with self.platform.db.session_scope(readonly=True) as s:
+            done = {(r.subject, json.dumps(r.identifiers or {}, sort_keys=True)) for r in s.execute(
+                select(DataSubjectRequest).where(DataSubjectRequest.kind == RequestKind.ERASURE.value,
+                                                 DataSubjectRequest.status == RequestStatus.COMPLETED.value)).scalars()}
+        out = []
+        pv = self.platform.privacy
+        for e in erasures:
+            if (e["subject"], json.dumps(e["identifiers"], sort_keys=True)) in done:
+                continue
+            rid = pv.submit_request(RequestKind.ERASURE, e["subject"], identifiers=e["identifiers"],
+                                    details=f"re-applied after backup restore (original request {e['id']})",
+                                    requested_by=actor)
+            pv.execute_request(rid, actor=actor)
+            out.append(rid)
+        return out
+
+    def _archive_anchors(self) -> str | None:
+        """Anchors describe the replaced chain; keep them aside instead of reporting false tampering."""
+        f = getattr(self.platform.audit, "anchor_file", None)
+        if not f or not Path(f).is_file():
+            return None
+        dest = Path(f).with_name(f"{Path(f).stem}.pre-restore-{_dt.datetime.now(_dt.timezone.utc):%Y%m%dT%H%M%S}"
+                                 f"-{uuid.uuid4().hex[:4]}{Path(f).suffix}")
+        os.replace(f, dest)
+        return str(dest)
 
     # --------------------------------------------------------- retention --
     def list(self, directory: str | os.PathLike | None = None) -> list[Path]:
@@ -561,6 +630,25 @@ class BackupManager:
         files = [f for f in d.iterdir() if f.is_file() and f.name.startswith("wcp-backup-")
                  and f.suffix in (".zip", ".wcpbak")]
         return sorted(files, key=lambda f: f.name, reverse=True)
+
+    def prune_older_than(self, cutoff: _dt.datetime, *, keep_min: int = 1,
+                         directory: str | os.PathLike | None = None) -> list[Path]:
+        """Delete archives created before ``cutoff`` (privacy retention), always keeping the newest
+        ``keep_min``. The creation time is taken from the file name (``wcp-backup-YYYYmmddTHHMMSS``)."""
+        removed = []
+        for f in self.list(directory)[max(0, keep_min):]:
+            try:
+                created = _dt.datetime.strptime(f.name[len("wcp-backup-"):][:15], "%Y%m%dT%H%M%S").replace(
+                    tzinfo=_dt.timezone.utc)
+            except ValueError:
+                continue
+            if created < cutoff:
+                try:
+                    f.unlink()
+                    removed.append(f)
+                except OSError as e:
+                    log.warning("could not delete old backup %s: %s", f, e)
+        return removed
 
     def prune(self, keep: int | None = None, directory: str | os.PathLike | None = None) -> list[Path]:
         keep = self.platform.config.backups.keep if keep is None else keep

@@ -38,7 +38,7 @@ from sqlalchemy import (Boolean, Float, ForeignKey, Index, Integer, String, Text
                         update)
 from sqlalchemy.orm import Mapped, mapped_column
 
-from .db import Base, BigIntPK, Database, JSONType, UTCDateTime, new_uuid, utcnow
+from .db import Base, BigIntPK, Database, JSONType, UTCDateTime, lock_key, new_uuid, utcnow
 
 log = logging.getLogger(__name__)
 
@@ -245,6 +245,10 @@ class JobQueue:
 
         def _do(s: Any) -> int:
             if dedupe_key:
+                # Serialise check-then-insert per key: on PostgreSQL (READ COMMITTED) two concurrent
+                # producers would otherwise both see "no active job" and insert duplicates. SQLite
+                # write transactions are already serialised (BEGIN IMMEDIATE).
+                self.db.advisory_lock(s, lock_key("wcp:job-dedupe:" + dedupe_key))
                 existing = s.execute(select(Job.id).where(
                     Job.dedupe_key == dedupe_key,
                     Job.status.in_([JobStatus.QUEUED.value, JobStatus.RUNNING.value])).limit(1)).scalar()
@@ -338,9 +342,12 @@ class JobQueue:
                 raise TimeoutError(f"job {job_id} still {job.status} after {timeout}s")
             time.sleep(poll)
 
-    def purge(self, older_than: _dt.timedelta) -> int:
-        """Delete finished jobs (and their events) older than ``older_than``."""
-        cutoff = utcnow() - older_than
+    def purge(self, older_than: _dt.timedelta | None = None, *, before: _dt.datetime | None = None) -> int:
+        """Delete finished jobs (and their events) that finished more than ``older_than`` ago, or
+        before the absolute time ``before``."""
+        if (older_than is None) == (before is None):
+            raise ValueError("give exactly one of older_than or before")
+        cutoff = before if before is not None else utcnow() - older_than  # type: ignore[operator]
         with self.db.session_scope() as s:
             ids = select(Job.id).where(Job.status.in_(JobStatus.finished()), Job.finished_at < cutoff)
             s.execute(delete(JobEvent).where(JobEvent.job_id.in_(ids)))
@@ -375,14 +382,21 @@ class JobQueue:
             return job
 
     def heartbeat(self, worker_id: str, job_ids: Iterable[int]) -> list[int]:
-        """Refresh heartbeats; returns ids whose cancellation was requested."""
+        """Refresh heartbeats; returns the ids the worker must stop: cancellation was requested, or
+        the job is no longer running under this worker (its lock was recovered after a stall and it
+        may already run elsewhere – continuing would duplicate side effects)."""
         ids = list(job_ids)
         if not ids:
             return []
         with self.db.session_scope() as s:
             s.execute(update(Job).where(Job.id.in_(ids), Job.locked_by == worker_id,
                                         Job.status == JobStatus.RUNNING.value).values(heartbeat=utcnow()))
-            return [r[0] for r in s.execute(select(Job.id).where(Job.id.in_(ids), Job.cancel_requested.is_(True)))]
+            rows = s.execute(select(Job.id, Job.cancel_requested, Job.locked_by, Job.status)
+                             .where(Job.id.in_(ids))).all()
+        found = {r.id for r in rows}
+        stop = [r.id for r in rows if r.cancel_requested or r.locked_by != worker_id
+                or r.status != JobStatus.RUNNING.value]
+        return sorted(set(stop) | (set(ids) - found))      # deleted rows: stop as well
 
     def cancel_requested(self, job_id: int) -> bool:
         with self.db.session_scope(readonly=True) as s:
@@ -396,7 +410,8 @@ class JobQueue:
             cond = [Job.id == job_id]
             if token:
                 cond.append(Job.claim_token == token)
-            s.execute(update(Job).where(*cond).values(**vals))
+            if s.execute(update(Job).where(*cond).values(**vals)).rowcount != 1:
+                return          # lock lost (recovered by another worker) or job gone: no stray events
             s.add(JobEvent(job_id=job_id, kind="progress", progress=fraction,
                            message=str(message)[:2000] if message else ""))
 
@@ -443,7 +458,9 @@ class JobQueue:
                 status = JobStatus.FAILED.value
                 vals = dict(status=status, finished_at=utcnow(), locked_by=None, claim_token=None, error=error[:10000])
                 msg = f"failed: {error[:500]}"
-            s.execute(update(Job).where(Job.id == jid, Job.claim_token == tok).values(**vals))
+            if s.execute(update(Job).where(Job.id == jid, Job.claim_token == tok,
+                                           Job.status == JobStatus.RUNNING.value).values(**vals)).rowcount != 1:
+                return "lost"
             s.add(JobEvent(job_id=jid, kind="status", level="error", message=msg,
                            data={"traceback": detail[-8000:]} if detail else None))
         return status
@@ -451,13 +468,32 @@ class JobQueue:
     def mark_cancelled(self, job: Job | JobContext) -> None:
         jid = job.id if isinstance(job, Job) else job.job_id
         with self.db.session_scope() as s:
-            s.execute(update(Job).where(Job.id == jid, Job.claim_token == job.claim_token).values(
-                status=JobStatus.CANCELLED.value, finished_at=utcnow(), locked_by=None, claim_token=None))
-            s.add(JobEvent(job_id=jid, kind="status", message="cancelled"))
+            n = s.execute(update(Job).where(Job.id == jid, Job.claim_token == job.claim_token,
+                                            Job.status == JobStatus.RUNNING.value).values(
+                status=JobStatus.CANCELLED.value, finished_at=utcnow(), locked_by=None, claim_token=None)).rowcount
+            if n:
+                s.add(JobEvent(job_id=jid, kind="status", message="cancelled"))
+
+    def release(self, job: Job | JobContext, reason: str = "worker shutting down") -> bool:
+        """Give a claimed job back to the queue without consuming an attempt (graceful shutdown
+        before the handler started)."""
+        jid = job.id if isinstance(job, Job) else job.job_id
+        with self.db.session_scope() as s:
+            n = s.execute(update(Job).where(Job.id == jid, Job.claim_token == job.claim_token,
+                                            Job.status == JobStatus.RUNNING.value).values(
+                status=JobStatus.QUEUED.value, locked_by=None, claim_token=None, run_after=utcnow(),
+                attempts=func.max(Job.attempts - 1, 0) if self.db.is_sqlite else func.greatest(Job.attempts - 1, 0)
+            )).rowcount
+            if n:
+                s.add(JobEvent(job_id=jid, kind="status", level="warning", message=f"released: {reason}"))
+        if n:
+            self.wakeup.set()
+        return bool(n)
 
     def recover_stale(self, stale_after: float) -> int:
         """Re-queue (or fail, when out of attempts) running jobs whose heartbeat is older than
-        ``stale_after`` seconds – their worker died."""
+        ``stale_after`` seconds – their worker died. Re-queued jobs wait the normal retry backoff, so
+        a "poison" job that crashes its worker process does not hammer every worker in turn."""
         cutoff = utcnow() - _dt.timedelta(seconds=stale_after)
         n = 0
         with self.db.session_scope() as s:
@@ -468,16 +504,20 @@ class JobQueue:
                     vals = dict(status=JobStatus.CANCELLED.value, finished_at=utcnow())
                     msg = "cancelled (worker lost)"
                 elif r.attempts < r.max_attempts:
-                    vals = dict(status=JobStatus.QUEUED.value, run_after=utcnow())
-                    msg = f"worker {r.locked_by} stopped responding; re-queued"
+                    wait = self.backoff(r.attempts)
+                    vals = dict(status=JobStatus.QUEUED.value, run_after=utcnow() + _dt.timedelta(seconds=wait),
+                                error=f"worker {r.locked_by} stopped responding")
+                    msg = f"worker {r.locked_by} stopped responding; re-queued (retry in {wait:.1f}s)"
                 else:
                     vals = dict(status=JobStatus.FAILED.value, finished_at=utcnow(),
                                 error=f"worker {r.locked_by} stopped responding (attempts exhausted)")
                     msg = "failed: worker lost and attempts exhausted"
-                n += s.execute(update(Job).where(Job.id == r.id, Job.status == JobStatus.RUNNING.value,
-                                                 Job.heartbeat < cutoff)
-                               .values(locked_by=None, claim_token=None, **vals)).rowcount
-                s.add(JobEvent(job_id=r.id, kind="status", level="warning", message=msg))
+                k = s.execute(update(Job).where(Job.id == r.id, Job.status == JobStatus.RUNNING.value,
+                                                Job.heartbeat < cutoff)
+                              .values(locked_by=None, claim_token=None, **vals)).rowcount
+                if k:
+                    n += k
+                    s.add(JobEvent(job_id=r.id, kind="status", level="warning", message=msg))
         if n:
             self.wakeup.set()
         return n
