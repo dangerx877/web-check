@@ -16,6 +16,8 @@ from webcheck_pro.platform.worker import Worker
 def crawl(svc, url, **kw):
     kw.setdefault("rate", 100)
     kw.setdefault("max_pages", 200)
+    kw.setdefault("allow_private_seeds", True)      # the local test site is on 127.0.0.1
+    kw.setdefault("authorized_owner", True)
     cfg = svc.make_config(url + "/", **kw)
     cid = svc.create_crawl(cfg, "tester")
     res = svc.run_crawl(cid)
@@ -155,7 +157,8 @@ def test_change_detection_and_snapshots(cplatform, site):
 def test_profile_recrawl_notifies(splatform, site):
     st, url = site
     svc = CrawlerService(splatform)
-    cfg = svc.make_config(url + "/", max_depth=1, rate=100, check_links=False, use_sitemaps=False)
+    cfg = svc.make_config(url + "/", max_depth=1, rate=100, check_links=False, use_sitemaps=False,
+                          allow_private_seeds=True, authorized_owner=True)
     pid = svc.create_profile("acme", cfg, cron="41 3 * * *", actor="tester")
     sch = splatform.scheduler.get(f"crawler.profile.{pid}")
     assert sch is not None and sch.kind == "crawler.recrawl"
@@ -176,7 +179,8 @@ def test_profile_recrawl_notifies(splatform, site):
 def test_job_progress_events_and_audit(splatform, site):
     st, url = site
     svc = CrawlerService(splatform)
-    cid, jid = svc.start_crawl_ex(svc.make_config(url + "/", rate=100, max_depth=1), "alice")
+    cid, jid = svc.start_crawl_ex(svc.make_config(url + "/", rate=100, max_depth=1, allow_private_seeds=True,
+                                                         authorized_owner=True), "alice")
     assert svc.crawl_id_for_job(jid) == cid
     Worker(splatform, concurrency=1).run_until_idle(60)
     job = splatform.jobs.get(jid)
@@ -197,7 +201,8 @@ def test_cancel_and_resume(cplatform, site):
     st.slow = 0.0
     svc = CrawlerService(cplatform)
     st.crawl_delay = 0.15
-    cid, jid = svc.start_crawl_ex(svc.make_config(url + "/", rate=100, max_depth=3, concurrency=2), "bob")
+    cid, jid = svc.start_crawl_ex(svc.make_config(url + "/", rate=100, max_depth=3, concurrency=2,
+                                                         allow_private_seeds=True, authorized_owner=True), "bob")
     w = Worker(cplatform, concurrency=1)
     t = threading.Thread(target=w.run_until_idle, args=(60,))
     t.start()

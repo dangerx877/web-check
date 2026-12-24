@@ -3,8 +3,15 @@
 Why not only :mod:`urllib.robotparser`? It applies the *first* matching rule instead of the RFC's
 *longest* match, does not understand the ``*`` / ``$`` wildcards used by most large sites, and treats
 fetch failures differently from RFC 9309. This module implements the RFC (allow wins on equal length)
-and additionally extracts ``Crawl-delay``, ``Request-rate`` and ``Sitemap`` lines. Matching is linear
-in practice (iterative wildcard matcher, no regular expressions → no ReDoS).
+and additionally extracts ``Crawl-delay``, ``Request-rate`` and ``Sitemap`` lines. Matching splits a
+pattern at ``*`` and locates the literal pieces with ``str.find`` (no regular expressions, no
+backtracking → no ReDoS, linear in practice even for hostile files).
+
+Behaviour follows RFC 9309 and Google's open-source reference parser (github.com/google/robotstxt,
+Apache-2.0; semantics re-implemented here, no code copied): user-agent lines are reduced to their
+product token (``Googlebot/2.1`` → ``googlebot``), common directive misspellings are accepted,
+percent-encoded unreserved characters compare equal to their literal form, the longest match wins
+and Allow wins a tie.
 """
 
 from __future__ import annotations
@@ -16,6 +23,19 @@ from dataclasses import dataclass, field
 MAX_ROBOTS_BYTES = 512 * 1024        # RFC 9309: parse at least 500 KiB
 MAX_RULES = 5000
 MAX_PATTERN = 1000
+
+#: directive spellings accepted besides the canonical ones (as Google's parser does)
+_KEY_ALIASES = {
+    "user-agent": "user-agent", "useragent": "user-agent", "user agent": "user-agent",
+    "allow": "allow",
+    "disallow": "disallow", "dissallow": "disallow", "dissalow": "disallow", "disalow": "disallow",
+    "diasllow": "disallow", "disallaw": "disallow",
+    "sitemap": "sitemap", "site-map": "sitemap",
+    "crawl-delay": "crawl-delay", "crawldelay": "crawl-delay",
+    "request-rate": "request-rate",
+}
+_UNRESERVED = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~")
+_PCT_RE = re.compile(r"%([0-9A-Fa-f]{2})")
 
 
 @dataclass
@@ -57,27 +77,25 @@ class RobotsRules:
         last_was_agent = False
         nrules = 0
         for raw in text.splitlines():
-            line = raw.split("#", 1)[0].strip()
-            if not line or ":" not in line:
+            kv = _split_line(raw)
+            if kv is None:
                 continue
-            key, _, val = line.partition(":")
-            key = key.strip().lower().replace("_", "-")
-            val = val.strip()
-            if key in ("user-agent", "useragent"):
+            key, val = kv
+            if key == "user-agent":
                 if cur is None or not last_was_agent:
                     cur = RobotsGroup()
                     groups.append(cur)
-                cur.agents.append(val.lower())
+                cur.agents.append(_agent_token(val))
                 last_was_agent = True
                 continue
             if key == "sitemap":
                 if val and len(sitemaps) < 100:
                     sitemaps.append(val)
                 continue        # sitemap lines do not end a group's agent list per common practice
-            last_was_agent = False
             if cur is None:
                 continue
             if key in ("allow", "disallow"):
+                last_was_agent = False          # only rules end a user-agent list (as Google's parser)
                 if nrules >= MAX_RULES:
                     continue
                 if key == "disallow" and not val:
@@ -162,39 +180,72 @@ def product_token(user_agent: str) -> str:
     return re.sub(r"[^a-z0-9_\-]", "", tok) or "*"
 
 
+def _split_line(raw: str) -> tuple[str, str] | None:
+    """``"Disallow: /x # c"`` -> ``("disallow", "/x")``; ``None`` for blank, comment or unknown lines.
+    Like Google's parser, a missing colon is tolerated for known keys (``"Disallow /x"``)."""
+    line = raw.split("#", 1)[0].strip()
+    if not line:
+        return None
+    if ":" in line:
+        key, _, val = line.partition(":")
+    else:
+        key, _, val = line.partition(" ")
+        if not val.strip():
+            key, _, val = line.partition("\t")
+    key = " ".join(key.strip().lower().replace("_", "-").split())
+    canon = _KEY_ALIASES.get(key)
+    return None if canon is None else (canon, val.strip())
+
+
+def _agent_token(val: str) -> str:
+    """User-agent line value -> product token: the leading run of token characters (RFC 9309 §2.2.1;
+    Google's parser does the same, without digits; digits are kept here so ``Bot2`` != ``Bot``, as in
+    :func:`product_token`), ``"*"`` for the wildcard group."""
+    v = val.strip()
+    if v.startswith("*"):
+        return "*"
+    m = re.match(r"[A-Za-z0-9_\-]+", v)
+    return m.group(0).lower() if m else v.lower()[:100]
+
+
 def _normalise_pattern(p: str) -> str:
-    """Percent-encode characters that are not URL-safe so patterns and paths compare equal, and
-    normalise escapes to upper case (RFC 9309 §2.2.2)."""
+    """Bring patterns and request paths into one form (RFC 9309 §2.2.2): characters that are not
+    URL-safe are percent-encoded, escapes of unreserved characters are decoded (``%7E`` == ``~``)
+    and all other escapes are upper-cased (``%2f`` == ``%2F``). ``*`` and ``$`` stay literal."""
     p = urllib.parse.quote(p, safe="/?=&;:@!$'()*+,-._~%")
-    return re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), p)
+
+    def fix(m: re.Match) -> str:
+        ch = chr(int(m.group(1), 16))
+        return ch if ch in _UNRESERVED else "%" + m.group(1).upper()
+    return _PCT_RE.sub(fix, p)
 
 
 def _wildcard_match(pattern: str, path: str) -> bool:
-    """Prefix match with ``*`` (any sequence) and trailing ``$`` (end anchor); O(len(p)*len(s)) worst."""
+    """Prefix match with ``*`` (any sequence) and trailing ``$`` (end anchor).
+
+    Greedy leftmost matching of the literal pieces between ``*`` is exact for this pattern language
+    and runs in (amortised) linear time via ``str.find``; there is no backtracking."""
     anchored = pattern.endswith("$")
     if anchored:
         pattern = pattern[:-1]
-    if "*" not in pattern:
-        return path == pattern if anchored else path.startswith(pattern)
-    pi = si = 0
-    star_p, star_s = -1, 0
-    n, m = len(pattern), len(path)
-    while True:
-        if pi == n:
-            if not anchored or si == m:
-                return True
-        elif pattern[pi] == "*":
-            star_p, star_s = pi, si
-            pi += 1
+    pieces = pattern.split("*")
+    first = pieces[0]
+    if not path.startswith(first):
+        return False
+    if len(pieces) == 1:
+        return len(path) == len(first) if anchored else True
+    pos = len(first)
+    for piece in pieces[1:-1]:
+        if not piece:
             continue
-        elif si < m and pattern[pi] == path[si]:
-            pi += 1
-            si += 1
-            continue
-        if star_p < 0 or star_s >= m:
+        i = path.find(piece, pos)
+        if i < 0:
             return False
-        star_s += 1
-        pi, si = star_p + 1, star_s
+        pos = i + len(piece)
+    last = pieces[-1]
+    if anchored:
+        return path.endswith(last) and len(path) - len(last) >= pos
+    return not last or path.find(last, pos) >= 0
 
 
 # ------------------------------------------------------- page-level directives --
