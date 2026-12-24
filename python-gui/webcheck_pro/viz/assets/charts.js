@@ -14,6 +14,10 @@
         extraCssText: "box-shadow:0 4px 12px rgba(0,0,0,.25);border-radius:6px;", confine: true},
       _axis: {axisLine: {lineStyle: {color: border}}, axisTick: {lineStyle: {color: border}},
         axisLabel: {color: muted}, splitLine: {lineStyle: {color: grid}}, nameTextStyle: {color: muted}},
+      // ECharts aria: generated text description of the data (bar/line/pie) and optional decal patterns
+      // so series stay distinguishable without colour (colour-vision deficiency, greyscale print).
+      aria: {enabled: true, label: {enabled: true}, decal: {show: !!W.patterns}},
+      animation: W.motion !== false,
       animationDuration: 400
     };
   };
@@ -28,24 +32,56 @@
     var host = W.el("div", {class: "wc-canvas", role: "img", tabindex: "0"});
     container.appendChild(host);
     var chart = global.echarts.init(host, null, {renderer: "canvas"});
+    var b = W.baseChartOption();
+    chart.setOption({aria: b.aria, animation: b.animation});  // the per-chart option builders omit these
     W.instances.push(chart);
     return chart;
+  };
+  /** Set our own accessible name on a chart host (ECharts' generated description is kept for bar/line/pie). */
+  W.labelChart = function (chart, label) {
+    chart.setOption({aria: {label: {enabled: false}}});
+    chart.getDom().setAttribute("aria-label", label);
   };
   W.exportChart = function (chart) {
     W.download(chart.getDataURL({type: "png", pixelRatio: 2, backgroundColor: W.css("--surface")}), W.fileName("png"));
   };
-  function addExport(chart) { W.toolbar().appendChild(W.button("PNG", function () { W.exportChart(chart); }, {title: "Export as PNG image"})); }
+  /** Vector export: re-render the current option with the SVG renderer off-screen. */
+  W.chartSvg = function (chart) {
+    var dom = chart.getDom(), host = W.el("div", {style: "position:absolute;left:-10000px;top:0;width:" + dom.clientWidth + "px;height:" + dom.clientHeight + "px"});
+    document.body.appendChild(host);
+    try {
+      var svgChart = global.echarts.init(host, null, {renderer: "svg", width: dom.clientWidth || 800, height: dom.clientHeight || 500});
+      var opt = chart.getOption();
+      opt.animation = false;
+      opt.backgroundColor = W.css("--surface");
+      svgChart.setOption(opt);
+      var svg = svgChart.renderToSVGString();
+      svgChart.dispose();
+      return svg;
+    } finally { host.remove(); }
+  };
+  function addExport(chart) {
+    W.toolbar().appendChild(W.button("PNG", function () { W.exportChart(chart); }, {title: "Export as PNG image"}));
+    W.toolbar().appendChild(W.button("SVG", function () {
+      W.downloadText(W.chartSvg(chart), "image/svg+xml", W.fileName("svg"));
+    }, {title: "Export as SVG vector image"}));
+  }
+  /** Toggle decal patterns (secondary, non-colour encoding of series). */
+  function addPatterns(chart) {
+    var b = W.button("Patterns", function () {
+      W.patterns = b.getAttribute("aria-pressed") !== "true";
+      b.setAttribute("aria-pressed", W.patterns ? "true" : "false");
+      chart.setOption({aria: {enabled: true, decal: {show: W.patterns}}});
+    }, {pressed: !!W.patterns, title: "Fill series with patterns as well as colours"});
+    W.toolbar().appendChild(b);
+  }
 
-  /** Toggle between chart and an accessible data table. */
+  /** Toggle between chart and an accessible data table. columnsRows() -> [columns, rows, severityColumn]. */
   function addTableToggle(main, columnsRows) {
-    var btn = W.button("Table", function () {
-      var on = btn.getAttribute("aria-pressed") !== "true";
-      btn.setAttribute("aria-pressed", on ? "true" : "false");
-      var existing = main.querySelector(":scope > .wc-table-wrap");
-      if (existing) { existing.remove(); }
-      if (on) { var cr = columnsRows(); main.appendChild(W.table(cr[0], cr[1], {caption: "Data table", severityColumn: cr[2]})); }
-    }, {pressed: false, title: "Show data as table"});
-    W.toolbar().appendChild(btn);
+    W.tableToggle(main, function () {
+      var cr = columnsRows();
+      return W.table(cr[0], cr[1], {caption: "Data table: " + ((W.data && W.data.title) || ""), severityColumn: cr[2]});
+    });
   }
 
   // ------------------------------------------------------------------------------ ownership tree
@@ -68,7 +104,6 @@
     var data = toTreeData(payload.root, 0);
     var accent = W.css("--c1"), text = W.css("--text"), surface = W.css("--surface");
     var count = 0; (function walk(n) { count++; (n.children || []).forEach(walk); })(payload.root);
-    main.firstChild.setAttribute("aria-label", "Ownership tree with " + count + " entities");
     chart.setOption({
       backgroundColor: base.backgroundColor, textStyle: base.textStyle,
       tooltip: Object.assign({}, base.tooltip, {trigger: "item", formatter: function (p) {
@@ -92,6 +127,7 @@
         emphasis: {focus: "descendant"}, animationDurationUpdate: 500
       }]
     });
+    W.labelChart(chart, "Ownership tree with " + count + " entities. Use the Table button for an accessible list.");
     chart.on("click", function (p) {
       var r = p.data && p.data._raw; if (!r) { return; }
       var f = {};
@@ -106,6 +142,16 @@
     W.toolbar().appendChild(W.button("Reset view", function () {
       chart.dispatchAction({type: "restore"}); chart.setOption({series: [{zoom: 1, center: null}]});
     }));
+    addTableToggle(main, function () {
+      var rows = [];
+      (function walk(n, path, depth) {
+        var name = String(n.name == null ? "" : n.name), p = path ? path + " › " + name : name;
+        rows.push([depth, name, typeof n.percentage === "number" ? n.percentage : "", path || "", n.jurisdiction || "",
+          n.type || "", n.source || ""]);
+        (n.children || []).forEach(function (c) { walk(c, p, depth + 1); });
+      })(payload.root, "", 0);
+      return [["Level", "Entity", "Ownership %", "Owned via", "Jurisdiction", "Type", "Source"], rows];
+    });
     addExport(chart);
   };
 
@@ -124,7 +170,12 @@
       if (e.end != null && e.end > e.start) { ranges.push({value: [c, e.start, e.end, i], itemStyle: {color: color}, _i: i}); }
       else {
         var pt = {value: [e.start, c, i], itemStyle: {color: color, borderColor: W.css("--surface"), borderWidth: 1.5}, _i: i};
-        if (anySev && !e.severity) { pt.symbol = "diamond"; pt.symbolSize = compact ? 12 : 15; }
+        if (e.severity) {
+          // Shape repeats the severity (high/medium differ by colour alone only for full colour vision).
+          pt.symbol = W.SEV_SYMBOLS[e.severity] || "circle";
+          if (e.severity === "info") { pt.itemStyle = {color: color, borderColor: color, borderWidth: 2}; }
+          if (e.severity === "critical") { pt.symbolSize = compact ? 13 : 16; }
+        } else if (anySev) { pt.symbol = "pin"; pt.symbolSize = compact ? 14 : 17; }
         points.push(pt);
       }
     });
@@ -173,20 +224,22 @@
     var events = payload.events || [];
     if (!events.length) { W.empty(main, "No events to display."); return; }
     var chart = W.initChart(main); if (!chart) { return; }
-    main.firstChild.setAttribute("aria-label", "Timeline of " + events.length + " events");
     var topt = W.timelineOption(payload, false);
     var seriesData = [topt.series[0].data, topt.series[1].data];
     chart.setOption(topt);
+    var first = new Date(events[0].start).toISOString().slice(0, 10), last = new Date(events[events.length - 1].start).toISOString().slice(0, 10);
+    W.labelChart(chart, "Timeline of " + events.length + " events from " + first + " to " + last + " in " + topt.yAxis.data.length +
+      " lanes. Use the Table button for an accessible list.");
     (function () {
       var items = [], cats = topt.yAxis.data, colors = W.categoryColors(cats, payload.colors || {});
       cats.forEach(function (c) {
         if (events.some(function (e) { return (e.category || "Events") === c && !e.severity; })) {
-          items.push({label: c, color: colors[c], round: false, diamond: events.some(function (e) { return !!e.severity; })});
+          items.push({label: c, color: colors[c], round: true});
         }
       });
       W.SEVERITIES.slice().reverse().forEach(function (s) {
         if (events.some(function (e) { return e.severity === s; })) {
-          items.push({label: "Severity: " + s, color: W.sevColor(s), round: true});
+          items.push({label: "Severity: " + s, color: W.sevColor(s), shape: W.SEV_SWATCH[s]});
         }
       });
       if (items.length > 1) {
@@ -258,11 +311,7 @@
     var colors = sevAxis === "none" ? [W.css("--surface2"), W.sevColor("critical")] :
       [W.css("--seq0"), W.css("--seq1"), W.css("--seq2"), W.css("--seq3"), W.css("--seq4")];
     var dark = W.isDark(), textCol = W.css("--text");
-    function labelFor(rgb) {  // readable label colour for a cell fill
-      var m = /rgb\((\d+),(\d+),(\d+)\)/.exec(rgb); if (!m) { return textCol; }
-      var lum = (0.299 * m[1] + 0.587 * m[2] + 0.114 * m[3]) / 255;
-      return lum > 0.6 ? "#1f2328" : "#ffffff";
-    }
+    function labelFor(fill) { return W.readableText(fill); }  // WCAG contrast, not a luma guess
     var sevMode = sevAxis === "x" || sevAxis === "y";
     var surf = W.css("--surface2");
     data = data.map(function (d) {
@@ -306,8 +355,9 @@
   W.renderers.heatmap = function (main, payload) {
     if (!(payload.x_labels || []).length || !(payload.y_labels || []).length) { W.empty(main, "No data to display."); return; }
     var chart = W.initChart(main); if (!chart) { return; }
-    main.firstChild.setAttribute("aria-label", "Heatmap of " + payload.y_labels.length + " rows by " + payload.x_labels.length + " columns");
     chart.setOption(W.heatmapOption(payload, false));
+    W.labelChart(chart, "Heatmap of " + payload.y_labels.length + " rows by " + payload.x_labels.length +
+      " columns. Use the Table button for the values.");
     chart.on("click", function (p) {
       var xs = payload.x_labels, ys = payload.y_labels, f = {};
       f[payload.y_name || "Row"] = ys[p.value[1]]; f[payload.x_name || "Column"] = xs[p.value[0]];
@@ -407,9 +457,9 @@
       var chart = W.initChart(main); if (!chart) { return; }
       var opt = kind === "bar" ? W.barOption(d) : kind === "line" ? W.lineOption(d) : W.pieOption(d);
       chart.setOption(opt);
-      main.firstChild.setAttribute("aria-label", (W.data.title || kind) + " chart");
       W.chart = chart;
       addTableToggle(main, function () { return W.chartTable(kind, d); });
+      addPatterns(chart);
       addExport(chart);
     };
   }
