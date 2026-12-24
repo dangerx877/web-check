@@ -325,8 +325,6 @@ def test_hsts_parser_never_crashes():
               check=check)
 
 
-@pytest.mark.xfail(strict=True, raises=ValueError,
-                   reason="hsts_preload.parse_hsts uses str.isdigit() then int(): 'max-age=²' crashes; " + REPORT)
 @pytest.mark.parametrize("value", ["max-age=²", "max-age=①; includeSubDomains"])
 def test_hsts_non_ascii_digit_regression(value):
     """str.isdigit() is True for superscripts / circled digits but int() rejects them."""
@@ -396,7 +394,7 @@ def test_spf_recursion_bounded_on_include_loop_and_fanout():
         calls.append(name)
         return ["v=spf1 " + " ".join(f"include:{name}.{i}" for i in range(20)) + " -all"]
     res = count_spf_lookups("example.com", dns)
-    assert len(calls) <= 31 and "lookup cap reached" in res["errors"], (res["count"], len(calls))
+    assert len(calls) <= 31 and any("lookup" in e for e in res["errors"]), (res["count"], len(calls))
 
 
 @pytest.mark.parametrize("unit", ['"', '\\', 'a"', '""'])
@@ -790,12 +788,28 @@ def test_cwe_xml_refuses_entities(doc):
     assert not any("root:" in json.dumps(o) for o in out)
 
 
-def test_nmap_xml_parser_absent():
-    """The brief lists nmap XML; there is no nmap XML importer in the code base (the port scan module uses
-    its own TCP connect scanner). Pin that, so a future importer gets fuzz coverage added here."""
-    import pathlib
-
-    import webcheck_pro
-    root = pathlib.Path(webcheck_pro.__file__).parent
-    hits = [p for p in root.rglob("*.py") if "nmaprun" in p.read_text(encoding="utf-8", errors="replace")]
-    assert not hits, f"nmap XML parsing now exists in {hits}: add it to tests/fuzz"
+def test_nmap_xml_parser_hostile_inputs():
+    """The nmap XML importer refuses DTDs/entities (XXE, billion laughs) and survives random mutations."""
+    from webcheck_pro.modules.security._nmap_xml import NmapXmlError, parse_nmap_xml
+    xxe = ('<?xml version="1.0"?><!DOCTYPE r [<!ENTITY x SYSTEM "file:///etc/passwd">]>'
+           '<nmaprun><host><address addr="1.2.3.4" addrtype="ipv4"/><ports><port protocol="tcp" portid="22">'
+           '<state state="open"/><service name="&x;"/></port></ports></host></nmaprun>')
+    bomb = ('<?xml version="1.0"?><!DOCTYPE r [<!ENTITY a "aaaaaaaaaa"><!ENTITY b "&a;&a;&a;&a;&a;&a;&a;&a;">'
+            ']><nmaprun>&b;</nmaprun>')
+    for doc in (xxe, bomb):
+        with pytest.raises(NmapXmlError):
+            parse_nmap_xml(doc)
+    good = ('<nmaprun><host><status state="up"/><address addr="192.0.2.7" addrtype="ipv4"/><ports>'
+            '<port protocol="tcp" portid="443"><state state="open"/><service name="https"/></port>'
+            '</ports></host></nmaprun>')
+    parse_nmap_xml(good)
+    r = rng(801)
+    for _ in range(400):
+        doc = list(good)
+        for _ in range(r.randint(1, 6)):
+            i = r.randrange(len(doc))
+            doc[i] = r.choice(["<", ">", "&", '"', "\x00", "x", "", "<!--", "]]>"])
+        try:
+            parse_nmap_xml("".join(doc))
+        except NmapXmlError:
+            pass

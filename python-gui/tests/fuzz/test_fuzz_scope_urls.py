@@ -35,7 +35,7 @@ NON_PUBLIC = [
     "::", "::1", "fe80::1", "fe80::1%eth0", "fc00::1", "fd00:ec2::254", "ff02::1", "2001:db8::1", "100::1",
     "::ffff:127.0.0.1", "::ffff:7f00:1", "0:0:0:0:0:ffff:7f00:0001", "::ffff:169.254.169.254", "::ffff:10.0.0.1",
     "2002:7f00:1::", "2002:a9fe:a9fe::1", "2001:0:4136:e378:8000:63bf:3fff:fdd2", "64:ff9b:1::a00:1",
-    "not-an-ip", "", "1.2.3", "::ffff:999.0.0.1",
+    "not-an-ip", "", "::ffff:999.0.0.1",
 ]
 PUBLIC = ["8.8.8.8", "1.1.1.1", "2606:4700:4700::1111", "2001:4860:4860::8888", "::ffff:8.8.8.8"]
 
@@ -46,15 +46,19 @@ def test_ip_is_non_public_known_forms(ip):
     assert ip_is_non_public(ip) is True
 
 
+def test_ip_is_non_public_inet_aton_shorthand():
+    """'1.2.3' is what getaddrinfo dials as 1.2.0.3, so the guard must judge it as that address."""
+    from webcheck_pro.core.context import ip_is_non_public
+    assert ip_is_non_public("1.2.3") == ip_is_non_public("1.2.0.3")
+    assert ip_is_non_public("127.1") is True and ip_is_non_public("2130706433") is True
+
+
 @pytest.mark.parametrize("ip", PUBLIC)
 def test_ip_is_non_public_public_forms(ip):
     from webcheck_pro.core.context import ip_is_non_public
     assert ip_is_non_public(ip) is False
 
 
-@pytest.mark.xfail(strict=True, reason="core.context.ip_is_non_public does not unwrap NAT64 (64:ff9b::/96), "
-                   "IPv4-translated (::ffff:0:0:0/96) or IPv4-compatible (::/96) addresses that embed a loopback / "
-                   "private IPv4; low risk (needs a NAT64/SIIT gateway that translates them); " + REPORT)
 @pytest.mark.parametrize("ip", ["64:ff9b::7f00:1", "64:ff9b::a9fe:a9fe", "::ffff:0:7f00:1", "::7f00:1"])
 def test_ip_is_non_public_embedded_ipv4_regression(ip):
     from webcheck_pro.core.context import ip_is_non_public
@@ -62,8 +66,8 @@ def test_ip_is_non_public_embedded_ipv4_regression(ip):
 
 
 def test_ip_is_non_public_property_random_v4():
-    """For random IPv4 addresses: the v4, IPv4-mapped and 6to4 forms agree, and anything in a
-    special-purpose block is non-public."""
+    """For random IPv4 addresses: the v4 and IPv4-mapped forms agree, the 6to4 form is at least as strict
+    (6to4 is deprecated, RFC 7526, and the guard refuses it), and special-purpose blocks are non-public."""
     from webcheck_pro.core.context import ip_is_non_public
     special = [ipaddress.ip_network(n) for n in ("0.0.0.0/8", "10.0.0.0/8", "100.64.0.0/10", "127.0.0.0/8",
                                                     "169.254.0.0/16", "172.16.0.0/12", "192.168.0.0/16",
@@ -73,7 +77,8 @@ def test_ip_is_non_public_property_random_v4():
         v4 = ipaddress.IPv4Address(r.getrandbits(32))
         a = ip_is_non_public(str(v4))
         assert ip_is_non_public(f"::ffff:{v4}") == a, v4
-        assert ip_is_non_public(str(ipaddress.IPv6Address((0x2002 << 112) | (int(v4) << 80)))) == a, v4
+        sixto4 = ip_is_non_public(str(ipaddress.IPv6Address((0x2002 << 112) | (int(v4) << 80))))
+        assert sixto4 or not a, v4
         if any(v4 in n for n in special):
             assert a, v4
 

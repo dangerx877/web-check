@@ -21,8 +21,6 @@ import urllib.parse
 from dataclasses import dataclass
 
 _HOST_RE = re.compile(r"^(?=.{1,253}$)(?!-)[a-z0-9-]{1,63}(?<!-)(\.(?!-)[a-z0-9-]{1,63}(?<!-))*$")
-# Common multi-label public suffixes (no full PSL dependency).
-_TWO_LEVEL = {"co", "com", "org", "net", "gov", "ac", "edu", "ltd", "plc", "sch", "nhs", "or", "ne", "go"}
 
 _NAT64 = ipaddress.ip_network("64:ff9b::/96")
 _NAT64_LOCAL = ipaddress.ip_network("64:ff9b:1::/48")
@@ -87,6 +85,8 @@ def _embedded_ipv4(addr: ipaddress.IPv6Address) -> ipaddress.IPv4Address | None:
     if addr.sixtofour is not None:
         return addr.sixtofour
     if addr in _NAT64 or addr in _NAT64_LOCAL:
+        return ipaddress.IPv4Address(int(addr) & 0xFFFFFFFF)
+    if int(addr) >> 32 == 0xFFFF0000:                   # IPv4-translated ::ffff:0:a.b.c.d (SIIT, RFC 2765)
         return ipaddress.IPv4Address(int(addr) & 0xFFFFFFFF)
     if int(addr) >> 32 == 0 and int(addr) > 1:         # deprecated IPv4-compatible ::a.b.c.d
         return ipaddress.IPv4Address(int(addr) & 0xFFFFFFFF)
