@@ -13,7 +13,7 @@ below.
 | OWASP ZAP passive and active rules (Application Error Disclosure 90022, Suspicious Comments 10027, Private IP Disclosure 2, X-Debug-Token Information Leak 10056, Directory Browsing 0/10033, Source Code Disclosure): https://github.com/zaproxy/zap-extensions | Apache-2.0 | error signatures, comment severity, private IP rule, debug token, listing signatures |
 | gitleaks rules, `config/gitleaks.toml`: https://github.com/gitleaks/gitleaks | MIT | token formats (Slack webhook, SendGrid, GitLab, npm, PyPI, Shopify, OpenAI, Anthropic) |
 | RFC 9116 (security.txt): https://www.rfc-editor.org/rfc/rfc9116 | IETF | required fields, Expires format and cardinality, https URIs, Canonical, signature, Content-Type |
-| RFC 9110 §13.1.1 (If-Match) | IETF | design of the non-writing PUT probe |
+| RFC 9110 §13.1.1 (If-Match) | IETF | studied for a guarded PUT probe (not shipped, see below) |
 | WHATWG URL Standard: https://url.spec.whatwg.org/ | CC-BY 4.0 | how browsers normalise `Location` values (`\` read as `/`, tab/CR/LF removed) |
 | Source Map v3 spec: https://sourcemaps.info/spec.html | – | source map signature, `sourceMappingURL`/`SourceMap` header |
 
@@ -70,7 +70,7 @@ Not done:
   - a local server with a source map, X-Debug-Token and an INFO-level comment.
 - http_methods:
   - standard profile, and active without authorisation, send OPTIONS only (checked in the server log);
-  - the PUT probe carries `If-Match` and `Content-Length: 0`;
+  - no state-changing method is ever sent (only OPTIONS and TRACE);
   - 412 → MEDIUM, 201 → HIGH; PUT and TRACE classification.
 - open_redirect:
   - browser-like resolution, positives and negatives;
@@ -108,16 +108,18 @@ files: no issues.
 ## Suggested shared-doc updates
 
 - README.md line 63, the "Standard" profile row: replace "GET/OPTIONS/TRACE probes (…, methods, redirects, …)"
-  with "GET/OPTIONS probes"; mention that TRACE, the guarded PUT check and open-redirect canary probes run only
-  in an authorised **Active** scan.
-- docs/ARCHITECTURE.md module rule 3 says "SAFE = … GET/HEAD/OPTIONS/TRACE" and "Never send destructive methods
-  (PUT/DELETE/POST with payloads)". Suggested wording: "SAFE = GET/HEAD/OPTIONS. TRACE and the single guarded
-  PUT probe of `http_methods` (empty body, impossible `If-Match`, so a compliant server cannot store anything)
-  run only for authorised ACTIVE scans. Never send DELETE or POST/PUT with payloads." **Please review this
-  rule change.** The coordinator's brief asked for a PUT check, but the current ARCHITECTURE text forbids PUT.
-  If the owner prefers the strict rule, remove `_put_probe()` from `http_methods.py` (the tests in
-  `test_exposure.py` that mention PUT then need deleting).
-- docs/RESEARCH.md line 14: "TRACE probe (active only); PUT verified with a non-writing conditional request".
+  with "GET/OPTIONS probes"; mention that TRACE and the open-redirect canary probes run only in an authorised
+  **Active** scan.
+- docs/ARCHITECTURE.md module rule 3: change "SAFE = … GET/HEAD/OPTIONS/TRACE" to "SAFE = GET/HEAD/OPTIONS;
+  TRACE runs only for authorised ACTIVE scans". The rule "never send destructive methods (PUT/DELETE/POST with
+  payloads)" stays as it is.
+- docs/RESEARCH.md line 14: "TRACE probe (active only); PUT/DELETE/WebDAV are never sent, only reported when
+  advertised".
+
+**Coordinator decision:** a guarded PUT probe (empty body, impossible `If-Match`) was written but removed
+before merging. A server that ignores the precondition would store a file on the target, which the
+project's rule forbids. `http_methods` reports advertised state-changing methods for manual verification
+instead, and a test asserts that only OPTIONS and TRACE are ever sent.
 
 ## Dependencies
 
