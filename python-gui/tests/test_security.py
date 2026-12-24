@@ -461,7 +461,8 @@ def test_cors_classification_and_waf_detection():
 
 def test_directory_listing_signatures():
     from webcheck_pro.modules.security.directory_listing import detect_listing
-    assert detect_listing("<html><title>Index of /files</title>")
-    assert detect_listing("<title>Directory listing for /</title>")
+    assert detect_listing('<html><title>Index of /files</title><a href="../">../</a>')
+    assert detect_listing('<title>Directory listing for /</title><li><a href="a.txt">a.txt</a>')
+    assert detect_listing("<html><title>Index of /files</title>") is None    # no entries: not a listing
     assert detect_listing('<A HREF="/">[To Parent Directory]</A>')
     assert detect_listing("<p>The index of /products shows ...</p>") is None
