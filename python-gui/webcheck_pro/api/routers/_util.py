@@ -19,6 +19,11 @@ def paged(platform: Any, query: Any, page: Page, order_by: list[Any]) -> tuple[l
     return rows, int(total)
 
 
+def like_pattern(glob: str) -> str:
+    """``*`` wildcard filter -> LIKE pattern with ``escape='\\'`` (``%`` and ``_`` stay literal)."""
+    return glob.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_").replace("*", "%")
+
+
 def page_out(items: list[Any], total: int, page: Page) -> dict[str, Any]:
     return {"items": items, "total": total, "limit": page.limit, "offset": page.offset}
 
