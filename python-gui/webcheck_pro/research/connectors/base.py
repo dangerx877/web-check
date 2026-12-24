@@ -14,12 +14,18 @@ or stored. Credentials and options always live on the parent connector.
 from __future__ import annotations
 
 import datetime as _dt
+import re
 from typing import Any, ClassVar
 
 from ...platform.connectors import Connector, ConnectorNotReady, ConnectorState
 from ...platform.http import DeadlineExceeded, HttpError, HttpResponse, ResponseTooLarge, ScopeError, TransportError
 from ...platform.privacy import Provenance, VerificationStatus
 from ..records import OrgBundle, OrgRecord, SourceRecord
+
+
+#: query parameters that carry credentials (OpenCorporates ``api_token``, OpenAlex ``api_key`` …)
+_SECRET_QS_RE = re.compile(r"([?&](?:api_?token|api_?key|access_?token|apikey|key|token)=)[^&\s#'\"]{1,4096}",
+                           re.IGNORECASE)
 
 
 class ResearchError(Exception):
@@ -63,11 +69,37 @@ class ResearchConnector(Connector):
     # ------------------------------------------------------------ helpers --
     def provenance(self, url: str, *, method: str = "api", note: str = "",
                    retrieved_at: _dt.datetime | None = None, reliability: float | None = None) -> Provenance:
+        """Provenance for a record from this source. ``note`` defaults to the source's attribution notice,
+        so every record carries the attribution its licence requires (OGL, ODbL, CC BY-NC …)."""
         kw: dict[str, Any] = {}
         if retrieved_at is not None:
             kw["retrieved_at"] = retrieved_at
         return Provenance(self.name, url, method=method, reliability=self.reliability if reliability is None
-                          else reliability, license=self.license, note=note, **kw)
+                          else reliability, license=self.license, note=note or self.attribution, **kw)
+
+    def redact(self, message: Any) -> str:
+        """Remove configured credential values and credential query parameters from a message.
+
+        Error strings from the HTTP layer can contain the full request URL; sources that take their key as
+        a query parameter (OpenCorporates, OpenAlex premium) would otherwise leak it to the UI and logs."""
+        msg = str(message)
+        for f in self.credential_fields:
+            try:
+                val = self.credential(f.name)
+            except Exception:  # noqa: BLE001 - secret store unavailable: masking below still applies
+                val = None
+            if val and len(val) >= 4:
+                msg = msg.replace(val, "***")
+        return _SECRET_QS_RE.sub(r"\1***", msg)
+
+    @staticmethod
+    def expect_dict(data: Any, what: str = "response") -> dict:
+        """Schema-drift guard: ``data`` must be a JSON object (``None`` → ``{}``)."""
+        if data is None:
+            return {}
+        if not isinstance(data, dict):
+            raise ResearchError(f"unexpected {what} format (expected a JSON object, got {type(data).__name__})")
+        return data
 
     @property
     def verification(self) -> str:
@@ -90,32 +122,39 @@ class ResearchConnector(Connector):
             return False
 
     def request_json(self, url: str, *, params: dict | None = None, headers: dict | None = None,
-                     allow_404: bool = False, what: str = "") -> Any:
-        """GET JSON with source-specific error messages (auth, rate limit, not found)."""
+                     allow_404: bool = False, what: str = "", expect: type | tuple[type, ...] | None = dict) -> Any:
+        """GET JSON with source-specific error messages (auth, rate limit, not found).
+
+        ``expect`` is the JSON type the caller parses (object by default): a response of another shape
+        (schema change, HTML error page served as JSON, …) raises a clear :class:`ResearchError` instead of
+        an ``AttributeError`` deep inside a parser."""
         try:
             resp = self.http().get(url, params=params, headers={"Accept": "application/json", **(headers or {})})
         except ScopeError as e:
-            raise ResearchError(f"{self.label}: request blocked by the outbound scope guard ({e})") from None
+            raise ResearchError(self.redact(f"{self.label}: request blocked by the outbound scope guard ({e})")) from None
         except (DeadlineExceeded, TransportError) as e:
-            raise ResearchError(f"{self.label}: network error – {e}") from None
+            raise ResearchError(self.redact(f"{self.label}: network error – {e}")) from None
         except ResponseTooLarge:
             raise ResearchError(f"{self.label}: response too large") from None
         except HttpError as e:
-            raise ResearchError(f"{self.label}: {e}") from None
+            raise ResearchError(self.redact(f"{self.label}: {e}")) from None
         if resp.status == 404 and allow_404:
             return None
         self.check_response(resp, what=what)
         try:
-            return resp.json()
+            data = resp.json()
         except ValueError:
             raise ResearchError(f"{self.label}: invalid JSON response") from None
+        if expect is not None and data is not None and not isinstance(data, expect):
+            raise ResearchError(f"{self.label}: unexpected response format ({type(data).__name__})")
+        return data
 
     def get_raw(self, url: str, *, params: dict | None = None, headers: dict | None = None,
                 allow_404: bool = False) -> HttpResponse | None:
         try:
             resp = self.http().get(url, params=params, headers=headers or {})
         except HttpError as e:
-            raise ResearchError(f"{self.label}: {e}") from None
+            raise ResearchError(self.redact(f"{self.label}: {e}")) from None
         if resp.status == 404 and allow_404:
             return None
         self.check_response(resp)
@@ -179,7 +218,7 @@ class ResearchConnector(Connector):
                 if isinstance(v, dict):
                     msg = str(v.get("message") or v.get("type") or "")
                     break
-        msg = " ".join(str(msg).split())[:300]
+        msg = _SECRET_QS_RE.sub(r"\1***", " ".join(str(msg).split()))[:300]
         return f" – {msg}" if msg else ""
 
     # --------------------------------------------------------- interface --

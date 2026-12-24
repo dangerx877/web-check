@@ -36,8 +36,11 @@ from .models import (ResearchDirectory, ResearchOrganisation, ResearchOrgFact, R
                      ResearchPublication, ResearchRelationship, ResearchRole, ResearchSavedSearch,
                      ResearchSourceRecord, ResearchWorkspace, ResearchWorkspaceItem)
 from .records import (STRONG_ID_SCHEMES, OrgBundle, OrgRecord, OrgRef, PublicationRecord, RoleRecord, SearchOutcome,
-                      SourceRecord, SourceResult, canonical_json)
+                      SourceRecord, SourceResult, canonical_json, normalize_identifier, normalize_jurisdiction)
 
+#: identifier schemes used to resolve a record to an existing organisation. Tickers are reassigned after
+#: delistings and domains are shared by group companies, so those are kept as facts but never merge.
+MATCH_SCHEMES = frozenset((*STRONG_ID_SCHEMES, "isin", "ein", "grid"))
 NS_ORG = "research_org"
 NS_PUB = "research_pub"
 NS_ROLE = "research_role"
@@ -257,13 +260,16 @@ class ResearchService:
             if not v:
                 continue
             if scheme == "company_number":
-                if not jurisdiction:
+                jur = normalize_jurisdiction(jurisdiction)
+                if not jur:
                     continue
-                v = f"{jurisdiction.lower()}:{v.upper()}"
-            elif scheme in ("lei", "cik", "uk_company_number", "npi", "isin", "ein"):
-                v = v.upper()
-            elif scheme == "github_login":
-                v = v.lower()
+                v = f"{jur}:{v.upper()}"
+            else:
+                # one spelling per scheme, so e.g. a ROR id from OpenAlex, Wikidata and ROR itself (or a CIK
+                # from SEC and Wikidata) resolves to the same organisation; invalid values are not used
+                v = normalize_identifier(scheme, v)
+                if not v:
+                    continue
             out.append((scheme, v))
         return out
 
@@ -276,6 +282,8 @@ class ResearchService:
             pairs.append((f"ref:{source}", norm_name(name)[:500] or "?"))
         org = None
         for scheme, value in pairs:
+            if scheme not in MATCH_SCHEMES and not scheme.startswith(("src:", "ref:")):
+                continue        # weak identifiers (ticker, domain, …) are stored but never used to merge
             row = s.execute(select(ResearchOrgIdentifier).where(ResearchOrgIdentifier.scheme == scheme,
                                                                 ResearchOrgIdentifier.value == value)).scalar_one_or_none()
             if row is not None:
@@ -569,6 +577,19 @@ class ResearchService:
                    "merged_ids": [r for (r,) in s.execute(select(ResearchOrganisation.id).where(
                        ResearchOrganisation.merged_into_id == org.id))]}
             out["roles"] = self._roles(s, org.id) if include_people else []
+            out["attributions"] = self.attributions({f.source for f in facts} | {r.get("source", "") for r in rels})
+        return out
+
+    def attributions(self, sources: Iterable[str]) -> list[dict[str, str]]:
+        """Attribution + licence notice for each source (required by e.g. OGL, ODbL and CC BY-NC data)."""
+        out = []
+        for name in sorted({x for x in sources if x}):
+            try:
+                c = self.connector(name)
+            except KeyError:
+                continue
+            out.append({"source": name, "label": c.label, "attribution": c.attribution, "license": c.license,
+                        "homepage": c.homepage})
         return out
 
     def _relationships(self, s: Any, org_id: int) -> list[dict]:

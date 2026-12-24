@@ -1,0 +1,477 @@
+{
+ "limit": 10,
+ "offset": 0,
+ "total": {
+  "value": 2,
+  "relation": "eq"
+ },
+ "results": [
+  {
+   "id": "NK-abdzbEBkqyT29GyREbiURZ",
+   "caption": "LLC CST",
+   "schema": "Company",
+   "datasets": [
+    "mc_fund_freezes",
+    "ca_dfatd_sema_sanctions",
+    "eu_journal_sanctions",
+    "eu_sanctions_map",
+    "au_dfat_sanctions",
+    "gb_coh_disqualified",
+    "permid",
+    "ua_nsdc_sanctions",
+    "fr_tresor_gels_avoir",
+    "ext_ru_egrul",
+    "us_trade_csl",
+    "ua_war_sanctions",
+    "jp_meti_ru",
+    "us_ofac_sdn",
+    "nz_russia_sanctions",
+    "be_fod_sanctions",
+    "us_sam_exclusions",
+    "gb_fcdo_sanctions",
+    "tw_shtc",
+    "eu_fsf",
+    "ch_seco_sanctions",
+    "jp_mof_sanctions"
+   ],
+   "referents": [
+    "ua-nsdc-15802-tovaristvo-z-obmezenou-vidpovidalnistu-cst",
+    "usgsa-s4mrvqj37",
+    "gb-hmt-15734",
+    "usgsa-s4mrvqgq0",
+    "NK-YFPY6R4uKcoUo468NxpkCe",
+    "eu-oj-f1790a4947b68cd4dc43375f715f302c226bbf13",
+    "ja-mof-99ad97b118908b6ef63c20902c23230837bef7f3",
+    "usgsa-s4mrvqgq5",
+    "ua-ws-entity-672",
+    "ch-seco-64030",
+    "trade-csl-077a83bfff395e7f05cc00c35f17b5abde3dd28cfd4dae01c4f7e24f",
+    "nz-ru-ent-388-limited-liability-company-zala-aero",
+    "tw-shtc-1e78f6e6dfa7a48b20e65002c4b17d858e4b2c0e",
+    "ru-inn-1841015504",
+    "eu-oj-69adf44520d5019ea629c8323fbeb21758915acb",
+    "usgsa-51dc4d8171fcf20c903bc03f574fd88c44c432e6",
+    "eu-sancmap-158b771223810e56a0f4a25591594906dfef9acb",
+    "nz-ru-ent-356-llc-cst",
+    "fr-ga-7061",
+    "jp-meti-ru-85bace395c0beba0d3f649b5775715a734621e6f",
+    "usgsa-s4mrvqqml",
+    "usgsa-s4mrvqj3d",
+    "ofac-45928",
+    "nz-ru-ent-465-limited-liability-company-zala-aero",
+    "tw-shtc-2604da07c4303691dd4e88c5f749bd29148afacd",
+    "gb-fcdo-rus1712",
+    "ch-seco-69730",
+    "mc-freezes-6563e830f901643ba630a9e332c2f97a85a74d2f",
+    "eu-fsf-eu-10394-69",
+    "ofac-45934",
+    "ua-ws-f4ee4ff34872f73d30a6d4640934c5d490bf5ca4",
+    "gb-coh-5hkgs5pjjd-jltcuuvterudfxrc",
+    "usgsa-da69b6a61abad58800c451417473930568ba3055",
+    "ch-seco-63817",
+    "tw-shtc-83667d7cd4d62921e62b3ef8020cae186d3ce411",
+    "mc-freezes-8aa489a5682ed79845dc5a8d53a68cb48096f37a",
+    "permid-5062453043",
+    "fr-ga-6775",
+    "ca-sema-0517a6b921ecbe90e0bd145f8562b645ea33ada9",
+    "usgsa-s4mrvqpbl",
+    "eu-fsf-eu-10966-20",
+    "be-fod-a26d219b4af0f1d71690ee993055a1a6becf4f89",
+    "eu-oj-896c38550e51e7a1d343e1da1eee7d9be74da739",
+    "au-dfat-7468-llc-cst",
+    "usgsa-09c52835e15d261c6d9735dd1fcc9c654d5932fd"
+   ],
+   "target": true,
+   "first_seen": "2023-04-20T10:50:14",
+   "last_seen": "2026-04-29T12:53:04",
+   "last_change": "2026-04-24T10:57:01",
+   "properties": {
+    "address": [
+     "118 40 Let Pobedy Street, Izhevsk, 426072",
+     "130 VOROVSKOGO ST., IZHEVSK, 436063",
+     "Pereulok Perunovskiy, 3, 2, 3, 21, Moscow, 127055, Russia",
+     "P.O. Box 9050, Izhevsk, Russian Federation, 426011",
+     "3 Perunovsky Per., Building 2, Floor 3, Room 21, Moscow, 127055",
+     "УЛ СТРЕЛЕЦКАЯ Д. 6, Г.МОСКВА, 127018",
+     "P.O. Box 9050, UR, Izhevsk, Russian Federation, 426011",
+     "130 Vorovskogo st., Izhevsk, Udmurt Republic, 436063, Russia",
+     "130 Vorovskogo St., Izhevsk, 436063",
+     "3/2 Perunovsky Lane, Floor 3, Room 21, Moscow, 127055",
+     "УЛ. СТРЕЛЕЦКАЯ Д. 6, Г.МОСКВА, 127018",
+     "130 Vorovskogo st. Izhevsk, 426063, Russia",
+     "PO Box 9050, UR, Izhevsk, RUSSIAN FEDERATION, 426011",
+     "3 Perunovsky Per., Building 2, Floor 3, Room 21, Moscow, 127055, Russia.",
+     "130 Vorovskogo St. Izhevsk, Russia, 426063",
+     "3 Perunovsky Per., Building 2, Floor 3, Room 21 Moscow 127055 RU",
+     "9 SALYAMA ADILYA ST., OFFICE 3, MOSCOW, 123154",
+     "3/2 Perunovsky Lane, Floor 3, Room 21, Moscow, 127055, Russia",
+     "D. 2 etazh 5 kom. 7, per. Institutski, Moscow, 127030, Russia",
+     "118 40 Let Pobedy Street Izhevsk Udmurt Republic 426072 RU",
+     "D. 2 etazh 5 kom. 7, per. Institutski, Moscow, 127030",
+     "Vn.Ter.G. Munitsipal'nyi Okrug Mar'ina Roshcha, Institutskiy Per., D. 2, Etazh 5, Kom. 7, MOSCOW, MOSCOW, 127030, Russia",
+     "9 Salyama Adilya St., Office 3 Moscow 123154 Russia",
+     "118 40 Let Pobedy Street, Izhevsk, Udmurt Republic, 426072, Russia",
+     "Російська Федерація, 127018, м. Москва, вул. Стрілецька, буд. 6 (Российская Федерация, 127018, г. Москва, ул. Стрелецкая, д. 6)",
+     "130 Vorovskogo st., Izhevsk, Russia, 426063",
+     "426011, UR, Izhevsk, PO Box 9050",
+     "127018, Moscow, Streletskaya Street, building 6",
+     "9 Salyama Adilya St., Office 3, Moscow, 123154"
+    ],
+    "alias": [
+     "TsST",
+     "（別称、有限会社TsST、有限会社CST、ザラ・アエロ）",
+     "ZALA AERO GROUP—Unmanned Systems",
+     "ザラ",
+     "ЗАЛА АЭРО",
+     "ザラ・アエロ・グループ無人システム",
+     "A-Level Aerosystems",
+     "Cuideachta faoi Dhliteanas Teoranta",
+     "Zala Aero",
+     "TsST Limited",
+     "Zala Aero Group",
+     "ザラ・アエロ・グル ープ有限会社",
+     "ZALA Aero Group Limited Liability Company",
+     "sociedad de responsabilidad limitada CST",
+     "Tovarystvo z obmezhenoiu vidpovidalnistiu \"TsST\"",
+     "„CST” KFT.",
+     "LLC CST",
+     "CST Limited",
+     "ООО ЦСТ",
+     "ZALA AERO GROUP – Bespilotniye Sistemy",
+     "TsST Limited Liability Company",
+     "ZALA AERO GROUP—Bespilotniye Sistemy",
+     "ZALA Aero LLC",
+     "ООО «ТССТ», ЗАЛА АЭРО ГРУП",
+     "A-Level Aerosystems CST LLC",
+     "ZALA AERO GROUP – Unmanned Systems",
+     "ザラ・アエロ",
+     "LLC TSST",
+     "CST有限会社",
+     "エーレベル航空システムズ",
+     "ZALA Aero Group",
+     "TsST有限 会社",
+     "ООО «ЦСТ»",
+     "SOCIÉTÉ À RESPONSABILITÉ LIMITÉE “CST”",
+     "Limited Liability Company CST"
+    ],
+    "name": [
+     "Товариство з обмеженою відповідальністю \"ЦСТ\"",
+     "Общество С Ограниченной Ответственностью ЦСТ",
+     "A Level Aerosystems CST LLC",
+     "Cuideachta faoi Dhliteanas Teoranta",
+     "LLC TSST, ZALA AERO GROUP",
+     "Zala Aero",
+     "Zala Aero Group",
+     "LIMITED LIABILITY COMPANY CST",
+     "sociedad de responsabilidad limitada CST",
+     "„CST” KFT.",
+     "LLC CST",
+     "ザラ・アエロ・グループ",
+     "TsST OOO",
+     "Limited Liability Company \"CST\"",
+     "LLC “CST”",
+     "Groupe Zala Aero",
+     "Общество с ограниченной ответственностью \"ЦСТ\"",
+     "LLC CST (Zala Aero Group)",
+     "Общество с Ограниченной Ответственностью «ЦСТ»",
+     "ООО “ЦСТ”",
+     "Общество С Ограниченной Ответственностью Зала Аэро",
+     "エーレベル航空システムズCST有限会社",
+     "Limited Liability Company Zala Aero",
+     "SOCIÉTÉ À RESPONSABILITÉ LIMITÉE “CST”"
+    ],
+    "programId": [
+     "UA-WS-MILIND",
+     "AU-RUSSIA",
+     "US-BIS-EL",
+     "UA-SA1644",
+     "US-RUSHAR",
+     "NZ-RSA2022",
+     "CA-SEMA",
+     "SECO-UKRAINE",
+     "UA-WS-UAVS",
+     "GB-RUS",
+     "EU-UKR"
+    ],
+    "createdAt": [
+     "2023-02-24"
+    ],
+    "topics": [
+     "sanction",
+     "debarment",
+     "export.control",
+     "poi",
+     "corp.disqual"
+    ],
+    "notes": [
+     "manufactures and supplies UAVs",
+     "Type of entity: Limited Liability Company (LLC)",
+     "Russian-based manufacturer of unmanned aerial vehicles (UAVs)",
+     "(also ZALA AERO GROUP, ZALA AERO GROUP)",
+     "LLC “CST”, part of the Kalashnikov Group, is a Russian company that manufactures and supplies UAVs, in particular “Lancet UAV” and “KYB-UAV”, which have been used by the Russian military in its war of aggression of Ukraine. LLC “CST” is therefore supporting materially actions which undermine and threaten the territorial integrity, sovereignty and independence of Ukraine.",
+     "Associated entity: JCS Kalashnikov Concern",
+     "1841015504 (fiscalcode-National Fiscal Code) (Tax identification number)",
+     "Type of entity: limited liability company (LLC)",
+     "Registration number: 1101841007938",
+     "Type of entity: Limited Liability Company\nPrincipal place of business: Russian Federation\nAssociated entities: JCS Kalashnikov Concern",
+     "Entité associée: société par actions Kalashnikov Concern",
+     "(Date of UN designation: 2023-12-18)",
+     "Tax identification number: 1841015504",
+     "Disqualified",
+     "Website: http://zala-aero.com/",
+     "Registration number: 1841015504",
+     "Place of registration: Russia",
+     "Associated entities: JCS Kalashnikov Concern",
+     "Drone and munitions manufacture and supplier.",
+     "The Director Disqualification Sanction was imposed on 09/04/2025.",
+     "Russian Unmanned Aerial Vehicle (UAV) manufacturer",
+     "Le groupe Zala Aero, qui fait partie du groupe Kalashnikov, est une entreprise russe qui fabrique et fournit des UAV, en particulier les modèles \"Lancet UAV\" et \"KYB-UAV\", qui ont été utilisés par l’armée russe dans sa guerre d’agression contre l’Ukraine. Par conséquent, Zala Aero apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et  ’indépendance de l’Ukraine.",
+     "Type d’entité: société à responsabilité limitée (SARL) (LLC)\nLieu d’enregistrement: RUSSIE\nNuméro d’enregistrement: 1101841007938\nDate d’enregistrement: 24/12/2010\nNuméro d’identification fiscale: 1841015504\nEntités associées: société par actions (JSC) Kalashnikov Concern",
+     "Adresse: 426011, UR, Izhevsk, PO Box 9050\nType d’entité: société à responsabilité limitée (SARL)\nLieu d’enregistrement: RUSSIE\nDate d’enregistrement: 24/12/2010\nNuméro d’enregistrement: 1841015504\nEntité associée: société par actions Kalashnikov Concern",
+     "1101841007938 (regnumber-Registration Number)  (on 2010-12-24)(Place of registration: Russian Federation)",
+     "(also LIMITED LIABILITY COMPANY ZALA AERO)",
+     "Entités associées: société par actions (JSC) Kalashnikov Concern - LLC “CST”, qui fait partie du groupe Kalashnikov, est une entreprise russe qui fabrique et fournit des UAV, en particulier les modèles “Lancet UAV” et “KYB-UAV”, qui ont été utilisés par l’armée russe dans sa guerre d’agression contre l’Ukraine. Par conséquent, LLC “CST” apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+     "Zala Aero Group, part of the Kalashnikov Group, is a Russian company that manufactures and supplies UAVs, in particular “Lancet UAV” and “KYB-UAV”, which have been used by the Russian military in its war of aggression of Ukraine. Zala Aero is therefore supporting materially actions which undermine and threaten the territorial integrity, sovereignty and independence of Ukraine."
+    ],
+    "sourceUrl": [
+     "https://www.meti.go.jp/policy/external_economy/trade_control/02_export/17_russia/250912_list_russia_tokutei.pdf",
+     "https://war-sanctions.gur.gov.ua/uav/companies/672",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
+     "https://war-sanctions.gur.gov.ua/components/companies/672",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7061",
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45934",
+     "https://war-sanctions.gur.gov.ua/rostec/companies/672",
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45928",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D0931",
+     "https://permid.org/1-5062453043",
+     "https://war-sanctions.gur.gov.ua/tools/companies/672",
+     "https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/5HKgS5PJJD-JlTcUUvteRuDfXrc",
+     "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=6775"
+    ],
+    "country": [
+     "ru"
+    ],
+    "modifiedAt": [
+     "2025-04-22"
+    ],
+    "incorporationDate": [
+     "2010-12-24"
+    ],
+    "registrationNumber": [
+     "1091841000624",
+     "1841015504",
+     "1101841007938"
+    ],
+    "taxNumber": [
+     "1841015504",
+     "1841001815"
+    ],
+    "email": [
+     "info@zala.ru",
+     "20shrhrabota@gmail.com",
+     "info@zala.aero",
+     "info@zala-aero.com"
+    ],
+    "website": [
+     "http://zala-aero.com/",
+     "https://zala-aero.com/"
+    ],
+    "ogrnCode": [
+     "1101841007938"
+    ],
+    "kppCode": [
+     "771501001"
+    ],
+    "jurisdiction": [
+     "ru"
+    ],
+    "innCode": [
+     "1841015504"
+    ],
+    "legalForm": [
+     "Общества с ограниченной ответственностью",
+     "société à responsabilité limitée (SARL)",
+     "société à responsabilité limitée (SARL) (LLC)"
+    ],
+    "summary": [
+     "Limited Liability Company (LLC)"
+    ],
+    "phone": [
+     "+7 (3412) 43-05-05; +7 (951) 210-81-28; +7 (912) 769-33-11"
+    ],
+    "status": [
+     "Active"
+    ],
+    "permId": [
+     "5062453043"
+    ],
+    "abbreviation": [
+     "CST LLC",
+     "CST, OOO",
+     "CST",
+     "ZALA"
+    ],
+    "weakAlias": [
+     "TsST LLC",
+     "CST, OOO",
+     "OOO TSST",
+     "CST LLC",
+     "CST",
+     "TsST, OOO",
+     "ZALA",
+     "Limited Liability Company CST"
+    ],
+    "uniqueEntityId": [
+     "M52TNV23BGX4",
+     "RRR6K5DPDY46",
+     "RS9VFC5JZJE6"
+    ]
+   }
+  },
+  {
+   "id": "NK-2Tbri3s6GgNtAwsSXh4qpL",
+   "caption": "Maria Aleksandrovna Osetrova",
+   "schema": "Person",
+   "datasets": [
+    "gb_coh_disqualified",
+    "us_sam_exclusions",
+    "gb_fcdo_sanctions",
+    "us_ofac_sdn",
+    "ua_nsdc_sanctions",
+    "ext_ru_egrul",
+    "us_trade_csl"
+   ],
+   "referents": [
+    "ua-nsdc-26852-zaharova-maria-oleksandrivna",
+    "usgsa-s4mrvqj4l",
+    "usgsa-s4mrvqqn4",
+    "usgsa-1e07537683a155efd2dc237b889493f7b83b2a26",
+    "usgsa-s4mrvqgrc",
+    "usgsa-s4mrvqqn5",
+    "ofac-46001",
+    "usgsa-66aba86d64ae7dd88b1a552ed056e48db9e9139d",
+    "usgsa-s4mrvqpc4",
+    "usgsa-s4mrvqpc5",
+    "gb-coh-ujzqm0vwzknoovjrqsl98ddfzck",
+    "ru-inn-183116181362",
+    "usgsa-e1c2b06d4a850bf05ce02ade394f68ca4d9e24e6",
+    "gb-fcdo-rus2053",
+    "gb-hmt-16273"
+   ],
+   "target": true,
+   "first_seen": "2023-11-02T16:38:16",
+   "last_seen": "2026-04-29T12:53:04",
+   "last_change": "2026-04-29T07:55:02",
+   "properties": {
+    "country": [
+     "ru"
+    ],
+    "firstName": [
+     "Mariya Aleksandrovna",
+     "Mariya",
+     "Maria",
+     "Maria Aleksandrovna",
+     "Мария"
+    ],
+    "fatherName": [
+     "АЛЕКСАНДРОВНА"
+    ],
+    "innCode": [
+     "183116181362"
+    ],
+    "name": [
+     "OSETROVA, Maria Aleksandrovna",
+     "Maria Aleksandrovna OSETROVA",
+     "Maria Aleksandrovna Osetrova",
+     "Mariya ZAKHAROVA",
+     "Zakharova Mariia",
+     "Мария Александровна Осетрова",
+     "Mariya Aleksandrovna OSETROVA",
+     "Захарова Марія Олександрівна",
+     "МАРИЯ АЛЕКСАНДРОВНА ЗАХАРОВА",
+     "Захарова Мария Александровна",
+     "Mariya Aleksandrovna ZAKHAROVA",
+     "Maria Aleksandrovna ZAKHAROVA"
+    ],
+    "lastName": [
+     "Osetrova",
+     "Zakharova",
+     "ZAKHAROVA",
+     "OSETROVA",
+     "Захарова",
+     "Осетрова"
+    ],
+    "birthDate": [
+     "1988-01-07"
+    ],
+    "notes": [
+     "The Director Disqualification Sanction was imposed on 09/04/2025.",
+     "(also  Maria Aleksandrovna OSETROVA )",
+     "Disqualified",
+     "(also  Mariya Aleksandrovna OSETROVA ,  Mariya Aleksandrovna OSETROVA ,  Maria Aleksandrovna ZAKHAROVA ,  Maria Aleksandrovna ZAKHAROVA )"
+    ],
+    "sourceUrl": [
+     "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/ujZQM0vwzknOOVjrqsL98DDfzCk",
+     "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=46001"
+    ],
+    "topics": [
+     "debarment",
+     "corp.disqual",
+     "sanction"
+    ],
+    "nationality": [
+     "ru"
+    ],
+    "idNumber": [
+     "183116181362"
+    ],
+    "birthPlace": [
+     "Russia",
+     "Izhevsk"
+    ],
+    "programId": [
+     "UA-SA1644",
+     "US-RUSHAR",
+     "GB-RUS"
+    ],
+    "gender": [
+     "female"
+    ],
+    "citizenship": [
+     "ru"
+    ],
+    "alias": [
+     "Zakharova Mariia Oleksandrivna",
+     "Mariya Aleksandrovna Osetrova"
+    ],
+    "addressEntity": [
+     "addr-bb65387b6e14a1dba2427e79358ba418377b9f28"
+    ],
+    "previousName": [
+     "Maria Aleksandrovna Zakharova",
+     "Мария Александровна Захарова"
+    ],
+    "middleName": [
+     "Aleksandrovna",
+     "Александровна"
+    ],
+    "taxNumber": [
+     "183116181362"
+    ],
+    "address": [
+     "IZHEVSK, 426008",
+     "272 Pushkinskaya St., Apt. 41, Izhevsk, 426008"
+    ],
+    "uniqueEntityId": [
+     "M83QKJMENEF9",
+     "RXZPZ2YDX8L8",
+     "M84WHZDNV4K8"
+    ],
+    "createdAt": [
+     "2025-02-13"
+    ]
+   }
+  }
+ ],
+ "facets": {}
+}

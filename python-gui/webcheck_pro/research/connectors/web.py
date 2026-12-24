@@ -366,7 +366,7 @@ class NominatimConnector(ResearchConnector):
         params: dict[str, Any] = {"q": q, "format": "jsonv2", "limit": 1}
         if re.fullmatch(r"[A-Za-z]{2}", country or ""):
             params["countrycodes"] = country.lower()
-        data = self.request_json(base.rstrip("/") + "/search", params=params) or []
+        data = self.request_json(base.rstrip("/") + "/search", params=params, expect=list) or []
         if not isinstance(data, list) or not data:
             return None
         c = valid_coords(data[0].get("lat"), data[0].get("lon"))

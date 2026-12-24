@@ -22,7 +22,12 @@ Identifier schemes used in ``identifiers`` dicts (keys are stable – the analys
 ``lei`` (ISO 17442), ``cik`` (SEC, 10-digit zero padded), ``company_number`` (+ ``jurisdiction``),
 ``uk_company_number`` (Companies House), ``opencorporates_url``, ``wikidata_qid`` (``Q…``),
 ``github_login``, ``ror`` (``https://ror.org/…``), ``openalex_id`` (``I…``), ``npi``, ``isin``,
-``ein``, ``ticker``, ``grid``, ``domain`` (website host).
+``ein``, ``ticker``, ``grid``, ``domain`` (website host), ``isni``, ``fundref``, ``opensanctions_id``
+(OpenSanctions canonical entity id, ``NK-…`` or source-prefixed).
+
+:func:`normalize_identifier` gives every scheme one canonical spelling (``https://ror.org/<id>`` in
+lower case, upper-case QIDs/LEIs, 10-digit CIKs, …) so the same organisation reported by different
+sources resolves to one local record.
 """
 
 from __future__ import annotations
@@ -30,6 +35,7 @@ from __future__ import annotations
 import datetime as _dt
 import hashlib
 import json
+import re
 from dataclasses import asdict, dataclass, field
 from typing import Any, Iterable
 
@@ -37,7 +43,7 @@ from ..platform.privacy import Provenance, VerificationStatus
 
 #: identifier schemes that uniquely identify an organisation (used for deterministic merging)
 STRONG_ID_SCHEMES = ("lei", "cik", "uk_company_number", "opencorporates_url", "wikidata_qid", "github_login",
-                     "ror", "openalex_id", "npi", "company_number")
+                     "ror", "openalex_id", "npi", "company_number", "opensanctions_id")
 
 #: role kinds a RoleRecord may have (anything else is rejected)
 ROLE_KINDS = ("officer", "director", "secretary", "psc", "reporting_owner", "licensed_provider",
@@ -52,6 +58,69 @@ ADDRESS_TYPES = ("registered", "headquarters", "business", "mailing", "practice_
 
 EVENT_CATEGORIES = ("founded", "dissolved", "filing", "officer_appointed", "officer_resigned", "name_change",
                     "relationship", "registration", "publication", "other")
+
+
+_ROR_RE = re.compile(r"^0[0-9a-hjkmnp-tv-z]{6}[0-9]{2}$")
+_QID_RE = re.compile(r"^Q[1-9][0-9]{0,11}$")
+_OA_RE = re.compile(r"^[WAISCPFT][0-9]{1,12}$")
+_OC_RE = re.compile(r"^([a-z]{2}(?:_[a-z0-9]{2,3})?)/([^/?#\s]{1,60})$")
+
+
+def normalize_jurisdiction(j: Any) -> str:
+    """``"us_de"``, ``"US-DE"`` and ``" us-de "`` → ``"us-de"`` (registry jurisdiction key)."""
+    return " ".join(str(j or "").split()).lower().replace("_", "-")[:20]
+
+
+def normalize_identifier(scheme: str, value: Any) -> str:
+    """Canonical form of an organisation identifier ('' if the value is not valid for the scheme).
+
+    Different sources spell the same identifier differently (``03vek6s52`` vs ``https://ror.org/03vek6s52``,
+    ``320193`` vs ``0000320193``, ``gb/00102498`` vs ``https://opencorporates.com/companies/gb/00102498``);
+    merging by identifier only works when every source's value goes through this function first.
+    """
+    v = " ".join(str(value or "").split())[:500]
+    if not v:
+        return ""
+    if scheme == "ror":
+        low = v.lower()
+        for pre in ("https://ror.org/", "http://ror.org/", "ror.org/"):
+            if low.startswith(pre):
+                low = low[len(pre):]
+        return f"https://ror.org/{low}" if _ROR_RE.match(low) else ""
+    if scheme == "wikidata_qid":
+        q = v.rsplit("/", 1)[-1].upper()
+        return q if _QID_RE.match(q) else ""
+    if scheme == "openalex_id":
+        o = v.rsplit("/", 1)[-1].upper()
+        return o if _OA_RE.match(o) else ""
+    if scheme == "cik":
+        c = v.upper().removeprefix("CIK").strip()
+        return c.zfill(10) if c.isdigit() and len(c) <= 10 and int(c) > 0 else ""
+    if scheme == "lei":
+        u = v.upper().replace(" ", "")
+        return u if len(u) == 20 and u.isalnum() else ""
+    if scheme == "opencorporates_url":
+        low = v.lower()
+        for pre in ("https://opencorporates.com/companies/", "http://opencorporates.com/companies/",
+                    "https://api.opencorporates.com/v0.4/companies/", "opencorporates.com/companies/"):
+            if low.startswith(pre):
+                low = low[len(pre):]
+                break
+        m = _OC_RE.match(low.strip("/"))
+        return f"https://opencorporates.com/companies/{m.group(1)}/{m.group(2)}" if m else ""
+    if scheme == "github_login":
+        return v.lower()
+    if scheme in ("uk_company_number",):
+        u = v.upper().replace(" ", "")
+        return u.zfill(8) if u.isdigit() and len(u) < 8 else u
+    if scheme in ("npi", "isin", "ein", "grid", "ticker", "bic"):
+        return v.upper()
+    if scheme == "isni":
+        d = v.replace(" ", "").upper()
+        return d if len(d) == 16 else ""
+    if scheme == "domain":
+        return v.lower().removeprefix("www.").rstrip(".")
+    return v
 
 
 def _prov_dict(p: Provenance) -> dict[str, Any]:

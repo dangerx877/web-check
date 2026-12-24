@@ -1,0 +1,2277 @@
+{
+ "id": "NK-abdzbEBkqyT29GyREbiURZ",
+ "caption": "LLC CST",
+ "schema": "Company",
+ "datasets": [
+  "mc_fund_freezes",
+  "ca_dfatd_sema_sanctions",
+  "eu_journal_sanctions",
+  "eu_sanctions_map",
+  "au_dfat_sanctions",
+  "gb_coh_disqualified",
+  "permid",
+  "ua_nsdc_sanctions",
+  "fr_tresor_gels_avoir",
+  "ext_ru_egrul",
+  "us_trade_csl",
+  "ua_war_sanctions",
+  "jp_meti_ru",
+  "us_ofac_sdn",
+  "nz_russia_sanctions",
+  "be_fod_sanctions",
+  "us_sam_exclusions",
+  "gb_fcdo_sanctions",
+  "tw_shtc",
+  "eu_fsf",
+  "ch_seco_sanctions",
+  "jp_mof_sanctions"
+ ],
+ "referents": [
+  "ua-nsdc-15802-tovaristvo-z-obmezenou-vidpovidalnistu-cst",
+  "usgsa-s4mrvqj37",
+  "gb-hmt-15734",
+  "usgsa-s4mrvqgq0",
+  "NK-YFPY6R4uKcoUo468NxpkCe",
+  "eu-oj-f1790a4947b68cd4dc43375f715f302c226bbf13",
+  "ja-mof-99ad97b118908b6ef63c20902c23230837bef7f3",
+  "usgsa-s4mrvqgq5",
+  "ua-ws-entity-672",
+  "ch-seco-64030",
+  "trade-csl-077a83bfff395e7f05cc00c35f17b5abde3dd28cfd4dae01c4f7e24f",
+  "nz-ru-ent-388-limited-liability-company-zala-aero",
+  "tw-shtc-1e78f6e6dfa7a48b20e65002c4b17d858e4b2c0e",
+  "ru-inn-1841015504",
+  "eu-oj-69adf44520d5019ea629c8323fbeb21758915acb",
+  "usgsa-51dc4d8171fcf20c903bc03f574fd88c44c432e6",
+  "eu-sancmap-158b771223810e56a0f4a25591594906dfef9acb",
+  "nz-ru-ent-356-llc-cst",
+  "fr-ga-7061",
+  "jp-meti-ru-85bace395c0beba0d3f649b5775715a734621e6f",
+  "usgsa-s4mrvqqml",
+  "usgsa-s4mrvqj3d",
+  "ofac-45928",
+  "nz-ru-ent-465-limited-liability-company-zala-aero",
+  "tw-shtc-2604da07c4303691dd4e88c5f749bd29148afacd",
+  "gb-fcdo-rus1712",
+  "ch-seco-69730",
+  "mc-freezes-6563e830f901643ba630a9e332c2f97a85a74d2f",
+  "eu-fsf-eu-10394-69",
+  "ofac-45934",
+  "ua-ws-f4ee4ff34872f73d30a6d4640934c5d490bf5ca4",
+  "gb-coh-5hkgs5pjjd-jltcuuvterudfxrc",
+  "usgsa-da69b6a61abad58800c451417473930568ba3055",
+  "ch-seco-63817",
+  "tw-shtc-83667d7cd4d62921e62b3ef8020cae186d3ce411",
+  "mc-freezes-8aa489a5682ed79845dc5a8d53a68cb48096f37a",
+  "permid-5062453043",
+  "fr-ga-6775",
+  "ca-sema-0517a6b921ecbe90e0bd145f8562b645ea33ada9",
+  "usgsa-s4mrvqpbl",
+  "eu-fsf-eu-10966-20",
+  "be-fod-a26d219b4af0f1d71690ee993055a1a6becf4f89",
+  "eu-oj-896c38550e51e7a1d343e1da1eee7d9be74da739",
+  "au-dfat-7468-llc-cst",
+  "usgsa-09c52835e15d261c6d9735dd1fcc9c654d5932fd"
+ ],
+ "target": true,
+ "first_seen": "2023-04-20T10:50:14",
+ "last_seen": "2026-04-29T12:53:04",
+ "last_change": "2026-04-24T10:57:01",
+ "properties": {
+  "address": [
+   "118 40 Let Pobedy Street, Izhevsk, 426072",
+   "130 VOROVSKOGO ST., IZHEVSK, 436063",
+   "Pereulok Perunovskiy, 3, 2, 3, 21, Moscow, 127055, Russia",
+   "P.O. Box 9050, Izhevsk, Russian Federation, 426011",
+   "3 Perunovsky Per., Building 2, Floor 3, Room 21, Moscow, 127055",
+   "УЛ СТРЕЛЕЦКАЯ Д. 6, Г.МОСКВА, 127018",
+   "P.O. Box 9050, UR, Izhevsk, Russian Federation, 426011",
+   "130 Vorovskogo st., Izhevsk, Udmurt Republic, 436063, Russia",
+   "130 Vorovskogo St., Izhevsk, 436063",
+   "3/2 Perunovsky Lane, Floor 3, Room 21, Moscow, 127055",
+   "УЛ. СТРЕЛЕЦКАЯ Д. 6, Г.МОСКВА, 127018",
+   "130 Vorovskogo st. Izhevsk, 426063, Russia",
+   "PO Box 9050, UR, Izhevsk, RUSSIAN FEDERATION, 426011",
+   "3 Perunovsky Per., Building 2, Floor 3, Room 21, Moscow, 127055, Russia.",
+   "130 Vorovskogo St. Izhevsk, Russia, 426063",
+   "3 Perunovsky Per., Building 2, Floor 3, Room 21 Moscow 127055 RU",
+   "9 SALYAMA ADILYA ST., OFFICE 3, MOSCOW, 123154",
+   "3/2 Perunovsky Lane, Floor 3, Room 21, Moscow, 127055, Russia",
+   "D. 2 etazh 5 kom. 7, per. Institutski, Moscow, 127030, Russia",
+   "118 40 Let Pobedy Street Izhevsk Udmurt Republic 426072 RU",
+   "D. 2 etazh 5 kom. 7, per. Institutski, Moscow, 127030",
+   "Vn.Ter.G. Munitsipal'nyi Okrug Mar'ina Roshcha, Institutskiy Per., D. 2, Etazh 5, Kom. 7, MOSCOW, MOSCOW, 127030, Russia",
+   "9 Salyama Adilya St., Office 3 Moscow 123154 Russia",
+   "118 40 Let Pobedy Street, Izhevsk, Udmurt Republic, 426072, Russia",
+   "Російська Федерація, 127018, м. Москва, вул. Стрілецька, буд. 6 (Российская Федерация, 127018, г. Москва, ул. Стрелецкая, д. 6)",
+   "130 Vorovskogo st., Izhevsk, Russia, 426063",
+   "426011, UR, Izhevsk, PO Box 9050",
+   "127018, Moscow, Streletskaya Street, building 6",
+   "9 Salyama Adilya St., Office 3, Moscow, 123154"
+  ],
+  "alias": [
+   "TsST",
+   "（別称、有限会社TsST、有限会社CST、ザラ・アエロ）",
+   "ZALA AERO GROUP—Unmanned Systems",
+   "ザラ",
+   "ЗАЛА АЭРО",
+   "ザラ・アエロ・グループ無人システム",
+   "A-Level Aerosystems",
+   "Cuideachta faoi Dhliteanas Teoranta",
+   "Zala Aero",
+   "TsST Limited",
+   "Zala Aero Group",
+   "ザラ・アエロ・グル ープ有限会社",
+   "ZALA Aero Group Limited Liability Company",
+   "sociedad de responsabilidad limitada CST",
+   "Tovarystvo z obmezhenoiu vidpovidalnistiu \"TsST\"",
+   "„CST” KFT.",
+   "LLC CST",
+   "CST Limited",
+   "ООО ЦСТ",
+   "ZALA AERO GROUP – Bespilotniye Sistemy",
+   "TsST Limited Liability Company",
+   "ZALA AERO GROUP—Bespilotniye Sistemy",
+   "ZALA Aero LLC",
+   "ООО «ТССТ», ЗАЛА АЭРО ГРУП",
+   "A-Level Aerosystems CST LLC",
+   "ZALA AERO GROUP – Unmanned Systems",
+   "ザラ・アエロ",
+   "LLC TSST",
+   "CST有限会社",
+   "エーレベル航空システムズ",
+   "ZALA Aero Group",
+   "TsST有限 会社",
+   "ООО «ЦСТ»",
+   "SOCIÉTÉ À RESPONSABILITÉ LIMITÉE “CST”",
+   "Limited Liability Company CST"
+  ],
+  "name": [
+   "Товариство з обмеженою відповідальністю \"ЦСТ\"",
+   "Общество С Ограниченной Ответственностью ЦСТ",
+   "A Level Aerosystems CST LLC",
+   "Cuideachta faoi Dhliteanas Teoranta",
+   "LLC TSST, ZALA AERO GROUP",
+   "Zala Aero",
+   "Zala Aero Group",
+   "LIMITED LIABILITY COMPANY CST",
+   "sociedad de responsabilidad limitada CST",
+   "„CST” KFT.",
+   "LLC CST",
+   "ザラ・アエロ・グループ",
+   "TsST OOO",
+   "Limited Liability Company \"CST\"",
+   "LLC “CST”",
+   "Groupe Zala Aero",
+   "Общество с ограниченной ответственностью \"ЦСТ\"",
+   "LLC CST (Zala Aero Group)",
+   "Общество с Ограниченной Ответственностью «ЦСТ»",
+   "ООО “ЦСТ”",
+   "Общество С Ограниченной Ответственностью Зала Аэро",
+   "エーレベル航空システムズCST有限会社",
+   "Limited Liability Company Zala Aero",
+   "SOCIÉTÉ À RESPONSABILITÉ LIMITÉE “CST”"
+  ],
+  "programId": [
+   "UA-WS-MILIND",
+   "AU-RUSSIA",
+   "US-BIS-EL",
+   "UA-SA1644",
+   "US-RUSHAR",
+   "NZ-RSA2022",
+   "CA-SEMA",
+   "SECO-UKRAINE",
+   "UA-WS-UAVS",
+   "GB-RUS",
+   "EU-UKR"
+  ],
+  "createdAt": [
+   "2023-02-24"
+  ],
+  "topics": [
+   "sanction",
+   "debarment",
+   "export.control",
+   "poi",
+   "corp.disqual"
+  ],
+  "notes": [
+   "manufactures and supplies UAVs",
+   "Type of entity: Limited Liability Company (LLC)",
+   "Russian-based manufacturer of unmanned aerial vehicles (UAVs)",
+   "(also ZALA AERO GROUP, ZALA AERO GROUP)",
+   "LLC “CST”, part of the Kalashnikov Group, is a Russian company that manufactures and supplies UAVs, in particular “Lancet UAV” and “KYB-UAV”, which have been used by the Russian military in its war of aggression of Ukraine. LLC “CST” is therefore supporting materially actions which undermine and threaten the territorial integrity, sovereignty and independence of Ukraine.",
+   "Associated entity: JCS Kalashnikov Concern",
+   "1841015504 (fiscalcode-National Fiscal Code) (Tax identification number)",
+   "Type of entity: limited liability company (LLC)",
+   "Registration number: 1101841007938",
+   "Type of entity: Limited Liability Company\nPrincipal place of business: Russian Federation\nAssociated entities: JCS Kalashnikov Concern",
+   "Entité associée: société par actions Kalashnikov Concern",
+   "(Date of UN designation: 2023-12-18)",
+   "Tax identification number: 1841015504",
+   "Disqualified",
+   "Website: http://zala-aero.com/",
+   "Registration number: 1841015504",
+   "Place of registration: Russia",
+   "Associated entities: JCS Kalashnikov Concern",
+   "Drone and munitions manufacture and supplier.",
+   "The Director Disqualification Sanction was imposed on 09/04/2025.",
+   "Russian Unmanned Aerial Vehicle (UAV) manufacturer",
+   "Le groupe Zala Aero, qui fait partie du groupe Kalashnikov, est une entreprise russe qui fabrique et fournit des UAV, en particulier les modèles \"Lancet UAV\" et \"KYB-UAV\", qui ont été utilisés par l’armée russe dans sa guerre d’agression contre l’Ukraine. Par conséquent, Zala Aero apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et  ’indépendance de l’Ukraine.",
+   "Type d’entité: société à responsabilité limitée (SARL) (LLC)\nLieu d’enregistrement: RUSSIE\nNuméro d’enregistrement: 1101841007938\nDate d’enregistrement: 24/12/2010\nNuméro d’identification fiscale: 1841015504\nEntités associées: société par actions (JSC) Kalashnikov Concern",
+   "Adresse: 426011, UR, Izhevsk, PO Box 9050\nType d’entité: société à responsabilité limitée (SARL)\nLieu d’enregistrement: RUSSIE\nDate d’enregistrement: 24/12/2010\nNuméro d’enregistrement: 1841015504\nEntité associée: société par actions Kalashnikov Concern",
+   "1101841007938 (regnumber-Registration Number)  (on 2010-12-24)(Place of registration: Russian Federation)",
+   "(also LIMITED LIABILITY COMPANY ZALA AERO)",
+   "Entités associées: société par actions (JSC) Kalashnikov Concern - LLC “CST”, qui fait partie du groupe Kalashnikov, est une entreprise russe qui fabrique et fournit des UAV, en particulier les modèles “Lancet UAV” et “KYB-UAV”, qui ont été utilisés par l’armée russe dans sa guerre d’agression contre l’Ukraine. Par conséquent, LLC “CST” apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+   "Zala Aero Group, part of the Kalashnikov Group, is a Russian company that manufactures and supplies UAVs, in particular “Lancet UAV” and “KYB-UAV”, which have been used by the Russian military in its war of aggression of Ukraine. Zala Aero is therefore supporting materially actions which undermine and threaten the territorial integrity, sovereignty and independence of Ukraine."
+  ],
+  "sourceUrl": [
+   "https://www.meti.go.jp/policy/external_economy/trade_control/02_export/17_russia/250912_list_russia_tokutei.pdf",
+   "https://war-sanctions.gur.gov.ua/uav/companies/672",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
+   "https://war-sanctions.gur.gov.ua/components/companies/672",
+   "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7061",
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45934",
+   "https://war-sanctions.gur.gov.ua/rostec/companies/672",
+   "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45928",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D0931",
+   "https://permid.org/1-5062453043",
+   "https://war-sanctions.gur.gov.ua/tools/companies/672",
+   "https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/5HKgS5PJJD-JlTcUUvteRuDfXrc",
+   "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=6775"
+  ],
+  "country": [
+   "ru"
+  ],
+  "modifiedAt": [
+   "2025-04-22"
+  ],
+  "incorporationDate": [
+   "2010-12-24"
+  ],
+  "registrationNumber": [
+   "1091841000624",
+   "1841015504",
+   "1101841007938"
+  ],
+  "taxNumber": [
+   "1841015504",
+   "1841001815"
+  ],
+  "email": [
+   "info@zala.ru",
+   "20shrhrabota@gmail.com",
+   "info@zala.aero",
+   "info@zala-aero.com"
+  ],
+  "website": [
+   "http://zala-aero.com/",
+   "https://zala-aero.com/"
+  ],
+  "ogrnCode": [
+   "1101841007938"
+  ],
+  "kppCode": [
+   "771501001"
+  ],
+  "jurisdiction": [
+   "ru"
+  ],
+  "innCode": [
+   "1841015504"
+  ],
+  "legalForm": [
+   "Общества с ограниченной ответственностью",
+   "société à responsabilité limitée (SARL)",
+   "société à responsabilité limitée (SARL) (LLC)"
+  ],
+  "summary": [
+   "Limited Liability Company (LLC)"
+  ],
+  "phone": [
+   "+7 (3412) 43-05-05; +7 (951) 210-81-28; +7 (912) 769-33-11"
+  ],
+  "status": [
+   "Active"
+  ],
+  "permId": [
+   "5062453043"
+  ],
+  "abbreviation": [
+   "CST LLC",
+   "CST, OOO",
+   "CST",
+   "ZALA"
+  ],
+  "weakAlias": [
+   "TsST LLC",
+   "CST, OOO",
+   "OOO TSST",
+   "CST LLC",
+   "CST",
+   "TsST, OOO",
+   "ZALA",
+   "Limited Liability Company CST"
+  ],
+  "uniqueEntityId": [
+   "M52TNV23BGX4",
+   "RRR6K5DPDY46",
+   "RS9VFC5JZJE6"
+  ],
+  "ownershipAsset": [
+   {
+    "id": "NK-3NyeuT6JeJDLhGEyH3JD52",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "gb_fcdo_sanctions",
+     "ua_war_sanctions"
+    ],
+    "referents": [
+     "gb-fcdo-385538fb29baabf2933a8b424ec9e1b8af96f0ee",
+     "gb-hmt-487940026a2599020766319deffdda37d1fe1e63",
+     "ua-ws-295f690159e8e21aa3e7e6b7cf7d4984ef6e05e3"
+    ],
+    "target": false,
+    "first_seen": "2026-01-08T10:35:40",
+    "last_seen": "2026-04-29T12:40:02",
+    "last_change": "2026-02-16T05:42:29",
+    "properties": {
+     "owner": [
+      {
+       "id": "NK-nR5AXM9AVPq4pQaSPSaVam",
+       "caption": "JSC Kalashnikov Concern",
+       "schema": "Company",
+       "datasets": [
+        "mc_fund_freezes",
+        "ca_dfatd_sema_sanctions",
+        "eu_journal_sanctions",
+        "jp_meti_eul",
+        "eu_sanctions_map",
+        "au_dfat_sanctions",
+        "gb_coh_disqualified",
+        "ua_nsdc_sanctions",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl",
+        "ua_war_sanctions",
+        "jp_meti_ru",
+        "us_ofac_sdn",
+        "jp_mof_sanctions",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "gb_fcdo_sanctions",
+        "eu_fsf",
+        "ch_seco_sanctions",
+        "lv_fiu_sanctions"
+       ],
+       "referents": [
+        "ca-sema-820d03b32719fd7df5dae099f326a521ebb1fa77",
+        "ua-ws-entity-456",
+        "usgsa-s4mr4fydb",
+        "ch-seco-29455",
+        "usgsa-1b51464014b24bb35b8c8b6d3bd7514f5f51d370",
+        "usgsa-s4mr4fycw",
+        "fr-ga-named-kalashnikov-concern",
+        "be-fod-f7528e870cb1d960399d830ea4dc5e03f137d456",
+        "lv-sanction-5a00a13d1ac84b57ed22b9c5cb7712fa0aeffabb",
+        "fr-ga-4528",
+        "usgsa-cb7921d8fb2f3e04b8d5c1bfece401c30c4da36a",
+        "jp-eul-106301fbfad035fb2000bd914bb0b3de654bea5b",
+        "usgsa-s4mr4fyd4",
+        "ru-inn-1832090230",
+        "gb-hmt-named-kalashnikov-concern-jsc",
+        "ua-nsdc-12986-akcionerne-tovaristvo-koncern-kalasnikov",
+        "usgsa-aeb5d2cda44ced1ec083a9d2fcb76dd8b06a7326",
+        "au-dfat-7445-joint-stock-company-kalashnikov-concern",
+        "nz-ru-ent-466-joint-stock-company-kalashnikov-concern",
+        "usgsa-s4mr4fyd8",
+        "fr-ga-named-jsc-kalashnikov-concern",
+        "ofac-16911",
+        "gb-fcdo-rus1356",
+        "jp-meti-ru-c79e801e243ad6266ac74100942c279a484fc498",
+        "usgsa-b31d1fa0122b855de8d57a882d62a61468b6da3d",
+        "gb-fcdo-named-kalashnikov-concern-jsc",
+        "eu-oj-ca31930580bb4569131cbb8599667de9943bf767",
+        "NK-5n8BkoNFhe9SaUsoEaYBVu",
+        "gb-hmt-15305",
+        "usgsa-86028de825c7ea427ca15e4c1bf6f06f158725b8",
+        "usgsa-622b79a896185b53862e30020a27e5669cd0f96d",
+        "ch-seco-54204",
+        "gb-coh-yj3orhex52bu-6tmgacs-ljvlti",
+        "usgsa-s4mr4fyd0",
+        "trade-csl-6b8b874246a859c7795a8fd8e04127e905db67199797da047983ca08",
+        "ca-sema-da537e7d6d137431394d5575116c17a509f49bda",
+        "usgsa-s4mr4fyd2",
+        "eu-fsf-eu-8174-69",
+        "usgsa-s4mr4fydd",
+        "usgsa-s4mr4fyd6",
+        "ja-mof-1523578cdfcfe0d61ac69b79b55e4f3717dcb542",
+        "eu-oj-f7f3797d81f89e38ddd7dc7e9a6270d9c6fe9fb2",
+        "usgsa-s4mr4fycy",
+        "eu-oj-c45987b696c4747a7bc011237aa278bd50c63c7c",
+        "usgsa-fa0e08c13bf5141cb56ea8ec6ff3ae789f36fdcd",
+        "eu-sancmap-76362e13a5f1fbd54dbccc2d316fd1867495ba7a",
+        "nz-ru-ent-113-kalashnikov-concern",
+        "usgsa-8e5074a0d56b0539367a5fc42c076ed6e441403f",
+        "usgsa-749306d0dfb1e553c4943135a76b9dd4cf0c8111",
+        "mc-freezes-f2f2b2c6e6fb1c1387960fa87fbd20d15f68bef6",
+        "eu-oj-219edd08f5409a5c4f66fac20031bf7ea4adc4c6",
+        "ua-ws-9249e4f831b61c0258a74e6b9bc771396fc1dd42"
+       ],
+       "target": true,
+       "first_seen": "2023-02-23T18:03:02",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-29T07:55:02",
+       "properties": {
+        "notes": [
+         "Email: personal@kalashnikovconcern.ru",
+         "1832090230 (fiscalcode-National Fiscal Code) (Tax number)",
+         "Website: www.kalashnikovgroup.ru",
+         "Website: https://kalashnikovgroup.ru/",
+         "Registration ID: 1111832003018 The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Disqualified",
+         "State registration number: 1111832003018",
+         "Kalashnikov Concern is a Russian developer and manufacturer of army equipment, including personal rifles, missiles and vehicles. It is directly controlled by Rostec. Therefore, JSC Kalashnikov Concern is responsible for supporting materially or financially actions which undermined or threatened the territorial integrity, sovereignty and independence of Ukraine. Vikhr-1 guided aircraft missiles and AK-12 assault rifles produced by Kalashnikov Concern were used by the Russian Armed Forces during Russia’s unprovoked military aggression against Ukraine in 2022.",
+         "Téléphone: +7 341 250 47 47\nSite internet: https://kalashnikovgroup. ru/\nCourriel: personal@kalashnikovconcern.ru\nSociété mère: Rostec\nNuméro fiscal: 1832090230\nNuméro d’enregistrement national: 1111832003018",
+         "1111832003018 (regnumber-Registration Number) (State registration number)",
+         "Russian manufacturer of army equipment, including personal rifles, missiles and vehicles",
+         "Tax number: 1832090230",
+         "(Date of UN designation: 2022-04-08)",
+         "Société mère: Rostec. Kalashnikov Concern est un concepteur et fabricant russe d’équipements militaires, y compris des fusils personnels, des missiles et des véhicules. Il est directement contrôlé par Rostec. Les missiles aériens guidés Vikhr-1 et les fusils d’assaut AK-12 produits par Kalashnikov Concern ont été utilisés par les forces armées russes pendant l’agression militaire non provoquée contre l’Ukraine par la Russie en 2022. Par conséquent, JSC Kalashnikov Concern est responsable du soutien, matériel ou financier, apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+         "(also KALASHNIKOV CONCERN)",
+         "Telephone: +7 341 250 47 47",
+         "Parent: Rostec",
+         "(also CONCERN KALASHNIKOV, JSC NPO IZHMASH, SCIENTIFIC PRODUCTION ASSOCIATION IZHMASH JOINT STOCK COMPANY, NPO IZHMASH OAO, IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO, IZHMASH R&D CENTER, OJSC IZHMASH, OJSC CONCERN KALASHNIKOV)"
+        ],
+        "topics": [
+         "sanction",
+         "debarment",
+         "export.control",
+         "poi",
+         "corp.disqual"
+        ],
+        "createdAt": [
+         "2014-07-17"
+        ],
+        "programId": [
+         "UA-WS-MILIND",
+         "AU-RUSSIA",
+         "US-BIS-EL",
+         "UA-SA1644",
+         "US-UKRRUS-REL",
+         "EU-UKR",
+         "NZ-RSA2022",
+         "CA-SEMA",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "UA-WS-UAVS"
+        ],
+        "alias": [
+         "Aktsionerne tovarystvo \"Kontsern \"Kalashnykov\"",
+         "OJSC Izhmash",
+         "Όμιλος JSC Kalashnikov",
+         "Kalashnikov Concern",
+         "OJSC Kalashnikov Concern",
+         "Kalasjnikovkoncernen",
+         "公開株式会社カラシニコフ・コンツェルン",
+         "イジュマシュ R&D センター",
+         "CONCERN KALASHNIKOV",
+         "公開 株式会社 NPO イジュマシュ",
+         "NPO Izhmash",
+         "Izhmash R&D Center",
+         "Concern Kalashnikov",
+         "公開株式会社 イジェフスク機械製造工場",
+         "NPO Izhmash OAO",
+         "JSC Kalashnikov",
+         "JSC Concern Kalashnikov",
+         "株式会社 NPO イジュマシュ",
+         "公開株式会社イジ ュマシュ",
+         "Izhevskiy Mashinostroitel'nyi Zavod OAO",
+         "JSC Kalashnikov Concern",
+         "Kalashnikov-konserni",
+         "Izhevskiy Mashinostroitel’nyi Zavod",
+         "Koncern „Kałasznikow” SA",
+         "コンツェルン・カラシニコフ",
+         "Scientific Production Association Izhmash Joint Stock Company",
+         "株式会社学術生産団体イジュマシュ",
+         "JSC NPO Izhmash",
+         "IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO",
+         "АО Концерн “Калашников”",
+         "Концерн Калашников",
+         "OJSC Concern Kalashnikov",
+         "NPO Izhmash OAO;OJSC Concern Kalashnikov"
+        ],
+        "name": [
+         "JSC NPO IZHMASH",
+         "CONCERN KALASHNIKOV JSC",
+         "Joint-stock company \"Concern \"Kalashnikov\"",
+         "Kalashnikov Concern JSC",
+         "Joint Stock Company Concern Kalashnikov",
+         "Kalashnikov Concern",
+         "Όμιλος JSC Kalashnikov",
+         "OJSC IZHMASH",
+         "Kalasjnikovkoncernen",
+         "IZHMASH R&D CENTER",
+         "CONCERN KALASHNIKOV",
+         "Акционерное общество \"Концерн \"Калашников\"",
+         "SCIENTIFIC PRODUCTION ASSOCIATION IZHMASH JOINT STOCK COMPANY",
+         "Акціонерне товариство «Концерн Калашнікова»",
+         "JSC Kalashnikov",
+         "JSC Kalashnikov Concern",
+         "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"КОНЦЕРН \"КАЛАШНИКОВ\"",
+         "JSP SPA Izhmash",
+         "Kalashnikov-konserni",
+         "АО «Концерн «Калашников»",
+         "株式会社カラシニコフ・コンツェルン",
+         "OJSC CONCERN KALASHNIKOV",
+         "Акционерное Общество «Концерн «Калашников»",
+         "Koncern „Kałasznikow” SA",
+         "NPO IZHMASH OAO",
+         "Акционерное общество «Концерн Калашникова»",
+         "IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO",
+         "АО Концерн “Калашников”",
+         "Joint Stock Company Kalashnikov Concern",
+         "Акціонерне товариство \"Концерн \"Калашников\""
+        ],
+        "address": [
+         "3B, Deryabina avenue, Izhevsk, Russia, 394018",
+         "Deryabina avenue, 3B, Izhevsk, Russian Federation, 394018",
+         "Deryabina avenue, 3B, Izhevsk, RUSSIAN FEDERATION, 394018",
+         "18 Krzhizhanovsky St, Bldg 4, Moscow, 11728",
+         "Deryabina avenue, 3B, Izhevsk 394018, Russia",
+         "3, Derjabin Pr, Izhevsk, Russia, 426006",
+         "РФ, Удмуртська Республіка, м. Іжевськ, проїзд Дерябіна, 3, 426006",
+         "Deryabina avenue, 3B, Izhevsk 394018, Fédération de Russie",
+         "2/93 Deryabin Passage, Room 78, Izhevsk, 426006",
+         "3, Derjabin Pr. Izhevsk Udmurt Republic 426006, Russia",
+         "ПР-Д ИМ ДЕРЯБИНА Д. 2/193, Г. ИЖЕВСК, УДМУРТСКАЯ РЕСПУБЛИКА, 426006",
+         "426006, Udmurt Republic, Izhevsk, Deryabina Passage, building 2/193, premises 78",
+         "3, Derjabin Pr., Izhevsk, Udmurt Republic, 426006",
+         "РФ, 426006, Удмуртська Республіка, м. Іжевськ, проїзд ім. Дерябіна, буд. 2/193 (приміщення 78)",
+         "Deryabina avenue, 3B, Izhevsk 394018,",
+         "3, Derjabin Pr. Izhevsk Udmurt Republic 426006 Russia",
+         "3b Deryabina Avenue, Izhevsk, Russia, 394018",
+         "3, Derjabin Pr., Izhevsk, Udmurt Republic, 426006, Russia.",
+         "Російська Федерація, 426006, Удмуртська Республіка, м. Іжевськ, проїзд ім. Дерябіна, 2/193, прим. 78"
+        ],
+        "addressEntity": [
+         "NK-2EJjLZWRPLrLuKNQcJggpB",
+         "NK-YjH9bLhybo8ntrT6SxFCGa",
+         "addr-8c7550204cf734b78ddfd36cf12428f02c93ae33",
+         "addr-7a1743a1b0aa1e9ec7004ed86b660b6432d1b9c1"
+        ],
+        "sourceUrl": [
+         "https://war-sanctions.gur.gov.ua/uav/companies/456",
+         "https://www.meti.go.jp/policy/external_economy/trade_control/02_export/17_russia/250912_list_russia_tokutei.pdf",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/YJ3ORHEX52BU-6tmGAcs_ljvltI",
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=4528",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0571",
+         "https://war-sanctions.gur.gov.ua/rostec/companies/456",
+         "https://war-sanctions.gur.gov.ua/components/companies/456",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D0931",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16911",
+         "https://war-sanctions.gur.gov.ua/tools/companies/456"
+        ],
+        "country": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2023-12-21"
+        ],
+        "website": [
+         "https://kalashnikovgroup.ru/"
+        ],
+        "phone": [
+         "+73412504747"
+        ],
+        "email": [
+         "personal@kalashnikovconcern.ru"
+        ],
+        "registrationNumber": [
+         "1832090230",
+         "1111832003018"
+        ],
+        "taxNumber": [
+         "1832090230"
+        ],
+        "legalForm": [
+         "Непубличные акционерные общества"
+        ],
+        "innCode": [
+         "1832090230"
+        ],
+        "kppCode": [
+         "183201001"
+        ],
+        "jurisdiction": [
+         "ru"
+        ],
+        "incorporationDate": [
+         "2011-06-03"
+        ],
+        "ogrnCode": [
+         "1111832003018"
+        ],
+        "uniqueEntityId": [
+         "SDKAKFHN9985",
+         "CNW6V7KDYEW7",
+         "XQT7HL2JHDC3",
+         "WGASHPML97F5",
+         "VJNYXK7GW5A4",
+         "HEJJY7L9JJP7",
+         "EPMBYBT7UM68",
+         "MVXHKJA27UK4",
+         "SCMNVVTJDAY7"
+        ]
+       }
+      }
+     ],
+     "role": [
+      "subsidiary of"
+     ]
+    }
+   },
+   {
+    "id": "ru-1de03979d6d800891cc047a737d0609600fff99f",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "owner": [
+      {
+       "id": "NK-DSxJ9ZzHxBBMyEMnnTBhai",
+       "caption": "Акціонерне товариство \"ТрансКомплектХолдинг\"",
+       "schema": "Company",
+       "datasets": [
+        "ext_ru_egrul",
+        "ua_nsdc_sanctions"
+       ],
+       "referents": [
+        "ru-inn-7704484400",
+        "ua-nsdc-26045-akcionerne-tovaristvo-transkomplektholding"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T08:22:02",
+       "last_change": "2026-01-09T03:48:50",
+       "properties": {
+        "ogrnCode": [
+         "1197746216656"
+        ],
+        "innCode": [
+         "7704484400"
+        ],
+        "kppCode": [
+         "772701001"
+        ],
+        "address": [
+         "УЛ. КРЖИЖАНОВСКОГО Д. 18 К. 4, Г.МОСКВА, 117218",
+         "УЛ КРЖИЖАНОВСКОГО Д. 18 К. 4, Г.МОСКВА, 117218",
+         "Російська Федерація, 117218, м. Москва, вул. Кржижановського, буд. 18 (к. 4, пов. 7, прим. / кімн. ХІХ/1 )"
+        ],
+        "incorporationDate": [
+         "2019-03-26"
+        ],
+        "name": [
+         "Акціонерне товариство \"ТрансКомплектХолдинг\"",
+         "Joint-Stock Company \"TransKomplektHolding\"",
+         "Акционерное общество \"ТрансКомплектХолдинг\""
+        ],
+        "jurisdiction": [
+         "ru"
+        ],
+        "legalForm": [
+         "Непубличные акционерные общества"
+        ],
+        "alias": [
+         "Aktsionerne tovarystvo \"TransKomplektKholdynh\""
+        ],
+        "topics": [
+         "sanction"
+        ],
+        "programId": [
+         "UA-SA1644"
+        ]
+       }
+      }
+     ],
+     "sharesCount": [
+      "260.52"
+     ],
+     "startDate": [
+      "2019-05-24"
+     ],
+     "percentage": [
+      "2"
+     ],
+     "endDate": [
+      "2023-12-21"
+     ]
+    }
+   },
+   {
+    "id": "ru-29477727b21c0f44d9c8b2e0c3697b8e028f8f5f",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "startDate": [
+      "2016-03-29"
+     ],
+     "owner": [
+      {
+       "id": "NK-nR5AXM9AVPq4pQaSPSaVam",
+       "caption": "JSC Kalashnikov Concern",
+       "schema": "Company",
+       "datasets": [
+        "mc_fund_freezes",
+        "ca_dfatd_sema_sanctions",
+        "eu_journal_sanctions",
+        "jp_meti_eul",
+        "eu_sanctions_map",
+        "au_dfat_sanctions",
+        "gb_coh_disqualified",
+        "ua_nsdc_sanctions",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl",
+        "ua_war_sanctions",
+        "jp_meti_ru",
+        "us_ofac_sdn",
+        "jp_mof_sanctions",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "gb_fcdo_sanctions",
+        "eu_fsf",
+        "ch_seco_sanctions",
+        "lv_fiu_sanctions"
+       ],
+       "referents": [
+        "ca-sema-820d03b32719fd7df5dae099f326a521ebb1fa77",
+        "ua-ws-entity-456",
+        "usgsa-s4mr4fydb",
+        "ch-seco-29455",
+        "usgsa-1b51464014b24bb35b8c8b6d3bd7514f5f51d370",
+        "usgsa-s4mr4fycw",
+        "fr-ga-named-kalashnikov-concern",
+        "be-fod-f7528e870cb1d960399d830ea4dc5e03f137d456",
+        "lv-sanction-5a00a13d1ac84b57ed22b9c5cb7712fa0aeffabb",
+        "fr-ga-4528",
+        "usgsa-cb7921d8fb2f3e04b8d5c1bfece401c30c4da36a",
+        "jp-eul-106301fbfad035fb2000bd914bb0b3de654bea5b",
+        "usgsa-s4mr4fyd4",
+        "ru-inn-1832090230",
+        "gb-hmt-named-kalashnikov-concern-jsc",
+        "ua-nsdc-12986-akcionerne-tovaristvo-koncern-kalasnikov",
+        "usgsa-aeb5d2cda44ced1ec083a9d2fcb76dd8b06a7326",
+        "au-dfat-7445-joint-stock-company-kalashnikov-concern",
+        "nz-ru-ent-466-joint-stock-company-kalashnikov-concern",
+        "usgsa-s4mr4fyd8",
+        "fr-ga-named-jsc-kalashnikov-concern",
+        "ofac-16911",
+        "gb-fcdo-rus1356",
+        "jp-meti-ru-c79e801e243ad6266ac74100942c279a484fc498",
+        "usgsa-b31d1fa0122b855de8d57a882d62a61468b6da3d",
+        "gb-fcdo-named-kalashnikov-concern-jsc",
+        "eu-oj-ca31930580bb4569131cbb8599667de9943bf767",
+        "NK-5n8BkoNFhe9SaUsoEaYBVu",
+        "gb-hmt-15305",
+        "usgsa-86028de825c7ea427ca15e4c1bf6f06f158725b8",
+        "usgsa-622b79a896185b53862e30020a27e5669cd0f96d",
+        "ch-seco-54204",
+        "gb-coh-yj3orhex52bu-6tmgacs-ljvlti",
+        "usgsa-s4mr4fyd0",
+        "trade-csl-6b8b874246a859c7795a8fd8e04127e905db67199797da047983ca08",
+        "ca-sema-da537e7d6d137431394d5575116c17a509f49bda",
+        "usgsa-s4mr4fyd2",
+        "eu-fsf-eu-8174-69",
+        "usgsa-s4mr4fydd",
+        "usgsa-s4mr4fyd6",
+        "ja-mof-1523578cdfcfe0d61ac69b79b55e4f3717dcb542",
+        "eu-oj-f7f3797d81f89e38ddd7dc7e9a6270d9c6fe9fb2",
+        "usgsa-s4mr4fycy",
+        "eu-oj-c45987b696c4747a7bc011237aa278bd50c63c7c",
+        "usgsa-fa0e08c13bf5141cb56ea8ec6ff3ae789f36fdcd",
+        "eu-sancmap-76362e13a5f1fbd54dbccc2d316fd1867495ba7a",
+        "nz-ru-ent-113-kalashnikov-concern",
+        "usgsa-8e5074a0d56b0539367a5fc42c076ed6e441403f",
+        "usgsa-749306d0dfb1e553c4943135a76b9dd4cf0c8111",
+        "mc-freezes-f2f2b2c6e6fb1c1387960fa87fbd20d15f68bef6",
+        "eu-oj-219edd08f5409a5c4f66fac20031bf7ea4adc4c6",
+        "ua-ws-9249e4f831b61c0258a74e6b9bc771396fc1dd42"
+       ],
+       "target": true,
+       "first_seen": "2023-02-23T18:03:02",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-29T07:55:02",
+       "properties": {
+        "notes": [
+         "Email: personal@kalashnikovconcern.ru",
+         "1832090230 (fiscalcode-National Fiscal Code) (Tax number)",
+         "Website: www.kalashnikovgroup.ru",
+         "Website: https://kalashnikovgroup.ru/",
+         "Registration ID: 1111832003018 The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Disqualified",
+         "State registration number: 1111832003018",
+         "Kalashnikov Concern is a Russian developer and manufacturer of army equipment, including personal rifles, missiles and vehicles. It is directly controlled by Rostec. Therefore, JSC Kalashnikov Concern is responsible for supporting materially or financially actions which undermined or threatened the territorial integrity, sovereignty and independence of Ukraine. Vikhr-1 guided aircraft missiles and AK-12 assault rifles produced by Kalashnikov Concern were used by the Russian Armed Forces during Russia’s unprovoked military aggression against Ukraine in 2022.",
+         "Téléphone: +7 341 250 47 47\nSite internet: https://kalashnikovgroup. ru/\nCourriel: personal@kalashnikovconcern.ru\nSociété mère: Rostec\nNuméro fiscal: 1832090230\nNuméro d’enregistrement national: 1111832003018",
+         "1111832003018 (regnumber-Registration Number) (State registration number)",
+         "Russian manufacturer of army equipment, including personal rifles, missiles and vehicles",
+         "Tax number: 1832090230",
+         "(Date of UN designation: 2022-04-08)",
+         "Société mère: Rostec. Kalashnikov Concern est un concepteur et fabricant russe d’équipements militaires, y compris des fusils personnels, des missiles et des véhicules. Il est directement contrôlé par Rostec. Les missiles aériens guidés Vikhr-1 et les fusils d’assaut AK-12 produits par Kalashnikov Concern ont été utilisés par les forces armées russes pendant l’agression militaire non provoquée contre l’Ukraine par la Russie en 2022. Par conséquent, JSC Kalashnikov Concern est responsable du soutien, matériel ou financier, apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+         "(also KALASHNIKOV CONCERN)",
+         "Telephone: +7 341 250 47 47",
+         "Parent: Rostec",
+         "(also CONCERN KALASHNIKOV, JSC NPO IZHMASH, SCIENTIFIC PRODUCTION ASSOCIATION IZHMASH JOINT STOCK COMPANY, NPO IZHMASH OAO, IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO, IZHMASH R&D CENTER, OJSC IZHMASH, OJSC CONCERN KALASHNIKOV)"
+        ],
+        "topics": [
+         "sanction",
+         "debarment",
+         "export.control",
+         "poi",
+         "corp.disqual"
+        ],
+        "createdAt": [
+         "2014-07-17"
+        ],
+        "programId": [
+         "UA-WS-MILIND",
+         "AU-RUSSIA",
+         "US-BIS-EL",
+         "UA-SA1644",
+         "US-UKRRUS-REL",
+         "EU-UKR",
+         "NZ-RSA2022",
+         "CA-SEMA",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "UA-WS-UAVS"
+        ],
+        "alias": [
+         "Aktsionerne tovarystvo \"Kontsern \"Kalashnykov\"",
+         "OJSC Izhmash",
+         "Όμιλος JSC Kalashnikov",
+         "Kalashnikov Concern",
+         "OJSC Kalashnikov Concern",
+         "Kalasjnikovkoncernen",
+         "公開株式会社カラシニコフ・コンツェルン",
+         "イジュマシュ R&D センター",
+         "CONCERN KALASHNIKOV",
+         "公開 株式会社 NPO イジュマシュ",
+         "NPO Izhmash",
+         "Izhmash R&D Center",
+         "Concern Kalashnikov",
+         "公開株式会社 イジェフスク機械製造工場",
+         "NPO Izhmash OAO",
+         "JSC Kalashnikov",
+         "JSC Concern Kalashnikov",
+         "株式会社 NPO イジュマシュ",
+         "公開株式会社イジ ュマシュ",
+         "Izhevskiy Mashinostroitel'nyi Zavod OAO",
+         "JSC Kalashnikov Concern",
+         "Kalashnikov-konserni",
+         "Izhevskiy Mashinostroitel’nyi Zavod",
+         "Koncern „Kałasznikow” SA",
+         "コンツェルン・カラシニコフ",
+         "Scientific Production Association Izhmash Joint Stock Company",
+         "株式会社学術生産団体イジュマシュ",
+         "JSC NPO Izhmash",
+         "IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO",
+         "АО Концерн “Калашников”",
+         "Концерн Калашников",
+         "OJSC Concern Kalashnikov",
+         "NPO Izhmash OAO;OJSC Concern Kalashnikov"
+        ],
+        "name": [
+         "JSC NPO IZHMASH",
+         "CONCERN KALASHNIKOV JSC",
+         "Joint-stock company \"Concern \"Kalashnikov\"",
+         "Kalashnikov Concern JSC",
+         "Joint Stock Company Concern Kalashnikov",
+         "Kalashnikov Concern",
+         "Όμιλος JSC Kalashnikov",
+         "OJSC IZHMASH",
+         "Kalasjnikovkoncernen",
+         "IZHMASH R&D CENTER",
+         "CONCERN KALASHNIKOV",
+         "Акционерное общество \"Концерн \"Калашников\"",
+         "SCIENTIFIC PRODUCTION ASSOCIATION IZHMASH JOINT STOCK COMPANY",
+         "Акціонерне товариство «Концерн Калашнікова»",
+         "JSC Kalashnikov",
+         "JSC Kalashnikov Concern",
+         "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"КОНЦЕРН \"КАЛАШНИКОВ\"",
+         "JSP SPA Izhmash",
+         "Kalashnikov-konserni",
+         "АО «Концерн «Калашников»",
+         "株式会社カラシニコフ・コンツェルン",
+         "OJSC CONCERN KALASHNIKOV",
+         "Акционерное Общество «Концерн «Калашников»",
+         "Koncern „Kałasznikow” SA",
+         "NPO IZHMASH OAO",
+         "Акционерное общество «Концерн Калашникова»",
+         "IZHEVSKIY MASHINOSTROITEL'NYI ZAVOD OAO",
+         "АО Концерн “Калашников”",
+         "Joint Stock Company Kalashnikov Concern",
+         "Акціонерне товариство \"Концерн \"Калашников\""
+        ],
+        "address": [
+         "3B, Deryabina avenue, Izhevsk, Russia, 394018",
+         "Deryabina avenue, 3B, Izhevsk, Russian Federation, 394018",
+         "Deryabina avenue, 3B, Izhevsk, RUSSIAN FEDERATION, 394018",
+         "18 Krzhizhanovsky St, Bldg 4, Moscow, 11728",
+         "Deryabina avenue, 3B, Izhevsk 394018, Russia",
+         "3, Derjabin Pr, Izhevsk, Russia, 426006",
+         "РФ, Удмуртська Республіка, м. Іжевськ, проїзд Дерябіна, 3, 426006",
+         "Deryabina avenue, 3B, Izhevsk 394018, Fédération de Russie",
+         "2/93 Deryabin Passage, Room 78, Izhevsk, 426006",
+         "3, Derjabin Pr. Izhevsk Udmurt Republic 426006, Russia",
+         "ПР-Д ИМ ДЕРЯБИНА Д. 2/193, Г. ИЖЕВСК, УДМУРТСКАЯ РЕСПУБЛИКА, 426006",
+         "426006, Udmurt Republic, Izhevsk, Deryabina Passage, building 2/193, premises 78",
+         "3, Derjabin Pr., Izhevsk, Udmurt Republic, 426006",
+         "РФ, 426006, Удмуртська Республіка, м. Іжевськ, проїзд ім. Дерябіна, буд. 2/193 (приміщення 78)",
+         "Deryabina avenue, 3B, Izhevsk 394018,",
+         "3, Derjabin Pr. Izhevsk Udmurt Republic 426006 Russia",
+         "3b Deryabina Avenue, Izhevsk, Russia, 394018",
+         "3, Derjabin Pr., Izhevsk, Udmurt Republic, 426006, Russia.",
+         "Російська Федерація, 426006, Удмуртська Республіка, м. Іжевськ, проїзд ім. Дерябіна, 2/193, прим. 78"
+        ],
+        "addressEntity": [
+         "NK-2EJjLZWRPLrLuKNQcJggpB",
+         "NK-YjH9bLhybo8ntrT6SxFCGa",
+         "addr-8c7550204cf734b78ddfd36cf12428f02c93ae33",
+         "addr-7a1743a1b0aa1e9ec7004ed86b660b6432d1b9c1"
+        ],
+        "sourceUrl": [
+         "https://war-sanctions.gur.gov.ua/uav/companies/456",
+         "https://www.meti.go.jp/policy/external_economy/trade_control/02_export/17_russia/250912_list_russia_tokutei.pdf",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/YJ3ORHEX52BU-6tmGAcs_ljvltI",
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=4528",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0571",
+         "https://war-sanctions.gur.gov.ua/rostec/companies/456",
+         "https://war-sanctions.gur.gov.ua/components/companies/456",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D0931",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16911",
+         "https://war-sanctions.gur.gov.ua/tools/companies/456"
+        ],
+        "country": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2023-12-21"
+        ],
+        "website": [
+         "https://kalashnikovgroup.ru/"
+        ],
+        "phone": [
+         "+73412504747"
+        ],
+        "email": [
+         "personal@kalashnikovconcern.ru"
+        ],
+        "registrationNumber": [
+         "1832090230",
+         "1111832003018"
+        ],
+        "taxNumber": [
+         "1832090230"
+        ],
+        "legalForm": [
+         "Непубличные акционерные общества"
+        ],
+        "innCode": [
+         "1832090230"
+        ],
+        "kppCode": [
+         "183201001"
+        ],
+        "jurisdiction": [
+         "ru"
+        ],
+        "incorporationDate": [
+         "2011-06-03"
+        ],
+        "ogrnCode": [
+         "1111832003018"
+        ],
+        "uniqueEntityId": [
+         "SDKAKFHN9985",
+         "CNW6V7KDYEW7",
+         "XQT7HL2JHDC3",
+         "WGASHPML97F5",
+         "VJNYXK7GW5A4",
+         "HEJJY7L9JJP7",
+         "EPMBYBT7UM68",
+         "MVXHKJA27UK4",
+         "SCMNVVTJDAY7"
+        ]
+       }
+      }
+     ],
+     "sharesCount": [
+      "6401.77"
+     ],
+     "percentage": [
+      "49"
+     ]
+    }
+   },
+   {
+    "id": "ru-473aadfa7de6b37da51cbbc60864d284eb5cd199",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "startDate": [
+      "2022-01-17"
+     ],
+     "percentage": [
+      "1"
+     ],
+     "sharesCount": [
+      "129.87"
+     ],
+     "owner": [
+      {
+       "id": "NK-DQ98GPMgdVH8DSZd8g9Xtc",
+       "caption": "Svetlana Nikolaevna Zakharova",
+       "schema": "Person",
+       "datasets": [
+        "gb_coh_disqualified",
+        "us_sam_exclusions",
+        "gb_fcdo_sanctions",
+        "us_ofac_sdn",
+        "ext_ru_egrul",
+        "us_trade_csl"
+       ],
+       "referents": [
+        "ofac-45992",
+        "usgsa-s4mrvqgr5",
+        "gb-hmt-16270",
+        "usgsa-bcff888022dcdfe0acded4d49f18b37822052efe",
+        "gb-fcdo-rus2050",
+        "usgsa-s4mrvqj4d",
+        "usgsa-s4mrvqqn0",
+        "ru-inn-183111242572",
+        "usgsa-d92261b47891ceb182d6e1948b936e6a53f26d93",
+        "gb-coh-1th3bpqnslg6xcznllz4wboxaa",
+        "usgsa-s4mrvqpc0"
+       ],
+       "target": true,
+       "first_seen": "2023-11-02T16:38:16",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-03-30T15:36:11",
+       "properties": {
+        "lastName": [
+         "Zakharova",
+         "MOSKVINA NIKOLAYEVNA",
+         "Moskvina",
+         "ZAKHAROVA",
+         "Захарова"
+        ],
+        "country": [
+         "gb",
+         "ru"
+        ],
+        "firstName": [
+         "Светлана",
+         "Svetlana Nikolaevna",
+         "Svetlana"
+        ],
+        "fatherName": [
+         "НИКОЛАЕВНА",
+         "Nikolayevna"
+        ],
+        "innCode": [
+         "183111242572"
+        ],
+        "name": [
+         "Svetlana Nikolaevna ZAKHAROVA",
+         "ZAKHAROVA, Svetlana Nikolaevna",
+         "Светлана Николаевна Захарова",
+         "Svetlana MOSKVINA NIKOLAYEVNA",
+         "Svetlana ZAKHAROVA",
+         "Svetlana Nikolaevna Zakharova"
+        ],
+        "sourceUrl": [
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45992",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/_1th3BpqnsLg6xCZnlLz4wboxaA"
+        ],
+        "birthDate": [
+         "1964-03-18"
+        ],
+        "notes": [
+         "The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "(also  Svetlana MOSKVINA NIKOLAYEVNA ,  Svetlana MOSKVINA NIKOLAYEVNA )",
+         "(also  Svetlana Nikolaevna ZAKHAROVA )",
+         "Disqualified"
+        ],
+        "topics": [
+         "debarment",
+         "corp.disqual",
+         "sanction"
+        ],
+        "nationality": [
+         "ru"
+        ],
+        "programId": [
+         "US-RUSHAR",
+         "GB-RUS"
+        ],
+        "alias": [
+         "Svetlana Nikolayevna Moskvina",
+         "Светлана Николаевна Захарова"
+        ],
+        "idNumber": [
+         "TIN: 183111242572"
+        ],
+        "gender": [
+         "female"
+        ],
+        "addressEntity": [
+         "addr-1074d41513fdc1adfec63383689a444563440f7f",
+         "addr-ae3a94658678faf0995b0c3a6eb764267749e9b6"
+        ],
+        "address": [
+         "IZHEVSK, 426008",
+         "272-41 Pushkinskaya, Izhevsk, 426008",
+         "Flat 612, Romney House, 47 Marsham Street, London SW1P 3DS"
+        ],
+        "birthPlace": [
+         "Izhevsk, Russia"
+        ],
+        "middleName": [
+         "Николаевна",
+         "Nikolaevna"
+        ],
+        "taxNumber": [
+         "183111242572"
+        ],
+        "createdAt": [
+         "2025-02-13"
+        ],
+        "uniqueEntityId": [
+         "RX9DL2ADYL98",
+         "M7GZVEW6HA18"
+        ]
+       }
+      }
+     ],
+     "endDate": [
+      "2023-03-02"
+     ]
+    }
+   },
+   {
+    "id": "ru-770bdf5f22537fa2a94176f53fa87fe28ecf94fa",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "owner": [
+      {
+       "id": "NK-aU5ybkbRFJucf8YMwsJvDw",
+       "caption": "Alexander Vyacheslavovich ZAKHAROV",
+       "schema": "Person",
+       "datasets": [
+        "gb_coh_disqualified",
+        "mc_fund_freezes",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "eu_travel_bans",
+        "gb_fcdo_sanctions",
+        "us_ofac_sdn",
+        "ua_nsdc_sanctions",
+        "ch_seco_sanctions",
+        "eu_fsf",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl"
+       ],
+       "referents": [
+        "ru-inn-183111242406",
+        "be-fod-ae80e17106ffc7970506430df21fea09e5b456fa",
+        "gb-fcdo-rus2051",
+        "mc-freezes-dc1cc29fec28d916a2c73a1689638ca95c548dd0",
+        "eu-tb-logical-173202",
+        "ch-seco-88881",
+        "gb-coh-8wcos94gfmxlu1w-eyp7v6e2sco",
+        "usgsa-af8b27d5a5a8500dd2d46f0adb79089939ff594e",
+        "usgsa-a0bc5b2001a7f53da4febb3db680eca6c348de52",
+        "nz-ru-ind-1319-alexsandr-zakharov",
+        "gb-hmt-16271",
+        "ofac-45937",
+        "eu-oj-e01f83368cd35b8811d64ab22ad9fc4978d99371",
+        "usgsa-s4mrvqpbn",
+        "ua-nsdc-25750-zaharov-oleksandr-v-aceslavovic",
+        "usgsa-s4mrvqqmn",
+        "usgsa-s4mrvqj3g",
+        "eu-fsf-eu-12789-10",
+        "nz-ru-ind-1319-alexander-zakharov",
+        "usgsa-s4mrvqgq7",
+        "fr-ga-7952"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-24T10:57:01",
+       "properties": {
+        "lastName": [
+         "Zakharov",
+         "Zacharov",
+         "Захаров",
+         "ZAKHAROV"
+        ],
+        "position": [
+         "Propriétaire de LLC CST",
+         "Owner of LLC CST"
+        ],
+        "middleName": [
+         "Вячеславович",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "birthPlace": [
+         "Russia",
+         "Izhevsk, Russian Federation",
+         "Ijevsk, République oudmourte, URSS (aujourd'hui Fédération de Russie)",
+         "Izhevsk, Russia",
+         "Izhevsk, RUSSIAN FEDERATION",
+         "Ijevsk, République oudmourte : RUSSIE",
+         "Izhevsk"
+        ],
+        "country": [
+         "ru"
+        ],
+        "name": [
+         "Aleksandr Vyacheslavovich Zakharov",
+         "Zakharov Aleksandr",
+         "Александр Вячеславович Захаров",
+         "Захаров Олександр В'ячеславович",
+         "Alexander ZAKHAROV",
+         "Захаров Александр Вячеславович",
+         "Zakharov Aleksandr Vyacheslavovich",
+         "ZAKHAROV, Aleksandr Vyacheslavovich",
+         "Aleksandr Vjačeslavovič Zacharov",
+         "Alexander Vyacheslavovich ZAKHAROV",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "notes": [
+         "The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Function: Owner of LLC CST",
+         "Tax Identification Number: 183111242406",
+         "(Date of UN designation: 2025-02-24)",
+         "Disqualified",
+         "Owner of Limited Liability Company Zala Aero",
+         "(also  Aleksandr Vyacheslavovich ZAKHAROV )",
+         "Alexander Zakharov est un actionnaire majoritaire de LLC CST (également connu comme Zala Aero), qui participe au développement, à la production et à l'exploitation de systèmes de ciblage aérien et de véhicules aériens sans pilote (UAV). LLC CST fabrique des UAV KUB et Lancet-1 utilisés par l'armée russe dans sa guerre d'agression contre l'Ukraine. LLC CST est inscrite sur la liste de l'Union. JCS Kalashnikov Concern, une entité inscrite sur la liste de l'Union, est un actionnaire important de LLC CST. Alexander Zakharov est également le concepteur en chef d'Aeroscan, détenue au moins jusqu'en octobre 2023 par son fils. Aeroscan participe également, avec LLC CST, au développement et à la production d'UAV utilisés par l'armée russe en Ukraine. Alexander Zakharov a accompagné le président Vladimir Poutine et le ministre de la défense Sergei Shoigu lors de leur visite sur le site de production d'Aeroscan pour les UAV Lancet en septembre 2023 et en février 2024, respectivement. Alexander Zakharov apporte donc son soutien à des actions et des politiques compromettant ou menaçant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine. Il apporte également un soutien matériel au gouvernement de la Fédération de Russie et est associé à LLC CST et à JSC Kalashnikov ConcernEntités associées: LLC CST- JSC Kalashnikov Concern",
+         "Numéro d'identification fiscale: 183111242406\nEntités associées:\n- LLC CST\n- JSC Kalashnikov Concern",
+         "Alexander Zakharov is a majority stakeholder of LLC CST (also known as Zala Aero), which is engaged in the development, production and operation of aerial target complexes and unmanned aerial vehicles (UAVs). LLC CST manufactures UAVs KUB and Lancet-1, used by the Russian military in its war of aggression against Ukraine. LLC CST is listed by the Union. JCS Kalashnikov Concern, an entity listed by the Union, has a significant shareholding in LLC CST. Alexander Zakharov is also the chief designer of Aeroscan, owned until at least October 2023 by his son. Aeroscan is also engaged, along with LLC CST, in the development and production of UAVs used by the Russian military in Ukraine. Alexander Zakharov accompanied President Vladimir Putin and Minister of Defence Sergei Shoigu when they visited the Aeroscan production site for Lancet UAVs in September 2023 and February 2024, respectively. Therefore, Alexander Zakharov is supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, or stability or security in Ukraine. He is also supporting materially the Government of the Russian Federation and is associated with LLC CST and JSC Kalashnikov Concern.",
+         "(also  Alexander Vyacheslavovich ZAKHAROV ,  Alexander Vyacheslavovich ZAKHAROV )",
+         "183111242406 (fiscalcode-National Fiscal Code) (Tax Identification Number)",
+         "Associated entities: LLC CST, JSC Kalashnikov Concern"
+        ],
+        "sourceUrl": [
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7952",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45937",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500389",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/8WCoS94gFmXLU1W-eYP7V6e2Sco"
+        ],
+        "birthDate": [
+         "1965-09-21"
+        ],
+        "firstName": [
+         "Alexander",
+         "Aleksandr",
+         "Aleksandr Vyacheslavovich",
+         "Александр",
+         "Alexander Vyacheslavovich"
+        ],
+        "topics": [
+         "debarment",
+         "corp.disqual",
+         "sanction"
+        ],
+        "fatherName": [
+         "Вячеславович",
+         "ВЯЧЕСЛАВОВИЧ",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "alias": [
+         "Zacharov Aleksandr Vjačeslavovič",
+         "ЗАХАРОВ Александр Вячеславович",
+         "Alexander Vyacheslavovich Zakharov",
+         "Zakharov Oleksandr Viacheslavovych",
+         "Aleksandr Vjačeslavovič ZACHAROV",
+         "Александр Вячеславович ЗАХАРОВ",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "nationality": [
+         "ru"
+        ],
+        "birthCountry": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2025-03-04"
+        ],
+        "createdAt": [
+         "2025-02-13"
+        ],
+        "programId": [
+         "UA-SA1644",
+         "US-RUSHAR",
+         "NZ-RSA2022",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "EU-UKR"
+        ],
+        "taxNumber": [
+         "183111242406"
+        ],
+        "innCode": [
+         "183111242406"
+        ],
+        "gender": [
+         "male"
+        ],
+        "citizenship": [
+         "ru"
+        ],
+        "address": [
+         "272 Pushkinskaya Street, Apt 41, Izhevsk, 426008",
+         "IZHEVSK, 426008"
+        ],
+        "addressEntity": [
+         "addr-a300b5bf407e387d2cf1f1a2f74b8178edde276e"
+        ],
+        "uniqueEntityId": [
+         "RSCWQEZSPEN9",
+         "M57DAD27NLC8"
+        ]
+       }
+      }
+     ],
+     "endDate": [
+      "2023-03-02"
+     ],
+     "startDate": [
+      "2015-11-25"
+     ],
+     "sharesCount": [
+      "6494.29"
+     ],
+     "percentage": [
+      "50"
+     ]
+    }
+   },
+   {
+    "id": "ru-7f202fd87a7ec03404a36667672156628713531c",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "sharesCount": [
+      "6233.77"
+     ],
+     "endDate": [
+      "2023-12-21"
+     ],
+     "owner": [
+      {
+       "id": "NK-aU5ybkbRFJucf8YMwsJvDw",
+       "caption": "Alexander Vyacheslavovich ZAKHAROV",
+       "schema": "Person",
+       "datasets": [
+        "gb_coh_disqualified",
+        "mc_fund_freezes",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "eu_travel_bans",
+        "gb_fcdo_sanctions",
+        "us_ofac_sdn",
+        "ua_nsdc_sanctions",
+        "ch_seco_sanctions",
+        "eu_fsf",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl"
+       ],
+       "referents": [
+        "ru-inn-183111242406",
+        "be-fod-ae80e17106ffc7970506430df21fea09e5b456fa",
+        "gb-fcdo-rus2051",
+        "mc-freezes-dc1cc29fec28d916a2c73a1689638ca95c548dd0",
+        "eu-tb-logical-173202",
+        "ch-seco-88881",
+        "gb-coh-8wcos94gfmxlu1w-eyp7v6e2sco",
+        "usgsa-af8b27d5a5a8500dd2d46f0adb79089939ff594e",
+        "usgsa-a0bc5b2001a7f53da4febb3db680eca6c348de52",
+        "nz-ru-ind-1319-alexsandr-zakharov",
+        "gb-hmt-16271",
+        "ofac-45937",
+        "eu-oj-e01f83368cd35b8811d64ab22ad9fc4978d99371",
+        "usgsa-s4mrvqpbn",
+        "ua-nsdc-25750-zaharov-oleksandr-v-aceslavovic",
+        "usgsa-s4mrvqqmn",
+        "usgsa-s4mrvqj3g",
+        "eu-fsf-eu-12789-10",
+        "nz-ru-ind-1319-alexander-zakharov",
+        "usgsa-s4mrvqgq7",
+        "fr-ga-7952"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-24T10:57:01",
+       "properties": {
+        "lastName": [
+         "Zakharov",
+         "Zacharov",
+         "Захаров",
+         "ZAKHAROV"
+        ],
+        "position": [
+         "Propriétaire de LLC CST",
+         "Owner of LLC CST"
+        ],
+        "middleName": [
+         "Вячеславович",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "birthPlace": [
+         "Russia",
+         "Izhevsk, Russian Federation",
+         "Ijevsk, République oudmourte, URSS (aujourd'hui Fédération de Russie)",
+         "Izhevsk, Russia",
+         "Izhevsk, RUSSIAN FEDERATION",
+         "Ijevsk, République oudmourte : RUSSIE",
+         "Izhevsk"
+        ],
+        "country": [
+         "ru"
+        ],
+        "name": [
+         "Aleksandr Vyacheslavovich Zakharov",
+         "Zakharov Aleksandr",
+         "Александр Вячеславович Захаров",
+         "Захаров Олександр В'ячеславович",
+         "Alexander ZAKHAROV",
+         "Захаров Александр Вячеславович",
+         "Zakharov Aleksandr Vyacheslavovich",
+         "ZAKHAROV, Aleksandr Vyacheslavovich",
+         "Aleksandr Vjačeslavovič Zacharov",
+         "Alexander Vyacheslavovich ZAKHAROV",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "notes": [
+         "The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Function: Owner of LLC CST",
+         "Tax Identification Number: 183111242406",
+         "(Date of UN designation: 2025-02-24)",
+         "Disqualified",
+         "Owner of Limited Liability Company Zala Aero",
+         "(also  Aleksandr Vyacheslavovich ZAKHAROV )",
+         "Alexander Zakharov est un actionnaire majoritaire de LLC CST (également connu comme Zala Aero), qui participe au développement, à la production et à l'exploitation de systèmes de ciblage aérien et de véhicules aériens sans pilote (UAV). LLC CST fabrique des UAV KUB et Lancet-1 utilisés par l'armée russe dans sa guerre d'agression contre l'Ukraine. LLC CST est inscrite sur la liste de l'Union. JCS Kalashnikov Concern, une entité inscrite sur la liste de l'Union, est un actionnaire important de LLC CST. Alexander Zakharov est également le concepteur en chef d'Aeroscan, détenue au moins jusqu'en octobre 2023 par son fils. Aeroscan participe également, avec LLC CST, au développement et à la production d'UAV utilisés par l'armée russe en Ukraine. Alexander Zakharov a accompagné le président Vladimir Poutine et le ministre de la défense Sergei Shoigu lors de leur visite sur le site de production d'Aeroscan pour les UAV Lancet en septembre 2023 et en février 2024, respectivement. Alexander Zakharov apporte donc son soutien à des actions et des politiques compromettant ou menaçant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine. Il apporte également un soutien matériel au gouvernement de la Fédération de Russie et est associé à LLC CST et à JSC Kalashnikov ConcernEntités associées: LLC CST- JSC Kalashnikov Concern",
+         "Numéro d'identification fiscale: 183111242406\nEntités associées:\n- LLC CST\n- JSC Kalashnikov Concern",
+         "Alexander Zakharov is a majority stakeholder of LLC CST (also known as Zala Aero), which is engaged in the development, production and operation of aerial target complexes and unmanned aerial vehicles (UAVs). LLC CST manufactures UAVs KUB and Lancet-1, used by the Russian military in its war of aggression against Ukraine. LLC CST is listed by the Union. JCS Kalashnikov Concern, an entity listed by the Union, has a significant shareholding in LLC CST. Alexander Zakharov is also the chief designer of Aeroscan, owned until at least October 2023 by his son. Aeroscan is also engaged, along with LLC CST, in the development and production of UAVs used by the Russian military in Ukraine. Alexander Zakharov accompanied President Vladimir Putin and Minister of Defence Sergei Shoigu when they visited the Aeroscan production site for Lancet UAVs in September 2023 and February 2024, respectively. Therefore, Alexander Zakharov is supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, or stability or security in Ukraine. He is also supporting materially the Government of the Russian Federation and is associated with LLC CST and JSC Kalashnikov Concern.",
+         "(also  Alexander Vyacheslavovich ZAKHAROV ,  Alexander Vyacheslavovich ZAKHAROV )",
+         "183111242406 (fiscalcode-National Fiscal Code) (Tax Identification Number)",
+         "Associated entities: LLC CST, JSC Kalashnikov Concern"
+        ],
+        "sourceUrl": [
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7952",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45937",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500389",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/8WCoS94gFmXLU1W-eYP7V6e2Sco"
+        ],
+        "birthDate": [
+         "1965-09-21"
+        ],
+        "firstName": [
+         "Alexander",
+         "Aleksandr",
+         "Aleksandr Vyacheslavovich",
+         "Александр",
+         "Alexander Vyacheslavovich"
+        ],
+        "topics": [
+         "debarment",
+         "corp.disqual",
+         "sanction"
+        ],
+        "fatherName": [
+         "Вячеславович",
+         "ВЯЧЕСЛАВОВИЧ",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "alias": [
+         "Zacharov Aleksandr Vjačeslavovič",
+         "ЗАХАРОВ Александр Вячеславович",
+         "Alexander Vyacheslavovich Zakharov",
+         "Zakharov Oleksandr Viacheslavovych",
+         "Aleksandr Vjačeslavovič ZACHAROV",
+         "Александр Вячеславович ЗАХАРОВ",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "nationality": [
+         "ru"
+        ],
+        "birthCountry": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2025-03-04"
+        ],
+        "createdAt": [
+         "2025-02-13"
+        ],
+        "programId": [
+         "UA-SA1644",
+         "US-RUSHAR",
+         "NZ-RSA2022",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "EU-UKR"
+        ],
+        "taxNumber": [
+         "183111242406"
+        ],
+        "innCode": [
+         "183111242406"
+        ],
+        "gender": [
+         "male"
+        ],
+        "citizenship": [
+         "ru"
+        ],
+        "address": [
+         "272 Pushkinskaya Street, Apt 41, Izhevsk, 426008",
+         "IZHEVSK, 426008"
+        ],
+        "addressEntity": [
+         "addr-a300b5bf407e387d2cf1f1a2f74b8178edde276e"
+        ],
+        "uniqueEntityId": [
+         "RSCWQEZSPEN9",
+         "M57DAD27NLC8"
+        ]
+       }
+      }
+     ],
+     "percentage": [
+      "48"
+     ],
+     "startDate": [
+      "2015-11-25"
+     ]
+    }
+   },
+   {
+    "id": "ru-dfe0a021cb69f99e198bb8cbbcb93e81130b32a7",
+    "caption": "Ownership",
+    "schema": "Ownership",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "startDate": [
+      "2015-11-25"
+     ],
+     "owner": [
+      {
+       "id": "NK-aU5ybkbRFJucf8YMwsJvDw",
+       "caption": "Alexander Vyacheslavovich ZAKHAROV",
+       "schema": "Person",
+       "datasets": [
+        "gb_coh_disqualified",
+        "mc_fund_freezes",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "eu_travel_bans",
+        "gb_fcdo_sanctions",
+        "us_ofac_sdn",
+        "ua_nsdc_sanctions",
+        "ch_seco_sanctions",
+        "eu_fsf",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl"
+       ],
+       "referents": [
+        "ru-inn-183111242406",
+        "be-fod-ae80e17106ffc7970506430df21fea09e5b456fa",
+        "gb-fcdo-rus2051",
+        "mc-freezes-dc1cc29fec28d916a2c73a1689638ca95c548dd0",
+        "eu-tb-logical-173202",
+        "ch-seco-88881",
+        "gb-coh-8wcos94gfmxlu1w-eyp7v6e2sco",
+        "usgsa-af8b27d5a5a8500dd2d46f0adb79089939ff594e",
+        "usgsa-a0bc5b2001a7f53da4febb3db680eca6c348de52",
+        "nz-ru-ind-1319-alexsandr-zakharov",
+        "gb-hmt-16271",
+        "ofac-45937",
+        "eu-oj-e01f83368cd35b8811d64ab22ad9fc4978d99371",
+        "usgsa-s4mrvqpbn",
+        "ua-nsdc-25750-zaharov-oleksandr-v-aceslavovic",
+        "usgsa-s4mrvqqmn",
+        "usgsa-s4mrvqj3g",
+        "eu-fsf-eu-12789-10",
+        "nz-ru-ind-1319-alexander-zakharov",
+        "usgsa-s4mrvqgq7",
+        "fr-ga-7952"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-24T10:57:01",
+       "properties": {
+        "lastName": [
+         "Zakharov",
+         "Zacharov",
+         "Захаров",
+         "ZAKHAROV"
+        ],
+        "position": [
+         "Propriétaire de LLC CST",
+         "Owner of LLC CST"
+        ],
+        "middleName": [
+         "Вячеславович",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "birthPlace": [
+         "Russia",
+         "Izhevsk, Russian Federation",
+         "Ijevsk, République oudmourte, URSS (aujourd'hui Fédération de Russie)",
+         "Izhevsk, Russia",
+         "Izhevsk, RUSSIAN FEDERATION",
+         "Ijevsk, République oudmourte : RUSSIE",
+         "Izhevsk"
+        ],
+        "country": [
+         "ru"
+        ],
+        "name": [
+         "Aleksandr Vyacheslavovich Zakharov",
+         "Zakharov Aleksandr",
+         "Александр Вячеславович Захаров",
+         "Захаров Олександр В'ячеславович",
+         "Alexander ZAKHAROV",
+         "Захаров Александр Вячеславович",
+         "Zakharov Aleksandr Vyacheslavovich",
+         "ZAKHAROV, Aleksandr Vyacheslavovich",
+         "Aleksandr Vjačeslavovič Zacharov",
+         "Alexander Vyacheslavovich ZAKHAROV",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "notes": [
+         "The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Function: Owner of LLC CST",
+         "Tax Identification Number: 183111242406",
+         "(Date of UN designation: 2025-02-24)",
+         "Disqualified",
+         "Owner of Limited Liability Company Zala Aero",
+         "(also  Aleksandr Vyacheslavovich ZAKHAROV )",
+         "Alexander Zakharov est un actionnaire majoritaire de LLC CST (également connu comme Zala Aero), qui participe au développement, à la production et à l'exploitation de systèmes de ciblage aérien et de véhicules aériens sans pilote (UAV). LLC CST fabrique des UAV KUB et Lancet-1 utilisés par l'armée russe dans sa guerre d'agression contre l'Ukraine. LLC CST est inscrite sur la liste de l'Union. JCS Kalashnikov Concern, une entité inscrite sur la liste de l'Union, est un actionnaire important de LLC CST. Alexander Zakharov est également le concepteur en chef d'Aeroscan, détenue au moins jusqu'en octobre 2023 par son fils. Aeroscan participe également, avec LLC CST, au développement et à la production d'UAV utilisés par l'armée russe en Ukraine. Alexander Zakharov a accompagné le président Vladimir Poutine et le ministre de la défense Sergei Shoigu lors de leur visite sur le site de production d'Aeroscan pour les UAV Lancet en septembre 2023 et en février 2024, respectivement. Alexander Zakharov apporte donc son soutien à des actions et des politiques compromettant ou menaçant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine. Il apporte également un soutien matériel au gouvernement de la Fédération de Russie et est associé à LLC CST et à JSC Kalashnikov ConcernEntités associées: LLC CST- JSC Kalashnikov Concern",
+         "Numéro d'identification fiscale: 183111242406\nEntités associées:\n- LLC CST\n- JSC Kalashnikov Concern",
+         "Alexander Zakharov is a majority stakeholder of LLC CST (also known as Zala Aero), which is engaged in the development, production and operation of aerial target complexes and unmanned aerial vehicles (UAVs). LLC CST manufactures UAVs KUB and Lancet-1, used by the Russian military in its war of aggression against Ukraine. LLC CST is listed by the Union. JCS Kalashnikov Concern, an entity listed by the Union, has a significant shareholding in LLC CST. Alexander Zakharov is also the chief designer of Aeroscan, owned until at least October 2023 by his son. Aeroscan is also engaged, along with LLC CST, in the development and production of UAVs used by the Russian military in Ukraine. Alexander Zakharov accompanied President Vladimir Putin and Minister of Defence Sergei Shoigu when they visited the Aeroscan production site for Lancet UAVs in September 2023 and February 2024, respectively. Therefore, Alexander Zakharov is supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, or stability or security in Ukraine. He is also supporting materially the Government of the Russian Federation and is associated with LLC CST and JSC Kalashnikov Concern.",
+         "(also  Alexander Vyacheslavovich ZAKHAROV ,  Alexander Vyacheslavovich ZAKHAROV )",
+         "183111242406 (fiscalcode-National Fiscal Code) (Tax Identification Number)",
+         "Associated entities: LLC CST, JSC Kalashnikov Concern"
+        ],
+        "sourceUrl": [
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7952",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45937",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500389",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/8WCoS94gFmXLU1W-eYP7V6e2Sco"
+        ],
+        "birthDate": [
+         "1965-09-21"
+        ],
+        "firstName": [
+         "Alexander",
+         "Aleksandr",
+         "Aleksandr Vyacheslavovich",
+         "Александр",
+         "Alexander Vyacheslavovich"
+        ],
+        "topics": [
+         "debarment",
+         "corp.disqual",
+         "sanction"
+        ],
+        "fatherName": [
+         "Вячеславович",
+         "ВЯЧЕСЛАВОВИЧ",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "alias": [
+         "Zacharov Aleksandr Vjačeslavovič",
+         "ЗАХАРОВ Александр Вячеславович",
+         "Alexander Vyacheslavovich Zakharov",
+         "Zakharov Oleksandr Viacheslavovych",
+         "Aleksandr Vjačeslavovič ZACHAROV",
+         "Александр Вячеславович ЗАХАРОВ",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "nationality": [
+         "ru"
+        ],
+        "birthCountry": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2025-03-04"
+        ],
+        "createdAt": [
+         "2025-02-13"
+        ],
+        "programId": [
+         "UA-SA1644",
+         "US-RUSHAR",
+         "NZ-RSA2022",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "EU-UKR"
+        ],
+        "taxNumber": [
+         "183111242406"
+        ],
+        "innCode": [
+         "183111242406"
+        ],
+        "gender": [
+         "male"
+        ],
+        "citizenship": [
+         "ru"
+        ],
+        "address": [
+         "272 Pushkinskaya Street, Apt 41, Izhevsk, 426008",
+         "IZHEVSK, 426008"
+        ],
+        "addressEntity": [
+         "addr-a300b5bf407e387d2cf1f1a2f74b8178edde276e"
+        ],
+        "uniqueEntityId": [
+         "RSCWQEZSPEN9",
+         "M57DAD27NLC8"
+        ]
+       }
+      }
+     ],
+     "percentage": [
+      "51"
+     ],
+     "sharesCount": [
+      "6624.16"
+     ]
+    }
+   }
+  ],
+  "sanctions": [
+   {
+    "id": "au-dfat-56600015954691cece058c2a3b0e3b27740701e6",
+    "caption": "Autonomous (Russia)",
+    "schema": "Sanction",
+    "datasets": [
+     "au_dfat_sanctions"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-05-23T14:02:03",
+    "last_seen": "2026-04-29T12:02:01",
+    "last_change": "2025-11-06T16:45:24",
+    "properties": {
+     "startDate": [
+      "2023-02-24"
+     ],
+     "summary": [
+      "Autonomous Sanctions (Designated Persons and Entities and Declared Persons—Russia and Ukraine) Amendment (No. 2) Instrument 2023"
+     ],
+     "country": [
+      "au"
+     ],
+     "sourceUrl": [
+      "https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions"
+     ],
+     "authority": [
+      "Department of Foreign Affairs and Trade"
+     ],
+     "provisions": [
+      "Targeted financial sanction"
+     ],
+     "program": [
+      "Autonomous (Russia)"
+     ],
+     "programUrl": [
+      "https://www.dfat.gov.au/international-relations/security/sanctions/sanctions-regimes/russia-sanctions-regime"
+     ],
+     "programId": [
+      "AU-RUSSIA"
+     ]
+    }
+   },
+   {
+    "id": "be-fod-6b5e9e949f3a7b1e9f5e62ecec79478ca6a28a0b",
+    "caption": "Sanction",
+    "schema": "Sanction",
+    "datasets": [
+     "be_fod_sanctions"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-01T20:51:03",
+    "last_seen": "2026-04-29T12:17:01",
+    "last_change": "2025-12-01T20:51:03",
+    "properties": {
+     "sourceUrl": [
+      "https://finance.belgium.be/en/treasury/financial-sanctions"
+     ],
+     "reason": [
+      "2023/2875 (OJ L18122023)",
+      "2025/527 (OJ L202500527)"
+     ],
+     "authority": [
+      "Federal Public Service Finance"
+     ],
+     "listingDate": [
+      "2025-03-15",
+      "2023-12-18"
+     ],
+     "country": [
+      "be"
+     ],
+     "programId": [
+      "EU-UKR"
+     ]
+    }
+   },
+   {
+    "id": "ca-sema-2393db52cd908ce435e236cf7a128d87a4789315",
+    "caption": "Russia / Russie",
+    "schema": "Sanction",
+    "datasets": [
+     "ca_dfatd_sema_sanctions"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2026-02-24T15:43:01",
+    "last_seen": "2026-04-29T12:43:01",
+    "last_change": "2026-02-24T15:43:01",
+    "properties": {
+     "listingDate": [
+      "2026-02-19"
+     ],
+     "programUrl": [
+      "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/legislation-lois.aspx?lang=eng"
+     ],
+     "program": [
+      "Russia / Russie"
+     ],
+     "sourceUrl": [
+      "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng"
+     ],
+     "programId": [
+      "CA-SEMA"
+     ],
+     "country": [
+      "ca"
+     ],
+     "authority": [
+      "Global Affairs Canada"
+     ],
+     "authorityId": [
+      "808"
+     ],
+     "reason": [
+      "1, Part 2"
+     ]
+    }
+   },
+   {
+    "id": "ch-seco-841633b225cf7533f22a858208c7195562990afe",
+    "caption": "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 25 and 33",
+    "schema": "Sanction",
+    "datasets": [
+     "ch_seco_sanctions"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2023-08-16T10:12:34",
+    "last_seen": "2026-04-29T10:09:02",
+    "last_change": "2025-05-15T00:00:00",
+    "properties": {
+     "program": [
+      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 25 and 33"
+     ],
+     "authority": [
+      "State Secretariat for Economic Affairs"
+     ],
+     "listingDate": [
+      "2023-08-16"
+     ],
+     "sourceUrl": [
+      "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos.html"
+     ],
+     "authorityId": [
+      "64030"
+     ],
+     "programId": [
+      "SECO-UKRAINE"
+     ],
+     "programUrl": [
+      "https://www.seco.admin.ch/seco/de/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/sanktionen-embargos/sanktionsmassnahmen/massnahmen-zur-vermeidung-der-umgehung-internationaler-sanktione."
+     ],
+     "startDate": [
+      "2023-08-16"
+     ],
+     "country": [
+      "ch"
+     ]
+    }
+   }
+  ],
+  "directorshipOrganization": [
+   {
+    "id": "ofac-d8ecdd62dca8ba39b832a77c170926630683ea05",
+    "caption": "Leader or official of",
+    "schema": "Directorship",
+    "datasets": [
+     "us_ofac_sdn"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2023-11-02T16:38:16",
+    "last_seen": "2026-04-29T12:10:01",
+    "last_change": "2023-11-02T16:38:16",
+    "properties": {
+     "director": [
+      {
+       "id": "NK-aU5ybkbRFJucf8YMwsJvDw",
+       "caption": "Alexander Vyacheslavovich ZAKHAROV",
+       "schema": "Person",
+       "datasets": [
+        "gb_coh_disqualified",
+        "mc_fund_freezes",
+        "nz_russia_sanctions",
+        "be_fod_sanctions",
+        "us_sam_exclusions",
+        "eu_travel_bans",
+        "gb_fcdo_sanctions",
+        "us_ofac_sdn",
+        "ua_nsdc_sanctions",
+        "ch_seco_sanctions",
+        "eu_fsf",
+        "fr_tresor_gels_avoir",
+        "ext_ru_egrul",
+        "us_trade_csl"
+       ],
+       "referents": [
+        "ru-inn-183111242406",
+        "be-fod-ae80e17106ffc7970506430df21fea09e5b456fa",
+        "gb-fcdo-rus2051",
+        "mc-freezes-dc1cc29fec28d916a2c73a1689638ca95c548dd0",
+        "eu-tb-logical-173202",
+        "ch-seco-88881",
+        "gb-coh-8wcos94gfmxlu1w-eyp7v6e2sco",
+        "usgsa-af8b27d5a5a8500dd2d46f0adb79089939ff594e",
+        "usgsa-a0bc5b2001a7f53da4febb3db680eca6c348de52",
+        "nz-ru-ind-1319-alexsandr-zakharov",
+        "gb-hmt-16271",
+        "ofac-45937",
+        "eu-oj-e01f83368cd35b8811d64ab22ad9fc4978d99371",
+        "usgsa-s4mrvqpbn",
+        "ua-nsdc-25750-zaharov-oleksandr-v-aceslavovic",
+        "usgsa-s4mrvqqmn",
+        "usgsa-s4mrvqj3g",
+        "eu-fsf-eu-12789-10",
+        "nz-ru-ind-1319-alexander-zakharov",
+        "usgsa-s4mrvqgq7",
+        "fr-ga-7952"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T12:53:04",
+       "last_change": "2026-04-24T10:57:01",
+       "properties": {
+        "lastName": [
+         "Zakharov",
+         "Zacharov",
+         "Захаров",
+         "ZAKHAROV"
+        ],
+        "position": [
+         "Propriétaire de LLC CST",
+         "Owner of LLC CST"
+        ],
+        "middleName": [
+         "Вячеславович",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "birthPlace": [
+         "Russia",
+         "Izhevsk, Russian Federation",
+         "Ijevsk, République oudmourte, URSS (aujourd'hui Fédération de Russie)",
+         "Izhevsk, Russia",
+         "Izhevsk, RUSSIAN FEDERATION",
+         "Ijevsk, République oudmourte : RUSSIE",
+         "Izhevsk"
+        ],
+        "country": [
+         "ru"
+        ],
+        "name": [
+         "Aleksandr Vyacheslavovich Zakharov",
+         "Zakharov Aleksandr",
+         "Александр Вячеславович Захаров",
+         "Захаров Олександр В'ячеславович",
+         "Alexander ZAKHAROV",
+         "Захаров Александр Вячеславович",
+         "Zakharov Aleksandr Vyacheslavovich",
+         "ZAKHAROV, Aleksandr Vyacheslavovich",
+         "Aleksandr Vjačeslavovič Zacharov",
+         "Alexander Vyacheslavovich ZAKHAROV",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "notes": [
+         "The Director Disqualification Sanction was imposed on 09/04/2025.",
+         "Function: Owner of LLC CST",
+         "Tax Identification Number: 183111242406",
+         "(Date of UN designation: 2025-02-24)",
+         "Disqualified",
+         "Owner of Limited Liability Company Zala Aero",
+         "(also  Aleksandr Vyacheslavovich ZAKHAROV )",
+         "Alexander Zakharov est un actionnaire majoritaire de LLC CST (également connu comme Zala Aero), qui participe au développement, à la production et à l'exploitation de systèmes de ciblage aérien et de véhicules aériens sans pilote (UAV). LLC CST fabrique des UAV KUB et Lancet-1 utilisés par l'armée russe dans sa guerre d'agression contre l'Ukraine. LLC CST est inscrite sur la liste de l'Union. JCS Kalashnikov Concern, une entité inscrite sur la liste de l'Union, est un actionnaire important de LLC CST. Alexander Zakharov est également le concepteur en chef d'Aeroscan, détenue au moins jusqu'en octobre 2023 par son fils. Aeroscan participe également, avec LLC CST, au développement et à la production d'UAV utilisés par l'armée russe en Ukraine. Alexander Zakharov a accompagné le président Vladimir Poutine et le ministre de la défense Sergei Shoigu lors de leur visite sur le site de production d'Aeroscan pour les UAV Lancet en septembre 2023 et en février 2024, respectivement. Alexander Zakharov apporte donc son soutien à des actions et des politiques compromettant ou menaçant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine. Il apporte également un soutien matériel au gouvernement de la Fédération de Russie et est associé à LLC CST et à JSC Kalashnikov ConcernEntités associées: LLC CST- JSC Kalashnikov Concern",
+         "Numéro d'identification fiscale: 183111242406\nEntités associées:\n- LLC CST\n- JSC Kalashnikov Concern",
+         "Alexander Zakharov is a majority stakeholder of LLC CST (also known as Zala Aero), which is engaged in the development, production and operation of aerial target complexes and unmanned aerial vehicles (UAVs). LLC CST manufactures UAVs KUB and Lancet-1, used by the Russian military in its war of aggression against Ukraine. LLC CST is listed by the Union. JCS Kalashnikov Concern, an entity listed by the Union, has a significant shareholding in LLC CST. Alexander Zakharov is also the chief designer of Aeroscan, owned until at least October 2023 by his son. Aeroscan is also engaged, along with LLC CST, in the development and production of UAVs used by the Russian military in Ukraine. Alexander Zakharov accompanied President Vladimir Putin and Minister of Defence Sergei Shoigu when they visited the Aeroscan production site for Lancet UAVs in September 2023 and February 2024, respectively. Therefore, Alexander Zakharov is supporting actions and policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, or stability or security in Ukraine. He is also supporting materially the Government of the Russian Federation and is associated with LLC CST and JSC Kalashnikov Concern.",
+         "(also  Alexander Vyacheslavovich ZAKHAROV ,  Alexander Vyacheslavovich ZAKHAROV )",
+         "183111242406 (fiscalcode-National Fiscal Code) (Tax Identification Number)",
+         "Associated entities: LLC CST, JSC Kalashnikov Concern"
+        ],
+        "sourceUrl": [
+         "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=7952",
+         "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=45937",
+         "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500389",
+         "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/8WCoS94gFmXLU1W-eYP7V6e2Sco"
+        ],
+        "birthDate": [
+         "1965-09-21"
+        ],
+        "firstName": [
+         "Alexander",
+         "Aleksandr",
+         "Aleksandr Vyacheslavovich",
+         "Александр",
+         "Alexander Vyacheslavovich"
+        ],
+        "topics": [
+         "debarment",
+         "corp.disqual",
+         "sanction"
+        ],
+        "fatherName": [
+         "Вячеславович",
+         "ВЯЧЕСЛАВОВИЧ",
+         "Vjačeslavovič",
+         "Vyacheslavovich"
+        ],
+        "alias": [
+         "Zacharov Aleksandr Vjačeslavovič",
+         "ЗАХАРОВ Александр Вячеславович",
+         "Alexander Vyacheslavovich Zakharov",
+         "Zakharov Oleksandr Viacheslavovych",
+         "Aleksandr Vjačeslavovič ZACHAROV",
+         "Александр Вячеславович ЗАХАРОВ",
+         "Aleksandr Vyacheslavovich ZAKHAROV"
+        ],
+        "nationality": [
+         "ru"
+        ],
+        "birthCountry": [
+         "ru"
+        ],
+        "modifiedAt": [
+         "2025-03-04"
+        ],
+        "createdAt": [
+         "2025-02-13"
+        ],
+        "programId": [
+         "UA-SA1644",
+         "US-RUSHAR",
+         "NZ-RSA2022",
+         "SECO-UKRAINE",
+         "GB-RUS",
+         "EU-UKR"
+        ],
+        "taxNumber": [
+         "183111242406"
+        ],
+        "innCode": [
+         "183111242406"
+        ],
+        "gender": [
+         "male"
+        ],
+        "citizenship": [
+         "ru"
+        ],
+        "address": [
+         "272 Pushkinskaya Street, Apt 41, Izhevsk, 426008",
+         "IZHEVSK, 426008"
+        ],
+        "addressEntity": [
+         "addr-a300b5bf407e387d2cf1f1a2f74b8178edde276e"
+        ],
+        "uniqueEntityId": [
+         "RSCWQEZSPEN9",
+         "M57DAD27NLC8"
+        ]
+       }
+      }
+     ],
+     "role": [
+      "Leader or official of"
+     ]
+    }
+   },
+   {
+    "id": "ru-a9285fbd0d02aebe28295dd37885191822789ad8",
+    "caption": "ГЕНЕРАЛЬНЫЙ ДИРЕКТОР",
+    "schema": "Directorship",
+    "datasets": [
+     "ext_ru_egrul"
+    ],
+    "referents": [],
+    "target": false,
+    "first_seen": "2025-12-30T14:29:03",
+    "last_seen": "2026-04-23T23:36:27",
+    "last_change": "2026-01-09T03:48:50",
+    "properties": {
+     "startDate": [
+      "2017-10-23"
+     ],
+     "summary": [
+      "Руководитель юридического лица"
+     ],
+     "role": [
+      "ГЕНЕРАЛЬНЫЙ ДИРЕКТОР"
+     ],
+     "director": [
+      {
+       "id": "NK-mCEmxFfuhfdjpC8gsxH74o",
+       "caption": "Абашкін Костянтин Ігорьович",
+       "schema": "Person",
+       "datasets": [
+        "ext_ru_egrul",
+        "ua_nsdc_sanctions"
+       ],
+       "referents": [
+        "ua-nsdc-25751-abaskin-kostantin-igorovic",
+        "ru-inn-183112969152"
+       ],
+       "target": true,
+       "first_seen": "2023-07-19T18:02:43",
+       "last_seen": "2026-04-29T08:22:02",
+       "last_change": "2026-01-09T03:48:50",
+       "properties": {
+        "firstName": [
+         "КОНСТАНТИН"
+        ],
+        "lastName": [
+         "АБАШКИН"
+        ],
+        "innCode": [
+         "183112969152"
+        ],
+        "fatherName": [
+         "ИГОРЕВИЧ"
+        ],
+        "country": [
+         "ru"
+        ],
+        "name": [
+         "Abashkin Konstantin",
+         "КОНСТАНТИН ИГОРЕВИЧ АБАШКИН",
+         "Абашкин Константин Игоревич",
+         "Абашкін Костянтин Ігорьович"
+        ],
+        "citizenship": [
+         "ru"
+        ],
+        "birthDate": [
+         "1986-06-24"
+        ],
+        "alias": [
+         "Abashkin Kostiantyn Ihorovych"
+        ],
+        "topics": [
+         "sanction"
+        ],
+        "programId": [
+         "UA-SA1644"
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
