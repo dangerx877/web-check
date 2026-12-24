@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- hand-written fixture in the shape of `nmap -sV -oX` output (not real scan data) -->
+<nmaprun scanner="nmap" args="nmap -sV -oX out.xml 192.0.2.10 198.51.100.7" start="1767225600" version="7.95" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="1000" services="1-1000"/>
+<host starttime="1767225600" endtime="1767225610"><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="192.0.2.10" addrtype="ipv4"/>
+<hostnames><hostname name="www.example.test" type="user"/><hostname name="host10.example.test" type="PTR"/></hostnames>
+<ports><extraports state="closed" count="996"><extrareasons reason="conn-refused" count="996"/></extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="8.9p1 Ubuntu 3ubuntu0.6" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:8.9p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="nginx" version="1.18.0" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.18.0</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="https" method="table" conf="3"/></port>
+<port protocol="udp" portid="53"><state state="open" reason="udp-response" reason_ttl="0"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="redis" product="Redis key-value store" version="7.0.15" method="probed" conf="10"/></port>
+</ports>
+</host>
+<host starttime="1767225600" endtime="1767225610"><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="198.51.100.7" addrtype="ipv4"/>
+<hostnames><hostname name="www.example.test" type="user"/></hostnames>
+<ports><port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="mysql" method="table" conf="3"/></port></ports>
+</host>
+<runstats><finished time="1767225610" timestr="Thu Jan  1 00:00:10 2026" elapsed="10.00" summary="Nmap done; 2 IP addresses (2 hosts up) scanned in 10.00 seconds" exit="success"/><hosts up="2" down="0" total="2"/></runstats>
+</nmaprun>
