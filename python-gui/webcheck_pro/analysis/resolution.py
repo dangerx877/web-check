@@ -21,6 +21,9 @@ from rapidfuzz import fuzz
 from .records import DECISIVE_IDENTIFIERS
 from .text import metaphone, normalize_org_name, org_similarity
 
+#: Identifiers that are only unique within one registry/jurisdiction.
+SCOPED_IDENTIFIERS = {"company_number"}
+_PRESCOPED = re.compile(r"[A-Za-z]{2}(?:_[A-Za-z0-9]{1,6})?:[^:]{1,100}")
 REVIEW_THRESHOLD = 0.62
 MAX_BLOCK_SIZE = 100
 PREFILTER = 50.0           # token_set_ratio below which names are not compared in detail
@@ -40,6 +43,7 @@ class ERRecord:
     city: str = ""
     personal_data: bool = False
     cluster_id: int | None = None
+    jurisdiction: str = ""          # registry jurisdiction, e.g. OpenCorporates "us_de", "gb"
     _norm: Any = field(default=None, repr=False)
 
     @property
@@ -47,6 +51,26 @@ class ERRecord:
         if self._norm is None:
             self._norm = normalize_org_name(self.name)
         return self._norm
+
+    def decisive_ids(self) -> dict[str, str]:
+        """Decisive identifiers in comparable form. Registry numbers that are only unique inside one
+        registry (``company_number``) are scoped by jurisdiction (or, failing that, country) and are not
+        decisive at all when neither is known: "12345678" in England and in Delaware are different
+        companies."""
+        out: dict[str, str] = {}
+        for k, v in self.identifiers.items():
+            if k not in DECISIVE_IDENTIFIERS or not v:
+                continue
+            if k in SCOPED_IDENTIFIERS:
+                if _PRESCOPED.fullmatch(v):
+                    v = v.lower()               # already "<jurisdiction>:<number>" (research adapter)
+                else:
+                    scope = (self.jurisdiction or self.country or "").strip().lower()
+                    if not scope:
+                        continue
+                    v = f"{scope}:{v}".lower()
+            out[k] = v
+        return out
 
 
 @dataclass
@@ -71,7 +95,7 @@ _STOP = {"and", "of", "the", "for", "de", "la", "le", "der", "die", "das", "und"
 def blocking_keys(r: ERRecord, token_df: Counter | None = None) -> list[str]:
     """Identifier keys, domain, the two rarest normalised name tokens, first-token metaphone + country,
     and postcode + country."""
-    keys = [f"id:{k}:{v}" for k, v in r.identifiers.items() if k in DECISIVE_IDENTIFIERS and v]
+    keys = [f"id:{k}:{v}" for k, v in r.decisive_ids().items()]
     if r.domain:
         keys.append(f"dom:{r.domain}")
     toks = [t for t in r.norm.tokens if t not in _STOP and len(t) > 1]
@@ -86,12 +110,18 @@ def blocking_keys(r: ERRecord, token_df: Counter | None = None) -> list[str]:
 
 def score_pair(a: ERRecord, b: ERRecord, *, review_threshold: float = REVIEW_THRESHOLD) -> PairScore:
     feats: dict[str, Any] = {}
-    shared = {k for k in a.identifiers.keys() & b.identifiers.keys() if a.identifiers[k] and b.identifiers[k]}
-    matches = sorted(k for k in shared if a.identifiers[k] == b.identifiers[k])
-    clashes = sorted(k for k in shared if a.identifiers[k] != b.identifiers[k])
+    ida, idb = _comparable_ids(a), _comparable_ids(b)
+    shared = {k for k in ida.keys() & idb.keys() if ida[k] and idb[k]
+              and (k not in SCOPED_IDENTIFIERS or ida[k].split(":", 1)[0] == idb[k].split(":", 1)[0])}
+    matches = sorted(k for k in shared if ida[k] == idb[k])
+    clashes = sorted(k for k in shared if ida[k] != idb[k])
     decisive = [k for k in matches if k in DECISIVE_IDENTIFIERS]
     feats["identifier_matches"] = matches
     feats["identifier_conflicts"] = clashes
+    unscoped = sorted(k for k in SCOPED_IDENTIFIERS if a.identifiers.get(k) and b.identifiers.get(k)
+                      and k not in shared)
+    if unscoped:
+        feats["identifier_not_comparable"] = {k: "registry numbers need the same, known jurisdiction" for k in unscoped}
     contributions: dict[str, float] = {}
     quick = fuzz.token_set_ratio(a.norm.name, b.norm.name)
     if quick < PREFILTER and not decisive:
@@ -139,6 +169,60 @@ def score_pair(a: ERRecord, b: ERRecord, *, review_threshold: float = REVIEW_THR
         decision = "review" if score >= review_threshold else "reject"
     feats["contributions"] = {k: round(v, 4) for k, v in contributions.items()}
     return PairScore(min(a.id, b.id), max(a.id, b.id), round(score, 4), is_decisive, decision, feats)
+
+
+def _comparable_ids(r: ERRecord) -> dict[str, str]:
+    """Identifiers for pairwise comparison: decisive ones scoped (see :meth:`ERRecord.decisive_ids`),
+    others as stored; an unscoped registry number is left out entirely."""
+    out = {k: v for k, v in r.identifiers.items() if v and k not in DECISIVE_IDENTIFIERS}
+    out.update(r.decisive_ids())
+    return out
+
+
+def guard_transitive_links(pairs: list[PairScore], records: Iterable[ERRecord]) -> list[PairScore]:
+    """Downgrade auto-links that would put two different values of one decisive identifier into the
+    same cluster (A~B by LEI, B~C by CIK, but A and C have different LEIs). Links are applied in
+    score order to a union-find over the existing clusters; a link whose merged groups disagree on any
+    decisive scheme becomes ``decision="review"`` with ``features["auto_link_blocked"]`` explaining
+    why. Returns the pairs that were downgraded."""
+    recs = {r.id: r for r in records}
+    parent: dict[Any, Any] = {}
+    ids: dict[Any, dict[str, set[str]]] = {}
+
+    def key(r: ERRecord) -> Any:
+        return ("c", r.cluster_id) if r.cluster_id is not None else ("r", r.id)
+
+    def find(x: Any) -> Any:
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for r in recs.values():
+        g = ids.setdefault(find(key(r)), defaultdict(set))
+        for k, v in r.decisive_ids().items():
+            g[k].add(v)
+    blocked: list[PairScore] = []
+    for p in pairs:
+        if p.decision != "auto_link" or p.a not in recs or p.b not in recs:
+            continue
+        ga, gb = find(key(recs[p.a])), find(key(recs[p.b]))
+        if ga == gb:
+            continue
+        ia, ib = ids.get(ga, {}), ids.get(gb, {})
+        conflicts = sorted(k for k in set(ia) & set(ib) if ia[k] != ib[k] and len(ia[k] | ib[k]) > 1)
+        if conflicts:
+            p.decision, p.decisive = "review", False
+            p.features["auto_link_blocked"] = {
+                "reason": "linking would join records with different values of a decisive identifier",
+                "schemes": conflicts}
+            blocked.append(p)
+            continue
+        parent[ga] = gb
+        merged = ids.setdefault(gb, defaultdict(set))
+        for k, vs in ia.items():
+            merged[k] |= vs
+    return blocked
 
 
 def find_candidates(records: Iterable[ERRecord], *, review_threshold: float = REVIEW_THRESHOLD,

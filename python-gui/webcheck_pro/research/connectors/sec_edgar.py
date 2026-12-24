@@ -16,6 +16,7 @@ run until ``[connectors.sec_edgar] user_agent`` is configured.
 
 from __future__ import annotations
 
+import datetime as _dt
 import re
 from typing import Any
 
@@ -106,8 +107,16 @@ class SecEdgarConnector(ResearchConnector):
             title = clean(row.get("title"))
             ticker = clean(row.get("ticker")).upper()
             nt = norm_name(title)
+            try:
+                row_cik = pad_cik(row.get("cik_str"))
+            except ResearchInputError:
+                continue
+            if row_cik in results and results[row_cik].name == q:     # CIK query: use the registered name
+                results[row_cik].name = title or results[row_cik].name
+                results[row_cik].identifiers["ticker"] = ticker
+                continue
             if ticker == q.upper() or (tokens and all(t in nt.split() for t in tokens)) or nq == nt:
-                cik = pad_cik(row.get("cik_str"))
+                cik = row_cik
                 if cik not in results:
                     rec = self._summary_record(cik, title, url=SUBMISSIONS_URL.format(cik=cik), payload=row)
                     rec.identifiers["ticker"] = ticker
@@ -329,26 +338,52 @@ def parse_ownership_xml(conn: ResearchConnector, content: bytes, url: str, org: 
     return out
 
 
+ANNUAL_FORMS = frozenset(("10-K", "10-K/A", "10-KT", "10-KT/A", "20-F", "20-F/A", "40-F", "40-F/A"))
+
+
+def _days(start: str, end: str) -> int | None:
+    try:
+        return (_dt.date.fromisoformat(end[:10]) - _dt.date.fromisoformat(start[:10])).days
+    except (TypeError, ValueError):
+        return None
+
+
 def summarize_company_facts(facts: dict) -> dict[str, Any]:
-    """Latest annual (10-K) value per selected XBRL concept."""
+    """Latest *annual* value per selected XBRL concept (``companyfacts`` API).
+
+    A 10-K reports the current and the prior fiscal years, and quarterly (10-Q) values cover 3 or 9 months, so
+    "the latest value" is only meaningful with filters: us-gaap facts must come from an annual form, and
+    duration facts (income statement: ``start`` present) must span a fiscal year (~52/53 weeks). The most
+    recent period end wins, then the most recent filing (restatements). ``dei`` cover-page facts (shares
+    outstanding, public float) are point-in-time values and are taken from any form.
+    """
     out: dict[str, Any] = {}
-    allf = facts.get("facts") or {}
+    allf = facts.get("facts") if isinstance(facts, dict) else None
+    if not isinstance(allf, dict):
+        return out
     for ns, concept in FINANCIAL_CONCEPTS:
-        c = (allf.get(ns) or {}).get(concept)
-        if not isinstance(c, dict):
+        c = (allf.get(ns) or {}).get(concept) if isinstance(allf.get(ns), dict) else None
+        if not isinstance(c, dict) or not isinstance(c.get("units"), dict):
             continue
-        for unit, vals in (c.get("units") or {}).items():
+        for unit, vals in c["units"].items():
             best = None
             for v in vals if isinstance(vals, list) else []:
-                if not isinstance(v, dict) or "val" not in v:
+                if not isinstance(v, dict) or "val" not in v or not isinstance(v.get("end"), str):
                     continue
-                if v.get("form") not in ("10-K", "20-F", "40-F", "10-Q") and ns != "dei":
-                    continue
-                if best is None or str(v.get("end", "")) > str(best.get("end", "")):
+                if ns != "dei":
+                    if v.get("form") not in ANNUAL_FORMS:
+                        continue
+                    if v.get("start"):
+                        d = _days(str(v["start"]), v["end"])
+                        if d is None or not 350 <= d <= 380:
+                            continue      # quarter / nine months / transition period
+                key = (v["end"], str(v.get("filed", "")))
+                if best is None or key > (best["end"], str(best.get("filed", ""))):
                     best = v
             if best:
-                out[concept] = {"value": best["val"], "unit": unit, "end": best.get("end"), "form": best.get("form"),
-                                "filed": best.get("filed"), "fy": best.get("fy"), "fp": best.get("fp"),
+                out[concept] = {"value": best["val"], "unit": unit, "start": best.get("start"), "end": best.get("end"),
+                                "form": best.get("form"), "filed": best.get("filed"), "fy": best.get("fy"),
+                                "fp": best.get("fp"), "accession": best.get("accn"),
                                 "label": c.get("label") or concept}
                 break
     return out

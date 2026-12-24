@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 
 import pyotp
-from conftest import settle, shot, wait_until
+from gui_helpers import settle, shot, wait_until
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QDialog, QLineEdit
 
@@ -50,7 +50,8 @@ def test_first_run_offers_admin_creation(qapp, gplatform):
     dlg.username.setText("root-admin")
     dlg.password.setText(PW)
     dlg.password2.setText(PW)
-    dlg.create_admin()
+    dlg.create_admin()            # runs off the UI thread (password hashing)
+    wait_until(lambda: dlg.principal is not None, msg="admin created")
     assert dlg.principal is not None and dlg.principal.has("users:manage")
     assert gplatform.security.has_users()
     dlg2 = FirstRunDialog(gplatform)

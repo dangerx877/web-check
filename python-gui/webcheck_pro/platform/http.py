@@ -24,7 +24,9 @@ from __future__ import annotations
 import email.utils
 import json as _json
 import logging
+import datetime as _dt
 import random
+import re
 import socket
 import threading
 import time
@@ -67,7 +69,7 @@ class HttpStatusError(HttpError):
     def __init__(self, response: "HttpResponse"):
         self.response = response
         self.status = response.status
-        super().__init__(f"HTTP {response.status} for {response.url}")
+        super().__init__(f"HTTP {response.status} for {_safe_url(response.url)}")
 
 
 @dataclass
@@ -202,6 +204,8 @@ def parse_retry_after(value: str | None, now: float | None = None) -> float | No
         return None
     if dt is None:
         return None
+    if dt.tzinfo is None:   # "-0000" / zone-less forms: HTTP-dates are always UTC (RFC 9110 §5.6.7)
+        dt = dt.replace(tzinfo=_dt.timezone.utc)
     return max(0.0, dt.timestamp() - (now if now is not None else time.time()))
 
 
@@ -250,12 +254,18 @@ class HttpClient:
             raise ScopeError("URL has no host")
         if self.allow_private or host in self.allow_hosts:
             return
+        import ipaddress
+
+        from ..core.target import canonical_ipv4
         try:
-            import ipaddress
             ipaddress.ip_address(host.strip("[]").split("%")[0])
             ips = [host.strip("[]")]
         except ValueError:
-            ips = self.factory.resolver(host)
+            try:
+                canon = canonical_ipv4(host)       # 0177.0.0.1, 0x7f.1, 2130706433: what getaddrinfo would dial
+            except ValueError:
+                raise ScopeError(f"refusing malformed numeric host {host!r}") from None
+            ips = [canon] if canon else self.factory.resolver(host)
         bad = [ip for ip in ips if _ip_is_non_public(ip)]
         if bad:
             raise ScopeError(f"refusing request to {host}: resolves to non-public address {bad[0]} "
@@ -305,7 +315,7 @@ class HttpClient:
         while True:
             remaining = end - clock()
             if remaining <= 0:
-                raise DeadlineExceeded(f"deadline exceeded for {method} {url}")
+                raise DeadlineExceeded(f"deadline exceeded for {method} {_safe_url(url)}")
             try:
                 resp = self._send(method, url, hdrs, body, data, timeout, end, max_bytes or self.max_bytes,
                                   follow_redirects)
@@ -320,7 +330,7 @@ class HttpClient:
                                  type(e).__name__, attempt, wait)
                         sleep(wait)
                         continue
-                raise TransportError(f"{type(e).__name__}: {e} ({method} {_safe_url(url)})") from e
+                raise TransportError(f"{type(e).__name__}: {_redact_urls(str(e))} ({method} {_safe_url(url)})") from e
             if resp.status in RETRY_STATUSES and attempt < retries and (resp.status == 429 or method in IDEMPOTENT):
                 ra = parse_retry_after(resp.headers.get("retry-after"))
                 wait = ra if ra is not None else self._backoff(attempt)
@@ -373,7 +383,7 @@ class HttpClient:
                 if follow and resp.status_code in REDIRECT_STATUSES and "location" in resp.headers:
                     nxt = urllib.parse.urljoin(url, resp.headers["location"])
                     if urllib.parse.urlsplit(nxt).scheme not in ("http", "https"):
-                        raise ScopeError(f"refusing redirect to non-http(s) URL {nxt!r}")
+                        raise ScopeError(f"refusing redirect to non-http(s) URL {_safe_url(nxt)!r}")
                     history.append(f"{resp.status_code} {_safe_url(url)} -> {_safe_url(nxt)}")
                     if resp.status_code == 303 or (resp.status_code in (301, 302) and method == "POST"):
                         method, body, data = "GET", None, None
@@ -422,14 +432,31 @@ class HttpClient:
             raise HttpError(f"invalid JSON from {_safe_url(url)}: {e}") from None
 
 
-def _safe_url(url: str) -> str:
-    """URL for logs/errors with query values that look like credentials masked."""
-    parts = urllib.parse.urlsplit(url)
-    if not parts.query:
-        return url
-    q = [(k, "***" if any(s in k.lower() for s in ("key", "token", "secret", "pass", "auth", "sig")) else v)
-         for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)]
-    return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q)))
+_CRED_PARAM_PARTS = ("key", "token", "secret", "pass", "auth", "sig", "session", "credential")
+
+
+def _safe_url(url: Any) -> str:
+    """URL for logs/errors: credential-looking query values and ``user:password@`` masked."""
+    url = str(url)
+    try:
+        parts = urllib.parse.urlsplit(url)
+    except ValueError:
+        return "<unparseable URL>"
+    if "@" in parts.netloc:
+        parts = parts._replace(netloc="***@" + parts.netloc.rsplit("@", 1)[1])
+    if parts.query:
+        q = [(k, "***" if any(s in k.lower() for s in _CRED_PARAM_PARTS) else v)
+             for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)]
+        parts = parts._replace(query=urllib.parse.urlencode(q, safe="*"))
+    return urllib.parse.urlunsplit(parts)
+
+
+_URL_IN_TEXT = re.compile(r"https?://[^\s'\"<>]{1,4096}")
+
+
+def _redact_urls(text: str) -> str:
+    """Mask credentials in URLs embedded in third-party exception messages."""
+    return _URL_IN_TEXT.sub(lambda m: _safe_url(m.group()), text)
 
 
 class HttpClientFactory:

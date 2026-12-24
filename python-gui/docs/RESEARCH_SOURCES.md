@@ -59,6 +59,8 @@ registries are stored as `verified`. Everything else is stored as `unconfirmed`.
 | `company_website` | schema.org Organization/LocalBusiness JSON-LD from the **user-supplied URL**: name, legal name, address, geo, business phone/e-mail, sameAs, founding date, parent/sub organisations | none; robots.txt honoured | 1 req/s | site's own terms | 0.65 – self-published |
 | `approved_directory` (+`_people`) | admin-registered directories (see below) | admin registration + terms acknowledgement | 0.5 req/s | per directory | admin-assigned per directory |
 | `nominatim` | geocoding of **organisation** addresses only | requires `http.contact` (OSMF policy); option `base_url` for a self-hosted instance | 1 req/s, cached 30 days | ODbL, no bulk geocoding | 0.70 |
+| `ror` | research organisations worldwide: name, aliases, acronyms, types, country/geo, links, external ids (GRID, ISNI, Wikidata, FundRef), parent/child/related relationships; affiliation-string matching | none; optional `client_id` (higher limit) | throttled to ROR's 50 req / 5 min without a client id | CC0 | 0.80 – curated registry |
+| `opensanctions` | **organisations only**: sanctions, debarment, PEP-free company records, registration ids, ownership links between two organisations; people and directorships are dropped | hosted API (api.opensanctions.org) **requires an API key**: free for non-commercial use, paid licence for commercial use; or set `base_url` to a self-hosted yente (MIT), which needs no key | 1 req/s | data **CC BY-NC 4.0**: attribute OpenSanctions; commercial use needs a data licence (opensanctions.org/licensing) | 0.80 – aggregator of official lists |
 
 ## Approved directories
 

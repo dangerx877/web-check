@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import contextlib
 import datetime as _dt
+import re
 import threading
 import uuid
 from typing import Any, Iterator
@@ -107,6 +108,11 @@ def normalize_url(url: str) -> str:
     return url
 
 
+_SCHEMA_NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_]{0,62}")
+#: Upper bound for the SQLite WAL file after a checkpoint (it otherwise keeps its high-water size).
+SQLITE_JOURNAL_SIZE_LIMIT = 64 * 1024 * 1024
+
+
 def _sqlite_path(url: str) -> str | None:
     u = make_url(url)
     db = u.database
@@ -142,7 +148,21 @@ class Database:
                 kw["poolclass"] = StaticPool
             kw["connect_args"] = {"check_same_thread": False, "timeout": busy_timeout_ms / 1000}
         elif self.dialect_name == "postgresql":
-            kw.update(pool_size=pool_size, max_overflow=pool_size * 2, pool_pre_ping=True)
+            if schema and not _SCHEMA_NAME.fullmatch(schema):
+                raise ValueError(f"invalid PostgreSQL schema name {schema!r} (letters, digits, _ ; max 63)")
+            # pre_ping: drop connections the server/PgBouncer closed; recycle: stay below typical idle
+            # timeouts of proxies and load balancers; connect_timeout: fail fast instead of hanging
+            # forever when the server is unreachable (libpq waits indefinitely by default).
+            kw.update(pool_size=pool_size, max_overflow=pool_size * 2, pool_pre_ping=True, pool_recycle=1800,
+                      pool_timeout=30)
+            q = u.query or {}
+            ca: dict[str, Any] = {}
+            if "connect_timeout" not in q:
+                ca["connect_timeout"] = 10
+            if "application_name" not in q:
+                ca["application_name"] = "webcheck-pro"
+            if ca:
+                kw["connect_args"] = ca
         else:
             raise ValueError(f"unsupported database backend {self.dialect_name!r}")
         self.engine: Engine = create_engine(self.url, **kw)
@@ -165,7 +185,8 @@ class Database:
             cur.execute(f"PRAGMA busy_timeout={int(busy_timeout_ms)}")
             if file_backed:
                 cur.execute("PRAGMA journal_mode=WAL")
-                cur.execute("PRAGMA synchronous=NORMAL")
+                cur.execute("PRAGMA synchronous=NORMAL")      # durable in WAL except on power loss
+                cur.execute(f"PRAGMA journal_size_limit={SQLITE_JOURNAL_SIZE_LIMIT}")
             cur.close()
 
         @event.listens_for(self.engine, "begin")

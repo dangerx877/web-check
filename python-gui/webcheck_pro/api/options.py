@@ -30,6 +30,9 @@ def _coerce(value: Any, default: Any) -> Any:
     return value
 
 
+JWT_ALGORITHMS = ("HS256", "HS384", "HS512")
+
+
 @dataclass
 class ApiOptions:
     base_path: str = "/api/v1"
@@ -47,6 +50,7 @@ class ApiOptions:
     rate_limit_user_burst: int = 120
     login_rate_per_minute: float = 10.0       # per IP and per username
     trust_proxy_headers: bool = False         # honour X-Forwarded-For / X-Forwarded-Proto
+    trusted_proxy_count: int = 1              # reverse proxies in front that append to X-Forwarded-For
     tls_cert: str = ""
     tls_key: str = ""
     allow_insecure_http: bool = False         # same as --insecure-http (containers behind a TLS proxy)
@@ -54,6 +58,8 @@ class ApiOptions:
     hsts_max_age: int = 31536000
     metrics_public: bool = False              # /metrics without authentication (loopback scrapers)
     sse_max_seconds: int = 3600
+    sse_max_streams_per_user: int = 5         # concurrent SSE streams per principal (0 = unlimited)
+    sse_auth_recheck_seconds: int = 30        # re-validate the bearer of open SSE streams this often
     max_page_size: int = 500
     default_page_size: int = 50
 
@@ -86,4 +92,16 @@ class ApiOptions:
         if not opts.base_path.startswith("/"):
             opts.base_path = "/" + opts.base_path
         opts.base_path = opts.base_path.rstrip("/") or "/api/v1"
+        # the signing key is a shared secret: only HMAC algorithms make sense, and pinning the list here
+        # rules out "none" and RSA/HMAC confusion (RFC 8725 section 3.1)
+        opts.jwt_algorithm = str(opts.jwt_algorithm).strip().upper()
+        if opts.jwt_algorithm not in JWT_ALGORITHMS:
+            raise ValueError(f"invalid API option jwt_algorithm={opts.jwt_algorithm!r}; "
+                             f"allowed: {', '.join(JWT_ALGORITHMS)}")
+        for name in ("access_token_ttl", "refresh_token_ttl", "mfa_challenge_ttl", "step_up_ttl"):
+            if getattr(opts, name) <= 0:
+                raise ValueError(f"invalid API option {name}={getattr(opts, name)!r}; must be > 0")
+        if opts.max_body_bytes <= 0:
+            raise ValueError("invalid API option max_body_bytes; must be > 0")
+        opts.trusted_proxy_count = max(1, opts.trusted_proxy_count)
         return opts

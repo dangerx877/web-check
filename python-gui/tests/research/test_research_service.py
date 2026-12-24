@@ -12,7 +12,7 @@ from webcheck_pro.platform.security import PermissionDenied, Principal
 from webcheck_pro.research import ResearchService, WorkspaceAccessDenied
 from webcheck_pro.research.models import ResearchRole, ResearchSourceRecord
 
-from conftest import fixture_json  # noqa: E402
+from research_helpers import fixture_json  # noqa: E402
 from test_research_connectors import ch_routes, sec_routes, SEC_UA  # noqa: E402
 
 GLEIF = "https://api.gleif.org/api/v1/lei-records"

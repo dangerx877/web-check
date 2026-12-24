@@ -19,10 +19,11 @@ from webcheck_pro.platform.notifications import NotificationRecord
 from webcheck_pro.platform.privacy import ConsentRecord, DataSubjectRequest
 
 from .. import schemas as S
+from ..access import ensure_job_readable
 from ..auth import AuthInfo
 from ..deps import Page, actor, api_state, pagination, parse_sort, require
 from ..errors import ApiError, not_found
-from ._util import download, page_out, paged
+from ._util import download, like_pattern, page_out, paged
 
 router = APIRouter()
 
@@ -44,7 +45,8 @@ def list_audit(request: Request, page: Page = Depends(pagination), actor_: str |
     if actor_:
         q = q.where(AuditEntry.actor == actor_)
     if action:
-        q = q.where(AuditEntry.action.like(action.replace("*", "%")) if "*" in action else AuditEntry.action == action)
+        q = q.where(AuditEntry.action.like(like_pattern(action), escape="\\") if "*" in action
+                    else AuditEntry.action == action)
     if target_type:
         q = q.where(AuditEntry.target_type == target_type)
     if target_id is not None:
@@ -83,6 +85,7 @@ def export_audit(request: Request, format: str = Query("jsonl", pattern="^(jsonl
 # --------------------------------------------------------------- settings --
 settings = APIRouter(tags=["settings"])
 BLOCKED_SETTINGS = ("database.", "general.plugins_extra")
+MIN_JWT_SECRET_BYTES = 64
 RESTART_SECTIONS = ("api.", "workers.", "scheduler.", "general.", "security.argon2", "search.")
 
 
@@ -126,6 +129,9 @@ def list_secrets(request: Request, _: AuthInfo = Depends(require("settings:manag
 @settings.put("/secrets/{name}", response_model=S.Message)
 def set_secret(name: str, body: S.SecretIn, request: Request, info: AuthInfo = Depends(require("settings:manage"))) -> dict:
     st = api_state(request)
+    if name.startswith("api.jwt_secret") and len(body.value.encode("utf-8")) < MIN_JWT_SECRET_BYTES:
+        # RFC 7518 section 3.2: an HMAC key must be at least as long as the hash output (256 bits for HS256)
+        raise ApiError(422, f"JWT signing secrets must be at least {MIN_JWT_SECRET_BYTES} bytes", code="weak-secret")
     try:
         st.platform.secrets.set(name, body.value, description=body.description, actor=actor(info))
     except ValueError as e:
@@ -388,12 +394,35 @@ def put_rules(body: S.RulesIn, request: Request, info: AuthInfo = Depends(requir
 search = APIRouter(tags=["search"])
 
 
+#: search namespace prefix -> extra permission (besides data:read) needed to see its documents
+SEARCH_NAMESPACE_PERMISSIONS = {"research_": "research:read", "vulnintel": "vuln:read", "ai_": "ai:use"}
+
+
+def _searchable_namespaces(platform: Any, principal: Any, wanted: list[str] | None) -> list[str] | None:
+    """Namespaces ``principal`` may search (None = all). Research records (organisation roles of named
+    people) must not leak through full-text search to principals or API tokens without research:read."""
+    hidden = [prefix for prefix, perm in SEARCH_NAMESPACE_PERMISSIONS.items() if not principal.has(perm)]
+    if not hidden:
+        return wanted
+    if wanted is None:
+        from webcheck_pro.platform.search import SearchDocument
+        with platform.db.session_scope(readonly=True) as s:
+            wanted = [ns for (ns,) in s.execute(select(SearchDocument.namespace).distinct())]
+    return [ns for ns in wanted if not ns.startswith(tuple(hidden))]
+
+
 @search.get("/search", response_model=S.Page[S.SearchHitOut],
             summary="Full-text search (boolean operators, phrases, prefix*, fuzzy~, field:value)")
 def do_search(request: Request, q: str = Query(..., min_length=1, max_length=2000),
               namespace: list[str] | None = Query(None), filter: list[str] | None = Query(None, description="field:value"),
-              page: Page = Depends(pagination), _: AuthInfo = Depends(require("data:read"))) -> dict:
+              page: Page = Depends(pagination), info: AuthInfo = Depends(require("data:read"))) -> dict:
     from webcheck_pro.platform.search import QueryParseError
+    st = api_state(request)
+    if namespace and len(namespace) > 50:
+        raise ApiError(400, "at most 50 namespaces", code="invalid-request")
+    namespace = _searchable_namespaces(st.platform, info.principal, namespace or None)
+    if namespace == []:
+        return page_out([], 0, page)
     filters: dict[str, list[str]] = {}
     for f in filter or []:
         k, sep, v = f.partition(":")
@@ -401,7 +430,7 @@ def do_search(request: Request, q: str = Query(..., min_length=1, max_length=200
             raise ApiError(400, f"filters look like field:value, got {f!r}", code="invalid-filter")
         filters.setdefault(k, []).append(v)
     try:
-        res = api_state(request).platform.search.search(q, namespaces=namespace or None, filters=filters or None,
+        res = st.platform.search.search(q, namespaces=namespace, filters=filters or None,
                                                         limit=page.limit, offset=page.offset)
     except QueryParseError as e:
         raise ApiError(400, str(e), code="query-syntax", position=getattr(e, "position", None)) from None
@@ -440,7 +469,7 @@ def export_report_ep(body: S.ReportExportIn, request: Request, info: AuthInfo = 
 
 
 @exports.get("/jobs/{job_id}", response_class=Response, summary="Export a finished job's result as a report")
-def export_job(job_id: int, request: Request, format: str = Query("pdf", pattern="^(pdf|xlsx|csv|json|html|md)$"),
+def export_job(job_id: int, request: Request, format: str = Query("pdf", pattern="^(pdf|xlsx|csv|json|html|md|sarif|stix|vex|defectdojo)$"),
                kind: str | None = Query(None, max_length=40),
                info: AuthInfo = Depends(require("data:read", "data:export"))) -> Response:
     from webcheck_pro.exports import export_report
@@ -448,6 +477,7 @@ def export_job(job_id: int, request: Request, format: str = Query("pdf", pattern
     j = st.platform.jobs.get(job_id)
     if j is None:
         raise not_found("job")
+    ensure_job_readable(info.principal, j)
     res = j.result
     if j.status != "succeeded" or not isinstance(res, dict):
         raise ApiError(409, f"job is {j.status}; no exportable result", code="not-ready")

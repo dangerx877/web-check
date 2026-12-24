@@ -9,7 +9,7 @@ from typing import Any
 
 from sqlalchemy import select
 
-from .dedupe import MIN_WORDS_FOR_SIMHASH, from_signed64, group_pairs, near_duplicate_pairs
+from .dedupe import MIN_WORDS_FOR_SIMHASH, from_signed64, group_pairs, hamming, near_duplicate_pairs
 from .engine import BROKEN
 from .models import Crawl, CrawlLink, CrawlLinkCheck, CrawlPage, CrawlSite, CrawlSitemapEntry
 
@@ -57,11 +57,14 @@ def duplicates(pages: list[Any], threshold: int = 3, limit: int = 1000) -> dict[
             rep[p.content_hash] = p
     items = [(p.url, from_signed64(p.simhash)) for p in rep.values()]
     pairs = near_duplicate_pairs(items, threshold)
-    dist = {(a, b): d for a, b, d in pairs}
-    near = []
-    for g in group_pairs(pairs):
-        ds = [d for (a, b), d in dist.items() if a in g and b in g]
-        near.append({"urls": g, "max_distance": max(ds) if ds else 0})
+    groups = group_pairs(pairs)
+    member = {u: i for i, g in enumerate(groups) for u in g}
+    max_d = [0] * len(groups)
+    for a, b, d in pairs:                 # one pass (was: every pair checked against every group)
+        gi = member.get(a)
+        if gi is not None and member.get(b) == gi:
+            max_d[gi] = max(max_d[gi], d)
+    near = [{"urls": g, "max_distance": max_d[i]} for i, g in enumerate(groups)]
 
     def grouped(attr: str) -> list[dict]:
         m: dict[str, list[str]] = defaultdict(list)
@@ -88,7 +91,9 @@ def seo_issues(pages: list[Any], dup: dict[str, list], limit: int = 5000) -> lis
             out.append({"url": url, "issue": issue, "severity": severity, "detail": detail})
 
     for p in pages:
-        if p.status is not None and p.status >= 400:
+        if p.status == 429 or p.error_category == "rate_limited":
+            add(p.url, "rate_limited", "info", "HTTP 429: the server throttled the crawler; lower the rate")
+        elif p.status is not None and p.status >= 400:
             add(p.url, "http_error", "high", f"HTTP {p.status}")
         elif p.error_category and p.status is None:
             add(p.url, "fetch_error", "high", f"{p.error_category}: {p.error[:200]}")
@@ -283,6 +288,11 @@ def diff_crawls(db: Any, a: int, b: int, max_diffs: int = 200, max_lines: int = 
         ch: dict[str, Any] = {"url": y.url, "changed": fields, "status_a": x.status, "status_b": y.status,
                               "title_a": x.title, "title_b": y.title, "words_a": x.word_count,
                               "words_b": y.word_count, "diff": ""}
+        if "content" in fields and x.simhash is not None and y.simhash is not None:
+            # SimHash distance (0-64): small values are cosmetic edits (dates, counters), large are rewrites
+            dist = hamming(from_signed64(x.simhash), from_signed64(y.simhash))
+            ch["content_distance"] = dist
+            ch["minor"] = dist <= 3 and min(x.word_count or 0, y.word_count or 0) >= MIN_WORDS_FOR_SIMHASH
         if "content" in fields and len(changed) < max_diffs:
             ta, tb = page_text(db, a, h) or "", page_text(db, b, h) or ""
             lines = list(difflib.unified_diff(ta.splitlines(), tb.splitlines(), fromfile=f"crawl {a}",
@@ -293,6 +303,7 @@ def diff_crawls(db: Any, a: int, b: int, max_diffs: int = 200, max_lines: int = 
         changed.append(ch)
     return {"a": a, "b": b, "added": added, "removed": removed, "changed": changed,
             "summary": {"added": len(added), "removed": len(removed), "changed": len(changed),
+                        "minor_changes": sum(1 for c in changed if c.get("minor")),
                         "unchanged": len(pa.keys() & pb.keys()) - len(changed)}}
 
 

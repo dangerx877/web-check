@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.robotparser
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
-from html.parser import HTMLParser
+from .._vendor.cpython_html import HTMLParser  # fixed tokenizer on every Python, see _vendor/cpython_html
 from typing import Any, Iterable, Iterator
 
 MAX_HTML_CHARS = 3_000_000

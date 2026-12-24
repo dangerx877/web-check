@@ -167,7 +167,7 @@ def test_themes():
 
 
 def test_severity_palette_matches_gui():
-    assert viz.SEVERITY_COLORS == {"info": "#6e7781", "low": "#2f81f7", "medium": "#d29922", "high": "#f0883e",
+    assert viz.SEVERITY_COLORS == {"info": "#6e7781", "low": "#0969da", "medium": "#9a6700", "high": "#bc4c00",
                                    "critical": "#da3633"}
     css = (_core.ASSETS_DIR / "base.css").read_text(encoding="utf-8")
     for name, color in viz.SEVERITY_COLORS.items():

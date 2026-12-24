@@ -6,6 +6,15 @@ Database triggers additionally reject ``UPDATE``/``DELETE`` on ``audit_log``. To
 the newest entries, store :meth:`AuditLog.head` somewhere else (e.g. in a report) and pass it to
 ``verify_chain(expected_head=...)``.
 
+**Anchors** make the chain tamper-evident against someone who can write the database (and could drop
+the triggers and recompute every hash, since the chain itself uses no secret): :meth:`AuditLog.anchor`
+appends ``{id, hash, ts, kid, mac}`` to a file *outside* the database, the MAC being an HMAC-SHA256
+keyed from the master key ring (HKDF, info ``wcp-audit-anchor``). :meth:`AuditLog.verify_anchors`
+proves that every anchored head is still in the chain, and ``verify_chain(since=anchor)`` verifies
+only the entries after a trusted anchor (incremental verification instead of re-hashing millions of
+rows). Ship the anchor file (or the printed head) to a separate system for real independence – the
+same idea as Certificate Transparency's signed tree heads (RFC 6962).
+
 Usage::
 
     platform.audit.record("alice", "crawl.start", "crawl", str(crawl_id), {"seed": url})
@@ -17,11 +26,13 @@ from __future__ import annotations
 import csv
 import datetime as _dt
 import hashlib
+import hmac
 import json
+import os
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable
 
 from sqlalchemy import BigInteger, Index, String, Text, func, select
 from sqlalchemy.orm import Mapped, Session, mapped_column
@@ -29,6 +40,8 @@ from sqlalchemy.orm import Mapped, Session, mapped_column
 from .db import Base, Database, UTCDateTime, lock_key, utcnow
 
 GENESIS_HASH = "0" * 64
+MAX_PROBLEMS = 1000            # verification keeps at most this many problem strings (1M-row logs)
+ANCHOR_INFO = b"wcp-audit-anchor"
 _SENSITIVE_KEY = re.compile(r"pass(word|phrase)?|secret|token|api[_-]?key|credential|totp|otp|authorization",
                             re.IGNORECASE)
 
@@ -117,9 +130,29 @@ class ChainVerification:
     first_bad_id: int | None = None
 
 
+def _anchor_mac(key: bytes, anchor_id: int, anchor_hash: str, ts: str, kid: str) -> str:
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    k = HKDF(algorithm=hashes.SHA256(), length=32, salt=None, info=ANCHOR_INFO).derive(key)
+    msg = canonical_json({"id": int(anchor_id), "hash": anchor_hash, "ts": ts, "kid": kid}).encode()
+    return hmac.new(k, msg, hashlib.sha256).hexdigest()
+
+
+@dataclass
+class AnchorVerification:
+    ok: bool
+    checked: int
+    problems: list[str] = field(default_factory=list)
+    last: tuple[int, str] | None = None      # newest anchor whose MAC and chain position verified
+
+
 class AuditLog:
-    def __init__(self, db: Database):
+    def __init__(self, db: Database, *, anchor_key: Callable[[str | None], tuple[str, bytes]] | None = None,
+                 anchor_file: str | os.PathLike | None = None):
+        """``anchor_key(kid)`` returns ``(kid, key bytes)`` (``kid=None``: the active key)."""
         self.db = db
+        self._anchor_key = anchor_key
+        self.anchor_file = Path(anchor_file) if anchor_file else None
 
     def record(self, actor: str, action: str, target_type: str = "", target_id: Any = "",
                details: dict[str, Any] | None = None, *, session: Session | None = None) -> AuditEntry:
@@ -156,9 +189,11 @@ class AuditLog:
         with self.db.session_scope(readonly=True) as s:
             return s.execute(select(func.count()).select_from(AuditEntry)).scalar_one()
 
-    def verify_chain(self, *, expected_head: tuple[int, str] | None = None, batch: int = 2000) -> ChainVerification:
+    def verify_chain(self, *, expected_head: tuple[int, str] | None = None, batch: int = 10000,
+                     since: tuple[int, str] | None = None) -> ChainVerification:
         """Recompute every hash and link. Detects edits, deletions, insertions and reordering;
-        with ``expected_head`` also truncation."""
+        with ``expected_head`` also truncation. ``since=(id, hash)`` – a trusted earlier head, e.g. a
+        verified anchor – checks that this entry is unchanged and then only verifies newer entries."""
         problems: list[str] = []
         prev = GENESIS_HASH
         expected_id = 1
@@ -167,10 +202,22 @@ class AuditLog:
         last_id: int | None = None
         last_hash = GENESIS_HASH
         cursor = 0
-        while True:
+        if since is not None and since[0]:
+            sid, shash = int(since[0]), since[1]
             with self.db.session_scope(readonly=True) as s:
-                rows = s.execute(select(AuditEntry).where(AuditEntry.id > cursor)
-                                 .order_by(AuditEntry.id).limit(batch)).scalars().all()
+                row = s.execute(select(AuditEntry.entry_hash).where(AuditEntry.id == sid)).first()
+            if row is None or row.entry_hash != shash:
+                problems.append(f"trusted head {sid} is missing or its hash changed")
+                first_bad = sid
+            prev, expected_id, cursor, last_id, last_hash = shash, sid + 1, sid, sid, shash
+        cols = (AuditEntry.id, AuditEntry.ts, AuditEntry.actor, AuditEntry.action, AuditEntry.target_type,
+                AuditEntry.target_id, AuditEntry.details_json, AuditEntry.prev_hash, AuditEntry.entry_hash)
+        omitted = 0
+        while True:
+            # plain column rows (no ORM identity map): ~2x faster on million-row logs
+            with self.db.session_scope(readonly=True) as s:
+                rows = s.execute(select(*cols).where(AuditEntry.id > cursor)
+                                 .order_by(AuditEntry.id).limit(batch)).all()
             if not rows:
                 break
             for e in rows:
@@ -185,12 +232,16 @@ class AuditLog:
                 if calc != e.entry_hash:
                     bad.append(f"entry {e.id}: content hash mismatch (entry modified)")
                 if bad:
-                    problems.extend(bad)
+                    room = MAX_PROBLEMS - len(problems)
+                    problems.extend(bad[:max(0, room)])
+                    omitted += max(0, len(bad) - max(0, room))
                     first_bad = first_bad if first_bad is not None else e.id
                 prev = e.entry_hash
                 expected_id = e.id + 1
                 last_id, last_hash = e.id, e.entry_hash
                 cursor = e.id
+        if omitted:
+            problems.append(f"... {omitted} further problems not listed")
         if expected_head is not None:
             hid, hhash = expected_head
             if last_id is None or last_id < hid:
@@ -201,6 +252,76 @@ class AuditLog:
                 if row is None or row.entry_hash != hhash:
                     problems.append(f"expected head {hid} hash does not match")
         return ChainVerification(not problems, checked, last_id, last_hash, problems, first_bad)
+
+    # ------------------------------------------------------------ anchors --
+    def anchor(self, path: str | os.PathLike | None = None) -> dict[str, Any] | None:
+        """Append the current head as a MAC-protected anchor line to ``path`` (default:
+        :attr:`anchor_file`). Returns the anchor, or None for an empty log."""
+        target = Path(path) if path else self.anchor_file
+        if target is None or self._anchor_key is None:
+            raise ValueError("anchoring needs an anchor file and a key (open the log through a Platform)")
+        hid, hhash = self.head()
+        if hid is None:
+            return None
+        kid, key = self._anchor_key(None)
+        ts = utcnow().isoformat(timespec="seconds")
+        rec = {"id": hid, "hash": hhash, "ts": ts, "kid": kid, "mac": _anchor_mac(key, hid, hhash, ts, kid)}
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("a", encoding="utf-8", newline="\n") as fh:
+            fh.write(json.dumps(rec, sort_keys=True) + "\n")
+            fh.flush()
+            os.fsync(fh.fileno())
+        return rec
+
+    def read_anchors(self, path: str | os.PathLike | None = None) -> list[dict[str, Any]]:
+        target = Path(path) if path else self.anchor_file
+        if target is None or not target.is_file():
+            return []
+        out = []
+        with target.open(encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    try:
+                        out.append(json.loads(line))
+                    except ValueError:
+                        out.append({"invalid": line[:200]})
+        return out
+
+    def verify_anchors(self, path: str | os.PathLike | None = None) -> AnchorVerification:
+        """Check every anchor's MAC and that its (id, hash) is still in the chain. Catches a chain that
+        was rewritten wholesale (all hashes recomputed) or truncated below an anchored head."""
+        if self._anchor_key is None:
+            raise ValueError("verifying anchors needs the master key ring")
+        anchors = self.read_anchors(path)
+        problems: list[str] = []
+        last: tuple[int, str] | None = None
+        prev_id = 0
+        for i, a in enumerate(anchors, 1):
+            try:
+                aid, ahash, ts, kid, mac = int(a["id"]), str(a["hash"]), str(a["ts"]), str(a["kid"]), str(a["mac"])
+            except (KeyError, TypeError, ValueError):
+                problems.append(f"anchor line {i} is malformed")
+                continue
+            try:
+                _, key = self._anchor_key(kid)
+            except Exception:  # noqa: BLE001 - KeyError for a retired key
+                problems.append(f"anchor line {i}: key {kid} is not in the key ring (retired?)")
+                continue
+            if not hmac.compare_digest(_anchor_mac(key, aid, ahash, ts, kid), mac):
+                problems.append(f"anchor line {i}: MAC invalid (anchor file edited)")
+                continue
+            if aid < prev_id:
+                problems.append(f"anchor line {i}: head id went backwards ({aid} < {prev_id})")
+            prev_id = max(prev_id, aid)
+            with self.db.session_scope(readonly=True) as s:
+                row = s.execute(select(AuditEntry.entry_hash).where(AuditEntry.id == aid)).first()
+            if row is None:
+                problems.append(f"anchor line {i}: entry {aid} no longer exists (log truncated or replaced)")
+            elif row.entry_hash != ahash:
+                problems.append(f"anchor line {i}: entry {aid} hash differs (history rewritten)")
+            else:
+                last = (aid, ahash)
+        return AnchorVerification(not problems, len(anchors), problems, last)
 
     def query(self, *, actor: str | None = None, action: str | None = None, target_type: str | None = None,
               target_id: str | None = None, since: _dt.datetime | None = None, until: _dt.datetime | None = None,

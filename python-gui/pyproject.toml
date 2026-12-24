@@ -73,6 +73,9 @@ postgres = ["psycopg[binary]>=3.1"]
 dev = [
     "pytest>=8.0",
     "pytest-benchmark>=4.0",
+    "httpx2>=2.13",
+    "jsonschema>=4.23",
+    "pypdf>=6.1",
     "bandit>=1.8",
     "pip-audit>=2.9",
 ]

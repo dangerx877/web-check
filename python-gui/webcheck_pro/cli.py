@@ -2,6 +2,10 @@
 
     python webcheck_cli.py example.com -p standard -o report.html
     python webcheck_cli.py https://127.0.0.1:8443 -p active --authorized --insecure --fail-on high
+    python webcheck_cli.py example.com -o results.sarif --fail-on medium     # CI / code scanning
+
+Exit codes: 0 ok, 1 usage/runtime error, 2 findings at or above --fail-on, 3 scan incomplete
+(module errors or timeouts, only with --fail-on-error), 130 cancelled (Ctrl-C).
 """
 
 from __future__ import annotations
@@ -10,16 +14,28 @@ import argparse
 import os
 import re
 import sys
+import tempfile
 import threading
+import urllib.parse
 from typing import Any, Sequence, TextIO
 
 from . import __version__
-from .core.context import ScanConfig
+from .core.context import ScanConfig, validate_port_spec
 from .core.models import Intrusiveness, ModuleResult, ScanReport, Severity
 from .core.module import load_all
 from .core.target import Target
 
-EXIT_OK, EXIT_ERROR, EXIT_FINDINGS, EXIT_CANCELLED = 0, 1, 2, 130
+EXIT_OK, EXIT_ERROR, EXIT_FINDINGS, EXIT_INCOMPLETE, EXIT_CANCELLED = 0, 1, 2, 3, 130
+OUTPUT_FORMATS = ["json", "html", "md", "sarif"]
+_EPILOG = """exit codes:
+  0    scan finished (and no finding reached --fail-on)
+  1    usage error, invalid target, or the scan/report could not be completed
+  2    at least one finding at or above --fail-on
+  3    with --fail-on-error: at least one module errored or timed out (results are incomplete)
+  130  cancelled with Ctrl-C (a partial report is still written)
+
+report formats: json, html, md, sarif (SARIF 2.1.0 for GitHub code scanning and other CI tools);
+use "-o -" to write the report to stdout."""
 
 _ANSI = {"INFO": "90", "LOW": "34", "MEDIUM": "33", "HIGH": "38;5;208", "CRITICAL": "1;31",
          "ok": "32", "err": "31", "skip": "90", "bold": "1", "warn": "33",
@@ -92,7 +108,8 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="webcheck-pro",
         description="WebCheck Pro – website OSINT and security checks. "
-                    "Only scan systems you own or are explicitly authorised to test.")
+                    "Only scan systems you own or are explicitly authorised to test.",
+        epilog=_EPILOG, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("target", nargs="?", help="domain, URL or IP address to scan")
     p.add_argument("-p", "--profile", choices=list(ScanConfig.PROFILES), default="standard",
                    help="intrusiveness profile (default: standard)")
@@ -104,13 +121,28 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--timeout", type=float, help="per-request timeout in seconds (default 10)")
     p.add_argument("--module-timeout", type=float, help="per-module timeout in seconds (default 90)")
     p.add_argument("--workers", type=int, help="concurrent modules (default 6)")
-    p.add_argument("--delay", type=float, help="politeness delay between requests to the target, seconds")
+    p.add_argument("--delay", type=float, help="politeness delay between requests to the same host, seconds")
+    p.add_argument("--max-requests", type=int, help="request budget for the target host (default: unlimited)")
+    p.add_argument("--retries", type=int,
+                   help="retries for GET/HEAD on network errors, 429 and 503, with backoff (default 0)")
+    p.add_argument("--scan-timeout", type=float, help="wall-clock limit for the whole scan in seconds")
+    p.add_argument("--ports", metavar="SPEC",
+                   help="ports for the port_scan module (active profile + --authorized): 'top100', 'top1000' "
+                        "or a list such as '22,80,443,8000-8100' (at most 2048 ports)")
+    p.add_argument("--nmap-xml", metavar="FILE",
+                   help="nmap XML report (nmap -oX); port_scan re-verifies the open ports it lists for the "
+                        "target's own addresses (other hosts in the file are ignored)")
+    p.add_argument("--proxy", help="send all HTTP(S) requests through this proxy (http://host:port)")
+    p.add_argument("--no-env-proxy", action="store_true",
+                   help="ignore HTTP(S)_PROXY / NO_PROXY environment variables")
     p.add_argument("--insecure", action="store_true", help="disable TLS certificate verification")
-    p.add_argument("-o", "--output", help="write report to file (format from extension or --format)")
-    p.add_argument("--format", choices=["json", "html", "md"], help="report format for --output")
+    p.add_argument("-o", "--output", help="write report to file ('-' = stdout; format from extension or --format)")
+    p.add_argument("--format", choices=OUTPUT_FORMATS, help="report format for --output")
     p.add_argument("--json", action="store_true", help="print the JSON report to stdout")
-    p.add_argument("--fail-on", choices=["low", "medium", "high", "critical"],
+    p.add_argument("--fail-on", choices=["info", "low", "medium", "high", "critical"],
                    help="exit with code 2 if any finding is at or above this severity")
+    p.add_argument("--fail-on-error", action="store_true",
+                   help="exit with code 3 if any module errored or timed out")
     p.add_argument("-q", "--quiet", action="store_true", help="no progress or summary output")
     p.add_argument("--no-color", action="store_true", help="disable ANSI colours")
     p.add_argument("-V", "--version", action="version", version=f"%(prog)s {__version__}")
@@ -182,9 +214,59 @@ def _parse_modules(spec: str | None, registry: dict[str, Any]) -> list[str] | No
     return list(dict.fromkeys(names))
 
 
+def output_format(path: str, explicit: str | None) -> str:
+    if explicit:
+        return explicit
+    low = path.lower()
+    if low.endswith((".sarif", ".sarif.json")):
+        return "sarif"
+    from . import reports
+    return reports.format_from_path(path)
+
+
+def render_report(report: ScanReport, fmt: str) -> str:
+    if fmt == "sarif":
+        from .core.sarif import render_sarif
+        return render_sarif(report)
+    from . import reports
+    return reports.render(report, fmt)
+
+
+def write_atomic(path: str, content: str) -> None:
+    """Write via a temp file + os.replace so CI never picks up a half-written report."""
+    directory = os.path.dirname(os.path.abspath(path)) or "."
+    fd, tmp = tempfile.mkstemp(prefix=".wcp-", suffix=".tmp", dir=directory)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(content)
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+
+
+def _check_proxy(url: str) -> str | None:
+    """Error message for an unusable --proxy value, else None."""
+    try:
+        p = urllib.parse.urlsplit(url)
+        p.port  # noqa: B018 - validates the port
+    except ValueError:
+        return "invalid proxy URL"
+    if p.scheme not in ("http", "https", "socks5", "socks5h") or not p.hostname:
+        return "proxy must be http://, https://, socks5:// or socks5h:// with a host"
+    if p.scheme.startswith("socks"):
+        try:
+            import socksio  # noqa: F401
+        except ImportError:
+            return "SOCKS proxies need the optional 'socksio' package (pip install httpx[socks])"
+    return None
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     from .core.engine import Scanner
-    from . import reports
 
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -204,6 +286,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     except ValueError as e:
         err.print(f"error: invalid target: {safe_text(e)}")
         return EXIT_ERROR
+    if target.homograph_warning:
+        err.print(err.c(f"warning: {safe_text(target.unicode_host, 300)} ({target.host}) may be a look-alike "
+                        f"(homograph) domain: {safe_text(target.homograph_warning, 300)}", "warn"))
 
     registry = load_all()
     try:
@@ -213,15 +298,42 @@ def main(argv: Sequence[str] | None = None) -> int:
         return EXIT_ERROR
 
     kw: dict[str, Any] = {"authorized": args.authorized, "verify_tls": not args.insecure,
-                          "use_third_party": not args.no_third_party}
+                          "use_third_party": not args.no_third_party, "trust_env": not args.no_env_proxy}
     for opt, field in (("timeout", "timeout"), ("module_timeout", "module_timeout"),
-                       ("workers", "workers"), ("delay", "request_delay")):
+                       ("workers", "workers"), ("delay", "request_delay"), ("max_requests", "max_requests"),
+                       ("retries", "retries"), ("scan_timeout", "scan_timeout")):
         val = getattr(args, opt)
         if val is not None:
-            if val < 0 or (opt == "workers" and val < 1) or (opt in ("timeout", "module_timeout") and val <= 0):
+            if (val != val or val < 0 or (opt in ("workers", "max_requests") and val < 1)
+                    or (opt in ("timeout", "module_timeout", "scan_timeout") and val <= 0)
+                    or (opt == "retries" and val > 10) or val == float("inf")):
                 err.print(f"error: invalid value for --{opt.replace('_', '-')}: {val}")
                 return EXIT_ERROR
             kw[field] = val
+    if args.proxy:
+        problem = _check_proxy(args.proxy)
+        if problem:
+            err.print(f"error: {problem}")
+            return EXIT_ERROR
+        kw["proxy"] = args.proxy
+    if args.ports is not None:
+        try:
+            kw["port_spec"] = validate_port_spec(args.ports)
+        except ValueError as e:
+            err.print(f"error: --ports: {safe_text(e)}")
+            return EXIT_ERROR
+    if args.nmap_xml:
+        if not os.path.isfile(args.nmap_xml):
+            err.print(f"error: --nmap-xml: no such file: {safe_text(args.nmap_xml, 300)}")
+            return EXIT_ERROR
+        kw["nmap_xml"] = os.path.abspath(args.nmap_xml)
+    if (args.ports is not None or args.nmap_xml) and not (args.profile == "active" and args.authorized):
+        err.print(err.c("warning: --ports / --nmap-xml are used by the port_scan module, which runs only with "
+                        "--profile active --authorized", "warn"))
+    to_stdout = args.output == "-"
+    if to_stdout and args.json:
+        err.print("error: use either --json or '-o -', not both")
+        return EXIT_ERROR
     config = ScanConfig.for_profile(args.profile, **kw)
 
     if args.profile == "active" and not args.authorized:
@@ -282,28 +394,42 @@ def main(argv: Sequence[str] | None = None) -> int:
         return EXIT_ERROR
     report: ScanReport = result["report"]
 
-    if args.output:
-        fmt = args.format or reports.format_from_path(args.output)
+    machine_stdout = args.json or to_stdout
+    if args.output and not to_stdout:
+        fmt = output_format(args.output, args.format)
         try:
-            reports.export(report, args.output, fmt)
+            write_atomic(args.output, render_report(report, fmt))
         except OSError as e:
-            err.print(f"error: cannot write report: {e}")
+            err.print(f"error: cannot write report: {safe_text(e)}")
             return EXIT_ERROR
         if not args.quiet:
-            err.print(f"Report written to {args.output} ({fmt})")
+            err.print(f"Report written to {safe_text(args.output, 500)} ({fmt})")
+    elif to_stdout:
+        fmt = args.format or "json"
+        text = render_report(report, fmt)
+        out.print(safe_json(text.rstrip("\n")) if fmt in ("json", "sarif") else text.rstrip("\n"))
 
     if args.json:
+        from . import reports
         out.print(safe_json(reports.to_json(report)))
 
     if not args.quiet:
-        print_summary(err if args.json else out, report)
+        print_summary(err if machine_stdout else out, report)
 
+    return exit_code(report, fail_on=args.fail_on, fail_on_error=args.fail_on_error, cancelled=cancelled)
+
+
+def exit_code(report: ScanReport, fail_on: str | None = None, fail_on_error: bool = False,
+              cancelled: bool = False) -> int:
+    """CI exit status: cancelled (130) > findings at/above fail_on (2) > incomplete scan (3) > ok (0)."""
     if cancelled:
         return EXIT_CANCELLED
-    if args.fail_on:
-        threshold = Severity[args.fail_on.upper()]
+    if fail_on:
+        threshold = Severity.coerce(fail_on)
         if any(f.severity >= threshold for f in report.findings):
             return EXIT_FINDINGS
+    if fail_on_error and any(r.error for r in report.results):
+        return EXIT_INCOMPLETE
     return EXIT_OK
 
 

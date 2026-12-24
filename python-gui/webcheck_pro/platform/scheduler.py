@@ -102,6 +102,9 @@ class CronExpr:
     weekdays: frozenset[int]     # 0 = Sunday
     dom_star: bool
     dow_star: bool
+    #: minute or hour field starts with ``*``: such "frequent" jobs keep running through the repeated
+    #: hour when DST ends (as in cronie/Vixie cron); fixed-time jobs fire only once that night.
+    wildcard_time: bool = False
 
     @classmethod
     def parse(cls, expr: str) -> "CronExpr":
@@ -117,7 +120,8 @@ class CronExpr:
         sets = [_parse_field(p, n, lo, hi, names) for p, (n, lo, hi, names) in zip(parts, _FIELDS)]
         dow = {d % 7 for d in sets[4]}
         c = cls(src, frozenset(sets[0]), frozenset(sets[1]), frozenset(sets[2]), frozenset(sets[3]),
-                frozenset(dow), parts[2].startswith("*"), parts[4].startswith("*"))
+                frozenset(dow), parts[2].startswith("*"), parts[4].startswith("*"),
+                parts[0].startswith("*") or parts[1].startswith("*"))
         if c.next_after(_dt.datetime(2000, 1, 1, tzinfo=UTC), limit_years=8) is None:
             raise CronError(f"cron expression {src!r} never matches")
         return c
@@ -140,13 +144,27 @@ class CronExpr:
 
     def next_after(self, after: _dt.datetime, tz: _dt.tzinfo = UTC, *, limit_years: int = 5) -> _dt.datetime | None:
         """First matching time strictly after ``after`` (aware; returned in UTC). ``None`` if no match
-        within ``limit_years``. Wall-clock times are evaluated in ``tz`` (DST-gap times are shifted)."""
+        within ``limit_years``. Wall-clock times are evaluated in ``tz``.
+
+        DST: a wall time inside the spring-forward gap fires at the same offset after the gap (02:30 ->
+        03:30); a time that occurs twice when DST ends fires once (first occurrence) for fixed-time
+        jobs, while jobs with ``*`` in the minute or hour field also fire in the repeated hour."""
         if after.tzinfo is None:
             after = after.replace(tzinfo=UTC)
-        local = after.astimezone(tz).replace(tzinfo=None, second=0, microsecond=0) + _dt.timedelta(minutes=1)
+        aware_local = after.astimezone(tz)
+        local = aware_local.replace(tzinfo=None, second=0, microsecond=0) + _dt.timedelta(minutes=1)
+        if self.wildcard_time and tz is not UTC:
+            # inside the first pass of a repeated hour, the second pass of earlier wall times is still
+            # in the future: restart the wall-clock walk one DST shift earlier (at most ~60 extra steps)
+            shift = _ambiguous_shift(aware_local.replace(tzinfo=None), tz)
+            if shift and aware_local.fold == 0:
+                local -= shift
         end = local + _dt.timedelta(days=366 * limit_years)
         mins, hours = sorted(self.minutes), sorted(self.hours)
+        best: _dt.datetime | None = None      # second occurrence of a repeated wall time (fall back)
         while local < end:
+            if best is not None and local.replace(tzinfo=tz).astimezone(UTC) >= best:
+                return best
             if local.month not in self.months:
                 y, m = (local.year + 1, 1) if local.month == 12 else (local.year, local.month + 1)
                 local = _dt.datetime(y, m, 1)
@@ -170,9 +188,13 @@ class CronExpr:
                 continue
             result = local.replace(tzinfo=tz).astimezone(UTC)
             if result > after:
-                return result
+                return min(result, best) if best is not None else result
+            if self.wildcard_time and best is None:
+                second = local.replace(tzinfo=tz, fold=1).astimezone(UTC)
+                if second != result and second > after:     # repeated hour: second occurrence
+                    best = second
             local += _dt.timedelta(minutes=1)
-        return None
+        return best
 
     def iter_between(self, start: _dt.datetime, end: _dt.datetime, tz: _dt.tzinfo = UTC,
                      limit: int = 1000) -> Iterable[_dt.datetime]:
@@ -183,6 +205,15 @@ class CronExpr:
             if t is None or t > end:
                 return
             yield t
+
+
+def _ambiguous_shift(wall: _dt.datetime, tz: _dt.tzinfo) -> _dt.timedelta | None:
+    """DST shift if the naive wall time ``wall`` occurs twice in ``tz`` (fall back), else None."""
+    a = wall.replace(tzinfo=tz, fold=0).utcoffset()
+    b = wall.replace(tzinfo=tz, fold=1).utcoffset()
+    if a is None or b is None or a <= b:
+        return None
+    return a - b
 
 
 def get_timezone(name: str | None) -> _dt.tzinfo:

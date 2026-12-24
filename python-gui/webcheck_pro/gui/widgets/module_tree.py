@@ -37,6 +37,7 @@ class ModuleTree(QWidget):
         self.search.setPlaceholderText("Filter modules…")
         self.search.setClearButtonEnabled(True)
         self.search.textChanged.connect(self.apply_filter)
+        self.search.setAccessibleName("Filter modules")
         lay.addWidget(self.search)
 
         btns = QHBoxLayout()
@@ -61,6 +62,9 @@ class ModuleTree(QWidget):
         hdr.resizeSection(1, 84)
         self.tree.setItemDelegateForColumn(1, PillDelegate(COLOR_ROLE, self.tree, min_width=62))
         self.tree.itemChanged.connect(self._on_item_changed)
+        self.tree.setAccessibleName("Modules to run")
+        self.tree.setAccessibleDescription("Tick the modules to run. Space toggles the current module. Modules "
+                                           "above the selected profile's level are disabled.")
         lay.addWidget(self.tree, 1)
 
         self.count_label = plain_label("", "Muted")
@@ -90,7 +94,7 @@ class ModuleTree(QWidget):
                 it.setFlags(Qt.ItemIsEnabled | Qt.ItemIsUserCheckable | Qt.ItemIsSelectable)
                 it.setCheckState(0, Qt.Checked)
                 tip = (f"<b>{html.escape(cls.label or cls.name)}</b> "
-                       f"<span style='color:gray'>({html.escape(cls.name)})</span><br>"
+                       f"<span>({html.escape(cls.name)})</span><br>"
                        f"{html.escape(cls.description or 'No description.')}<br><br>"
                        f"Intrusiveness: <b>{LEVEL_LABELS[level]}</b>")
                 if cls.third_party:

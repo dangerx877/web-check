@@ -10,11 +10,32 @@ from pydantic import BaseModel, ConfigDict, Field
 T = TypeVar("T")
 
 
+class RequestModel(BaseModel):
+    """Base of every request body: unknown fields are rejected with 422 instead of silently ignored, so
+    a client cannot smuggle properties such as ``is_admin`` or ``roles`` into an update (OWASP API3
+    mass assignment) and typos in field names surface immediately."""
+    model_config = ConfigDict(extra="forbid")
+
+
 class Page(BaseModel, Generic[T]):
     items: list[T]
     total: int
     limit: int
     offset: int
+
+
+class Problem(BaseModel):
+    """RFC 9457 (formerly 7807) problem details, media type ``application/problem+json``."""
+    model_config = ConfigDict(extra="allow", json_schema_extra={"additionalProperties": True})
+    type: str = Field(description="urn:webcheck-pro:problem:<code> or about:blank")
+    title: str
+    status: int
+    detail: str
+    instance: str | None = Field(None, description="request path")
+    request_id: str | None = None
+    reason: str | None = Field(None, description="authentication failures: invalid_credentials, locked, ...")
+    retry_after: float | None = Field(None, description="rate limiting: seconds until the next attempt")
+    errors: list[dict[str, Any]] | None = Field(None, description="validation problems: loc, msg, type")
 
 
 class Message(BaseModel):
@@ -23,14 +44,14 @@ class Message(BaseModel):
 
 
 # ------------------------------------------------------------------ auth --
-class LoginRequest(BaseModel):
+class LoginRequest(RequestModel):
     username: str = Field(min_length=1, max_length=64)
     password: str = Field(min_length=1, max_length=1024)
     totp: str | None = Field(None, max_length=16)
     recovery_code: str | None = Field(None, max_length=32)
 
 
-class MfaLoginRequest(BaseModel):
+class MfaLoginRequest(RequestModel):
     challenge_token: str = Field(min_length=10, max_length=4096)
     totp: str | None = Field(None, max_length=16)
     recovery_code: str | None = Field(None, max_length=32)
@@ -48,11 +69,11 @@ class TokenPair(BaseModel):
     challenge_expires_in: int | None = None
 
 
-class RefreshRequest(BaseModel):
+class RefreshRequest(RequestModel):
     refresh_token: str = Field(min_length=10, max_length=200)
 
 
-class LogoutRequest(BaseModel):
+class LogoutRequest(RequestModel):
     refresh_token: str | None = Field(None, max_length=200)
     all_sessions: bool = False
 
@@ -74,7 +95,7 @@ class MfaEnrolment(BaseModel):
     qr_png_url: str
 
 
-class CodeRequest(BaseModel):
+class CodeRequest(RequestModel):
     code: str = Field(min_length=6, max_length=16)
 
 
@@ -82,12 +103,12 @@ class RecoveryCodes(BaseModel):
     recovery_codes: list[str]
 
 
-class PasswordChange(BaseModel):
+class PasswordChange(RequestModel):
     current_password: str = Field(min_length=1, max_length=1024)
     new_password: str = Field(min_length=1, max_length=1024)
 
 
-class StepUpRequest(BaseModel):
+class StepUpRequest(RequestModel):
     password: str = Field(min_length=1, max_length=1024)
     totp: str | None = Field(None, max_length=16)
     recovery_code: str | None = Field(None, max_length=32)
@@ -121,7 +142,7 @@ class UserOut(BaseModel):
     created_at: _dt.datetime
 
 
-class UserCreate(BaseModel):
+class UserCreate(RequestModel):
     username: str = Field(min_length=1, max_length=64)
     password: str = Field(min_length=1, max_length=1024)
     roles: list[str] = Field(default_factory=lambda: ["viewer"], max_length=20)
@@ -129,12 +150,12 @@ class UserCreate(BaseModel):
     email: str = Field("", max_length=320)
 
 
-class UserPatch(BaseModel):
+class UserPatch(RequestModel):
     roles: list[str] | None = Field(None, max_length=20)
     is_active: bool | None = None
 
 
-class PasswordReset(BaseModel):
+class PasswordReset(RequestModel):
     new_password: str = Field(min_length=1, max_length=1024)
 
 
@@ -145,7 +166,7 @@ class RoleOut(BaseModel):
     builtin: bool
 
 
-class RoleIn(BaseModel):
+class RoleIn(RequestModel):
     permissions: list[str] = Field(max_length=200)
     description: str = Field("", max_length=500)
 
@@ -155,7 +176,7 @@ class PermissionOut(BaseModel):
     description: str
 
 
-class TokenCreate(BaseModel):
+class TokenCreate(RequestModel):
     name: str = Field("", max_length=200)
     scopes: list[str] = Field(default_factory=list, max_length=100)
     expires_days: float | None = Field(None, ge=0, le=3650)
@@ -213,7 +234,7 @@ class JobKind(BaseModel):
 
 
 # ----------------------------------------------------------------- scans --
-class ScanRequest(BaseModel):
+class ScanRequest(RequestModel):
     target: str = Field(min_length=1, max_length=2048)
     profile: Literal["passive", "standard", "active"] = "standard"
     modules: list[str] | None = Field(None, max_length=200)
@@ -262,7 +283,7 @@ class AuditVerify(BaseModel):
 
 
 # -------------------------------------------------------------- settings --
-class SettingsPatch(BaseModel):
+class SettingsPatch(RequestModel):
     changes: dict[str, Any] = Field(description='dotted keys, e.g. {"http.timeout": 30}', max_length=100)
 
 
@@ -274,8 +295,8 @@ class SecretOut(BaseModel):
     source: str
 
 
-class SecretIn(BaseModel):
-    model_config = ConfigDict(json_schema_extra={"writeOnly": True})
+class SecretIn(RequestModel):
+    model_config = ConfigDict(extra="forbid", json_schema_extra={"writeOnly": True})
     value: str = Field(min_length=1, max_length=65536)
     description: str = Field("", max_length=500)
 
@@ -287,11 +308,11 @@ class RetentionOut(BaseModel):
     description: str
 
 
-class RetentionIn(BaseModel):
+class RetentionIn(RequestModel):
     days: int = Field(ge=0, le=36500)
 
 
-class ConsentIn(BaseModel):
+class ConsentIn(RequestModel):
     subject: str = Field(min_length=1, max_length=320)
     purpose: str = Field(min_length=1, max_length=200)
     source: str = Field("", max_length=100)
@@ -299,7 +320,7 @@ class ConsentIn(BaseModel):
     expires_at: _dt.datetime | None = None
 
 
-class ConsentRevoke(BaseModel):
+class ConsentRevoke(RequestModel):
     subject: str = Field(min_length=1, max_length=320)
     purpose: str | None = Field(None, max_length=200)
     source: str | None = Field(None, max_length=100)
@@ -317,14 +338,14 @@ class ConsentOut(BaseModel):
     recorded_by: str
 
 
-class DsrIn(BaseModel):
+class DsrIn(RequestModel):
     kind: Literal["erasure", "correction", "access"]
     subject: str = Field(min_length=1, max_length=320)
     identifiers: dict[str, Any] = Field(default_factory=dict)
     details: str = Field("", max_length=10000)
 
 
-class DsrReject(BaseModel):
+class DsrReject(RequestModel):
     reason: str = Field(min_length=1, max_length=2000)
 
 
@@ -349,14 +370,14 @@ class BackupOut(BaseModel):
     modified_at: _dt.datetime
 
 
-class BackupCreate(BaseModel):
+class BackupCreate(RequestModel):
     label: str = Field("", max_length=100)
     encrypt: bool | None = None
     passphrase: str | None = Field(None, max_length=1024)
     include_config: bool | None = None
 
 
-class BackupPass(BaseModel):
+class BackupPass(RequestModel):
     passphrase: str | None = Field(None, max_length=1024)
 
 
@@ -382,7 +403,7 @@ class NotificationOut(BaseModel):
     read_at: _dt.datetime | None
 
 
-class MarkRead(BaseModel):
+class MarkRead(RequestModel):
     id: int | None = None
 
 
@@ -391,7 +412,7 @@ class TestSendOut(BaseModel):
     result: str
 
 
-class RulesIn(BaseModel):
+class RulesIn(RequestModel):
     rules: list[dict[str, Any]] = Field(max_length=100)
 
 
@@ -409,7 +430,7 @@ class SearchHitOut(BaseModel):
 
 
 # --------------------------------------------------------------- exports --
-class TableExportIn(BaseModel):
+class TableExportIn(RequestModel):
     title: str = Field("export", max_length=200)
     format: Literal["csv", "json", "xlsx", "pdf"] = "csv"
     columns: list[str | dict[str, Any]] | None = Field(None, max_length=200)
@@ -417,8 +438,8 @@ class TableExportIn(BaseModel):
     bom: bool = False
 
 
-class ReportExportIn(BaseModel):
-    format: Literal["csv", "json", "xlsx", "pdf", "html", "md"] = "pdf"
+class ReportExportIn(RequestModel):
+    format: Literal["csv", "json", "xlsx", "pdf", "html", "md", "sarif", "stix", "vex", "defectdojo"] = "pdf"
     kind: str | None = Field(None, max_length=40)
     title: str | None = Field(None, max_length=200)
     report: dict[str, Any]
@@ -433,7 +454,7 @@ class DomainStatus(BaseModel):
     router: Literal["domain", "generic"]
 
 
-class DomainJobIn(BaseModel):
+class DomainJobIn(RequestModel):
     kind: str = Field(min_length=1, max_length=100)
     payload: dict[str, Any] = Field(default_factory=dict)
     priority: int = Field(0, ge=-10, le=10)

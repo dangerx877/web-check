@@ -103,7 +103,7 @@ def test_vuln_js_libraries(vuln_report):
     assert has(r, "jQuery 1.8.3", Severity.MEDIUM)
     assert has(r, "AngularJS 1.5.8", Severity.HIGH)
     jq = next(f for f in r.findings if "jQuery 1.8.3" in f.title)
-    for cve in ("CVE-2012-6708", "CVE-2015-9251", "CVE-2020-11022", "CVE-2019-11358"):
+    for cve in ("CVE-2012-6708", "CVE-2015-9251", "CVE-2020-11023", "CVE-2019-11358"):  # retire.js ranges
         assert cve in jq.description
 
 
@@ -244,9 +244,9 @@ def test_tls_config_against_local_tls_server(tls_url):
     p = r.data["protocols"]
     assert p["TLSv1.2"]["supported"] is True and p["TLSv1.3"]["supported"] is True
     assert p["TLSv1.0"]["supported"] in (False, None) and p["TLSv1.1"]["supported"] in (False, None)
-    assert p["SSLv3"]["supported"] is None          # not testable with modern OpenSSL
+    assert p["SSLv3"]["supported"] is False         # probed with a raw ClientHello, independent of local OpenSSL
     assert r.data["forward_secrecy"]["forward_secrecy"] is True
-    assert has(r, "certificate verification failed", Severity.HIGH)   # self-signed
+    assert r.data["certificate_verified"] is False   # self-signed; the finding itself belongs to ssl_certificate
     assert not has(r, "Deprecated TLS")
     assert not has(r, "Weak cipher")
 
@@ -268,7 +268,9 @@ def test_csp_parser_and_grading():
     assert analyze_csp("default-src 'self'; img-src http://x.example")["modifier"] == -10
     assert analyze_csp("default-src 'self'; style-src 'self' 'unsafe-inline'")["modifier"] == 0
     assert analyze_csp("img-src 'self'")["modifier"] == -20       # scripts unrestricted
-    assert analyze_csp("default-src 'self'; bad_directive!")["result"] == "csp-header-invalid"
+    # browsers ignore a malformed directive instead of discarding the policy
+    assert analyze_csp("default-src 'self'; bad_directive!")["result"] == "csp-implemented-with-no-unsafe"
+    assert analyze_csp("bad_directive!")["result"] == "csp-header-invalid"
     missing = analyze_csp("script-src 'self'")["missing"]
     assert {"object-src", "base-uri", "frame-ancestors"} <= set(missing)
 
@@ -290,8 +292,8 @@ def test_observatory_score_and_grades():
     assert analyze_referrer("unsafe-url")["modifier"] == -5
     assert analyze_referrer("unsafe-url, strict-origin-when-cross-origin")["modifier"] == 5
     assert analyze_referrer("bogus")["modifier"] == -5
-    assert analyze_xfo("DENY", {"policy": {}, "source": "header"})["modifier"] == 0
-    assert analyze_xfo("ALLOW-FROM x", {"policy": {}, "source": "header"})["modifier"] == -20
+    assert analyze_xfo("DENY", {"policy": {}, "source": "header"})["modifier"] == 5      # Observatory v6
+    assert analyze_xfo("ALLOW-FROM x", {"policy": {}, "source": "header"})["pass"] is False
     assert analyze_xfo(None, {"policy": {"frame-ancestors": ["'none'"]}, "source": "header"})["modifier"] == 5
 
 
@@ -393,7 +395,7 @@ def test_js_library_detection_and_assessment():
     assert "CVE-2019-8331" not in assess("bootstrap", "3.4.1")["cves"]
     assert assess("bootstrap", "5.3.0")["severity"] is None
     assert "CVE-2022-31129" in assess("moment", "2.29.3")["cves"]
-    assert assess("moment", "2.29.4")["severity"] is None
+    assert assess("moment", "2.31.0")["severity"] is None  # 2.29.4 < 2.31.0 has CVE-2026-17495 (retire.js)
     assert assess("vue", "2.7.16")["eol"] and assess("vue", "3.4.0")["severity"] is None
 
 
@@ -406,7 +408,7 @@ def test_subdomain_fingerprints():
     assert match_fingerprint(["www.example.com"]) is None
     v = classify("docs.example.com", ["x.github.io"], False, "<h1>There isn't a GitHub Pages site here.</h1>",
                  "example.com")
-    assert v["severity"] == Severity.HIGH
+    assert v["severity"] == Severity.MEDIUM   # GitHub Pages is an "edge case" in can-i-take-over-xyz
     assert classify("docs.example.com", ["x.github.io"], False, "<h1>Welcome</h1>", "example.com") is None
     assert classify("a.example.com", ["gone.cloudapp.net"], True, None, "example.com")["severity"] == Severity.HIGH
     assert classify("a.example.com", ["gone.other-saas.example"], True, None, "example.com")["severity"] == Severity.MEDIUM
@@ -461,7 +463,8 @@ def test_cors_classification_and_waf_detection():
 
 def test_directory_listing_signatures():
     from webcheck_pro.modules.security.directory_listing import detect_listing
-    assert detect_listing("<html><title>Index of /files</title>")
-    assert detect_listing("<title>Directory listing for /</title>")
+    assert detect_listing('<html><title>Index of /files</title><a href="../">../</a>')
+    assert detect_listing('<title>Directory listing for /</title><li><a href="a.txt">a.txt</a>')
+    assert detect_listing("<html><title>Index of /files</title>") is None    # no entries: not a listing
     assert detect_listing('<A HREF="/">[To Parent Directory]</A>')
     assert detect_listing("<p>The index of /products shows ...</p>") is None

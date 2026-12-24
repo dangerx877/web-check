@@ -60,8 +60,8 @@ python -m webcheck_pro --cli --list-modules
 | Profile | What touches the target | Use |
 |---|---|---|
 | **Passive** | One normal page load + DNS + third-party sources (CT logs, RDAP, ip-api, Wayback, Shodan InternetDB) | Any site |
-| **Standard** | + a few dozen benign GET/OPTIONS/TRACE probes (sensitive files, CORS, methods, redirects, TLS handshakes) | Sites you're responsible for |
-| **Active** | + TCP port scan with banner grabbing | **Only with written permission.** Requires the "I own / have permission" checkbox (GUI) or `--authorized` (CLI) |
+| **Standard** | + a few dozen benign GET/OPTIONS probes (sensitive files, CORS, methods, redirects, TLS handshakes) | Sites you're responsible for |
+| **Active** | + TCP port scan with banner grabbing, zone-transfer (AXFR) test, TRACE, open-redirect canary, CORS bypass probes, STARTTLS checks and a guarded PUT probe (empty body, impossible `If-Match`) | **Only with written permission.** Requires the "I own / have permission" checkbox (GUI) or `--authorized` (CLI) |
 
 ## Modules (29)
 

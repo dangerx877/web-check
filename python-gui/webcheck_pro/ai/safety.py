@@ -19,6 +19,7 @@ import secrets as _secrets
 from typing import Any, Iterable
 
 from ..platform.privacy import detect_sensitive, redact
+from .jsonutil import strip_reasoning
 
 _ANSI = re.compile(r"\x1b\[[0-9;?]{0,32}[ -/]{0,4}[@-~]|\x1b\][^\x07\x1b]{0,512}(?:\x07|\x1b\\)|\x1b[@-Z\\-_]")
 _CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]")
@@ -106,19 +107,27 @@ def contains_personal_identifiers(text: str) -> bool:
 
 _MD_IMAGE = re.compile(r"!\[([^\]]{0,500})\]\(([^)\s]{0,2000})(?:\s+\"[^\"]{0,200}\")?\)")
 _MD_LINK = re.compile(r"\[([^\]]{1,500})\]\(([^)\s]{0,2000})(?:\s+\"[^\"]{0,200}\")?\)")
+# Reference-style link definitions ("[1]: https://…"): they turn "![x][1]" into an auto-loaded image.
+_MD_REFDEF = re.compile(r"(?m)^[ \t]{0,3}\[([^\]\n]{1,200})\]:[ \t]*<?([^\s>]{1,2000})>?[^\n]{0,300}$")
 _HTML_TAG = re.compile(r"</?[A-Za-z][A-Za-z0-9-]{0,30}(?:\s[^<>]{0,500})?/?>")
 _SAFE_SCHEMES = ("http://", "https://")
 
 
 def sanitize_output(text: str) -> str:
-    """Make model output safe to render as text or Markdown: no control chars, no images, no raw HTML,
-    links shown as ``text <url>`` (non-http(s) URLs dropped)."""
+    """Make model output safe to render as text or Markdown: leading reasoning blocks of local reasoning
+    models removed, no control chars, no images (inline or reference style), no raw HTML, links shown
+    as ``text <url>`` (non-http(s) URLs dropped), link reference definitions turned into plain text."""
     if not text:
         return ""
+    text = strip_reasoning(text)
     text = _ANSI.sub("", text)
     text = _INVISIBLE.sub("", text)
     text = _CTRL.sub("", text.replace("\r\n", "\n"))
     text = _MD_IMAGE.sub(lambda m: f"[image removed: {m.group(1)}]", text)
+    # any image syntax the inline pattern did not catch (reference style "![x][r]", "![x](<url>)")
+    text = text.replace("![", "[")
+    text = _MD_REFDEF.sub(lambda m: f"[{m.group(1)}] {m.group(2)}" if m.group(2).lower().startswith(_SAFE_SCHEMES)
+                          else f"[{m.group(1)}]", text)
 
     def link(m: re.Match) -> str:
         label, url = m.group(1), m.group(2)

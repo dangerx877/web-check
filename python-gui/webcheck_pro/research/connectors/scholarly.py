@@ -1,7 +1,9 @@
 """Research-publication sources: OpenAlex (institutions + works), Crossref (works), ORCID (by iD only).
 
-* OpenAlex – https://docs.openalex.org/ ; ``/institutions?search=``, ``/institutions/I…``,
-  ``/works?filter=authorships.institutions.id:I…`` ; polite pool via ``mailto`` option. CC0.
+* OpenAlex – https://docs.openalex.org/ ; ``/institutions?search=``, ``/institutions/I…`` (or
+  ``/institutions/ror:<id>``), ``/works?filter=authorships.institutions.id:I…`` ; polite pool via ``mailto``
+  option, optional premium ``api_key``. Credit-based limits: 100 000 credits/day (list request = 10 credits,
+  single entity = 1) and at most 100 requests/s. CC0.
 * Crossref – https://api.crossref.org/swagger-ui/index.html ; ``/works?query.affiliation=…``; polite pool
   via ``mailto``. Metadata is free to reuse (facts, CC0 for most).
 * ORCID public API – https://info.orcid.org/documentation/api-tutorials/ ;
@@ -49,10 +51,23 @@ def _short_oa(id_: str) -> str:
     return clean(id_).rsplit("/", 1)[-1]
 
 
+_ROR_ID_RE = re.compile(r"^(?:https?://)?(?:ror\.org/)?(0[0-9a-hjkmnp-tv-z]{6}[0-9]{2})$", re.IGNORECASE)
+
+
 class _Mailto:
     def _mailto(self) -> dict[str, str]:
         m = clean(self.options.get("mailto", "") or self.platform.config.http.contact, 200)  # type: ignore[attr-defined]
-        return {"mailto": m} if "@" in m else {}
+        out = {"mailto": m} if "@" in m else {}
+        key = self.credential("api_key") if any(f.name == "api_key" for f in self.credential_fields) else None  # type: ignore[attr-defined]
+        if key:
+            out["api_key"] = key
+        return out
+
+
+def filter_value(v: str, limit: int = 200) -> str:
+    """A value for an OpenAlex ``filter=key:value`` expression: ``,`` separates filters, ``|`` means OR and
+    a leading ``!`` negates, so they are replaced by spaces to keep user text from changing the query."""
+    return clean(" ".join(clean(v, limit).replace(",", " ").replace("|", " ").split()).lstrip("!"), limit)
 
 
 class OpenAlexConnector(_Mailto, ResearchConnector):
@@ -62,8 +77,11 @@ class OpenAlexConnector(_Mailto, ResearchConnector):
     description = "Research institutions (ROR, geo, parent institutions) and their works/affiliations."
     homepage = "https://openalex.org/"
     docs_url = "https://docs.openalex.org/"
-    terms_note = ("Free, no key, CC0. 100 000 requests/day, max 10/s; set [connectors.openalex] mailto (or "
-                  "http.contact) to join the faster polite pool.")
+    terms_note = ("Free, no key needed, CC0. 100 000 credits/day (a list request costs 10, a single entity 1), "
+                  "max 100 requests/s; set [connectors.openalex] mailto (or http.contact) to join the polite pool. "
+                  "A premium API key is optional.")
+    credential_fields = [CredentialField("api_key", "Premium API key (optional)", secret=True, required=False,
+                                         help="Only for OpenAlex Premium subscribers; raises the daily credit limit")]
     rate_limit = 5.0
     cache_ttl = 24 * 3600
     data_types = ["institution", "publication"]
@@ -111,7 +129,7 @@ class OpenAlexConnector(_Mailto, ResearchConnector):
         if not q:
             raise ResearchInputError("query is required")
         params: dict[str, Any] = {"search": q, "per-page": max(1, min(limit, 200)), **self._mailto()}
-        if country:
+        if country and country.isalpha():
             params["filter"] = f"country_code:{country.upper()[:2]}"
         data = self.request_json(f"{OPENALEX}/institutions", params=params) or {}
         recs = [self.parse_institution(d) for d in data.get("results") or [] if isinstance(d, dict) and d.get("id")]
@@ -121,11 +139,18 @@ class OpenAlexConnector(_Mailto, ResearchConnector):
 
     def fetch_organisation(self, source_id: str, *, works: int = 25, **_: Any) -> OrgBundle:
         self.ensure_ready()
-        iid = _short_oa(source_id).upper()
-        if not _OA_INST_RE.match(iid):
-            raise ResearchInputError(f"invalid OpenAlex institution id {source_id!r}")
-        d = self.request_json(f"{OPENALEX}/institutions/{iid}", params=self._mailto(), what=f"institution {iid}") or {}
+        ror = _ROR_ID_RE.match(clean(source_id).removeprefix("ror:"))
+        if ror:          # ROR id → OpenAlex institution (documented external-id lookup)
+            path = f"ror:{ror.group(1).lower()}"
+        else:
+            path = _short_oa(source_id).upper()
+            if not _OA_INST_RE.match(path):
+                raise ResearchInputError(f"invalid OpenAlex institution id or ROR id {source_id!r}")
+        d = self.request_json(f"{OPENALEX}/institutions/{path}", params=self._mailto(), what=f"institution {path}") or {}
+        if not d.get("id"):
+            raise ResearchError("OpenAlex: unexpected institution response")
         org = self.parse_institution(d)
+        iid = org.source_id
         bundle = OrgBundle(org)
         for a in d.get("associated_institutions") or []:
             if not isinstance(a, dict) or not a.get("id"):
@@ -150,11 +175,14 @@ class OpenAlexConnector(_Mailto, ResearchConnector):
         self.ensure_ready()
         params: dict[str, Any] = {"per-page": max(1, min(limit, 200)), "sort": "publication_date:desc", **self._mailto()}
         if institution:
-            params["filter"] = f"authorships.institutions.id:{_short_oa(institution)}"
+            iid = _short_oa(institution).upper()
+            if not _OA_INST_RE.match(iid):
+                raise ResearchInputError(f"invalid OpenAlex institution id {institution!r}")
+            params["filter"] = f"authorships.institutions.id:{iid}"
         if clean(query):
             params["search"] = clean(query, 300)
-        if affiliation and not institution:
-            params["filter"] = f"raw_affiliation_strings.search:{clean(affiliation, 200)}"
+        if affiliation and not institution and filter_value(affiliation):
+            params["filter"] = f"raw_affiliation_strings.search:{filter_value(affiliation)}"
         if "filter" not in params and "search" not in params:
             raise ResearchInputError("a query, institution or affiliation is required")
         data = self.request_json(f"{OPENALEX}/works", params=params) or {}
@@ -207,7 +235,8 @@ class CrossrefConnector(_Mailto, ResearchConnector):
     reliability = 0.85
     capabilities = ("search_publications",)
     people_connector = "crossref_people"
-    attribution = "Crossref"
+    attribution = "Crossref metadata (https://www.crossref.org)"
+    license = "Facts / CC0 1.0 (Crossref metadata; abstracts may carry publisher rights)"
 
     def search_publications(self, query: str, *, institution: str | None = None, affiliation: str | None = None,
                             limit: int = 25) -> list[PublicationRecord]:

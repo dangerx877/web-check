@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import ssl
+import sys
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -128,11 +129,9 @@ def test_page_summary_and_contacts():
     assert s["links"]["internal"] == 2 and s["links"]["external"] == 2
     assert s["forms"][0]["insecure_action"] and s["forms"][0]["has_password"]
     assert s["comments_count"] == 1
-    phones = page_content.extract_phones("Call +44 20 7946 0958 or (555) 123-4567. Version 1.2.3.4 on 2024-01-15, "
-                                         "id 123456789012345678", ["tel:+1-202-555-0143"])
-    assert "+1-202-555-0143" in phones and "+44 20 7946 0958" in phones and "(555) 123-4567" in phones
-    assert not any("2024" in p or "1.2.3" in p for p in phones)
-    assert page_content.extract_emails("logo@2x.png me@site.org", []) == ["me@site.org"]
+    # people-data policy: phones only from tel: links / org JSON-LD, e-mails only role mailboxes
+    assert page_content.extract_phones(["tel:+1-202-555-0143", "/x"]) == ["+1-202-555-0143"]
+    assert page_content.extract_emails("logo@2x.png info@site.org jane.doe@site.org", []) == ["info@site.org"]
 
 
 # --------------------------------------------------------------------- crawl files --
@@ -197,14 +196,15 @@ def test_parse_x509_self_signed(tmp_path):
     json.dumps(info)
     sev = {(t[1], t[0].split(":")[0]) for t in ssl_certificate.assess_cert(info, "self-signed")}
     assert (Severity.HIGH, "TLS certificate not trusted") in sev
-    assert any(s == Severity.MEDIUM and "expires" in t for s, t in sev)
+    assert not any("expires" in t for s, t in sev)   # 11-day lifetime, 10 days left: a fresh short-lived cert
 
 
 def test_assess_weak_cert(tmp_path):
     der, _, _ = _make_cert(tmp_path, days=20)
     info = _util.parse_x509(der)
     # modern OpenSSL refuses to create SHA-1/1024-bit certs: simulate a weak CA-issued cert
-    info.update(self_signed=False, key_size=1024, signature_hash="sha1")
+    info.update(self_signed=False, key_size=1024, signature_hash="sha1",
+                not_before=(dt.datetime.now(UTC) - dt.timedelta(days=345)).isoformat())   # 1-year lifetime
     titles = {t[0]: t[1] for t in ssl_certificate.assess_cert(info, None)}
     assert titles["Weak RSA key"] == Severity.MEDIUM
     assert titles["Weak certificate signature algorithm"] == Severity.MEDIUM
@@ -329,7 +329,9 @@ def test_dns_helpers():
 
 
 def test_axfr_attempt_fails_cleanly():
-    r = dns_security.axfr_attempt("127.0.0.1", "example.test", timeout=1, lifetime=2)
+    # Windows reports a refused TCP connect only after ~2 s of SYN retransmits, so give it time to see the RST.
+    t = 3 if sys.platform == "win32" else 1
+    r = dns_security.axfr_attempt("127.0.0.1", "example.test", timeout=t, lifetime=t + 1)
     assert r["result"] == "refused" and r["detail"]
 
 

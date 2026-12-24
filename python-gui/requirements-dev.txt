@@ -3,6 +3,11 @@
 -r requirements.txt
 pytest>=8.0
 pytest-benchmark>=4.0
+# Starlette 1.11+ TestClient: httpx2 replaces httpx (plain httpx is deprecated there).
+httpx2>=2.13
+# Schema validation of the SARIF/STIX/CycloneDX exports and PDF metadata checks in the tests.
+jsonschema>=4.23
+pypdf>=6.1
 bandit>=1.8
 pip-audit>=2.9
 # PyInstaller is only needed for deploy/pyinstaller/build.py (frozen Windows/macOS/Linux builds).

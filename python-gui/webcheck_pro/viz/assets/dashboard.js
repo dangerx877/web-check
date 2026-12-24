@@ -50,8 +50,29 @@
       body.appendChild(t);
     },
     graph: function (body, d) {
-      var inst = W.renderGraph(body, d);
+      var inst = W.renderGraph(body, d, {standalone: false});
       return inst;
+    }
+  };
+
+  /** Data behind a chart widget as [columns, rows, severityColumn] for its table view. */
+  var tables = {
+    bar: function (d) { return W.chartTable("bar", d); },
+    line: function (d) { return W.chartTable("line", d); },
+    pie: function (d) { return W.chartTable("pie", d); },
+    heatmap: function (d) {
+      return [[d.y_name || ""].concat(d.x_labels || []), (d.y_labels || []).map(function (y, i) {
+        return [y].concat(((d.matrix || [])[i] || []).map(function (v) { return v == null ? "" : v; }));
+      })];
+    },
+    timeline: function (d) {
+      return [["Start", "Title", "Category", "Severity"], (d.events || []).map(function (e) {
+        return [new Date(e.start).toISOString(), e.title, e.category || "", e.severity || ""];
+      }), 3];
+    },
+    graph: function (d) {
+      var label = {}; (d.nodes || []).forEach(function (n) { label[n.id] = n.label; });
+      return [["From", "To", "Relationship"], (d.edges || []).map(function (e) { return [label[e.from], label[e.to], e.label || ""]; })];
     }
   };
 
@@ -70,9 +91,18 @@
       card.style.gridColumn = (w.col ? w.col + " / " : "") + "span " + cs;
       card.style.gridRow = (w.row ? w.row + " / " : "") + "span " + rs;
       if (w.type === "kpi") { card.style.minHeight = "0"; }
-      if (w.title) { card.appendChild(W.el("h2", {text: w.title})); }
+      var head = W.el("div", {class: "wc-widget-head"});
+      head.appendChild(W.el("h2", {text: w.title || ""}));
+      card.appendChild(head);
       var body = W.el("div", {class: "wc-widget-body"});
       card.appendChild(body);
+      if (tables[w.type]) {
+        // Per-widget text alternative: swap the chart for its data table.
+        W.tableToggle(body, function () {
+          var cr = tables[w.type](w.data || {});
+          return W.table(cr[0], cr[1], {caption: w.title || w.type, severityColumn: cr[2], csv: false, limit: 500});
+        }, {into: head, title: "Show " + (w.title || w.type) + " as a table", focus: false});
+      }
       grid.appendChild(card);
       var b = builders[w.type];
       try {

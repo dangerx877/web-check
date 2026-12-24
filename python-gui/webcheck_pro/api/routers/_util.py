@@ -19,6 +19,11 @@ def paged(platform: Any, query: Any, page: Page, order_by: list[Any]) -> tuple[l
     return rows, int(total)
 
 
+def like_pattern(glob: str) -> str:
+    """``*`` wildcard filter -> LIKE pattern with ``escape='\\'`` (``%`` and ``_`` stay literal)."""
+    return glob.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_").replace("*", "%")
+
+
 def page_out(items: list[Any], total: int, page: Page) -> dict[str, Any]:
     return {"items": items, "total": total, "limit": page.limit, "offset": page.offset}
 
@@ -46,7 +51,8 @@ def download(data: bytes, filename: str, fmt: str) -> Response:
     fn = safe_filename(filename, EXTENSIONS.get(fmt, ""))
     headers = {"Content-Disposition": content_disposition(fn)}
     if fmt == "html":
-        headers["Content-Security-Policy"] = "sandbox; default-src 'none'; style-src 'unsafe-inline'; img-src data:"
+        from webcheck_pro.reports.html_report import CSP as REPORT_CSP
+        headers["Content-Security-Policy"] = "sandbox; " + REPORT_CSP     # styles allowed by hash only
     return Response(data, media_type=CONTENT_TYPES.get(fmt, "application/octet-stream"), headers=headers)
 
 

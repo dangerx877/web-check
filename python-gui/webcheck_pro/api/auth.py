@@ -37,6 +37,10 @@ AUDIENCE = "wcp-api"
 REFRESH_PREFIX = "wcpr_"
 
 
+def _aware(t: _dt.datetime) -> _dt.datetime:
+    return t if t.tzinfo else t.replace(tzinfo=_dt.timezone.utc)
+
+
 def _sha(s: str) -> str:
     return hashlib.sha256(s.encode("utf-8")).hexdigest()
 
@@ -87,10 +91,21 @@ class AuthService:
                 cur = self.platform.secrets.get(JWT_SECRET)
             keys = [cur]
             prev = self.platform.secrets.get(JWT_SECRET_PREVIOUS)
-            if prev and prev != cur:
+            if prev and prev != cur and self._previous_key_in_grace():
                 keys.append(prev)
             self._keys = (time.monotonic(), keys)
             return keys
+
+    def _previous_key_in_grace(self) -> bool:
+        """The previous signing key only verifies tokens for as long as a token signed just before the
+        rotation can live. Accepting it forever would make rotation useless after a key compromise: whoever
+        holds the old key could keep minting fresh tokens. Keys supplied through the environment carry no
+        timestamp and are trusted as configured."""
+        info = next((i for i in self.platform.secrets.list() if i.name == JWT_SECRET_PREVIOUS), None)
+        if info is None or info.updated_at is None:
+            return True
+        grace = max(self.options.access_token_ttl, self.options.step_up_ttl, self.options.mfa_challenge_ttl) + 60
+        return _aware(utcnow()) < _aware(info.updated_at) + _dt.timedelta(seconds=grace)
 
     def invalidate_key_cache(self) -> None:
         with self._lock:
@@ -107,7 +122,7 @@ class AuthService:
         for key in self.keys():
             try:
                 claims = jwt.decode(token, key, algorithms=[self.options.jwt_algorithm], audience=AUDIENCE,
-                                    issuer=ISSUER, options={"require": ["exp", "iat", "sub", "typ"]}, leeway=5)
+                                    issuer=ISSUER, options={"require": ["exp", "iat", "nbf", "iss", "aud", "sub", "typ", "jti"]}, leeway=5)
             except jwt.InvalidSignatureError as e:
                 last = e
                 continue
@@ -123,7 +138,8 @@ class AuthService:
               family_id: str | None = None, parent_id: int | None = None,
               auth_time: _dt.datetime | None = None) -> dict[str, Any]:
         family_id = family_id or uuid.uuid4().hex
-        auth_time = auth_time or utcnow()
+        # same clock as User.password_changed_at, so refresh() can tell whether the password changed since
+        auth_time = auth_time or self.platform.security._now()
         refresh = REFRESH_PREFIX + secrets.token_urlsafe(32)
         now = utcnow()
         with self.platform.db.session_scope() as s:
@@ -150,7 +166,6 @@ class AuthService:
             if row is None:
                 raise AuthenticationError("token_invalid")
             if row.used_at is not None or row.revoked_at is not None:
-                reused = row.revoked_at is None or row.revoked_reason in ("rotated",)
                 fam, uid = row.family_id, row.user_id
                 s.execute(update(ApiRefreshToken).where(ApiRefreshToken.family_id == fam,
                                                         ApiRefreshToken.revoked_at.is_(None))
@@ -160,16 +175,31 @@ class AuthService:
                 reuse = False
                 if row.expires_at <= now:
                     raise AuthenticationError("token_invalid")
-                row.used_at = now
+                # compare-and-set: of two concurrent refreshes with the same token only one may win (a plain
+                # read-modify-write lets both through under READ COMMITTED on PostgreSQL)
+                won = s.execute(update(ApiRefreshToken).where(ApiRefreshToken.id == row.id,
+                                                              ApiRefreshToken.used_at.is_(None),
+                                                              ApiRefreshToken.revoked_at.is_(None))
+                                .values(used_at=now).execution_options(synchronize_session=False)).rowcount
                 fam, uid, amr, auth_time, parent, enrol = (row.family_id, row.user_id, list(row.amr or []),
                                                            row.auth_time, row.id, row.enrol_only)
+                if won != 1:
+                    s.execute(update(ApiRefreshToken).where(ApiRefreshToken.family_id == fam,
+                                                            ApiRefreshToken.revoked_at.is_(None))
+                              .values(revoked_at=now, revoked_reason="reuse_detected"))
+                    reuse = True
                 user = s.get(User, uid)
+                stale = user is not None and _aware(user.password_changed_at) > _aware(auth_time)
         if reuse:
             self.platform.audit.record(str(uid), "auth.refresh_reuse", "session", fam, {"ip": ip})
             raise AuthenticationError("token_invalid", "refresh token reuse detected; session revoked")
         if user is None or not user.is_active:
             self.revoke_family(fam, "user_disabled")
             raise AuthenticationError("disabled")
+        if stale:
+            # the password was changed or reset (API, GUI or CLI) after this session logged in
+            self.revoke_family(fam, "password_changed")
+            raise AuthenticationError("token_invalid", "password changed; please log in again")
         return self.issue(user, amr=amr, ip=ip, user_agent=user_agent, family_id=fam, parent_id=parent,
                           auth_time=auth_time, enrol_only=enrol)
 

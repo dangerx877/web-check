@@ -15,6 +15,11 @@
 * JSON: stable envelope (``schema``, ``generator``, ``version``, ``generated_at``...).
 
 Scanner reports also support ``html`` and ``md`` through the existing :mod:`webcheck_pro.reports` module.
+
+Interchange formats for scan and vulnerability reports (:mod:`.sarif`, :mod:`.stix`, :mod:`.vex`,
+:mod:`.defectdojo`): ``sarif`` (SARIF 2.1.0), ``stix`` (STIX 2.1 bundle of infrastructure observables and
+vulnerabilities), ``vex`` (CycloneDX 1.6 VEX, vulnerability reports only) and ``defectdojo`` (DefectDojo
+Generic Findings Import).
 Large tables stream for CSV/JSON (:func:`iter_table`) and Excel (write-only mode); PDF tables are capped
 (``max_rows``) with a note pointing to the other formats.
 """
@@ -25,17 +30,18 @@ import io
 import json
 from typing import IO, Any, Iterable, Iterator, Mapping, Sequence
 
-from .common import (CONTENT_TYPES, EXTENSIONS, GENERATOR, REPORT_SCHEMA, TABLE_FORMATS, Column, ReportDocument,
+from .common import (CONTENT_TYPES, EXTENSIONS, GENERATOR, INTERCHANGE_FORMATS, REPORT_SCHEMA, TABLE_FORMATS, Column, ReportDocument,
                      TableSpec, content_disposition, csv_safe, json_default, norm_format, now_utc, safe_filename,
                      version)
 from .reports import detect_kind, register_adapter, to_document
 from .writers import iter_csv, iter_json_table, open_dest, write_csv, write_json_table
 
-REPORT_FORMATS = ("csv", "json", "xlsx", "pdf", "html", "md")
+REPORT_FORMATS = ("csv", "json", "xlsx", "pdf", "html", "md", "sarif", "stix", "vex", "defectdojo")
 
 __all__ = ["Column", "TableSpec", "ReportDocument", "export_table", "export_tables", "export_report", "iter_table",
            "render_report", "to_document", "detect_kind", "register_adapter", "safe_filename", "content_disposition",
-           "csv_safe", "CONTENT_TYPES", "EXTENSIONS", "TABLE_FORMATS", "REPORT_FORMATS", "norm_format"]
+           "csv_safe", "CONTENT_TYPES", "EXTENSIONS", "TABLE_FORMATS", "REPORT_FORMATS", "INTERCHANGE_FORMATS",
+           "interchange_document", "norm_format"]
 
 
 def _finish(dest: Any, out: Any) -> bytes | None:
@@ -124,6 +130,11 @@ def export_report(report: Any, fmt: str, dest: Any = None, *, kind: str | None =
     fmt = norm_format(fmt)
     if fmt not in REPORT_FORMATS:
         raise ValueError(f"unsupported report format {fmt!r}; choose from {REPORT_FORMATS}")
+    if fmt in INTERCHANGE_FORMATS:
+        data = interchange_document(report, fmt, kind=kind)
+        with open_dest(dest) as out:
+            out.write(json.dumps(data, ensure_ascii=False, indent=2, default=json_default).encode("utf-8"))
+            return _finish(dest, out)
     if fmt in ("html", "md"):
         k = kind or (detect_kind(report) if isinstance(report, Mapping) else "scan")
         if k != "scan":
@@ -135,6 +146,24 @@ def export_report(report: Any, fmt: str, dest: Any = None, *, kind: str | None =
             return _finish(dest, out)
     doc = to_document(report, kind, title=title, metadata=metadata)
     return _write_document(doc, dest, fmt, bom=bom, max_pdf_rows=max_pdf_rows)
+
+
+def interchange_document(report: Any, fmt: str, *, kind: str | None = None) -> dict[str, Any]:
+    """SARIF / STIX / CycloneDX VEX / DefectDojo document (dict) for a scan or vulnerability report."""
+    fmt = norm_format(fmt)
+    if fmt == "sarif":
+        from .sarif import to_sarif
+        return to_sarif(report, kind)
+    if fmt == "stix":
+        from .stix import to_stix
+        return to_stix(report, kind)
+    if fmt == "vex":
+        from .vex import to_vex
+        return to_vex(report, kind)
+    if fmt == "defectdojo":
+        from .defectdojo import to_defectdojo
+        return to_defectdojo(report, kind)
+    raise ValueError(f"unsupported interchange format {fmt!r}; choose from {INTERCHANGE_FORMATS}")
 
 
 def render_report(report: Any, fmt: str, **kw: Any) -> bytes:

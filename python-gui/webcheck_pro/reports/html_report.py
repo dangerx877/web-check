@@ -1,7 +1,15 @@
-"""Self-contained HTML report. No JavaScript; all target-derived content is escaped."""
+"""Self-contained HTML report. No JavaScript; all target-derived content is escaped.
+
+The page carries a strict Content-Security-Policy: no scripts, no external loads, no inline ``style``
+attributes; the single ``<style>`` block is allowed by its SHA-256 hash (CSP Level 2), so injected markup
+could neither run code nor restyle the page even if escaping ever failed. ``base-uri``/``form-action``
+are locked to ``'none'`` as well (``frame-ancestors`` cannot be set from a ``<meta>`` policy; the REST API
+sends a ``sandbox`` CSP header with HTML downloads)."""
 
 from __future__ import annotations
 
+import base64
+import hashlib
 import html
 import re
 import urllib.parse
@@ -11,7 +19,6 @@ from .. import __version__
 from ._common import (GRADE_COLORS, MAX_DEPTH, MAX_ITEMS, SEV_COLORS, SEVERITIES, norm_sev, strip_controls,
                       to_report_dict, truncate)
 
-CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:"
 _URL_RE = re.compile(r"^https?://[^\s<>\"'`\x00-\x1f\x7f]{1,2048}$", re.I)
 
 
@@ -82,7 +89,7 @@ def _value(v: Any, depth: int = 0) -> str:
 
 
 def _sev_badge(sev: str) -> str:
-    return f'<span class="sev" style="background:{SEV_COLORS[sev]}">{esc(sev.capitalize())}</span>'
+    return f'<span class="sev sev-{sev.lower()}">{esc(sev.capitalize())}</span>'
 
 
 def _finding_row(f: dict) -> str:
@@ -133,7 +140,13 @@ ul{margin:0;padding-left:20px}.muted{color:var(--muted)}.scroll{overflow-x:auto}
 .mod>summary{padding:10px 14px;display:flex;gap:10px;align-items:center}.mod>div{padding:0 14px 14px}
 .tag{font-size:11px;border:1px solid var(--border);border-radius:999px;padding:0 8px;color:var(--muted)}
 .err{color:#da3633}footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0}
+.grade-x{background:#6e7781}
 """
+# colour classes instead of inline style attributes (which a hash-based CSP would block)
+_CSS += "".join(f".sev-{s.lower()}{{background:{c}}}.card-{s.lower()}{{--c:{c}}}" for s, c in SEV_COLORS.items())
+_CSS += "".join(f".grade-{g.lower()}{{background:{c}}}" for g, c in GRADE_COLORS.items()) + "\n"
+STYLE_HASH = "sha256-" + base64.b64encode(hashlib.sha256(_CSS.encode("utf-8")).digest()).decode("ascii")
+CSP = f"default-src 'none'; style-src '{STYLE_HASH}'; img-src data:; base-uri 'none'; form-action 'none'"
 
 
 def render_html(report: Any) -> str:
@@ -144,7 +157,7 @@ def render_html(report: Any) -> str:
     results = d["results"]
 
     cards = "".join(
-        f'<div class="card" style="--c:{SEV_COLORS[s]}"><div class="n">{int(counts.get(s, 0))}</div>'
+        f'<div class="card card-{s.lower()}"><div class="n">{int(counts.get(s, 0))}</div>'
         f'<div class="l">{s.capitalize()}</div></div>' for s in SEVERITIES)
 
     if findings:
@@ -210,7 +223,7 @@ def render_html(report: Any) -> str:
 </head>
 <body><div class="wrap">
 <header>
-<div class="grade" style="background:{GRADE_COLORS.get(grade, '#6e7781')}"><span class="g">{esc(grade)}</span>
+<div class="grade grade-{grade.lower() if grade in GRADE_COLORS else 'x'}"><span class="g">{esc(grade)}</span>
 <span class="s">{int(d['score'])}/100</span></div>
 <div><h1>WebCheck Pro security report</h1>
 <div class="meta"><b>Target:</b> {esc(truncate(d['target'], 500))} &nbsp;·&nbsp; <b>Host:</b> {esc(truncate(d['host'], 300))}

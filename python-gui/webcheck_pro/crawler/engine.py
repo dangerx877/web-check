@@ -29,7 +29,7 @@ from .fetcher import Fetcher, FetchResult, HostPacer, RobotsCache
 from .models import Crawl, CrawlFrontier, CrawlLink, CrawlLinkCheck, CrawlPage, CrawlSite, CrawlSitemapEntry
 from .robots import parse_robots_directives, product_token
 from .sitemaps import parse_sitemap
-from .urls import host_of, site_key, url_hash
+from .urls import host_of, trap_reason, url_hash, url_template
 
 log = logging.getLogger(__name__)
 
@@ -40,6 +40,8 @@ BINARY_EXT = re.compile(r"\.(pdf|zip|gz|tgz|tar|rar|7z|bz2|xz|exe|dmg|msi|iso|ap
                         r"pptx?|odt|ods|csv)$", re.I)
 BROKEN = {"http_4xx", "http_5xx", "timeout", "dns_error", "connection_error", "tls_error", "redirect_loop",
           "too_many_redirects", "invalid_redirect", "error"}
+#: not counted as broken: the target exists but the server throttled us (HTTP 429)
+NOT_VERIFIED = {"rate_limited"}
 RESOURCE_KINDS = {"img", "script", "css", "iframe", "media"}
 
 
@@ -71,26 +73,106 @@ class NullContext:
             raise CrawlCancelled()
 
 
+#: WHATWG Encoding Standard label aliases whose Python codec differs (browsers decode these labels
+#: with the superset encoding; decoding e.g. "iso-8859-1" pages as Latin-1 garbles curly quotes).
+_ENCODING_ALIASES = {
+    "iso-8859-1": "cp1252", "iso8859-1": "cp1252", "latin1": "cp1252", "latin-1": "cp1252", "l1": "cp1252",
+    "us-ascii": "cp1252", "ascii": "cp1252", "ansi_x3.4-1968": "cp1252", "iso-8859-9": "cp1254",
+    "latin5": "cp1254", "iso-8859-11": "cp874", "tis-620": "cp874", "gb2312": "gbk", "gb_2312-80": "gbk",
+    "x-gbk": "gbk", "euc-kr": "cp949", "ks_c_5601-1987": "cp949", "shift_jis": "cp932", "sjis": "cp932",
+    "x-sjis": "cp932", "ms_kanji": "cp932", "windows-31j": "cp932", "big5": "big5hkscs",
+    "utf-7": "utf-8", "unicode-1-1-utf-7": "utf-8", "utf8": "utf-8", "unicode": "utf-16le",
+    "x-user-defined": "cp1252",
+}
+_HEADER_CHARSET = re.compile(r"charset\s*=\s*[\"']?([\w.:-]{1,40})", re.I)
+_META_CHARSET = re.compile(rb"<meta[^>]{0,200}?charset\s*=\s*[\"']?\s*([\w.:-]{1,40})", re.I)
+_XML_DECL = re.compile(rb"^<\?xml[^>]{0,200}?encoding\s*=\s*[\"']([\w.:-]{1,40})", re.I)
+_BOMS = ((b"\xef\xbb\xbf", "utf-8"), (b"\xff\xfe", "utf-16le"), (b"\xfe\xff", "utf-16be"))
+
+
+def _codec(label: str) -> str | None:
+    import codecs
+    lab = (label or "").strip().lower()
+    if not lab:
+        return None
+    lab = _ENCODING_ALIASES.get(lab, lab)
+    try:
+        return codecs.lookup(lab).name
+    except LookupError:
+        return None
+
+
+def detect_encoding(content: bytes, headers: dict[str, str]) -> tuple[str, str]:
+    """Encoding of an HTML body as browsers determine it (WHATWG "encoding sniffing", simplified):
+    BOM > HTTP ``charset`` > ``<meta charset>`` / ``http-equiv`` prescan of the first 1024 bytes >
+    XML declaration > UTF-8 if the bytes are valid UTF-8 > windows-1252. Returns (codec, source)."""
+    for bom, enc in _BOMS:
+        if content.startswith(bom):
+            return enc, "bom"
+    m = _HEADER_CHARSET.search(headers.get("content-type", "")[:500])
+    if m and (c := _codec(m.group(1))):
+        return c, "http"
+    head = content[:1024]
+    m2 = _META_CHARSET.search(head)
+    if m2 and (c := _codec(m2.group(1).decode("ascii", "ignore"))):
+        # a meta tag claiming UTF-16 in an ASCII-compatible document means UTF-8 (WHATWG)
+        return ("utf-8" if c.startswith("utf-16") else c), "meta"
+    m3 = _XML_DECL.search(head)
+    if m3 and (c := _codec(m3.group(1).decode("ascii", "ignore"))):
+        return ("utf-8" if c.startswith("utf-16") else c), "xml"
+    try:
+        content[:200_000].decode("utf-8")
+        return "utf-8", "default"
+    except UnicodeDecodeError as e:
+        if e.start >= 199_996:          # a multi-byte sequence cut by the sample window
+            return "utf-8", "default"
+        return "cp1252", "fallback"
+
+
 def decode_body(content: bytes, headers: dict[str, str]) -> str:
-    ct = headers.get("content-type", "")
-    enc = ""
-    m = re.search(r"charset=[\"']?([\w.:-]{1,40})", ct, re.I)
-    if m:
-        enc = m.group(1)
-    elif content.startswith(b"\xef\xbb\xbf"):
-        enc = "utf-8-sig"
-    else:
-        m2 = re.search(rb"<meta[^>]{0,200}charset=[\"']?([\w.:-]{1,40})", content[:4096], re.I)
-        if m2:
-            enc = m2.group(1).decode("ascii", "ignore")
-    for e in (enc, "utf-8"):
-        if not e:
-            continue
-        try:
-            return content.decode(e, errors="replace")
-        except LookupError:
-            continue
-    return content.decode("utf-8", errors="replace")
+    enc, src = detect_encoding(content, headers)
+    if src == "bom":
+        content = content[len(next(b for b, e in _BOMS if e == enc)):]
+    try:
+        return content.decode(enc, errors="replace")
+    except LookupError:  # pragma: no cover - _codec() only returns known codecs
+        return content.decode("utf-8", errors="replace")
+
+
+_SNIFF_HTML = re.compile(rb"^\s*<(?:!doctype\s+html|html|head|script|iframe|h1|div|font|table|a|style|title|b|"
+                         rb"body|br|p|!--)[\s>]", re.I)
+UNKNOWN_TYPES = {"", "unknown/unknown", "application/unknown", "*/*"}
+
+
+def sniff_html(content: bytes) -> bool:
+    """WHATWG MIME sniffing for a response without a usable Content-Type: does it start like HTML?"""
+    head = content[:512]
+    for bom, _ in _BOMS:
+        if head.startswith(bom):
+            head = head[len(bom):]
+            break
+    return bool(_SNIFF_HTML.match(head))
+
+
+def meta_refresh_target(content: str) -> str:
+    """``<meta http-equiv=refresh content="5; url=/next">`` -> ``"/next"`` ("" if none). Parsed like
+    the WHATWG "shared declarative refresh steps" (no regular expression)."""
+    s = (content or "")[:500].strip()
+    i = 0
+    while i < len(s) and (s[i].isdigit() or s[i] == "."):
+        i += 1
+    if i == 0:
+        return ""
+    s = s[i:].lstrip()
+    if s[:1] in (";", ","):
+        s = s[1:].lstrip()
+    if s[:3].lower() == "url":
+        rest = s[3:].lstrip()
+        if rest[:1] == "=":
+            s = rest[1:].lstrip()
+    if s[:1] in ("'", '"'):
+        s = s[1:].split(s[0], 1)[0]
+    return s.strip()
 
 
 def upsert_ignore(db: Any, model: Any, rows: list[dict], index_elements: list[str], session: Any) -> None:
@@ -239,10 +321,14 @@ class CrawlEngine:
         self.ua = self.cfg.user_agent or platform.http.user_agent
         self.token = product_token(self.ua)
         self.cancel = threading.Event()
-        allow = self._private_seed_hosts()
+        # SSRF: seeds on non-public addresses are only allow-listed (exact host, never redirect targets)
+        # with the audited allow_private_seeds + authorized_owner opt-in; otherwise the platform HTTP
+        # client's scope guard refuses them like any other private address (every redirect hop too).
+        allow = self._private_seed_hosts() if self.cfg.allow_private_seeds and self.cfg.authorized_owner else []
         self.client = platform.http.client(f"crawler-{crawl_id}", rate=min(self.cfg.rate * 2, 1000.0), burst=2,
                                            allow_hosts=allow, max_bytes=self.cfg.max_body_bytes)
-        self.pacer = HostPacer(1.0 / self.cfg.rate, self.cancel)
+        self.pacer = HostPacer(1.0 / self.cfg.rate, self.cancel, auto_throttle=self.cfg.auto_throttle,
+                               max_delay=max(self.cfg.max_crawl_delay, 1.0 / self.cfg.rate))
         self.fetcher = Fetcher(self.client, self.pacer, user_agent=self.ua, timeout=self.cfg.timeout,
                                max_bytes=self.cfg.max_body_bytes)
         self.robots = RobotsCache(self.fetcher, self.ua, enabled=self.cfg.respect_robots)
@@ -255,6 +341,9 @@ class CrawlEngine:
         self.pending_docs: list[Document] = []
         self._last_progress = 0.0
         self.bytes = 0
+        self.template_counts: dict[str, int] = {}
+        self.trap_skipped = 0
+        self.trap_samples: list[dict[str, str]] = []
 
     # ---------------------------------------------------------------- utils --
     def _private_seed_hosts(self) -> list[str]:
@@ -353,6 +442,9 @@ class CrawlEngine:
             "pages_per_sec": round(self.dispatched / elapsed, 2) if elapsed else 0.0,
             "robots_blocked": len(self.robots_blocked), "robots_blocked_sample": self.robots_blocked[:100],
             "requests_per_host": dict(self.pacer.requests), "bytes": self.bytes, "queued_left": len(self.frontier),
+            "trap_skipped": self.trap_skipped, "trap_samples": self.trap_samples[:50],
+            "backoffs_per_host": dict(self.pacer.backoffs),
+            "throttle_per_host": {h: round(v, 3) for h, v in self.pacer.throttle.items() if v > 0},
         })
         status = "cancelled" if self.cancel.is_set() else "completed"
         with self.db.session_scope() as s:
@@ -407,7 +499,9 @@ class CrawlEngine:
                 continue
             sm = parse_sitemap(r.content, sm_url)
             item.update(kind=sm.kind, problems=sm.problems[:20], compressed=sm.compressed,
-                        entries=len(sm.entries), children=len(sm.sitemaps))
+                        entries=len(sm.entries), children=len(sm.sitemaps),
+                        hreflang_alternates=sum(len(e.alternates) for e in sm.entries),
+                        warnings=[w for e in sm.entries for w in e.warnings][:20])
             if sm.kind == "invalid" and src == "guess":
                 item["kind"] = "missing"
                 item["problems"] = []
@@ -460,7 +554,8 @@ class CrawlEngine:
         if method == "HEAD" and r.status in (405, 501):
             r = self.fetcher.fetch(entry.url, hop_allowed=hop_ok)
         pr = PageResult(entry, r)
-        if r.ok and r.content_type in HTML_TYPES and r.method == "GET" and r.content:
+        is_html = r.content_type in HTML_TYPES or (r.content_type in UNKNOWN_TYPES and sniff_html(r.content))
+        if r.ok and is_html and r.method == "GET" and r.content:
             html = decode_body(r.content, r.headers)
             ex = extract_page(html, self.token)
             pr.extract = ex
@@ -545,7 +640,7 @@ class CrawlEngine:
                 self.frontier.mark(s, [entry.hash], "queued")
             return
         self.bytes += len(r.content)
-        if r.category in BROKEN or r.category in ("too_large", "scope_blocked", "robots_disallowed"):
+        if r.category in BROKEN or r.category in ("too_large", "scope_blocked", "robots_disallowed", "rate_limited"):
             self.errors += 1
         rows: list[dict] = []
         link_rows: list[dict] = []
@@ -602,7 +697,12 @@ class CrawlEngine:
         n_int = n_ext = 0
         seen_targets: set[tuple[str, str]] = set()
         src_hash = url_hash(page_url)
-        for lk in ex.links[:self.cfg.max_links_per_page]:
+        links = list(ex.links[:self.cfg.max_links_per_page])
+        refresh = meta_refresh_target(ex.meta_refresh)
+        if refresh:                      # crawlers treat a meta refresh like a redirect: follow it
+            from .extract import Link
+            links.append(Link(refresh[:4096], "a", "", "refresh"))
+        for lk in links:
             href = lk.url.strip()
             if not href or href.startswith("#") or re.match(r"^(mailto|tel|javascript|data|sms|ftp|about|blob):",
                                                              href, re.I):
@@ -622,7 +722,10 @@ class CrawlEngine:
                               "nofollow": lk.nofollow})
             if (lk.kind == "a" and row["followed"] and (self.cfg.follow_nofollow or not lk.nofollow)
                     and entry.depth + 1 <= self.cfg.max_depth and internal and self.scope.filters_allow(tgt)):
-                new_urls.append((tgt, url_hash(tgt), entry.depth + 1, "link"))
+                th = url_hash(tgt)
+                if th not in self.fetched and th not in self.frontier.seen and not self._trap_ok(tgt, page_url):
+                    continue
+                new_urls.append((tgt, th, entry.depth + 1, "link"))
         missing_alt = [i["src"] for i in ex.images if not i["has_alt"]]
         jsonld = ex.jsonld if len(repr(ex.jsonld)) < 100_000 else []
         row["data"] = {
@@ -642,6 +745,26 @@ class CrawlEngine:
                 SEARCH_NS, f"{self.crawl_id}:{row['url_hash']}", ex.title, text,
                 {"site": self.site_host, "url": page_url, "title": ex.title[:300], "crawl_id": str(self.crawl_id),
                  "lang": row["lang"], "status": str(r.status)}, (row["lang"] or "")[:2]))
+
+    def _trap_ok(self, url: str, source: str) -> bool:
+        """Crawl-trap guard for newly discovered links: structural heuristics plus a budget of URLs per
+        URL template (bounds endless calendars and parameter permutations)."""
+        cfg = self.cfg
+        why = trap_reason(url, max_path_segments=cfg.max_path_segments, max_segment_repeats=cfg.max_segment_repeats,
+                          max_query_params=cfg.max_query_params)
+        if not why and cfg.max_urls_per_template:
+            tpl = url_template(url)
+            n = self.template_counts.get(tpl, 0)
+            if n >= cfg.max_urls_per_template:
+                why = f"more than {cfg.max_urls_per_template} URLs with the pattern {tpl[:120]}"
+            elif n or len(self.template_counts) < 200_000:
+                self.template_counts[tpl] = n + 1
+        if why:
+            self.trap_skipped += 1
+            if len(self.trap_samples) < 200:
+                self.trap_samples.append({"url": url[:500], "reason": why, "source": source[:500]})
+            return False
+        return True
 
     def _write(self, rows: list, link_rows: list, new_urls: list, done_hashes: list) -> None:
         with self.db.session_scope() as s:

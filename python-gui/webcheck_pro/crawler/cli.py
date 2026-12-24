@@ -43,6 +43,8 @@ def configure_crawl(p: Any) -> None:
     p.add_argument("--ignore-robots", action="store_true",
                    help="ignore robots.txt – only for sites you own/are authorised to audit (needs --i-am-authorized)")
     p.add_argument("--i-am-authorized", action="store_true", dest="authorized")
+    p.add_argument("--allow-private", action="store_true",
+                   help="allow seeds on private/loopback addresses (own intranet sites; needs --i-am-authorized)")
     p.add_argument("--wait", action="store_true", help="run now in this process and print a summary")
     p.add_argument("--json", action="store_true")
 
@@ -56,7 +58,7 @@ def run_crawl(platform: Any, args: Any) -> int:
                           check_links=not args.no_link_check, use_sitemaps=not args.no_sitemaps,
                           index_text=not args.no_index, follow_nofollow=args.follow_nofollow,
                           user_agent=args.user_agent, name=args.name, respect_robots=not args.ignore_robots,
-                          authorized_owner=args.authorized)
+                          authorized_owner=args.authorized, allow_private_seeds=args.allow_private)
     actor = cli_actor()
     if not args.wait:
         cid, jid = svc.start_crawl_ex(cfg, actor)

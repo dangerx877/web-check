@@ -10,6 +10,8 @@ from sqlalchemy import select
 from webcheck_pro.platform.security import ApiToken, User, UserRole
 
 from .. import schemas as S
+from ..access import (ensure_can_grant_permissions, ensure_can_grant_roles, ensure_can_manage_user,
+                      missing_permissions)
 from ..auth import AuthInfo
 from ..deps import Page, actor, api_state, authenticated, pagination, parse_sort, require
 from ..errors import ApiError, not_found
@@ -68,6 +70,7 @@ def list_users(request: Request, page: Page = Depends(pagination), q: str | None
 @router.post("/users", response_model=S.UserOut, status_code=201)
 def create_user(body: S.UserCreate, request: Request, info: AuthInfo = Depends(require("users:manage"))) -> dict:
     st = api_state(request)
+    ensure_can_grant_roles(st.platform.security, info.principal, body.roles)
     try:
         u = st.platform.security.create_user(body.username, body.password, body.roles, display_name=body.display_name,
                                              email=body.email, actor=actor(info))
@@ -90,6 +93,10 @@ def patch_user(username: str, body: S.UserPatch, request: Request,
     st = api_state(request)
     sec = st.platform.security
     u = _get(st, username)
+    if body.roles is not None or body.is_active is not None:
+        ensure_can_manage_user(sec, info.principal, u)
+    if body.roles is not None:
+        ensure_can_grant_roles(sec, info.principal, body.roles)
     try:
         if body.roles is not None:
             sec.set_roles(u.username, body.roles, actor=actor(info))
@@ -110,6 +117,7 @@ def delete_user(username: str, request: Request,
     u = _get(st, username)
     if u.username == info.principal.username:
         raise ApiError(409, "you cannot delete your own account", code="conflict")
+    ensure_can_manage_user(st.platform.security, info.principal, u)
     try:
         st.platform.security.delete_user(u.username, actor=actor(info))
     except ValueError as e:
@@ -120,7 +128,9 @@ def delete_user(username: str, request: Request,
 @router.post("/users/{username}/unlock", response_model=S.Message)
 def unlock_user(username: str, request: Request, info: AuthInfo = Depends(require("users:manage"))) -> dict:
     st = api_state(request)
-    st.platform.security.unlock(_get(st, username).username, actor=actor(info))
+    u = _get(st, username)
+    ensure_can_manage_user(st.platform.security, info.principal, u)
+    st.platform.security.unlock(u.username, actor=actor(info))
     return {"ok": True, "detail": "unlocked"}
 
 
@@ -129,6 +139,7 @@ def reset_password(username: str, body: S.PasswordReset, request: Request,
                    info: AuthInfo = Depends(require("users:manage"))) -> dict:
     st = api_state(request)
     u = _get(st, username)
+    ensure_can_manage_user(st.platform.security, info.principal, u)
     st.platform.security.set_password(u.username, body.new_password, actor=actor(info))
     st.auth.revoke_user(u.id, "password_reset")
     return {"ok": True, "detail": "password reset; the user's sessions were revoked"}
@@ -139,6 +150,7 @@ def admin_disable_mfa(username: str, request: Request,
                       info: AuthInfo = Depends(require("users:manage", step_up=True))) -> dict:
     st = api_state(request)
     u = _get(st, username)
+    ensure_can_manage_user(st.platform.security, info.principal, u)
     st.platform.security.disable_mfa(u.username, actor=actor(info))
     st.auth.revoke_user(u.id, "mfa_reset")
     return {"ok": True, "detail": "MFA disabled"}
@@ -156,6 +168,11 @@ def put_role(name: str, body: S.RoleIn, request: Request, info: AuthInfo = Depen
     unknown = [p for p in body.permissions if p != "*" and not p.endswith(":*") and p not in sec.permissions]
     if unknown:
         raise ApiError(400, f"unknown permissions: {unknown}", code="invalid-request")
+    ensure_can_grant_permissions(info.principal, body.permissions)
+    # redefining a role changes the permissions of everyone who has it
+    current = next((r for r in sec.list_roles() if r.name == name), None)
+    if current is not None:
+        ensure_can_grant_permissions(info.principal, current.permissions or [])
     try:
         sec.create_role(name, body.permissions, body.description, actor=actor(info))
     except ValueError as e:
@@ -196,8 +213,16 @@ def create_token(body: S.TokenCreate, request: Request, info: AuthInfo = Depends
         missing = [sc for sc in body.scopes if not p.has(sc)]
         if missing:
             raise ApiError(403, f"cannot grant scopes you do not hold: {missing}", code="forbidden")
-    if st.platform.security.get_user(target) is None:
+    target_user = st.platform.security.get_user(target)
+    if target_user is None:
         raise not_found("user")
+    if target != p.username:
+        # the token is handed to the caller: it must not carry permissions the caller lacks
+        granted = st.platform.security.principal_for(target_user, via="token", scopes=body.scopes or None)
+        missing = missing_permissions(p, granted.permissions)
+        if missing:
+            raise ApiError(403, f"the token would grant permissions you do not hold: {missing}",
+                           code="privilege-escalation", permissions=missing)
     try:
         token, t = st.platform.security.create_token(target, body.name, scopes=body.scopes,
                                                      expires_days=body.expires_days, actor=actor(info))

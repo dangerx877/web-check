@@ -8,7 +8,7 @@ import os
 import httpx
 import pytest
 
-from conftest import FIXTURES, MockLLM
+from ai_helpers import FIXTURES, MockLLM
 from webcheck_pro.ai import (AINotConfigured, AIProviderError, AITimeout, AICancelled, AIService, AIConfig,
                              build_provider, Message)
 from webcheck_pro.ai.streaming import CancelToken
@@ -82,7 +82,7 @@ def test_anthropic_request_format_and_stream(make_ai_platform):
     p = _raw_platform(make_ai_platform, h, provider="anthropic", model="", ai__allow_cloud=True,
                       secrets={"ai.anthropic_api_key": "sk-ant-test-key"})
     prov = AIService(p).provider()
-    assert prov.model == "claude-opus-5-5" and not prov.is_local
+    assert prov.model == "claude-opus-5-6" and not prov.is_local
     deltas = []
     res = prov.chat([Message("user", "q")], system="sys", stream=True, on_delta=deltas.append)
     assert res.text == "Acme runs nginx [1]." and res.usage.input_tokens == 42 and res.usage.output_tokens == 9

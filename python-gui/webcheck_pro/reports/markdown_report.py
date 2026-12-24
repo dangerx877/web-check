@@ -12,13 +12,19 @@ from ._common import SEVERITIES, norm_sev, to_report_dict, truncate
 _MD_SPECIAL = re.compile(r"([\\`*_{}\[\]()#!|~>])")
 
 
+# Block constructs a value could start when it begins a line: list items ("- ", "+ ", "1. ", "1) "),
+# setext heading underlines / thematic breaks ("===", "---") and indented code (leading spaces).
+_MD_LINE_START = re.compile(r"^([-+=])|^(\d{1,9})([.)])")
+
+
 def md_escape(v: Any, limit: int = 500) -> str:
-    """Escape a value for inline markdown / table cells (single line)."""
+    """Escape a value for inline markdown / table cells (single line). Safe at the start of a line too:
+    list markers, ordered-list numbers, setext underlines and indentation are neutralised."""
     s = truncate(v, limit)
     s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     s = _MD_SPECIAL.sub(r"\\\1", s)
-    s = re.sub(r"[\r\n\t]+", " ", s)
-    return s
+    s = re.sub(r"[\r\n\t]+", " ", s).strip(" ")
+    return _MD_LINE_START.sub(lambda m: "\\" + m.group(1) if m.group(1) else m.group(2) + "\\" + m.group(3), s)
 
 
 def md_code_block(v: Any, limit: int = 2000) -> str:

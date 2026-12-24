@@ -8,6 +8,13 @@ Docs: https://www.gleif.org/en/lei-data/gleif-api (JSON:API, https://api.gleif.o
 * ``GET /lei-records/{lei}/direct-parent`` / ``/ultimate-parent`` / ``/direct-children`` – Level 2
   "who owns whom" (accounting consolidation) relationship data
 * ``GET /lei-records/{lei}/direct-parent-relationship`` – relationship record (periods, status)
+* ``GET /lei-records/{lei}/direct-parent-reporting-exception`` – why no parent is reported
+  (``NATURAL_PERSONS``, ``NON_CONSOLIDATING``, ``NO_KNOWN_PERSON``, ``NON_PUBLIC`` …). The record's
+  ``relationships.direct-parent.links`` say whether a parent or an exception exists, so only that one is
+  requested (GLEIF asks clients to stay below 60 requests per minute).
+
+Cross-source identifiers carried by the LEI record: ``ocid`` (OpenCorporates ``jurisdiction/number``),
+``bic``, ``mic``, ``spglobal`` and the registration authority id/number (``registeredAt``/``registeredAs``).
 
 Free, no key, CC0 licence. Organisation data only.
 """
@@ -17,11 +24,19 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from ..records import Address, EventRecord, OrgBundle, OrgRecord, RelationshipRecord, dedupe
+from ..records import Address, EventRecord, OrgBundle, OrgRecord, RelationshipRecord, dedupe, normalize_identifier
 from .._util import clean, iso_date
 from .base import ResearchConnector, ResearchError, ResearchInputError
 
 BASE = "https://api.gleif.org/api/v1"
+#: registration statuses after which the LEI data is no longer maintained / not the entity's current LEI
+STALE_REGISTRATION = {"LAPSED": "LEI registration lapsed – data may be outdated",
+                      "RETIRED": "LEI retired – the entity ceased to exist or no longer needs an LEI",
+                      "MERGED": "LEI retired – the entity merged into another entity (see successor)",
+                      "ANNULLED": "LEI annulled – registered in error, do not use",
+                      "DUPLICATE": "LEI is a duplicate of another LEI for the same entity, do not use",
+                      "PENDING_ARCHIVAL": "LEI is pending archival (transfer to another LOU or retirement)",
+                      "PENDING_TRANSFER": "LEI is being transferred to another LEI issuer"}
 _LEI_RE = re.compile(r"^[A-Z0-9]{18}[0-9]{2}$")
 
 
@@ -70,7 +85,7 @@ class GleifConnector(ResearchConnector):
             raise ResearchInputError("query is required")
         if valid_lei(q):
             return [self.fetch_organisation(q.upper(), relationships=False).organisation], 1
-        params: dict[str, Any] = {"filter[fulltext]": q, "page[size]": max(1, min(limit, 100)), "page[number]": 1}
+        params: dict[str, Any] = {"filter[fulltext]": q, "page[size]": max(1, min(limit, 200)), "page[number]": 1}
         if country:
             params["filter[entity.legalAddress.country]"] = country.upper()[:2]
         if jurisdiction:
@@ -78,7 +93,7 @@ class GleifConnector(ResearchConnector):
         if city:
             params["filter[entity.legalAddress.city]"] = city
         data = self.request_json(f"{BASE}/lei-records", params=params) or {}
-        recs = [self.parse_record(item) for item in data.get("data") or [] if isinstance(item, dict)]
+        recs = [self._listed(item) for item in data.get("data") or [] if isinstance(item, dict)]
         total = ((data.get("meta") or {}).get("pagination") or {}).get("total")
         if not recs:   # fuzzy completions for misspellings
             fz = self.request_json(f"{BASE}/fuzzycompletions", params={"field": "entity.legalName", "q": q}) or {}
@@ -89,12 +104,27 @@ class GleifConnector(ResearchConnector):
                     leis.append(rel["id"])
             if leis:
                 data = self.request_json(f"{BASE}/lei-records", params={"filter[lei]": ",".join(leis[:limit]),
-                                                                        "page[size]": min(limit, 100)}) or {}
-                recs = [self.parse_record(item) for item in data.get("data") or [] if isinstance(item, dict)]
+                                                                        "page[size]": min(limit, 200)}) or {}
+                recs = [self._listed(item) for item in data.get("data") or [] if isinstance(item, dict)]
                 total = len(recs)
         if state:
             recs = [r for r in recs if any(a.region.upper().endswith(state.upper()) for a in r.addresses)]
         return recs[:limit], total
+
+    def _listed(self, item: dict) -> OrgRecord:
+        org = self.parse_record(item)
+        org.extra.pop("_links", None)
+        return org
+
+    def _reporting_exception(self, org: OrgRecord, rel_name: str, xurl: str) -> None:
+        """Record why no parent is reported (organisation-level fact; no person is named by GLEIF)."""
+        data = self.request_json(xurl, allow_404=True) or {}
+        attrs = (data.get("data") or {}).get("attributes") if isinstance(data.get("data"), dict) else None
+        if not isinstance(attrs, dict) or not clean(attrs.get("reason")):
+            return
+        org.extra.setdefault("parent_reporting_exceptions", {})[rel_name] = {
+            "reason": clean(attrs.get("reason")), "category": clean(attrs.get("category")),
+            "reference": clean(attrs.get("reference")), "url": xurl}
 
     def parse_record(self, item: dict, url: str | None = None) -> OrgRecord:
         attrs = item.get("attributes") or {}
@@ -132,8 +162,26 @@ class GleifConnector(ResearchConnector):
                      "category": ent.get("category"), "registered_at": (ent.get("registeredAt") or {}).get("id"),
                      "bic": attrs.get("bic") or []}
         org.org_type = "company" if ent.get("category") in (None, "GENERAL") else clean(ent.get("category")).lower()
-        if reg.get("status") == "LAPSED":
-            org.extra["warning"] = "LEI registration lapsed – data may be outdated"
+        stale = STALE_REGISTRATION.get(clean(reg.get("status")).upper())
+        if stale:
+            org.extra["warning"] = stale
+        if ent.get("category") == "SOLE_PROPRIETOR":
+            # the legal name of a sole proprietorship is usually the owner's own name
+            org.extra["natural_person_business"] = True
+        ocid = normalize_identifier("opencorporates_url", attrs.get("ocid"))
+        if ocid:
+            org.identifiers["opencorporates_url"] = ocid
+        for k in ("mic", "spglobal", "conformityFlag"):
+            if attrs.get(k):
+                org.extra[k] = attrs[k]
+        for k, key in (("successorEntity", "successor"), ("associatedEntity", "associated_entity")):
+            other = ent.get(k) or {}
+            if isinstance(other, dict) and (other.get("lei") or other.get("name")):
+                org.extra[key] = {"lei": clean(other.get("lei")).upper(), "name": clean(other.get("name"))}
+        rels = item.get("relationships")
+        if isinstance(rels, dict):
+            org.extra["_links"] = {k: sorted((v.get("links") or {}).keys()) for k, v in rels.items()
+                                   if k in ("direct-parent", "ultimate-parent") and isinstance(v, dict)}
         org.source_record = self.source_record(lei, url, item)
         return org
 
@@ -156,14 +204,19 @@ class GleifConnector(ResearchConnector):
         if org.extra.get("initial_registration"):
             bundle.events.append(EventRecord(org.extra["initial_registration"], "LEI issued", "registration",
                                              org.provenance, organisation=org.ref()))
+        links = org.extra.pop("_links", None) or {}
         if not relationships:
             return bundle
         for rel_name, kind in (("direct-parent", "direct_parent"), ("ultimate-parent", "ultimate_parent")):
             purl = f"{url}/{rel_name}"
+            have = links.get(rel_name)
+            if have is not None and "reporting-exception" in have and "lei-record" not in have:
+                self._reporting_exception(org, rel_name, f"{url}/{rel_name}-reporting-exception")
+                continue
             pdata = self.request_json(purl, allow_404=True)
             if not pdata or not isinstance(pdata.get("data"), dict):
                 continue
-            parent = self.parse_record(pdata["data"])
+            parent = self._listed(pdata["data"])
             rr = self.request_json(f"{url}/{rel_name}-relationship", allow_404=True) or {}
             rel_attrs = ((rr.get("data") or {}).get("attributes") or {}).get("relationship") or {}
             start = end = ""
@@ -183,7 +236,7 @@ class GleifConnector(ResearchConnector):
         for item in (cdata.get("data") or [])[:max_children]:
             if not isinstance(item, dict):
                 continue
-            child = self.parse_record(item)
+            child = self._listed(item)
             bundle.related_orgs.append(child)
             bundle.relationships.append(RelationshipRecord(
                 org.ref(), child.ref(), "direct_parent", self.provenance(curl), description="IS_DIRECTLY_CONSOLIDATED_BY",

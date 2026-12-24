@@ -61,7 +61,8 @@ class CrawlerService:
             cid = c.id
             self.platform.audit.record(who, "crawl.start", "crawl", str(cid), {
                 "seeds": cfg.seeds, "max_depth": cfg.max_depth, "max_pages": cfg.max_pages, "rate": cfg.rate,
-                "respect_robots": cfg.respect_robots, "check_external": cfg.check_external}, session=s)
+                "respect_robots": cfg.respect_robots, "check_external": cfg.check_external,
+                "allow_private_seeds": cfg.allow_private_seeds}, session=s)
             if not cfg.respect_robots:
                 self.platform.audit.record(who, "crawl.robots_override", "crawl", str(cid), {
                     "seeds": cfg.seeds, "authorized_owner": cfg.authorized_owner}, session=s)

@@ -31,11 +31,19 @@ CONTENT_TYPES = {
     "pdf": "application/pdf",
     "html": "text/html; charset=utf-8",
     "md": "text/markdown; charset=utf-8",
+    "sarif": "application/sarif+json",
+    "stix": "application/stix+json;version=2.1",
+    "vex": "application/vnd.cyclonedx+json",
+    "defectdojo": "application/json",
 }
 EXTENSIONS = {"csv": ".csv", "json": ".json", "jsonl": ".jsonl", "xlsx": ".xlsx", "pdf": ".pdf", "html": ".html",
-              "md": ".md"}
+              "md": ".md", "sarif": ".sarif", "stix": ".stix.json", "vex": ".vex.cdx.json",
+              "defectdojo": ".defectdojo.json"}
+INTERCHANGE_FORMATS = ("sarif", "stix", "vex", "defectdojo")
 TABLE_FORMATS = ("csv", "json", "xlsx", "pdf")
-_FMT_ALIASES = {"excel": "xlsx", "xls": "xlsx", "markdown": "md", "htm": "html", "ndjson": "jsonl"}
+_FMT_ALIASES = {"excel": "xlsx", "xls": "xlsx", "markdown": "md", "htm": "html", "ndjson": "jsonl",
+                "sarif-json": "sarif", "stix2": "stix", "stix21": "stix", "cyclonedx-vex": "vex", "cdx-vex": "vex",
+                "dojo": "defectdojo", "defect-dojo": "defectdojo"}
 
 COLUMN_TYPES = ("auto", "str", "int", "float", "bool", "datetime", "date", "url", "severity", "json")
 
@@ -159,12 +167,17 @@ def to_jsonable(v: Any) -> Any:
     return json.loads(json.dumps(v, default=json_default, ensure_ascii=False))
 
 
-CSV_DANGEROUS_PREFIX = ("=", "+", "-", "@", "\t", "\r")
+# OWASP "CSV Injection": = + - @ TAB CR start a formula in Excel/LibreOffice/Google Sheets. The fullwidth
+# forms (U+FF1D/FF0B/FF0D/FF20) are included because spreadsheet apps in CJK locales normalise them to the
+# ASCII characters on entry; "\n" is included because some importers strip a leading line feed.
+CSV_DANGEROUS_PREFIX = ("=", "+", "-", "@", "\t", "\r", "\n", "\uff1d", "\uff0b", "\uff0d", "\uff20")
 
 
 def csv_safe(s: str) -> str:
-    """Neutralise spreadsheet formula injection (OWASP): prefix dangerous leading chars with '."""
-    if s and s.startswith(CSV_DANGEROUS_PREFIX):
+    """Neutralise spreadsheet formula injection (OWASP): prefix dangerous leading chars with '.
+
+    Leading spaces are looked through (`` =1+1`` is also prefixed): some importers trim cells."""
+    if s and s.lstrip(" ").startswith(CSV_DANGEROUS_PREFIX):
         return "'" + s
     return s
 
@@ -222,3 +235,4 @@ class ReportDocument:
     tables: list[TableSpec] = field(default_factory=list)
     source: Any = None                               # original report dict (JSON export)
     primary_table: int = 0                           # table exported for CSV
+    language: str = "en"                             # BCP 47 tag of the report text (PDF /Lang, HTML lang)

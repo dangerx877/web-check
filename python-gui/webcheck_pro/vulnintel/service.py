@@ -21,6 +21,8 @@ from .purl import PackageURL, PurlError, purl_for
 from .sbom import export_cyclonedx, parse_sbom
 from .sources import SOURCES, StateStore, Syncer
 from .store import SEARCH_NS
+from .vex import VexError, parse_vex
+from .vex import product_matches as vex_product_matches
 
 CRITICALITIES = ("low", "medium", "high", "critical")
 ENVIRONMENTS = ("production", "staging", "development", "test", "other")
@@ -452,7 +454,9 @@ class VulnIntelService:
         c.detection, c.source_ref, c.last_seen = detection, source_ref[:500], utcnow()
         c.licenses = list(d.get("licenses") or [])[:20]
         c.hashes = dict(d.get("hashes") or {})
-        c.meta = {k: v for k, v in (d.get("meta") or {}).items()} | ({"type": d["type"]} if d.get("type") else {})
+        keep_vex = {"vex": c.meta["vex"]} if isinstance(c.meta, dict) and c.meta.get("vex") else {}
+        c.meta = {k: v for k, v in (d.get("meta") or {}).items()} | ({"type": d["type"]} if d.get("type") else {}) \
+            | keep_vex     # VEX statements survive SBOM re-imports
         s.flush()
         return c
 
@@ -540,6 +544,62 @@ class VulnIntelService:
             res["matching"] = self.run_matching(aid, actor=act)
         return res
 
+    def import_vex(self, asset_id: int | str, source: str | Path | bytes | dict, *, principal: Any = None,
+                   actor: str | None = None, match: bool = True) -> dict[str, Any]:
+        """Import an OpenVEX or CycloneDX VEX document for an asset's components. Statements are stored on the
+        matching components (purl, CPE or bom-ref) and applied by matching: ``not_affected`` -> false positive,
+        ``fixed`` -> remediated, ``affected`` / ``under_investigation`` re-open what VEX closed. Analyst decisions
+        are never overridden. -> ``{"format", "statements", "applied", "unmatched", "components", "matching"}``"""
+        self._require(principal, "vuln:manage")
+        act = self._actor(principal, actor)
+        if isinstance(source, dict):
+            doc: Any = source
+        elif isinstance(source, (bytes, bytearray)):
+            doc = bytes(source)
+        else:
+            doc = Path(source).read_bytes()
+        try:
+            parsed = parse_vex(doc)
+        except VexError as e:
+            raise VulnIntelError(f"invalid VEX document: {e}") from None
+        applied = unmatched = 0
+        touched: set[int] = set()
+        with self.platform.db.session_scope() as s:
+            a = self._asset(s, asset_id)
+            comps = list(s.execute(select(Component).where(Component.asset_id == a.id)).scalars())
+            for st in parsed["statements"]:
+                hit = False
+                for c in comps:
+                    if not any(vex_product_matches(pr, c.purl, c.cpe, c.bom_ref) for pr in st["products"]):
+                        continue
+                    hit = True
+                    meta = dict(c.meta or {})
+                    vx = dict(meta.get("vex") or {})
+                    entry = {k: st.get(k, "") for k in ("status", "justification", "cdx_justification", "detail",
+                                                         "action", "timestamp", "format")}
+                    entry["vuln"] = st["vuln"]
+                    for key in [st["vuln"], *st.get("aliases", [])]:
+                        old = vx.get(key.upper())
+                        if old and old.get("timestamp", "") > entry["timestamp"]:
+                            continue            # keep the newer statement
+                        vx[key.upper()] = entry
+                    if len(vx) > 5000:
+                        raise VulnIntelError("too many VEX statements for one component")
+                    meta["vex"] = vx
+                    c.meta = meta
+                    touched.add(c.id)
+                applied += hit
+                unmatched += not hit
+            self._audit(act, "vuln.vex.import", "vuln_asset", a.id,
+                        {"format": parsed["format"], "statements": len(parsed["statements"]), "applied": applied,
+                         "components": len(touched)}, session=s)
+            aid = a.id
+        res: dict[str, Any] = {"format": parsed["format"], "statements": len(parsed["statements"]),
+                               "applied": applied, "unmatched": unmatched, "components": len(touched)}
+        if match:
+            res["matching"] = self.run_matching(aid, actor=act)
+        return res
+
     def export_sbom(self, asset_id: int | str, *, principal: Any = None, include_inactive: bool = False) -> dict[str, Any]:
         """CycloneDX 1.5 JSON (dict) of the asset's components with matched vulnerabilities (VEX analysis)."""
         self._require(principal, "vuln:read")
@@ -597,14 +657,14 @@ class VulnIntelService:
                 comp: dict[str, Any] = {"product": f.get("label") or f["name"], "version": ver,
                                         "meta": {"evidence": f["evidence"][:5], "category": f["category"],
                                                  "detected_name": f["name"]}}
-                if al:
+                if al and al.vendor and al.product:
                     comp["vendor"] = al.vendor
                     comp["cpe"] = Cpe.from_parts("a", al.vendor, al.product.replace("\\", ""), ver or "").to_fs() \
                         if "\\" not in al.product else f"cpe:2.3:a:{al.vendor}:{al.product}:{ver or '*'}:*:*:*:*:*:*:*"
-                    if al.ecosystem:
-                        p = purl_for(al.ecosystem, al.package, ver or None)
-                        if p:
-                            comp["purl"] = str(p)
+                if al and al.ecosystem:
+                    p = purl_for(al.ecosystem, al.package, ver or None)
+                    if p:
+                        comp["purl"] = str(p)
                 c = self._upsert_component(s, a.id, comp, "scan", ref, versionless=True)
                 seen.add(c.id)
                 added += 1

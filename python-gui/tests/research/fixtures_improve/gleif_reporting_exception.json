@@ -1,0 +1,14 @@
+{
+ "data": {
+  "type": "reporting-exceptions",
+  "id": "549300LBI3LRIZ2V8V66|0|abc|DIRECT_ACCOUNTING_CONSOLIDATION_PARENT|",
+  "attributes": {
+   "validFrom": null,
+   "validTo": null,
+   "lei": "549300LBI3LRIZ2V8V66",
+   "category": "DIRECT_ACCOUNTING_CONSOLIDATION_PARENT",
+   "reason": "NON_CONSOLIDATING",
+   "reference": null
+  }
+ }
+}

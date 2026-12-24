@@ -183,3 +183,39 @@ class HistoryDialog(QDialog):
         if not delete_history(Path(p)):
             QMessageBox.warning(self, "Delete scan", "Could not delete that file.")
         self.refresh()
+
+
+class ShortcutsDialog(QDialog):
+    """Read-only list of keyboard shortcuts (Help > Keyboard shortcuts, F1 in the platform shell)."""
+
+    def __init__(self, shortcuts: list[tuple[str, str]], parent=None, title: str = "Keyboard shortcuts"):
+        super().__init__(parent)
+        self.setWindowTitle(title)
+        self.setMinimumSize(520, 420)
+        lay = QVBoxLayout(self)
+        self.table = QTableWidget(len(shortcuts), 2)
+        self.table.setHorizontalHeaderLabels(["Keys", "Action"])
+        self.table.verticalHeader().setVisible(False)
+        self.table.setEditTriggers(QAbstractItemView.NoEditTriggers)
+        self.table.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.table.setAccessibleName("Keyboard shortcuts")
+        for i, (keys, action) in enumerate(shortcuts):
+            self.table.setItem(i, 0, QTableWidgetItem(_native_keys(keys)))
+            self.table.setItem(i, 1, QTableWidgetItem(action))
+        h = self.table.horizontalHeader()
+        h.setSectionResizeMode(0, QHeaderView.ResizeToContents)
+        h.setSectionResizeMode(1, QHeaderView.Stretch)
+        lay.addWidget(self.table, 1)
+        bb = QDialogButtonBox(QDialogButtonBox.Close)
+        bb.rejected.connect(self.reject)
+        bb.accepted.connect(self.accept)
+        lay.addWidget(bb)
+
+
+def _native_keys(keys: str) -> str:
+    """Show shortcuts the way the platform does (Ctrl -> ⌘ on macOS) where Qt can translate them."""
+    from PySide6.QtGui import QKeySequence
+    seq = QKeySequence(keys)
+    if seq.isEmpty() or seq.toString() != keys:      # free text such as "Ctrl+1 … Ctrl+4" or "Enter (in …)"
+        return keys
+    return seq.toString(QKeySequence.NativeText)

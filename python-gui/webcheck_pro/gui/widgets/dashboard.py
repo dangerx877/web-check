@@ -10,7 +10,8 @@ from PySide6.QtWidgets import (QAbstractItemView, QFrame, QGridLayout, QHBoxLayo
 
 from ...core.models import ModuleResult, ScanReport, Severity
 from ..adapter import find_ip, result_status
-from ..theme import GRADE_COLORS, STATUS_COLORS, color
+from .. import theme
+from ..theme import GRADE_COLORS, STATUS_COLORS, color, readable
 from .common import PillDelegate, plain_label, status_icon
 
 COLOR_ROLE = Qt.UserRole + 10
@@ -26,6 +27,7 @@ class GradeBadge(QWidget):
 
     def set_grade(self, grade: str, score: int | None) -> None:
         self.grade, self.score = grade, score
+        self.setAccessibleDescription(f"Grade {grade}, score {score} of 100" if score is not None else "No grade yet")
         self.update()
 
     def paintEvent(self, _ev):
@@ -33,7 +35,7 @@ class GradeBadge(QWidget):
         p.setRenderHint(QPainter.Antialiasing)
         r = QRectF(8, 8, self.width() - 16, self.height() - 16)
         track = QColor(color("border"))
-        col = QColor(GRADE_COLORS.get(self.grade, color("muted")))
+        col = QColor(readable(GRADE_COLORS.get(self.grade, color("muted")), "surface2", 3.0))
         p.setPen(QPen(track, 10, Qt.SolidLine, Qt.RoundCap))
         p.drawEllipse(r)
         if self.score is not None:
@@ -53,20 +55,26 @@ class SeverityCard(QFrame):
         super().__init__(parent)
         self.setObjectName("Card")
         self.sev = sev
-        self.setStyleSheet(f"#Card {{ border-left: 4px solid {sev.color}; }}")
         lay = QVBoxLayout(self)
         lay.setContentsMargins(14, 10, 14, 10)
         lay.setSpacing(0)
         self.value = plain_label("0", "CardValue")
-        self.value.setStyleSheet(f"color: {sev.color};")
+        self.refresh_theme()
+        theme.notifier().changed.connect(self.refresh_theme)
         t = plain_label(sev.label.upper(), "CardTitle")
         lay.addWidget(self.value)
         lay.addWidget(t)
         self.setMinimumWidth(110)
         self.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Fixed)
 
+    def refresh_theme(self, *_: object) -> None:
+        # large bold numbers: WCAG AA needs 3:1 against the card background in both themes
+        self.setStyleSheet(f"#Card {{ border-left: 4px solid {self.sev.color}; }}")
+        self.value.setStyleSheet(f"color: {readable(self.sev.color, 'surface2', 3.0)};")
+
     def set_count(self, n: int) -> None:
         self.value.setText(str(n))
+        self.setAccessibleName(f"{self.sev.label} findings: {n}")
 
 
 def _section(title: str) -> QWidget:
@@ -75,6 +83,7 @@ def _section(title: str) -> QWidget:
 
 class Dashboard(QWidget):
     finding_activated = Signal(object)    # Finding
+    module_activated = Signal(str)        # module name (Enter / double-click in "Module status")
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -100,6 +109,7 @@ class Dashboard(QWidget):
         gl.setContentsMargins(16, 12, 20, 12)
         gl.setSpacing(16)
         self.badge = GradeBadge()
+        self.badge.setAccessibleName("Security grade")
         gl.addWidget(self.badge)
         sc = QVBoxLayout()
         sc.setSpacing(2)
@@ -176,7 +186,10 @@ class Dashboard(QWidget):
         h.setSectionResizeMode(1, QHeaderView.Stretch)
         h.setSectionResizeMode(2, QHeaderView.Interactive)
         h.resizeSection(2, 130)
-        self.top_table.cellDoubleClicked.connect(self._on_top_activated)
+        self.top_table.cellActivated.connect(self._on_top_activated)     # double-click or Enter
+        self.top_table.setAccessibleName("Top findings")
+        self.status_table.setAccessibleName("Module status")
+        self.status_table.cellActivated.connect(self._on_status_activated)
         right.addWidget(self.top_table, 1)
         bottom.addLayout(right, 1)
         lay.addLayout(bottom, 1)
@@ -294,7 +307,7 @@ class Dashboard(QWidget):
     def _set_status(self, name: str, status: str) -> None:
         row = self._rows[name]
         it = QTableWidgetItem(status_icon(status), status)
-        it.setForeground(QColor(STATUS_COLORS.get(status, color("muted"))))
+        it.setForeground(QColor(readable(STATUS_COLORS.get(status, color("muted")))))
         self.status_table.setItem(row, 1, it)
 
     def _fill_top(self, report: ScanReport) -> None:
@@ -308,6 +321,11 @@ class Dashboard(QWidget):
             self.top_table.setItem(i, 0, sev)
             self.top_table.setItem(i, 1, QTableWidgetItem(f.title))
             self.top_table.setItem(i, 2, QTableWidgetItem(labels.get(f.module, f.module)))
+
+    def _on_status_activated(self, row: int, _col: int) -> None:
+        it = self.status_table.item(row, 0)
+        if it is not None and it.data(Qt.UserRole):
+            self.module_activated.emit(str(it.data(Qt.UserRole)))
 
     def _on_top_activated(self, row: int, _col: int) -> None:
         it = self.top_table.item(row, 0)

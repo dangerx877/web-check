@@ -36,9 +36,9 @@ THEMES = ("dark", "light", "auto")
 #: Severity colours shared with the desktop GUI.
 SEVERITY_COLORS: dict[str, str] = {
     "info": "#6e7781",
-    "low": "#2f81f7",
-    "medium": "#d29922",
-    "high": "#f0883e",
+    "low": "#0969da",
+    "medium": "#9a6700",
+    "high": "#bc4c00",
     "critical": "#da3633",
 }
 SEVERITY_ORDER = ("info", "low", "medium", "high", "critical")
