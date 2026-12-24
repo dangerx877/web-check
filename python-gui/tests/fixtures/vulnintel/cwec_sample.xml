@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Weakness_Catalog Name="CWE" Version="4.16" Date="2024-11-19" xmlns="http://cwe.mitre.org/cwe-7" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+ <Weaknesses>
+  <Weakness ID="502" Name="Deserialization of Untrusted Data" Abstraction="Base" Structure="Simple" Status="Draft">
+   <Description>The product deserializes untrusted data without sufficiently ensuring that the resulting data will be valid.</Description>
+   <Related_Weaknesses><Related_Weakness Nature="ChildOf" CWE_ID="913" View_ID="1000" Ordinal="Primary"/></Related_Weaknesses>
+   <Likelihood_Of_Exploit>Medium</Likelihood_Of_Exploit>
+   <Common_Consequences><Consequence><Scope>Integrity</Scope><Impact>Modify Application Data</Impact></Consequence></Common_Consequences>
+   <Potential_Mitigations><Mitigation><Phase>Architecture and Design</Phase><Phase>Implementation</Phase><Description>If available, use the signing/sealing features of the programming language to assure that deserialized data has not been tainted.</Description></Mitigation></Potential_Mitigations>
+  </Weakness>
+  <Weakness ID="913" Name="Improper Control of Dynamically-Managed Code Resources" Abstraction="Class" Structure="Simple" Status="Incomplete">
+   <Description>The product does not properly restrict reading from or writing to dynamically-managed code resources.</Description>
+   <Related_Weaknesses><Related_Weakness Nature="ChildOf" CWE_ID="664" View_ID="1000" Ordinal="Primary"/></Related_Weaknesses>
+  </Weakness>
+  <Weakness ID="22" Name="Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')" Abstraction="Base" Structure="Simple" Status="Stable">
+   <Description>The product uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory.</Description>
+   <Extended_Description><xhtml:p>Many file operations are intended to take place within a restricted directory.</xhtml:p></Extended_Description>
+   <Related_Weaknesses><Related_Weakness Nature="ChildOf" CWE_ID="706" View_ID="1000" Ordinal="Primary"/><Related_Weakness Nature="ChildOf" CWE_ID="668" View_ID="1000"/></Related_Weaknesses>
+   <Likelihood_Of_Exploit>High</Likelihood_Of_Exploit>
+  </Weakness>
+ </Weaknesses>
+ <Categories>
+  <Category ID="1019" Name="Validate Inputs" Status="Draft"><Summary>Weaknesses in this category are related to input validation.</Summary><Relationships><Has_Member CWE_ID="20" View_ID="1008"/></Relationships></Category>
+ </Categories>
+</Weakness_Catalog>

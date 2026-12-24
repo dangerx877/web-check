@@ -1,0 +1,26 @@
+# Build context for deploy/docker/Dockerfile is python-gui/ – send only what the image needs.
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+.benchmarks
+.git
+.github
+build
+dist
+*.egg-info
+.venv
+venv
+env
+tests
+docs
+deploy/docker/secrets
+deploy/docker/webcheck.env
+deploy/pyinstaller/build
+deploy/pyinstaller/dist
+**/*.db
+**/*.sqlite
+**/*.wcpbak
+**/.env
+web_check_gui.py
+osint_checks.py
+*.log

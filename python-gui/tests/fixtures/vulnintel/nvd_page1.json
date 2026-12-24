@@ -1,0 +1,171 @@
+{
+ "resultsPerPage": 1,
+ "startIndex": 0,
+ "totalResults": 2,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "timestamp": "2026-12-20T10:00:00.000",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2021-44228",
+    "sourceIdentifier": "security@apache.org",
+    "published": "2021-12-10T10:15:09.143",
+    "lastModified": "2025-02-04T14:25:34.416",
+    "vulnStatus": "Analyzed",
+    "cisaExploitAdd": "2021-12-10",
+    "cisaActionDue": "2021-12-24",
+    "cisaRequiredAction": "For all affected software assets for which updates exist, the only acceptable remediation actions are: 1) Apply updates; OR 2) remove affected assets from agency networks.",
+    "cisaVulnerabilityName": "Apache Log4j2 Remote Code Execution Vulnerability",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints."
+     },
+     {
+      "lang": "es",
+      "value": "Las funciones JNDI de Apache Log4j2 ..."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+        "baseScore": 10.0,
+        "baseSeverity": "CRITICAL",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "HIGH"
+       },
+       "exploitabilityScore": 3.9,
+       "impactScore": 6.0
+      }
+     ],
+     "cvssMetricV2": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "2.0",
+        "vectorString": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+        "baseScore": 9.3,
+        "accessVector": "NETWORK",
+        "accessComplexity": "MEDIUM",
+        "authentication": "NONE",
+        "confidentialityImpact": "COMPLETE",
+        "integrityImpact": "COMPLETE",
+        "availabilityImpact": "COMPLETE"
+       },
+       "baseSeverity": "HIGH",
+       "exploitabilityScore": 8.6,
+       "impactScore": 10.0
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security@apache.org",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-20"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-400"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-502"
+       }
+      ]
+     },
+     {
+      "source": "nvd@nist.gov",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-917"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:apache:log4j:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "2.0.1",
+          "versionEndExcluding": "2.3.1",
+          "matchCriteriaId": "03FA5E81-F9C0-403E-8A4B-E4284E4E7B72"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:apache:log4j:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "2.4.0",
+          "versionEndExcluding": "2.12.2",
+          "matchCriteriaId": "AED3D5EC-DAD5-4E5F-8BBD-B4E3349D84FC"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:apache:log4j:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "2.13.0",
+          "versionEndExcluding": "2.15.0",
+          "matchCriteriaId": "D31D423D-FC4D-428A-B863-55AF472B80DC"
+         },
+         {
+          "vulnerable": true,
+          "criteria": "cpe:2.3:a:apache:log4j:2.0:beta9:*:*:*:*:*:*",
+          "matchCriteriaId": "17854E42-7063-4A55-BF2A-4C7074CC2D60"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://logging.apache.org/log4j/2.x/security.html",
+      "source": "security@apache.org",
+      "tags": [
+       "Release Notes",
+       "Vendor Advisory"
+      ]
+     },
+     {
+      "url": "https://github.com/apache/logging-log4j2/pull/608",
+      "source": "security@apache.org",
+      "tags": [
+       "Patch",
+       "Third Party Advisory"
+      ]
+     },
+     {
+      "url": "https://www.kb.cert.org/vuls/id/930724",
+      "source": "security@apache.org",
+      "tags": [
+       "Third Party Advisory",
+       "US Government Resource"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

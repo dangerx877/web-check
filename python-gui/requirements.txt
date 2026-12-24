@@ -1,0 +1,13 @@
+# WebCheck Pro 3 – full desktop runtime (GUI + CLI + API + workers).
+# Mirrors [project.dependencies] in pyproject.toml.
+#
+#   pip install -r requirements.txt            # Windows / macOS / Linux
+#
+# Variants:
+#   requirements-server.txt   headless server (no Qt) – Docker image, systemd install
+#   requirements-minimal.txt  smaller GUI without QtWebEngine (visualisations open in the web browser)
+#   requirements-dev.txt      tests, benchmarks, bandit, PyInstaller
+#
+# Full PySide6 (Essentials + Addons) is required for the embedded visualisations (QtWebEngine).
+PySide6>=6.6
+-r requirements-server.txt

@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "pagination": {
+   "currentPage": 1,
+   "perPage": 50,
+   "from": 1,
+   "to": 1,
+   "total": 1,
+   "lastPage": 1
+  }
+ },
+ "data": [
+  {
+   "type": "lei-records",
+   "id": "529900T8BM49AURSDO55",
+   "attributes": {
+    "lei": "529900T8BM49AURSDO55",
+    "entity": {
+     "legalName": {
+      "name": "APPLE OPERATIONS IRELAND LTD",
+      "language": "en"
+     },
+     "otherNames": [],
+     "transliteratedOtherNames": [],
+     "legalAddress": {
+      "language": "en",
+      "addressLines": [
+       "1 MAIN STREET"
+      ],
+      "addressNumber": null,
+      "city": "CORK",
+      "region": null,
+      "country": "IE",
+      "postalCode": "00001"
+     },
+     "headquartersAddress": {
+      "language": "en",
+      "addressLines": [
+       "1 MAIN STREET"
+      ],
+      "addressNumber": null,
+      "city": "CORK",
+      "region": null,
+      "country": "IE",
+      "postalCode": "00001"
+     },
+     "registeredAt": {
+      "id": "RA000598",
+      "other": null
+     },
+     "registeredAs": "C0806592",
+     "jurisdiction": "IE",
+     "category": "GENERAL",
+     "legalForm": {
+      "id": "H1UM",
+      "other": null
+     },
+     "associatedEntity": {},
+     "status": "ACTIVE",
+     "expiration": {
+      "date": null,
+      "reason": null
+     },
+     "successorEntity": {},
+     "creationDate": "1977-01-03T00:00:00Z",
+     "subCategory": null,
+     "otherAddresses": [],
+     "eventGroups": []
+    },
+    "registration": {
+     "initialRegistrationDate": "2012-06-06T15:52:00Z",
+     "lastUpdateDate": "2024-06-01T00:00:00Z",
+     "status": "ISSUED",
+     "nextRenewalDate": "2025-06-01T00:00:00Z",
+     "managingLou": "EVK05KS7XY1DEII3R011",
+     "corroborationLevel": "FULLY_CORROBORATED"
+    },
+    "bic": null
+   },
+   "links": {
+    "self": "https://api.gleif.org/api/v1/lei-records/529900T8BM49AURSDO55"
+   }
+  }
+ ]
+}

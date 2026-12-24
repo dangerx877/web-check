@@ -1,0 +1,5 @@
+# Smaller desktop install: PySide6-Essentials only (~70 MB instead of ~400 MB).
+# Everything works; the embedded visualisation views (graphs, maps, timelines, heatmaps) need
+# QtWebEngine from PySide6-Addons, so without it the GUI opens visualisations in your web browser.
+PySide6-Essentials>=6.6
+-r requirements-server.txt

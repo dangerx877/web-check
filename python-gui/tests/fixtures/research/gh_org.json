@@ -1,0 +1,16 @@
+{
+ "login": "tesco",
+ "id": 1234,
+ "name": "Tesco Technology",
+ "company": null,
+ "blog": "https://www.tesco.com",
+ "location": "Welwyn Garden City, UK",
+ "email": "opensource@tesco.example",
+ "description": "Tesco open source",
+ "public_repos": 2,
+ "followers": 50,
+ "html_url": "https://github.com/tesco",
+ "created_at": "2013-02-01T00:00:00Z",
+ "is_verified": true,
+ "type": "Organization"
+}

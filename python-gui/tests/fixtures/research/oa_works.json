@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "count": 1,
+  "page": 1,
+  "per_page": 25
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2741809807",
+   "doi": "https://doi.org/10.7717/peerj.4375",
+   "display_name": "The state of OA",
+   "publication_year": 2018,
+   "publication_date": "2018-02-13",
+   "type": "article",
+   "cited_by_count": 500,
+   "primary_location": {
+    "source": {
+     "display_name": "PeerJ"
+    }
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A1",
+      "display_name": "Heather Piwowar",
+      "orcid": "https://orcid.org/0000-0003-1613-5981"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US"
+      }
+     ],
+     "raw_affiliation_strings": [
+      "Harvard University"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "goldenCopy": {
+   "publishDate": "2024-06-01T00:00:00Z"
+  },
+  "pagination": {
+   "currentPage": 1,
+   "perPage": 20,
+   "from": 1,
+   "to": 1,
+   "total": 1,
+   "lastPage": 1
+  }
+ },
+ "links": {},
+ "data": [
+  {
+   "type": "lei-records",
+   "id": "HWUPKR0MPOU8FGXBT394",
+   "attributes": {
+    "lei": "HWUPKR0MPOU8FGXBT394",
+    "entity": {
+     "legalName": {
+      "name": "APPLE INC.",
+      "language": "en"
+     },
+     "otherNames": [],
+     "transliteratedOtherNames": [],
+     "legalAddress": {
+      "language": "en",
+      "addressLines": [
+       "1 MAIN STREET"
+      ],
+      "addressNumber": null,
+      "city": "CUPERTINO",
+      "region": "US-CA",
+      "country": "US",
+      "postalCode": "00001"
+     },
+     "headquartersAddress": {
+      "language": "en",
+      "addressLines": [
+       "1 MAIN STREET"
+      ],
+      "addressNumber": null,
+      "city": "CUPERTINO",
+      "region": "US-CA",
+      "country": "US",
+      "postalCode": "00001"
+     },
+     "registeredAt": {
+      "id": "RA000598",
+      "other": null
+     },
+     "registeredAs": "C0806592",
+     "jurisdiction": "US-CA",
+     "category": "GENERAL",
+     "legalForm": {
+      "id": "H1UM",
+      "other": null
+     },
+     "associatedEntity": {},
+     "status": "ACTIVE",
+     "expiration": {
+      "date": null,
+      "reason": null
+     },
+     "successorEntity": {},
+     "creationDate": "1977-01-03T00:00:00Z",
+     "subCategory": null,
+     "otherAddresses": [],
+     "eventGroups": []
+    },
+    "registration": {
+     "initialRegistrationDate": "2012-06-06T15:52:00Z",
+     "lastUpdateDate": "2024-06-01T00:00:00Z",
+     "status": "ISSUED",
+     "nextRenewalDate": "2025-06-01T00:00:00Z",
+     "managingLou": "EVK05KS7XY1DEII3R011",
+     "corroborationLevel": "FULLY_CORROBORATED"
+    },
+    "bic": null
+   },
+   "links": {
+    "self": "https://api.gleif.org/api/v1/lei-records/HWUPKR0MPOU8FGXBT394"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "count": 1,
+  "db_response_time_ms": 10,
+  "page": 1,
+  "per_page": 25
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/I136199984",
+   "ror": "https://ror.org/03vek6s52",
+   "display_name": "Harvard University",
+   "country_code": "US",
+   "type": "education",
+   "homepage_url": "http://www.harvard.edu/",
+   "display_name_alternatives": [
+    "Universidad de Harvard"
+   ],
+   "display_name_acronyms": [],
+   "geo": {
+    "city": "Cambridge",
+    "region": "Massachusetts",
+    "country_code": "US",
+    "country": "United States",
+    "latitude": 42.377,
+    "longitude": -71.1167
+   },
+   "works_count": 100,
+   "cited_by_count": 1000,
+   "ids": {
+    "openalex": "https://openalex.org/I136199984",
+    "ror": "https://ror.org/03vek6s52",
+    "wikidata": "https://www.wikidata.org/wiki/Q13371"
+   },
+   "associated_institutions": [
+    {
+     "id": "https://openalex.org/I4210",
+     "ror": "https://ror.org/xxx",
+     "display_name": "Harvard Medical School",
+     "country_code": "US",
+     "type": "education",
+     "relationship": "child"
+    }
+   ]
+  }
+ ]
+}

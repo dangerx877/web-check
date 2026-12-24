@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily WebCheck Pro backup
+Documentation=file:///opt/webcheck-pro/share/doc/INSTALL.md
+
+[Timer]
+OnCalendar=*-*-* 03:15:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

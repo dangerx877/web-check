@@ -1,0 +1,3 @@
+{"model":"llama3.1","created_at":"2026-01-10T10:00:00.000Z","message":{"role":"assistant","content":"Acme runs "},"done":false}
+{"model":"llama3.1","created_at":"2026-01-10T10:00:00.100Z","message":{"role":"assistant","content":"nginx [1]."},"done":false}
+{"model":"llama3.1","created_at":"2026-01-10T10:00:00.200Z","message":{"role":"assistant","content":""},"done":true,"done_reason":"stop","total_duration":4935886791,"prompt_eval_count":26,"eval_count":7}

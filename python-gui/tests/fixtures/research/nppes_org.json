@@ -1,0 +1,67 @@
+{
+ "result_count": 1,
+ "results": [
+  {
+   "created_epoch": "1117584000000",
+   "enumeration_type": "NPI-2",
+   "last_updated_epoch": "1183852800000",
+   "number": "1245319599",
+   "addresses": [
+    {
+     "country_code": "US",
+     "country_name": "United States",
+     "address_purpose": "LOCATION",
+     "address_type": "DOM",
+     "address_1": "100 HOSPITAL DR",
+     "address_2": "",
+     "city": "SPRINGFIELD",
+     "state": "IL",
+     "postal_code": "627010001",
+     "telephone_number": "217-555-0100"
+    },
+    {
+     "country_code": "US",
+     "country_name": "United States",
+     "address_purpose": "MAILING",
+     "address_type": "DOM",
+     "address_1": "PO BOX 1",
+     "address_2": "",
+     "city": "SPRINGFIELD",
+     "state": "IL",
+     "postal_code": "62701",
+     "telephone_number": "217-555-0199"
+    }
+   ],
+   "practiceLocations": [],
+   "basic": {
+    "organization_name": "SPRINGFIELD GENERAL HOSPITAL",
+    "organizational_subpart": "NO",
+    "enumeration_date": "2005-06-01",
+    "last_updated": "2007-07-08",
+    "status": "A",
+    "authorized_official_first_name": "JANE",
+    "authorized_official_last_name": "ADMIN",
+    "authorized_official_title_or_position": "CEO",
+    "authorized_official_telephone_number": "2175550111"
+   },
+   "taxonomies": [
+    {
+     "code": "282N00000X",
+     "taxonomy_group": "",
+     "desc": "General Acute Care Hospital",
+     "state": "IL",
+     "license": "0001",
+     "primary": true
+    }
+   ],
+   "identifiers": [],
+   "endpoints": [],
+   "other_names": [
+    {
+     "organization_name": "SGH",
+     "type": "Doing Business As"
+    }
+   ]
+  }
+ ]
+}

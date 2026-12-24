@@ -1,0 +1,49 @@
+name: CodeQL
+
+# GitHub's free semantic code scanning (public repositories). Results: the repository's Security tab.
+# "actions" also scans the workflow files themselves (injection, unsafe triggers, excessive permissions).
+
+on:
+  push:
+    paths:
+      - "python-gui/**"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "python-gui/**"
+      - ".github/workflows/**"
+  schedule:
+    - cron: "17 4 * * 1"          # weekly, picks up new CodeQL queries
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: analyze (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python, actions]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          queries: security-extended
+          config: |
+            paths-ignore:
+              - python-gui/webcheck_pro/viz/vendor
+              - python-gui/tests
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          category: /language:${{ matrix.language }}

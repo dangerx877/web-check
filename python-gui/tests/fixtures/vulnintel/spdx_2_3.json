@@ -1,0 +1,48 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "web-frontend",
+ "documentNamespace": "https://example.org/spdxdocs/web-frontend-1.0",
+ "creationInfo": {
+  "created": "2024-01-01T00:00:00Z",
+  "creators": [
+   "Tool: example"
+  ]
+ },
+ "packages": [
+  {
+   "name": "log4j-core",
+   "SPDXID": "SPDXRef-Package-log4j",
+   "versionInfo": "2.14.1",
+   "supplier": "Organization: Apache Software Foundation",
+   "downloadLocation": "NOASSERTION",
+   "licenseConcluded": "Apache-2.0",
+   "externalRefs": [
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+    }
+   ]
+  },
+  {
+   "name": "jquery",
+   "SPDXID": "SPDXRef-Package-jquery",
+   "versionInfo": "3.4.1",
+   "downloadLocation": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jquery:jquery:3.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:npm/jquery@3.4.1"
+    }
+   ]
+  }
+ ]
+}

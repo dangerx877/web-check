@@ -1,0 +1,19 @@
+{
+ "searchinfo": {
+  "search": "Tesco"
+ },
+ "search": [
+  {
+   "id": "Q487494",
+   "label": "Tesco",
+   "description": "British multinational groceries and general merchandise retailer",
+   "concepturi": "http://www.wikidata.org/entity/Q487494"
+  },
+  {
+   "id": "Q99999999",
+   "label": "Tesco (song)",
+   "description": "song"
+  }
+ ],
+ "success": 1
+}
