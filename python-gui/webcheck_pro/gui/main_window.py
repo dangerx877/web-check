@@ -7,11 +7,11 @@ import json
 from pathlib import Path
 from typing import Any
 
-from PySide6.QtCore import QElapsedTimer, QStringListModel, Qt, QTimer
+from PySide6.QtCore import QElapsedTimer, QEventLoop, QStringListModel, Qt, QTimer, Signal
 from PySide6.QtGui import QAction, QCloseEvent, QKeySequence
-from PySide6.QtWidgets import (QCheckBox, QComboBox, QCompleter, QDockWidget, QFileDialog, QHBoxLayout,
-                               QLineEdit, QMainWindow, QMessageBox, QProgressBar, QPushButton, QTabWidget,
-                               QToolBar, QVBoxLayout, QWidget)
+from PySide6.QtWidgets import (QApplication, QCheckBox, QComboBox, QCompleter, QDockWidget, QFileDialog,
+                               QHBoxLayout, QLineEdit, QMainWindow, QMessageBox, QProgressBar, QPushButton,
+                               QTabWidget, QToolBar, QVBoxLayout, QWidget)
 
 from .. import __version__
 from ..core.context import ScanConfig
@@ -30,18 +30,36 @@ from .widgets.module_tree import ModuleTree
 from .worker import ScanController
 
 PROFILES = [
-    ("Passive", "passive", "Normal page load, DNS and third-party data only."),
-    ("Standard", "standard", "Adds a handful of benign probes (GET/HEAD/OPTIONS)."),
-    ("Active", "active", "Port scans and heavier probing. Requires authorisation."),
+    ("Passive", "passive", "Passive: one normal page load, DNS, certificates and public data – "
+                           "nothing a regular visitor would not do."),
+    ("Standard", "standard", "Standard: passive checks plus a few benign requests (GET/HEAD/OPTIONS) to "
+                             "well-known paths."),
+    ("Active", "active", "Active: intrusive checks such as port scans – only with the owner's written "
+                         "permission."),
 ]
 AUTH_TEXT = "I own this target or have written permission to test it"
 EXPORT_FORMATS = {"json": ("JSON", "JSON files (*.json)"), "html": ("HTML", "HTML files (*.html)"),
                   "md": ("Markdown", "Markdown files (*.md)")}
 
 
+#: Keyboard shortcuts of the website scanner (shown in Help > Keyboard shortcuts).
+SHORTCUTS = [
+    ("F5", "Start scan"), ("Esc", "Stop the running scan"), ("Ctrl+L", "Focus the target field"),
+    ("Ctrl+F", "Search findings"), ("Ctrl+1 … Ctrl+4", "Dashboard / Findings / Results / Log tab"),
+    ("Enter (in Findings)", "Show the module result (raw evidence) of the selected finding"),
+    ("Ctrl+C (in tables)", "Copy the selected rows"), ("Ctrl+N", "New scan"), ("Ctrl+O", "Open a saved report"),
+    ("Ctrl+H", "Scan history"), ("Ctrl+T", "Toggle light / dark theme"),
+]
+
+
 class MainWindow(QMainWindow):
-    def __init__(self, settings: AppSettings | None = None, registry: dict | None = None):
+    #: Emitted with every status-bar message (the platform shell shows them in its own status bar).
+    status_message = Signal(str)
+
+    def __init__(self, settings: AppSettings | None = None, registry: dict | None = None, *,
+                 embedded: bool = False):
         super().__init__()
+        self.embedded = embedded
         self.settings = settings or AppSettings()
         self.registry = registry if registry is not None else load_all()
         self.controller = ScanController(self)
@@ -51,6 +69,8 @@ class MainWindow(QMainWindow):
         self.read_only = False
         self.last_history_path: Path | None = None
         self._scan_total = 0
+        self._running_modules: dict[str, str] = {}     # name -> label of modules currently executing
+        self._stopping = False
         self._elapsed = QElapsedTimer()
         self._timer = QTimer(self)
         self._timer.setInterval(500)
@@ -66,17 +86,28 @@ class MainWindow(QMainWindow):
         self._build_tabs()
         self._build_statusbar()
         self._build_menu()
+        self._build_shortcuts()
         self._connect_controller()
+        self.statusBar().messageChanged.connect(lambda m: m and self.status_message.emit(m))
+        theme.notifier().changed.connect(self._on_theme_changed)
 
         self.profile_combo.setCurrentIndex([p[1] for p in PROFILES].index(self.settings.last_profile()))
         self._on_profile_changed()
         self._on_target_changed(self.target_edit.text())
         self._set_running(False)
-        geom, state = self.settings.geometry()
-        if geom is not None:
-            self.restoreGeometry(geom)
-        if state is not None:
-            self.restoreState(state)
+        if embedded:
+            # Inside the platform shell: the shell owns window geometry and the status bar; only the dock
+            # layout is restored, under its own key (it must not overwrite the classic window's geometry).
+            self.statusBar().hide()
+            state = self.settings.embedded_state()
+            if state is not None:
+                self.restoreState(state)
+        else:
+            geom, state = self.settings.geometry()
+            if geom is not None:
+                self.restoreGeometry(geom)
+            if state is not None:
+                self.restoreState(state)
         self.log_view.append(f"WebCheck Pro {__version__} ready – {len(self.registry)} modules loaded.")
 
     # ================================================================= building ==
@@ -97,6 +128,7 @@ class MainWindow(QMainWindow):
         title = plain_label("WebCheck Pro", "AppTitle")
         row.addWidget(title)
         row.addSpacing(8)
+        title.setVisible(not self.embedded)      # the shell sidebar already shows the product name
         self.target_edit = QLineEdit()
         self.target_edit.setObjectName("TargetEdit")
         self.target_edit.setPlaceholderText("Enter a domain, URL or IP – e.g. example.com")
@@ -109,6 +141,9 @@ class MainWindow(QMainWindow):
         self.target_edit.setCompleter(completer)
         self.target_edit.returnPressed.connect(self.start_scan)
         self.target_edit.textChanged.connect(self._on_target_changed)
+        self.target_edit.setAccessibleName("Scan target")
+        self.target_edit.setAccessibleDescription("Domain, URL or IP address to scan. Press Enter or F5 to start.")
+        self.target_edit.setToolTip("Domain, URL or IP address to scan (Ctrl+L)")
         row.addWidget(self.target_edit, 1)
 
         self.profile_combo = QComboBox()
@@ -117,6 +152,8 @@ class MainWindow(QMainWindow):
             self.profile_combo.addItem(label, key)
             self.profile_combo.setItemData(i, tip, Qt.ToolTipRole)
         self.profile_combo.currentIndexChanged.connect(self._on_profile_changed)
+        self.profile_combo.setAccessibleName("Scan profile")
+        self.profile_combo.setAccessibleDescription(" ".join(p[2] for p in PROFILES))
         row.addWidget(self.profile_combo)
 
         self.scan_btn = QPushButton("Scan")
@@ -131,10 +168,24 @@ class MainWindow(QMainWindow):
         row.addWidget(self.stop_btn)
         lay.addLayout(row)
 
+        # inline feedback under the inputs: target validation (left) and what the profile does (right)
+        hints = QHBoxLayout()
+        hints.setSpacing(10)
+        self.target_status = plain_label("", "TargetStatus")
+        self.target_status.setAccessibleName("Target status")
+        hints.addWidget(self.target_status, 1)
+        self.profile_hint = plain_label("", "ProfileHint", wrap=True)
+        self.profile_hint.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
+        self.profile_hint.setAccessibleName("Profile description")
+        hints.addWidget(self.profile_hint, 2)
+        lay.addLayout(hints)
+
         row2 = QHBoxLayout()
         row2.setSpacing(10)
         self.auth_check = QCheckBox(AUTH_TEXT)
         self.auth_check.setObjectName("AuthCheck")
+        self.auth_check.setAccessibleDescription("Required for the Active profile. Active modules send intrusive "
+                                                 "requests such as port scans.")
         row2.addWidget(self.auth_check)
         self.phase_label = plain_label("Idle", "Muted")
         row2.addWidget(self.phase_label, 1)
@@ -144,12 +195,14 @@ class MainWindow(QMainWindow):
         self.progress.setValue(0)
         self.progress.setTextVisible(False)
         self.progress.valueChanged.connect(self._update_progress_label)
+        self.progress.setAccessibleName("Scan progress")
         row2.addWidget(self.progress)
         self.progress_label = plain_label("", "Muted")
         self.progress_label.setMinimumWidth(96)
         self.progress_label.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
         row2.addWidget(self.progress_label)
         self.elapsed_label = plain_label("00:00", "ElapsedLabel")
+        self.elapsed_label.setAccessibleName("Elapsed time")
         self.elapsed_label.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
         row2.addWidget(self.elapsed_label)
         lay.addLayout(row2)
@@ -184,6 +237,9 @@ class MainWindow(QMainWindow):
         self.findings_view.count_changed.connect(
             lambda n: self.tabs.setTabText(1, f"Findings ({n})" if n else "Findings"))
         self.dashboard.finding_activated.connect(self._show_finding)
+        self.findings_view.module_requested.connect(self.show_module_result)
+        if hasattr(self.dashboard, "module_activated"):
+            self.dashboard.module_activated.connect(self.show_module_result)
         wrap = QWidget()
         wl = QVBoxLayout(wrap)
         wl.setContentsMargins(8, 8, 8, 8)
@@ -195,8 +251,6 @@ class MainWindow(QMainWindow):
 
     def _build_statusbar(self) -> None:
         sb = self.statusBar()
-        self.target_status = plain_label("")
-        sb.addPermanentWidget(self.target_status)
         self.theme_status = plain_label("")
         sb.addPermanentWidget(self.theme_status)
         sb.showMessage("Ready")
@@ -229,6 +283,7 @@ class MainWindow(QMainWindow):
         self._action(m_set, "&Preferences…", self.show_settings, QKeySequence.Preferences)
 
         m_help = mb.addMenu("&Help")
+        self._action(m_help, "&Keyboard shortcuts", self.show_shortcuts)
         self._action(m_help, "&Responsible use", self.show_responsible_use)
         self._action(m_help, "&About WebCheck Pro", self.show_about)
 
@@ -239,6 +294,41 @@ class MainWindow(QMainWindow):
         act.triggered.connect(lambda *_: slot())
         menu.addAction(act)
         return act
+
+    def _build_shortcuts(self) -> None:
+        """Shortcuts that work anywhere inside this window (also when embedded in the shell: Qt only matches
+        shortcuts of visible widgets, so they are active only while the scan page is shown)."""
+        ctx = Qt.WindowShortcut
+
+        def add(seq: str, slot) -> None:
+            act = QAction(self)
+            act.setShortcut(QKeySequence(seq))
+            act.setShortcutContext(ctx)
+            act.triggered.connect(lambda *_: slot())
+            self.addAction(act)
+
+        add("Ctrl+L", self.focus_target)
+        add("Ctrl+F", self.focus_findings_search)
+        for i in range(4):
+            add(f"Ctrl+{i + 1}", lambda i=i: self.tabs.setCurrentIndex(i))
+
+    def focus_target(self) -> None:
+        if self.target_edit.isEnabled():
+            self.target_edit.setFocus(Qt.ShortcutFocusReason)
+            self.target_edit.selectAll()
+
+    def focus_findings_search(self) -> None:
+        self.tabs.setCurrentWidget(self.findings_view)
+        self.findings_view.search.setFocus(Qt.ShortcutFocusReason)
+        self.findings_view.search.selectAll()
+
+    def show_module_result(self, module: str) -> bool:
+        """Jump from a finding (or a dashboard row) to the module's full result data - the evidence."""
+        if not self.results_view.select_module(module):
+            return False
+        self.tabs.setCurrentWidget(self.results_view)
+        self.results_view.tree.setFocus(Qt.OtherFocusReason)
+        return True
 
     def _connect_controller(self) -> None:
         c = self.controller
@@ -284,6 +374,7 @@ class MainWindow(QMainWindow):
         prof = self.profile()
         self.module_tree.set_max_level(ScanConfig.PROFILES[prof])
         is_active = prof == "active"
+        self.profile_hint.setText(next(p[2] for p in PROFILES if p[1] == prof))
         self.auth_check.setVisible(is_active)
         if not is_active:
             self.auth_check.setChecked(False)
@@ -292,20 +383,24 @@ class MainWindow(QMainWindow):
     def _on_target_changed(self, text: str) -> None:
         text = text.strip()
         if not text:
-            self.target_status.setText("")
+            self._set_target_status("", "")
             return
         try:
             t = Target.parse(text)
-        except ValueError:
-            self.target_status.setText("Invalid target")
-            self.target_status.setStyleSheet(f"color: {theme.color('danger')};")
+        except ValueError as e:
+            self._set_target_status(f"Invalid target: {e}", "error")
             return
         if t.is_private:
-            self.target_status.setText(f"Lab target – private/loopback address: {t.host}")
-            self.target_status.setStyleSheet(f"color: {theme.color('warn_text')};")
+            self._set_target_status(f"Lab target – private/loopback address: {t.host}", "warn")
         else:
-            self.target_status.setText(f"Target: {t.host}")
-            self.target_status.setStyleSheet("")
+            self._set_target_status(f"Target: {t.host}", "")
+
+    def _set_target_status(self, text: str, state: str) -> None:
+        self.target_status.setText(text[:300])
+        self.target_status.setProperty("state", state)
+        st = self.target_status.style()
+        st.unpolish(self.target_status)
+        st.polish(self.target_status)
 
     def start_scan(self) -> bool:
         """Validate input and authorisation, then start the background scan. Returns True if started."""
@@ -343,6 +438,8 @@ class MainWindow(QMainWindow):
         self.live_report = ScanReport(target=target.url, host=target.host, profile=profile,
                                       started_at=dt.datetime.now().isoformat(timespec="seconds"))
         self._scan_total = len(modules)
+        self._running_modules.clear()
+        self._stopping = False
         self.progress.setRange(0, max(1, len(modules)))
         self.progress.setValue(0)
         self.dashboard.set_target(target.url, target.host, profile, len(modules), self.live_report.started_at)
@@ -363,11 +460,22 @@ class MainWindow(QMainWindow):
         return True
 
     def stop_scan(self) -> None:
-        if self.controller.running:
+        if self.controller.running and not self._stopping:
+            self._stopping = True
             self.controller.cancel()
             self.stop_btn.setEnabled(False)
-            self.phase_label.setText("Stopping… waiting for running modules")
-            self.log_view.append("Cancellation requested")
+            self._update_stopping_label()
+            self.log_view.append("Cancellation requested – queued modules are skipped, running modules are "
+                                 "asked to stop")
+
+    def _update_stopping_label(self) -> None:
+        names = list(self._running_modules.values())
+        if not names:
+            self.phase_label.setText("Stopping…")
+            return
+        more = f" +{len(names) - 3} more" if len(names) > 3 else ""
+        self.phase_label.setText(f"Stopping… waiting for {len(names)} running module(s): "
+                                 f"{', '.join(names[:3])}{more}")
 
     def _set_running(self, running: bool) -> None:
         self.scan_btn.setEnabled(not running)
@@ -392,9 +500,17 @@ class MainWindow(QMainWindow):
 
     def _on_module_started(self, name: str) -> None:
         cls = self.registry.get(name)
-        self.dashboard.module_started(name, cls.label if cls else name)
+        label = cls.label if cls else name
+        self._running_modules[name] = label
+        self.dashboard.module_started(name, label)
+        if not self._stopping:
+            self.phase_label.setText(f"Scanning {self.live_report.host if self.live_report else ''}… "
+                                     f"running: {', '.join(list(self._running_modules.values())[:3])}")
 
     def _on_module_result(self, r: ModuleResult) -> None:
+        self._running_modules.pop(r.module, None)
+        if self._stopping:
+            self._update_stopping_label()
         if self.live_report is None:
             return
         self.live_report.results.append(r)
@@ -427,6 +543,8 @@ class MainWindow(QMainWindow):
         self.notify("error", "Scan failed", message)
 
     def _on_stopped(self) -> None:
+        self._stopping = False
+        self._running_modules.clear()
         self._timer.stop()
         self._tick()
         self._set_running(False)
@@ -557,10 +675,12 @@ class MainWindow(QMainWindow):
 
     # ============================================================== settings ==
     def toggle_theme(self) -> None:
-        from PySide6.QtWidgets import QApplication
         new = "light" if theme.current_theme() == "dark" else "dark"
-        theme.apply_theme(QApplication.instance(), new)
+        theme.apply_theme(QApplication.instance(), new)     # -> notifier -> _on_theme_changed (here and shell)
         self.settings.set_theme(new)
+
+    def _on_theme_changed(self, _name: str = "") -> None:
+        """Refresh the parts that paint theme colours themselves (works for both theme toggles)."""
         self._on_target_changed(self.target_edit.text())
         self.dashboard.badge.update()
         cur = self.findings_view.table.currentIndex()
@@ -575,6 +695,10 @@ class MainWindow(QMainWindow):
             self.settings.set_scan(dlg.values())
             self.statusBar().showMessage("Settings saved", 4000)
 
+    def show_shortcuts(self) -> None:
+        from .widgets.dialogs import ShortcutsDialog
+        ShortcutsDialog(SHORTCUTS, self).exec()
+
     def show_about(self) -> None:
         QMessageBox.about(self, "About WebCheck Pro", ABOUT_HTML.format(version=__version__))
 
@@ -586,9 +710,37 @@ class MainWindow(QMainWindow):
         box.exec()
 
     # ================================================================= closing ==
+    def confirm_quit_during_scan(self) -> bool:
+        box = QMessageBox(self)
+        box.setIcon(QMessageBox.Question)
+        box.setWindowTitle("Scan in progress")
+        box.setTextFormat(Qt.PlainText)
+        box.setText("A scan is still running. Stop it and close?\n\nResults of the unfinished scan are not "
+                    "saved to the history.")
+        box.setStandardButtons(QMessageBox.Yes | QMessageBox.Cancel)
+        box.setDefaultButton(QMessageBox.Cancel)
+        box.button(QMessageBox.Yes).setText("Stop scan and close")
+        return box.exec() == QMessageBox.Yes
+
     def closeEvent(self, ev: QCloseEvent) -> None:
         if self.controller.running:
+            if not self.confirm_quit_during_scan():
+                ev.ignore()
+                return
             self.controller.cancel()
-            self.controller.wait(5000)
-        self.settings.save_geometry(self.saveGeometry(), self.saveState())
+            # Give cooperative modules a moment to stop while keeping the UI responsive; a module that ignores
+            # cancellation is abandoned (daemon thread) instead of freezing the UI or crashing on exit.
+            loop = QEventLoop(self)
+            self.controller.stopped.connect(loop.quit)
+            QTimer.singleShot(1500, loop.quit)
+            if self.controller.running:
+                loop.exec()
+            if self.controller.running:
+                self.controller.abandon()
+                self._on_stopped()
+        self._timer.stop()
+        if self.embedded:
+            self.settings.save_embedded_state(self.saveState())
+        else:
+            self.settings.save_geometry(self.saveGeometry(), self.saveState())
         super().closeEvent(ev)

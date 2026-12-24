@@ -11,7 +11,7 @@ from PySide6.QtGui import QAction, QCloseEvent, QKeySequence
 from PySide6.QtWidgets import (QApplication, QHBoxLayout, QLabel, QListWidget, QListWidgetItem, QMainWindow,
                                QPushButton, QStackedWidget, QStyle, QVBoxLayout, QWidget)
 
-from . import theme
+from . import a11y, theme
 from .context import AppContext, ServiceUnavailable
 from .pages.base import UnavailablePage, plain
 
@@ -26,7 +26,7 @@ NAV = [
     ("research", "Research", QStyle.SP_FileDialogContentsView, "research:read"),
     ("analysis", "Search & Analysis", QStyle.SP_FileDialogDetailedView, "data:read"),
     ("ai", "AI Assistant", QStyle.SP_MessageBoxQuestion, "ai:use"),
-    ("jobs", "Jobs", QStyle.SP_BrowserStop, None),
+    ("jobs", "Jobs", QStyle.SP_FileDialogListView, None),
     ("settings", "Settings", QStyle.SP_FileDialogInfoView, None),
     ("admin", "Admin", QStyle.SP_VistaShield if hasattr(QStyle, "SP_VistaShield") else QStyle.SP_ComputerIcon,
      "users:manage"),
@@ -57,6 +57,9 @@ class PlatformWindow(QMainWindow):
         self.setWindowTitle(f"WebCheck Pro – {self.ctx.username}")
         self.resize(1440, 900)
         self.setMinimumSize(1080, 680)
+        geom = self.settings.shell_geometry()
+        if geom is not None:
+            self.restoreGeometry(geom)
 
         central = QWidget()
         h = QHBoxLayout(central)
@@ -96,7 +99,12 @@ class PlatformWindow(QMainWindow):
         self.job_timer.start()
         self._update_job_count()
         self.load_workspaces()
-        self.show_page("home")
+        theme.notifier().changed.connect(self._on_theme_changed)
+        start = self.settings.shell_page()
+        perm = next((n[3] for n in NAV if n[0] == start), "missing")
+        if perm == "missing" or (perm and not self.ctx.can(perm)):
+            start = "home"
+        self.show_page(start)
 
     # ---------------------------------------------------------------- sidebar --
     def _build_sidebar(self) -> QWidget:
@@ -112,6 +120,8 @@ class PlatformWindow(QMainWindow):
         self.nav = QListWidget()
         self.nav.setObjectName("NavList")
         self.nav.setFocusPolicy(Qt.StrongFocus)
+        self.nav.setAccessibleName("Navigation")
+        self.nav.setAccessibleDescription("Workspace pages. Alt+1 to Alt+9 and Alt+0 jump directly.")
         style = self.style()
         for i, (key, label, icon, perm) in enumerate(NAV):
             ic = style.standardIcon(icon)
@@ -122,8 +132,8 @@ class PlatformWindow(QMainWindow):
             if perm and not self.ctx.can(perm):
                 it.setFlags(it.flags() & ~Qt.ItemIsEnabled)
                 it.setToolTip(f"Requires the '{perm}' permission")
-            elif i < 9:
-                it.setToolTip(f"{label} (Alt+{i + 1})")
+            elif i < 10:
+                it.setToolTip(f"{label} (Alt+{(i + 1) % 10})")
             self.nav.addItem(it)
         self.nav.setVerticalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
         self.nav.setFixedHeight(max(self.nav.sizeHintForRow(0), 34) * len(NAV) + 4 * len(NAV) + 8)
@@ -132,27 +142,44 @@ class PlatformWindow(QMainWindow):
         v.addWidget(plain("INVESTIGATION WORKSPACES", "SidebarSection"))
         self.ws_list = QListWidget()
         self.ws_list.setObjectName("WorkspaceList")
+        self.ws_list.setAccessibleName("Investigation workspaces")
         self.ws_list.itemActivated.connect(self._open_workspace)
         self.ws_list.itemClicked.connect(self._open_workspace)
         v.addWidget(self.ws_list, 1)
         row = QHBoxLayout()
         self.theme_btn = QPushButton("Light theme" if self.ctx.theme == "dark" else "Dark theme")
         self.theme_btn.setToolTip("Toggle dark / light theme (Ctrl+Shift+L)")
+        self.theme_btn.setAccessibleDescription("Switch between the dark and the light colour theme")
         self.theme_btn.clicked.connect(self.toggle_theme)
         row.addWidget(self.theme_btn)
         v.addLayout(row)
         return side
 
     def _build_shortcuts(self) -> None:
-        for i, (key, *_rest) in enumerate(NAV[:9]):
+        for i, (key, *_rest) in enumerate(NAV[:10]):
             act = QAction(self)
-            act.setShortcut(QKeySequence(f"Alt+{i + 1}"))
+            act.setShortcut(QKeySequence(f"Alt+{(i + 1) % 10}"))
             act.triggered.connect(lambda _=False, k=key: self.show_page(k))
             self.addAction(act)
-        act = QAction(self)
-        act.setShortcut(QKeySequence("Ctrl+Shift+L"))
-        act.triggered.connect(self.toggle_theme)
-        self.addAction(act)
+        for seq, slot in (("Ctrl+Shift+L", self.toggle_theme), ("F1", self.show_shortcuts),
+                          ("Ctrl+Shift+N", lambda: self.nav.setFocus(Qt.ShortcutFocusReason))):
+            act = QAction(self)
+            act.setShortcut(QKeySequence(seq))
+            act.triggered.connect(lambda *_, f=slot: f())
+            self.addAction(act)
+
+    def shortcuts(self) -> list[tuple[str, str]]:
+        rows = [(f"Alt+{(i + 1) % 10}", f"Open {label}") for i, (_k, label, *_r) in enumerate(NAV[:10])]
+        rows += [("Ctrl+Shift+N", "Move keyboard focus to the navigation list"),
+                 ("Ctrl+Shift+L", "Toggle light / dark theme"), ("F1", "This list"),
+                 ("Ctrl+F (in a table)", "Filter the table"), ("Ctrl+C (in a table)", "Copy the selected rows")]
+        from .main_window import SHORTCUTS
+        rows += [(k, f"Website Scan: {a}") for k, a in SHORTCUTS if k not in ("Ctrl+T",)]
+        return rows
+
+    def show_shortcuts(self) -> None:
+        from .widgets.dialogs import ShortcutsDialog
+        ShortcutsDialog(self.shortcuts(), self).exec()
 
     def load_workspaces(self) -> None:
         if not self.ctx.can("research:read"):
@@ -187,8 +214,10 @@ class PlatformWindow(QMainWindow):
     def _create(self, key: str) -> QWidget:
         if key == "scan":
             from .main_window import MainWindow
-            w = MainWindow(self.settings, self.registry)
+            w = MainWindow(self.settings, self.registry, embedded=True)
             w.setWindowFlags(Qt.Widget)
+            w.status_message.connect(self._status)
+            a11y.ensure_names(w)
             return w
         factories: dict[str, Callable[[], QWidget]] = {}
         from .pages import admin, ai, analysis, crawler, home, jobs, research, settings_page, vulns
@@ -197,7 +226,9 @@ class PlatformWindow(QMainWindow):
                      "jobs": jobs.JobsPage, "settings": settings_page.SettingsPage, "admin": admin.AdminPage}
         label = next(n[1] for n in NAV if n[0] == key)
         try:
-            return factories[key](self.ctx)
+            page = factories[key](self.ctx)
+            a11y.ensure_names(page)
+            return page
         except ServiceUnavailable as e:
             self.page_errors[key] = str(e)
             return UnavailablePage(self.ctx, key, label, e)
@@ -261,18 +292,34 @@ class PlatformWindow(QMainWindow):
     def toggle_theme(self) -> None:
         app = QApplication.instance()
         new = "light" if self.ctx.theme == "dark" else "dark"
-        self.ctx.theme = theme.apply_theme(app, new)
+        theme.apply_theme(app, new)           # -> notifier -> _on_theme_changed
         self.settings.set_theme(new)
-        self.theme_btn.setText("Light theme" if new == "dark" else "Dark theme")
+
+    def _on_theme_changed(self, name: str) -> None:
+        """Keep the shell in sync whichever control changed the theme (sidebar button, Ctrl+Shift+L or the
+        scan page's View menu) and re-render the visible page's theme-coloured HTML / charts."""
+        if name == self.ctx.theme:
+            return
+        self.ctx.theme = name
+        self.theme_btn.setText("Light theme" if name == "dark" else "Dark theme")
         cur = self.stack.currentWidget()
         if hasattr(cur, "refresh") and hasattr(cur, "ctx"):
             cur.refresh()
 
+    def current_page_key(self) -> str:
+        cur = self.stack.currentWidget()
+        return next((k for k, w in self.pages.items() if w is cur), "home")
+
     def closeEvent(self, ev: QCloseEvent) -> None:  # noqa: N802
-        self.job_timer.stop()
         scan = self.pages.get("scan")
-        if scan is not None:
-            scan.close()
+        if scan is not None and not scan.close():      # running scan and the user chose to keep it
+            ev.ignore()
+            return
+        self.job_timer.stop()
+        try:
+            self.settings.save_shell(self.saveGeometry(), self.current_page_key())
+        except Exception:  # noqa: BLE001 - never block closing on preferences
+            log.warning("could not save window state", exc_info=True)
         if self._background:
             try:
                 self.platform.stop_background()

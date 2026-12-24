@@ -19,6 +19,7 @@ class LogView(QWidget):
         self.console.setReadOnly(True)
         self.console.setMaximumBlockCount(self.MAX_BLOCKS)
         self.console.setLineWrapMode(QPlainTextEdit.WidgetWidth)
+        self.console.setAccessibleName("Scan log")
         lay.addWidget(self.console, 1)
         bar = QHBoxLayout()
         bar.addStretch(1)

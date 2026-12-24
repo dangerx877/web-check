@@ -85,6 +85,12 @@ class CrawlerPage(Page):
         self.owner.setObjectName("AuthCheck")
         self.authorised = QCheckBox("I am authorised to crawl this site")
         self.authorised.setObjectName("AuthCheck")
+        self.private = QCheckBox("Allow private/internal addresses (I own or am authorised to test this network)")
+        self.private.setObjectName("AuthCheck")
+        self.private.setToolTip("Needed to crawl localhost / intranet sites. Only available after confirming that "
+                                "you own the site.")
+        self.private.setEnabled(False)
+        self.owner.toggled.connect(self._owner_toggled)
         form.addRow("Seed URL", self.seed)
         form.addRow("Max depth", self.depth)
         form.addRow("Max pages", self.max_pages)
@@ -97,6 +103,7 @@ class CrawlerPage(Page):
         form.addRow(self.robots)
         form.addRow(self.owner)
         form.addRow(self.authorised)
+        form.addRow(self.private)
         self.start_btn = QPushButton("Start crawl")
         self.start_btn.setObjectName("PrimaryButton")
         self.start_btn.clicked.connect(self.start_crawl)
@@ -139,13 +146,30 @@ class CrawlerPage(Page):
         lay.addWidget(right, 1)
         return w
 
+    def _owner_toggled(self, on: bool) -> None:
+        self.private.setEnabled(on)
+        if not on:
+            self.private.setChecked(False)
+
+    @staticmethod
+    def _supports_private_seeds() -> bool:
+        try:
+            import dataclasses
+
+            from webcheck_pro.crawler.config import CrawlConfig
+            return any(f.name == "allow_private_seeds" for f in dataclasses.fields(CrawlConfig))
+        except Exception:  # noqa: BLE001 - older crawler without the option
+            return False
+
     def build_config(self) -> dict[str, Any]:
         split = lambda s: [x.strip() for x in s.split(",") if x.strip()]  # noqa: E731
         return {"max_depth": self.depth.value(), "max_pages": self.max_pages.value(), "rate": self.rate.value(),
                 "concurrency": self.conc.value(), "allowed_domains": split(self.allowed.text()),
                 "exclude_patterns": split(self.exclude.text()), "include_subdomains": self.subdomains.isChecked(),
                 "check_external": self.external.isChecked(), "respect_robots": self.robots.isChecked(),
-                "authorized_owner": self.owner.isChecked()}
+                "authorized_owner": self.owner.isChecked(),
+                **({"allow_private_seeds": self.private.isChecked() and self.owner.isChecked()}
+                   if self._supports_private_seeds() else {})}
 
     def start_crawl(self) -> None:
         seed = self.seed.text().strip()

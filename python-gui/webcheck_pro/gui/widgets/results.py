@@ -6,7 +6,7 @@ import json
 from typing import Any
 
 from PySide6.QtCore import Qt
-from PySide6.QtGui import QAction, QGuiApplication
+from PySide6.QtGui import QAction, QGuiApplication, QKeySequence
 from PySide6.QtWidgets import (QCheckBox, QHBoxLayout, QHeaderView, QListWidget, QListWidgetItem, QMenu,
                                QPlainTextEdit, QSplitter, QStackedWidget, QTreeWidget, QTreeWidgetItem,
                                QVBoxLayout, QWidget)
@@ -90,6 +90,7 @@ class ResultsView(QWidget):
         self.list = QListWidget()
         self.list.setMinimumWidth(200)
         self.list.currentItemChanged.connect(self._on_select)
+        self.list.setAccessibleName("Modules with results")
         split.addWidget(self.list)
 
         right = QWidget()
@@ -101,6 +102,7 @@ class ResultsView(QWidget):
         head.addWidget(self.title, 1)
         self.raw_toggle = QCheckBox("Raw JSON")
         self.raw_toggle.toggled.connect(self._toggle_raw)
+        self.raw_toggle.setAccessibleName("Show raw JSON")
         head.addWidget(self.raw_toggle)
         rl.addLayout(head)
         self.status = plain_label("", "Muted", wrap=True)
@@ -116,10 +118,17 @@ class ResultsView(QWidget):
         self.tree.header().setStretchLastSection(True)
         self.tree.setContextMenuPolicy(Qt.CustomContextMenu)
         self.tree.customContextMenuRequested.connect(self._context_menu)
+        self.tree.setAccessibleName("Module result data")
+        copy = QAction("Copy value", self.tree)
+        copy.setShortcut(QKeySequence.Copy)
+        copy.setShortcutContext(Qt.WidgetShortcut)
+        copy.triggered.connect(self._copy_current)
+        self.tree.addAction(copy)
         self.raw = QPlainTextEdit()
         self.raw.setObjectName("RawJson")
         self.raw.setReadOnly(True)
         self.raw.setLineWrapMode(QPlainTextEdit.NoWrap)
+        self.raw.setAccessibleName("Module result as JSON")
         self.stack.addWidget(self.tree)
         self.stack.addWidget(self.raw)
         rl.addWidget(self.stack, 1)
@@ -205,6 +214,11 @@ class ResultsView(QWidget):
             except (TypeError, ValueError, RecursionError):
                 return item.text(1)
         return str(v) if v is not None else item.text(1)
+
+    def _copy_current(self) -> None:
+        item = self.tree.currentItem()
+        if item is not None:
+            QGuiApplication.clipboard().setText(self.value_text(item))
 
     def _context_menu(self, pos) -> None:
         item = self.tree.itemAt(pos)

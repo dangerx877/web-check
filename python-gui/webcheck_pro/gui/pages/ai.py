@@ -14,7 +14,12 @@ from PySide6.QtWidgets import (QComboBox, QFileDialog, QHBoxLayout, QLineEdit, Q
                                QPlainTextEdit, QPushButton, QSplitter, QTabWidget, QTextBrowser, QVBoxLayout, QWidget)
 
 from ..tables import Column, DataTable, fmt_value
+from ..theme import color as _theme_color
 from .base import Page, esc, gate, kv_html, plain
+
+
+def _muted() -> str:
+    return _theme_color("muted")
 
 
 def _html(text: str) -> str:
@@ -136,7 +141,7 @@ class AIPage(Page):
     def _render_transcript(self, streaming: str = "") -> None:
         parts = list(self._history_html)
         if streaming:
-            parts.append(f"<p style='color:#8b949e'>{_html(streaming)}</p>")
+            parts.append(f"<p style='color:{_muted()}'>{_html(streaming)}</p>")
         self.transcript.setHtml("".join(parts))
         sb = self.transcript.verticalScrollBar()
         sb.setValue(sb.maximum())
@@ -195,7 +200,7 @@ class AIPage(Page):
         note = ""
         if res.get("unsupported_sentences"):
             note = f"<p style='color:#d29922'>{len(res['unsupported_sentences'])} unsupported sentence(s) removed.</p>"
-        self._history_html.append(f"<p><b>Assistant</b> <span style='color:#8b949e'>(confidence "
+        self._history_html.append(f"<p><b>Assistant</b> <span style='color:{_muted()}'>(confidence "
                                   f"{esc(fmt_value(conf.get('score')))} {esc(str(conf.get('level', '')))}, "
                                   f"{esc(str(res.get('provider', '')))}:{esc(str(res.get('model', '')))})</span><br>"
                                   f"{ans}</p>{note}")
@@ -261,7 +266,7 @@ class AIPage(Page):
         fn = (lambda: svc.summarize(doc_ids=lines, actor=user)) if is_ids else (lambda: svc.summarize(text=text,
                                                                                                       actor=user))
         self.ctx.run(self, fn, lambda r: self.sum_out.setHtml(
-            f"<p>{_html(r.get('summary') or '')}</p><p style='color:#8b949e'>method: {esc(str(r.get('method')))}"
+            f"<p>{_html(r.get('summary') or '')}</p><p style='color:{_muted()}'>method: {esc(str(r.get('method')))}"
             f", confidence {esc(fmt_value((r.get('confidence') or {}).get('score')))}</p>"),
             title="Summarisation failed", busy="Summarising")
 

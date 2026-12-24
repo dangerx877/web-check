@@ -14,7 +14,12 @@ from PySide6.QtWidgets import (QCheckBox, QComboBox, QDialog, QDialogButtonBox, 
                                QSplitter, QTabWidget, QTextBrowser, QVBoxLayout, QWidget)
 
 from ..tables import Column, DataTable, fmt_value
+from ..theme import color as _theme_color
 from .base import Page, card, esc, gate, kv_html, make_viz, plain, viz_theme
+
+
+def _muted() -> str:
+    return _theme_color("muted")
 
 SEVERITIES = ["any", "critical", "high", "medium", "low"]
 MATCH_STATUSES = ["open", "accepted_risk", "false_positive", "remediated"]
@@ -147,7 +152,7 @@ def explain_items(items: Any) -> str:
     for x in items or []:
         if isinstance(x, dict):
             out.append(f"<li>{esc(str(x.get('detail') or fmt_value(x)))}"
-                       + (f" <span style='color:#8b949e'>(+{esc(fmt_value(x['points']))})</span>"
+                       + (f" <span style='color:{_muted()}'>(+{esc(fmt_value(x['points']))})</span>"
                           if x.get("points") not in (None, 0) else "") + "</li>")
         else:
             out.append(f"<li>{esc(fmt_value(x))}</li>")

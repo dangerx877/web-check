@@ -159,6 +159,27 @@ class AppSettings:
     def geometry(self):
         return self.qs.value("ui/geometry"), self.qs.value("ui/state")
 
+    # dock layout of the scan page inside the platform shell (separate from the classic window's state)
+    def save_embedded_state(self, state: bytes) -> None:
+        self.qs.setValue("shell/scan_state", state)
+        self.qs.sync()
+
+    def embedded_state(self):
+        return self.qs.value("shell/scan_state")
+
+    # platform shell window
+    def save_shell(self, geometry: bytes, page: str) -> None:
+        self.qs.setValue("shell/geometry", geometry)
+        self.qs.setValue("shell/page", page)
+        self.qs.sync()
+
+    def shell_geometry(self):
+        return self.qs.value("shell/geometry")
+
+    def shell_page(self) -> str:
+        v = self.qs.value("shell/page", "home")
+        return v if isinstance(v, str) and v.isidentifier() else "home"
+
 
 # ------------------------------------------------------------------------------ history --
 @dataclass

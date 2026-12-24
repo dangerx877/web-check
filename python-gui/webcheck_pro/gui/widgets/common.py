@@ -8,7 +8,7 @@ from PySide6.QtCore import QRect, QRectF, Qt
 from PySide6.QtGui import QColor, QFont, QIcon, QPainter, QPixmap
 from PySide6.QtWidgets import QLabel, QStyle, QStyledItemDelegate, QStyleOptionViewItem
 
-from ..theme import STATUS_COLORS
+from ..theme import STATUS_COLORS, pill_background
 
 
 def plain_label(text: str = "", obj_name: str | None = None, wrap: bool = False) -> QLabel:
@@ -62,7 +62,7 @@ def paint_pill(painter: QPainter, rect: QRect, text: str, bg: str, fg: str = "#f
     x = rect.x() + 6 if align_left else rect.x() + (rect.width() - w) // 2
     y = rect.y() + (rect.height() - h) // 2
     r = QRectF(x, y, w, h)
-    col = QColor(bg)
+    col = QColor(pill_background(bg, fg))   # WCAG AA: white label text needs >= 4.5:1
     painter.setPen(Qt.NoPen)
     painter.setBrush(col)
     painter.drawRoundedRect(r, h / 2, h / 2)
