@@ -1,0 +1,48 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. ",
+ "source": "https://massive.com/docs/rest/stocks/tickers/all-tickers",
+ "checked": "2026-12-28",
+ "response": {
+  "results": [
+   {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000320193",
+    "composite_figi": "BBG000B9XRY4",
+    "share_class_figi": "BBG001S5N8V8",
+    "last_updated_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "ticker": "AAPU",
+    "name": "Direxion Daily AAPL Bull 2X Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "ETF",
+    "active": true,
+    "currency_name": "usd",
+    "composite_figi": "BBG000000001",
+    "last_updated_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "ticker": "AAPL.WS",
+    "name": "Hypothetical warrant",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "WARRANT",
+    "active": true,
+    "currency_name": "usd"
+   }
+  ],
+  "status": "OK",
+  "request_id": "e70a9c5a2d1a4b7b",
+  "count": 3
+ }
+}

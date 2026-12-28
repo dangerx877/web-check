@@ -1,0 +1,37 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Monday after fall-back DST change: regular open is 14:30Z.",
+ "source": "https://massive.com/docs/rest/stocks/aggregates/custom-bars",
+ "checked": "2026-12-28",
+ "response": {
+  "ticker": "AAPL",
+  "queryCount": 2,
+  "resultsCount": 2,
+  "adjusted": false,
+  "results": [
+   {
+    "v": 1500,
+    "vw": 201.01,
+    "o": 201.0,
+    "c": 201.05,
+    "h": 201.1,
+    "l": 200.95,
+    "t": 1793629680000,
+    "n": 20
+   },
+   {
+    "v": 2500,
+    "vw": 201.06,
+    "o": 201.05,
+    "c": 201.1,
+    "h": 201.15,
+    "l": 201.0,
+    "t": 1793629740000,
+    "n": 31
+   }
+  ],
+  "status": "OK",
+  "request_id": "6a7e466379af0a71039d60cc78e72282",
+  "count": 2,
+  "next_url": "https://api.massive.com/v2/aggs/ticker/AAPL/range/1/minute/1793629740000/1793630159999?cursor=bGltaXQ9MiZzb3J0PWFzYw"
+ }
+}

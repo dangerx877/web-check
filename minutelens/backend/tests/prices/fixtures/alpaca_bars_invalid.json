@@ -1,0 +1,82 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Six invalid records (high<low, negative price, string price, bad time, negative volume, off-minute start) and one valid.",
+ "source": "https://docs.alpaca.markets/reference/stockbars",
+ "checked": "2026-12-28",
+ "response": {
+  "bars": {
+   "AAPL": [
+    {
+     "t": "2026-03-09T14:00:00Z",
+     "o": 190.0,
+     "h": 189.0,
+     "l": 189.5,
+     "c": 189.8,
+     "v": 100,
+     "n": 2,
+     "vw": 189.7
+    },
+    {
+     "t": "2026-03-09T14:01:00Z",
+     "o": -1,
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.5,
+     "v": 100,
+     "n": 2,
+     "vw": 189.4
+    },
+    {
+     "t": "2026-03-09T14:02:00Z",
+     "o": "189.5",
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.5,
+     "v": 100,
+     "n": 2,
+     "vw": 189.4
+    },
+    {
+     "t": "not-a-time",
+     "o": 189.5,
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.5,
+     "v": 100,
+     "n": 2,
+     "vw": 189.4
+    },
+    {
+     "t": "2026-03-09T14:04:00Z",
+     "o": 189.5,
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.5,
+     "v": -5,
+     "n": 2,
+     "vw": 189.4
+    },
+    {
+     "t": "2026-03-09T14:05:30Z",
+     "o": 189.5,
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.5,
+     "v": 10,
+     "n": 2,
+     "vw": 189.4
+    },
+    {
+     "t": "2026-03-09T14:06:00Z",
+     "o": 189.5,
+     "h": 190.0,
+     "l": 189.0,
+     "c": 189.6,
+     "v": 300,
+     "n": 3,
+     "vw": 189.55
+    }
+   ]
+  },
+  "next_page_token": null
+ }
+}

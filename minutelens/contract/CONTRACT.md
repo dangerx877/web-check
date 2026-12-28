@@ -105,6 +105,13 @@ Access tokens live 15 min, refresh tokens 30 days (sliding), and both can be rev
 Inputs: final bars of one instrument, event time `t` (publication or first receipt; the user picks), and optionally the
 benchmark bars (`ARCX:SPY`).
 - `floor(t)`/`ceil(t)` are minute boundaries. If `t` is exactly on a boundary, there is **no mixed candle** and `B = t`.
+- A minute-precision time T means "somewhere in [T, T+1m)". That minute is the mixed candle and B = T+1m, flagged
+  imprecise_within_minute.
+- A date-only `published_at` suppresses only the publication view. The receipt view still works, because
+  first_received_at is our own millisecond timestamp.
+- A window's session is the session of its baseline bar. A story at exactly 09:30:00 or 16:00:00 gives crosses_session
+  windows, whose return is shown separately.
+- Missing bars inside a window do not change the status. They are counted as `gap_inside` and shown.
 - Mixed candle = bar [floor(t), ceil(t)). Its return = `100 × (close_at(ceil t) / close_at(floor t) − 1)` and it is
   labelled `mixed`. It is never part of the full windows.
 - Baseline `B = ceil(t)`, and `base = close_at(B)`.

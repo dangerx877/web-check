@@ -1,0 +1,114 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Last bar has high<low and must be dropped.",
+ "source": "https://docs.alpaca.markets/docs/real-time-stock-pricing-data",
+ "checked": "2026-12-28",
+ "response": [
+  [
+   {
+    "T": "success",
+    "msg": "connected"
+   }
+  ],
+  [
+   {
+    "T": "success",
+    "msg": "authenticated"
+   }
+  ],
+  [
+   {
+    "T": "subscription",
+    "trades": [
+     "AAPL"
+    ],
+    "quotes": [],
+    "bars": [
+     "AAPL"
+    ],
+    "updatedBars": [
+     "AAPL"
+    ],
+    "dailyBars": [],
+    "statuses": [],
+    "lulds": [],
+    "corrections": [
+     "AAPL"
+    ],
+    "cancelErrors": [
+     "AAPL"
+    ]
+   }
+  ],
+  [
+   {
+    "T": "t",
+    "S": "AAPL",
+    "i": 96921,
+    "x": "V",
+    "p": 188.0,
+    "s": 100,
+    "t": "2026-03-09T14:05:10.123456789Z",
+    "c": [
+     "@"
+    ],
+    "z": "C"
+   }
+  ],
+  [
+   {
+    "T": "b",
+    "S": "AAPL",
+    "o": 187.9,
+    "h": 188.1,
+    "l": 187.8,
+    "c": 188.0,
+    "v": 5000,
+    "t": "2026-03-09T14:04:00Z",
+    "n": 60,
+    "vw": 187.97
+   }
+  ],
+  [
+   {
+    "T": "u",
+    "S": "AAPL",
+    "o": 187.9,
+    "h": 188.2,
+    "l": 187.8,
+    "c": 188.0,
+    "v": 5200,
+    "t": "2026-03-09T14:04:00Z",
+    "n": 63,
+    "vw": 187.98
+   }
+  ],
+  [
+   {
+    "T": "u",
+    "S": "AAPL",
+    "o": 187.9,
+    "h": 188.2,
+    "l": 187.7,
+    "c": 188.0,
+    "v": 5300,
+    "t": "2026-03-09T14:04:00Z",
+    "n": 64,
+    "vw": 187.97
+   }
+  ],
+  [
+   {
+    "T": "b",
+    "S": "AAPL",
+    "o": 188.0,
+    "h": 187.0,
+    "l": 188.5,
+    "c": 188.1,
+    "v": 10,
+    "t": "2026-03-09T14:05:00Z",
+    "n": 1,
+    "vw": 188.0
+   }
+  ]
+ ]
+}

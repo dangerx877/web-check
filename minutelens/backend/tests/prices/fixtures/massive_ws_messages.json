@@ -1,0 +1,94 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Second AM for 14:40 is treated as a correction; last AM has a 2-minute span and must be dropped.",
+ "source": "https://massive.com/docs/websocket/stocks/aggregates-per-minute",
+ "checked": "2026-12-28",
+ "response": [
+  [
+   {
+    "ev": "status",
+    "status": "connected",
+    "message": "Connected Successfully"
+   }
+  ],
+  [
+   {
+    "ev": "status",
+    "status": "auth_success",
+    "message": "authenticated"
+   }
+  ],
+  [
+   {
+    "ev": "status",
+    "status": "success",
+    "message": "subscribed to: AM.AAPL"
+   }
+  ],
+  [
+   {
+    "ev": "AM",
+    "sym": "AAPL",
+    "v": 4110,
+    "av": 9470157,
+    "op": 201.0,
+    "vw": 201.4,
+    "o": 201.3,
+    "c": 201.5,
+    "h": 201.6,
+    "l": 201.2,
+    "a": 201.1,
+    "z": 685,
+    "s": 1793630400000,
+    "e": 1793630460000
+   }
+  ],
+  [
+   {
+    "ev": "T",
+    "sym": "AAPL",
+    "x": 4,
+    "i": "52983525029461",
+    "z": 3,
+    "p": 201.55,
+    "s": 100,
+    "c": [
+     0,
+     12
+    ],
+    "t": 1793630465000,
+    "q": 1063
+   }
+  ],
+  [
+   {
+    "ev": "AM",
+    "sym": "AAPL",
+    "v": 4200,
+    "av": 9470257,
+    "op": 201.0,
+    "vw": 201.4,
+    "o": 201.3,
+    "c": 201.5,
+    "h": 201.7,
+    "l": 201.2,
+    "a": 201.1,
+    "z": 690,
+    "s": 1793630400000,
+    "e": 1793630460000
+   }
+  ],
+  [
+   {
+    "ev": "AM",
+    "sym": "AAPL",
+    "v": 10,
+    "o": 201.3,
+    "c": 201.5,
+    "h": 201.7,
+    "l": 201.2,
+    "s": 1793630460000,
+    "e": 1793630580000
+   }
+  ]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. ",
+ "source": "https://docs.alpaca.markets/reference/stockbars",
+ "checked": "2026-12-28",
+ "response": {
+  "bars": {
+   "AAPL": [
+    {
+     "t": "2026-03-09T13:31:00Z",
+     "o": 187.9,
+     "h": 188.1,
+     "l": 187.7,
+     "c": 188.05,
+     "v": 30100,
+     "n": 350,
+     "vw": 187.93
+    },
+    {
+     "t": "2026-03-09T13:33:00Z",
+     "o": 188.0,
+     "h": 188.4,
+     "l": 187.95,
+     "c": 188.3,
+     "v": 22000,
+     "n": 260,
+     "vw": 188.21
+    }
+   ]
+  },
+  "next_page_token": null,
+  "currency": "USD"
+ }
+}

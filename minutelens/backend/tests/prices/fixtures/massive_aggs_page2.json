@@ -1,0 +1,36 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. 14:31 minute intentionally absent.",
+ "source": "https://massive.com/docs/rest/stocks/aggregates/custom-bars",
+ "checked": "2026-12-28",
+ "response": {
+  "ticker": "AAPL",
+  "queryCount": 2,
+  "resultsCount": 2,
+  "adjusted": false,
+  "results": [
+   {
+    "v": 90000,
+    "vw": 201.4,
+    "o": 201.1,
+    "c": 201.6,
+    "h": 201.8,
+    "l": 201.0,
+    "t": 1793629800000,
+    "n": 900
+   },
+   {
+    "v": 40000,
+    "vw": 201.7,
+    "o": 201.6,
+    "c": 201.9,
+    "h": 202.0,
+    "l": 201.5,
+    "t": 1793629920000,
+    "n": 400
+   }
+  ],
+  "status": "OK",
+  "request_id": "7b",
+  "count": 2
+ }
+}
