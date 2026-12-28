@@ -95,6 +95,9 @@ class Registry:
         if price_order:
             by = {p.name: p for p in prices}
             prices = [by[n] for n in price_order if n in by]
+        else:
+            # Contract §14 / user decision: Finnhub is the primary price source; others follow in factory order.
+            prices = sorted(prices, key=lambda p: 0 if str(p.name).lower().startswith("finnhub") else 1)
         if news_enabled:
             news = [p for p in news if p.name in news_enabled]
         return cls(prices=prices, news=news)

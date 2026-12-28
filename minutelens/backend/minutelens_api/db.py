@@ -106,9 +106,17 @@ CREATE TABLE IF NOT EXISTS coverage (
     start_ms  INTEGER NOT NULL,
     end_ms    INTEGER NOT NULL,
     status    TEXT NOT NULL CHECK (status IN ('covered','outage')),
-    reason    TEXT
+    reason    TEXT,
+    instrument_id TEXT NOT NULL DEFAULT ''    -- '' = provider-level; else per-instrument price recording (§14)
 );
-CREATE INDEX IF NOT EXISTS ix_cov ON coverage(provider, kind, start_ms);
+
+-- Watchlist ids that enrolled devices send on stream connect (§14 recording). Union drives the trade stream.
+CREATE TABLE IF NOT EXISTS watched_ids (
+    device_id     TEXT NOT NULL REFERENCES devices(device_id) ON DELETE CASCADE,
+    instrument_id TEXT NOT NULL,
+    updated_ms    INTEGER NOT NULL,
+    PRIMARY KEY (device_id, instrument_id)
+);
 
 CREATE TABLE IF NOT EXISTS bar_cache (
     instrument_id TEXT NOT NULL,
@@ -146,6 +154,10 @@ class Database:
             self.conn.execute("PRAGMA synchronous=NORMAL")
             self.conn.execute("PRAGMA secure_delete=ON")
             self.conn.executescript(SCHEMA)
+            cols = {r[1] for r in self.conn.execute("PRAGMA table_info(coverage)")}
+            if "instrument_id" not in cols:     # migrate a pre-§14 database
+                self.conn.execute("ALTER TABLE coverage ADD COLUMN instrument_id TEXT NOT NULL DEFAULT ''")
+            self.conn.execute("CREATE INDEX IF NOT EXISTS ix_cov2 ON coverage(provider, kind, instrument_id, start_ms)")
         if path != ":memory:":
             with contextlib.suppress(OSError):
                 os.chmod(path, 0o600)
@@ -175,7 +187,7 @@ class Database:
             return self.conn.execute(sql, params).fetchall()
 
     def purge(self, now_ms: int, *, stories_days: int, coverage_days: int, bars_days: int,
-              quotes_days: int) -> dict[str, int]:
+              quotes_days: int, watch_days: int = 30) -> dict[str, int]:
         day = 86_400_000
         out: dict[str, Any] = {}
         with self.tx() as c:
@@ -187,6 +199,9 @@ class Database:
                                     (now_ms - bars_days * day,)).rowcount
             out["quotes"] = c.execute("DELETE FROM quote_cache WHERE stored_ms < ?",
                                       (now_ms - quotes_days * day,)).rowcount
+            out["watched_ids"] = c.execute("DELETE FROM watched_ids WHERE updated_ms < ? OR device_id IN "
+                                           "(SELECT device_id FROM devices WHERE revoked_ms IS NOT NULL)",
+                                           (now_ms - watch_days * day,)).rowcount
             out["instruments"] = c.execute("DELETE FROM instruments WHERE updated_ms < ?",
                                            (now_ms - stories_days * day,)).rowcount
             # auth material: keep expired rows one day so an expired token is reported as session_expired
@@ -201,6 +216,7 @@ class Database:
     def purge_device(self, device_id: str) -> int:
         """Delete a device and all its token hashes (admin `purge --device`)."""
         with self.tx() as c:
+            c.execute("DELETE FROM watched_ids WHERE device_id=?", (device_id,))
             c.execute("DELETE FROM access_tokens WHERE device_id=?", (device_id,))
             c.execute("DELETE FROM refresh_tokens WHERE device_id=?", (device_id,))
             c.execute("UPDATE enrollment_codes SET device_id=NULL WHERE device_id=?", (device_id,))
@@ -209,7 +225,7 @@ class Database:
     def wipe_market_data(self) -> None:
         """Delete all cached market/news data (keeps devices). Used by `admin wipe --data`."""
         with self.tx() as c:
-            for t in ("story_links", "stories", "coverage", "bar_cache", "quote_cache", "instruments"):
+            for t in ("story_links", "stories", "coverage", "bar_cache", "quote_cache", "instruments", "watched_ids"):
                 c.execute(f"DELETE FROM {t}")  # noqa: S608 - fixed table names
 
     def close(self) -> None:

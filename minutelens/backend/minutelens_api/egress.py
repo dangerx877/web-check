@@ -178,3 +178,54 @@ def guard_adapters(adapters, allowed_hosts: set[str]) -> int:
                 setattr(a, attr, guard_ws_connect(fn, allowed_hosts))
                 n += 1
     return n
+
+
+class _SafeWsConnect:
+    """Websocket connect wrapper that never lets the URL (which may carry a provider token in its query, e.g.
+    Finnhub `?token=`) escape in an exception message or traceback chain. Usable as `async with` or `await`."""
+
+    def __init__(self, factory, url: str):
+        self._factory, self._host = factory, _norm(httpx.URL(url).host or "")
+        self._cm = None
+
+    def _wrap(self, e: BaseException) -> ConnectionError:
+        from .logsafe import redact
+        return ConnectionError(f"websocket connect to {self._host} failed: {type(e).__name__}: {redact(str(e))}"[:300])
+
+    async def __aenter__(self):
+        try:
+            self._cm = self._factory()
+            return await self._cm.__aenter__()
+        except Exception as e:  # noqa: BLE001
+            raise self._wrap(e) from None
+
+    async def __aexit__(self, *exc):
+        return await self._cm.__aexit__(*exc) if self._cm is not None else False
+
+    def __await__(self):
+        async def run():
+            try:
+                return await self._factory()
+            except Exception as e:  # noqa: BLE001
+                raise self._wrap(e) from None
+        return run().__await__()
+
+
+def make_ws_connect(allowed_hosts: set[str] | frozenset[str], proxy: str | None = None, inner=None):
+    """The core's websocket hook (contract §13.8): `connect(url, **kw)` checks the URL against the allow-list
+    (wss, port 443, declared host) and opens it with TLS verification on and env proxies ignored."""
+    allowed = frozenset(allowed_hosts)
+
+    def connect(url: str, **kwargs):
+        check_ws_url(url, allowed)
+        if inner is not None:
+            return _SafeWsConnect(lambda: inner(url, **kwargs), url)
+        import websockets
+        opts = {"open_timeout": 15, "ping_interval": 20, "ping_timeout": 20, "max_size": 2 ** 22,
+                "proxy": proxy}            # None = no proxy (do not read HTTPS_PROXY from the environment)
+        opts.update({k: v for k, v in kwargs.items() if k in ("open_timeout", "ping_interval", "ping_timeout",
+                                                               "max_size", "additional_headers")})
+        return _SafeWsConnect(lambda: websockets.connect(url, **opts), url)
+
+    connect._minutelens_guarded = True  # type: ignore[attr-defined]
+    return connect

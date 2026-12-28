@@ -1,0 +1,15 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Finnhub's answer for a symbol it has no data for.",
+ "source": "https://finnhub.io/docs/api/quote",
+ "checked": "2026-12-28",
+ "response": {
+  "c": 0,
+  "d": null,
+  "dp": null,
+  "h": 0,
+  "l": 0,
+  "o": 0,
+  "pc": 0,
+  "t": 0
+ }
+}

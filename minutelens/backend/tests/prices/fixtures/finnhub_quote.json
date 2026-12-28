@@ -1,0 +1,15 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. ",
+ "source": "https://finnhub.io/docs/api/quote",
+ "checked": "2026-12-28",
+ "response": {
+  "c": 261.74,
+  "d": -0.84,
+  "dp": -0.3199,
+  "h": 263.31,
+  "l": 260.68,
+  "o": 261.07,
+  "pc": 262.58,
+  "t": 1773068398
+ }
+}

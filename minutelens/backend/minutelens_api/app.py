@@ -21,7 +21,7 @@ from .auth import Principal
 from .config import Settings
 from .core import Core
 from .db import Database
-from .egress import build_client, guard_adapters
+from .egress import build_client
 from .errors import ApiError
 from .events import format_event, format_plain
 from .ingest import Monitor
@@ -114,7 +114,6 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
     client = http_client or build_client(reg.allowed_hosts(), timeout_s=s.http_timeout_s,
                                          connect_timeout_s=s.http_connect_timeout_s, proxy=s.egress_proxy,
                                          max_response_bytes=s.max_response_bytes)
-    guard_adapters([*reg.prices, *reg.news], reg.allowed_hosts())     # wss egress allow-list
     core = Core(s, database, reg, client, clock or timeutil.utcnow)
     monitor = Monitor(core)
     run_monitor = s.monitor_enabled if start_monitor is None else start_monitor
@@ -298,11 +297,14 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
     @app.get("/v1/coverage", response_model=CoverageResponse)
     async def coverage(from_: str | None = Query(None, alias="from"), to: str | None = Query(None),
                        provider: str | None = Query(None, max_length=64), kind: str | None = Query(None),
-                       p: Principal = Depends(require_auth)):
+                       id: str | None = Query(None), p: Principal = Depends(require_auth)):
         start, end = V.time_range(from_, to, max_days=s.max_coverage_range_days, now=core.now())
         if kind not in (None, "news", "prices"):
             raise ApiError("invalid_input", "'kind' must be news or prices.")
-        return core.coverage_report(start, end, provider, kind)
+        iid = V.instrument_id(id) if id is not None else None
+        if iid is not None and kind == "news":
+            raise ApiError("invalid_input", "'id' applies to kind=prices (price recording coverage).")
+        return core.coverage_report(start, end, provider, "prices" if iid else kind, iid)
 
     # ---- stream ------------------------------------------------------------------------------------------
     @app.get("/v1/stream")
@@ -315,8 +317,14 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
                 raise ApiError("invalid_input", "Last-Event-ID must be a decimal of at most 20 digits.")
             last_id = int(raw_last)
         if streams.get(p.device_id, 0) >= s.max_streams_per_device:
-            raise ApiError("rate_limited", f"At most {s.max_streams_per_device} concurrent streams per device.",
-                           retryable=True, retry_after_s=5)
+            # Contract §13.5: tell the client why, then close.
+            async def refuse():
+                yield format_plain("status", {"closing": "too_many_streams",
+                                              "max_streams": s.max_streams_per_device})
+            return StreamingResponse(refuse(), media_type="text/event-stream", headers={"Cache-Control": "no-store"})
+        # Contract §14: the ids the phone sends on connect are its watchlist; the union over enrolled devices is
+        # recorded continuously (stored per device, dropped after retention_watch_days or on revoke/purge).
+        core.market.set_watched(p.device_id, idl, core.now_ms())
         streams[p.device_id] = streams.get(p.device_id, 0) + 1
         sub, replay, resync = core.bus.subscribe(set(idl), last_id)
         monitor.notify_ids_changed()
@@ -338,7 +346,7 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
                         yield format_plain("status", {"closing": "access_expired"})
                         return
                     if lifetime <= 0:
-                        yield format_plain("status", {"closing": "max_duration"})
+                        yield format_plain("status", {"closing": "shutdown", "reason": "max_duration"})
                         return
                     if time.monotonic() - last_check >= min(s.sse_heartbeat_s, 60):
                         last_check = time.monotonic()
@@ -352,7 +360,7 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
                     except asyncio.TimeoutError:
                         yield b": hb\n\n"
                     if sub.overflow:
-                        yield format_plain("status", {"closing": "slow_consumer"})
+                        yield format_plain("status", {"closing": "shutdown", "reason": "slow_consumer"})
                         return
             finally:
                 sub.close()

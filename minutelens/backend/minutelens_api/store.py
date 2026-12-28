@@ -418,8 +418,8 @@ class CoverageStore:
         self.db = db
         self.state: dict[tuple[str, str], _CovState] = {}
 
-    def success(self, provider: str, kind: str, now_ms: int, interval_s: float) -> None:
-        st = self.state.setdefault((provider, kind), _CovState())
+    def success(self, provider: str, kind: str, now_ms: int, interval_s: float, iid: str = "") -> None:
+        st = self.state.setdefault((provider, kind, iid), _CovState())
         st.max_gap_ms = int((2 * interval_s + 10) * 1000)
         with self.db.tx() as c:
             if st.outage_row is not None:
@@ -429,36 +429,50 @@ class CoverageStore:
                 c.execute("UPDATE coverage SET end_ms=? WHERE id=?", (now_ms, st.covered_row))
             else:
                 if st.last_ok_ms is not None and st.covered_row is not None:
-                    c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status, reason) "
-                              "VALUES (?,?,?,?, 'outage', ?)",
+                    c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status, reason, instrument_id) "
+                              "VALUES (?,?,?,?, 'outage', ?, ?)",
                               (provider, kind, st.last_ok_ms, now_ms,
-                               f"no successful poll for {(now_ms - st.last_ok_ms) // 1000} s"))
-                st.covered_row = c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status) "
-                                           "VALUES (?,?,?,?, 'covered')", (provider, kind, now_ms, now_ms)).lastrowid
+                               f"no successful poll for {(now_ms - st.last_ok_ms) // 1000} s", iid))
+                st.covered_row = c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status, instrument_id) "
+                                           "VALUES (?,?,?,?, 'covered', ?)",
+                                           (provider, kind, now_ms, now_ms, iid)).lastrowid
         st.last_ok_ms = now_ms
 
-    def failure(self, provider: str, kind: str, now_ms: int, reason: str) -> None:
-        st = self.state.setdefault((provider, kind), _CovState())
+    def failure(self, provider: str, kind: str, now_ms: int, reason: str, iid: str = "") -> None:
+        st = self.state.setdefault((provider, kind, iid), _CovState())
         reason = reason[:200]
         with self.db.tx() as c:
             if st.outage_row is None:
                 start = st.last_ok_ms if st.last_ok_ms is not None else now_ms
-                st.outage_row = c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status, reason) "
-                                          "VALUES (?,?,?,?, 'outage', ?)",
-                                          (provider, kind, start, now_ms, reason)).lastrowid
+                st.outage_row = c.execute("INSERT INTO coverage(provider, kind, start_ms, end_ms, status, reason, "
+                                          "instrument_id) VALUES (?,?,?,?, 'outage', ?, ?)",
+                                          (provider, kind, start, now_ms, reason, iid)).lastrowid
             else:
                 c.execute("UPDATE coverage SET end_ms=?, reason=? WHERE id=?", (now_ms, reason, st.outage_row))
         st.fail_reason = reason
 
-    def report(self, providers: list[tuple[str, str, bool]], start_ms: int, end_ms: int, now_ms: int
-               ) -> list[dict[str, Any]]:
-        """providers: (name, kind, configured). Returns contract §6 coverage entries."""
+    def stop(self, provider: str, kind: str, iid: str = "") -> None:
+        """Forget the open interval: the next success starts a new one, so the time in between is a gap."""
+        self.state.pop((provider, kind, iid), None)
+
+    def recorded_since(self, provider: str, iid: str, now_ms: int, max_gap_ms: int) -> int | None:
+        """Start of the continuous recording interval that is still open for (provider, iid), else None."""
+        r = self.db.one("SELECT start_ms, end_ms FROM coverage WHERE provider=? AND kind='prices' AND instrument_id=? "
+                        "AND status='covered' ORDER BY end_ms DESC LIMIT 1", (provider, iid))
+        if r is None or now_ms - r["end_ms"] > max_gap_ms:
+            return None
+        return r["start_ms"]
+
+    def report(self, providers: list[tuple[str, str, bool]], start_ms: int, end_ms: int, now_ms: int,
+               iid: str = "") -> list[dict[str, Any]]:
+        """providers: (name, kind, configured). Returns contract §6 coverage entries. With iid, the per-instrument
+        price-recording intervals are reported instead of the provider-level ones."""
         out = []
         horizon = min(end_ms, now_ms)
         for name, kind, configured in providers:
             rows = self.db.all("SELECT start_ms, end_ms, status, reason FROM coverage WHERE provider=? AND kind=? "
-                               "AND end_ms >= ? AND start_ms <= ? ORDER BY start_ms",
-                               (name, kind, start_ms, end_ms))
+                               "AND instrument_id=? AND end_ms >= ? AND start_ms <= ? ORDER BY start_ms",
+                               (name, kind, iid if kind == "prices" else "", start_ms, end_ms))
             covered: list[list[int]] = []
             for r in rows:
                 if r["status"] != "covered":
@@ -536,6 +550,24 @@ class MarketCache:
                 changed.append(b)
                 normalized.append(b)
         return changed, normalized
+
+    def get_bars(self, provider: str, instrument_id: str, start_ms: int, end_ms: int) -> list[dict[str, Any]]:
+        rows = self.db.all("SELECT json FROM bar_cache WHERE provider=? AND instrument_id=? AND adjustment='raw' "
+                           "AND start_ms >= ? AND start_ms < ? ORDER BY start_ms", (provider, instrument_id, start_ms, end_ms))
+        return [json.loads(r["json"]) for r in rows]
+
+    # watched ids (union of enrolled devices' watchlists, sent on stream connect)
+    def set_watched(self, device_id: str, ids: list[str], now_ms: int) -> None:
+        with self.db.tx() as c:
+            c.execute("DELETE FROM watched_ids WHERE device_id=?", (device_id,))
+            c.executemany("INSERT INTO watched_ids(device_id, instrument_id, updated_ms) VALUES (?,?,?)",
+                          [(device_id, i, now_ms) for i in ids])
+
+    def watched_union(self, now_ms: int, max_age_ms: int) -> list[str]:
+        rows = self.db.all("SELECT w.instrument_id, MAX(w.updated_ms) AS t FROM watched_ids w JOIN devices d "
+                           "ON d.device_id = w.device_id WHERE d.revoked_ms IS NULL AND w.updated_ms >= ? "
+                           "GROUP BY w.instrument_id ORDER BY t DESC, w.instrument_id", (now_ms - max_age_ms,))
+        return [r["instrument_id"] for r in rows]
 
     def last_bar_end_ms(self, instrument_id: str, provider: str) -> int | None:
         r = self.db.one("SELECT MAX(start_ms) AS m FROM bar_cache WHERE instrument_id=? AND provider=? "

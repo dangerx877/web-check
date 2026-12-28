@@ -28,7 +28,7 @@ A Caddy public-proxy profile is included as a fallback.
 cd minutelens/deploy
 cp .env.example .env && chmod 600 .env          # fill in the non-secret settings
 mkdir -p secrets && chmod 700 secrets
-for f in alpaca_api_key_id alpaca_api_secret_key finnhub_api_key massive_api_key minutelens_cursor_key; do
+for f in finnhub_api_key minutelens_cursor_key; do
   : > secrets/$f; chmod 400 secrets/$f            # an empty file means "provider not configured"
 done
 chmod 600 secrets/minutelens_cursor_key && openssl rand -base64 32 > secrets/minutelens_cursor_key \
@@ -50,9 +50,21 @@ Keys are read only from `/run/secrets/*` (Docker secrets) or environment variabl
 database, logs or API responses. `/v1/status` reports only `configured: true/false`. A world-readable secret file
 logs a warning at startup.
 
-Which keys enable what is covered in `docs/providers-prices.md` and `docs/providers-news.md`. Without any key, SEC EDGAR, BLS, the
-Federal Reserve and GDELT news still work. Prices then report `provider_not_configured`; they are never replaced
-with sample data.
+**Prices come from Finnhub (free plan)**: put your key in `secrets/finnhub_api_key` (or set `FINNHUB_API_KEY`).
+The same key enables Finnhub company news. Finnhub free has no 1-minute history, so the server builds 1-minute bars
+itself from Finnhub's real-time trade stream (contract §14):
+
+- Recording covers the instruments on every enrolled phone's watchlist (sent when the app opens its live stream)
+  plus `MINUTELENS_WATCH_IDS`, at most 50.
+- History starts when recording starts (`recorded_since` in `/v1/bars`). A minute with no trades has no bar.
+- Time when the server or the stream was down shows up as a gap in `/v1/coverage?kind=prices&id=…` and is never
+  filled.
+- Keep the server running during market hours if you want unbroken charts.
+
+Alpaca and Massive remain optional alternates. To use them, uncomment their secrets in `docker-compose.yml`; they
+are only built when their keys exist. Which keys enable what is covered in `docs/providers-prices.md` and
+`docs/providers-news.md`. Without any key, SEC EDGAR, BLS, the Federal Reserve and GDELT news still work. Prices then
+report `provider_not_configured`; they are never replaced with sample data.
 
 ## 3. Start
 
@@ -153,7 +165,8 @@ What the server keeps, and for how long, is described in [`docs/privacy.md`](../
 | Data | Default retention |
 |---|---|
 | Stories and coverage | 90 days |
-| Bars | 30 days |
+| Bars (including bars recorded from the Finnhub trade stream) | 30 days |
+| Watched instrument ids per device | 30 days after the device last sent its watchlist; removed on revoke/purge |
 | Quotes | 7 days |
 | Expired tokens and codes | 1 day after expiry |
 | Container logs | 5 × 10 MB rotation |
@@ -182,8 +195,11 @@ MINUTELENS_DB_PATH=./data/minutelens.db .venv/bin/python -m minutelens_api   # b
 ## Network egress
 
 The backend makes outbound requests only to the hosts the enabled adapters declare: HTTPS on port 443, with
-redirects off, certificate verification on and response bodies capped at 10 MiB. Websocket streams go only to
-`wss://` hosts on the same list, for example `stream.data.alpaca.markets`.
+redirects off, certificate verification on and response bodies capped at 10 MiB. Websocket streams are opened by the core's own
+connect hook (contract §13.8), only to `wss://` hosts on the same list (`ws.finnhub.io`), with env proxies ignored.
+
+Finnhub's websocket requires the key in the URL query (`?token=`). The URL is never logged, connection errors are
+re-raised without the URL, and the redaction filter removes `token=` values.
 
 The allowed host list is shown in `/v1/status`, through the providers, and in `docs/agents/service-api.md`. Proxy
 environment variables are ignored. Set `MINUTELENS_EGRESS_PROXY` only if outbound traffic must go through a forward

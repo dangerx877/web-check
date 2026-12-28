@@ -335,8 +335,11 @@ def check_response(resp: httpx.Response, provider: str, now: dt.datetime) -> Any
     suffix = f": {detail}" if detail else ""
     log.warning("price provider %s HTTP %s for %s", provider, code, redact_url(resp.request.url))
     if code == 429:
-        raise ProviderError("rate_limited", f"provider rate limit reached{suffix}", provider=provider, retryable=True,
-                            retry_after_s=_retry_after(resp, now))
+        # Contract §13.6: an upstream quota exhaustion is provider_unavailable with retry_after_s; rate_limited is
+        # reserved for MinuteLens's own limits.
+        ra = _retry_after(resp, now)
+        raise ProviderError("provider_unavailable", f"provider quota or rate limit reached{suffix}", provider=provider,
+                            retryable=True, retry_after_s=60.0 if ra is None else ra)
     if code == 401:
         raise ProviderError("provider_not_configured", f"provider rejected the credentials{suffix}",
                             provider=provider)
@@ -389,3 +392,124 @@ def quote_change(q: Quote) -> tuple[float | None, float | None]:
         return None, None
     ch = q.last_price - q.prev_regular_close
     return ch, 100.0 * ch / q.prev_regular_close
+
+
+# ---------------------------------------------------------------------------------------------- recorded bars (§14)
+
+@dataclass
+class _Agg:
+    start: dt.datetime
+    o: float
+    h: float
+    low: float
+    c: float
+    v: int = 0
+    n: int = 0
+    final: bool = False
+    revision: int = 0
+    first_t: dt.datetime | None = None
+    last_t: dt.datetime | None = None
+
+
+class RecordedBarBuilder:
+    """Builds [start, end) 1-minute bars from one instrument's streamed trades (contract §14).
+
+    - A minute is grouped by the trade's own timestamp (ms precision) → floor to the minute.
+    - OHLC from trade prices, volume = sum of trade sizes, trade_count = number of trades.
+    - The forming minute is 'partial' until end + grace has passed (tick()), then 'final'.
+    - A trade arriving later for a finalized minute re-emits the bar as 'corrected' with revision + 1.
+    - Minutes with no trades get no bar.
+    - A minute that started before the current connection was established, or that was still open when the
+      connection dropped, is incomplete: it may be shown as partial but is never finalized (its trades were not all
+      seen). Such minutes are counted in `incomplete`.
+    - Late trades older than `retention` cannot be applied and are counted in `late_unapplied`.
+    """
+
+    def __init__(self, instrument_id: str, source: str, *, grace_s: float = 2.0,
+                 retention: dt.timedelta = dt.timedelta(hours=24)) -> None:
+        self.instrument_id, self.source = instrument_id, source
+        self.grace = dt.timedelta(seconds=grace_s)
+        self.retention = retention
+        self.connected_at: dt.datetime | None = None
+        self._aggs: dict[dt.datetime, _Agg] = {}
+        self._incomplete: set[dt.datetime] = set()
+        self.incomplete = 0
+        self.late_unapplied = 0
+
+    def connected(self, at: dt.datetime) -> None:
+        self.connected_at = at
+
+    def disconnected(self) -> None:
+        """Open minutes lose trades while disconnected: drop them (never finalize)."""
+        for start in [s for s, a in self._aggs.items() if not a.final]:
+            del self._aggs[start]
+            self._mark_incomplete(start)
+        self.connected_at = None
+
+    def _mark_incomplete(self, start: dt.datetime) -> None:
+        if start not in self._incomplete:
+            self._incomplete.add(start)
+            self.incomplete += 1
+
+    def _bar(self, a: _Agg, now: dt.datetime, status: Literal["final", "partial", "corrected"]) -> Bar:
+        return make_bar(self.instrument_id, a.start, a.o, a.h, a.low, a.c, a.v, source=self.source, now=now,
+                        trade_count=a.n, status=status, revision=a.revision)
+
+    def add_trade(self, price: float, size: int, at: dt.datetime, now: dt.datetime) -> Bar | None:
+        """Apply one validated trade. Returns the bar to emit (partial or corrected), or None."""
+        start = floor_minute(at)
+        if now - start > self.retention:
+            self.late_unapplied += 1
+            return None
+        a = self._aggs.get(start)
+        if a is None:
+            if start in self._incomplete:
+                return None
+            if self.connected_at is None or start < floor_minute(self.connected_at):
+                # Trade for a minute we did not observe from its start: the full bar is unknowable, never built.
+                self._mark_incomplete(start)
+                return None
+            closed = start + ONE_MIN + self.grace <= now
+            if closed and start < self.connected_at:
+                self._mark_incomplete(start)
+                return None
+            # A late first trade for a minute we watched in full but had no bar for: the bar appears as a
+            # correction (absent → present), revision 1.
+            a = self._aggs[start] = _Agg(start, price, price, price, price, final=closed)
+        a.h, a.low = max(a.h, price), min(a.low, price)
+        # Open/close follow trade timestamps, so out-of-order delivery inside a minute cannot reorder them.
+        if a.first_t is None or at < a.first_t:
+            a.o, a.first_t = price, at
+        if a.last_t is None or at >= a.last_t:
+            a.c, a.last_t = price, at
+        a.v += int(size)
+        a.n += 1
+        if a.final:
+            a.revision += 1
+            return self._bar(a, now, "corrected")
+        return self._bar(a, now, "partial")
+
+    def partial(self, now: dt.datetime) -> Bar | None:
+        open_ = [a for a in self._aggs.values() if not a.final]
+        if not open_:
+            return None
+        return self._bar(max(open_, key=lambda a: a.start), now, "partial")
+
+    def tick(self, now: dt.datetime) -> list[Bar]:
+        """Finalize every open minute whose end + grace has passed. Incomplete minutes are dropped instead."""
+        out: list[Bar] = []
+        for start in sorted(self._aggs):
+            a = self._aggs[start]
+            if a.final or start + ONE_MIN + self.grace > now:
+                continue
+            if self.connected_at is None or start < self.connected_at:
+                del self._aggs[start]
+                self._mark_incomplete(start)
+                continue
+            a.final = True
+            out.append(self._bar(a, now, "final"))
+        cutoff = now - self.retention
+        for start in [s for s in self._aggs if s < cutoff]:
+            del self._aggs[start]
+        self._incomplete = {s for s in self._incomplete if s >= cutoff}
+        return out

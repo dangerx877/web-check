@@ -66,42 +66,63 @@ So: **keep the backend private to the one user, do not share screenshots of live
 the backend to other people.** The user must read and accept each provider's terms when creating the account. This
 agent cannot accept terms for them.
 
-## Recommendation
+## Recommendation (updated 2026-12-28: the user chose Finnhub free)
 
-1. **Primary: Alpaca, free Basic plan, `ALPACA_DATA_FEED=iex`.** This is the cheapest honest path to *live* data:
-   free, real-time, WebSocket trades and minute bars, late-bar corrections (`updatedBars`), and paginated 1-minute
-   history.
-   - **What you get:** prices and volume from the **IEX exchange only**. That is not the whole market: IEX carries
-     roughly 2–3 % of US consolidated volume. This figure is a commonly cited estimate that could not be verified from
-     an official page this session.
-   - IEX volume is far below consolidated volume. Prices are IEX trades and can differ slightly from the consolidated
-     last sale. Illiquid symbols can have minutes with no IEX trade; those minutes stay missing.
-   - The previous close comes from Alpaca's IEX daily bar. It is the last IEX regular-hours trade, not the official
-     closing auction price.
-   - Every response says this in `coverage_note`.
-2. **Upgrade path for full coverage: Alpaca Algo Trader Plus, `ALPACA_DATA_FEED=sip`.** Real-time consolidated SIP
-   across all US exchanges plus off-exchange (FINRA TRF) prints. The cost was $99/mo per older pages; confirm the
-   current price on alpaca.markets.
-   - Free alternative for consolidated data: `ALPACA_DATA_FEED=delayed_sip` gives consolidated data **15 minutes
-     delayed**, over REST only. Alpaca has no delayed SIP WebSocket. The core must poll at most once a minute, and
-     the feed is labelled `delayed`, `delay_seconds=900`.
-3. **Alternate: Massive Starter (~$29/mo, 15-min delayed, consolidated) or Advanced (~$199/mo, real-time).**
-   - Implemented as a second adapter in case Alpaca is unavailable or the user prefers consolidated delayed data.
-   - Massive Basic (free) has 5 calls/min and no WebSocket, so it is not useful for live monitoring. The adapter
-     surfaces Basic's 403 errors as `forbidden`.
-4. **Not recommended as primary:**
-   - Finnhub free: no 1-minute candles on free.
-   - Tiingo: IEX only, like Alpaca free, but hourly limits are tight on the free plan.
-   - Twelve Data: free is for evaluation only, and WebSocket needs Pro.
-   - Alpha Vantage: 25 requests/day free, and real-time needs a paid entitlement.
+The user does not want Alpaca and chose **Finnhub free** for prices. Finnhub is now the **primary** adapter
+(`providers/prices/finnhub.py`). Alpaca and Massive stay in the code but are only built when their keys are set,
+so their hosts are not on the egress allow-list (now `finnhub.io` and `ws.finnhub.io`).
 
-**Never claimed:** no tier listed here covers every story or every exchange. Even SIP covers US-listed instruments
-on US venues only. OTC symbols are excluded from search in v1.
+### What is real-time on Finnhub free and what is not
+
+| Need | Finnhub free | How MinuteLens handles it |
+|---|---|---|
+| Latest trade price | **Real-time trades over the websocket** `wss://ws.finnhub.io?token=…` ([docs](https://finnhub.io/docs/api/websocket-trades)) | Trades become live quotes (SSE `quote`) |
+| Venue coverage | **Not confirmed from an official page.** A third-party copy of Finnhub's own API spec ([apis.io mirror](https://apis.io/asyncapis/finnhub/finnhub-asyncapi/)) describes the US trade stream as **IEX** | Treated as possibly single-venue. `coverage_note` says so |
+| Quote snapshot | `/api/v1/quote` returns `c` (current), `pc` (previous close), `d`/`dp` (change), `h`/`l`/`o`, and `t` (unix s). **No volume** ([docs](https://finnhub.io/docs/api/quote)) | `last_price=c`, `prev_regular_close=pc`, `day_volume=null` |
+| Previous regular close | Finnhub documents `pc` only as "previous close price". Whether it is the official regular-session (auction) close is **unverified**: live calls returned 401 before a key was saved | Passed through as `prev_regular_close` and flagged here |
+| 1-minute history | **None on free.** `/stock/candle` is premium (3rd-party sources: free key → 403). The single live probe returned **401 "Invalid API key"** (no key saved yet), so the 403 itself is **not verified** | `bars()` makes no request. It raises `provider_not_configured` ("1-minute history not on Finnhub free; served from recorded bars") and sets `history = "recorded"`. The backend builds bars from the trade stream for watched symbols (contract §14) |
+| Symbol / ETF search | `/api/v1/stock/symbol?exchange=US` lists every US symbol with `mic` and `type` ([docs](https://finnhub.io/docs/api/stock-symbols)) | Cached for 24 h. `type` "Common Stock" → stock, "ETP" → etf, anything else → unknown. OTC MICs are excluded |
+| Quota | 60 calls/min ([pricing](https://finnhub.io/pricing)). Websocket symbol limit about 50 (3rd-party) | One `/quote` per symbol. The core caches quotes for 5 s. An upstream 429 becomes `provider_unavailable` with `retry_after_s` (contract §13.6) |
+| Licence | Free key is for personal / non-professional use | Single private user only |
+
+### Recorded bars (§14): how they are built
+
+- Trades are grouped by their own millisecond timestamp into `[start, start+60 s)` UTC minutes.
+- Each bar is built from those trades:
+  - OHLC follows trade-timestamp order.
+  - Volume is the sum of trade sizes, and `trade_count` is the number of trades.
+  - The session comes from the NYSE calendar.
+- A minute with no trades has **no bar**.
+- The forming minute is `partial` until its end plus 2 s has passed. It then becomes `final`.
+- A late trade for a finalized minute re-emits that bar as `corrected` with `revision + 1`. That includes a first
+  trade arriving late for a minute that had no bar.
+- Some minutes are **never finalized**, because their trades were not all seen:
+  - the minute in which the connection started,
+  - any minute that was still open when the stream dropped.
+
+  These are counted in `incomplete`. They appear in `/v1/coverage` as recording gaps, which the core records.
+- Trade conditions: no official Finnhub condition table was reachable, so **every trade is used by default**.
+  `FINNHUB_EXCLUDED_CONDITIONS=12,…` lists condition codes whose trades must not update last price or OHLC. Such
+  trades are counted in `excluded_trades`.
+- Because the stream may be IEX-only, recorded volume can be a small fraction of consolidated volume. Prices are
+  single-venue trades.
+
+**Never claimed:** no tier covers every exchange or every story. If Finnhub's stream is IEX-only, MinuteLens shows
+IEX trades only.
+
+### Earlier recommendation (kept for reference)
+
+Before the user's decision, the recommendation was:
+- **Alpaca Basic (IEX, free)**, with Algo Trader Plus (SIP) as the paid full-coverage path.
+- **Massive** as the alternate (Starter ~$29/mo delayed, Advanced ~$199/mo real-time).
+
+These adapters still exist and are tested, but are disabled unless their keys are set.
 
 ## Exactly what each configuration shows in MinuteLens
 
 | Setting | `feed.mode` | `delay_seconds` | `coverage_note` |
 |---|---|---|---|
+| **Finnhub free (primary)** | `realtime` while trades flow; `stale` / `closed` per §5 | 0 | Finnhub trade stream (US); venue coverage not confirmed by Finnhub docs (third-party copies say IEX only), so volume may be a fraction of the consolidated tape[; bars built by your MinuteLens server since …] |
 | Alpaca `iex` (free) | `realtime` (or `stale` / `closed`) | 0 | IEX venue only (~2–3 % of US volume); not consolidated, so prices and volume can differ from the consolidated tape |
 | Alpaca `sip` (paid) | `realtime` | 0 | consolidated (SIP): all US exchanges plus FINRA TRF off-exchange prints |
 | Alpaca `delayed_sip` (free, REST) | `delayed` | 900 | consolidated (SIP), 15-min delayed |
@@ -115,7 +136,43 @@ How the mode is set:
 - Extended sessions are not judged stale, because a minute with no trades is normal there, especially on IEX.
 - `closed` is reported outside every session (weekends, holidays, 20:00–04:00 ET).
 
-## Activation (shortest secure path)
+## Activation (shortest secure path, Finnhub)
+
+1. The user creates a free Finnhub account and copies the API key. The user does this; this agent signed up for
+   nothing.
+2. On the backend host only, set `FINNHUB_API_KEY` as an environment variable or Docker secret. It is needed for
+   both:
+   - REST, where it is sent only as the `X-Finnhub-Token` header;
+   - the websocket. Finnhub only accepts the key as a URL query `token`. The adapter never logs that URL, and
+     connection errors are re-raised without the library's message.
+3. Egress allow-list: `finnhub.io` and `ws.finnhub.io`.
+4. Proxy-injection setups (a network secret for `finnhub.io` in header `X-Finnhub-Token`): set
+   `FINNHUB_KEY_VIA_PROXY=1` instead of a key.
+   - REST then sends a dummy header value, which the proxy replaces.
+   - **The websocket cannot work this way**, because a proxy cannot add a query token. Live trades and recorded bars
+     still need `FINNHUB_API_KEY` in the backend.
+5. Verify the first live result:
+   - `GET /v1/quotes?ids=XNAS:AAPL` should show `feed.provider=finnhub`.
+   - Then add AAPL to the watch list. During market hours, SSE `quote` events should arrive within seconds, and
+     `bar` events within about a minute after recording starts.
+
+### Live checks made from the sandbox (2026-12-28)
+
+All requests sent a dummy `X-Finnhub-Token`, so that the network proxy could inject the user's saved key:
+
+| Request | Result |
+|---|---|
+| `GET /api/v1/quote?symbol=AAPL`, first attempt | **HTTP 401** `{"error":"Invalid API key"}` |
+| `GET /api/v1/quote?symbol=AAPL`, retried at 01:00:14Z | **HTTP 401** `{"error":"Invalid API key"}` |
+| `GET /api/v1/stock/symbol?exchange=US` | **HTTP 401**, 27 bytes, no list |
+| `GET /api/v1/stock/candle?symbol=AAPL&resolution=1&…` | **HTTP 401** `{"error":"Invalid API key"}` |
+
+The key had not been injected yet. Live checks stopped there, as instructed. The 403-on-free behaviour for candles,
+the symbol count, and the meaning of `pc` are therefore **unverified**. The websocket cannot be verified from here
+with header injection.
+
+## Activation (previous adapters: Alpaca / Massive, disabled unless keys are set)
+
 
 1. Create a free Alpaca account and generate **paper** API keys. The user does this; no funding is needed for
    market data.

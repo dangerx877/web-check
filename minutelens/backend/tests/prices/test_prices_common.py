@@ -98,8 +98,12 @@ async def test_malformed_json_is_provider_unavailable():
 
 def test_registry_reads_env_only_and_never_creates_clients(monkeypatch):
     monkeypatch.setattr(httpx, "AsyncClient", lambda *a, **k: (_ for _ in ()).throw(AssertionError("client")))
-    a, m = build_price_providers({})
-    assert (a.name, a.configured(), m.name, m.configured()) == ("alpaca", False, "massive", False)
+    only = build_price_providers({})
+    assert [(p.name, p.configured()) for p in only] == [("finnhub", False)]       # Alpaca/Massive not built
+    allp = build_price_providers({"FINNHUB_API_KEY": "x", "ALPACA_API_KEY_ID": "a", "ALPACA_API_SECRET_KEY": "b",
+                                  "MASSIVE_API_KEY": "m"})
+    assert [p.name for p in allp] == ["finnhub", "alpaca", "massive"]
+    assert {h for p in only for h in p.hosts} == {"finnhub.io", "ws.finnhub.io"}
 
 
 def test_minute_aggregator_partial_and_late_trades():

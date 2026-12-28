@@ -41,7 +41,7 @@ async def test_sse_resume_after_last_event_id(client, auth, core):
     assert [int(e["id"]) for e in replayed] == [evs[1].id, evs[2].id]
     assert [json.loads(e["data"])["last_price"] for e in replayed] == [101, 102]
     assert any("comments" in e for e in events)                               # heartbeat
-    assert json.loads(events[-1]["data"])["closing"] == "max_duration"
+    assert json.loads(events[-1]["data"])["closing"] == "shutdown"
 
 
 async def test_sse_resync_when_id_too_old(client, auth, core):
@@ -95,8 +95,8 @@ async def test_sse_max_two_streams_per_device(client, auth):
         await asyncio.sleep(0.2)
         return await client.get("/v1/stream", headers=auth)
     res = await asyncio.gather(client.get("/v1/stream", headers=auth), client.get("/v1/stream", headers=auth), third())
-    assert [r.status_code for r in res] == [200, 200, 429]
-    assert res[2].json()["error"]["code"] == "rate_limited"
+    assert json.loads(parse_sse(res[2].text)[0]["data"])["closing"] == "too_many_streams"   # contract §13.5
+    assert all("closing" not in json.loads(parse_sse(r.text)[0]["data"]) for r in res[:2])
 
 
 async def test_stream_item_handling_and_backfill_after_reconnect(app, core, price, clock):

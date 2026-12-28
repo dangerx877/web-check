@@ -113,6 +113,7 @@ class BarsResponse(BaseModel):
     sessions: list[str]
     bars: list[BarModel]
     feed: FeedModel
+    recorded_since: str | None = None
 
 
 class StampModel(BaseModel):
@@ -212,6 +213,7 @@ class ProviderStatus(BaseModel):
     search_mode: str | None = None
     last_dropped: int | None = None
     stream_connected: bool | None = None
+    history: str | None = None
     last_update: str | None = None
     coverage_note: str | None = None
     outage: Outage | None = None
@@ -224,3 +226,5 @@ class StatusResponse(BaseModel):
     retention_days: dict[str, int]
     device_id: str
     provider_budget: dict[str, int]
+    watched_ids: int = 0
+    watched_ids_dropped: int = 0

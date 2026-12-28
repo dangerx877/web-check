@@ -238,7 +238,7 @@ async def test_quotes_during_regular_session_use_prev_daily_bar():
 # ------------------------------------------------------------------ HTTP failures
 
 @respx.mock
-async def test_429_maps_to_rate_limited_with_retry_after():
+async def test_429_maps_to_provider_unavailable_with_retry_after():   # contract §13.6
     mock_assets(respx)
     respx.get(SNAP).mock(side_effect=[
         httpx.Response(429, headers={"Retry-After": "7"}, json={"message": "too many requests"}),
@@ -247,7 +247,7 @@ async def test_429_maps_to_rate_limited_with_retry_after():
     async with httpx.AsyncClient() as client:
         with pytest.raises(ProviderError) as ei:
             await p.quotes(client, ["XNAS:AAPL"])
-        assert (ei.value.code, ei.value.retryable, ei.value.retry_after_s) == ("rate_limited", True, 7.0)
+        assert (ei.value.code, ei.value.retryable, ei.value.retry_after_s) == ("provider_unavailable", True, 7.0)
         with pytest.raises(ProviderError) as ei:
             await p.quotes(client, ["XNAS:AAPL"])
         assert ei.value.retry_after_s == pytest.approx(30.0)

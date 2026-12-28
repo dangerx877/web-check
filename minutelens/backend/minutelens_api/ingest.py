@@ -19,7 +19,7 @@ import logging
 from typing import Any
 
 from . import timeutil
-from .core import Core, bar_json, quote_json
+from .core import Core, bar_json, is_recorded, quote_json
 from .errors import ApiError
 
 log = logging.getLogger("minutelens.ingest")
@@ -35,6 +35,7 @@ class Monitor:
         self.ids_changed = asyncio.Event()
         self._ids: tuple[str, ...] = ()
         self.need_backfill = True
+        self.ws_sessions: dict[str, dict[str, int]] = {}
 
     # ---- lifecycle -----------------------------------------------------------------------------------------
     def start(self) -> None:
@@ -53,7 +54,7 @@ class Monitor:
         self.tasks.clear()
 
     def watched_ids(self) -> list[str]:
-        return sorted(set(self.core.s.watch_ids) | self.core.bus.subscribed_ids())
+        return self.core.watched_ids()
 
     def notify_ids_changed(self) -> None:
         ids = tuple(self.watched_ids())
@@ -120,8 +121,13 @@ class Monitor:
         feed = core.price_feed(p, None)
         if hasattr(item, "start") and hasattr(item, "close"):            # Bar
             if item.status == "partial":
+                # The forming minute (§14: partial until end + 2 s). Kept in memory only; never stored or sent as final.
+                core.partial_bars[item.instrument_id] = {k: v for k, v in bar_json(item, feed).items() if k != "feed"}
                 return
             b = bar_json(item, feed)
+            cur = core.partial_bars.get(item.instrument_id)
+            if cur is not None and cur["start"] <= b["start"]:
+                core.partial_bars.pop(item.instrument_id, None)
             changed, _ = core.market.put_bars(p.name, "raw", [b], now_ms)
             core.tracker.ok(p.name, now_ms, timeutil.to_ms(item.end))
             for cb in changed:
@@ -132,11 +138,14 @@ class Monitor:
             lt = getattr(item, "last_trade_at", None)
             core.tracker.ok(p.name, now_ms, timeutil.to_ms(lt) if lt else None)
             core.bus.publish("quote", q, ids={item.instrument_id})
-        core.coverage.success(p.name, "prices", now_ms, float(getattr(p, "expected_interval_s", 60.0)))
+        # Coverage is written by the heartbeat from stream liveness, not per item: a quiet stock has no trades
+        # but is still being recorded.
 
     async def backfill(self, p: Any, ids: list[str]) -> int:
         """Fetch bars missed since the last stored bar (capped at 6 h) and publish new/corrected ones."""
         core = self.core
+        if is_recorded(p):
+            return 0          # §14: no provider history; a recording gap stays a gap
         now = core.now()
         published = 0
         for iid in ids:
@@ -163,15 +172,78 @@ class Monitor:
             core.market.put_quote(p.name, qj, now_ms)
             core.bus.publish("quote", qj, ids={q.instrument_id})
         await self.backfill(p, ids[:MAX_POLL_BAR_IDS])
-        core.coverage.success(p.name, "prices", core.now_ms(), core.s.quote_poll_s)
+        if not is_recorded(p):   # polling quotes does not record trades, so it never counts as recording coverage
+            core.coverage.success(p.name, "prices", core.now_ms(), core.s.quote_poll_s)
+
+    def open_stream(self, p: Any, ids: list[str]):
+        """Call adapter.stream with the shared HTTP client and the core's websocket hook (contract §13.8).
+        Adapters that predate `connect=` get their private hook wrapped by the allow-list guard instead."""
+        import inspect
+        try:
+            params = inspect.signature(p.stream).parameters
+        except (TypeError, ValueError):
+            params = {}
+        kwargs: dict[str, Any] = {}
+        if "client" in params:
+            kwargs["client"] = self.core.client
+        session = {"connects": 0}
+        self.ws_sessions[p.name] = session
+
+        def connect(url: str, **kw: Any):
+            session["connects"] += 1          # every connect after the first is a reconnect = a recording drop
+            return self.core.ws_connect(url, **kw)
+        if "connect" in params:
+            kwargs["connect"] = connect
+        elif hasattr(p, "_connect"):
+            # The adapter's documented hook (constructor `connect=` / attribute `_connect`): replace it with the
+            # core's allow-listed connect, so websocket egress never uses the adapter's own connector.
+            p._connect = connect
+        return p.stream(ids, **kwargs)
 
     async def _consume_stream(self, p: Any, ids: list[str]) -> None:
-        try:
-            it = p.stream(ids, client=self.core.client)
-        except TypeError:                     # adapter without the client parameter
-            it = p.stream(ids)
-        async for item in it:
+        async for item in self.open_stream(p, ids):
             self.handle_price_item(p, item)
+
+    def _stream_health(self, p: Any) -> tuple[bool, str | None]:
+        """(connected, last disconnect marker) from the adapter's freshness monitor, if it has one."""
+        fm = getattr(p, "freshness", None)
+        connected = getattr(p, "stream_connected", None)
+        if connected is None:
+            connected = getattr(fm, "connected", True) if fm is not None else True
+        errs = getattr(fm, "errors", None) or []
+        reconnects = max(0, self.ws_sessions.get(p.name, {}).get("connects", 0) - 1)
+        marker = f"{reconnects}|{getattr(fm, 'disconnects', '')}|{len(errs)}|{errs[-1] if errs else ''}"
+        return bool(connected), marker
+
+    def record_heartbeat(self, p: Any, ids: list[str], state: dict[str, Any]) -> bool:
+        """Write stream liveness to price coverage: provider-level and per instrument. A disconnect seen since the
+        previous heartbeat (or now) records an outage, so a drop is never bridged."""
+        core = self.core
+        now_ms = core.now_ms()
+        connected, marker = self._stream_health(p)
+        dropped = state.get("marker") is not None and marker != state.get("marker")
+        state["marker"] = marker
+        hb = core.s.recording_heartbeat_s
+        if connected and not dropped:
+            core.coverage.success(p.name, "prices", now_ms, hb)
+            for iid in ids:
+                core.coverage.success(p.name, "prices", now_ms, hb, iid=iid)
+            return True
+        reason = "trade stream disconnected" if not connected else "trade stream reconnected after a drop"
+        core.coverage.failure(p.name, "prices", now_ms, reason)
+        for iid in ids:
+            core.coverage.failure(p.name, "prices", now_ms, reason, iid=iid)
+        return False
+
+    async def _heartbeat_loop(self, p: Any, ids: list[str]) -> None:
+        state: dict[str, Any] = {}
+        while True:
+            self.record_heartbeat(p, ids, state)
+            await asyncio.sleep(self.core.s.recording_heartbeat_s)
+
+    def _ids_changed_coverage(self, p: Any, old: tuple[str, ...], new: list[str]) -> None:
+        for iid in set(old) - set(new):           # no longer recorded: close its interval so it is never bridged
+            self.core.coverage.stop(p.name, "prices", iid)
 
     async def _price_loop(self) -> None:
         core = self.core
@@ -186,6 +258,9 @@ class Monitor:
                     await asyncio.wait_for(self.ids_changed.wait(), timeout=30)
                 continue
             p = ps[0]
+            if getattr(self, "_prev_ids", None) is not None:
+                self._ids_changed_coverage(p, self._prev_ids, ids)
+            self._prev_ids = tuple(ids)
             try:
                 if self.need_backfill:
                     await self.backfill(p, ids)
@@ -193,7 +268,11 @@ class Monitor:
                 if getattr(p, "supports_stream", True):
                     stream_task = asyncio.create_task(self._consume_stream(p, ids))
                     change_task = asyncio.create_task(self.ids_changed.wait())
+                    hb_task = asyncio.create_task(self._heartbeat_loop(p, ids))
                     done, _ = await asyncio.wait({stream_task, change_task}, return_when=asyncio.FIRST_COMPLETED)
+                    hb_task.cancel()
+                    with contextlib.suppress(asyncio.CancelledError, Exception):
+                        await hb_task
                     for t in (stream_task, change_task):
                         if t not in done:
                             t.cancel()
@@ -216,6 +295,8 @@ class Monitor:
                 msg = getattr(e, "message", None) or type(e).__name__
                 core.tracker.fail(p.name, core.now_ms(), str(msg))
                 core.coverage.failure(p.name, "prices", core.now_ms(), f"stream: {msg}")
+                for iid in ids:
+                    core.coverage.failure(p.name, "prices", core.now_ms(), f"stream: {msg}", iid=iid)
                 # Fall back to polling while the stream is down, so the phone still gets ≥ 1 update/minute.
                 with contextlib.suppress(Exception):
                     await self.poll_prices_once(p, ids)
@@ -226,7 +307,7 @@ class Monitor:
         s = self.core.s
         res = self.core.db.purge(self.core.now_ms(), stories_days=s.retention_stories_days,
                                  coverage_days=s.retention_coverage_days, bars_days=s.retention_bars_days,
-                                 quotes_days=s.retention_quotes_days)
+                                 quotes_days=s.retention_quotes_days, watch_days=s.retention_watch_days)
         log.info("retention purge: %s", " ".join(f"{k}={v}" for k, v in res.items()))
         return res
 

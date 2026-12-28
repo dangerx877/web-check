@@ -4,6 +4,118 @@ Date: 2026-12-28 (UTC). Scope: `backend/minutelens_api/providers/prices/**`, `ba
 `backend/tests/prices/**`, `docs/providers-prices.md` and this file. I did not commit anything. I did not edit
 `providers/base.py`, the contract, or any service-api file.
 
+## Update 2026-12-28 (later): Finnhub free is now the primary price provider
+
+The user does not want Alpaca and chose Finnhub free. I followed contract §13 (including §13.6 and §13.8) and §14.
+
+### Changes
+
+- **`providers/prices/finnhub.py`** is new: `FinnhubPriceProvider`, name `finnhub`.
+  - `hosts` is `finnhub.io` and `ws.finnhub.io`. `history = "recorded"`.
+  - It exposes `last_dropped`, `freshness`, `builders`, `excluded_trades` and `coverage_note_since(dt)`.
+  - **Credentials:**
+    - `FINNHUB_API_KEY` from env or Docker secret. REST sends it only in the `X-Finnhub-Token` header.
+    - `FINNHUB_KEY_VIA_PROXY=1` makes REST send a dummy header for an injecting proxy. The websocket then refuses
+      with `provider_not_configured`, because a query token cannot be injected.
+    - `configured()` is False when neither is set.
+  - **Search:** `/stock/symbol?exchange=US`, cached for 24 h.
+    - The MIC comes from the `mic` field. Only US listing MICs are kept (XNAS, XNYS, ARCX, BATS, XASE, IEXG); OTC is
+      excluded.
+    - `type` maps as Common Stock → stock, ETP → etf, anything else → `unknown`.
+    - Malformed records are dropped and counted.
+  - **Quotes:** one `/quote` per symbol.
+    - `c` → `last_price`, `t` → `last_trade_at` (second precision), `pc` → `prev_regular_close` (unverified as the
+      official close).
+    - No volume, so `day_volume` is null.
+    - `c=0, t=0` (Finnhub's no-data answer) → `not_found`. A wrong MIC → `not_found`.
+  - **`bars()`** makes **no request**. It raises `ProviderError("provider_not_configured", "1-minute history not on
+    Finnhub free; served from recorded bars")`, and the core serves bars from its store.
+  - **`stream(ids, client=None)`:**
+    - Opens `wss://ws.finnhub.io?token=…` through `self._connect`, which is the attribute the core's
+      `guard_adapters` wraps (§13.8).
+    - Sends `{"type":"subscribe","symbol":…}` for each symbol, and ignores `ping` messages.
+    - Each trade message becomes a Quote (the latest trade per symbol in that message).
+    - Trades also feed `common.RecordedBarBuilder`, which implements §14:
+      - grouping by trade timestamp in ms; OHLC by trade-time order; volume is the sum of sizes;
+      - session from `calendar.py`;
+      - `partial` until end + 2 s, then `final`, using a 1 s receive tick so minutes close without new trades;
+      - a late trade for a finalized minute becomes `corrected` with `revision + 1`; no bar for empty minutes;
+      - minutes not observed in full (the connect minute, or a minute open at a disconnect) are never finalized.
+    - Malformed trades are dropped and counted. Trades carrying a code in `FINNHUB_EXCLUDED_CONDITIONS` are skipped
+      and counted. The default excludes nothing, because no official condition table was reachable.
+    - Errors:
+      - a websocket "Invalid API key" message, or a 401/403 handshake → `provider_not_configured`, not retried;
+      - a limit or subscription error → `forbidden`;
+      - a disconnect → backoff, reconnect, then `provider_unavailable` once reconnects are exhausted.
+  - **The token never reaches logs or error chains.** The URL is never logged. Connect and handshake failures are
+    turned into new errors outside the `except` block, so the library exception, whose text can contain the URL, is
+    not chained. A test checks `__cause__` and `__context__`.
+- **`common.check_response`:** an upstream **429 now raises `provider_unavailable`** (retryable, `retry_after_s`
+  from `Retry-After` or `X-RateLimit-Reset`, default 60 s), per contract §13.6. This applies to all adapters, and
+  the Alpaca and Massive tests were updated.
+- **`common.RecordedBarBuilder`** is new; it is shared code implementing §14.
+- **`build_price_providers(env)`** returns `[Finnhub]`, plus Alpaca only if `ALPACA_API_KEY_ID` and
+  `ALPACA_API_SECRET_KEY` are set, plus Massive only if `MASSIVE_API_KEY` is set. With default env the only hosts
+  are `finnhub.io` and `ws.finnhub.io`.
+- **Tests:** `tests/prices/test_prices_finnhub.py` (14 tests) and fixtures `finnhub_symbols.json`,
+  `finnhub_quote.json`, `finnhub_quote_unknown.json` and `finnhub_ws_session.json`. Shapes follow the Finnhub docs;
+  all values are synthetic and labelled. They cover:
+  - multiple trades per minute and per message;
+  - a minute with no trades → no bar;
+  - partial → final only after end + 2 s (not on the 14:06:01 tick, yes on the 14:06:02.5 tick);
+  - a late trade → `corrected` revision 1;
+  - a late first trade for an empty minute → `corrected` revision 1;
+  - the 09:30 and 16:00 boundaries on 2026-03-09 (EDT) and the DST Monday 2026-11-02 (EST);
+  - a malformed trade dropped and counted;
+  - excluded conditions;
+  - stale after more than 120 s in the regular session, and closed overnight;
+  - a disconnect drops the open minute; a late trade past retention;
+  - the token is absent from logs, errors and repr; a 401 handshake hides the URL;
+  - 429 → `provider_unavailable` with 60 s or the header value; 401 → `provider_not_configured`;
+  - missing key; proxy mode.
+
+### Live checks (dummy `X-Finnhub-Token`, so the proxy could inject the saved key)
+
+```
+curl -H "X-Finnhub-Token: dummy-proxy-injects" https://finnhub.io/api/v1/quote?symbol=AAPL
+  -> HTTP 401 {"error":"Invalid API key"}        (retried once at 2026-12-28T01:00:14Z: HTTP 401 again)
+curl ... https://finnhub.io/api/v1/stock/symbol?exchange=US
+  -> HTTP 401, 27 bytes {"error":"Invalid API key"}   (no list, so no count)
+curl ... "https://finnhub.io/api/v1/stock/candle?symbol=AAPL&resolution=1&from=1766674800&to=1766678400"
+  -> HTTP 401 {"error":"Invalid API key"}
+```
+
+The key was not injected, so I stopped there, as instructed. **Not verified live:**
+- that `/stock/candle` returns 403 on a free key;
+- the symbol count;
+- whether `pc` is the regular-session close;
+- the websocket: it cannot use header injection, so it cannot be verified from here.
+
+### Test results (this round)
+
+```
+cd backend && .venv/bin/python -m pytest tests/prices -q
+  -> 78 passed in 0.86s   (an earlier run in this round: 1 failed, 77 passed. The 401-handshake test found the
+     original exception, with the tokenized URL, still in __context__. Fixed by raising outside the except block.)
+.venv/bin/python -m pytest tests -q
+  -> 298 passed in 10.78s
+```
+
+### Open items from this round
+
+- **Recorded bars depend on `FINNHUB_API_KEY` in the backend.** Without it, in proxy mode, there are quotes but no
+  live trades and no bars.
+- **Venue coverage of Finnhub's free stream is unverified.** A third-party copy says IEX. Coverage notes say "not
+  confirmed".
+- **Condition codes:** if Finnhub documents US condition codes that must not update last/OHLC (e.g. odd-lot or
+  out-of-sequence prints), set `FINNHUB_EXCLUDED_CONDITIONS`. The default excludes nothing.
+- **Free-plan limits:** about 50 websocket symbols (3rd-party) and 60 REST calls/min. The core should cap watched
+  ids accordingly.
+- **Core work:** the core records the gaps (`recorded_since`, coverage `kind:"prices"`). The adapter does not see
+  backend downtime. `builders[sym].incomplete` counts the minutes it refused to finalize.
+
+---
+
 ## What I implemented
 
 ### `minutelens_api/calendar.py`

@@ -1,0 +1,92 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Includes an OTC listing (excluded), an ADR (asset_type unknown) and two malformed records.",
+ "source": "https://finnhub.io/docs/api/stock-symbols",
+ "checked": "2026-12-28",
+ "response": [
+  {
+   "currency": "USD",
+   "description": "APPLE INC",
+   "displaySymbol": "AAPL",
+   "figi": "BBG000B9XRY4",
+   "isin": null,
+   "mic": "XNAS",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "AAPL",
+   "symbol2": "",
+   "type": "Common Stock"
+  },
+  {
+   "currency": "USD",
+   "description": "SPDR S&P 500 ETF TRUST",
+   "displaySymbol": "SPY",
+   "figi": "BBG000BDTBL9",
+   "isin": null,
+   "mic": "ARCX",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "SPY",
+   "symbol2": "",
+   "type": "ETP"
+  },
+  {
+   "currency": "USD",
+   "description": "INTL BUSINESS MACHINES CORP",
+   "displaySymbol": "IBM",
+   "figi": "BBG000000000",
+   "isin": null,
+   "mic": "XNYS",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "IBM",
+   "symbol2": "",
+   "type": "Common Stock"
+  },
+  {
+   "currency": "USD",
+   "description": "BERKSHIRE HATHAWAY INC-CL B",
+   "displaySymbol": "BRK.B",
+   "figi": "BBG000000000",
+   "isin": null,
+   "mic": "XNYS",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "BRK.B",
+   "symbol2": "",
+   "type": "Common Stock"
+  },
+  {
+   "currency": "USD",
+   "description": "TAIWAN SEMICONDUCTOR-SP ADR",
+   "displaySymbol": "TSM",
+   "figi": "BBG000000000",
+   "isin": null,
+   "mic": "XNYS",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "TSM",
+   "symbol2": "",
+   "type": "ADR"
+  },
+  {
+   "currency": "USD",
+   "description": "NESTLE SA-SPONS ADR",
+   "displaySymbol": "NSRGY",
+   "figi": "BBG000000000",
+   "isin": null,
+   "mic": "OOTC",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "NSRGY",
+   "symbol2": "",
+   "type": "ADR"
+  },
+  {
+   "currency": "USD",
+   "description": "MALFORMED RECORD",
+   "displaySymbol": "BAD SYMBOL!",
+   "figi": "BBG000000000",
+   "isin": null,
+   "mic": "XNAS",
+   "shareClassFIGI": "BBG001000000",
+   "symbol": "BAD SYMBOL!",
+   "symbol2": "",
+   "type": "Common Stock"
+  },
+  "not-an-object"
+ ]
+}

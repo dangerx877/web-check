@@ -84,11 +84,14 @@ def test_websocket_guard():
 
 def test_real_adapters_discovered_and_hosts_unioned():
     reg = Registry.load({})
-    assert {p.name for p in reg.prices} >= {"alpaca"}
+    assert reg.prices[0].name == "finnhub"           # contract §14: Finnhub is the primary price source
     assert len(reg.news) >= 3
     hosts = reg.allowed_hosts()
-    assert "data.alpaca.markets" in hosts and all("/" not in h for h in hosts)
+    assert "ws.finnhub.io" in hosts and all("/" not in h for h in hosts)
+    assert "data.alpaca.markets" not in hosts or any(p.name == "alpaca_news" for p in reg.news)
     assert reg.configured_prices() == []            # no keys in this env -> nothing configured, nothing faked
+    reg2 = Registry.load({"FINNHUB_API_KEY": "dummy-finnhub-key", "MASSIVE_API_KEY": "dummy-massive"})
+    assert [p.name for p in reg2.configured_prices()][0] == "finnhub"
 
 
 def test_demo_providers_refused():

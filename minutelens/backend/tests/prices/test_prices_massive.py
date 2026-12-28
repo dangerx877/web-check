@@ -140,7 +140,7 @@ async def test_rate_limit_server_error_and_plan_forbidden(caplog):
             with pytest.raises(ProviderError) as ei:
                 await p.quotes(client, ["XNAS:AAPL"])
             codes.append((ei.value.code, ei.value.retryable, ei.value.retry_after_s))
-    assert codes == [("rate_limited", True, 12.0), ("provider_unavailable", True, None), ("forbidden", False, None)]
+    assert codes == [("provider_unavailable", True, 12.0), ("provider_unavailable", True, None), ("forbidden", False, None)]
     for s in SECRETS:
         assert s not in caplog.text
 

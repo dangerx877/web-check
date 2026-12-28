@@ -15,7 +15,7 @@ from .auth import AuthService
 from .cache import TTLCache
 from .config import Settings
 from .db import Database
-from .egress import blocked_counter
+from .egress import blocked_counter, make_ws_connect
 from .errors import ApiError, from_provider_error
 from .events import EventBus
 from .feeds import FeedTracker, MarketClock, _calendar_module, feed_dict
@@ -82,6 +82,10 @@ class Core:
         self.budget = DailyBudget(settings.provider_daily_budget)
         self.breakers: dict[str, CircuitBreaker] = {}
         self.tracker.listeners.append(self._on_health_change)
+        # Contract §13.8: the websocket hook handed to price adapters (allow-listed, token-safe errors).
+        self.ws_connect = make_ws_connect(registry.allowed_hosts(), proxy=settings.egress_proxy)
+        self.partial_bars: dict[str, dict[str, Any]] = {}     # forming bar per instrument (recorded adapters)
+        self.watch_dropped = 0
 
     # ---- helpers -----------------------------------------------------------------------------------------
     def now(self) -> dt.datetime:
@@ -96,8 +100,16 @@ class Core:
         return self.breakers[name]
 
     def _on_health_change(self, provider: str, healthy: bool) -> None:
-        self.bus.publish("status", {"provider": provider, "healthy": healthy,
-                                    "outage": self.tracker.outage(provider),
+        # Contract §13.5 SSE status event: {provider, mode, as_of, outage}.
+        p = next((x for x in [*self.registry.prices, *self.registry.news] if x.name == provider), None)
+        if p is not None and p in self.registry.prices:
+            f = self.price_feed(p, None)
+        elif p is not None:
+            f = self.news_feed(p)
+        else:
+            f = {"mode": "stale", "as_of": None}
+        self.bus.publish("status", {"provider": provider, "mode": f["mode"], "as_of": f["as_of"],
+                                    "outage": self.tracker.outage(provider), "healthy": healthy,
                                     "at": timeutil.fmt_ms(self.now())})
 
     def charge(self, device_id: str | None, calls: int = 1) -> None:
@@ -223,10 +235,42 @@ class Core:
         if sum(1 for d in days if d.status in ("open", "early_close")) > 5:
             raise ApiError("invalid_input", "At most 5 trading days of 1-minute bars per call.")
 
+    def recording_max_gap_ms(self) -> int:
+        return int((2 * self.s.recording_heartbeat_s + 10) * 1000)
+
+    def recorded_bars(self, p: Any, instrument_id: str, start: dt.datetime, end: dt.datetime, sessions: list[str],
+                      adjustment: str) -> dict[str, Any]:
+        # Contract §14: bars our backend built from the provider's real trade stream. No trades -> no bar;
+        # recording gaps are reported by /v1/coverage?kind=prices&id=... and never bridged.
+        if adjustment != "raw":
+            raise ApiError("invalid_input", "Recorded bars are raw trade prices; split adjustment is not available.")
+        s_ms, e_ms = timeutil.to_ms(start), timeutil.to_ms(end)
+        feed = self.price_feed(p, None)
+        since = self.coverage.recorded_since(p.name, instrument_id, self.now_ms(), self.recording_max_gap_ms())
+        since_s = timeutil.fmt(timeutil.from_ms(since), "second") if since is not None else None
+        if callable(getattr(p, "coverage_note_since", None)):
+            note = p.coverage_note_since(timeutil.from_ms(since) if since is not None else None)
+        else:
+            note = feed.get("coverage_note") or f"{p.name} trade stream, bars built by your MinuteLens server"
+            if since_s:
+                note = f"{note} since {since_s}"
+        if since_s is None:
+            note = f"{note} (this instrument is not being recorded right now)"
+        feed["coverage_note"] = note
+        bars = [{**b, "feed": feed} for b in self.market.get_bars(p.name, instrument_id, s_ms, e_ms)]
+        part = self.partial_bars.get(instrument_id)
+        if part is not None and s_ms <= timeutil.to_ms(timeutil.parse(part["start"])) < e_ms \
+                and not any(b["start"] == part["start"] for b in bars):
+            bars.append({**part, "feed": feed})
+        return {"instrument_id": instrument_id, "adjustment": "raw", "sessions": sessions,
+                "bars": [b for b in bars if b["session"] in sessions], "feed": feed, "recorded_since": since_s}
+
     async def get_bars(self, instrument_id: str, start: dt.datetime, end: dt.datetime, sessions: list[str],
                        adjustment: str, device_id: str | None) -> dict[str, Any]:
         self._check_trading_days(start, end)
         p = self.primary_price()
+        if is_recorded(p):
+            return self.recorded_bars(p, instrument_id, start, end, sessions, adjustment)
         key = ("bars", p.name, instrument_id, start, end, adjustment)
         hit = self.cache.get(key)
         if hit is None:
@@ -312,10 +356,10 @@ class Core:
                                          if s["story_id"] != story_id]}
 
     # ---- coverage / status ---------------------------------------------------------------------------------
-    def coverage_report(self, start: dt.datetime, end: dt.datetime, provider: str | None, kind: str | None
-                        ) -> dict[str, Any]:
+    def coverage_report(self, start: dt.datetime, end: dt.datetime, provider: str | None, kind: str | None,
+                        instrument_id: str | None = None) -> dict[str, Any]:
         entries: list[tuple[str, str, bool]] = []
-        if kind in (None, "news"):
+        if kind in (None, "news") and instrument_id is None:
             entries += [(p.name, "news", self.registry.is_configured(p)) for p in self.registry.news]
         if kind in (None, "prices"):
             entries += [(p.name, "prices", self.registry.is_configured(p)) for p in self.registry.prices]
@@ -323,7 +367,8 @@ class Core:
             entries = [e for e in entries if e[0] == provider]
             if not entries:
                 raise ApiError("not_found", "Unknown provider.")
-        return {"coverage": self.coverage.report(entries, timeutil.to_ms(start), timeutil.to_ms(end), self.now_ms())}
+        return {"coverage": self.coverage.report(entries, timeutil.to_ms(start), timeutil.to_ms(end), self.now_ms(),
+                                                 iid=instrument_id or "")}
 
     def status(self, device_id: str) -> dict[str, Any]:
         out = []
@@ -359,6 +404,7 @@ class Core:
                             "searchable": getattr(p, "searchable", None) if kind == "news" else None,
                             "search_mode": _str_or_none(getattr(p, "search_mode", None)) if kind == "news" else None,
                             "last_dropped": _dropped(p),
+                            "history": getattr(p, "history", None) if kind == "prices" else None,
                             **self._freshness(p),
                             "coverage_note": getattr(p, "coverage_note", None),
                             "outage": self.tracker.outage(p.name)})
@@ -367,7 +413,23 @@ class Core:
                 "retention_days": {"stories": self.s.retention_stories_days, "coverage": self.s.retention_coverage_days,
                                    "bars": self.s.retention_bars_days, "quotes": self.s.retention_quotes_days},
                 "device_id": device_id,
-                "provider_budget": {"used_today": self.budget.used(device_id), "daily_limit": self.budget.limit}}
+                "provider_budget": {"used_today": self.budget.used(device_id), "daily_limit": self.budget.limit},
+                "watched_ids": len(self.watched_ids()), "watched_ids_dropped": self.watch_dropped}
+
+    def watched_ids(self) -> list[str]:
+        # Union of MINUTELENS_WATCH_IDS, every enrolled device's watchlist (sent on stream connect) and open streams,
+        # capped at max_watch_ids (configured ids first, then most recently sent).
+        ordered: list[str] = []
+        for i in [*self.s.watch_ids,
+                  *self.market.watched_union(self.now_ms(), self.s.retention_watch_days * 86_400_000),
+                  *sorted(self.bus.subscribed_ids())]:
+            if i not in ordered:
+                ordered.append(i)
+        dropped = max(0, len(ordered) - self.s.max_watch_ids)
+        changed, self.watch_dropped = dropped != self.watch_dropped, dropped
+        if dropped and changed:
+            log.warning("watched ids capped at %d (%d not streamed)", self.s.max_watch_ids, self.watch_dropped)
+        return ordered[: self.s.max_watch_ids]
 
 
     def _freshness(self, p: Any) -> dict[str, Any]:
@@ -392,6 +454,11 @@ def _safe_msg(e: Exception) -> str:
         return {"provider_unavailable": "provider unavailable", "rate_limited": "provider quota exhausted",
                 "provider_not_configured": "provider not configured"}.get(code, code)
     return f"{type(e).__name__}"
+
+
+def is_recorded(p: Any) -> bool:
+    # Contract §14: the adapter has no 1-minute history; bars come from our own recording of its trade stream.
+    return getattr(p, "history", None) == "recorded"
 
 
 def _search_mode(p: Any) -> str:

@@ -1,0 +1,12 @@
+// Local workaround only (not committed): Maven Central returned HTTP 429 for large Robolectric jars.
+// Resolves Maven Central artifacts from Google's official Maven Central mirror first.
+settingsEvaluated { settings ->
+    def repos = settings.dependencyResolutionManagement.repositories
+    def m = repos.maven {
+        name = "MavenCentralGoogleMirror"
+        url = "https://maven-central.storage-download.googleapis.com/maven2/"
+        content { includeGroupByRegex("org\\.robolectric.*") }
+    }
+    repos.remove(m)
+    repos.addFirst(m)
+}

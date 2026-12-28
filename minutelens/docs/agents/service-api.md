@@ -137,19 +137,72 @@ passed through labelled `partial` and never cached. Gaps are never filled.
   - On demand from `/v1/news/search`: providers with `search_mode` "keyword" when `q` is given, or "keyword" /
     "symbol" for ids only. Results are cached for 60 s.
   - New stories then go through `matching.match(raw, instruments)` and `clustering.decide(draft, recent 72 h)`.
-- Prices: `stream(ids, client=shared_client)`, wrapped by the websocket guard. If it fails, the core polls quotes
-  every `MINUTELENS_QUOTE_POLL_S` and backfills bars from the last stored bar (≤ 6 h, ≤ 10 ids per poll). It always
-  backfills after a reconnect.
+- Prices:
+  - **Finnhub is primary.** The registry puts `finnhub*` first unless `MINUTELENS_PRICE_PROVIDERS` is set. Its key
+    comes from `FINNHUB_API_KEY` or `/run/secrets/finnhub_api_key`. Alpaca and Massive are built only when their
+    keys are present.
+  - The core calls `stream(ids, client=shared_client)` and hands the adapter the core's websocket connect
+    (§13.8).
+    - It is passed as `connect=` when `stream()` accepts it. Otherwise it is set as the adapter's documented
+      `_connect` hook, which is what Finnhub's constructor `connect=` stores and its docstring says the core
+      replaces.
+    - The adapter's own connector is never used.
+  - If the stream fails, the core polls quotes every `MINUTELENS_QUOTE_POLL_S`. For adapters with history, it also
+    backfills bars from the last stored bar (≤ 6 h, ≤ 10 ids per poll) and always after a reconnect.
+
+## Recorded bars (contract §14, Finnhub free)
+
+- **Storage:** for an adapter with `history == "recorded"`:
+  - streamed final and corrected bars are stored in `bar_cache` (`revision = max(stored + 1, incoming)`);
+  - the forming `partial` bar is kept in memory only;
+  - `/v1/bars` is served from the store, plus the current partial, with `recorded_since` and a `coverage_note` from
+    the adapter's `coverage_note_since()`;
+  - `bars()` is never called, and backfill is skipped: a gap stays a gap;
+  - `adjustment=split` returns `invalid_input`.
+- **Recording coverage:**
+  - A heartbeat (every `recording_heartbeat_s`, 10 s) writes `kind:"prices"` coverage provider-level and **per
+    instrument** (`coverage.instrument_id`) while the stream task runs and the adapter's `freshness.connected` is
+    true.
+  - These count as a drop: `connected == false`, a reconnect (a second call of the core's connect hook in the same
+    stream session), or a stream exception. A drop records an outage immediately, so a gap is never bridged.
+  - Consecutive heartbeats more than `2 × 10 + 10 s` apart start a new interval. Backend downtime therefore shows
+    as a gap ("not monitored").
+  - An id removed from the stream has its interval closed.
+  - Quote polling never counts as recording.
+  - The API is `/v1/coverage?kind=prices&id=XNAS:AAPL` (new optional `id`). `recorded_since` is the start of the
+    still-open covered interval for that id, or `null`.
+- **Watchlist:**
+  - The ids the phone sends on `/v1/stream` connect replace that device's rows in the new `watched_ids` table.
+  - The streamed set is `MINUTELENS_WATCH_IDS` ∪ the union over non-revoked devices (rows newer than
+    `MINUTELENS_RETENTION_WATCH_DAYS`, default 30) ∪ open streams.
+  - It is capped at `MINUTELENS_MAX_WATCH_IDS` (50), with configured ids first and then the most recently sent.
+    The capped count appears in `/v1/status.watched_ids_dropped`.
+  - It is persisted, so recording resumes at boot.
+  - Rows are purged by retention, on revoke (excluded at once, deleted at the next purge) and by
+    `admin purge --device`.
+  - `docs/privacy.md` states this.
+- **Websocket token:** Finnhub's websocket takes the key as `?token=`.
+  - The core's connect hook checks wss, port 443 and the allow-list before connecting, logs only the host, and
+    disables env proxies (`proxy=None`).
+  - It wraps the connection so any connect error is re-raised as `ConnectionError` carrying the host and the
+    redacted text, `from None` (no chained exception holding the URL).
+  - The log filter redacts `token=` values and the registered key.
+- **SSE (§13.5):**
+  - `status` events carry `{provider, mode, as_of, outage}`, plus `healthy` and `at`.
+  - `closing` is `access_expired`, `revoked`, `shutdown` (max duration or slow consumer, with `reason`) or
+    `too_many_streams`. The third concurrent stream now gets a 200 SSE response containing only
+    `{closing: "too_many_streams"}`.
 
 ## Commands run and actual results (2026-12-28, Python 3.13.18, in `backend/`)
 
 | Command | Result |
 |---|---|
-| `.venv/bin/python -m pytest tests/core -q` | **104 passed** in 6.41 s |
-| `.venv/bin/python -m pytest -q` (whole backend, including price-feed and news-feed tests) | **276 passed** in 7.67 s |
+| `.venv/bin/python -m pytest tests/core -q` (after the §14 work) | **112 passed** in 9.90 s |
+| `.venv/bin/python -m pytest -q` (whole backend, including price-feed and news-feed tests, after §14) | **298 passed** in 10.94 s (an earlier run the same minute showed 3 warnings from the prices tests while price-feed was editing them; the rerun had none) |
+| Earlier, before §14 | 104 core / 276 total passed |
 | `pip-compile --generate-hashes … -o requirements.lock pyproject.toml` | 27 pinned packages with hashes |
 | `pip-audit -r requirements.lock --require-hashes --disable-pip` | "No known vulnerabilities found" |
-| `docker compose config -q` and `docker compose --profile caddy config -q`, on a scratch copy with `.env` and empty secret files | OK |
+| `docker compose config -q` and `docker compose --profile caddy config -q`, on a scratch copy with `.env` and empty secret files | OK, rerun after the Finnhub secrets change |
 
 Smoke run: `python -m minutelens_api` on 127.0.0.1:8765, no keys, then `admin enroll`, then
 `POST /v1/auth/enroll`. Results:
@@ -184,6 +237,7 @@ Test coverage by area, all in `tests/core/`:
 | Data | Outage → 503 with no data; stale with last real quote; not configured; stale rule; closed market; retries and breaker; upstream 429 not retried; bars sessions, gaps, partial; revision monotonic; search; calendar (Thanksgiving holiday, early close); status |
 | News and coverage | Stamping and update merge; acceptance counting; search, sanitization and clustering; cursor pagination and binding; news outage; coverage gaps; poll gap and future; retention purge; CLI purge/wipe |
 | SSE and monitor | Resume after Last-Event-ID with filtering; resync; live events ordered; close at expiry; close on revoke; 2-stream cap; backfill after reconnect; stream failure → fallback poll plus backfill plus outage coverage |
+| Recorded bars (`test_recorded.py`) | Served from the store with `recorded_since`; no-trade minute absent; corrected revision; partial; split rejected; provider `bars()` never called. Stream drop and reconnect recorded as gaps, never bridged, per id and provider-level; `recorded_since` restarts. Backend downtime is a gap; a removed id's interval is closed. Watchlist persisted, unioned across devices, capped, excluded on revoke, expired by retention and purged. The price loop uses the core's connect hook and records bars and coverage. The ws hook enforces the allow-list, and `?token=TESTSECRET123` never appears in exceptions, causes or captured logs. Real registry puts Finnhub first. |
 
 ## Open issues and not verified
 
@@ -192,7 +246,12 @@ Test coverage by area, all in `tests/core/`:
 - The 30 s refresh grace pair is held in process memory. Run a **single** uvicorn worker, which is the default.
   After a restart inside the grace window, the previous token gets a plain 401 instead of the pair. The device is
   not revoked.
-- The websocket guard patches the adapters' private `_connect` attribute. See the proposal below.
+- Finnhub's adapter takes the hook through its constructor `connect=` / `_connect`, not through `stream()`, and the
+  factory builds it without one. The core therefore sets `_connect` to its own hook before each stream session.
+  This works, but `stream(…, connect=)` or the factory taking `connect=` would be cleaner (price-feed).
+- **Live Finnhub not verified:** there is no Finnhub key in this sandbox, and the adapter notes that a proxy cannot
+  add the websocket query token. Recording was tested only with a fake stream shaped like the adapter.
+- Recorded history exists only while the server runs. Restarts and stream drops are gaps. Up to 50 instruments.
 - Per-IP limits behind `tailscale serve` see a single IP (the Docker gateway); per-device limits still apply. Behind
   Caddy, `MINUTELENS_TRUSTED_PROXIES=172.28.0.10` makes the real client IP count.
 - In price fallback polling, bars are backfilled for at most 10 watched ids per poll to stay within quotas. More ids
@@ -202,6 +261,15 @@ Test coverage by area, all in `tests/core/`:
 - Docker secrets files must be owned by uid 10001 with mode 0400; the README covers this.
 
 ## Proposed contract changes (for the lead)
+
+All 9 below were adopted as §13. New since §14:
+
+10. `/v1/coverage` takes an optional `id=<instrument_id>` for per-instrument price-recording coverage (implies
+    `kind=prices`).
+11. `/v1/status` gains `watched_ids` and `watched_ids_dropped` (the cap), and `providers[].history`.
+12. The SSE `closing: "shutdown"` event carries an optional `reason` (`max_duration` or `slow_consumer`).
+
+Original proposals (now §13):
 
 1. **Response envelopes:** adopt the shapes in the endpoint table above, in §8. The contract defines the objects but
    not the wrappers.

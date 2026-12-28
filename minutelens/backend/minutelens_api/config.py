@@ -32,6 +32,7 @@ class Settings:
     retention_coverage_days: int = 90
     retention_bars_days: int = 30
     retention_quotes_days: int = 7
+    retention_watch_days: int = 30           # watched ids a device has not re-sent for this long are dropped
     purge_interval_s: int = 6 * 3600
     # limits
     max_body_bytes: int = 16 * 1024
@@ -62,6 +63,8 @@ class Settings:
     quote_poll_s: float = 60.0
     news_lookback_s: int = 15 * 60
     watch_ids: list[str] = field(default_factory=list)
+    max_watch_ids: int = 50                  # cap on the union streamed (Finnhub free websocket symbol limit)
+    recording_heartbeat_s: float = 10.0      # how often stream liveness is written to price coverage
     price_providers: list[str] = field(default_factory=list)   # order = priority; empty = all discovered
     news_providers: list[str] = field(default_factory=list)
     # sse
@@ -92,6 +95,8 @@ class Settings:
         s.retention_coverage_days = _int("MINUTELENS_RETENTION_COVERAGE_DAYS", s.retention_coverage_days)
         s.retention_bars_days = _int("MINUTELENS_RETENTION_BARS_DAYS", s.retention_bars_days)
         s.retention_quotes_days = _int("MINUTELENS_RETENTION_QUOTES_DAYS", s.retention_quotes_days)
+        s.retention_watch_days = _int("MINUTELENS_RETENTION_WATCH_DAYS", s.retention_watch_days)
+        s.max_watch_ids = _int("MINUTELENS_MAX_WATCH_IDS", s.max_watch_ids)
         s.rl_device_capacity = _float("MINUTELENS_RL_DEVICE_CAPACITY", s.rl_device_capacity)
         s.rl_device_rate = _float("MINUTELENS_RL_DEVICE_RATE", s.rl_device_rate)
         s.rl_ip_capacity = _float("MINUTELENS_RL_IP_CAPACITY", s.rl_ip_capacity)

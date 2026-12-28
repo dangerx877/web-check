@@ -1,0 +1,131 @@
+{
+ "_note": "Shape from the official docs URL in 'source'; all values synthetic. Connected at 14:04:30Z. 14:04 began before the connection (never final); 14:06 and 14:07 have no trades; one malformed trade; one late trade for the finalized 14:05 minute.",
+ "source": "https://finnhub.io/docs/api/websocket-trades",
+ "checked": "2026-12-28",
+ "response": [
+  [
+   "2026-03-09T14:04:40Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 100.2,
+      "t": 1773065075000,
+      "v": 3,
+      "c": [
+       "1"
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:05:01Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 100.0,
+      "t": 1773065100100,
+      "v": 10,
+      "c": [
+       "1"
+      ]
+     },
+     {
+      "s": "AAPL",
+      "p": 101.0,
+      "t": 1773065100500,
+      "v": 5,
+      "c": [
+       "1",
+       "12"
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:05:20Z",
+   {
+    "type": "ping"
+   }
+  ],
+  [
+   "2026-03-09T14:05:30Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 99.5,
+      "t": 1773065129900,
+      "v": 20
+     },
+     {
+      "s": "AAPL",
+      "p": "x",
+      "t": 1773065129950,
+      "v": 1
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:05:59Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 100.5,
+      "t": 1773065158000,
+      "v": 1
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:06:01Z",
+   null
+  ],
+  [
+   "2026-03-09T14:06:02.500Z",
+   null
+  ],
+  [
+   "2026-03-09T14:06:10Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 102.0,
+      "t": 1773065159500,
+      "v": 4
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:08:03Z",
+   {
+    "type": "trade",
+    "data": [
+     {
+      "s": "AAPL",
+      "p": 103.0,
+      "t": 1773065281000,
+      "v": 7
+     }
+    ]
+   }
+  ],
+  [
+   "2026-03-09T14:09:05Z",
+   null
+  ]
+ ]
+}
