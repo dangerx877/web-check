@@ -8,3 +8,8 @@ __pycache__/
 *.jks
 .env
 secrets/
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties

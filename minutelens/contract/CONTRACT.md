@@ -135,7 +135,59 @@ benchmark bars (`ARCX:SPY`).
 ## 11. Security baseline
 
 - Provider keys live only on the backend (env or Docker secrets). They are never in the APK, the repo, logs or backups.
-- The phone stores its tokens encrypted with an Android Keystore AES-GCM key. `allowBackup=false`, or backup rules
-  exclude all data.
+- The phone stores its tokens encrypted with an Android Keystore AES-256-GCM key. It sets `allowBackup=false`
+  **and** has `dataExtractionRules` plus `fullBackupContent` that exclude everything (Android 12+ device transfer).
 - There is no shared password. Devices enrol with one-time codes.
 - The backend only makes outbound requests to an allow-list of provider hosts, over HTTPS with verification on.
+
+## 12. Security amendments (from docs/security-review.md, Phase 1) — normative
+
+- **Tokens (SR-02):**
+  - Access and refresh tokens are opaque 256-bit random values (base64url), not JWTs. The server stores SHA-256 hashes only.
+  - Revocation and logout take effect on the next request. Sessions have an absolute cap of 90 days.
+- **Enrollment codes (SR-01):**
+  - At least 100 bits of entropy (20 Crockford-base32 characters, shown in groups). Stored hashed and consumed atomically.
+  - Unknown, used and expired codes all return the same `unauthenticated` error.
+  - Attempts are limited to 5/min per IP and 30/hour globally. The CLI prints the code to the terminal only and never logs it.
+- **Refresh (SR-03):**
+  - Rotation is atomic. Presenting the immediately-previous refresh token within 30 s returns the same new pair (race grace).
+  - Any older reuse revokes the device. The phone serialises refreshes behind one mutex.
+- **Stream (SR-04):**
+  - Bearer header only; never a token in the URL.
+  - The server closes the stream at access expiry (the phone reconnects after refresh) and within 60 s of revocation.
+  - At most 2 concurrent streams per device. `Last-Event-ID` must be a decimal of at most 20 digits.
+- **Limits (SR-10):**
+
+| Input | Limit |
+|---|---|
+| ids | `^[A-Z]{4}:[A-Z0-9.\-]{1,12}$`, at most 50 per request |
+| q | at most 200 chars, NFC, no control characters |
+| limit | 1–200 (news), 1–50 (search) |
+| cursor | opaque and HMAC-signed by the server |
+| from/to | RFC 3339; bars span at most 5 trading days per call; news at most 31 days per call; correlation range at most 90 days |
+| device_name | at most 64 printable chars |
+| body | at most 16 KiB |
+
+  Rate limits are per device: 120 requests/min and a provider-call budget per day (configurable, default 5 000), which
+  returns `rate_limited`.
+- **URLs (SR-12, SR-13):**
+  - The backend never fetches, resolves or previews article URLs.
+  - A URL is valid only if it is `https`, has no userinfo, does not use an IP-literal host, uses port 443 or the default, and
+    is at most 2 048 chars. Invalid URLs are dropped.
+  - The phone shows the host in its punycode form and opens links only on tap through `ACTION_VIEW`. There is no WebView.
+- **Text (SR-14):**
+  - HTML is stripped with a real parser and entities decoded.
+  - Control, zero-width and bidi-override characters are removed, and the text is NFC-normalised.
+  - The phone renders with plain `Text(String)`, with no autolink.
+- **Egress (SR-06, SR-16):**
+  - Adapters use only the shared client the core passes in. It allows https on port 443 to the declared hosts only, with
+    redirects off and timeouts on.
+  - Response bodies are capped (default 10 MiB after decompression). Invalid records are dropped and counted, never repaired.
+- **Logging (SR-07):** the `httpx` and `httpcore` loggers are at WARNING. A redaction filter covers tokens, keys and
+  query values, the access log omits query strings, and logs are kept for at most 14 days.
+- **Privacy (SR-17, SR-18):**
+  - The server sees the symbols and queries the phone requests. Retention is published in `docs/privacy.md` and shown in
+    the app's "What the server keeps" screen.
+  - Sign-out revokes the server session (best effort), then always deletes the tokens and the Keystore key.
+  - "Delete all data" also deletes the watchlist, caches and settings. The admin CLI can `purge` server data and
+    `revoke --all`.
