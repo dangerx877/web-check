@@ -34,7 +34,7 @@ class Instrument:
     mic: str
     exchange_name: str
     name: str
-    asset_type: Literal["stock", "etf"]
+    asset_type: Literal["stock", "etf", "unknown"]   # unknown: provider gives no ETF flag
     country: str = "US"
     currency: str = "USD"
     sector: str | None = None
@@ -128,7 +128,7 @@ class PriceProvider(Protocol):
     async def quotes(self, client: httpx.AsyncClient, ids: list[str]) -> tuple[list[Quote], Feed]: ...
     async def bars(self, client: httpx.AsyncClient, instrument_id: str, start: dt.datetime, end: dt.datetime,
                    adjustment: Literal["raw", "split"]) -> tuple[list[Bar], Feed]: ...
-    def stream(self, ids: list[str]) -> AsyncIterator[Quote | Bar]: ...   # may raise ProviderError("provider_unavailable") if unsupported
+    def stream(self, ids: list[str], client: httpx.AsyncClient | None = None) -> AsyncIterator[Quote | Bar]: ...   # may raise ProviderError("provider_unavailable") if unsupported
 
 
 class NewsProvider(Protocol):

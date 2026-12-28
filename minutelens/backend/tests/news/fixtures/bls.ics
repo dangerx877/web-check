@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SYNTHETIC fixture shaped like the BLS release calendar (bls.ics)//EN
+X-WR-CALNAME:BLS Release Calendar (synthetic)
+BEGIN:VEVENT
+UID:synthetic-cpi-2026-12@bls.example
+DTSTART;TZID=US-Eastern:20261210T083000
+DTEND;TZID=US-Eastern:20261210T083000
+SUMMARY:Consumer Price Index for November 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:synthetic-empsit-2026-07@bls.example
+DTSTART;TZID=US-Eastern:20260702T083000
+SUMMARY:Employment Situation for June 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:synthetic-future@bls.example
+DTSTART;TZID=US-Eastern:20270113T083000
+SUMMARY:Consumer Price Index for December 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:synthetic-dateonly@bls.example
+DTSTART;VALUE=DATE:20261215
+SUMMARY:County Employment and Wages for Second Quarter\, 2026 <script>x</script>
+END:VEVENT
+BEGIN:VEVENT
+UID:synthetic-unknown-tz@bls.example
+DTSTART;TZID=Mars/Olympus:20261216T083000
+SUMMARY:Unknown zone is dropped
+END:VEVENT
+BEGIN:VEVENT
+UID:synthetic-folded@bls.example
+DTSTART:20261217T100000
+SUMMARY:Job Openings and Labor Turnover Summa
+ ry for October 2026
+END:VEVENT
+END:VCALENDAR

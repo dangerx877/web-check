@@ -1,0 +1,8 @@
+{"articles": [
+ {"url": "https://www.example-world.com/2026/03/09/ceasefire-talks", "url_mobile": "", "title": "Ceasefire talks resume as oil prices fall",
+  "seendate": "20260309T141500Z", "socialimage": "", "domain": "example-world.com", "language": "English", "sourcecountry": "United States"},
+ {"url": "https://news.example.org/markets/fed-holds", "url_mobile": "", "title": "Markets steady &amp; calm ahead of Fed decision",
+  "seendate": "20260309T143000Z", "socialimage": "", "domain": "news.example.org", "language": "English", "sourcecountry": "United Kingdom"},
+ {"url": "ftp://bad.example.com/x", "title": "ftp dropped", "seendate": "20260309T143000Z", "domain": "bad.example.com"},
+ {"url": "https://www.example-world.com/late", "title": "Bad seendate", "seendate": "2026-03-09", "domain": "example-world.com"}
+]}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+<!-- SYNTHETIC fixture shaped like https://www.federalreserve.gov/feeds/press_monetary.xml -->
+<channel>
+<title>FRB: Press Release - Monetary Policy (synthetic)</title>
+<link>https://www.federalreserve.gov/feeds/press_monetary.html</link>
+<item>
+<title>Federal Reserve issues FOMC statement</title>
+<link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm</link>
+<description>Synthetic &lt;b&gt;statement&lt;/b&gt;.</description>
+<pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate>
+<guid>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm</guid>
+</item>
+<item>
+<title>Off-site link rejected</title>
+<link>https://evil.example.com/phish</link>
+<pubDate>Wed, 09 Dec 2026 19:05:00 GMT</pubDate>
+</item>
+<item>
+<title>Minutes of the Federal Open Market Committee</title>
+<link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261117a.htm</link>
+<pubDate>Tue, 17 Nov 2026 14:00:00 -0500</pubDate>
+</item>
+</channel>
+</rss>

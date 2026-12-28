@@ -6,7 +6,7 @@ Owner: lead engineer. Agents read this; changes go through the lead. Everything 
 
 - `instrument_id` = `"<MIC>:<SYMBOL>"`, e.g. `XNAS:AAPL`, `ARCX:SPY`, `XNYS:IBM`. The MIC is the ISO 10383
   primary listing venue. US only in v1, but never assume US in code: always carry `mic`, `country`, `currency`.
-- Instrument: `{instrument_id, symbol, mic, exchange_name, country:"US", currency:"USD", asset_type:"stock"|"etf",
+- Instrument: `{instrument_id, symbol, mic, exchange_name, country:"US", currency:"USD", asset_type:"stock"|"etf"|"unknown",
   name, sector?, industry?, aliases:[string], cik?, figi?, active:bool}`.
 
 ## 2. Time
@@ -24,16 +24,18 @@ Owner: lead engineer. Agents read this; changes go through the lead. Everything 
 ## 3. Sessions and calendar
 
 - `session`: `pre` (04:00–09:30 ET), `regular` (09:30–16:00 ET, or early close), `post` (16:00–20:00 ET), `closed`.
-- `GET /v1/calendar?from&to` returns days `{date, status:"open"|"holiday"|"early_close", regular_open_utc,
+- `GET /v1/calendar?from&to` returns every calendar day `{date, status:"open"|"holiday"|"early_close"|"weekend", regular_open_utc,
   regular_close_utc, pre_open_utc, post_close_utc}` from the exchange calendar, never derived by guessing.
 - Halts: `halts:[{instrument_id, start, end?, reason}]` when the provider supplies them; otherwise "not reported".
+  The v1 adapters do not report halts, so the phone shows "Halts: not reported by this feed".
 
 ## 4. Prices
 
 Bar: `{instrument_id, start, end, open, high, low, close, volume, trade_count?, vwap?, session,
 status:"final"|"partial"|"corrected", revision:int, source, feed}`.
 - `partial` = the minute is still open. Never shown or used as final.
-- `corrected` = a late correction replaced an earlier value. `revision` increases.
+- `corrected` = a late correction replaced an earlier value. `revision` increases; the backend stores
+  `max(stored + 1, incoming)` so revisions never go backwards across restarts.
 - Missing minutes are **absent**, never filled. No forward-fill and no interpolation anywhere.
 - Prices are split-adjusted only when `adjustment:"split"` is set on the response. The default is `raw`, and the response
   says which.

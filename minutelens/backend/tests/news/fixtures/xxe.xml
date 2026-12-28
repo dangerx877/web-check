@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<!DOCTYPE rss [<!ENTITY xxe SYSTEM "file:///etc/passwd"><!ENTITY lol "lol">]>
+<rss version="2.0"><channel><item><title>&xxe;&lol;</title>
+<link>https://www.federalreserve.gov/x.htm</link><pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate></item></channel></rss>

@@ -1,0 +1,10 @@
+[
+  {"_comment": "SYNTHETIC fixture shaped like GET https://finnhub.io/api/v1/company-news",
+   "category": "company", "datetime": 1773065005, "headline": "Example Widgets beats estimates; shares jump",
+   "id": 7000001, "image": "", "related": "EXW", "source": "SyntheticWire",
+   "summary": "Synthetic.", "url": "https://example-news.com/synthetic/exw-beats"},
+  {"category": "company", "datetime": 1773065100, "headline": "IP-literal link dropped", "id": 7000002, "image": "",
+   "related": "EXW", "source": "SyntheticWire", "summary": "", "url": "https://192.168.1.10/x"},
+  {"category": "company", "datetime": "not-a-number", "headline": "Bad time", "id": 7000003, "image": "",
+   "related": "EXW", "source": "SyntheticWire", "summary": "", "url": "https://example-news.com/x"}
+]
