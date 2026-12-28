@@ -74,7 +74,9 @@ async def get_bytes(client: httpx.AsyncClient, url: str, *, provider: str, allow
     except ProviderError:
         raise
     except httpx.TimeoutException as e:
-        raise ProviderError("provider_unavailable", f"{provider} timed out", provider=provider,
+        phase = {httpx.ConnectTimeout: "connect/TLS", httpx.ReadTimeout: "read", httpx.WriteTimeout: "write",
+                 httpx.PoolTimeout: "pool"}.get(type(e), "request")
+        raise ProviderError("provider_unavailable", f"{provider} timed out ({phase} phase)", provider=provider,
                             retryable=True) from e
     except httpx.HTTPError as e:
         raise ProviderError("provider_unavailable", f"{provider} connection error: {type(e).__name__}",

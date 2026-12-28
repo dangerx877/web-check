@@ -46,8 +46,8 @@ Behaviour common to all adapters:
 - **Time** (`common.py`):
   - Precision is kept from the digits. Date-only values get `precision:"day"`.
   - Naive times are never guessed: an unknown iCalendar TZID, or an RSS date without a zone, is dropped.
-  - EDGAR `acceptanceDateTime` is converted from America/New_York, ignoring its misleading trailing `Z`. EDGAR's constant
-    `.000` is reported as second precision.
+  - EDGAR `acceptanceDateTime` in the JSON is true UTC (verified live; see the follow-up below). Times without an
+    offset are read as America/New_York. EDGAR's constant `.000` is reported as second precision.
   - iCalendar `:00` seconds are reported as minute precision.
   - DST: the fall-back hour resolves to the first (EDT) occurrence.
 - **Kind:** EDGAR → `filing`, or `earnings` for 8-K Item 2.02. BLS and Fed → `economic_release`. Others use keyword
@@ -106,9 +106,7 @@ python3 -m venv .venv                     # already existed when checked; reused
 .venv/bin/pip install -q httpx pytest pytest-asyncio respx defusedxml
 #  -> httpx 0.29.0, respx 0.23.1, pytest 9.2.0, pytest-asyncio 1.5.0, defusedxml 0.7.1
 .venv/bin/python -m pytest tests/news -q
-#  -> 101 passed in 0.58s   (after the base.py follow-up: time_basis / search_mode / last_dropped)
-.venv/bin/python -m pytest tests/news -q -o asyncio_mode=strict
-#  -> 101 passed
+#  -> 108 passed in 0.62s   (after the base.py follow-up and the live-test fixes below)
 ```
 
 The tests make no network calls. Every HTTP call goes through respx's `respx_mock`, which fails on any unmocked
@@ -117,7 +115,7 @@ request.
 | File | Tests | Covers |
 |---|---|---|
 | `test_text.py` | 38 | Valid and invalid URLs (http, javascript, data, userinfo, IPv4/IPv6/numeric hosts, ports, spaces, controls, bidi, length). HTML/script, double-encoded markup, controls, zero-width, bidi and NFC. Prompt injection is kept as inert text. Length caps. |
-| `test_adapters.py` | 33 | Missing keys (not configured; raises with no network). Declared hosts and searchability. EDGAR Eastern time in winter, summer, spring-forward and fall-back. Submissions and Atom parsing, including path traversal in `primaryDocument`. The User-Agent header. 429 (Retry-After), 500, 503, 401, 403, an unfollowed redirect, non-JSON, timeout, connect error, oversize body, non-allow-listed host. Alpaca parsing, injection headlines, `updated_at`, encoded symbols. Finnhub uses the header token, not the query string. GDELT query sanitising, the plain-text throttle notice, `seendate`. BLS ICS: EST/EDT, date-only, folded lines, future entries excluded, unknown TZID dropped. Fed RSS: off-site link refused. XXE and billion-laughs XML refused. RSS dates without a zone rejected. |
+| `test_adapters.py` | 40 | Missing keys (not configured; raises with no network). Declared hosts and searchability. EDGAR JSON `Z` = UTC (real pair verified live), Eastern wall times in winter, summer, spring-forward and fall-back. Submissions and Atom parsing, including path traversal in `primaryDocument`. The User-Agent header. 429 (Retry-After), 500, 503, 401, 403, an unfollowed redirect, non-JSON, timeout, connect error, oversize body, non-allow-listed host. Alpaca parsing, injection headlines, `updated_at`, encoded symbols. Finnhub uses the header token, not the query string. GDELT query sanitising, the plain-text throttle notice, `seendate`. BLS ICS: EST/EDT, date-only, folded lines, future entries excluded, unknown TZID dropped. Fed RSS: off-site link refused. XXE and billion-laughs XML refused. RSS dates without a zone rejected. |
 | `test_matching.py` | 18 | Provider tag, CIK, name. "apple harvest". `$F` vs "F grade"/"100 F". "(NYSE: F)". IT/ON/ALL ambiguous. Lower-case and ALL-CAPS headlines. Shared name "Delta" ambiguous; GOOG/GOOGL direct. Wrong-ticker tag. Economic release → SPY context. World event relevance. Sector context. Injection text does not create direct links. Inactive instruments. |
 | `test_clustering.py` | 12 | Syndicated copies across publishers, each keeping its own URL. Canonical-URL duplicates. A late duplicate joins, and the earliest-received copy is primary. Revisions are `update`. Different numbers. Distinct filings. Time window. Date-only. Short headlines. RawStory input. |
 
@@ -169,13 +167,82 @@ The app should label times by `time_basis`:
   search results quoting the official pages. Several quota and licence items are marked **verify** in
   `docs/providers-news.md`, notably Alpaca plan changes in late Nov 2026 and Finnhub/Benzinga commercial redistribution
   terms.
-- The BLS `bls.ics` URL comes from an old BLS help page. The schedule page still offers a subscription link, but the
-  exact URL should be verified on first live run. BLS may answer anonymous clients with 403, which maps to
-  `provider_not_configured`.
-- The EDGAR Eastern-time interpretation of `acceptanceDateTime` is a widely documented quirk. Verify it on the first live
-  filing by comparing against the filing index page.
+- The BLS `bls.ics` URL was verified live on 2026-12-28 (200, about 80 KB, 313 events, through 2026-12-30). The 2027
+  schedule is not in the file yet, so `upcoming()` will be short until BLS adds it. Most BLS summaries carry no
+  specific release page, so they link to the schedule page.
+- GDELT is not verified live: TLS resets from this sandbox. See the follow-up.
 - BEA schedule (JSON/ICS), EDGAR full-text search, Marketaux, and press-wire RSS are not implemented. The reasons are in
   the providers doc.
 - Kind classification and sector keywords are heuristic English regexes. Non-English GDELT items fall back to `general`,
   because the default query is English-only.
 - Matching uses only the instruments passed in. A company outside the universe gets no link, not a wrong one.
+
+## Live test follow-up (2026-12-28)
+
+The coordinator opened these hosts: api.gdeltproject.org, data.sec.gov, www.sec.gov, www.bls.gov and
+www.federalreserve.gov. Both live scripts use the generic contact UA `MinuteLens-test contact@example.invalid`. I made
+about 10 live requests in total.
+
+**Fixes**
+
+1. **EDGAR time: correctness bug found and fixed.**
+   - The submissions JSON `acceptanceDateTime` is **true UTC**. My earlier code, following the brief's hint, treated it
+     as Eastern and shifted every filing by 4–5 h.
+   - Evidence: MSFT accession 0001193125-26-492053. The JSON has `2026-12-09T21:11:18.000Z`, and the filing index page
+     shows `Accepted 2026-12-09 16:11:18` (EST).
+   - The parser now honours `Z`. Offset-less index-page times are still read as Eastern. The real pair is a test.
+2. **BLS: the parser was fine on the real file.**
+   - 313 VEVENTs; the VTIMEZONE `DTSTART:2007…` lines are not read as events.
+   - The 0 came from the live script's window, now−1 d to now+30 d: `fetch()` deliberately returns only releases that
+     have already happened.
+   - Added `upcoming()` for future schedule entries.
+   - Added a real-shape trimmed fixture, `tests/news/fixtures/bls_real_excerpt.ics` (public US government data,
+     labelled in the file).
+3. **GDELT changes.**
+   - Connect and read timeouts raised to 30 s.
+   - A 429 or the throttle notice → `rate_limited`, `retry_after_s=5`.
+   - One polite retry after 6 s; a `Retry-After` over 30 s is not waited out.
+   - Timeout errors now name the phase that timed out.
+   - Tests cover 429 → retry → success, 429 twice, a long Retry-After, and the timeout values sent.
+4. **EDGAR Forms 4 and 144 are excluded on purpose** (also 3 and 5). This is now documented and tested.
+
+**Commands and real output**
+
+`.venv/bin/python /tmp/claude-0/s/645521733498/scratchpad/live_news.py`, final run:
+```
+sec_edgar      OK 0 items, dropped 0                 # AAPL had only Forms 4/144 in 45 days (excluded by design)
+alpaca_news    not configured (needs a key)
+finnhub_news   not configured (needs a key)
+gdelt          FAILED ProviderError: provider_unavailable gdelt connection error: ConnectError
+bls_calendar   OK 0 items, dropped 0                 # window now-1d..now+30d contains no *released* item
+fed_press      OK 4 items, dropped 0
+   2026-12-09 19:00Z [second/published] Federal Reserve Board: Federal Reserve issues FOMC statement
+   2026-12-09 19:00Z [second/published] Federal Reserve Board: Federal Reserve Board and Federal Open Market Committee release economic projections from
+```
+
+`.venv/bin/python /tmp/claude-0/s/645521733498/scratchpad/live_news2.py` (one BLS fetch parsed twice, plus EDGAR feed
+and symbol modes). The EDGAR times shown are from before the UTC fix, so they are 5 h late. After the fix, MSFT is
+2026-12-09 21:11Z.
+```
+bls released, last 30d: 13 items, dropped 0
+   2026-12-18 15:00Z [minute/scheduled/economic_release] U.S. Bureau of Labor Statistics: BLS release: Work Experience of the Population (Annual)
+   2026-12-18 15:00Z [minute/scheduled/economic_release] U.S. Bureau of Labor Statistics: BLS release: State Employment and Unemployment (Monthly)
+bls upcoming, next 30d: 1 items
+   2026-12-30 15:00Z [minute/scheduled/economic_release] BLS release: Metropolitan Area Employment and Unemployment (Monthly)
+edgar latest 8-K feed, last 7d: 10 items, dropped 0
+   2026-12-23 22:27Z [second/published/filing] SEC EDGAR: IONIS PHARMACEUTICALS INC files Form 8-K: Item 1.01 Material Definitive Agreement; Item 9.01 ...
+   2026-12-23 22:25Z [second/published/filing] SEC EDGAR: Legacy Education Inc. files Form 8-K: Item 8.01 Other Events; Item 9.01 ...
+edgar MSFT, last 120d: 8 items, dropped 0
+   2026-12-10 02:11Z (pre-fix; correct 2026-12-09 21:11Z) SEC EDGAR: MICROSOFT CORP files Form 8-K: Item 5.07 Shareholder Vote Results
+   2026-11-05 16:01Z (pre-fix; correct 2026-11-05 11:01Z) SEC EDGAR: MICROSOFT CORP files Form 8-K: Item 5.02 Officer/Director Change
+```
+The feed-mode times (IONIS, Legacy Education) come from the Atom feed's explicit offset and were already correct.
+
+**GDELT is still unverified live.**
+- Two curl attempts and two adapter attempts, spaced more than 6 s apart, all failed in the TLS handshake. The proxy
+  answered `200 Connection Established`, then the connection was reset about 18.7 s after the ClientHello.
+- This is a network/upstream failure before any HTTP response, not a 429 and not our timeout.
+- The adapter now reports it as `provider_unavailable … connection error: ConnectError` (retryable), not "timed out".
+- A real GDELT keyword result could not be obtained from this sandbox.
+- Earlier, the coordinator saw a 429 after 12.4 s. GDELT may be throttling the sandbox's shared egress IP.
+- Re-try from the deployed backend.

@@ -202,3 +202,30 @@ benchmark bars (`ARCX:SPY`).
   - Sign-out revokes the server session (best effort), then always deletes the tokens and the Keystore key.
   - "Delete all data" also deletes the watchlist, caches and settings. The admin CLI can `purge` server data and
     `revoke --all`.
+
+## 13. Clarifications adopted from service-api (v1) — normative
+
+1. **Response wrappers:** `{quotes, feed}`, `{bars, feed, adjustment, recorded_since?}`, `{stories, next_cursor, feeds, coverage}`,
+   `{story, cluster}`, `{coverage}`, `{days}`.
+2. **Optional filters:** `/v1/news/search` takes `time_basis=published|received`; `/v1/coverage` takes `kind`.
+3. **Dropped links:** `Story.url` may be `null` when the link failed validation. The story is kept and the link dropped.
+4. **Outage field:** `feed.outage` is always present, and `null` when there is no outage.
+5. **SSE `status` events:** carry `{provider, mode, as_of, outage}`. Before the server closes a stream it sends
+   `{closing: "access_expired"|"revoked"|"shutdown"|"too_many_streams"}`.
+6. **Quota errors:** an upstream provider quota exhaustion is a 503 `provider_unavailable` with `retry_after_s`. 429
+   `rate_limited` is only for our own limits.
+7. **Status codes:** logout returns 204; an oversized body returns 413 with `invalid_input`.
+8. **Websocket hook:** a price adapter takes `connect=` (an async websocket connect callable) from the core, so
+   websocket egress goes through the core's allow-list.
+9. **Device label:** the stored device label is the admin's `--name`. The phone's `device_name` is validated but not
+   stored.
+
+## 14. Recorded bars (prices built by our backend from real trades)
+
+When the price provider offers no 1-minute history (Finnhub free), the backend records real trades from the
+provider's trade stream for watched instruments and builds [start, end) bars itself.
+- A minute with no trades has **no bar**. Nothing is filled.
+- The bar currently forming is `partial` until its end has passed plus a 2 s grace.
+- `/v1/bars` serves these bars with `recorded_since` (the start of continuous recording for that id). Recording gaps
+  (backend down, stream dropped) appear in `/v1/coverage` with `kind:"prices"` and are never bridged.
+- `feed.coverage_note` names the source, e.g. "Finnhub trade stream (US), bars built by your MinuteLens server since …".

@@ -9,9 +9,9 @@ SEC fair-access policy: declare a User-Agent with a company/app name and a conta
 per second. The User-Agent comes from env MINUTELENS_SEC_USER_AGENT (e.g. "MinuteLens ops@example.org"); the adapter
 is not configured without it. We self-limit to 5 req/s.
 
-Time: `acceptanceDateTime` in the submissions JSON is written like "2026-03-09T16:05:12.000Z", but the clock value is
-US Eastern wall time (EDGAR's own filing-index pages show the same digits as Eastern). We therefore ignore the trailing
-"Z" and convert from America/New_York. The Atom feed's <updated> carries an explicit offset and is used as given.
+Time: `acceptanceDateTime` in the submissions JSON is true UTC ("...Z"). This was verified live on 2026-12-28 against
+the filing index page, which shows the same instant in US Eastern. Index-page-style times without an offset are
+treated as America/New_York. The Atom feed's <updated> carries an explicit offset and is used as given.
 """
 from __future__ import annotations
 
@@ -49,15 +49,19 @@ _DEFAULT_FORMS = frozenset({"8-K", "8-K/A", "10-Q", "10-Q/A", "10-K", "10-K/A", 
 
 
 def parse_acceptance(value: object) -> Stamp | None:
-    """EDGAR acceptanceDateTime -> UTC Stamp. The digits are Eastern wall time even though a 'Z' is appended."""
+    """EDGAR acceptance time -> UTC Stamp.
+
+    The submissions JSON writes acceptanceDateTime as true UTC with a trailing 'Z'. This was verified live on
+    2026-12-28: MSFT accession 0001193125-26-492053 has "2026-12-09T21:11:18.000Z" in the JSON, and its filing index
+    page shows "Accepted 2026-12-09 16:11:18", which is US Eastern (EST, UTC-5).
+    Values without an offset (index-page style "2026-12-09 16:11:18") are Eastern wall time.
+    EDGAR always writes ".000", so the true precision is seconds.
+    """
     if not isinstance(value, str):
         return None
-    v = value.strip()
-    if v.endswith(("Z", "z")):
-        v = v[:-1]
-    s = parse_stamp(v, naive_zone=EASTERN)
+    s = parse_stamp(value.strip(), naive_zone=EASTERN)
     if s and s.precision == "millisecond" and s.utc.microsecond == 0:
-        s = Stamp(s.utc, "second")    # EDGAR always writes ".000": the true precision is seconds
+        s = Stamp(s.utc, "second")
     return s
 
 

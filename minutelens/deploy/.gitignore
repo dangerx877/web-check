@@ -1,0 +1,4 @@
+# never commit secrets or local config
+secrets/
+.env
+!.env.example

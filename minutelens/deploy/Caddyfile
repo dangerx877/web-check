@@ -1,0 +1,39 @@
+# Public-proxy fallback (use Tailscale if you can). TLS via ACME; TLS >= 1.2; access log without query strings.
+{
+	servers {
+		protocols h1 h2
+	}
+}
+
+{$MINUTELENS_DOMAIN} {
+	tls {
+		protocols tls1.2 tls1.3
+	}
+	# Only the API surface is proxied; /healthz is never exposed.
+	@api path /v1/*
+	handle @api {
+		request_body {
+			max_size 16KB
+		}
+		# Caddy sets X-Forwarded-For to the real client IP (it does not trust client-supplied values by default).
+		reverse_proxy api:8000 {
+			flush_interval -1
+		}
+	}
+	handle {
+		respond 404
+	}
+	log {
+		output stderr
+		format filter {
+			wrap json
+			fields {
+				request>uri query {
+					delete *
+				}
+				request>headers>Authorization delete
+				request>headers>Cookie delete
+			}
+		}
+	}
+}

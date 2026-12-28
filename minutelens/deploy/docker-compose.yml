@@ -1,0 +1,92 @@
+# MinuteLens private backend.
+#   Tailscale (recommended):  docker compose up -d   then on the host: tailscale serve --bg 8000 (see README)
+#   Public-proxy fallback:    docker compose --profile caddy up -d
+# Secrets are Docker secrets (files under ./secrets, mode 0400, never committed). See README.md.
+name: minutelens
+
+services:
+  api:
+    build:
+      context: ../backend
+      dockerfile: ../deploy/Dockerfile
+    image: minutelens-api:local
+    restart: unless-stopped
+    env_file: .env
+    secrets:
+      - alpaca_api_key_id
+      - alpaca_api_secret_key
+      - finnhub_api_key
+      - massive_api_key
+      - minutelens_cursor_key
+    volumes:
+      - minutelens-data:/data
+    # Only reachable from the host's loopback (for `tailscale serve`) and from the caddy container.
+    ports:
+      - "127.0.0.1:8000:8000"
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 512m
+    logging:
+      driver: local          # rotated: 5 × 10 MB, roughly ≤ 14 days at normal volume (SR-07/SR-17)
+      options:
+        max-size: "10m"
+        max-file: "5"
+    networks:
+      backend:
+        ipv4_address: 172.28.0.2
+
+  caddy:
+    profiles: ["caddy"]
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    depends_on: [api]
+    ports:
+      - "443:443"
+      - "80:80"              # ACME HTTP-01 challenge + redirect to https only
+    environment:
+      - MINUTELENS_DOMAIN=${MINUTELENS_DOMAIN:-}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "5"
+    networks:
+      backend:
+        ipv4_address: 172.28.0.10    # set MINUTELENS_TRUSTED_PROXIES=172.28.0.10 when using this profile
+
+secrets:
+  alpaca_api_key_id:
+    file: ./secrets/alpaca_api_key_id
+  alpaca_api_secret_key:
+    file: ./secrets/alpaca_api_secret_key
+  finnhub_api_key:
+    file: ./secrets/finnhub_api_key
+  massive_api_key:
+    file: ./secrets/massive_api_key
+  minutelens_cursor_key:
+    file: ./secrets/minutelens_cursor_key
+
+volumes:
+  minutelens-data:
+  caddy-data:
+  caddy-config:
+
+networks:
+  backend:
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24

@@ -11,6 +11,7 @@ otherwise. Searches cover roughly the last 3 months.
 """
 from __future__ import annotations
 
+import asyncio
 import datetime as dt
 import hashlib
 import json
@@ -57,9 +58,16 @@ class GdeltNews(_http.DropCounter):
     search_mode = "keyword"
     URL = "https://api.gdeltproject.org/api/v2/doc/doc"
 
-    def __init__(self, enabled: bool = True) -> None:
+    MIN_INTERVAL_S = 5.0            # GDELT: "Please limit requests to one every 5 seconds"
+    MAX_RETRY_WAIT_S = 30.0
+    # GDELT can take 10-20 s to answer (even a 429). Allow 30 s per read so a slow answer is not called a timeout.
+    # The connect phase includes the TLS handshake (through the egress proxy), which GDELT can also be slow to finish.
+    TIMEOUT = httpx.Timeout(30.0, connect=30.0)
+
+    def __init__(self, enabled: bool = True, sleep=None) -> None:
         self.enabled = enabled
-        self._gate = _http.RateGate(5.0)
+        self._gate = _http.RateGate(self.MIN_INTERVAL_S)
+        self._sleep = sleep or asyncio.sleep
 
     def configured(self) -> bool:
         return self.enabled
@@ -73,9 +81,22 @@ class GdeltNews(_http.DropCounter):
                   "maxrecords": str(max(1, min(int(limit), 250))),
                   "startdatetime": start.astimezone(UTC).strftime(fmt),
                   "enddatetime": end.astimezone(UTC).strftime(fmt)}
-        await self._gate.wait()
-        body = await _http.get_bytes(client, self.URL, provider=self.name, allowed_hosts=self.hosts, params=params)
-        return self.parse(body, start=start, end=end)
+        for attempt in (1, 2):
+            await self._gate.wait()
+            try:
+                body = await _http.get_bytes(client, self.URL, provider=self.name, allowed_hosts=self.hosts,
+                                             params=params, timeout=self.TIMEOUT)
+                return self.parse(body, start=start, end=end)
+            except ProviderError as e:
+                if e.code != "rate_limited":
+                    raise
+                if e.retry_after_s is None:
+                    e.retry_after_s = self.MIN_INTERVAL_S
+                if attempt == 2 or e.retry_after_s > self.MAX_RETRY_WAIT_S:
+                    raise
+                # One polite retry after GDELT's requested spacing (plus a margin).
+                await self._sleep(max(e.retry_after_s, self.MIN_INTERVAL_S) + 1.0)
+        raise AssertionError("unreachable")  # pragma: no cover
 
     def parse(self, body: bytes, *, start: dt.datetime, end: dt.datetime) -> list[RawStory]:
         text = body.decode("utf-8", errors="replace").strip()
@@ -84,7 +105,7 @@ class GdeltNews(_http.DropCounter):
         if not text.startswith("{"):
             if "limit requests" in text.lower():
                 raise ProviderError("rate_limited", "GDELT asked to slow down (1 request / 5 s)", provider=self.name,
-                                    retryable=True, retry_after_s=5.0)
+                                    retryable=True, retry_after_s=self.MIN_INTERVAL_S)
             raise ProviderError("invalid_input", "GDELT rejected the query", provider=self.name)
         try:
             data = json.loads(text)

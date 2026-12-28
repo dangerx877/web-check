@@ -138,6 +138,17 @@ class BlsReleaseCalendar(_http.DropCounter):
     async def fetch(self, client: httpx.AsyncClient, *, q: str | None, symbols: list[str], start: dt.datetime,
                     end: dt.datetime, limit: int) -> list[RawStory]:
         self._reset_drops()
+        text = await self._fetch_text(client)
+        return self.parse(text, start=start, end=end, limit=limit)
+
+    async def upcoming(self, client: httpx.AsyncClient, *, start: dt.datetime, end: dt.datetime,
+                       limit: int = 200) -> list[RawStory]:
+        """Future scheduled releases in [start, end) for a calendar view. These are NOT news stories (nothing has
+        been released yet); the core must not ingest them into the news store or the live count."""
+        text = await self._fetch_text(client)
+        return self.parse(text, start=start, end=end, limit=limit, future=True)
+
+    async def _fetch_text(self, client: httpx.AsyncClient) -> str:
         ua = contact_user_agent(self._env)
         if ua is None:
             raise ProviderError("provider_not_configured", f"set {ENV_CONTACT_UA}", provider=self.name)
@@ -147,9 +158,12 @@ class BlsReleaseCalendar(_http.DropCounter):
         if "BEGIN:VCALENDAR" not in text[:2000]:
             raise ProviderError("provider_unavailable", "BLS did not return an iCalendar file", provider=self.name,
                                 retryable=True)
-        return self.parse(text, start=start, end=end, limit=limit)
+        return text
 
-    def parse(self, text: str, *, start: dt.datetime, end: dt.datetime, limit: int) -> list[RawStory]:
+    def parse(self, text: str, *, start: dt.datetime, end: dt.datetime, limit: int,
+              future: bool = False) -> list[RawStory]:
+        """Released entries only (scheduled time <= now) unless future=True, which returns only not-yet-released
+        entries. VTIMEZONE blocks are skipped: only VEVENT properties are read, and TZIDs are resolved via tzdata."""
         now = self._now()
         out: list[RawStory] = []
         for ev in parse_ics_events(text):
@@ -167,7 +181,7 @@ class BlsReleaseCalendar(_http.DropCounter):
             day = stamp.precision == "day"
             in_range = (start.date() <= stamp.utc.date() <= end.date()) if day else (start <= stamp.utc < end)
             released = (stamp.utc.date() <= now.date()) if day else (stamp.utc <= now)
-            if not (in_range and released):
+            if not in_range or released == future:
                 continue
             url_prop = validate_url(ev.get("URL", ({}, ""))[1].strip())
             url = url_prop if url_prop and url_prop.startswith("https://www.bls.gov/") else next(

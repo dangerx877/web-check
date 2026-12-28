@@ -69,16 +69,26 @@ def test_time_basis_per_source():
 
 
 # --- SEC EDGAR --------------------------------------------------------------------------------------------------
-def test_edgar_acceptance_is_eastern_despite_trailing_z():
+def test_edgar_acceptance_json_z_is_utc_verified_live():
+    # REAL pair observed live 2026-12-28: MSFT accession 0001193125-26-492053.
+    # data.sec.gov JSON: "2026-12-09T21:11:18.000Z"; filing index page: "Accepted 2026-12-09 16:11:18" (Eastern).
+    json_value = parse_acceptance("2026-12-09T21:11:18.000Z")
+    index_value = parse_acceptance("2026-12-09 16:11:18")
+    assert json_value.utc == index_value.utc == T("2026-12-09T21:11:18Z")
+    assert json_value.precision == "second"
+
+
+def test_edgar_eastern_wall_times_and_dst():
     # Winter (EST, UTC-5)
-    assert parse_acceptance("2026-01-15T08:00:05.000Z").utc == T("2026-01-15T13:00:05Z")
+    assert parse_acceptance("2026-01-15 08:00:05").utc == T("2026-01-15T13:00:05Z")
     # Summer (EDT, UTC-4), the day after DST began (2026-03-08)
-    s = parse_acceptance("2026-03-09T16:05:12.000Z")
-    assert s.utc == T("2026-03-09T20:05:12Z") and s.precision == "second"
+    assert parse_acceptance("2026-03-09 16:05:12").utc == T("2026-03-09T20:05:12Z")
     # Spring-forward day: 03:30 exists only as EDT
-    assert parse_acceptance("2026-03-08T03:30:00.000Z").utc == T("2026-03-08T07:30:00Z")
+    assert parse_acceptance("2026-03-08 03:30:00").utc == T("2026-03-08T07:30:00Z")
     # Fall-back day: 01:30 occurs twice; we take the first (EDT) occurrence
-    assert parse_acceptance("2026-11-01T01:30:00.000Z").utc == T("2026-11-01T05:30:00Z")
+    assert parse_acceptance("2026-11-01 01:30:00").utc == T("2026-11-01T05:30:00Z")
+    # Atom-style explicit offset
+    assert parse_acceptance("2026-03-09T16:05:12-04:00").utc == T("2026-03-09T20:05:12Z")
     assert parse_acceptance("garbage") is None
 
 
@@ -92,7 +102,7 @@ def test_edgar_submissions_parsing():
                            "0000320193-26-000105", "0000320193-26-000106"}
     s = by_acc["0000320193-26-000101"]
     assert s.kind == "earnings" and s.cik == "0000320193" and s.provider_symbols == ["AAPL"]
-    assert s.published_at.utc == T("2026-03-09T20:05:12Z")
+    assert s.published_at.utc == T("2026-03-09T16:05:12Z")      # JSON 'Z' is UTC
     assert s.url == "https://www.sec.gov/Archives/edgar/data/320193/000032019326000101/aapl-20260309.htm"
     assert "Item 2.02 Results of Operations" in s.headline and s.publisher == "SEC EDGAR"
     assert "<b>" not in (s.summary or "")
@@ -249,7 +259,10 @@ async def test_gdelt_parsing_and_query_sanitising(client, respx_mock):
 async def test_gdelt_plain_text_throttle_notice_is_rate_limited(client, respx_mock):
     respx_mock.get("https://api.gdeltproject.org/api/v2/doc/doc").respond(
         content=b"Please limit requests to one every 5 seconds or contact us.")
-    p = GdeltNews()
+
+    async def no_sleep(s):
+        pass
+    p = GdeltNews(sleep=no_sleep)
     p._gate.interval = 0
     with pytest.raises(ProviderError) as e:
         await p.fetch(client, q="markets", symbols=[], start=START, end=END, limit=10)
@@ -322,3 +335,87 @@ def test_xml_with_dtd_or_entities_refused():
 def test_rss_date_without_zone_rejected():
     assert rss_date("Wed, 09 Dec 2026 19:00:00") is None
     assert rss_date("garbage") is None
+
+
+# --- follow-up: real-shape BLS file and GDELT throttling -------------------------------------------------------
+def test_bls_real_excerpt_with_vtimezone_blocks():
+    """bls_real_excerpt.ics is a trimmed REAL-SHAPE excerpt of the live bls.ics (fetched 2026-12-28): it starts with
+    VTIMEZONE blocks whose DTSTART lines (2007...) must not be read as events."""
+    text = fixture_bytes("bls_real_excerpt.ics").decode()
+    p = BlsReleaseCalendar(SEC_ENV, now=lambda: T("2026-12-28T12:00:00Z"))
+    p._reset_drops()
+    out = p.parse(text, start=T("2026-12-01T00:00:00Z"), end=T("2027-01-31T00:00:00Z"), limit=50)
+    heads = [s.headline for s in out]
+    assert heads.count("BLS release: Consumer Price Index") == 1
+    assert "BLS release: U.S. Import and Export Price Indexes" in heads
+    assert not any("2007" in s.published_at.utc.isoformat() for s in out)
+    cpi = next(s for s in out if s.headline.endswith("Consumer Price Index"))
+    assert cpi.published_at.utc == T("2026-12-10T13:30:00Z") and cpi.time_basis == "scheduled"
+    assert cpi.url == "https://www.bls.gov/news.release/cpi.nr0.htm"
+    assert p.last_dropped == 0
+    # the 2026-12-30 entry is still in the future -> not news yet, but available as an upcoming release
+    assert not any(s.published_at.utc == T("2026-12-30T15:00:00Z") for s in out)
+    up = p.parse(text, start=T("2026-12-28T00:00:00Z"), end=T("2027-01-28T00:00:00Z"), limit=50, future=True)
+    assert [(s.headline, s.published_at.utc) for s in up] == [
+        ("BLS release: Metropolitan Area Employment and Unemployment (Monthly)", T("2026-12-30T15:00:00Z"))]
+    # summer entry resolves through EDT
+    summer = p.parse(text, start=T("2026-07-01T00:00:00Z"), end=T("2026-07-03T00:00:00Z"), limit=5)
+    assert summer[0].published_at.utc == T("2026-07-02T12:30:00Z")
+
+
+@pytest.mark.asyncio
+async def test_bls_upcoming_endpoint(client, respx_mock):
+    respx_mock.get("https://www.bls.gov/schedule/news_release/bls.ics").respond(
+        content=fixture_bytes("bls_real_excerpt.ics"))
+    p = BlsReleaseCalendar(SEC_ENV, now=lambda: T("2026-12-28T12:00:00Z"))
+    up = await p.upcoming(client, start=T("2026-12-28T00:00:00Z"), end=T("2027-01-28T00:00:00Z"))
+    assert len(up) == 1 and up[0].time_basis == "scheduled"
+
+
+@pytest.mark.asyncio
+async def test_gdelt_429_retries_once_after_polite_wait_then_succeeds(client, respx_mock):
+    waits = []
+
+    async def fake_sleep(s):
+        waits.append(s)
+    route = respx_mock.get("https://api.gdeltproject.org/api/v2/doc/doc").mock(side_effect=[
+        httpx.Response(429, content=b"Please limit requests to one every 5 seconds"),
+        httpx.Response(200, content=fixture_bytes("gdelt_artlist.json"))])
+    p = GdeltNews(sleep=fake_sleep)
+    p._gate.interval = 0
+    out = await p.fetch(client, q="ceasefire", symbols=[], start=START, end=END, limit=10)
+    assert route.call_count == 2 and len(out) == 2
+    assert waits == [6.0]                                   # 5 s requested spacing + 1 s margin
+    t = route.calls[0].request.extensions["timeout"]
+    assert t["read"] == 30.0 and t["connect"] == 30.0                               # slow GDELT answers are not reported as timeouts
+
+
+@pytest.mark.asyncio
+async def test_gdelt_429_twice_is_rate_limited_with_retry_after(client, respx_mock):
+    async def fake_sleep(s):
+        pass
+    route = respx_mock.get("https://api.gdeltproject.org/api/v2/doc/doc").mock(
+        return_value=httpx.Response(429, content=b"slow down"))
+    p = GdeltNews(sleep=fake_sleep)
+    p._gate.interval = 0
+    with pytest.raises(ProviderError) as e:
+        await p.fetch(client, q="ceasefire", symbols=[], start=START, end=END, limit=10)
+    assert e.value.code == "rate_limited" and e.value.retry_after_s == 5.0 and e.value.retryable
+    assert route.call_count == 2                            # exactly one retry, never a loop
+
+
+@pytest.mark.asyncio
+async def test_gdelt_long_retry_after_is_not_waited_out(client, respx_mock):
+    route = respx_mock.get("https://api.gdeltproject.org/api/v2/doc/doc").mock(
+        return_value=httpx.Response(429, headers={"Retry-After": "600"}))
+    p = GdeltNews(sleep=lambda s: (_ for _ in ()).throw(AssertionError("should not sleep")))
+    p._gate.interval = 0
+    with pytest.raises(ProviderError) as e:
+        await p.fetch(client, q="ceasefire", symbols=[], start=START, end=END, limit=10)
+    assert e.value.retry_after_s == 600.0 and route.call_count == 1
+
+
+def test_edgar_default_forms_exclude_insider_forms():
+    from minutelens_api.providers.news.sec_edgar import _DEFAULT_FORMS
+    assert {"4", "144", "3", "5"}.isdisjoint(_DEFAULT_FORMS)
+    assert {"8-K", "10-Q", "10-K"} <= _DEFAULT_FORMS

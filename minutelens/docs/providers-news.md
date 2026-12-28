@@ -31,7 +31,7 @@ Keyword search across *stored* stories (headline/summary text already ingested f
 
 | Source | Coverage | Keyword search | Timestamp precision | Latency | History | Quota | Cost | Display / storage terms |
 |---|---|---|---|---|---|---|---|---|
-| **SEC EDGAR**: [Accessing EDGAR data](https://www.sec.gov/os/accessing-edgar-data), [EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [Developer resources](https://www.sec.gov/developer) | All EDGAR filers: 8-K (incl. Item 2.02 earnings), 10-Q, 10-K, S-1, 13D/G, proxy filings | No, in this adapter (EDGAR FTS exists) | Seconds (acceptanceDateTime, **US Eastern wall time despite the trailing `Z`**). The Atom `<updated>` field has an explicit offset. | Near real time (minutes) | Submissions JSON holds the most recent ≥1 year / 1,000 filings. Archives go back to 1994+. | **≤10 requests/s per user**, and the User-Agent must name the app and give a contact e-mail. | Free | US government public data. Show the headline and link to sec.gov. |
+| **SEC EDGAR**: [Accessing EDGAR data](https://www.sec.gov/os/accessing-edgar-data), [EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [Developer resources](https://www.sec.gov/developer) | All EDGAR filers: 8-K (incl. Item 2.02 earnings), 10-Q, 10-K, S-1, 13D/G, proxy filings | No, in this adapter (EDGAR FTS exists) | Seconds. `acceptanceDateTime` is **true UTC** (`…Z`), verified live 2026-12-28 against the filing index page, which shows the same instant in Eastern. The Atom `<updated>` field has an explicit offset. | Near real time (minutes) | Submissions JSON holds the most recent ≥1 year / 1,000 filings. Archives go back to 1994+. | **≤10 requests/s per user**, and the User-Agent must name the app and give a contact e-mail. | Free | US government public data. Show the headline and link to sec.gov. |
 | **Alpaca News API** (Benzinga): [Historical news](https://docs.alpaca.markets/docs/historical-news-data), [Real-time news stream](https://docs.alpaca.markets/docs/streaming-real-time-news), [Market data plans](https://docs.alpaca.markets/docs/about-market-data-api) | Benzinga US company news, about 130 articles/day on average per Alpaca | No (symbols + time range) | Seconds (`created_at`, `updated_at` RFC 3339 UTC) | Real time (REST and a WebSocket stream) | Since 2015 | Free "Basic" market-data tier: 200 historical calls/min (official docs, updated 2026-11-24). A third-party tracker reports plan changes in late Nov 2026: **verify**. | Free tier with an Alpaca account. Paid plan $99/mo per docs: **verify** | Benzinga content redistributed by Alpaca. MinuteLens stores headline, summary and link only (`include_content=false`). Commercial redistribution terms: **verify** with Alpaca. |
 | **Finnhub**: [API docs](https://finnhub.io/docs/api), [Pricing](https://finnhub.io/pricing) | Company news (aggregated publishers), general market news | No (symbol or category) | Seconds (unix `datetime`) | Near real time | Free: 1 year of company news (third-party sources; **verify**) | Free: **60 calls/min**, plus a 30 calls/s cap | Free plan, **"Personal Use" licence** | The free licence is personal, non-commercial. Show the headline, summary and link to the publisher. |
 | **GDELT DOC 2.0**: [DOC 2.0 API announcement](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/), [About / terms](https://www.gdeltproject.org/about.html) | Worldwide online news in 65 languages. Strong on world events and general reporting. | **Yes** | Seconds, but `seendate` is **when GDELT saw the article** (crawl cycle about 15 min), not the publisher's time | 15–60 min | Rolling window, about 3 months by default (up to 1 year with explicit dates per GDELT blog) | About **1 request / 5 s**. Over that, it returns 429 or a plain-text notice. | Free, no key | "Unlimited and unrestricted use" with a **citation of the GDELT Project and a link**. Article text belongs to the publishers; MinuteLens keeps the title and link only. |
@@ -64,6 +64,28 @@ are given), `alpaca_news=symbol`, `finnhub_news=symbol`, `gdelt=keyword`, `bls_c
 - `published`: the publisher's or provider's own timestamp. Used by EDGAR, Alpaca, Finnhub and the Fed.
 - `observed`: GDELT `seendate`, the time GDELT's crawler saw the article.
 - `scheduled`: the official BLS calendar time.
+
+**EDGAR form filter (deliberate).** By default MinuteLens ingests only these forms: 8-K, 8-K/A, 10-Q, 10-Q/A, 10-K,
+10-K/A, 6-K, 20-F, S-1, S-4, SC/SCHEDULE 13D/13G, SC TO-T, DEF 14A and 424B4.
+- **Excluded:** insider and ownership forms 3, 4 and 5, and Form 144 (proposed insider sales). They are numerous and
+  routine and would flood the news view.
+- **Consequence:** a company whose only recent filings are Forms 4 and 144 shows no EDGAR items. AAPL over 45 days on
+  2026-12-28 was such a case.
+- **To change it:** pass `SecEdgarNews(env, forms=frozenset({...}))`.
+
+**BLS calendar semantics.**
+- `fetch()` returns only releases whose scheduled time has already passed. These are stories with
+  `time_basis="scheduled"`.
+- `BlsReleaseCalendar.upcoming(client, start, end)` returns future entries for a calendar view. They must not be
+  ingested as news.
+- The live file starts with VTIMEZONE blocks. The parser reads only VEVENT properties, and `TZID=US-Eastern` maps to
+  America/New_York.
+
+**GDELT behaviour.**
+- 30 s connect and read timeouts. GDELT answers slowly, even when the answer is a 429.
+- A 429 or the plain-text throttle notice becomes `rate_limited`, with `retry_after_s` defaulting to 5.
+- The adapter retries once after waiting 5 s + 1 s, and never waits out a `Retry-After` over 30 s.
+- Timeout messages name the phase that timed out (connect/TLS vs read).
 
 Rules in every adapter:
 

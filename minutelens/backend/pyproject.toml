@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minutelens-api"
+version = "0.1.0"
+description = "MinuteLens private backend: authenticated provider access, caching, storage, monitoring."
+requires-python = ">=3.12"
+# Minimum versions are pinned to releases verified in this repo (see docs/agents/service-api.md).
+dependencies = [
+    "fastapi>=0.115.0",
+    "starlette>=0.40.0",
+    "uvicorn>=0.32.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.9.0",
+    "defusedxml>=0.7.1",
+    "exchange_calendars>=4.13",
+    "websockets>=14",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "respx>=0.21.0",
+]
+
+[project.scripts]
+minutelens-api = "minutelens_api.__main__:main"
+minutelens-admin = "minutelens_api.admin:main"
+
+[tool.setuptools.packages.find]
+include = ["minutelens_api*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
