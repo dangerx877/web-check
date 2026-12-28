@@ -1,0 +1,10 @@
+build/
+.gradle/
+*.iml
+local.properties
+__pycache__/
+.venv/
+*.keystore
+*.jks
+.env
+secrets/

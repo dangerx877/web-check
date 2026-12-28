@@ -1,0 +1,102 @@
+{
+ "description": "Contract \u00a79 acceptance example. Times in America/New_York on 2026-03-09 (EDT, UTC-4). Bars [start,end); close_at(B)=close of bar ending at B.",
+ "instrument_id": "XNAS:TEST",
+ "benchmark_id": null,
+ "story": {
+  "story_id": "fx-1",
+  "cluster_id": "fx-1",
+  "published_at": {
+   "utc": "2026-03-09T14:03:25Z",
+   "precision": "second"
+  },
+  "first_received_at": "2026-03-09T14:05:10.000Z",
+  "links": [
+   {
+    "instrument_id": "XNAS:TEST",
+    "match": "direct",
+    "reason": "fixture",
+    "confidence": 1
+   }
+  ],
+  "relevance": 1
+ },
+ "bars": [
+  {
+   "start": "2026-03-09T14:02:00Z",
+   "end": "2026-03-09T14:03:00Z",
+   "open": 99.8,
+   "high": 100.1,
+   "low": 99.7,
+   "close": 100.0,
+   "volume": 1000,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:03:00Z",
+   "end": "2026-03-09T14:04:00Z",
+   "open": 100.0,
+   "high": 102.1,
+   "low": 99.9,
+   "close": 102.0,
+   "volume": 5000,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:04:00Z",
+   "end": "2026-03-09T14:05:00Z",
+   "open": 102.0,
+   "high": 103.1,
+   "low": 101.9,
+   "close": 103.02,
+   "volume": 4000,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:05:00Z",
+   "end": "2026-03-09T14:06:00Z",
+   "open": 103.0,
+   "high": 103.5,
+   "low": 102.9,
+   "close": 103.3,
+   "volume": 3000,
+   "session": "regular",
+   "status": "final"
+  }
+ ],
+ "expected": {
+  "publication": {
+   "mixed": {
+    "start": "2026-03-09T14:03:00Z",
+    "end": "2026-03-09T14:04:00Z",
+    "return_pct": 2.0
+   },
+   "baseline_boundary": "2026-03-09T14:04:00Z",
+   "baseline_close": 102.0,
+   "R": {
+    "1": {
+     "status": "ok",
+     "return_pct": 1.0
+    },
+    "5": {
+     "status": "pending_or_unavailable"
+    }
+   }
+  },
+  "receipt": {
+   "mixed": {
+    "start": "2026-03-09T14:05:00Z",
+    "end": "2026-03-09T14:06:00Z"
+   },
+   "baseline_boundary": "2026-03-09T14:06:00Z",
+   "baseline_close": 103.3
+  },
+  "live_news_count": {
+   "2026-03-09T14:03:00Z": 0,
+   "2026-03-09T14:04:00Z": 0,
+   "2026-03-09T14:05:00Z": 1
+  }
+ }
+}
