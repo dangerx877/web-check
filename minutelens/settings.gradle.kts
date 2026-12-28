@@ -26,4 +26,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "minutelens"
 include(":analysis")
-// ":android:app" is added once the Android SDK is available (see README, "Build").
+include(":android:app")
