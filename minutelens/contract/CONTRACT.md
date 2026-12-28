@@ -54,8 +54,10 @@ session, source, feed}`. `change` is computed against `prev_regular_close`.
 ## 6. News
 
 Story: `{story_id, cluster_id, headline, summary?, publisher, provider, url (https only), published_at:{utc,precision},
-first_received_at, updated_at:[utc], kind, links:[Link], syndicated:[{publisher, provider, url, published_at}],
+first_received_at, updated_at:[utc], kind, time_basis:"published"|"observed"|"scheduled", links:[Link], syndicated:[{publisher, provider, url, published_at}],
 relevance:0..1}`
+- `time_basis`: `observed` = the time a crawler first saw it (GDELT), not the publisher's time. `scheduled` = a
+  planned release time (economic calendars). The phone labels both.
 - `first_received_at` = when **our backend** first saw it (UTC, ms). This is not the publisher's time.
 - `kind`: `company_announcement|filing|earnings|economic_release|world_event|general`.
 - Link: `{instrument_id, match:"direct"|"context"|"ambiguous", reason, confidence:0..1}`.

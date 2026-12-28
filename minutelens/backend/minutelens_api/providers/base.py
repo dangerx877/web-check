@@ -114,6 +114,9 @@ class RawStory:
     provider_symbols: list[str] = field(default_factory=list)   # tickers the provider itself tagged
     cik: str | None = None
     relevance: float | None = None
+    # what published_at means: the publisher's own time, when a crawler first saw it (GDELT), or a scheduled
+    # release time (economic calendars). The phone labels non-"published" times accordingly.
+    time_basis: Literal["published", "observed", "scheduled"] = "published"
 
 
 class PriceProvider(Protocol):
@@ -133,6 +136,8 @@ class NewsProvider(Protocol):
     hosts: tuple[str, ...]
     kinds: tuple[NewsKind, ...]
     searchable: bool              # True if it supports keyword search; False = poll/feed only
+    search_mode: Literal["keyword", "symbol", "feed"]
+    last_dropped: int             # invalid records dropped in the last fetch (shown in /v1/status)
 
     def configured(self) -> bool: ...
     async def fetch(self, client: httpx.AsyncClient, *, q: str | None, symbols: list[str],
