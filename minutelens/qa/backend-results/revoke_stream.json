@@ -1,0 +1,260 @@
+[
+ {
+  "note": "admin CLI",
+  "cmd": "admin enroll --name qa-revoke",
+  "rc": 0,
+  "out": "Enrollment for 'qa-revoke' (single use, expires 2026-12-28T15:03:53.982Z).\nEnrollment string: http://127.0.0.1:8765/#ML1-<redacted:3521e5>\nCode: <redacted:3521e5>\nIn the app: Settings > Connect to server, paste the enrollment string (or URL + code) and confirm the host shown.\n"
+ },
+ {
+  "note": "enroll qa-revoke",
+  "req": "POST /v1/auth/enroll",
+  "status": 200,
+  "ms": 3,
+  "body": {
+   "access_token": "<token>",
+   "access_expires_at": "2026-12-28T15:08:54Z",
+   "refresh_token": "<token>",
+   "refresh_expires_at": "2027-01-27T14:53:54Z",
+   "device_id": "dev_1672c9f3dfc4fab3"
+  }
+ },
+ {
+  "note": "before revoke",
+  "req": "GET /v1/status",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "server_time": "2026-12-28T14:53:57.030Z",
+   "providers": [
+    {
+     "name": "finnhub",
+     "kind": "prices",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": null,
+     "search_mode": null,
+     "last_dropped": 0,
+     "stream_connected": false,
+     "history": "recorded",
+     "last_update": null,
+     "coverage_note": "Finnhub trade stream (US); venue coverage not confirmed by Finnhub docs (third-party copies say IEX only), so volume may be a fraction of the consolidated tape",
+     "outage": null
+    },
+    {
+     "name": "sec_edgar",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "alpaca_news",
+     "kind": "news",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "finnhub_news",
+     "kind": "news",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "gdelt",
+     "kind": "news",
+     "configured": true,
+     "healthy": false,
+     "primary": false,
+     "mode": "stale",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "open",
+     "searchable": true,
+     "search_mode": "keyword",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "name": "bls_calendar",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "feed",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "fed_press",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "feed",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    }
+   ],
+   "egress_blocked": 0,
+   "retention_days": {
+    "stories": 90,
+    "coverage": 90,
+    "bars": 30,
+    "quotes": 7
+   },
+   "device_id": "dev_1672c9f3dfc4fab3",
+   "provider_budget": {
+    "used_today": 0,
+    "daily_limit": 5000
+   },
+   "watched_ids": 2,
+   "watched_ids_dropped": 0
+  }
+ },
+ {
+  "note": "admin CLI",
+  "cmd": "admin revoke dev_1672c9f3dfc4fab3",
+  "rc": 0,
+  "out": "revoked\nsecurity_event=device_revoked device_id=dev_1672c9f3dfc4fab3 reason=admin\n"
+ },
+ {
+  "note": "after admin revoke -> 401",
+  "req": "GET /v1/status",
+  "status": 401,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "unauthenticated",
+    "message": "Authentication required.",
+    "retryable": false
+   }
+  }
+ },
+ {
+  "note": "refresh after admin revoke -> 401",
+  "req": "POST /v1/auth/refresh",
+  "status": 401,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "unauthenticated",
+    "message": "Authentication required.",
+    "retryable": false
+   }
+  }
+ },
+ {
+  "note": "SSE events (t = s since connect; revoke at ~3 s)",
+  "events": [
+   {
+    "t": 0.0,
+    "line": "retry: 5000"
+   },
+   {
+    "t": 0.0,
+    "line": "event: status"
+   },
+   {
+    "t": 0.0,
+    "line": "data: {\"connected\":true,\"resumed\":false,\"resync\":false,\"server_time\":\"2026-12-28T14:53:54.029Z\",\"access_expires_at\":\"2026-12-28T15:08:54.027Z\"}"
+   },
+   {
+    "t": 0.0,
+    "line": ""
+   },
+   {
+    "t": 15.0,
+    "line": ": hb"
+   },
+   {
+    "t": 15.0,
+    "line": ""
+   },
+   {
+    "t": 15.0,
+    "line": "event: status"
+   },
+   {
+    "t": 15.0,
+    "line": "data: {\"closing\":\"revoked\"}"
+   },
+   {
+    "t": 15.0,
+    "line": ""
+   },
+   {
+    "t": 15.0,
+    "closed": true
+   }
+  ]
+ }
+]

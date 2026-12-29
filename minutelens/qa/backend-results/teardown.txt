@@ -1,0 +1,27 @@
+$ counts before
+{'devices': 11, 'access_tokens': 14, 'refresh_tokens': 14, 'enrollment_codes': 12, 'stories': 1, 'coverage': 11, 'watched_ids': 0, 'bar_cache': 0, 'quote_cache': 0, 'instruments': 0}
+$ admin purge --device dev_987eab11d9fd828d
+deleted 1 device record(s)
+{'devices': 10, 'access_tokens': 11, 'refresh_tokens': 11, 'enrollment_codes': 12, 'stories': 1, 'coverage': 11, 'watched_ids': 0, 'bar_cache': 0, 'quote_cache': 0, 'instruments': 0}
+$ admin revoke --all --yes
+security_event=device_revoked device_id=dev_351b9ccd8c1e374b reason=admin_all
+security_event=device_revoked device_id=dev_f35d12d9722464db reason=admin_all
+security_event=device_revoked device_id=dev_8593b5acd70520ba reason=admin_all
+security_event=device_revoked device_id=dev_883778d4f13a9186 reason=admin_all
+security_event=device_revoked device_id=dev_0ee2af4595b7287f reason=admin_all
+security_event=device_revoked device_id=dev_d18110f3566252a9 reason=admin_all
+security_event=device_revoked device_id=dev_a8677e079ee47317 reason=admin_all
+security_event=device_revoked device_id=dev_d29ba364a3720636 reason=admin_all
+revoked 8 device(s)
+$ admin purge --all-caches --yes
+caches deleted
+{'devices': 10, 'access_tokens': 11, 'refresh_tokens': 11, 'enrollment_codes': 12, 'stories': 0, 'coverage': 0, 'watched_ids': 0, 'bar_cache': 0, 'quote_cache': 0, 'instruments': 0}
+$ admin purge
+stories=0 coverage=0 bars=0 quotes=0 watched_ids=0 instruments=0 access_tokens=0 refresh_tokens=0 enrollment_codes=0
+{'devices': 10, 'access_tokens': 11, 'refresh_tokens': 11, 'enrollment_codes': 12, 'stories': 0, 'coverage': 0, 'watched_ids': 0, 'bar_cache': 0, 'quote_cache': 0, 'instruments': 0}
+$ admin wipe --all
+database deleted
+DB file absent: /tmp/claude-0/s/645521733498/scratchpad/qa-backend/data/minutelens.db
+total 8
+drwxr-xr-x 2 root root 4096 Dec 28 14:56 .
+drwxr-xr-x 3 root root 4096 Dec 28 14:55 ..

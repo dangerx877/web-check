@@ -1,0 +1,854 @@
+[
+ {
+  "note": "admin CLI",
+  "cmd": "admin enroll --name qa-data-1798469760",
+  "rc": 0,
+  "out": "Enrollment for 'qa-data-1798469760' (single use, expires 2026-12-28T15:06:00.365Z).\nEnrollment string: http://127.0.0.1:8765/#ML1-<redacted:7aca63>\nCode: <redacted:7aca63>\nIn the app: Settings > Connect to server, paste the enrollment string (or URL + code) and confirm the host shown.\n"
+ },
+ {
+  "note": "enroll qa-data-1798469760",
+  "req": "POST /v1/auth/enroll",
+  "status": 200,
+  "ms": 4,
+  "body": {
+   "access_token": "<token>",
+   "access_expires_at": "2026-12-28T15:11:00Z",
+   "refresh_token": "<token>",
+   "refresh_expires_at": "2027-01-27T14:56:00Z",
+   "device_id": "dev_d29ba364a3720636"
+  }
+ },
+ {
+  "note": "q=Federal Reserve (no GDELT)",
+  "req": "GET /v1/news/search?q=Federal%20Reserve&limit=20",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:45.306Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.418Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.419Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.419Z",
+       "end": "2026-12-28T14:56:01.418Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.418Z",
+     "to": "2026-12-28T14:56:01.418Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.418Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.419Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.419Z",
+       "end": "2026-12-28T14:56:01.418Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.418Z",
+     "to": "2026-12-28T14:56:01.418Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.418Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.419Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.419Z",
+       "end": "2026-12-28T14:56:01.418Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.418Z",
+     "to": "2026-12-28T14:56:01.418Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "ids=XNAS:AAPL (SEC symbol search, default range)",
+  "req": "GET /v1/news/search?ids=XNAS:AAPL&limit=20",
+  "status": 200,
+  "ms": 396,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.815Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.420Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.815Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.815Z",
+       "end": "2026-12-28T14:56:01.420Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.420Z",
+     "to": "2026-12-28T14:56:01.420Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.420Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.815Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.815Z",
+       "end": "2026-12-28T14:56:01.420Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.420Z",
+     "to": "2026-12-28T14:56:01.420Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.420Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.815Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.815Z",
+       "end": "2026-12-28T14:56:01.420Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.420Z",
+     "to": "2026-12-28T14:56:01.420Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "ids=XNAS:MSFT, December",
+  "req": "GET /v1/news/search?ids=XNAS:MSFT&from=2026-12-01T00:00:00Z&to=2026-12-28T23:59:59Z&limit=20",
+  "status": 200,
+  "ms": 64,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.874Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.880Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.880Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.880Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.880Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.880Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.880Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "q=employment (BLS keyword?)",
+  "req": "GET /v1/news/search?q=employment&limit=20",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.874Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.882Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.883Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.883Z",
+       "end": "2026-12-28T14:56:01.882Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.882Z",
+     "to": "2026-12-28T14:56:01.882Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.882Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.883Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.883Z",
+       "end": "2026-12-28T14:56:01.882Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.882Z",
+     "to": "2026-12-28T14:56:01.882Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.882Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.883Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.883Z",
+       "end": "2026-12-28T14:56:01.882Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.882Z",
+     "to": "2026-12-28T14:56:01.882Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "q=inflation",
+  "req": "GET /v1/news/search?q=inflation&limit=20",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.874Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.885Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.885Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.885Z",
+       "end": "2026-12-28T14:56:01.885Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.885Z",
+     "to": "2026-12-28T14:56:01.885Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.885Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.885Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.885Z",
+       "end": "2026-12-28T14:56:01.885Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.885Z",
+     "to": "2026-12-28T14:56:01.885Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:56:01.885Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.885Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.885Z",
+       "end": "2026-12-28T14:56:01.885Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:56:01.885Z",
+     "to": "2026-12-28T14:56:01.885Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "all stored stories in December after on-demand fetches",
+  "req": "GET /v1/news/search?from=2026-12-01T00:00:00Z&to=2026-12-28T23:59:59Z&limit=100",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [
+    {
+     "story_id": "st_b0cabee37250defe97c34f6e",
+     "cluster_id": "st_b0cabee37250defe97c34f6e",
+     "headline": "MICROSOFT CORP files Form 8-K: Item 5.07 Shareholder Vote Results",
+     "summary": "Accession 0001193125-26-492053. 8-K",
+     "publisher": "SEC EDGAR",
+     "provider": "sec_edgar",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+     "published_at": {
+      "utc": "2026-12-09T21:11:18Z",
+      "precision": "second"
+     },
+     "first_received_at": "2026-12-28T14:56:00.874Z",
+     "updated_at": [],
+     "kind": "filing",
+     "time_basis": "published",
+     "links": [],
+     "syndicated": [],
+     "relevance": 0.0
+    }
+   ],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.874Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.886Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.886Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.886Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.886Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-01T00:00:00.000Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.886Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.886Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-01T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "received today",
+  "req": "GET /v1/news/search?time_basis=received&from=2026-12-28T00:00:00Z&to=2026-12-28T23:59:59Z&limit=100",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [
+    {
+     "story_id": "st_b0cabee37250defe97c34f6e",
+     "cluster_id": "st_b0cabee37250defe97c34f6e",
+     "headline": "MICROSOFT CORP files Form 8-K: Item 5.07 Shareholder Vote Results",
+     "summary": "Accession 0001193125-26-492053. 8-K",
+     "publisher": "SEC EDGAR",
+     "provider": "sec_edgar",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+     "published_at": {
+      "utc": "2026-12-09T21:11:18Z",
+      "precision": "second"
+     },
+     "first_received_at": "2026-12-28T14:56:00.874Z",
+     "updated_at": [],
+     "kind": "filing",
+     "time_basis": "published",
+     "links": [],
+     "syndicated": [],
+     "relevance": 0.0
+    }
+   ],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:56:00.874Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.962Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:55:44.765Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:54:00.972Z",
+       "end": "2026-12-28T14:56:00.888Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.888Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-28T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:59.281Z",
+       "end": "2026-12-28T14:56:00.888Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.888Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-28T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:53:57.705Z",
+       "end": "2026-12-28T14:56:00.888Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:56:00.888Z",
+       "end": "2026-12-28T23:59:59.000Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-28T00:00:00.000Z",
+     "to": "2026-12-28T23:59:59.000Z"
+    }
+   ]
+  }
+ }
+]

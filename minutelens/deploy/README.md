@@ -28,7 +28,7 @@ A Caddy public-proxy profile is included as a fallback.
 cd minutelens/deploy
 cp .env.example .env && chmod 600 .env          # fill in the non-secret settings
 mkdir -p secrets && chmod 700 secrets
-for f in finnhub_api_key minutelens_cursor_key; do
+for f in alpaca_api_key_id alpaca_api_secret_key finnhub_api_key minutelens_cursor_key; do
   : > secrets/$f; chmod 400 secrets/$f            # an empty file means "provider not configured"
 done
 chmod 600 secrets/minutelens_cursor_key && openssl rand -base64 32 > secrets/minutelens_cursor_key \
@@ -50,9 +50,15 @@ Keys are read only from `/run/secrets/*` (Docker secrets) or environment variabl
 database, logs or API responses. `/v1/status` reports only `configured: true/false`. A world-readable secret file
 logs a warning at startup.
 
-**Prices come from Finnhub (free plan)**: put your key in `secrets/finnhub_api_key` (or set `FINNHUB_API_KEY`).
-The same key enables Finnhub company news. Finnhub free has no 1-minute history, so the server builds 1-minute bars
-itself from Finnhub's real-time trade stream (contract §14):
+**Prices come from Alpaca (the default).** Put your Alpaca market-data Key ID in `secrets/alpaca_api_key_id` and
+the Secret Key in `secrets/alpaca_api_secret_key`. These are the free paper-trading account keys; no funding is
+needed. `ALPACA_DATA_FEED=iex` (the default) is free real-time data from the **IEX exchange only**, a small share
+of US volume, and the app labels it that way. `sip` is all US exchanges and needs a paid Alpaca plan. The same keys
+also enable Alpaca (Benzinga) company news. Alpaca supplies 1-minute history, so charts work right away.
+
+**Finnhub** (`secrets/finnhub_api_key`) adds Finnhub company news. Its prices are used only if you set
+`MINUTELENS_PRICE_PROVIDER=finnhub`. Finnhub free has no 1-minute history, so in that mode the server builds
+1-minute bars itself from Finnhub's real-time trade stream (contract §14):
 
 - Recording covers the instruments on every enrolled phone's watchlist (sent when the app opens its live stream)
   plus `MINUTELENS_WATCH_IDS`, at most 50.

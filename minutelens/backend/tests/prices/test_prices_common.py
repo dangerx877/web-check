@@ -99,11 +99,15 @@ async def test_malformed_json_is_provider_unavailable():
 def test_registry_reads_env_only_and_never_creates_clients(monkeypatch):
     monkeypatch.setattr(httpx, "AsyncClient", lambda *a, **k: (_ for _ in ()).throw(AssertionError("client")))
     only = build_price_providers({})
-    assert [(p.name, p.configured()) for p in only] == [("finnhub", False)]       # Alpaca/Massive not built
+    assert [(p.name, p.configured()) for p in only] == [("alpaca", False)]        # user's choice: Alpaca primary
     allp = build_price_providers({"FINNHUB_API_KEY": "x", "ALPACA_API_KEY_ID": "a", "ALPACA_API_SECRET_KEY": "b",
                                   "MASSIVE_API_KEY": "m"})
-    assert [p.name for p in allp] == ["finnhub", "alpaca", "massive"]
-    assert {h for p in only for h in p.hosts} == {"finnhub.io", "ws.finnhub.io"}
+    assert [p.name for p in allp] == ["alpaca", "massive"]     # a Finnhub key alone does not switch prices
+    assert all(p.configured() for p in allp)
+    fh = build_price_providers({"MINUTELENS_PRICE_PROVIDER": "finnhub", "FINNHUB_API_KEY": "x"})
+    assert [p.name for p in fh] == ["finnhub"]
+    assert {h for p in fh for h in p.hosts} == {"finnhub.io", "ws.finnhub.io"}
+    assert [p.name for p in build_price_providers({"MINUTELENS_PRICE_PROVIDER": "bogus"})] == ["alpaca"]
 
 
 def test_minute_aggregator_partial_and_late_trades():

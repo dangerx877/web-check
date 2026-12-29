@@ -1,0 +1,92 @@
+{
+ "bars": [
+  {
+   "start": "2026-03-09T14:00:00Z",
+   "end": "2026-03-09T14:01:00Z",
+   "open": 100.0,
+   "high": 100.0,
+   "low": 100.0,
+   "close": 100.0,
+   "volume": 100,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:01:00Z",
+   "end": "2026-03-09T14:02:00Z",
+   "open": 100.0,
+   "high": 100.0,
+   "low": 100.0,
+   "close": 100.0,
+   "volume": 101,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:02:00Z",
+   "end": "2026-03-09T14:03:00Z",
+   "open": 100.0,
+   "high": 100.0,
+   "low": 100.0,
+   "close": 100.0,
+   "volume": 102,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:03:00Z",
+   "end": "2026-03-09T14:04:00Z",
+   "open": 102.0,
+   "high": 102.0,
+   "low": 102.0,
+   "close": 102.0,
+   "volume": 103,
+   "session": "regular",
+   "status": "final"
+  },
+  {
+   "start": "2026-03-09T14:04:00Z",
+   "end": "2026-03-09T14:05:00Z",
+   "open": 103.02,
+   "high": 103.02,
+   "low": 103.02,
+   "close": 103.02,
+   "volume": 104,
+   "session": "regular",
+   "status": "partial"
+  }
+ ],
+ "now": "2026-03-09T14:05:01Z",
+ "story": {
+  "story_id": "q",
+  "cluster_id": "q",
+  "published_at": {
+   "utc": "2026-03-09T14:03:25Z",
+   "precision": "second"
+  },
+  "first_received_at": "2026-03-09T14:03:30.000Z",
+  "relevance": 1,
+  "links": [
+   {
+    "instrument_id": "XNAS:TEST",
+    "match": "direct",
+    "reason": "qa",
+    "confidence": 1
+   }
+  ]
+ },
+ "expected": {
+  "publication": {
+   "baseline_close": 102.0,
+   "R": {
+    "1": {
+     "status": "pending"
+    },
+    "5": {
+     "status": "pending"
+    }
+   }
+  }
+ },
+ "instrument_id": "XNAS:TEST"
+}

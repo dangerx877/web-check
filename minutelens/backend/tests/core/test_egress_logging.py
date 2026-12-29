@@ -84,14 +84,17 @@ def test_websocket_guard():
 
 def test_real_adapters_discovered_and_hosts_unioned():
     reg = Registry.load({})
-    assert reg.prices[0].name == "finnhub"           # contract §14: Finnhub is the primary price source
+    assert reg.prices[0].name == "alpaca"            # the user's choice (2026-12-29); finnhub via MINUTELENS_PRICE_PROVIDER
     assert len(reg.news) >= 3
     hosts = reg.allowed_hosts()
-    assert "ws.finnhub.io" in hosts and all("/" not in h for h in hosts)
-    assert "data.alpaca.markets" not in hosts or any(p.name == "alpaca_news" for p in reg.news)
+    assert {"data.alpaca.markets", "stream.data.alpaca.markets", "finnhub.io"} <= hosts   # Alpaca prices, Finnhub news
+    assert "ws.finnhub.io" not in hosts and all("/" not in h for h in hosts)  # no Finnhub trade stream unless chosen
     assert reg.configured_prices() == []            # no keys in this env -> nothing configured, nothing faked
-    reg2 = Registry.load({"FINNHUB_API_KEY": "dummy-finnhub-key", "MASSIVE_API_KEY": "dummy-massive"})
-    assert [p.name for p in reg2.configured_prices()][0] == "finnhub"
+    reg2 = Registry.load({"ALPACA_API_KEY_ID": "dummy-id", "ALPACA_API_SECRET_KEY": "dummy-secret",
+                          "FINNHUB_API_KEY": "dummy-finnhub-key", "MASSIVE_API_KEY": "dummy-massive"})
+    assert [p.name for p in reg2.configured_prices()][0] == "alpaca"
+    reg3 = Registry.load({"MINUTELENS_PRICE_PROVIDER": "finnhub", "FINNHUB_API_KEY": "dummy-finnhub-key"})
+    assert [p.name for p in reg3.configured_prices()] == ["finnhub"] and "ws.finnhub.io" in reg3.allowed_hosts()
 
 
 def test_demo_providers_refused():

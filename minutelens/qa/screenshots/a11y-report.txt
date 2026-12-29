@@ -1,0 +1,59 @@
+release-qa accessibility probe (Robolectric, 412x915 dp, merged semantics, enabled clickables in viewport)
+[01-watchlist-dark] clickables in viewport=14 issues=0
+[02-symbol-chart-dark] clickables in viewport=13 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+[02b-symbol-chart-scrolled-dark] clickables in viewport=13 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+[03-symbol-list-dark] clickables in viewport=17 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+[03b-symbol-list-nearby-headlines-dark] clickables in viewport=22 issues=0
+[04-news-dark] clickables in viewport=20 issues=0
+[05-search-results-dark] clickables in viewport=7 issues=0
+[06-story-top-dark] clickables in viewport=12 issues=2
+  SMALL TARGET 191x40 dp tag='ref_receipt' label='First receipt'
+  SMALL TARGET 191x40 dp tag='ref_publication' label='Publication'
+[06b-story-reference-switch-dark] clickables in viewport=12 issues=2
+  SMALL TARGET 191x40 dp tag='ref_receipt' label='First receipt'
+  SMALL TARGET 191x40 dp tag='ref_publication' label='Publication'
+[07-story-publication-mixed-dark] clickables in viewport=8 issues=0
+[07b-story-publication-returns-dark] clickables in viewport=8 issues=0
+[08-story-receipt-mixed-dark] clickables in viewport=8 issues=0
+[08b-story-receipt-baseline-dark] clickables in viewport=8 issues=0
+[09-correlation-nova-dark] clickables in viewport=15 issues=0
+[09b-correlation-limitations-dark] clickables in viewport=15 issues=0
+[10-correlation-test-suppressed-dark] clickables in viewport=15 issues=0
+[11-settings-dark] clickables in viewport=14 issues=1
+  SMALL TARGET 52x32 dp tag='demo_switch' label='Demo mode'
+[11b-settings-lower-dark] clickables in viewport=15 issues=1
+  SMALL TARGET 52x32 dp tag='demo_switch' label='Demo mode'
+[12-what-the-server-keeps-dark] clickables in viewport=6 issues=0
+[13-search-empty-state-dark] clickables in viewport=6 issues=0
+[14-watchlist-light] clickables in viewport=14 issues=0
+[15-symbol-chart-light] clickables in viewport=13 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+[16-live-not-connected-dark] clickables in viewport=12 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+[16] demo banner nodes in live mode = 0
+[17-settings-after-demo-off] clickables in viewport=15 issues=1
+  SMALL TARGET 52x32 dp tag='demo_switch' label='Demo mode'
+[18-repro-demo-prices-after-demo-off] clickables in viewport=12 issues=4
+  SMALL TARGET 191x40 dp tag='session_extended' label='Extended'
+  SMALL TARGET 191x40 dp tag='session_regular' label='Regular'
+  SMALL TARGET 191x40 dp tag='mode_list' label='List'
+  SMALL TARGET 191x40 dp tag='mode_chart' label='Chart'
+[18 repro] repository=LiveRepository demo_banner=0 nodes_with_$100.52=1 nodes_with_'Source demo'=1

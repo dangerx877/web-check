@@ -1,0 +1,57 @@
+[
+ {
+  "note": "admin CLI",
+  "cmd": "admin enroll --name qa-data-1798469609",
+  "rc": 0,
+  "out": "Enrollment for 'qa-data-1798469609' (single use, expires 2026-12-28T15:03:29.758Z).\nEnrollment string: http://127.0.0.1:8765/#ML1-<redacted:614860>\nCode: <redacted:614860>\nIn the app: Settings > Connect to server, paste the enrollment string (or URL + code) and confirm the host shown.\n"
+ },
+ {
+  "note": "enroll qa-data-1798469609",
+  "req": "POST /v1/auth/enroll",
+  "status": 200,
+  "ms": 4,
+  "body": {
+   "access_token": "<token>",
+   "access_expires_at": "2026-12-28T15:08:29Z",
+   "refresh_token": "<token>",
+   "refresh_expires_at": "2027-01-27T14:53:29Z",
+   "device_id": "dev_d18110f3566252a9"
+  }
+ },
+ {
+  "note": "from==to single request",
+  "req": "GET /v1/calendar?from=2026-12-28&to=2026-12-28",
+  "status": 400,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "invalid_input",
+    "message": "'to' must be after 'from'.",
+    "retryable": false
+   }
+  }
+ },
+ {
+  "note": "burst2",
+  "req": "GET /v1/calendar?from=2026-12-28&to=2026-12-29",
+  "status": 429,
+  "ms": 0,
+  "retry_after": "1",
+  "body": {
+   "error": {
+    "code": "rate_limited",
+    "message": "Too many requests from this device.",
+    "retryable": true,
+    "retry_after_s": 1
+   }
+  }
+ },
+ {
+  "note": "burst2 summary",
+  "counts": {
+   "200": 119,
+   "429": 11
+  },
+  "first_429_index": 119
+ }
+]

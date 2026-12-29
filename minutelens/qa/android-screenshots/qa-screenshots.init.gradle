@@ -1,0 +1,18 @@
+// release-qa: adds qa/android-screenshots/src to :android:app unit-test sources WITHOUT editing product build files.
+// Usage:
+//   ./gradlew --no-daemon -I android/app/tools/mirror.init.gradle -I qa/android-screenshots/qa-screenshots.init.gradle \
+//       :android:app:testDebugUnitTest --tests 'qa.screens.*'
+allprojects { p ->
+    if (p.path == ':android:app') {
+        p.plugins.withId('com.android.application') {
+            def dir = new File(p.rootDir, 'qa/android-screenshots/src')
+            def ss = p.android.sourceSets.getByName('test')
+            ss.java.srcDir(dir)
+            if (ss.hasProperty('kotlin')) ss.kotlin.srcDir(dir)   // AGP 9 built-in Kotlin compiles from the kotlin set
+        }
+        p.tasks.withType(Test).configureEach { t ->
+            t.systemProperty 'qa.screenshots', new File(p.rootDir, 'qa/screenshots').absolutePath
+            t.outputs.upToDateWhen { false }
+        }
+    }
+}

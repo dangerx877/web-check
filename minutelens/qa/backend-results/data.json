@@ -1,0 +1,1524 @@
+[
+ {
+  "note": "admin CLI",
+  "cmd": "admin enroll --name qa-data-1798469442",
+  "rc": 0,
+  "out": "Enrollment for 'qa-data-1798469442' (single use, expires 2026-12-28T15:00:43.159Z).\nEnrollment string: http://127.0.0.1:8765/#ML1-<redacted:86a8e9>\nCode: <redacted:86a8e9>\nIn the app: Settings > Connect to server, paste the enrollment string (or URL + code) and confirm the host shown.\n"
+ },
+ {
+  "note": "enroll qa-data-1798469442",
+  "req": "POST /v1/auth/enroll",
+  "status": 200,
+  "ms": 3,
+  "body": {
+   "access_token": "<token>",
+   "access_expires_at": "2026-12-28T15:05:43Z",
+   "refresh_token": "<token>",
+   "refresh_expires_at": "2027-01-27T14:50:43Z",
+   "device_id": "dev_8593b5acd70520ba"
+  }
+ },
+ {
+  "note": "status",
+  "req": "GET /v1/status",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "server_time": "2026-12-28T14:50:43.212Z",
+   "providers": [
+    {
+     "name": "finnhub",
+     "kind": "prices",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": null,
+     "search_mode": null,
+     "last_dropped": 0,
+     "stream_connected": false,
+     "history": "recorded",
+     "last_update": null,
+     "coverage_note": "Finnhub trade stream (US); venue coverage not confirmed by Finnhub docs (third-party copies say IEX only), so volume may be a fraction of the consolidated tape",
+     "outage": null
+    },
+    {
+     "name": "sec_edgar",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "alpaca_news",
+     "kind": "news",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "finnhub_news",
+     "kind": "news",
+     "configured": false,
+     "healthy": false,
+     "primary": false,
+     "mode": null,
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "symbol",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "gdelt",
+     "kind": "news",
+     "configured": true,
+     "healthy": false,
+     "primary": false,
+     "mode": "stale",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": true,
+     "search_mode": "keyword",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "name": "bls_calendar",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "feed",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    },
+    {
+     "name": "fed_press",
+     "kind": "news",
+     "configured": true,
+     "healthy": true,
+     "primary": false,
+     "mode": "realtime",
+     "as_of": null,
+     "quota_left": null,
+     "circuit": "closed",
+     "searchable": false,
+     "search_mode": "feed",
+     "last_dropped": 0,
+     "stream_connected": null,
+     "history": null,
+     "last_update": null,
+     "coverage_note": null,
+     "outage": null
+    }
+   ],
+   "egress_blocked": 0,
+   "retention_days": {
+    "stories": 90,
+    "coverage": 90,
+    "bars": 30,
+    "quotes": 7
+   },
+   "device_id": "dev_8593b5acd70520ba",
+   "provider_budget": {
+    "used_today": 0,
+    "daily_limit": 5000
+   },
+   "watched_ids": 2,
+   "watched_ids_dropped": 0
+  }
+ },
+ {
+  "note": "calendar incl. Christmas + New Year",
+  "req": "GET /v1/calendar?from=2026-12-21&to=2027-01-04",
+  "status": 200,
+  "ms": 91,
+  "body": {
+   "days": [
+    {
+     "date": "2026-12-21",
+     "status": "open",
+     "regular_open_utc": "2026-12-21T14:30:00Z",
+     "regular_close_utc": "2026-12-21T21:00:00Z",
+     "pre_open_utc": "2026-12-21T09:00:00Z",
+     "post_close_utc": "2026-12-22T01:00:00Z"
+    },
+    {
+     "date": "2026-12-22",
+     "status": "open",
+     "regular_open_utc": "2026-12-22T14:30:00Z",
+     "regular_close_utc": "2026-12-22T21:00:00Z",
+     "pre_open_utc": "2026-12-22T09:00:00Z",
+     "post_close_utc": "2026-12-23T01:00:00Z"
+    },
+    {
+     "date": "2026-12-23",
+     "status": "open",
+     "regular_open_utc": "2026-12-23T14:30:00Z",
+     "regular_close_utc": "2026-12-23T21:00:00Z",
+     "pre_open_utc": "2026-12-23T09:00:00Z",
+     "post_close_utc": "2026-12-24T01:00:00Z"
+    },
+    {
+     "date": "2026-12-24",
+     "status": "early_close",
+     "regular_open_utc": "2026-12-24T14:30:00Z",
+     "regular_close_utc": "2026-12-24T18:00:00Z",
+     "pre_open_utc": "2026-12-24T09:00:00Z",
+     "post_close_utc": "2026-12-24T22:00:00Z"
+    },
+    {
+     "date": "2026-12-25",
+     "status": "holiday",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-12-26",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-12-27",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-12-28",
+     "status": "open",
+     "regular_open_utc": "2026-12-28T14:30:00Z",
+     "regular_close_utc": "2026-12-28T21:00:00Z",
+     "pre_open_utc": "2026-12-28T09:00:00Z",
+     "post_close_utc": "2026-12-29T01:00:00Z"
+    },
+    {
+     "date": "2026-12-29",
+     "status": "open",
+     "regular_open_utc": "2026-12-29T14:30:00Z",
+     "regular_close_utc": "2026-12-29T21:00:00Z",
+     "pre_open_utc": "2026-12-29T09:00:00Z",
+     "post_close_utc": "2026-12-30T01:00:00Z"
+    },
+    {
+     "date": "2026-12-30",
+     "status": "open",
+     "regular_open_utc": "2026-12-30T14:30:00Z",
+     "regular_close_utc": "2026-12-30T21:00:00Z",
+     "pre_open_utc": "2026-12-30T09:00:00Z",
+     "post_close_utc": "2026-12-31T01:00:00Z"
+    },
+    {
+     "date": "2026-12-31",
+     "status": "open",
+     "regular_open_utc": "2026-12-31T14:30:00Z",
+     "regular_close_utc": "2026-12-31T21:00:00Z",
+     "pre_open_utc": "2026-12-31T09:00:00Z",
+     "post_close_utc": "2027-01-01T01:00:00Z"
+    },
+    {
+     "date": "2027-01-01",
+     "status": "holiday",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2027-01-02",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2027-01-03",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2027-01-04",
+     "status": "open",
+     "regular_open_utc": "2027-01-04T14:30:00Z",
+     "regular_close_utc": "2027-01-04T21:00:00Z",
+     "pre_open_utc": "2027-01-04T09:00:00Z",
+     "post_close_utc": "2027-01-05T01:00:00Z"
+    }
+   ],
+   "calendar": "XNYS"
+  }
+ },
+ {
+  "note": "calendar Thanksgiving week",
+  "req": "GET /v1/calendar?from=2026-11-25&to=2026-11-28",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "days": [
+    {
+     "date": "2026-11-25",
+     "status": "open",
+     "regular_open_utc": "2026-11-25T14:30:00Z",
+     "regular_close_utc": "2026-11-25T21:00:00Z",
+     "pre_open_utc": "2026-11-25T09:00:00Z",
+     "post_close_utc": "2026-11-26T01:00:00Z"
+    },
+    {
+     "date": "2026-11-26",
+     "status": "holiday",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-11-27",
+     "status": "early_close",
+     "regular_open_utc": "2026-11-27T14:30:00Z",
+     "regular_close_utc": "2026-11-27T18:00:00Z",
+     "pre_open_utc": "2026-11-27T09:00:00Z",
+     "post_close_utc": "2026-11-27T22:00:00Z"
+    },
+    {
+     "date": "2026-11-28",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    }
+   ],
+   "calendar": "XNYS"
+  }
+ },
+ {
+  "note": "calendar across DST start 2026-03-08",
+  "req": "GET /v1/calendar?from=2026-03-06&to=2026-03-10",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "days": [
+    {
+     "date": "2026-03-06",
+     "status": "open",
+     "regular_open_utc": "2026-03-06T14:30:00Z",
+     "regular_close_utc": "2026-03-06T21:00:00Z",
+     "pre_open_utc": "2026-03-06T09:00:00Z",
+     "post_close_utc": "2026-03-07T01:00:00Z"
+    },
+    {
+     "date": "2026-03-07",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-03-08",
+     "status": "weekend",
+     "regular_open_utc": null,
+     "regular_close_utc": null,
+     "pre_open_utc": null,
+     "post_close_utc": null
+    },
+    {
+     "date": "2026-03-09",
+     "status": "open",
+     "regular_open_utc": "2026-03-09T13:30:00Z",
+     "regular_close_utc": "2026-03-09T20:00:00Z",
+     "pre_open_utc": "2026-03-09T08:00:00Z",
+     "post_close_utc": "2026-03-10T00:00:00Z"
+    },
+    {
+     "date": "2026-03-10",
+     "status": "open",
+     "regular_open_utc": "2026-03-10T13:30:00Z",
+     "regular_close_utc": "2026-03-10T20:00:00Z",
+     "pre_open_utc": "2026-03-10T08:00:00Z",
+     "post_close_utc": "2026-03-11T00:00:00Z"
+    }
+   ],
+   "calendar": "XNYS"
+  }
+ },
+ {
+  "note": "coverage last hour",
+  "req": "GET /v1/coverage?from=2026-12-28T13%3A50%3A43Z&to=2026-12-28T14%3A50%3A43Z",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:27.449Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "not monitored"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "alpaca_news",
+     "kind": "news",
+     "status": "not_covered",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "provider not configured"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "finnhub_news",
+     "kind": "news",
+     "status": "not_covered",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "provider not configured"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "The data provider rejected the request."
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:26.277Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "not monitored"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:25.640Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "not monitored"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    },
+    {
+     "provider": "finnhub",
+     "kind": "prices",
+     "status": "not_covered",
+     "gaps": [
+      {
+       "start": "2026-12-28T13:50:43.000Z",
+       "end": "2026-12-28T14:50:43.000Z",
+       "reason": "provider not configured"
+      }
+     ],
+     "from": "2026-12-28T13:50:43.000Z",
+     "to": "2026-12-28T14:50:43.000Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "news search, no filters",
+  "req": "GET /v1/news/search?limit=50",
+  "status": 200,
+  "ms": 2,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:50:27.449Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:50:43.313Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:50:26.277Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:50:25.640Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:50:44.312Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:27.449Z",
+       "end": "2026-12-28T14:50:43.312Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:43.312Z",
+       "end": "2026-12-28T14:50:44.312Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:50:44.312Z",
+     "to": "2026-12-28T14:50:44.312Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:50:44.312Z",
+       "end": "2026-12-28T14:50:43.312Z",
+       "reason": "The data provider rejected the request."
+      },
+      {
+       "start": "2026-12-28T14:50:43.312Z",
+       "end": "2026-12-28T14:50:44.312Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:50:44.312Z",
+     "to": "2026-12-28T14:50:44.312Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:50:44.312Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:26.277Z",
+       "end": "2026-12-28T14:50:43.312Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:43.312Z",
+       "end": "2026-12-28T14:50:44.312Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:50:44.312Z",
+     "to": "2026-12-28T14:50:44.312Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:50:44.312Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:25.640Z",
+       "end": "2026-12-28T14:50:43.312Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:50:43.312Z",
+       "end": "2026-12-28T14:50:44.312Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:50:44.312Z",
+     "to": "2026-12-28T14:50:44.312Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "news q=Federal Reserve",
+  "req": "GET /v1/news/search?q=Federal%20Reserve&limit=20",
+  "status": 500,
+  "ms": 30011,
+  "body": {
+   "error": {
+    "code": "internal",
+    "message": "Internal error.",
+    "retryable": true
+   }
+  }
+ },
+ {
+  "note": "news ids=XNAS:AAPL",
+  "req": "GET /v1/news/search?ids=XNAS:AAPL&limit=20",
+  "status": 500,
+  "ms": 30014,
+  "body": {
+   "error": {
+    "code": "internal",
+    "message": "Internal error.",
+    "retryable": true
+   }
+  }
+ },
+ {
+  "note": "news kinds=economic_release",
+  "req": "GET /v1/news/search?kinds=economic_release&limit=20",
+  "status": 200,
+  "ms": 7,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:28.543Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.347Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:27.023Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:26.350Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.346Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:28.543Z",
+       "end": "2026-12-28T14:51:43.346Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.346Z",
+       "end": "2026-12-28T14:51:44.346Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.346Z",
+     "to": "2026-12-28T14:51:44.346Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.346Z",
+       "end": "2026-12-28T14:51:43.346Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:51:43.346Z",
+       "end": "2026-12-28T14:51:44.346Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.346Z",
+     "to": "2026-12-28T14:51:44.346Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.346Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:27.023Z",
+       "end": "2026-12-28T14:51:43.346Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.346Z",
+       "end": "2026-12-28T14:51:44.346Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.346Z",
+     "to": "2026-12-28T14:51:44.346Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.346Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:26.350Z",
+       "end": "2026-12-28T14:51:43.346Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.346Z",
+       "end": "2026-12-28T14:51:44.346Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.346Z",
+     "to": "2026-12-28T14:51:44.346Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "news kinds=filing",
+  "req": "GET /v1/news/search?kinds=filing&limit=20",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:28.543Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.349Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:27.023Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:26.350Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.348Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:28.543Z",
+       "end": "2026-12-28T14:51:43.349Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.349Z",
+       "end": "2026-12-28T14:51:44.348Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.348Z",
+     "to": "2026-12-28T14:51:44.348Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.348Z",
+       "end": "2026-12-28T14:51:43.349Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:51:43.349Z",
+       "end": "2026-12-28T14:51:44.348Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.348Z",
+     "to": "2026-12-28T14:51:44.348Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.348Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:27.023Z",
+       "end": "2026-12-28T14:51:43.349Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.349Z",
+       "end": "2026-12-28T14:51:44.348Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.348Z",
+     "to": "2026-12-28T14:51:44.348Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.348Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:26.350Z",
+       "end": "2026-12-28T14:51:43.349Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.349Z",
+       "end": "2026-12-28T14:51:44.348Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.348Z",
+     "to": "2026-12-28T14:51:44.348Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "news sources=sec_edgar",
+  "req": "GET /v1/news/search?sources=sec_edgar&limit=5",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:28.543Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.351Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:27.023Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:26.350Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.350Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:28.543Z",
+       "end": "2026-12-28T14:51:43.350Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.350Z",
+       "end": "2026-12-28T14:51:44.350Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.350Z",
+     "to": "2026-12-28T14:51:44.350Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.350Z",
+       "end": "2026-12-28T14:51:43.350Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:51:43.350Z",
+       "end": "2026-12-28T14:51:44.350Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.350Z",
+     "to": "2026-12-28T14:51:44.350Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.350Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:27.023Z",
+       "end": "2026-12-28T14:51:43.350Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.350Z",
+       "end": "2026-12-28T14:51:44.350Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.350Z",
+     "to": "2026-12-28T14:51:44.350Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.350Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:26.350Z",
+       "end": "2026-12-28T14:51:43.350Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.350Z",
+       "end": "2026-12-28T14:51:44.350Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.350Z",
+     "to": "2026-12-28T14:51:44.350Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "quotes with NO price key -> expect 503 provider_not_configured, no sample data",
+  "req": "GET /v1/quotes?ids=XNAS:AAPL",
+  "status": 503,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "bars with no key",
+  "req": "GET /v1/bars?id=XNAS:AAPL&from=2026-12-28T14:30:00Z&to=2026-12-28T15:00:00Z",
+  "status": 503,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "instrument search apple",
+  "req": "GET /v1/instruments/search?q=apple&limit=5",
+  "status": 503,
+  "ms": 0,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "instrument search AAPL",
+  "req": "GET /v1/instruments/search?q=AAPL&limit=5",
+  "status": 503,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "unknown ticker quotes",
+  "req": "GET /v1/quotes?ids=XNAS:ZZZZZQ",
+  "status": 503,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "wrong MIC for AAPL (XNYS) bars",
+  "req": "GET /v1/bars?id=XNYS:AAPL&from=2026-12-28T14:30:00Z&to=2026-12-28T15:00:00Z",
+  "status": 503,
+  "ms": 1,
+  "body": {
+   "error": {
+    "code": "provider_not_configured",
+    "message": "No price provider is configured on the server. Add provider keys (see deploy/README.md).",
+    "retryable": false,
+    "provider": "finnhub"
+   }
+  }
+ },
+ {
+  "note": "ambiguous ticker ALL news",
+  "req": "GET /v1/news/search?ids=XNYS:ALL&limit=10",
+  "status": 200,
+  "ms": 410,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.767Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.767Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:27.023Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:26.350Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.359Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:28.543Z",
+       "end": "2026-12-28T14:51:43.767Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.767Z",
+       "end": "2026-12-28T14:51:44.359Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.359Z",
+     "to": "2026-12-28T14:51:44.359Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.359Z",
+       "end": "2026-12-28T14:51:43.767Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:51:43.767Z",
+       "end": "2026-12-28T14:51:44.359Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.359Z",
+     "to": "2026-12-28T14:51:44.359Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.359Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:27.023Z",
+       "end": "2026-12-28T14:51:43.767Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.767Z",
+       "end": "2026-12-28T14:51:44.359Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.359Z",
+     "to": "2026-12-28T14:51:44.359Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.359Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:26.350Z",
+       "end": "2026-12-28T14:51:43.767Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.767Z",
+       "end": "2026-12-28T14:51:44.359Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.359Z",
+     "to": "2026-12-28T14:51:44.359Z"
+    }
+   ]
+  }
+ },
+ {
+  "note": "unknown story id",
+  "req": "GET /v1/news/does-not-exist",
+  "status": 404,
+  "ms": 2,
+  "body": {
+   "error": {
+    "code": "not_found",
+    "message": "No such story.",
+    "retryable": false
+   }
+  }
+ },
+ {
+  "note": "first story for detail",
+  "req": "GET /v1/news/search?limit=1",
+  "status": 200,
+  "ms": 1,
+  "body": {
+   "stories": [],
+   "next_cursor": null,
+   "feeds": [
+    {
+     "provider": "sec_edgar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.767Z",
+     "delay_seconds": 0,
+     "coverage_note": "sec_edgar: filing, earnings",
+     "outage": null
+    },
+    {
+     "provider": "gdelt",
+     "mode": "stale",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:43.772Z",
+     "delay_seconds": 0,
+     "coverage_note": "gdelt: world_event, general, economic_release, company_announcement, earnings",
+     "outage": {
+      "since": "2026-12-28T14:48:12.387Z",
+      "message": "provider unavailable",
+      "provider": "gdelt"
+     }
+    },
+    {
+     "provider": "bls_calendar",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:27.023Z",
+     "delay_seconds": 0,
+     "coverage_note": "bls_calendar: economic_release",
+     "outage": null
+    },
+    {
+     "provider": "fed_press",
+     "mode": "realtime",
+     "as_of": null,
+     "received_at": "2026-12-28T14:51:26.350Z",
+     "delay_seconds": 0,
+     "coverage_note": "fed_press: economic_release",
+     "outage": null
+    }
+   ],
+   "coverage": [
+    {
+     "provider": "sec_edgar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.771Z",
+       "end": "2026-12-28T14:47:54.660Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:28.543Z",
+       "end": "2026-12-28T14:51:43.771Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.771Z",
+       "end": "2026-12-28T14:51:44.771Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.771Z",
+     "to": "2026-12-28T14:51:44.771Z"
+    },
+    {
+     "provider": "gdelt",
+     "kind": "news",
+     "status": "outage",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.771Z",
+       "end": "2026-12-28T14:51:43.771Z",
+       "reason": "The data provider is unavailable right now."
+      },
+      {
+       "start": "2026-12-28T14:51:43.771Z",
+       "end": "2026-12-28T14:51:44.771Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.771Z",
+     "to": "2026-12-28T14:51:44.771Z"
+    },
+    {
+     "provider": "bls_calendar",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.771Z",
+       "end": "2026-12-28T14:47:54.059Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:27.023Z",
+       "end": "2026-12-28T14:51:43.771Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.771Z",
+       "end": "2026-12-28T14:51:44.771Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.771Z",
+     "to": "2026-12-28T14:51:44.771Z"
+    },
+    {
+     "provider": "fed_press",
+     "kind": "news",
+     "status": "partial",
+     "gaps": [
+      {
+       "start": "2026-12-27T14:51:44.771Z",
+       "end": "2026-12-28T14:47:53.935Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:26.350Z",
+       "end": "2026-12-28T14:51:43.771Z",
+       "reason": "not monitored"
+      },
+      {
+       "start": "2026-12-28T14:51:43.771Z",
+       "end": "2026-12-28T14:51:44.771Z",
+       "reason": "in the future"
+      }
+     ],
+     "from": "2026-12-27T14:51:44.771Z",
+     "to": "2026-12-28T14:51:44.771Z"
+    }
+   ]
+  }
+ }
+]

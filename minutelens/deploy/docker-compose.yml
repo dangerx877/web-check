@@ -13,11 +13,11 @@ services:
     restart: unless-stopped
     env_file: .env
     secrets:
-      - finnhub_api_key          # primary prices (trade stream -> recorded bars) and finnhub_news
+      - alpaca_api_key_id        # PRIMARY prices (Alpaca market data; also enables alpaca_news)
+      - alpaca_api_secret_key
+      - finnhub_api_key          # finnhub_news (prices only if MINUTELENS_PRICE_PROVIDER=finnhub)
       - minutelens_cursor_key
-      # Optional alternates: uncomment here and in the top-level `secrets:` block, then create the files.
-      # - alpaca_api_key_id
-      # - alpaca_api_secret_key
+      # Optional alternate: uncomment here and in the top-level `secrets:` block, then create the file.
       # - massive_api_key
     volumes:
       - minutelens-data:/data
@@ -70,14 +70,14 @@ services:
         ipv4_address: 172.28.0.10    # set MINUTELENS_TRUSTED_PROXIES=172.28.0.10 when using this profile
 
 secrets:
+  alpaca_api_key_id:
+    file: ./secrets/alpaca_api_key_id
+  alpaca_api_secret_key:
+    file: ./secrets/alpaca_api_secret_key
   finnhub_api_key:
     file: ./secrets/finnhub_api_key
   minutelens_cursor_key:
     file: ./secrets/minutelens_cursor_key
-  # alpaca_api_key_id:
-  #   file: ./secrets/alpaca_api_key_id
-  # alpaca_api_secret_key:
-  #   file: ./secrets/alpaca_api_secret_key
   # massive_api_key:
   #   file: ./secrets/massive_api_key
 
