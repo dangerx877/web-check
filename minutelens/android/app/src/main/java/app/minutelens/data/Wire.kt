@@ -220,13 +220,22 @@ data class TokenResponse(
     @SerialName("refresh_token") val refreshToken: String,
     @SerialName("refresh_expires_at") val refreshExpiresAt: UtcInstant,
     @SerialName("device_id") val deviceId: String,
-)
+) {
+    /** SR-41: never print tokens (logs, crash messages, debugger dumps). */
+    override fun toString() = "TokenResponse(deviceId=$deviceId, accessExpiresAt=$accessExpiresAt, refreshExpiresAt=$refreshExpiresAt, tokens=[REDACTED])"
+}
 
 @Serializable
 data class EnrollRequest(
     @SerialName("enrollment_code") val enrollmentCode: String,
     @SerialName("device_name") val deviceName: String,
-)
+) {
+    /** The one-time code is a secret too (SR-41). */
+    override fun toString() = "EnrollRequest(deviceName=$deviceName, enrollmentCode=[REDACTED])"
+}
 
 @Serializable
-data class RefreshRequest(@SerialName("refresh_token") val refreshToken: String)
+data class RefreshRequest(@SerialName("refresh_token") val refreshToken: String) {
+    /** SR-41: never print the refresh token. */
+    override fun toString() = "RefreshRequest(refreshToken=[REDACTED])"
+}

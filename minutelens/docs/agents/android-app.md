@@ -213,3 +213,102 @@ APKs:
 - NSC certificate transparency: I relied on platform defaults (no explicit `<certificateTransparency>` element).
 - The Robolectric tests use the deprecated-free v2 Compose rule. One harmless Kotlin warning remains in the test
   sources (redundant casts).
+
+## Fix round 2026-12-29 (QA-02, QA-05, QA-06, QA-09, SR-37, SR-38, SR-41, SR-42, SR-45, privacy text)
+
+Price source is now **Alpaca** (IEX real-time, provider 1-min history); Finnhub is news only. The app has no built-in
+provider names on price screens: `SourceText` (`domain/FeedStatus.kt`) shows `Source <feed.provider> (<quote.source>)
+· <feed.coverage_note>` exactly as the backend sends them (Symbol header, Watchlist rows, Settings live check).
+`DisplayTextTest.noHardCodedProviderNamesInAppSourcesOrServerKeepsText` scans `src/main/java` for provider names.
+The one exception is the "What the server keeps" text (below).
+
+| Item | Fix | Test |
+|---|---|---|
+| QA-02 (High) | `MainActivity`: everything under the root is keyed by data mode. `key(repo.isDemo)` gives a new `NavController` and back stack, and `DataModeStores` (an activity-scoped ViewModel) holds one `ViewModelStore` per mode, provided as `LocalViewModelStoreOwner` to the `NavHost`. On a Demo↔Live flip it clears the old store, which clears every screen ViewModel and the back-stack entries. After the flip the user stays on the same tab (e.g. Settings), not on the old detail screen. As defence in depth, `SymbolViewModel` tracks the repository its data came from, resets on a change, drops results that arrive after one, and no longer has `?: it.quote / bars / halts / stories / instrument / feed` fallbacks. A failed part is shown as missing plus the problem. `WatchlistViewModel` scopes its quotes and feed to their repository in the same way. | `AppFlowsTest.demoOffAfterOpeningSymbolLeavesNoDemoDataAnywhere` (the QA UI repro, not enrolled). `LiveFailureNeverDemoTest`: enrolled phone, every request fails with I/O. `demoOnOpenSymbolDemoOffWithFailingLiveShowsOfflineOnly`: Demo on → TEST → Demo off → Offline, and no `$100.52`, "demo", sample names or price chart. `liveFailureNeverShowsDemoDataOnAnyScreen`: Watchlist, Symbol, Search, News and Correlation. `symbolViewModelDropsDemoDataWhenTheLiveLoadFails` |
+| QA-05 | SegmentedButtons (Regular/Extended, Chart/List, Publication/First receipt) use `minimumInteractiveComponentSize().heightIn(min = 48.dp)`. The Demo row is now one `toggleable(role = Switch)` target, full width and ≥ 56 dp; the Switch only shows the state. | `TouchTargetTest` (native graphics; the default Robolectric mode measures text widths far too small): every enabled clickable on Watchlist, Symbol (top and scrolled), Settings and Story is ≥ 48 × 48 dp |
+| QA-06 | `src/debug/AndroidManifest.xml` merges `exported="false"` (`tools:replace`) onto `androidx.compose.ui.tooling.PreviewActivity` and `androidx.activity.ComponentActivity`. The libraries stay, for previews and Compose tests. | `AppFlowsTest.onlyTheLauncherIsExported` (PackageManager over the merged manifest) plus `aapt2` below |
+| QA-09 | The watchlist MIC is a separate, non-shrinking `Text`, and only the name is ellipsized. The chart's "PARTIAL" tag is drawn last, on a backing pill, always inside the canvas and left of a right-edge candle (`partialTagLeft`). Correlation texts use `Plural` ("1 news-bearing minute", "1 valid pair"); the `:analysis` sentence is fixed for display only. | `DisplayTextTest.watchRowMic`, `partialTagStaysInsideTheCanvas`, `pluralsInCorrelationTexts`; `AppFlowsTest.watchlistRowsShowTheMic`; the correlation flow test asserts no "1 news-bearing minutes" |
+| SR-37 | `LinkValidator.isIpLiteral` mirrors the backend's `_is_ip_literal`: any IPv6 literal, or a last label that is decimal or `0x` hex (`127.1`, `0x7f.0.0.1`, `2130706433`, `example.123`). It also rejects `localhost`, `*.local` and `*.localhost`, as the backend does. | `LinkValidatorTest.rejectsShorthandHexAndDecimalIpv4Hosts` |
+| SR-38 | See "Refresh with a lost response" below. | `RefreshLostResponseTest` (4 tests) |
+| SR-41 | `TokenResponse`, `RefreshRequest` and `EnrollRequest` override `toString()` to `[REDACTED]`; serialization is unchanged. | `WireRedactionTest` |
+| SR-42 | `SseParser` caps the accumulated `data` of one event at `MAX_SSE_EVENT_BYTES` = 1 MiB (UTF-8 bytes). An oversize event is discarded whole, its later lines are skipped, and parsing continues with the next event (`droppedOversize` counts them). The reader uses `readUtf8LineStrict(1 MiB + 16)`, so one endless line is never buffered in full; that throws and the stream reconnects. | `SseParserCapTest` (3) |
+| SR-45 | Enrollment code field: `ENROLL_CODE_KEYBOARD` = `KeyboardType.Password`, no autocorrect, caps. There is no masking (default visual transformation), so the code stays readable. | `DisplayTextTest.enrollmentCodeKeyboard` |
+| Privacy text | `SERVER_KEEPS_TEXT` is now a plain-text rendering of the updated `docs/privacy.md`: logs at most 14 days, rotated daily; Alpaca the default price source; requested ids kept as shared reference data, not linked to a device; revoked devices purged after 90 days. Because it mirrors the doc word for word, it names Alpaca and Finnhub. | `PrivacyTextTest`: every table cell, bullet and paragraph of `docs/privacy.md` (markdown stripped) must appear in the app text, plus this round's key facts |
+
+### Refresh with a lost response (SR-38)
+The server returns the same new pair for the immediately-previous refresh token within 30 s, and treats any later
+reuse as theft and revokes the device. `AuthManager.refresh` (still behind the one mutex) now works like this:
+- Refresh calls use their own client with an 8 s call timeout and `retryOnConnectionFailure(false)`, so OkHttp
+  never retries silently.
+- **Not delivered** (`UnknownHost`, `Connect`, `NoRouteToHost`, `SSLHandshake`, connect timeout): the server never
+  saw the request, so the token is unchanged. The result is Offline, with no grace bookkeeping.
+- **Lost** (any other I/O error after sending, or an unreadable 2xx): the phone records `{refresh token, first send
+  time}`. It retries with the **same** token at +2 s and +10 s after the first send, while inside a 25 s safety
+  window (the server allows 30 s). A later refresh call inside the window makes one more attempt with the same token.
+- When a lost refresh is still unresolved after the window, the old token is **never sent again**. The phone deletes
+  its tokens and Keystore key and sets `AuthState.ReEnrollRequired`. The banner and Settings say to enroll again and
+  to revoke the old device id with the admin CLI. The server does not revoke the device on its own.
+- A 401/403 on any attempt still means `Expired` (the server failed closed).
+- Residual risks:
+  - The pending record is in memory only. If the process dies within the 30 s, the next start sends the old token.
+    If the server had rotated, that is reuse and revokes the device.
+  - The phone cannot tell "server never got it" from "response lost" for errors after the connection opens, so it
+    may ask to re-enroll when the server never rotated.
+
+### Commands and actual results (2026-12-29)
+```
+cd /home/user/web-check/minutelens
+./gradlew --no-daemon -I android/app/tools/mirror.init.gradle :android:app:testDebugUnitTest :android:app:assembleDebug :android:app:assembleRelease
+→ BUILD SUCCESSFUL in 1m 34s (no Kotlin warnings in main sources)
+```
+Tests, from `android/app/build/test-results/testDebugUnitTest/*.xml`: **87 tests, 0 failures, 0 errors, 0 skipped**
+(63 before this round):
+
+| Class | Tests | Class | Tests |
+|---|---|---|---|
+| AppFlowsTest | 14 | LiveRepositoryTest | 17 |
+| LiveFailureNeverDemoTest | 3 | RefreshLostResponseTest | 4 |
+| TouchTargetTest | 1 | LinkValidatorTest | 7 |
+| PrivacyTextTest | 2 | SseParserTest / SseParserCapTest | 2 / 3 |
+| DisplayTextTest | 6 | WireRedactionTest | 1 |
+| ManifestSecurityTest | 6 | TokenVaultTest | 5 |
+| DemoRepositoryTest | 4 | FeedStatusMapperTest / FormatTest / BarMergeTest | 4 / 5 / 3 |
+
+APKs:
+- Debug: `android/app/build/outputs/apk/debug/app-debug.apk` (39 455 326 B).
+  - `sha256sum`: `ea6fc05a057e7199c6d9cc80b89e47a7b372b43d6a581a5c66b266a0b363d462`.
+  - The hash changes on every rebuild.
+- Release: `android/app/build/outputs/apk/release/app-release-unsigned.apk` (3 351 414 B, unsigned).
+  - `sha256sum`: `1750f26fe7a3fb9a5dff1237df0fbc2ea9cc34927ca3fef93ec8b1e463f13cb1`.
+
+`/opt/android-sdk/build-tools/36.1.0/aapt2 dump xmltree --file AndroidManifest.xml <apk>`, component and exported lines:
+```
+debug:   activity androidx.compose.ui.tooling.PreviewActivity   exported=false
+         activity androidx.activity.ComponentActivity           exported=false
+         activity app.minutelens.MainActivity                   exported=true   (MAIN/LAUNCHER)
+         provider androidx.startup.InitializationProvider       exported=false
+release: activity app.minutelens.MainActivity                   exported=true   (MAIN/LAUNCHER)
+         provider androidx.startup.InitializationProvider       exported=false
+```
+
+QA screenshot test, run unmodified:
+```
+./gradlew --no-daemon -I android/app/tools/mirror.init.gradle -I qa/android-screenshots/qa-screenshots.init.gradle \
+  :android:app:testDebugUnitTest --tests 'qa.screens.*'
+→ BUILD SUCCESSFUL, 2 tests, 0 failures
+```
+- `qa/screenshots/a11y-report.txt` now reads `[18 repro] repository=LiveRepository demo_banner=0 nodes_with_$100.52=0
+  nodes_with_'Source demo'=0`.
+- There are no `SMALL TARGET` lines (QA-05).
+- Screenshot 18 shows the live Watchlist with "Not connected to a backend" and Offline. It shows no demo price and no
+  demo candles.
+- Screenshot 02 shows the "PARTIAL" tag in full.
+- The run rewrote QA's PNGs and the report in `qa/screenshots/`, which is that script's normal output.
+
+### Open after this round
+- `docs/privacy.md` names Alpaca/Finnhub, and the in-app text mirrors it word for word. If the operator picks another
+  provider, the doc and the app text need changing together; the live screens need no change.
+- The SR-38 pending-refresh record does not survive process death (see above). A server-side "lost response"
+  allowance, the optional SR-38 server item, would remove the residual risk.
+- Still not run on a device or emulator (none here): install, TalkBack, and the release APK at runtime.
+- Still open from Phase 2 and not in this round: SR-19/SR-29 CT element and SR-44 init-script comment.

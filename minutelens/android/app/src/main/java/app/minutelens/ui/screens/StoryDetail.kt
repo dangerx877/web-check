@@ -26,6 +26,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -165,9 +166,9 @@ fun StoryScreen(vm: StoryViewModel, onJumpToMinute: (String, Instant) -> Unit, o
                 SectionTitle("Event time reference")
                 SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
                     SegmentedButton(selected = st.reference == EventReference.PUBLICATION, onClick = { vm.setReference(EventReference.PUBLICATION) },
-                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.testTag("ref_publication")) { Text("Publication") }
+                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("ref_publication")) { Text("Publication") }
                     SegmentedButton(selected = st.reference == EventReference.RECEIPT, onClick = { vm.setReference(EventReference.RECEIPT) },
-                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.testTag("ref_receipt")) { Text("First receipt") }
+                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("ref_receipt")) { Text("First receipt") }
                 }
                 val t = if (st.reference == EventReference.PUBLICATION) Labels.publishedLine(s)
                     else "First received by our backend ${TimeFormat.stamp(s.firstReceivedAt, "millisecond")}"

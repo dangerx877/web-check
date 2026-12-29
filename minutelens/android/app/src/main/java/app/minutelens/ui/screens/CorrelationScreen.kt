@@ -34,6 +34,7 @@ import app.minutelens.data.Problem
 import app.minutelens.data.Story
 import app.minutelens.data.WireBar
 import app.minutelens.domain.AnalysisAdapters
+import app.minutelens.domain.Plural
 import app.minutelens.domain.TimeFormat
 import app.minutelens.settings.WatchItem
 import app.minutelens.ui.components.ProblemCard
@@ -166,7 +167,7 @@ fun CorrelationScreen(vm: CorrelationViewModel, onSettings: () -> Unit) {
                 Text("${st.selected} · ${st.rangeText}", fontWeight = FontWeight.SemiBold)
                 Text("Regular-session minutes: ${r.regularMinutes} · confirmed news coverage: ${r.coveragePct?.let { String.format(Locale.US, "%.1f%%", it) } ?: "—"}",
                     Modifier.testTag("coverage_pct"))
-                Text("Minimum for a score: ${r.minPairs} valid pairs and ${r.minNewsMinutes} news-bearing minutes.", style = MaterialTheme.typography.bodySmall)
+                Text("Minimum for a score: ${Plural.of(r.minPairs, "valid pair", "valid pairs")} and ${Plural.of(r.minNewsMinutes, "news-bearing minute", "news-bearing minutes")}.", style = MaterialTheme.typography.bodySmall)
                 r.horizons.forEach { h ->
                     Card(Modifier.fillMaxWidth().testTag("horizon_${h.horizon}")) {
                         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -174,8 +175,8 @@ fun CorrelationScreen(vm: CorrelationViewModel, onSettings: () -> Unit) {
                                 fontWeight = FontWeight.Bold, modifier = Modifier.semantics { heading() })
                             Text(h.r?.let { "Pearson r = ${String.format(Locale.US, "%+.3f", it).replace("-", "−")}" } ?: "Score suppressed",
                                 style = MaterialTheme.typography.titleLarge)
-                            Text(h.explanation, style = MaterialTheme.typography.bodyMedium)
-                            Text("N = ${h.n} valid pairs · news-bearing minutes = ${h.newsBearingMinutes}")
+                            Text(Plural.fix(h.explanation), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.testTag("explanation_${h.horizon}"))
+                            Text("N = ${Plural.of(h.n, "valid pair", "valid pairs")} · news-bearing minutes = ${h.newsBearingMinutes}")
                             Text("Excluded: ${h.excludedNotCovered} not covered, ${h.excludedSessionCrossing} session crossing, ${h.excludedMissingOrPartial} missing/partial bars",
                                 style = MaterialTheme.typography.bodySmall)
                         }

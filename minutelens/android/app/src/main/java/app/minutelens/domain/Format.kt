@@ -137,3 +137,17 @@ object Labels {
 
     fun match(m: String) = when (m) { "direct" -> "Direct"; "context" -> "Context"; "ambiguous" -> "Ambiguous"; else -> "Unknown" }
 }
+
+/** English count phrases with the right plural (QA-09: "1 news-bearing minute", not "minutes"). */
+object Plural {
+    fun of(n: Int, one: String, many: String): String = "$n ${if (n == 1) one else many}"
+
+    private val FIXES = listOf(
+        Regex("(?<![0-9.,])1 valid pairs\\b") to "1 valid pair",
+        Regex("(?<![0-9.,])1 news-bearing minutes\\b") to "1 news-bearing minute",
+        Regex("(?<![0-9.,])1 minutes\\b") to "1 minute",
+    )
+
+    /** The :analysis explanations are fixed English with "N things"; fix the N = 1 case for display. */
+    fun fix(text: String): String = FIXES.fold(text) { acc, (re, rep) -> re.replace(acc, rep) }
+}

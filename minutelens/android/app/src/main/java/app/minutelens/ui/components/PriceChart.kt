@@ -63,6 +63,7 @@ fun PriceChart(
     }
     val colors = LocalMarketColors.current
     val axisColor = MaterialTheme.colorScheme.onSurfaceVariant
+    val chartBackground = MaterialTheme.colorScheme.background
     val measurer = rememberTextMeasurer()
     val t0 = bars.first().start
     val totalMin = ((bars.last().end.epochSecond - t0.epochSecond) / 60.0).coerceAtLeast(1.0)
@@ -161,6 +162,7 @@ fun PriceChart(
                 val x = xOf(m) + pxPerMin / 2
                 if (x in 0f..w) drawLine(colors.mixed.copy(alpha = 0.55f), Offset(x, 0f), Offset(x, priceH), 2f, pathEffect = dash)
             }
+            val partialTags = ArrayList<Offset>()
             visible.forEach { b ->
                 val x = xOf(b.start) + pxPerMin / 2
                 val up = b.close >= b.open
@@ -171,11 +173,23 @@ fun PriceChart(
                 val bh = max(1.5f, bot - top)
                 if (partial) {
                     drawRect(col, Offset(x - bodyW / 2, top), Size(bodyW, bh), style = Stroke(2f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(5f, 4f))))
-                    val tl = measurer.measure("PARTIAL", TextStyle(fontSize = 10.sp, color = col))
-                    drawText(tl, topLeft = Offset(min(x - tl.size.width / 2f, w - tl.size.width), max(0f, top - tl.size.height - 2)))
+                    partialTags += Offset(x, yOf(b.high))
                 } else drawRect(col, Offset(x - bodyW / 2, top), Size(bodyW, bh))
                 val vh = volH * (b.volume.toFloat() / maxVol)
                 drawRect(if (partial) colors.partial.copy(alpha = 0.5f) else colors.volume, Offset(x - bodyW / 2, h - vh), Size(bodyW, vh))
+            }
+            // QA-09: "PARTIAL" tags go on top of everything, on a backing pill, fully inside the canvas. The tag sits
+            // left of the candle when the candle is near the right edge, so neither covers the other.
+            val tagInset = 4.dp.toPx()
+            partialTags.forEach { (x, yHigh) ->
+                val tl = measurer.measure("PARTIAL", TextStyle(fontSize = 10.sp, color = colors.partial))
+                val tw = tl.size.width.toFloat(); val th = tl.size.height.toFloat()
+                val padX = 3.dp.toPx()
+                val left = partialTagLeft(x, bodyW, tw, w, tagInset + padX)
+                val topY = (yHigh - th - 4f).coerceIn(tagInset, max(tagInset, priceH - th))
+                drawRoundRect(chartBackground.copy(alpha = 0.85f), Offset(left - padX, topY - 1f), Size(tw + 2 * padX, th + 2f),
+                    androidx.compose.ui.geometry.CornerRadius(4.dp.toPx()))
+                drawText(tl, topLeft = Offset(left, topY))
             }
             // Axis labels: price range and visible time range.
             val style = TextStyle(fontSize = 11.sp, color = axisColor)
@@ -219,4 +233,14 @@ private fun ChartReadout(b: WireBar?, selected: Instant?) {
         else -> "Tap or drag on the chart to read a minute. Pinch to zoom."
     }
     Text(text, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.testTag("chart_readout"))
+}
+
+/**
+ * Left edge of a "PARTIAL" tag of width [tagW] for a candle centred at [x] on a canvas [width] wide (QA-09): centred
+ * on the candle when it fits, otherwise to the left of the candle; always at least [margin] from both edges.
+ */
+fun partialTagLeft(x: Float, bodyW: Float, tagW: Float, width: Float, margin: Float): Float {
+    val centred = x - tagW / 2
+    val wanted = if (centred + tagW > width - margin) x - bodyW - tagW else centred
+    return wanted.coerceIn(margin, max(margin, width - margin - tagW))
 }

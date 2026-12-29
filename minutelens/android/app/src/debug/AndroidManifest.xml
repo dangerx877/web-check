@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  QA-06: the debug APK is installable on a real phone, so it must export nothing but the launcher (SR-22).
+  ui-tooling (Android Studio previews) and ui-test-manifest (Compose tests) declare exported activities; keep the
+  libraries but force their activities to exported="false". Same-app tools and instrumentation still work.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity
+            android:name="androidx.compose.ui.tooling.PreviewActivity"
+            android:exported="false"
+            tools:node="merge"
+            tools:replace="android:exported" />
+        <activity
+            android:name="androidx.activity.ComponentActivity"
+            android:exported="false"
+            tools:node="merge"
+            tools:replace="android:exported" />
+    </application>
+</manifest>

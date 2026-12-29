@@ -18,6 +18,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -46,6 +47,7 @@ import app.minutelens.domain.BarMerge
 import app.minutelens.domain.FeedBadge
 import app.minutelens.domain.FeedStatusMapper
 import app.minutelens.domain.NumberFormat
+import app.minutelens.domain.SourceText
 import app.minutelens.domain.TimeFormat
 import app.minutelens.security.TextSafety
 import app.minutelens.settings.WatchItem
@@ -132,6 +134,7 @@ class SymbolViewModel(private val c: AppContainer, id: String, focusAt: Instant?
         val watch = c.settings.value?.watchlist(repo.isDemo)?.map { it.instrumentId }.orEmpty()
         val streamIds = (watch + id).distinct().take(50)
         repo.stream(streamIds).collect { ev ->
+            if (source !== repo) return@collect
             when (ev) {
                 is StreamEvent.BarUpdate -> if (ev.bar.instrumentId == id) acceptBars(listOf(ev.bar))
                 is StreamEvent.QuoteUpdate -> if (ev.quote.instrumentId == id) _state.update { it.copy(quote = ev.quote) }
@@ -153,8 +156,19 @@ class SymbolViewModel(private val c: AppContainer, id: String, focusAt: Instant?
         _state.update { it.copy(problem = p, badge = FeedStatusMapper.badge(it.quote?.feed ?: it.feed, p, repo.isDemo, repo.now())) }
     }
 
+    /** The repository the data in [state] came from. Data from any other repository is never kept (QA-02). */
+    private var source: MarketRepository? = null
+
+    /** Start over with an empty screen when the repository changes (Demo ↔ Live): nothing carries across. */
+    private fun adopt(repo: MarketRepository) {
+        if (source === repo) return
+        source = repo
+        _state.update { SymbolState(id = it.id, selected = it.selected, extended = it.extended, listMode = it.listMode, watched = it.watched, isDemo = repo.isDemo) }
+    }
+
     suspend fun load(repoArg: MarketRepository? = null) {
         val repo = repoArg ?: c.repository.value ?: return
+        adopt(repo)
         val st = _state.value
         val (from, to) = dayRange(repo)
         _state.update { it.copy(loading = true, isDemo = repo.isDemo) }
@@ -163,19 +177,22 @@ class SymbolViewModel(private val c: AppContainer, id: String, focusAt: Instant?
         val quote = repo.quotes(listOf(st.id))
         val bars = repo.bars(st.id, from, to, sessions)
         val news = repo.searchNews(NewsQuery(ids = listOf(st.id), from = from.minusSeconds(4 * 3600), to = to, limit = 200))
+        if (source !== repo) return   // the mode changed while loading: drop these results
         val problem = listOf(quote, bars, news).firstNotNullOfOrNull { (it as? Outcome.Failed)?.problem }
         val page = (bars as? Outcome.Ok)?.value
         val feed = page?.feed ?: (bars as? Outcome.Ok)?.feed
         val q = (quote as? Outcome.Ok)?.value?.firstOrNull()
+        // Only what this repository just returned is shown. A failed part shows as missing plus the problem, never as
+        // earlier values (which could have come from the other mode).
         _state.update {
             it.copy(
                 loading = false,
-                instrument = (inst as? Outcome.Ok)?.value?.firstOrNull { i -> i.instrumentId == st.id } ?: it.instrument,
-                quote = q ?: it.quote,
-                bars = page?.bars?.sortedBy { b -> b.start } ?: it.bars,
-                halts = page?.halts ?: it.halts,
-                stories = (news as? Outcome.Ok)?.value?.stories ?: it.stories,
-                feed = feed ?: it.feed,
+                instrument = (inst as? Outcome.Ok)?.value?.firstOrNull { i -> i.instrumentId == st.id },
+                quote = q,
+                bars = page?.bars?.sortedBy { b -> b.start }.orEmpty(),
+                halts = page?.halts,
+                stories = (news as? Outcome.Ok)?.value?.stories.orEmpty(),
+                feed = feed,
                 problem = problem,
                 badge = FeedStatusMapper.badge(q?.feed ?: feed, problem, repo.isDemo, repo.now()),
             )
@@ -190,8 +207,9 @@ class SymbolViewModel(private val c: AppContainer, id: String, focusAt: Instant?
         val sessions = if (st.extended) MarketRepository.ALL_SESSIONS else MarketRepository.REGULAR_ONLY
         val bars = repo.bars(st.id, start, repo.now().plusSeconds(60), sessions)
         val quote = repo.quotes(listOf(st.id))
+        if (source !== repo) return
         if (bars is Outcome.Ok) acceptBars(bars.value.bars)
-        if (quote is Outcome.Ok) _state.update { it.copy(quote = quote.value.firstOrNull() ?: it.quote) }
+        if (quote is Outcome.Ok) quote.value.firstOrNull()?.let { q -> _state.update { it.copy(quote = q) } }
         setProblem(repo, (bars as? Outcome.Failed)?.problem ?: (quote as? Outcome.Failed)?.problem)
     }
 
@@ -227,15 +245,15 @@ fun SymbolScreen(vm: SymbolViewModel, onOpenStory: (String) -> Unit, onSettings:
             Column(Modifier.padding(horizontal = 16.dp)) {
                 SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
                     SegmentedButton(selected = !st.extended, onClick = { vm.setExtended(false) },
-                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.testTag("session_regular")) { Text("Regular") }
+                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("session_regular")) { Text("Regular") }
                     SegmentedButton(selected = st.extended, onClick = { vm.setExtended(true) },
-                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.testTag("session_extended")) { Text("Extended") }
+                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("session_extended")) { Text("Extended") }
                 }
                 SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
                     SegmentedButton(selected = !st.listMode, onClick = { vm.setListMode(false) },
-                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.testTag("mode_chart")) { Text("Chart") }
+                        shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("mode_chart")) { Text("Chart") }
                     SegmentedButton(selected = st.listMode, onClick = { vm.setListMode(true) },
-                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.testTag("mode_list")) { Text("List") }
+                        shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.minimumInteractiveComponentSize().heightIn(min = 48.dp).testTag("mode_list")) { Text("List") }
                 }
             }
         }
@@ -288,9 +306,10 @@ private fun SymbolHeader(st: SymbolState) {
         }
         val badge = st.badge
         Text(
-            "Source ${q?.source?.ifBlank { null } ?: badge?.provider ?: "—"} · as of ${badge?.asOf?.let { TimeFormat.time(it) } ?: "—"}" +
-                (badge?.coverageNote?.takeIf { it.isNotBlank() }?.let { " · ${TextSafety.clean(it, 200)}" } ?: ""),
+            "Source ${SourceText.who(badge, q)} · as of ${badge?.asOf?.let { TimeFormat.time(it) } ?: "—"}" +
+                SourceText.coverage(badge, q).let { if (it.isBlank()) "" else " · $it" },
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.testTag("source_line"),
         )
         val halts = st.halts
         Text(

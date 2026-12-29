@@ -77,3 +77,30 @@ object FeedStatusMapper {
             if (message.isNotBlank()) append(" — ").append(message)
         }
 }
+
+/**
+ * "Source <provider> (<venue>) · <coverage note>", built only from what the backend sent (contract §5): the app has no
+ * built-in provider names, so a change of price provider on the server needs no app change.
+ */
+object SourceText {
+    fun line(badge: FeedBadge?, quote: app.minutelens.data.Quote?, withCoverage: Boolean = true): String {
+        val note = coverage(badge, quote)
+        return "Source ${who(badge, quote)}" + if (withCoverage && note.isNotBlank()) " · $note" else ""
+    }
+
+    /** Provider, plus the quote's venue/source when it differs: "<provider> (<venue>)". */
+    fun who(badge: FeedBadge?, quote: app.minutelens.data.Quote?): String {
+        val provider = app.minutelens.security.TextSafety.clean(quote?.feed?.provider?.ifBlank { null } ?: badge?.provider, 60)
+        val venue = app.minutelens.security.TextSafety.clean(quote?.source, 60)
+        return when {
+            provider.isBlank() && venue.isBlank() -> "—"
+            provider.isBlank() -> venue
+            venue.isBlank() || venue.equals(provider, ignoreCase = true) -> provider
+            else -> "$provider ($venue)"
+        }
+    }
+
+    /** The backend's coverage note, e.g. "IEX venue only (~2–3 % of US volume)". */
+    fun coverage(badge: FeedBadge?, quote: app.minutelens.data.Quote?): String =
+        app.minutelens.security.TextSafety.clean(quote?.feed?.coverageNote?.ifBlank { null } ?: badge?.coverageNote, 200)
+}

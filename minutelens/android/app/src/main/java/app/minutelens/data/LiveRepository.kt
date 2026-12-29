@@ -250,8 +250,10 @@ class LiveRepository(
                         val parser = SseParser()
                         val src = resp.body.source()
                         while (true) {
-                            val line = src.readUtf8Line() ?: break
-                            if (line.length > 1_000_000) throw IOException("SSE line too long")
+                            if (src.exhausted()) break
+                            // SR-42: a line longer than the whole-event cap cannot belong to a valid event, so it is
+                            // never buffered in full: readUtf8LineStrict throws once the limit passes without a newline.
+                            val line = src.readUtf8LineStrict(MAX_SSE_EVENT_BYTES + 16)
                             parser.line(line)?.let { trySendBlocking(it) }
                         }
                         close()

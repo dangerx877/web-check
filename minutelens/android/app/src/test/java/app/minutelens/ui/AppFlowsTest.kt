@@ -1,6 +1,8 @@
 package app.minutelens.ui
 
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
@@ -148,6 +150,9 @@ class AppFlowsTest {
         rule.onNodeWithTag("compute").performClick()
         waitTag("horizon_1", 15_000)
         waitText("Score suppressed")   // TEST has too few news minutes
+        // QA-09: singular for one.
+        assertTrue(rule.onAllNodes(hasText("1 news-bearing minutes", substring = true)).fetchSemanticsNodes()
+            .none { n -> n.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.Text).orEmpty().any { Regex("(?<![0-9])1 news-bearing minutes").containsMatchIn(it.text) } })
         rule.onAllNodes(hasText("buy", substring = true, ignoreCase = true)).fetchSemanticsNodes().let { assertTrue(it.isEmpty()) }
     }
 
@@ -185,5 +190,74 @@ class AppFlowsTest {
         rule.onNodeWithTag("enroll_code").performTextInput("ABCD-EFGH-JKMN-PQRS")
         rule.onNodeWithTag("enroll").performClick()
         waitText("Backend URL must be https://host")
+    }
+
+    private fun textsOnScreen(): List<String> = rule.onAllNodes(androidx.compose.ui.test.isRoot(), useUnmergedTree = true).fetchSemanticsNodes().flatMap { root ->
+        val out = ArrayList<String>()
+        fun walk(n: androidx.compose.ui.semantics.SemanticsNode) {
+            n.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.Text)?.forEach { out += it.text }
+            n.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.ContentDescription)?.let { out += it }
+            n.children.forEach { walk(it) }
+        }
+        walk(root); out
+    }
+
+    private fun assertNoDemoData(where: String) {
+        val texts = textsOnScreen()
+        listOf("$100.52", "Source demo", "Bundled demo", "Synthetic sample data", "DEMO", "Test Example Corp", "Nasdaq (demo)").forEach { bad ->
+            assertTrue("$where shows '$bad': ${texts.filter { it.contains(bad) }}", texts.none { it.contains(bad) })
+        }
+        assertTrue(rule.onAllNodesWithTag("demo_banner", useUnmergedTree = true).fetchSemanticsNodes().isEmpty())
+    }
+
+    /**
+     * QA-02 (the QA repro, UI only): Demo ON → open TEST → Settings → Demo OFF → Watchlist. The Demo/Live switch tears
+     * down every screen, so nothing loaded from the demo repository is shown; live (not enrolled) says so instead.
+     */
+    @Test fun demoOffAfterOpeningSymbolLeavesNoDemoDataAnywhere() {
+        waitTag("row_XNAS:TEST")
+        rule.onNodeWithTag("row_XNAS:TEST").performClick()
+        waitTag("price_chart"); waitText("$100.52")
+        rule.onNodeWithTag("tab_settings").performClick()
+        waitTag("demo_switch")
+        rule.onNodeWithTag("demo_switch").performClick()
+        rule.waitUntil(5_000) { container.repository.value is LiveRepository }
+        rule.waitUntil(5_000) { rule.onAllNodesWithTag("demo_banner").fetchSemanticsNodes().isEmpty() }
+        // The user stays on Settings (a fresh one) after the switch.
+        waitTag("settings_screen")
+        assertNoDemoData("Settings after Demo off")
+        rule.onNodeWithTag("tab_watchlist").performClick()
+        rule.waitForIdle()
+        waitTag("problem_card")
+        assertTrue("old symbol screen is gone", rule.onAllNodesWithTag("symbol_screen").fetchSemanticsNodes().isEmpty())
+        rule.onNodeWithText("Not connected to a backend").assertIsDisplayed()
+        assertNoDemoData("Watchlist after Demo off")
+        // Back does not lead to the demo symbol either.
+        rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
+        rule.waitForIdle()
+        if (!rule.activity.isFinishing) assertNoDemoData("after Back")
+    }
+
+    /** QA-06: the app (debug variant included) exports nothing but the launcher activity. */
+    @Test fun onlyTheLauncherIsExported() {
+        val pm = rule.activity.packageManager
+        @Suppress("DEPRECATION")
+        val info = pm.getPackageInfo(rule.activity.packageName,
+            android.content.pm.PackageManager.GET_ACTIVITIES or android.content.pm.PackageManager.GET_RECEIVERS or
+                android.content.pm.PackageManager.GET_SERVICES or android.content.pm.PackageManager.GET_PROVIDERS)
+        val exported = (info.activities.orEmpty().filter { it.exported }.map { it.name } +
+            info.receivers.orEmpty().filter { it.exported }.map { it.name } +
+            info.services.orEmpty().filter { it.exported }.map { it.name } +
+            info.providers.orEmpty().filter { it.exported }.map { it.name })
+        assertEquals(listOf("app.minutelens.MainActivity"), exported)
+    }
+
+    /** QA-09: the ACME row keeps its MIC next to the long name. */
+    @Test fun watchlistRowsShowTheMic() {
+        waitTag("mic_XNYS:ACME")
+        rule.onNodeWithTag("mic_XNYS:ACME", useUnmergedTree = true).assertIsDisplayed()
+        rule.onNodeWithTag("mic_XNYS:ACME", useUnmergedTree = true).assert(hasText(" · XNYS"))
+        val n = rule.onNodeWithTag("mic_XNYS:ACME", useUnmergedTree = true).fetchSemanticsNode()
+        assertTrue(n.size.width > 0 && n.boundsInRoot.right <= rule.onAllNodes(androidx.compose.ui.test.isRoot()).fetchSemanticsNodes().first().size.width)
     }
 }

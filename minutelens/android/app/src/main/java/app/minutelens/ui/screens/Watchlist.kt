@@ -25,6 +25,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
@@ -38,6 +39,7 @@ import app.minutelens.data.StreamEvent
 import app.minutelens.domain.FeedBadge
 import app.minutelens.domain.FeedStatusMapper
 import app.minutelens.domain.NumberFormat
+import app.minutelens.domain.SourceText
 import app.minutelens.domain.TimeFormat
 import app.minutelens.settings.WatchItem
 import app.minutelens.ui.components.ChangeText
@@ -77,10 +79,10 @@ class WatchlistViewModel(private val c: AppContainer) : ForegroundViewModel() {
                 val now = repo.now()
                 WatchlistState(
                     loading = false, isDemo = repo.isDemo, problem = p,
-                    badge = FeedStatusMapper.badge(f, p, repo.isDemo, now),
+                    badge = FeedStatusMapper.badge(f.takeIf { source === repo }, p, repo.isDemo, now),
                     rows = items.map { item ->
-                        val quote = q[item.instrumentId]
-                        WatchRow(item, quote, FeedStatusMapper.badge(quote?.feed ?: f, p, repo.isDemo, now))
+                        val quote = if (source === repo) q[item.instrumentId] else null
+                        WatchRow(item, quote, FeedStatusMapper.badge(quote?.feed ?: f.takeIf { source === repo }, p, repo.isDemo, now))
                     },
                 )
             }.collect { _state.value = it }
@@ -93,13 +95,22 @@ class WatchlistViewModel(private val c: AppContainer) : ForegroundViewModel() {
             .collectLatest { (repo, ids) -> runFor(repo, ids) }
     }
 
+    /** The repository [quotes] and [lastFeed] came from; never mixed across Demo/Live (QA-02). */
+    @Volatile private var source: MarketRepository? = null
+
     private suspend fun runFor(repo: MarketRepository, ids: List<String>) = kotlinx.coroutines.coroutineScope {
+        if (source !== repo) {
+            source = repo
+            quotes.value = emptyMap()
+            lastFeed.value = null
+        }
         quotes.value = quotes.value.filterKeys { it in ids }
         problem.value = null
         refresh(repo, ids)
         if (ids.isEmpty()) return@coroutineScope
         launch { everyMinute { refresh(repo, ids) } }
         repo.stream(ids).collect { ev ->
+            if (source !== repo) return@collect
             when (ev) {
                 is StreamEvent.QuoteUpdate -> if (ev.quote.instrumentId in ids) quotes.update { it + (ev.quote.instrumentId to ev.quote) }
                 is StreamEvent.StatusUpdate -> lastFeed.value = ev.feed
@@ -118,7 +129,9 @@ class WatchlistViewModel(private val c: AppContainer) : ForegroundViewModel() {
             problem.value = (repo.status() as? Outcome.Failed)?.problem
             return
         }
-        when (val r = repo.quotes(list)) {
+        val r = repo.quotes(list)
+        if (source != null && source !== repo) return
+        when (r) {
             is Outcome.Ok -> {
                 quotes.update { old -> old + r.value.associateBy { it.instrumentId } }
                 lastFeed.value = r.feed ?: r.value.firstNotNullOfOrNull { it.feed }
@@ -172,8 +185,14 @@ private fun WatchRowView(row: WatchRow, onOpen: (String) -> Unit, onRemove: (Str
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(row.item.symbol, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("${row.item.name} · ${row.item.mic}", style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+                // QA-09: the MIC is always visible; only a long name is shortened with an ellipsis.
+                Row {
+                    Text(row.item.name, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(watchMicSuffix(row.item), style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, softWrap = false,
+                        modifier = Modifier.testTag("mic_${row.item.instrumentId}"))
+                }
             }
             Column(horizontalAlignment = Alignment.End) {
                 Text(NumberFormat.price(q?.lastPrice), style = MaterialTheme.typography.headlineMedium,
@@ -194,10 +213,16 @@ private fun WatchRowView(row: WatchRow, onOpen: (String) -> Unit, onRemove: (Str
             buildString {
                 append(q?.lastTradeAt?.let { "Last trade ${TimeFormat.time(it)}" } ?: "No trade time")
                 append(" · vs prev. close ${NumberFormat.price(q?.prevRegularClose)}")
-                append(" · Source ${q?.source?.ifBlank { null } ?: row.badge.provider.ifBlank { "—" }}")
+                append(" · ").append(SourceText.line(row.badge, q))
             },
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         row.badge.outage?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
     }
+}
+
+/** " · XNYS" (the MIC of the instrument id when the stored item has none). */
+fun watchMicSuffix(item: WatchItem): String {
+    val mic = item.mic.ifBlank { item.instrumentId.substringBefore(':', "") }
+    return if (mic.isBlank()) "" else if (item.name.isBlank()) mic else " · $mic"
 }

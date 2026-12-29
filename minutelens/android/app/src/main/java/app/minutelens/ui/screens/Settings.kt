@@ -30,6 +30,9 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -38,6 +41,7 @@ import app.minutelens.AppContainer
 import app.minutelens.data.Outcome
 import app.minutelens.domain.FeedStatusMapper
 import app.minutelens.domain.NumberFormat
+import app.minutelens.domain.SourceText
 import app.minutelens.domain.TimeFormat
 import app.minutelens.security.AuthState
 import app.minutelens.security.EnrollmentInput
@@ -125,7 +129,7 @@ class SettingsViewModel(private val c: AppContainer) : ViewModel() {
                 is Outcome.Ok -> q.value.firstOrNull()?.let { quote ->
                     val badge = FeedStatusMapper.badge(quote.feed ?: q.feed, null, false, c.live.now())
                     lines += "First live result: ${quote.instrumentId} ${NumberFormat.price(quote.lastPrice)} · ${badge.label}" +
-                        (quote.lastTradeAt?.let { " · last trade ${TimeFormat.time(it)}" } ?: "") + " · source ${TextSafety.clean(quote.source, 60)}"
+                        (quote.lastTradeAt?.let { " · last trade ${TimeFormat.time(it)}" } ?: "") + " · " + SourceText.line(badge, quote)
                 } ?: run { lines += "No quote returned for ${c.live.benchmarkId}" }
                 is Outcome.Failed -> lines += "Quote: ${problemTitle(q.problem)}"
             }
@@ -166,18 +170,25 @@ fun SettingsScreen(vm: SettingsViewModel, onPrivacy: () -> Unit) {
         u.message?.let { Text(it, Modifier.testTag("settings_message"), color = MaterialTheme.colorScheme.primary) }
 
         SectionTitle("Data source")
-        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
+        // QA-05: the whole row (≥ 56 dp tall, full width) is the touch target; the Switch itself only shows the state.
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
+                .toggleable(value = s.demoMode, role = Role.Switch, onValueChange = { vm.setDemo(it) })
+                .semantics(mergeDescendants = true) { contentDescription = "Demo mode" }
+                .testTag("demo_switch"),
+        ) {
             Column(Modifier.weight(1f)) {
                 Text("Demo mode", style = MaterialTheme.typography.bodyLarge)
                 Text("Offline synthetic data, clearly labelled. Never used when live data fails.", style = MaterialTheme.typography.bodySmall)
             }
-            Switch(checked = s.demoMode, onCheckedChange = { vm.setDemo(it) }, modifier = Modifier.testTag("demo_switch")
-                .semantics { contentDescription = "Demo mode" })
+            Switch(checked = s.demoMode, onCheckedChange = null, modifier = Modifier.minimumInteractiveComponentSize())
         }
         Text(
             when (val a = u.auth) {
                 is AuthState.Enrolled -> "Enrolled with ${s.backendUrl?.let { LinkValidator.displayHost(it) } ?: "backend"} (device ${a.deviceId.take(8)}…)"
                 AuthState.Expired -> "Session expired — enroll again with a new one-time code."
+                AuthState.ReEnrollRequired -> RE_ENROLL_SETTINGS_TEXT
                 AuthState.NotEnrolled -> "Not enrolled with a backend."
             },
             Modifier.testTag("auth_state"),
@@ -187,7 +198,7 @@ fun SettingsScreen(vm: SettingsViewModel, onPrivacy: () -> Unit) {
         OutlinedTextField(u.urlInput, vm::onUrl, label = { Text("Backend URL (https://…)") }, singleLine = true,
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri), modifier = Modifier.fillMaxWidth().testTag("backend_url"))
         OutlinedTextField(u.codeInput, vm::onCode, label = { Text("One-time code or enrollment string") }, singleLine = true,
-            keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, autoCorrectEnabled = false),
+            keyboardOptions = ENROLL_CODE_KEYBOARD,   // no visual transformation: the code stays readable
             modifier = Modifier.fillMaxWidth().testTag("enroll_code"))
         Button(onClick = vm::requestEnroll, enabled = !u.busy, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("enroll")) { Text("Enroll this phone") }
         if (u.auth is AuthState.Enrolled) {
@@ -235,31 +246,58 @@ fun SettingsScreen(vm: SettingsViewModel, onPrivacy: () -> Unit) {
     }
 }
 
-/** SR-17: plain-text rendering of docs/privacy.md (server retention defaults; the operator can configure them). */
-const val SERVER_KEEPS_TEXT = """This covers the private MinuteLens backend you run yourself. Only you, the server operator, can read this data.
+/**
+ * SR-45: the one-time code is a secret. A password keyboard turns off suggestions and keeps IMEs from learning it;
+ * the code stays visible (no masking) so it can be checked against the admin CLI output.
+ */
+val ENROLL_CODE_KEYBOARD = KeyboardOptions(
+    capitalization = KeyboardCapitalization.Characters,
+    autoCorrectEnabled = false,
+    keyboardType = KeyboardType.Password,
+)
 
-Stored on the server (default retention):
-• Device record — id, the name given at enrollment, enrollment time, last refresh, revocation time and reason: until you delete it (admin purge --device <id>).
-• SHA-256 hashes of access tokens, refresh tokens and enrollment codes (never the plaintext): 1 day after expiry; sessions end at most 90 days after enrollment.
-• News stories from the configured sources (headline, summary, publisher, link, times, matched instruments): 90 days after first receipt.
-• Coverage records (when each provider was polled successfully or was down): 90 days.
-• One-minute bars, built by the server from a real-time trade stream or fetched from a provider: 30 days.
-• Last quotes, shown marked stale during an outage: 7 days.
-• Watched instrument ids for this device (e.g. XNAS:AAPL): the watchlist ids the app sends when it opens the live stream, with the time last sent, so the server can record prices while the phone is closed. Replaced on each connection; deleted 30 days after last sent, on revocation, or by admin purge --device.
-• Price-recording coverage (when the trade stream was up or down): 90 days.
-• Instrument reference data: 90 days after last use.
-• Container logs (method, path without query string, status, duration, device id, redacted provider errors): rotated, about 14 days or less.
+/** SR-38: Settings text after an unconfirmed token refresh outlived the server's 30 s grace window. */
+const val RE_ENROLL_SETTINGS_TEXT = "Enroll again: a session renewal was interrupted and could not be confirmed within 30 s. " +
+    "To avoid the server treating a retry as token reuse (which revokes this phone), the old session was set aside. " +
+    "Ask the admin for a new one-time code, and revoke the old device with the admin CLI."
+
+/**
+ * SR-17: plain-text rendering of docs/privacy.md (server retention defaults; the operator can configure them). Kept in
+ * step with that file by PrivacyTextTest: every table cell, bullet and paragraph of it must appear here.
+ */
+const val SERVER_KEEPS_TEXT = """This covers the private backend you run yourself; the app shows the same text under Settings → "What the server keeps". Only you, the server operator, can read this data. Nobody else operates the server.
+
+Stored on the server (default retention, configurable):
+• Device record: id, the name you gave at enrollment, enrollment time, last refresh time, revocation time and reason — Why: Sessions and revocation. Kept: While the device is enrolled. A revoked device's record, token hashes and watched ids are deleted automatically 90 days after revocation, or at once with admin purge --device <id>.
+• SHA-256 hashes of access tokens, refresh tokens and enrollment codes. Plaintext tokens are never stored. — Why: Authentication. Kept: 1 day after expiry. Sessions end at most 90 days after enrollment.
+• News stories from the configured sources: headline, summary, publisher, link, times, matched instruments — Why: News views and correlation. Kept: 90 days after first receipt.
+• Coverage records: when each provider was polled successfully or was down — Why: "Confirmed coverage" and outage display. Kept: 90 days.
+• Watched instrument ids per device: the watchlist ids the app sends when it opens the live stream (e.g. XNAS:AAPL), with the time last sent — Why: The server streams prices for the union of all enrolled devices' watchlists and, with MINUTELENS_PRICE_PROVIDER=finnhub (no minute history), records 1-minute bars from it. Kept: Replaced each time the device connects. Deleted 30 days after it was last sent, when the device is revoked, or by admin purge --device.
+• One-minute bars: fetched from Alpaca (the default price source) or an optional alternate provider, or built by the server from the Finnhub real-time trade stream when Finnhub is chosen for prices — Why: Charts, event windows and correlation. Kept: 30 days.
+• Price-recording coverage: when the trade stream was up or down, per provider and per watched instrument — Why: Showing recording gaps instead of hiding them. Kept: 90 days.
+• Last quotes — Why: Showing the last real price, marked stale, during an outage. Kept: 7 days.
+• Instrument reference data: symbol, MIC, name and SEC CIK for every instrument id the server has seen (watchlists, MINUTELENS_WATCH_IDS, and ids asked for in quotes, bars and news requests), plus SEC's public ticker list (cached daily). Not linked to a device. — Why: Company matching for news links, without a price key. Kept: 90 days after last update.
+• Server logs (/data/logs): method, path without query string, status, duration, device id, provider errors with secrets redacted. No client IP addresses and no request bodies. The Caddy fallback writes no access log. — Why: Operations and security events. Kept: At most 14 days: rotated daily at UTC midnight; older files are deleted.
 
 Not stored:
-• Watchlist names, order or settings. The full watchlist stays on this phone; the server keeps only the instrument ids above and sees other symbols the phone asks for only while answering.
-• Search queries and per-device symbol history. Only in-memory rate-limit and daily budget counters exist; they reset daily and on restart.
-• Provider API keys (Docker secrets or environment variables only), analytics, crash reports, location or advertising identifiers.
+• Watchlist names, order or settings. The full watchlist stays on the phone. The server keeps only the instrument ids listed above (needed to monitor prices while the phone is closed). Other ids the phone asks for (/v1/quotes?ids=…, /v1/bars, news ids=) are added to the shared instrument reference data, with no record of which device asked or when.
+• Search queries and per-device symbol history. The only per-device counters are the in-memory rate-limit and daily provider-budget counters. They are lost on restart and reset daily.
+• Provider API keys. They are not in the database, logs or backups; they live in Docker secrets or environment variables.
+• Analytics, crash reports, location or advertising identifiers.
 
-Who else sees what: data providers see the symbols and search terms the backend forwards, plus the server's IP address; the price provider sees the watched symbols the server subscribes to. The backend never opens article links; this phone opens them only when you tap "Open original".
+Who else sees what: Data providers see the symbols and search terms the backend forwards to them, plus the server's IP address. The price provider (Alpaca by default, Finnhub if chosen) sees the watched symbols the server subscribes to on its stream. SEC sees the server download its public ticker files once a day (no symbols are sent). Each provider's own privacy terms apply; they are listed in docs/providers-prices.md and docs/providers-news.md. The backend never opens article links. Your phone opens them only when you tap "Open original".
 
-Deleting data: Sign out revokes the server session (when reachable), then always deletes the tokens and the Keystore key on this phone. "Delete all local data" also clears the watchlist, caches and settings. Uninstalling removes everything, including the Keystore key. On the server the operator can run admin revoke <id>, admin revoke --all, admin purge, admin purge --device <id>, admin purge --all-caches, or docker compose down -v.
+Deleting data:
+• Phone: Settings → Sign out revokes the server session, then deletes the tokens and the Keystore key. Delete all data also clears the watchlist, caches and settings.
+• Server, as operator: these commands are in deploy/README.md §8.
+• admin revoke <id>: Revokes one device.
+• admin revoke --all: Revokes every device.
+• admin purge: Applies retention now.
+• admin purge --device <id>: Deletes one device record and its token hashes.
+• admin purge --all-caches: Deletes all cached news and prices.
+• docker compose down -v: Deletes everything.
 
-Backups of the server database contain the data above, including token hashes but no keys."""
+Backups you make of the database contain the data above, including token hashes but no keys. Store them encrypted, or delete them."""
 
 @Composable
 fun PrivacyScreen() {

@@ -9,7 +9,18 @@ import java.net.URI
  */
 object LinkValidator {
     private const val MAX_LEN = 2048
-    private val IPV4 = Regex("^\\d{1,3}(\\.\\d{1,3}){3}$")
+    /** Last label all digits or 0x-hex: browsers and resolvers may read the host as IPv4 ("127.1", "0x7f.0.0.1", "2130706433"). */
+    private val NUMERIC_LABEL = Regex("^(0x[0-9a-f]*|[0-9]+)$")
+
+    /**
+     * Same rule as the backend's `_is_ip_literal` (providers/news/text.py, SR-13/SR-37): any IPv6 literal, and any host
+     * whose last label is decimal or hex, which covers dotted-quad, shorthand ("127.1"), hex and single-number forms.
+     */
+    fun isIpLiteral(host: String): Boolean {
+        val h = host.lowercase().trimEnd('.')
+        if (h.startsWith("[") || h.contains(':')) return true
+        return NUMERIC_LABEL.matches(h.substringAfterLast('.'))
+    }
 
     fun safeHttpsUrl(raw: String?): String? {
         if (raw == null) return null
@@ -21,9 +32,10 @@ object LinkValidator {
         if (!"https".equals(uri.scheme, ignoreCase = true)) return null
         val host = uri.host ?: return null
         if (host.isBlank() || uri.rawUserInfo != null) return null
-        if (host.startsWith("[") || host.contains(':') || IPV4.matches(host)) return null
+        if (isIpLiteral(host)) return null
         if (uri.port != -1 && uri.port != 443) return null
-        if (!host.contains('.')) return null
+        val h = host.lowercase().trimEnd('.')
+        if (!h.contains('.') || h == "localhost" || h.endsWith(".local") || h.endsWith(".localhost")) return null
         return uri.toASCIIString()
     }
 
