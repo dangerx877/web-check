@@ -387,7 +387,7 @@ async def test_gdelt_429_retries_once_after_polite_wait_then_succeeds(client, re
     assert route.call_count == 2 and len(out) == 2
     assert waits == [6.0]                                   # 5 s requested spacing + 1 s margin
     t = route.calls[0].request.extensions["timeout"]
-    assert t["read"] == 30.0 and t["connect"] == 30.0                               # slow GDELT answers are not reported as timeouts
+    assert t["read"] == 30.0 and t["connect"] == 10.0                               # slow GDELT answers are not reported as timeouts
 
 
 @pytest.mark.asyncio

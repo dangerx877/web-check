@@ -15,7 +15,7 @@ from .auth import AuthService
 from .cache import TTLCache
 from .config import Settings
 from .db import Database
-from .egress import blocked_counter, make_ws_connect
+from .egress import CallMeter, blocked_counter, current_meter, make_ws_connect
 from .errors import ApiError, from_provider_error
 from .events import EventBus
 from .feeds import FeedTracker, MarketClock, _calendar_module, feed_dict
@@ -23,6 +23,7 @@ from .ratelimit import DailyBudget
 from .registry import Registry
 from .resilience import CircuitBreaker, call_with_resilience
 from .store import CoverageStore, MarketCache, StoryStore
+from .universe import Universe
 
 log = logging.getLogger("minutelens.core")
 ET = ZoneInfo("America/New_York")
@@ -86,6 +87,9 @@ class Core:
         self.ws_connect = make_ws_connect(registry.allowed_hosts(), proxy=settings.egress_proxy)
         self.partial_bars: dict[str, dict[str, Any]] = {}     # forming bar per instrument (recorded adapters)
         self.watch_dropped = 0
+        # QA-03: matching universe from watched ids + SEC's ticker files, independent of a price key.
+        self.universe = Universe(self)
+        self.stories.link_hook = self.universe.augment_links
 
     # ---- helpers -----------------------------------------------------------------------------------------
     def now(self) -> dt.datetime:
@@ -122,16 +126,47 @@ class Core:
 
     async def call(self, provider: Any, fn: Callable[[], Awaitable[Any]], *, device_id: str | None = None,
                    record: bool = True, attempts: int | None = None) -> Any:
-        """Run one provider call with budget, retries, breaker and health tracking. Raises ApiError."""
+        """Run one provider call with budget, retries, breaker and health tracking. Raises ApiError.
+
+        SR-33: the device's daily budget is charged per *upstream HTTP call*. One unit is reserved before the
+        adapter runs (so a request that reaches an adapter always costs at least one), and every further request the
+        adapter makes through the shared client (one per symbol for Finnhub /quote, one per page, one per retry)
+        is charged as it is sent. When the budget runs out mid-call the call stops with 429 rate_limited. The
+        process-wide per-host limiter (egress.HostLimiter) refuses calls with 503 provider_unavailable +
+        retry_after_s. Neither of our own limits counts as a provider failure."""
         if self.client is None:
             raise ApiError("provider_unavailable", "Outbound HTTP is not available.", retryable=True,
                            provider=provider.name)
         self.charge(device_id)
+        meter = CallMeter((lambda n: self.budget.charge(device_id, self.now_ms(), n)) if device_id else None)
+
+        async def metered() -> Any:
+            meter.budget_wait = meter.host_wait = None
+            token = current_meter.set(meter)
+            try:
+                return await fn()
+            except Exception:
+                if meter.budget_wait:
+                    raise _OwnLimit("budget", meter.budget_wait, provider.name) from None
+                if meter.host_wait:
+                    raise _OwnLimit("host", meter.host_wait, provider.name) from None
+                raise
+            finally:
+                current_meter.reset(token)
+
         try:
-            res = await call_with_resilience(self.breaker(provider.name), fn, attempts=attempts or self.s.retry_attempts,
-                                             base_s=self.s.retry_base_s)
+            res = await call_with_resilience(self.breaker(provider.name), metered,
+                                             attempts=attempts or self.s.retry_attempts, base_s=self.s.retry_base_s)
         except asyncio.CancelledError:
             raise
+        except _OwnLimit as e:
+            log.warning("provider %s call stopped by our own %s limit", provider.name, e.kind)
+            if e.kind == "budget":
+                raise ApiError("rate_limited", "Daily provider-call budget for this device is used up.",
+                               retryable=True, retry_after_s=e.retry_after_s) from None
+            raise ApiError("provider_unavailable", "The server's call limit for this provider is reached; "
+                           "try again shortly.", retryable=True, provider=provider.name,
+                           retry_after_s=e.retry_after_s) from None
         except Exception as e:  # noqa: BLE001
             code = getattr(e, "code", None)
             if record and code not in ("invalid_input", "not_found"):
@@ -193,7 +228,7 @@ class Core:
     # ---- quotes --------------------------------------------------------------------------------------------
     async def get_quotes(self, ids: list[str], device_id: str | None) -> dict[str, Any]:
         p = self.primary_price()
-        key = ("quotes", p.name, tuple(ids))
+        key = ("quotes", p.name, tuple(sorted(set(ids))))     # SR-33: reordered ids hit the same cache entry
         hit = self.cache.get(key)
         if hit is not None:
             return hit
@@ -317,36 +352,96 @@ class Core:
         return new_stories
 
     async def _live_news(self, p: Any, q: str | None, tickers: list[str], start: dt.datetime, end: dt.datetime,
-                         device_id: str | None) -> None:
+                         device_id: str | None, budget_s: float | None = None) -> None:
         key = ("news", p.name, q, tuple(tickers), start.replace(second=0, microsecond=0),
                end.replace(second=0, microsecond=0))
         if self.cache.get(key) is not None:
             return
-        raws = await self.call(p, lambda: p.fetch(self.client, q=q, symbols=tickers, start=start, end=end, limit=100),
-                               device_id=device_id)
+        kw: dict[str, Any] = {}
+        if budget_s is not None and _accepts(p.fetch, "budget_s"):
+            kw["budget_s"] = budget_s          # the adapter fits its own timeouts and retries into this
+        # On demand: one attempt, so the provider's share of the request budget is not spent on core retries.
+        raws = await self.call(p, lambda: p.fetch(self.client, q=q, symbols=tickers, start=start, end=end, limit=100,
+                                                  **kw), device_id=device_id, attempts=1)
         self.ingest_raw(list(raws), self.now_ms())      # first_received_at = when the response arrived
         self.cache.set(key, True, 60)
+
+    async def _bounded_news(self, jobs: dict[Any, Callable[[float], Awaitable[None]]]) -> dict[str, str]:
+        """Run on-demand provider fetches concurrently, each with its own timeout inside the request budget
+        (QA-01). Returns {provider: reason} for providers that failed or did not answer in time; the others'
+        results are already ingested. Never raises TimeoutError."""
+        budget = max(0.5, float(self.s.news_search_budget_s))
+        per = {p: max(0.2, min(budget, float(getattr(p, "search_timeout_s", None) or
+                                             self.s.news_search_provider_timeout_s)))
+               for p in jobs}
+        tasks = {asyncio.ensure_future(asyncio.wait_for(job(per[p]), timeout=per[p])): p for p, job in jobs.items()}
+        done, pending = await asyncio.wait(tasks, timeout=budget + 0.5)
+        for t in pending:
+            t.cancel()
+        if pending:
+            await asyncio.gather(*pending, return_exceptions=True)
+        failed: dict[str, str] = {}
+        own_limit: ApiError | None = None
+        for t, p in tasks.items():
+            exc: BaseException | None
+            if t.cancelled():
+                exc = asyncio.TimeoutError()
+            else:
+                exc = t.exception()
+            if exc is None:
+                continue
+            if isinstance(exc, (asyncio.TimeoutError, TimeoutError)):
+                reason = f"timed out after {per[p]:g} s (on-demand search)"
+                self.tracker.fail(p.name, self.now_ms(), reason)
+                self.breaker(p.name).failure()
+                log.warning("news provider %s timed out after %.1f s in on-demand search", p.name, per[p])
+            elif isinstance(exc, ApiError):
+                if exc.code == "rate_limited" and exc.status == 429:
+                    own_limit = exc
+                reason = exc.message
+            else:
+                log.warning("news provider %s failed in on-demand search: %s", p.name, type(exc).__name__)
+                reason = "provider error"
+                self.tracker.fail(p.name, self.now_ms(), reason)
+            failed[p.name] = reason
+        if own_limit is not None:
+            raise own_limit
+        return failed
 
     async def news_search(self, *, q: str | None, ids: list[str], kinds: list[str], sources: list[str],
                           start: dt.datetime, end: dt.datetime, min_relevance: float, limit: int, cursor: str | None,
                           time_basis: str, device_id: str | None) -> dict[str, Any]:
         providers = self.registry.configured_news()
+        failed: dict[str, str] = {}
+        if ids:
+            # QA-03: ids asked for are part of the universe (SEC CIK/name), and stored stories are re-matched.
+            try:
+                await asyncio.wait_for(self.universe.ensure(ids), timeout=max(0.5, self.s.news_search_budget_s / 2))
+            except (asyncio.TimeoutError, TimeoutError):
+                log.warning("instrument universe update timed out during news search")
         if cursor is None and (q or ids):
             tickers = [i.split(":", 1)[1] for i in ids]
-            jobs = [self._live_news(p, q, tickers, start, end, device_id) for p in providers
-                    if (q and _search_mode(p) == "keyword") or (not q and ids and _search_mode(p) in ("keyword", "symbol"))]
+            jobs = {p: (lambda b, p=p: self._live_news(p, q, tickers, start, end, device_id, budget_s=b))
+                    for p in providers
+                    if (q and _search_mode(p) == "keyword") or (not q and ids and _search_mode(p) in ("keyword", "symbol"))}
             if jobs:
-                results = await asyncio.wait_for(asyncio.gather(*jobs, return_exceptions=True), timeout=30)
-                for r in results:
-                    if isinstance(r, ApiError) and r.code == "rate_limited" and r.status == 429:
-                        raise r
+                failed = await self._bounded_news(jobs)
         stories, nxt = self.stories.search(q=q, ids=ids, kinds=kinds, sources=sources, start_ms=timeutil.to_ms(start),
                                            end_ms=timeutil.to_ms(end), min_relevance=min_relevance, limit=limit,
                                            cursor=cursor, now_ms=self.now_ms(), time_basis=time_basis)
         cov = self.coverage.report([(p.name, "news", True) for p in providers], timeutil.to_ms(start),
                                    timeutil.to_ms(end), self.now_ms())
-        return {"stories": stories, "next_cursor": nxt, "feeds": [self.news_feed(p) for p in providers],
-                "coverage": cov}
+        feeds = []
+        for p in providers:
+            f = self.news_feed(p)
+            if p.name in failed:
+                # §5 / §13.4: the outage is reported, never hidden; the other providers' stories are still returned.
+                f["outage"] = f.get("outage") or {"since": timeutil.fmt_ms(self.now()), "message": failed[p.name],
+                                                  "provider": p.name}
+                if f["mode"] in ("realtime", "delayed"):
+                    f["mode"] = "stale"
+            feeds.append(f)
+        return {"stories": stories, "next_cursor": nxt, "feeds": feeds, "coverage": cov}
 
     def story(self, story_id: str) -> dict[str, Any]:
         st = self.stories.get(story_id)
@@ -414,7 +509,13 @@ class Core:
                                    "bars": self.s.retention_bars_days, "quotes": self.s.retention_quotes_days},
                 "device_id": device_id,
                 "provider_budget": {"used_today": self.budget.used(device_id), "daily_limit": self.budget.limit},
-                "watched_ids": len(self.watched_ids()), "watched_ids_dropped": self.watch_dropped}
+                "watched_ids": len(self.watched_ids()), "watched_ids_dropped": self.watch_dropped,
+                "instrument_universe": {
+                    "instruments": len(self.stories.known_instrument_ids()),
+                    "sec_tickers": len(self.universe.by_ticker),
+                    "sec_directory_as_of": (timeutil.fmt(timeutil.from_ms(self.universe.loaded_ms), "second")
+                                            if self.universe.loaded_ms else None),
+                    "unlinked_unknown_exchange": self.universe.unlinked_unknown_exchange}}
 
     def watched_ids(self) -> list[str]:
         # Union of MINUTELENS_WATCH_IDS, every enrolled device's watchlist (sent on stream connect) and open streams,
@@ -439,6 +540,26 @@ class Core:
         lu = getattr(fm, "last_update", None)
         return {"stream_connected": bool(getattr(fm, "connected", False)),
                 "last_update": timeutil.fmt(lu) if isinstance(lu, dt.datetime) else None}
+
+
+class _OwnLimit(Exception):
+    """Our own limit (device budget or per-host limiter) stopped a provider call. Not a provider failure."""
+    code = "rate_limited"
+    retryable = False
+    breaker_neutral = True
+
+    def __init__(self, kind: str, retry_after_s: float, provider: str):
+        super().__init__(f"{kind} limit")
+        self.kind, self.retry_after_s, self.provider = kind, retry_after_s, provider
+
+
+def _accepts(fn: Any, name: str) -> bool:
+    import inspect
+    try:
+        params = inspect.signature(fn).parameters
+    except (TypeError, ValueError):
+        return False
+    return name in params or any(p.kind is p.VAR_KEYWORD for p in params.values())
 
 
 class _AlwaysOpen:

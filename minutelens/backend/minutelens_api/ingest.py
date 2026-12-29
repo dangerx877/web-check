@@ -41,7 +41,7 @@ class Monitor:
     def start(self) -> None:
         for p in self.core.registry.configured_news():
             self.tasks.append(asyncio.create_task(self._news_loop(p), name=f"news:{p.name}"))
-        self.tasks.append(asyncio.create_task(self.seed_instruments(), name="seed"))
+        self.tasks.append(asyncio.create_task(self._seed_loop(), name="seed"))
         self.tasks.append(asyncio.create_task(self._price_loop(), name="prices"))
         self.tasks.append(asyncio.create_task(self._purge_loop(), name="purge"))
 
@@ -62,14 +62,19 @@ class Monitor:
             self.ids_changed.set()
 
     async def seed_instruments(self) -> None:
-        """Make sure watched instruments are in the matching universe (looked up once via the price provider)."""
+        """QA-03: put watched instruments in the matching universe without needing a price key.
+        SEC's ticker files (daily) give CIK and name; every watched id (MINUTELENS_WATCH_IDS and the devices'
+        watchlists) is added with its own MIC; a configured price provider then enriches names/MICs through
+        search. Stored stories are re-matched against new instruments."""
         core = self.core
+        await core.universe.refresh()
+        await core.universe.ensure(self.watched_ids())
         ps = core.registry.configured_prices()
         if not ps:
             return
-        known = core.stories.known_instrument_ids()
+        have_name = {i.instrument_id for i in core.stories.instruments() if i.name}
         for iid in core.s.watch_ids:
-            if iid in known:
+            if iid in have_name:
                 continue
             try:
                 res = await core.call(ps[0], lambda iid=iid: ps[0].search(core.client, iid.split(":", 1)[1], 5),
@@ -78,13 +83,32 @@ class Monitor:
                 continue
             core.stories.upsert_instruments([i for i in res if getattr(i, "instrument_id", None) == iid], core.now_ms())
 
+    async def _seed_loop(self) -> None:
+        while True:
+            try:
+                await self.seed_instruments()
+            except asyncio.CancelledError:
+                raise
+            except Exception:  # noqa: BLE001
+                log.exception("instrument seeding failed")
+            await asyncio.sleep(24 * 3600)
+
     # ---- news ----------------------------------------------------------------------------------------------
     async def poll_news_once(self, p: Any) -> int:
         """One poll of one provider. Returns the number of new stories. Records coverage either way."""
         core = self.core
         now = core.now()
         last = self.news_last_ok.get(p.name)
-        start = (last - dt.timedelta(minutes=2)) if last else now - dt.timedelta(seconds=core.s.news_lookback_s)
+        if last:
+            start = last - dt.timedelta(minutes=2)
+        else:
+            # QA-04: the first poll after start backfills news_lookback_s (default 3 days), capped by the adapter's
+            # own history limit (`max_lookback_s`) so a provider without history is not asked for more than it has.
+            look = float(core.s.news_lookback_s)
+            cap = getattr(p, "max_lookback_s", None)
+            if isinstance(cap, (int, float)) and cap > 0:
+                look = min(look, float(cap))
+            start = now - dt.timedelta(seconds=look)
         tickers = [i.split(":", 1)[1] for i in self.watched_ids()]
         interval = core.news_interval(p)
         try:
@@ -307,7 +331,11 @@ class Monitor:
         s = self.core.s
         res = self.core.db.purge(self.core.now_ms(), stories_days=s.retention_stories_days,
                                  coverage_days=s.retention_coverage_days, bars_days=s.retention_bars_days,
-                                 quotes_days=s.retention_quotes_days, watch_days=s.retention_watch_days)
+                                 quotes_days=s.retention_quotes_days, watch_days=s.retention_watch_days,
+                                 revoked_device_days=s.retention_revoked_devices_days)
+        if s.log_dir:
+            from .logsafe import prune_logs
+            res["log_files"] = prune_logs(s.log_dir, s.log_retention_days)
         log.info("retention purge: %s", " ".join(f"{k}={v}" for k, v in res.items()))
         return res
 

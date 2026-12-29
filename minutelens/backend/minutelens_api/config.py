@@ -33,6 +33,7 @@ class Settings:
     retention_bars_days: int = 30
     retention_quotes_days: int = 7
     retention_watch_days: int = 30           # watched ids a device has not re-sent for this long are dropped
+    retention_revoked_devices_days: int = 90  # revoked device records are deleted this long after revocation
     purge_interval_s: int = 6 * 3600
     # limits
     max_body_bytes: int = 16 * 1024
@@ -61,7 +62,9 @@ class Settings:
     monitor_enabled: bool = True
     news_poll_s: float = 60.0
     quote_poll_s: float = 60.0
-    news_lookback_s: int = 15 * 60
+    news_lookback_s: int = 3 * 24 * 3600     # first poll after start backfills this far (QA-04), capped per adapter
+    news_search_budget_s: float = 12.0       # whole on-demand provider phase of /v1/news/search (QA-01)
+    news_search_provider_timeout_s: float = 10.0   # each provider's own share of that budget
     watch_ids: list[str] = field(default_factory=list)
     max_watch_ids: int = 50                  # cap on the union streamed (Finnhub free websocket symbol limit)
     recording_heartbeat_s: float = 10.0      # how often stream liveness is written to price coverage
@@ -84,6 +87,12 @@ class Settings:
     allowed_hosts: list[str] = field(default_factory=lambda: ["localhost", "127.0.0.1"])
     provider_daily_budget: int = 5000        # provider calls per device per UTC day (SR-10)
     max_response_bytes: int = 10 * 1024 * 1024
+    # process-wide upstream call limits per host, "host=calls/seconds" (SR-33; Finnhub free allows 60/min)
+    host_rate_limits: str = "finnhub.io=50/60"
+    # logs (SR-39): when log_dir is set, logs go to a file rotated at UTC midnight; files older than
+    # log_retention_days are deleted
+    log_dir: str | None = None
+    log_retention_days: int = 14
     expose_docs: bool = False
     log_level: str = "INFO"
 
@@ -105,6 +114,12 @@ class Settings:
         s.monitor_enabled = os.environ.get("MINUTELENS_MONITOR", "1") not in ("0", "false", "no")
         s.news_poll_s = _float("MINUTELENS_NEWS_POLL_S", s.news_poll_s)
         s.quote_poll_s = _float("MINUTELENS_QUOTE_POLL_S", s.quote_poll_s)
+        s.news_lookback_s = _int("MINUTELENS_NEWS_LOOKBACK_S", s.news_lookback_s)
+        s.news_search_budget_s = _float("MINUTELENS_NEWS_SEARCH_BUDGET_S", s.news_search_budget_s)
+        s.news_search_provider_timeout_s = _float("MINUTELENS_NEWS_SEARCH_PROVIDER_TIMEOUT_S",
+                                                  s.news_search_provider_timeout_s)
+        s.retention_revoked_devices_days = _int("MINUTELENS_RETENTION_REVOKED_DEVICES_DAYS",
+                                                s.retention_revoked_devices_days)
         s.watch_ids = _list("MINUTELENS_WATCH_IDS")
         s.price_providers = _list("MINUTELENS_PRICE_PROVIDERS")
         s.news_providers = _list("MINUTELENS_NEWS_PROVIDERS")
@@ -118,4 +133,8 @@ class Settings:
         s.max_response_bytes = _int("MINUTELENS_MAX_RESPONSE_BYTES", s.max_response_bytes)
         s.expose_docs = os.environ.get("MINUTELENS_EXPOSE_DOCS", "0") in ("1", "true", "yes")
         s.log_level = os.environ.get("MINUTELENS_LOG_LEVEL", s.log_level)
+        if "MINUTELENS_HOST_RATE_LIMITS" in os.environ:
+            s.host_rate_limits = os.environ["MINUTELENS_HOST_RATE_LIMITS"]
+        s.log_dir = os.environ.get("MINUTELENS_LOG_DIR") or None
+        s.log_retention_days = max(1, min(14, _int("MINUTELENS_LOG_RETENTION_DAYS", s.log_retention_days)))
         return s

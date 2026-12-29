@@ -21,6 +21,9 @@ log = logging.getLogger("minutelens.registry")
 PRICE_METHODS = ("configured", "quotes", "bars", "search")
 NEWS_METHODS = ("configured", "fetch")
 _FORBIDDEN = ("demo", "fake", "sample", "mock")
+# Public sources that need no key: their hosts are allow-listed even before they are configured (SR-35).
+KEYLESS_PROVIDERS = frozenset({"sec_edgar", "bls_calendar", "fed_press", "gdelt"})
+ALWAYS_ALLOWED = ("www.sec.gov",)        # SEC company_tickers.json for the instrument universe (QA-03)
 
 
 def _conforms(obj: Any, methods: tuple[str, ...]) -> bool:
@@ -95,17 +98,21 @@ class Registry:
         if price_order:
             by = {p.name: p for p in prices}
             prices = [by[n] for n in price_order if n in by]
-        else:
-            # Contract §14 / user decision: Finnhub is the primary price source; others follow in factory order.
-            prices = sorted(prices, key=lambda p: 0 if str(p.name).lower().startswith("finnhub") else 1)
+        # Otherwise factory order: providers.prices builds Alpaca first (user decision 2026-12-29), or Finnhub when
+        # MINUTELENS_PRICE_PROVIDER=finnhub; Massive follows when its key is present.
         if news_enabled:
             news = [p for p in news if p.name in news_enabled]
         return cls(prices=prices, news=news)
 
     def allowed_hosts(self) -> set[str]:
-        hosts: set[str] = set()
+        """Egress allow-list (SR-06, SR-35): the hosts of *configured* adapters, plus the keyless public sources
+        (SEC, BLS, Federal Reserve, GDELT) unless they were switched off. SEC's hosts are always included because
+        the instrument universe reads SEC's ticker files (www.sec.gov) even when the sec_edgar feed is off."""
+        hosts: set[str] = set(ALWAYS_ALLOWED)
         for p in [*self.prices, *self.news]:
-            hosts.update(str(h).lower() for h in p.hosts)
+            keyless_on = p.name in KEYLESS_PROVIDERS and getattr(p, "enabled", True) is not False
+            if keyless_on or self.is_configured(p):
+                hosts.update(str(h).lower() for h in p.hosts)
         return hosts
 
     @staticmethod

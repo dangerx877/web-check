@@ -126,7 +126,8 @@ def main(argv: list[str] | None = None, settings: Settings | None = None, out=No
                 print("caches deleted", file=out)
             else:
                 res = db.purge(now, stories_days=s.retention_stories_days, coverage_days=s.retention_coverage_days,
-                               bars_days=s.retention_bars_days, quotes_days=s.retention_quotes_days, watch_days=s.retention_watch_days)
+                               bars_days=s.retention_bars_days, quotes_days=s.retention_quotes_days, watch_days=s.retention_watch_days,
+                               revoked_device_days=s.retention_revoked_devices_days)
                 print(" ".join(f"{k}={v}" for k, v in res.items()), file=out)
     finally:
         db.close()

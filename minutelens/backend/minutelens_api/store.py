@@ -119,19 +119,58 @@ class StoryStore:
         key = get_secret("MINUTELENS_CURSOR_KEY")
         self._cursor_key = key.encode() if key else secrets.token_bytes(32)
         self.dropped_invalid = 0
+        # Called with (raw, links) after matching; the universe uses it to add SEC-directory links and venue notes.
+        self.link_hook: Any = None
 
     # instruments (universe for matching)
-    def upsert_instruments(self, instruments: Iterable[Any], now_ms: int) -> None:
-        rows = []
+    def upsert_instruments(self, instruments: Iterable[Any], now_ms: int,
+                           extra: dict[str, dict[str, Any]] | None = None) -> None:
+        """Insert or update instruments. Fields the new record lacks (cik, aliases, name, sector, industry, figi) and
+        the universe's metadata (mic_source, sec_exchange, sec_listed) are kept from the stored record (QA-03)."""
+        items = []
         for inst in instruments:
             d = _obj_to_dict(inst)
             d["aliases"] = list(d.get("aliases") or [])
+            items.append(d)
+        if not items:
+            return
+        old = self.instruments_by_id([d["instrument_id"] for d in items])
+        rows = []
+        for d in items:
+            prev = old.get(d["instrument_id"]) or {}
+            for k in ("cik", "name", "sector", "industry", "figi"):
+                if not d.get(k) and prev.get(k):
+                    d[k] = prev[k]
+            if not d["aliases"] and prev.get("aliases"):
+                d["aliases"] = list(prev["aliases"])
+            for k in ("sec_exchange", "sec_listed"):
+                if k in prev:
+                    d.setdefault(k, prev[k])
+            if extra and d["instrument_id"] in extra:
+                d.update(extra[d["instrument_id"]])
+            else:
+                d["mic_source"] = "price_provider"     # the price provider's listing data names the venue
             rows.append((d["instrument_id"], json.dumps(d, default=str), now_ms))
-        if rows:
-            with self.db.tx() as c:
-                c.executemany("INSERT INTO instruments(instrument_id, json, updated_ms) VALUES (?,?,?) "
-                              "ON CONFLICT(instrument_id) DO UPDATE SET json=excluded.json, updated_ms=excluded.updated_ms",
-                              rows)
+        with self.db.tx() as c:
+            c.executemany("INSERT INTO instruments(instrument_id, json, updated_ms) VALUES (?,?,?) "
+                          "ON CONFLICT(instrument_id) DO UPDATE SET json=excluded.json, updated_ms=excluded.updated_ms",
+                          rows)
+
+    def instruments_by_id(self, ids: list[str]) -> dict[str, dict[str, Any]]:
+        if not ids:
+            return {}
+        out: dict[str, dict[str, Any]] = {}
+        for i in range(0, len(ids), 500):
+            chunk = ids[i:i + 500]
+            ph = ",".join("?" * len(chunk))
+            for r in self.db.all(f"SELECT instrument_id, json FROM instruments WHERE instrument_id IN ({ph})",  # noqa: S608
+                                 tuple(chunk)):
+                out[r["instrument_id"]] = json.loads(r["json"])
+        return out
+
+    def instrument_meta(self, ids: list[str]) -> dict[str, dict[str, Any]]:
+        return {k: {m: v.get(m) for m in ("mic_source", "sec_exchange", "sec_listed")}
+                for k, v in self.instruments_by_id(list(dict.fromkeys(ids))).items()}
 
     def instruments(self) -> list[Any]:
         from .providers.base import Instrument
@@ -227,11 +266,20 @@ class StoryStore:
         return self.get(sid), True
 
     def _match(self, raw: Any) -> list[dict[str, Any]]:
+        links = self.match_links(raw, self.instruments())
+        if self.link_hook is not None:
+            try:
+                links = self.link_hook(raw, links)
+            except Exception as e:  # noqa: BLE001
+                log.warning("link post-processing failed: %s", type(e).__name__)
+        return links
+
+    def match_links(self, raw: Any, instruments: list[Any]) -> list[dict[str, Any]]:
         m = _matching()
         if m is None or not hasattr(m, "match"):
             return []
         try:
-            res = m.match(raw, self.instruments())
+            res = m.match(raw, instruments)
         except Exception as e:  # noqa: BLE001
             log.warning("matching failed: %s", type(e).__name__)
             return []
@@ -250,6 +298,42 @@ class StoryStore:
             out.append({"instrument_id": iid, "match": d["match"], "reason": clean_headline(d.get("reason", ""))[:300],
                         "confidence": conf})
         return out
+
+    def raw_stories_since(self, since_ms: int, limit: int) -> list[tuple[Any, str]]:
+        """Stored stories rebuilt as RawStory (for re-matching against newly added instruments)."""
+        from .providers.base import RawStory, Stamp
+        out = []
+        for r in self.db.all("SELECT story_id, provider, provider_story_id, headline, summary, publisher, url, "
+                             "published_ms, published_precision, kind, provider_symbols, cik, time_basis FROM stories "
+                             "WHERE first_received_ms >= ? ORDER BY first_received_ms DESC LIMIT ?", (since_ms, limit)):
+            try:
+                syms = [str(x) for x in json.loads(r["provider_symbols"] or "[]")]
+            except ValueError:
+                syms = []
+            raw = RawStory(provider=r["provider"], provider_story_id=r["provider_story_id"], headline=r["headline"],
+                           publisher=r["publisher"], url=r["url"] or "",
+                           published_at=Stamp(timeutil.from_ms(r["published_ms"]), r["published_precision"]),
+                           kind=r["kind"], summary=r["summary"], provider_symbols=syms, cik=r["cik"],
+                           time_basis=r["time_basis"])
+            out.append((raw, r["story_id"]))
+        return out
+
+    def add_links(self, story_id: str, links: list[dict[str, Any]]) -> int:
+        """Add links a story does not have yet (existing links are never changed). Returns how many were added."""
+        if not links:
+            return 0
+        if self.link_hook is not None:
+            try:
+                links = [lk for lk in self.link_hook(None, links)]
+            except Exception:  # noqa: BLE001
+                pass
+        with self.db.tx() as c:
+            n = 0
+            for lk in links:
+                n += c.execute("INSERT OR IGNORE INTO story_links(story_id, instrument_id, match, reason, confidence) "
+                               "VALUES (?,?,?,?,?)", (story_id, lk["instrument_id"], lk["match"], lk["reason"],
+                                                      lk["confidence"])).rowcount
+        return n
 
     def _cluster(self, draft: dict[str, Any], pub_ms: int) -> tuple[str, str, str | None] | None:
         """Returns (cluster_id, relation, matched_story_id) from clustering.decide (or assign), or None."""

@@ -74,8 +74,8 @@ def timestamp(v: str | None, name: str) -> dt.datetime | None:
 
 
 def time_range(frm: str | None, to: str | None, *, max_days: float, required: bool = True,
-               default_span: dt.timedelta | None = None, now: dt.datetime | None = None
-               ) -> tuple[dt.datetime, dt.datetime]:
+               default_span: dt.timedelta | None = None, now: dt.datetime | None = None,
+               too_long: str | None = None) -> tuple[dt.datetime, dt.datetime]:
     f = timestamp(frm, "from")
     t = timestamp(to, "to")
     now = now or timeutil.utcnow()
@@ -90,7 +90,7 @@ def time_range(frm: str | None, to: str | None, *, max_days: float, required: bo
     if t <= f:
         raise invalid("'to' must be after 'from'.")
     if t - f > dt.timedelta(days=max_days):
-        raise invalid(f"The range may span at most {max_days:g} days.")
+        raise invalid(too_long or f"The range may span at most {max_days:g} days.")
     lo = dt.datetime(1990, 1, 1, tzinfo=timeutil.UTC)
     if f < lo or t > now + dt.timedelta(days=400):
         raise invalid("The range is out of bounds.")

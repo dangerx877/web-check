@@ -49,9 +49,11 @@ def get_secret(name: str) -> str | None:
 
 
 def register_secret_value(value: str) -> None:
-    """Remember a secret value so the logging filter can redact it verbatim."""
-    if value and len(value) >= 6:
-        _registered.add(value)
+    """Remember a secret value so the logging filter can redact it verbatim. Both the value as given and its
+    stripped form are registered (adapters strip; a `.env` line may carry trailing whitespace, SR-36)."""
+    for v in {value, (value or "").strip()}:
+        if v and len(v) >= 6:
+            _registered.add(v)
 
 
 def known_secret_values() -> frozenset[str]:

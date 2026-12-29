@@ -12,6 +12,12 @@ services:
     image: minutelens-api:local
     restart: unless-stopped
     env_file: .env
+    environment:
+      # SR-40: trust X-Forwarded-For only from the Caddy container's fixed IP. Safe without Caddy too: nothing else
+      # can hold 172.28.0.10 on this network, so with tailscale serve no peer is trusted.
+      MINUTELENS_TRUSTED_PROXIES: "${MINUTELENS_TRUSTED_PROXIES:-172.28.0.10}"
+      # SR-39: logs go to /data/logs/minutelens.log, rotated at UTC midnight, files older than 14 days deleted.
+      MINUTELENS_LOG_DIR: /data/logs
     secrets:
       - alpaca_api_key_id        # PRIMARY prices (Alpaca market data; also enables alpaca_news)
       - alpaca_api_secret_key
@@ -32,11 +38,11 @@ services:
       - no-new-privileges:true
     pids_limit: 256
     mem_limit: 512m
+    # SR-39: Docker's log drivers rotate by size, not age, so container stdout is not kept. The app writes its own
+    # time-rotated log (14 days at most) under /data/logs; see README §5. For a host journald instead, use
+    # `driver: journald` with MaxRetentionSec=14day in journald.conf.
     logging:
-      driver: local          # rotated: 5 × 10 MB, roughly ≤ 14 days at normal volume (SR-07/SR-17)
-      options:
-        max-size: "10m"
-        max-file: "5"
+      driver: none
     networks:
       backend:
         ipv4_address: 172.28.0.2
@@ -60,14 +66,15 @@ services:
     cap_add: [NET_BIND_SERVICE]
     security_opt:
       - no-new-privileges:true
+    # Caddy writes no access log (Caddyfile); this holds only Caddy's own start-up/ACME messages, no requests.
     logging:
       driver: local
       options:
-        max-size: "10m"
-        max-file: "5"
+        max-size: "1m"
+        max-file: "1"
     networks:
       backend:
-        ipv4_address: 172.28.0.10    # set MINUTELENS_TRUSTED_PROXIES=172.28.0.10 when using this profile
+        ipv4_address: 172.28.0.10    # the api service trusts X-Forwarded-For from this IP (MINUTELENS_TRUSTED_PROXIES)
 
 secrets:
   alpaca_api_key_id:

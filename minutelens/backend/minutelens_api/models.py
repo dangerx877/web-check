@@ -228,3 +228,5 @@ class StatusResponse(BaseModel):
     provider_budget: dict[str, int]
     watched_ids: int = 0
     watched_ids_dropped: int = 0
+    # QA-03: {instruments, sec_tickers, sec_directory_as_of, unlinked_unknown_exchange}
+    instrument_universe: dict[str, int | str | None] | None = None

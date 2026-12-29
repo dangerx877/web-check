@@ -71,7 +71,8 @@ async def call_with_resilience(breaker: CircuitBreaker, fn: Callable[[], Awaitab
         except asyncio.CancelledError:
             raise
         except Exception as e:  # noqa: BLE001 - classified below
-            if getattr(e, "code", None) not in ("invalid_input", "not_found", "provider_not_configured"):
+            if getattr(e, "code", None) not in ("invalid_input", "not_found", "provider_not_configured") \
+                    and not getattr(e, "breaker_neutral", False):   # our own limits are not provider failures
                 breaker.failure()
             if not is_retryable(e) or i == attempts - 1:
                 raise

@@ -187,7 +187,7 @@ class Database:
             return self.conn.execute(sql, params).fetchall()
 
     def purge(self, now_ms: int, *, stories_days: int, coverage_days: int, bars_days: int,
-              quotes_days: int, watch_days: int = 30) -> dict[str, int]:
+              quotes_days: int, watch_days: int = 30, revoked_device_days: int = 90) -> dict[str, int]:
         day = 86_400_000
         out: dict[str, Any] = {}
         with self.tx() as c:
@@ -211,6 +211,15 @@ class Database:
                                               (now_ms - day,)).rowcount
             out["enrollment_codes"] = c.execute("DELETE FROM enrollment_codes WHERE expires_ms < ?",
                                                 (now_ms - day,)).rowcount
+            # SR-43: device records revoked more than revoked_device_days ago, with everything that refers to them
+            cutoff = now_ms - revoked_device_days * day
+            old = "SELECT device_id FROM devices WHERE revoked_ms IS NOT NULL AND revoked_ms < ?"
+            c.execute(f"DELETE FROM watched_ids WHERE device_id IN ({old})", (cutoff,))  # noqa: S608
+            c.execute(f"DELETE FROM access_tokens WHERE device_id IN ({old})", (cutoff,))  # noqa: S608
+            c.execute(f"DELETE FROM refresh_tokens WHERE device_id IN ({old})", (cutoff,))  # noqa: S608
+            c.execute(f"UPDATE enrollment_codes SET device_id=NULL WHERE device_id IN ({old})", (cutoff,))  # noqa: S608
+            out["revoked_devices"] = c.execute(old.replace("SELECT device_id FROM", "DELETE FROM"),
+                                               (cutoff,)).rowcount
         return out
 
     def purge_device(self, device_id: str) -> int:

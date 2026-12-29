@@ -2,7 +2,8 @@
 
 Scope: `backend/**` except `providers/base.py`, `providers/prices/**`, `providers/news/**`, `matching.py`,
 `clustering.py`, `calendar.py` and the feed agents' tests. Also `deploy/**`, `docs/privacy.md` and this file.
-Nothing was committed.
+Since the 2026-12-29 fix round the news-feed agent's files (`providers/news/**`, `matching.py`, `clustering.py`,
+`tests/news/**`) are mine too. Nothing was committed.
 
 ## What I built
 
@@ -86,7 +87,7 @@ passed through labelled `partial` and never cached. Gaps are never filled.
 | SR-07 | `httpx`/`httpcore` loggers are at WARNING. The redaction filter covers Authorization, API-key headers, secret-named query and body parameters, our token and code formats, and every registered secret value (all values from `/run/secrets` and secret-named env vars), including tracebacks. Requests are attributed by `device_id`. A test runs the real Alpaca adapter with the dummy key `TESTSECRET123` through the shared client and asserts the key never reaches the captured logs. |
 | SR-10 | The §12 limits table is enforced; violations return `invalid_input`. Rate limits: 120 requests/min per device, a per-IP bucket, refresh ≤ 10/h per IP, and a daily provider-call budget per device (default 5 000), all returning `rate_limited` with `Retry-After`. Cache hits do not consume budget. Auth bodies reject unknown fields. Body ≤ 16 KiB, otherwise 413 `invalid_input`. |
 | SR-13 / SR-14 | Every stored or emitted URL goes through `providers.news.validate_url`. An invalid URL makes `url: null`: the link is dropped and the story kept. Text goes through news-feed's `clean_headline` / `clean_summary`. The backend never fetches article URLs. |
-| SR-17 / SR-18 | `docs/privacy.md` covers retention. The access log has no query strings. Container logs use the `local` driver with 5 × 10 MB rotation. CLI `purge`, `purge --device`, `purge --all-caches` and `revoke --all`. |
+| SR-17 / SR-18 | `docs/privacy.md` covers retention. The access log has no query strings. Logs: see SR-39 in the fix round below (daily files, 14 days). CLI `purge`, `purge --device`, `purge --all-caches` and `revoke --all`. |
 | SR-20 | `requirements.lock` has hashes, and the Dockerfile installs with `--require-hashes`. Base images are pinned by digest (python:3.13-slim-bookworm `sha256:e7eb63…`, caddy:2-alpine `sha256:003a97…`, looked up 2026-12-28). `pip-audit` reports no known vulnerabilities. |
 | SR-24 | The CLI escapes non-printables, and device names must be printable. |
 | SR-25 | No FTS. Search uses parameterized `LIKE` with escaped `%` and `_`. |
@@ -138,9 +139,10 @@ passed through labelled `partial` and never cached. Gaps are never filled.
     "symbol" for ids only. Results are cached for 60 s.
   - New stories then go through `matching.match(raw, instruments)` and `clustering.decide(draft, recent 72 h)`.
 - Prices:
-  - **Finnhub is primary.** The registry puts `finnhub*` first unless `MINUTELENS_PRICE_PROVIDERS` is set. Its key
-    comes from `FINNHUB_API_KEY` or `/run/secrets/finnhub_api_key`. Alpaca and Massive are built only when their
-    keys are present.
+  - **Alpaca is primary again** (user decision 2026-12-29). `providers.prices.build_price_providers` builds Alpaca,
+    or Finnhub when `MINUTELENS_PRICE_PROVIDER=finnhub`, plus Massive when its key exists; the registry keeps that
+    factory order (the old "Finnhub first" sort is gone) unless `MINUTELENS_PRICE_PROVIDERS` is set. Finnhub stays
+    the source of Finnhub *news* either way.
   - The core calls `stream(ids, client=shared_client)` and hands the adapter the core's websocket connect
     (§13.8).
     - It is passed as `connect=` when `stream()` accepts it. Otherwise it is set as the adapter's documented
@@ -288,3 +290,58 @@ Original proposals (now §13):
    the core) instead of the core wrapping `_connect`.
 9. The stored device label is the name given to `admin enroll --name`. The phone's `device_name` is validated but not
    stored.
+
+## Fix round 2026-12-29 (QA defects and security review Phase 2)
+
+Inputs: `docs/qa-report.md` (Defects), `docs/security-review.md` (Phase 2), contract §5, §7, §12–§14. Alpaca is the
+primary price source again; the lead had already changed `providers/prices/__init__.py` and its tests (298 passed
+before this round). Nothing was committed.
+
+| Finding | Fix | Regression test (`tests/core/test_fix_round.py` unless noted) |
+|---|---|---|
+| **QA-01** (High) `/v1/news/search` 500 after 30 s when one provider is slow | `Core._bounded_news`: each on-demand provider runs as its own task under `asyncio.wait_for` with its own timeout (`MINUTELENS_NEWS_SEARCH_PROVIDER_TIMEOUT_S`, default 10 s, or an adapter's `search_timeout_s`) inside the request budget (`MINUTELENS_NEWS_SEARCH_BUDGET_S`, default 12 s), with `asyncio.wait` as the outer bound. Providers that answer are ingested and returned. A timed-out or failed provider gets `feeds[].outage` (`"timed out after 10 s (on-demand search)"`) and `mode: stale`, a tracker failure and a breaker failure (§5, §13.4). On-demand fetches use one core attempt. The adapter gets `budget_s` when its `fetch` accepts it: **GDELT** now splits what is left of the budget between connect and read, and makes its polite 429 retry only if it fits (background polls: read 30 s, connect 10 s, not 30/30). `TimeoutError` has its own exception handler: 503 `provider_unavailable`, never `internal`. | `test_news_search_slow_provider_reports_timeout_and_keeps_other_results` (200 in < 2 s; fast provider's story kept; slow and TimeoutError providers show outages), `test_unhandled_timeout_is_provider_unavailable_not_internal`, `test_gdelt_fits_its_timeouts_and_retry_into_the_budget`; `tests/news/test_adapters.py` GDELT timeout expectation updated to connect 10 s |
+| **QA-03** (Medium) universe empty without a price key | New `universe.py`. **(1)** SEC's `company_tickers.json` + `company_tickers_exchange.json` are fetched through `Core.call` and the shared allow-listed client (SEC User-Agent from `MINUTELENS_SEC_USER_AGENT`; skipped without it), cached in the DB `meta` table and refreshed at most daily. **(2)** Instruments are seeded from `MINUTELENS_WATCH_IDS`, every device's watchlist (stream connect), and the ids in `/v1/quotes`, `/v1/bars` and `/v1/news/search?ids=`, with the MIC the id carries plus CIK and name from SEC (all-caps SEC titles also get a title-cased alias, since name matching is case-sensitive). A price provider's name/MIC is kept when SEC data is merged in. **(3)** New or enriched instruments re-match stored stories (`StoryStore.relink`, last 5 000 within story retention); links are only added. **(4)** Stories whose provider tags or filer CIK name an unwatched company link directly only when SEC says `Nasdaq` (→ `XNAS`). **MIC honesty:** SEC's `NYSE` label covers NYSE, NYSE Arca and NYSE American (live data: SPY is "NYSE", but lists on Arca), `CBOE` covers four venues, and OTC/null are out of scope, so no MIC is derived from them; those stories get no guessed link (`/v1/status.instrument_universe.unlinked_unknown_exchange`) until the id is watched. A watchlist MIC that SEC does not confirm gets `"; listing venue XNYS from the watchlist id; SEC lists the NYSE group, venue not confirmed"` appended to the link reason. | `test_universe_from_sec_without_price_key_links_filings`, `test_watched_id_is_seeded_and_stored_stories_relinked_with_venue_note`, `test_quotes_and_stream_ids_seed_the_universe` (also the daily DB cache), `test_sec_directory_skipped_without_user_agent` |
+| **QA-04** (Low) 15-min first poll | `MINUTELENS_NEWS_LOOKBACK_S`, default **3 days**, for the first poll per provider after start; capped by an adapter's `max_lookback_s` if it declares one. Each adapter keeps its own limits (SEC ≤ 25 symbols at 5 req/s, GDELT one call, limit 100). Later polls continue from the last success minus 2 min. Coverage is still recorded only from the poll time, so backfilled stories do not make the past "covered". | `test_first_poll_backfills_three_days_and_is_configurable` |
+| **QA-07** TrustedHost plain text | `HostCheckMiddleware` (pure ASGI, exact names and `*.suffix`, port ignored) replaces Starlette's `TrustedHostMiddleware`; a rejection is 400 `invalid_input` in the §7 envelope with the security headers. | `test_untrusted_host_gets_json_envelope` |
+| **QA-08** bars message | "At most 5 trading days of 1-minute bars per call." for both the calendar check and the 9-calendar-day ceiling. | `test_bars_range_message_says_trading_days` |
+| **SR-33** (Medium) budget per request | The device budget is charged per **upstream HTTP call**. `Core.call` reserves one unit, then the allow-list transport charges every further request made in that call's context (`egress.CallMeter` in a `ContextVar`): per symbol for Finnhub `/quote`, per page, per retry. If the budget runs out mid-call, the call stops with 429 `rate_limited`, and our own limit is breaker- and outage-neutral. A **process-wide per-host limiter** in the transport (`MINUTELENS_HOST_RATE_LIMITS`, default `finnhub.io=50/60`) covers price REST, Finnhub news and the monitor together; over the limit you get 503 `provider_unavailable` with `retry_after_s`. The quotes cache key is sorted. Alpaca already batches: one `/v2/stocks/snapshots` call for up to 50 symbols, and monitor quote polls send all ids in one call. | `test_budget_is_charged_per_upstream_call`, `test_process_wide_host_limit`, `test_host_limiter_and_spec` |
+| **SR-34** SSE slot leak | The slot and subscription are released by one idempotent `release()`, called from the generator's `finally` **and** from `_ReleasingStream.__call__`'s `finally`. That covers a body iterator that never started because `send` raised at `http.response.start`. | `test_stream_slot_released_when_client_leaves_before_first_chunk` (3 aborted connects, counter 0, no subscribers, the next stream is accepted) |
+| **SR-35** allow-list | `Registry.allowed_hosts()` = hosts of configured adapters + the keyless sources (`sec_edgar`, `bls_calendar`, `fed_press`, `gdelt` unless disabled) + `www.sec.gov` (universe). With no keys: `data.sec.gov, www.sec.gov, www.bls.gov, www.federalreserve.gov, api.gdeltproject.org`; no `data.alpaca.markets` or `finnhub.io`. The news factory still builds `AlpacaNews` (Alpaca is wanted again); unconfigured, it gets no host. | `tests/core/test_egress_logging.py::test_real_adapters_discovered_and_hosts_unioned` (updated) |
+| **SR-36** unstripped secrets | `register_secret_value` registers the value and its stripped form. A new redaction pattern covers header tuples and bytes forms (`('x-finnhub-token', '…')`, `(b'X-Finnhub-Token', b'…')`, also the Alpaca and API-key headers and `authorization`). | `test_unstripped_secret_registered_and_header_tuples_redacted` (includes an httpx `Headers` repr) |
+| **SR-39** log age | With `MINUTELENS_LOG_DIR` (compose: `/data/logs`), the API logs to `minutelens.log` through `TimedRotatingFileHandler(when="midnight", utc=True, backupCount=13)`, so at most 14 days exist. `prune_logs` also deletes by age at start-up and in the 6-hourly purge. The file is mode 0600 with the redaction filter, and stdout carries warnings only. Compose sets `logging: driver: none` for api, because Docker drivers rotate by size and not by age. The Caddyfile has no access log (it held client IPs). README §5 has viewing and journald instructions. `MINUTELENS_LOG_RETENTION_DAYS` is capped at 14. | `test_log_files_rotate_daily_and_keep_14_days` |
+| **SR-40** Caddy without trusted proxies | Safe default: compose sets `MINUTELENS_TRUSTED_PROXIES: "${MINUTELENS_TRUSTED_PROXIES:-172.28.0.10}"`. Caddy's fixed IP is harmless without Caddy, and `docker compose config` shows it applied even when `.env` has it empty. Startup error: `python -m minutelens_api` exits 2 when `MINUTELENS_DOMAIN` is set and no trusted proxy is configured. Runtime: one `security_event=untrusted_proxy` warning when X-Forwarded-For comes from an untrusted peer. | `test_caddy_without_trusted_proxies_is_a_startup_error`, `test_xff_from_untrusted_peer_is_logged_once` |
+| **SR-43** revoked devices kept forever | `Database.purge` deletes devices revoked more than 90 days ago (`MINUTELENS_RETENTION_REVOKED_DEVICES_DAYS`), with their watched ids and token hashes; enrollment codes are unlinked. Covered in `docs/privacy.md` and the README retention table. Admin `purge` passes the setting. | `test_revoked_devices_purged_after_90_days` |
+| (SR review note) `*.db` in deploy | `deploy/.gitignore` ignores `*.db`, `*.db-wal`, `*.db-shm`. | — |
+
+`/v1/status` gains `instrument_universe: {instruments, sec_tickers, sec_directory_as_of, unlinked_unknown_exchange}`.
+New settings: `MINUTELENS_NEWS_LOOKBACK_S`, `MINUTELENS_NEWS_SEARCH_BUDGET_S`,
+`MINUTELENS_NEWS_SEARCH_PROVIDER_TIMEOUT_S`, `MINUTELENS_HOST_RATE_LIMITS`, `MINUTELENS_LOG_DIR`,
+`MINUTELENS_LOG_RETENTION_DAYS`, `MINUTELENS_RETENTION_REVOKED_DEVICES_DAYS`, all in `deploy/.env.example`.
+
+### Commands run and actual results (2026-12-29, Python 3.13.18, in `backend/`)
+
+| Command | Result |
+|---|---|
+| `.venv/bin/python -m pytest -q` before any change | 298 passed in 9.92 s |
+| `.venv/bin/python -m pytest -q` (whole backend, final) | **317 passed** in 11.99 s |
+| `.venv/bin/python -m pytest -q tests/core` / `tests/news` / `tests/prices` | 131 / 108 / 78 passed |
+| New fix-round tests against the **old** `app.py` (swapped in temporarily, then restored) | SR-34, QA-07, QA-08 and the TimeoutError test fail, as expected |
+| `docker compose config -q` and `docker compose --profile caddy config -q` on a scratch copy | OK; effective `MINUTELENS_TRUSTED_PROXIES: 172.28.0.10`, `MINUTELENS_LOG_DIR: /data/logs`, api `driver: none` |
+| Live: `Universe.refresh()` through `build_client` + sandbox proxy | `company_tickers.json` + exchange file: 10 301 tickers; MSFT → CIK 0000789019, Nasdaq; SPY → "NYSE" (so not mapped to a MIC) |
+| Live smoke: `python -m minutelens_api` (monitor off, `MINUTELENS_NEWS_PROVIDERS=sec_edgar`, no price key), enroll, `GET /v1/news/search?ids=XNAS:MSFT&from=2026-12-01…` | 200 in 1.43 s: `MICROSOFT CORP files Form 8-K: Item 5.07 …` (2026-12-09T21:11:18Z) linked `XNAS:MSFT` "CIK 0000789019 filer; ticker $MSFT in provider symbols (sec_edgar); …". Before this round QA saw `links: []`. `provider_budget.used_today: 2` (two upstream calls). Host `evil.example` → 400 JSON envelope. Bars over 5 trading days → the new message. log file created with mode 0600; no access token in it. |
+
+### Still open
+
+- **SR-33 (3)**: `/v1/quotes` does not yet answer watched ids from the live stream cache while the stream is connected.
+  Every non-cached request still calls REST, now charged per call and limited per host.
+- Instrument **search** without a price key still returns `provider_not_configured`. The SEC list could back it,
+  but it cannot give an honest MIC for the NYSE/Cboe groups.
+- NYSE-, Cboe- and OTC-listed filers that nobody watches get no link (no MIC is guessed). They link once the id is
+  watched or requested.
+- The app's "What the server keeps" screen (android-app) should mirror the updated `docs/privacy.md`: logs exactly
+  14 days, revoked devices purged after 90 days, requested ids kept as shared reference data, Alpaca as the default
+  price provider.
+- The Docker image is still not built here (no daemon). Caddy config is unvalidated by Caddy itself.
+- GDELT is network-blocked in this sandbox, so the QA-01 fix was tested with a fake slow provider and a mocked
+  GDELT, not live. Alpaca/Finnhub keys return 401 here and were not used.
+

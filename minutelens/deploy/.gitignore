@@ -2,3 +2,7 @@
 secrets/
 .env
 !.env.example
+# database files and backups (device records, token hashes)
+*.db
+*.db-wal
+*.db-shm

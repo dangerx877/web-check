@@ -14,14 +14,13 @@ from fastapi import Depends, FastAPI, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, PlainTextResponse, Response, StreamingResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
-from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from . import timeutil, validation as V
 from .auth import Principal
 from .config import Settings
 from .core import Core
 from .db import Database
-from .egress import build_client
+from .egress import build_client, parse_host_limits
 from .errors import ApiError
 from .events import format_event, format_plain
 from .ingest import Monitor
@@ -94,6 +93,35 @@ class EdgeMiddleware:
                             state.get("device_tag", "-"))
 
 
+class HostCheckMiddleware:
+    """Pure-ASGI Host header allow-list (replaces Starlette's TrustedHostMiddleware so a rejection uses the §7 JSON
+    envelope, QA-07). Entries are exact names or `*.suffix`; `*` allows any host. The port is ignored."""
+
+    def __init__(self, app: Callable, allowed_hosts: list[str]):
+        self.app = app
+        self.any = "*" in allowed_hosts
+        self.exact = {h.lower() for h in allowed_hosts if not h.startswith("*")}
+        self.suffixes = tuple(h[1:].lower() for h in allowed_hosts if h.startswith("*.") and len(h) > 2)
+
+    def ok(self, host: str) -> bool:
+        if self.any:
+            return True
+        h = host.strip().lower()
+        if h.startswith("["):                                   # [::1]:8000
+            h = h.split("]", 1)[0] + "]"
+        else:
+            h = h.split(":", 1)[0]
+        return bool(h) and (h in self.exact or (bool(self.suffixes) and h.endswith(self.suffixes)))
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] not in ("http", "websocket"):
+            return await self.app(scope, receive, send)
+        host = dict(scope.get("headers") or []).get(b"host", b"").decode("latin-1")
+        if not self.ok(host):
+            return await _send_error(send, ApiError("invalid_input", "Invalid host header."))
+        return await self.app(scope, receive, send)
+
+
 class _BodyTooLarge(Exception):
     pass
 
@@ -105,6 +133,25 @@ async def _send_error(send, err: ApiError) -> None:
     await send({"type": "http.response.body", "body": resp.body})
 
 
+class _ReleasingStream(StreamingResponse):
+    """StreamingResponse that always runs `release` once the response is over, including when the client went away
+    before the body iterator was ever started (SR-34)."""
+
+    def __init__(self, content, release: Callable[[], None], **kw: Any):
+        super().__init__(content, **kw)
+        self._release = release
+
+    async def __call__(self, scope, receive, send):
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            self._release()
+            aclose = getattr(self.body_iterator, "aclose", None)
+            if aclose is not None:
+                with contextlib.suppress(Exception):
+                    await aclose()
+
+
 def create_app(settings: Settings | None = None, *, registry: Registry | None = None,
                clock: Callable[[], dt.datetime] | None = None, http_client: httpx.AsyncClient | None = None,
                db: Database | None = None, start_monitor: bool | None = None) -> FastAPI:
@@ -113,7 +160,8 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
     database = db or Database(s.db_path)
     client = http_client or build_client(reg.allowed_hosts(), timeout_s=s.http_timeout_s,
                                          connect_timeout_s=s.http_connect_timeout_s, proxy=s.egress_proxy,
-                                         max_response_bytes=s.max_response_bytes)
+                                         max_response_bytes=s.max_response_bytes,
+                                         host_limits=parse_host_limits(s.host_rate_limits))
     core = Core(s, database, reg, client, clock or timeutil.utcnow)
     monitor = Monitor(core)
     run_monitor = s.monitor_enabled if start_monitor is None else start_monitor
@@ -133,7 +181,7 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
                   docs_url="/docs" if s.expose_docs else None, redoc_url=None,
                   openapi_url="/openapi.json" if s.expose_docs else None)
     app.state.core, app.state.monitor, app.state.settings = core, monitor, s
-    app.add_middleware(TrustedHostMiddleware, allowed_hosts=s.allowed_hosts)
+    app.add_middleware(HostCheckMiddleware, allowed_hosts=s.allowed_hosts)
     app.add_middleware(EdgeMiddleware, max_body=s.max_body_bytes)       # outermost
 
     ip_buckets = TokenBuckets(s.rl_ip_capacity, s.rl_ip_rate)
@@ -142,6 +190,8 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
     enroll_global = TokenBuckets(s.rl_enroll_global_capacity, s.rl_enroll_global_rate)
     refresh_ip = TokenBuckets(s.rl_refresh_capacity, s.rl_refresh_rate)
     streams: dict[str, int] = {}
+    app.state.streams = streams
+    xff_warned = {"done": False}
     app.state.limiters = {"ip": ip_buckets, "device": dev_buckets, "enroll_ip": enroll_ip,
                           "enroll_global": enroll_global, "refresh_ip": refresh_ip}
 
@@ -164,6 +214,13 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
         return ApiError("internal" if exc.status_code >= 500 else "invalid_input", "Request failed.",
                         status=exc.status_code).response()
 
+    @app.exception_handler(TimeoutError)          # asyncio.TimeoutError is the same class (Python >= 3.11)
+    async def _timeout(request: Request, exc: TimeoutError):
+        # A slow upstream is a provider problem, never `internal` (QA-01).
+        log.warning("timeout on %s", request.url.path)
+        return ApiError("provider_unavailable", "A data provider did not answer in time.",
+                        retryable=True, retry_after_s=5).response()
+
     @app.exception_handler(Exception)
     async def _unhandled(request: Request, exc: Exception):
         log.error("unhandled error on %s: %s", request.url.path, type(exc).__name__, exc_info=exc)
@@ -172,6 +229,12 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
     # ---- dependencies ------------------------------------------------------------------------------------
     def client_ip(request: Request) -> str:
         peer = request.client.host if request.client else "unknown"
+        if peer not in s.trusted_proxies and "x-forwarded-for" in request.headers and not xff_warned["done"]:
+            # SR-40: a proxy we do not trust is in front of us, so every client shares its IP for rate limits.
+            xff_warned["done"] = True
+            log.warning("security_event=untrusted_proxy X-Forwarded-For received from a peer that is not in "
+                        "MINUTELENS_TRUSTED_PROXIES; per-IP limits see the proxy's address. Set "
+                        "MINUTELENS_TRUSTED_PROXIES to the proxy IP (172.28.0.10 for the Caddy profile).")
         if peer in s.trusted_proxies:
             xff = [x.strip() for x in request.headers.get("x-forwarded-for", "").split(",") if x.strip()]
             for hop in reversed(xff):
@@ -251,14 +314,18 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
 
     @app.get("/v1/quotes", response_model=QuotesResponse)
     async def quotes(ids: str | None = Query(None), p: Principal = Depends(require_auth)):
-        return await core.get_quotes(V.id_list(ids, s.max_ids), p.device_id)
+        idl = V.id_list(ids, s.max_ids)
+        core.universe.ensure_soon(idl)          # QA-03: requested ids join the matching universe
+        return await core.get_quotes(idl, p.device_id)
 
     @app.get("/v1/bars", response_model=BarsResponse)
     async def bars(id: str | None = Query(None), from_: str | None = Query(None, alias="from"),
                    to: str | None = Query(None), sessions: str | None = Query(None),
                    adjustment: str | None = Query(None), p: Principal = Depends(require_auth)):
         iid = V.instrument_id(id)
-        start, end = V.time_range(from_, to, max_days=s.max_bar_calendar_days, now=core.now())
+        start, end = V.time_range(from_, to, max_days=s.max_bar_calendar_days, now=core.now(),
+                                  too_long="At most 5 trading days of 1-minute bars per call.")
+        core.universe.ensure_soon([iid])
         sess = V.csv_enum(sessions, V.SESSIONS, "sessions", default=["regular", "pre", "post"])
         adj = (adjustment or "raw")
         if adj not in V.ADJUSTMENTS:
@@ -325,9 +392,28 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
         # Contract §14: the ids the phone sends on connect are its watchlist; the union over enrolled devices is
         # recorded continuously (stored per device, dropped after retention_watch_days or on revoke/purge).
         core.market.set_watched(p.device_id, idl, core.now_ms())
+        core.universe.ensure_soon(idl)
+        # SR-34: the slot and the bus subscription are released exactly once, whether the generator ran to its
+        # finally, never started (client gone before http.response.start) or the response failed to send.
+        released = {"done": False}
+        sub = None
+
+        def release() -> None:
+            if released["done"]:
+                return
+            released["done"] = True
+            if sub is not None:
+                sub.close()
+            streams[p.device_id] = max(0, streams.get(p.device_id, 1) - 1)
+            monitor.notify_ids_changed()
+
         streams[p.device_id] = streams.get(p.device_id, 0) + 1
-        sub, replay, resync = core.bus.subscribe(set(idl), last_id)
-        monitor.notify_ids_changed()
+        try:
+            sub, replay, resync = core.bus.subscribe(set(idl), last_id)
+            monitor.notify_ids_changed()
+        except BaseException:
+            release()
+            raise
         started = time.monotonic()
 
         async def gen():
@@ -363,11 +449,9 @@ def create_app(settings: Settings | None = None, *, registry: Registry | None = 
                         yield format_plain("status", {"closing": "shutdown", "reason": "slow_consumer"})
                         return
             finally:
-                sub.close()
-                streams[p.device_id] = max(0, streams.get(p.device_id, 1) - 1)
-                monitor.notify_ids_changed()
+                release()
 
-        return StreamingResponse(gen(), media_type="text/event-stream",
-                                 headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"})
+        return _ReleasingStream(gen(), release, media_type="text/event-stream",
+                                headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"})
 
     return app

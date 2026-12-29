@@ -46,6 +46,15 @@ Minimum settings in `.env`:
 - `MINUTELENS_SEC_USER_AGENT="MinuteLens personal you@example.com"` (SEC EDGAR requires a contact)
 - optionally `MINUTELENS_WATCH_IDS=XNAS:AAPL,ARCX:SPY` for 24/7 monitoring
 
+**Company matching works without a price key.** The server downloads SEC's official
+`company_tickers.json` and `company_tickers_exchange.json` once a day (through the same egress allow-list, with the
+SEC User-Agent above) and adds a CIK and company name to every instrument id it sees: `MINUTELENS_WATCH_IDS`, the
+phones' watchlists and the ids the app asks for in quotes, bars and news. Filings and provider-tagged stories then
+link to those ids, and stored stories are re-matched when a new id appears. SEC's exchange field names an exchange
+*group* ("NYSE" also covers NYSE Arca and NYSE American), so the server never derives a MIC from it except Nasdaq →
+`XNAS`; when SEC does not confirm the MIC of a watchlist id, the link reason says "venue not confirmed".
+`/v1/status.instrument_universe` shows the counts.
+
 Keys are read only from `/run/secrets/*` (Docker secrets) or environment variables. They are never written to the
 database, logs or API responses. `/v1/status` reports only `configured: true/false`. A world-readable secret file
 logs a warning at startup.
@@ -89,12 +98,18 @@ tailscale serve status
 
 **Option B, Caddy public proxy:**
 
-1. Set `MINUTELENS_DOMAIN`, `MINUTELENS_ALLOWED_HOSTS` (the same name) and `MINUTELENS_TRUSTED_PROXIES=172.28.0.10`
-   in `.env`.
+1. Set `MINUTELENS_DOMAIN` and `MINUTELENS_ALLOWED_HOSTS` (the same name) in `.env`.
 2. Run `docker compose --profile caddy up -d`.
 
-Caddy proxies only `/v1/*` and caps request bodies at 16 KB. Its access log drops query strings and the
-`Authorization` header. With a public endpoint, the enrollment attempt limits and code entropy are what stop
+`docker-compose.yml` sets `MINUTELENS_TRUSTED_PROXIES` to Caddy's fixed address `172.28.0.10` by default, so the real
+client IP (from Caddy's `X-Forwarded-For`) counts for the per-IP, enrollment and refresh limits (SR-40). Without it,
+every Internet client would share Caddy's IP and one scanner could lock your phone out of refresh. Outside compose,
+`python -m minutelens_api` refuses to start when `MINUTELENS_DOMAIN` is set and `MINUTELENS_TRUSTED_PROXIES` is
+empty, and the API logs one `security_event=untrusted_proxy` warning if `X-Forwarded-For` arrives from an untrusted
+peer.
+
+Caddy proxies only `/v1/*` and caps request bodies at 16 KB. It writes no access log; the API logs each request
+(method, path without query, status, duration, device id) itself. With a public endpoint, the enrollment attempt limits and code entropy are what stop
 brute force, so keep codes short-lived and revoke unused ones.
 
 ## 4. Enroll the phone (one-time code; there is no shared password)
@@ -125,8 +140,16 @@ docker compose exec api python -m minutelens_api.admin codes revoke          # c
 Access tokens exist only on the phone, so the simplest check is the app's "Server status" screen. You can also
 check from the server:
 
-- `docker compose logs api | grep -E "provider .* failed|retention"` shows provider errors. Keys and tokens are
-  redacted.
+- `docker compose exec api grep -E "provider .* failed|retention" /data/logs/minutelens.log` shows provider errors.
+  Keys and tokens are redacted.
+
+**Logs (SR-39).** The API writes `/data/logs/minutelens.log` (inside the data volume), rotated at UTC midnight.
+At most 14 days of logs exist: the current file plus 13 dated files; older files are deleted at rotation, at
+start-up and by the 6-hourly retention job (`MINUTELENS_LOG_RETENTION_DAYS`, at most 14). Docker's log drivers
+rotate by size only, so the api container's stdout is not stored (`logging: driver: none`). To follow the log:
+`docker compose exec api tail -f /data/logs/minutelens.log`. To debug a container that will not start, run it in the
+foreground with `docker compose run --rm api`. If you prefer the host journal, set `driver: journald` for the api
+service and `MaxRetentionSec=14day` in `/etc/systemd/journald.conf`.
 - The app's status screen calls `/v1/status`. It lists every provider with `configured`, `healthy`, `mode`, `as_of`,
   `last_dropped` and any `outage`.
 
@@ -175,7 +198,9 @@ What the server keeps, and for how long, is described in [`docs/privacy.md`](../
 | Watched instrument ids per device | 30 days after the device last sent its watchlist; removed on revoke/purge |
 | Quotes | 7 days |
 | Expired tokens and codes | 1 day after expiry |
-| Container logs | 5 × 10 MB rotation |
+| Revoked device records (name, times) | 90 days after revocation (`MINUTELENS_RETENTION_REVOKED_DEVICES_DAYS`) |
+| Instrument reference data (ids, SEC CIK/name) | 90 days after last update |
+| API logs (`/data/logs`) | 14 days, rotated daily |
 
 The defaults can be changed with `MINUTELENS_RETENTION_*`. A purge job runs every 6 hours.
 
@@ -200,12 +225,18 @@ MINUTELENS_DB_PATH=./data/minutelens.db .venv/bin/python -m minutelens_api   # b
 
 ## Network egress
 
-The backend makes outbound requests only to the hosts the enabled adapters declare: HTTPS on port 443, with
+The backend makes outbound requests only to the hosts of *configured* adapters plus the keyless public sources (SEC,
+BLS, Federal Reserve, GDELT unless `MINUTELENS_GDELT_ENABLED=false`) (SR-35): HTTPS on port 443, with
 redirects off, certificate verification on and response bodies capped at 10 MiB. Websocket streams are opened by the core's own
 connect hook (contract §13.8), only to `wss://` hosts on the same list (`ws.finnhub.io`), with env proxies ignored.
 
 Finnhub's websocket requires the key in the URL query (`?token=`). The URL is never logged, connection errors are
 re-raised without the URL, and the redaction filter removes `token=` values.
+
+Every upstream call is charged to the requesting device's daily provider budget (`MINUTELENS_PROVIDER_DAILY_BUDGET`,
+default 5 000): a 50-id quote request costs 1 call with Alpaca (multi-symbol snapshots) but 50 with Finnhub. A
+process-wide per-host limiter (`MINUTELENS_HOST_RATE_LIMITS`, default `finnhub.io=50/60`) keeps all callers together
+under Finnhub's free 60/min (SR-33).
 
 The allowed host list is shown in `/v1/status`, through the providers, and in `docs/agents/service-api.md`. Proxy
 environment variables are ignored. Set `MINUTELENS_EGRESS_PROXY` only if outbound traffic must go through a forward

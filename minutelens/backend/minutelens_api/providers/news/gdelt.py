@@ -16,6 +16,7 @@ import datetime as dt
 import hashlib
 import json
 import re
+import time
 
 import httpx
 
@@ -60,9 +61,12 @@ class GdeltNews(_http.DropCounter):
 
     MIN_INTERVAL_S = 5.0            # GDELT: "Please limit requests to one every 5 seconds"
     MAX_RETRY_WAIT_S = 30.0
-    # GDELT can take 10-20 s to answer (even a 429). Allow 30 s per read so a slow answer is not called a timeout.
-    # The connect phase includes the TLS handshake (through the egress proxy), which GDELT can also be slow to finish.
-    TIMEOUT = httpx.Timeout(30.0, connect=30.0)
+    # GDELT can take 10-20 s to answer (even a 429). Background polls allow 30 s per read so a slow answer is not
+    # called a timeout; the connect phase (TCP + TLS, through the egress proxy) gets 10 s.
+    # On-demand searches pass `budget_s` (the core's per-provider share of the request budget, QA-01): connect, read
+    # and the polite 429 retry are all fitted inside it, so the adapter answers or fails before the core gives up.
+    TIMEOUT = httpx.Timeout(30.0, connect=10.0)
+    MIN_ATTEMPT_S = 1.0
 
     def __init__(self, enabled: bool = True, sleep=None) -> None:
         self.enabled = enabled
@@ -73,8 +77,16 @@ class GdeltNews(_http.DropCounter):
         return self.enabled
 
     async def fetch(self, client: httpx.AsyncClient, *, q: str | None, symbols: list[str], start: dt.datetime,
-                    end: dt.datetime, limit: int) -> list[RawStory]:
+                    end: dt.datetime, limit: int, budget_s: float | None = None) -> list[RawStory]:
         self._reset_drops()
+        deadline = (time.monotonic() + budget_s) if budget_s is not None else None
+
+        def remaining() -> float | None:
+            return None if deadline is None else deadline - time.monotonic()
+
+        def out_of_time() -> ProviderError:
+            return ProviderError("provider_unavailable", "GDELT did not answer within the search time budget",
+                                 provider=self.name, retryable=True)
         query = sanitize_query(q) if q else DEFAULT_QUERY
         fmt = "%Y%m%d%H%M%S"
         params = {"query": query, "mode": "artlist", "format": "json", "sort": "datedesc",
@@ -82,20 +94,34 @@ class GdeltNews(_http.DropCounter):
                   "startdatetime": start.astimezone(UTC).strftime(fmt),
                   "enddatetime": end.astimezone(UTC).strftime(fmt)}
         for attempt in (1, 2):
+            left = remaining()
+            if left is not None and left < self.MIN_ATTEMPT_S:
+                raise out_of_time()
             await self._gate.wait()
+            left = remaining()
+            if left is None:
+                timeout = self.TIMEOUT
+            elif left < self.MIN_ATTEMPT_S:
+                raise out_of_time()
+            else:
+                # httpx timeouts are per phase: split what is left between connect and read.
+                timeout = httpx.Timeout(min(30.0, left / 2), connect=min(10.0, left / 2))
             try:
                 body = await _http.get_bytes(client, self.URL, provider=self.name, allowed_hosts=self.hosts,
-                                             params=params, timeout=self.TIMEOUT)
+                                             params=params, timeout=timeout)
                 return self.parse(body, start=start, end=end)
             except ProviderError as e:
                 if e.code != "rate_limited":
                     raise
                 if e.retry_after_s is None:
                     e.retry_after_s = self.MIN_INTERVAL_S
-                if attempt == 2 or e.retry_after_s > self.MAX_RETRY_WAIT_S:
+                wait = max(e.retry_after_s, self.MIN_INTERVAL_S) + 1.0
+                left = remaining()
+                if attempt == 2 or e.retry_after_s > self.MAX_RETRY_WAIT_S or \
+                        (left is not None and left < wait + self.MIN_ATTEMPT_S):
                     raise
-                # One polite retry after GDELT's requested spacing (plus a margin).
-                await self._sleep(max(e.retry_after_s, self.MIN_INTERVAL_S) + 1.0)
+                # One polite retry after GDELT's requested spacing (plus a margin), only if it fits the budget.
+                await self._sleep(wait)
         raise AssertionError("unreachable")  # pragma: no cover
 
     def parse(self, body: bytes, *, start: dt.datetime, end: dt.datetime) -> list[RawStory]:

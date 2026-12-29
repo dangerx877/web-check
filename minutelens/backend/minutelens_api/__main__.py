@@ -10,10 +10,23 @@ import sys
 from . import logsafe
 
 
+def startup_problem(s, env) -> str | None:
+    """Configuration that must stop the server (SR-40)."""
+    if (env.get("MINUTELENS_DOMAIN") or "").strip() and not s.trusted_proxies:
+        return ("MINUTELENS_DOMAIN is set (Caddy profile) but MINUTELENS_TRUSTED_PROXIES is empty: every client "
+                "would share Caddy's IP for rate limits. Set MINUTELENS_TRUSTED_PROXIES=172.28.0.10 "
+                "(docker-compose.yml sets it by default).")
+    return None
+
+
 def main() -> None:
     from .config import Settings
     s = Settings.from_env()
-    logsafe.install(s.log_level)
+    logsafe.install(s.log_level, s.log_dir, s.log_retention_days)
+    problem = startup_problem(s, os.environ)
+    if problem:
+        logging.getLogger("minutelens").error("%s", problem)
+        sys.exit(2)
     host = os.environ.get("MINUTELENS_BIND", "127.0.0.1")
     port = int(os.environ.get("MINUTELENS_PORT", "8000"))
     try:

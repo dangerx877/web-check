@@ -1,4 +1,4 @@
-# Public-proxy fallback (use Tailscale if you can). TLS via ACME; TLS >= 1.2; access log without query strings.
+# Public-proxy fallback (use Tailscale if you can). TLS via ACME; TLS >= 1.2; no access log (the API logs requests).
 {
 	servers {
 		protocols h1 h2
@@ -23,17 +23,6 @@
 	handle {
 		respond 404
 	}
-	log {
-		output stderr
-		format filter {
-			wrap json
-			fields {
-				request>uri query {
-					delete *
-				}
-				request>headers>Authorization delete
-				request>headers>Cookie delete
-			}
-		}
-	}
+	# No access log here (SR-39): the API logs method, path (no query), status and device id itself, in a file that is
+	# rotated daily and kept at most 14 days. Caddy's access log would add client IPs to Docker's size-rotated log.
 }

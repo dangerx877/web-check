@@ -87,12 +87,17 @@ def test_real_adapters_discovered_and_hosts_unioned():
     assert reg.prices[0].name == "alpaca"            # the user's choice (2026-12-29); finnhub via MINUTELENS_PRICE_PROVIDER
     assert len(reg.news) >= 3
     hosts = reg.allowed_hosts()
-    assert {"data.alpaca.markets", "stream.data.alpaca.markets", "finnhub.io"} <= hosts   # Alpaca prices, Finnhub news
-    assert "ws.finnhub.io" not in hosts and all("/" not in h for h in hosts)  # no Finnhub trade stream unless chosen
+    # SR-35: with no keys only the keyless public sources are allow-listed (SEC, BLS, Fed, GDELT)
+    assert hosts == {"data.sec.gov", "www.sec.gov", "www.bls.gov", "www.federalreserve.gov", "api.gdeltproject.org"}
     assert reg.configured_prices() == []            # no keys in this env -> nothing configured, nothing faked
     reg2 = Registry.load({"ALPACA_API_KEY_ID": "dummy-id", "ALPACA_API_SECRET_KEY": "dummy-secret",
                           "FINNHUB_API_KEY": "dummy-finnhub-key", "MASSIVE_API_KEY": "dummy-massive"})
     assert [p.name for p in reg2.configured_prices()][0] == "alpaca"
+    hosts2 = reg2.allowed_hosts()
+    assert {"data.alpaca.markets", "stream.data.alpaca.markets", "finnhub.io"} <= hosts2   # Alpaca prices, Finnhub news
+    assert "ws.finnhub.io" not in hosts2 and all("/" not in h for h in hosts2)  # no Finnhub trade stream unless chosen
+    off = Registry.load({"MINUTELENS_GDELT_ENABLED": "false"})
+    assert "api.gdeltproject.org" not in off.allowed_hosts()          # a keyless source switched off is not allowed
     reg3 = Registry.load({"MINUTELENS_PRICE_PROVIDER": "finnhub", "FINNHUB_API_KEY": "dummy-finnhub-key"})
     assert [p.name for p in reg3.configured_prices()] == ["finnhub"] and "ws.finnhub.io" in reg3.allowed_hosts()
 
